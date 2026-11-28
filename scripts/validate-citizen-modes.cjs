@@ -1,0 +1,21 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const elements=new Map(),store=new Map();
+function el(id){if(!elements.has(id))elements.set(id,{value:id==='citizenState'?'nw':id==='citizenFilter'?'all':'',style:{},classList:{toggle(){}},querySelectorAll(){return[]},scrollIntoView(){}});return elements.get(id);}
+const context={document:{readyState:'loading',documentElement:{lang:'tr'},addEventListener(){},getElementById:el,querySelectorAll(){return[]}},localStorage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v)},window:{},confirm:()=>true,alert:()=>{},setInterval:()=>1,clearInterval(){},Date,Math};
+vm.createContext(context);
+const src=fs.readFileSync('assets/js/einbuergerungstest.js','utf8').replace(/\}\)\(\);\s*$/, 'globalThis.test={startExam,finishExam,renderBatch,renderStrictExam,saveExam,loadStore,solutionIndex,choosePool,seed:(rows)=>{data=rows;splitData();pool=[...general,...state];},getExam:()=>exam,setBatch:()=>{mode="study";view="batch";index=0;batchDraft={};},getDraft:()=>batchDraft};})();');
+vm.runInContext(src,context);
+const q=(num)=>({num:String(num),id:String(num),question:'Frage '+num,answers:['ja','nein','vielleicht','nie'],solution:'a',tr:{question:'Türkçe',answers:['evet','hayır','belki','asla']}});
+const rows=[...Array.from({length:300},(_,i)=>q(i+1)),...Array.from({length:10},(_,i)=>q('NW-'+(i+1)))];
+const t=context.test;t.seed(rows);t.setBatch();t.renderBatch();
+assert.equal((el('citizenQuestionHost').innerHTML.match(/data-batch="/g)||[]).length,10);
+assert.match(el('citizenQuestionHost').innerHTML,/Türkçe/);
+t.getDraft()['1']=0;t.getDraft()['2']=1;t.renderBatch();
+assert.match(el('citizenQuestionHost').innerHTML,/2 \/ 10/);
+el('batchFinish').onclick();assert.match(el('citizenQuestionHost').innerHTML,/1 \/ 10/);
+assert.equal(t.loadStore().answers['1'].correct,true);assert.equal(t.loadStore().answers['2'].correct,false);
+t.startExam(true);const e=t.getExam();assert.equal(e.questions.length,33);assert.equal(new Set(e.questions.map(q=>q.id)).size,33);assert.equal(e.questions.filter(q=>q.num.startsWith('NW-')).length,3);assert.equal(e.ends-e.started,3600000);
+assert.doesNotMatch(el('citizenQuestionHost').innerHTML,/Türkçe|citizen-answer-tr/);assert.equal((el('citizenQuestionHost').innerHTML.match(/data-exam-jump="/g)||[]).length,33);
+for(let i=0;i<17;i++)e.answers[i]=0;t.saveExam();assert.equal(Object.keys(t.loadStore().strictExam.answers).length,17);
+t.finishExam();assert.equal(e.correct,17);assert.equal(e.passed,true);assert.match(el('citizenQuestionHost').innerHTML,/17 \/ 33/);
+console.log('PASS: batch rendering, editable selections, partial grading, progress; strict exam 30+3, timer, unique questions, no translation, saved answers, pass threshold.');
