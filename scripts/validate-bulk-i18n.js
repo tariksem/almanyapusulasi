@@ -7,7 +7,7 @@ const {
 }=require('./bulk-i18n-lib.js');
 const {curatedRoutes,translatedRoutes,turkishOnlyRoutes}=require('./i18n-registry.js');
 
-const catalog=JSON.parse(fs.readFileSync('data/i18n-bulk-translations.json','utf8'));
+const catalog=require('./load-bulk-translation-catalog.js')();
 const pages=catalog.pages||{};
 const strings=catalog.strings||{};
 const curated=new Set(curatedRoutes());
