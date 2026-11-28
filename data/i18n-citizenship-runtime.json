@@ -1,0 +1,321 @@
+{
+  "route": "vatandaslik-testi",
+  "runtime": [
+    "0290b9397b39734178be68e3",
+    "02f4811e4df83dbe2e90ac4b",
+    "03caa21eb953958a8f17ef65",
+    "05cfc23a28a241dbb0a7a4c9",
+    "0843e0dc511bc7676e864171",
+    "0f8d2747f027b60d81ed0e87",
+    "157541f420cd48eb67f07675",
+    "1807cd99c15dbfd5bec25ce4",
+    "18e7393b28c850a2a1f9c190",
+    "1c79f79e0f5692f953dfa016",
+    "1d06953a07d3b62e3503b760",
+    "1db1fa572f9523f796b9d364",
+    "20dc96708defabb2a61baf8f",
+    "21ebcb149350e6ec0cc56732",
+    "239f5e1be71c32fe731280b1",
+    "24a7296d35b02ab86a91550f",
+    "275c6ddbb351b57c9f0536f3",
+    "28d833c9c134079130c26f6d",
+    "2b88a710cfd003675da2c67f",
+    "2e18ea3dea18f093eccb8ef2",
+    "2fb5185760d66ae127a853cf",
+    "30dec9736887a095db819f92",
+    "3137919141af1391917990c0",
+    "315b48c9e40643aaf0f8d162",
+    "36537f182f2c1b37c8bf5ed4",
+    "3687848c24167ecddf0e8047",
+    "3d51164ab43b7bddb8143ab8",
+    "3d9ded1e6ecbb9dd994c13a8",
+    "3dba7a23eabf60df3ab489de",
+    "3ee26ad8acd997560d25a95b",
+    "400b334615d460057896eefe",
+    "4081deb936e88df9414a9b92",
+    "41b523708072374cd581bdf7",
+    "439102ebe7913862f64ff474",
+    "43b6d096d670f45772ca8724",
+    "43f7f373c100b92588717a2d",
+    "4471d9aa711ab393f8c340f5",
+    "45d0d89ac96446ba8df3696b",
+    "465b97262a9a7cc9a7e9089d",
+    "47c5018a644f04e4b958c488",
+    "489a38bb4ae9f8f64390e139",
+    "4981f74db9f8a52a46657bb2",
+    "4c544b0acbd2da8eab8dd16b",
+    "53b14f304c480cb85fd97e34",
+    "5746a58b35815df8af090444",
+    "59c1c2fcfd1147876b2b9cef",
+    "5a1de436908b282b598d568b",
+    "5e3a9fdc767784e7e2ab9eae",
+    "5e60377b6df20ed790b059db",
+    "5e948ad2e2df851508c1b167",
+    "603e405793a0ff5d1111af6e",
+    "61e3c996fdee4e1738cdd2e4",
+    "62ae7c8a7bcdedb3cd7ff7f1",
+    "63333cd3cfec282307334b37",
+    "638f928c73e97263f0f552f6",
+    "63bd13554256cb4010e88843",
+    "63e2871b2c37f6c0ef3d2717",
+    "65b63c56e0034d3d9b7e61b5",
+    "65b77018af2b523e80cbb638",
+    "65bf2400d278597c5e9e4b00",
+    "6a53454689970e97017a15c5",
+    "6ab433c0102af99094ae1ea2",
+    "6f330bff8c6832c38a0f6000",
+    "716dd12e48903f915f675f91",
+    "7296712d24a747c85319236d",
+    "73822f6a1543861529721ee6",
+    "73e128cfd9e05987b350a980",
+    "758f78553047a3ee55350749",
+    "76a3bd93c424c95540713fb4",
+    "7b5160db895b2c8b0d7c2277",
+    "7ca6a51d95a4c1c80ab9320e",
+    "7e7fd9105bd6997b020f54f5",
+    "7f166ebb4c72d586b737656e",
+    "7f8f10a1e0e65a7f69e6aa95",
+    "802c78438da46e79421e682b",
+    "8291c8bd2b524cd8e97a7f4c",
+    "8347654e0f1b546fb2e0f11b",
+    "86e71d134969b53694bdb058",
+    "87a9d2ca5c8318d14a17d9fc",
+    "88ec8ce059bb5f007afbb2d7",
+    "8b2f35c3e8eaed6f7d1f04b6",
+    "8e7f4d257e003b368f386d05",
+    "937016147c7944368e0aa538",
+    "94e1cd80cc6a1db7f9e8e4e9",
+    "951677e0f651469e196dad2b",
+    "9520c878eaacc5566d095512",
+    "953f1308d403dbe8dcc82014",
+    "96321bf3eca81484a9465236",
+    "9781c29bcb3576fa134aebb3",
+    "97ca49b13a4166b91dd87fc6",
+    "9c6e770becb54ee605c51cce",
+    "9d367085b4cd4d3ecd836c0d",
+    "9efd350bc3cefdab7a0c11c0",
+    "a089a897ae76ec32c6a0a27c",
+    "a1b9a77992ef5f92e0cccaec",
+    "a1e9f57fb8dab906c75982f7",
+    "a4d3dbb16848ca9865c6efa5",
+    "aa6258a34b06b476eb785256",
+    "ad4a157d64a64a24a4ac2336",
+    "b33df6bbdde0e30c370ab776",
+    "b5c3ecb819cbc1e6d5a37929",
+    "b6ad5bad7154c8b835be76df",
+    "b84280be27fd5c1dc2c7a37a",
+    "b867e8544d0e6022cc457956",
+    "b95e711b32751b9b6f6667fc",
+    "b991ba7762d02fb30f02a1e1",
+    "baaf5528252cc49d57d94aba",
+    "baf53f8cc80d81cdb73e3e43",
+    "bc5ab05713449f8d7e84d145",
+    "bce6f8c193d4b68a87a9f167",
+    "be21c7e35666f62e59d9aa98",
+    "c1688730eb4cb188f6cdeeb7",
+    "c49e3627b792237683a0f116",
+    "c4f81771c70730166dbf1e9e",
+    "c66f1a47786c05bc2e0e56a2",
+    "c89db011c14fab4b6bf11ed1",
+    "c8c9e7bf7d540630a5271dc3",
+    "cad851e56227e5e5416649ca",
+    "cb157b50ccabbd25e822a173",
+    "cbd6b47c036e203cb83c95f2",
+    "cd973c63c51c33d0ba21fcd5",
+    "d0eba658792195727be0d9e0",
+    "d1b82030d131e65fea09d630",
+    "d2cd232985bb9e480a89a902",
+    "d321b847bf52b604a1edb6e8",
+    "d34170ea6a73b67f348c2c82",
+    "d4255e13ad190a5d92db3df3",
+    "d689afe1e6c117c51511814f",
+    "d8386df7c7855f9b5edb5b26",
+    "d8ca9b694acbf1db834fa204",
+    "d8e1ce802374cf501c55bdf9",
+    "d9fd557390ba70db332763a1",
+    "db531424b9e71f017876f8b6",
+    "dc14e4b5bf4b7b6f8a2d886c",
+    "dcc759c53d96eedd6acd6019",
+    "dd9759597c125cb49fc51f4c",
+    "de33a6337b3ba3c1641c255e",
+    "debc2d0431183ad2547bd27f",
+    "e38722d80353ac612df88a2a",
+    "e662b76d11ca5a8f3ef978a2",
+    "eb8950552e3316774f682c21",
+    "ed869fef39105656ec7a81cd",
+    "ed8c18b114cb7678e911fc23",
+    "edd66da56fc436d5d77aa3a0",
+    "f0873175a8812f943db0bbdb",
+    "f231e58d00cf923cf72b4420",
+    "f260666b8f3a55f773c1d5a1",
+    "f2d0b76b728242cb711c4b3e",
+    "f33d6f134326f2e15b0b1d07",
+    "f3de5459ad28afd9869d8f6e",
+    "f43a65ad826800a3f3cef779",
+    "f4b49a7f62bd5c58941a451e",
+    "f5bfa2a59a560d1e5e821281",
+    "f6ed4ea4327e4cb238dc400c",
+    "f8bd5bbbddecf8ebc7a2c1cc",
+    "f963d3415cd03ad68ce32582",
+    "fa810d770cc30071d4af0e85",
+    "fb6cdf1b6a19552f1f18dcdc",
+    "fe2ef5e6bbd3bd69e84f65ed"
+  ],
+  "strings": {
+    "28d833c9c134079130c26f6d": {
+      "tr": "Doğru / toplam",
+      "en": "Correct / total",
+      "de": "Richtig / Gesamt"
+    },
+    "2e18ea3dea18f093eccb8ef2": {
+      "tr": "Realistische Prüfungssimulation",
+      "en": "Real exam simulation",
+      "de": "Realistische Prüfungssimulation"
+    },
+    "315b48c9e40643aaf0f8d162": {
+      "tr": "Önceki grup",
+      "en": "Previous group",
+      "de": "Vorheriger Block"
+    },
+    "3d9ded1e6ecbb9dd994c13a8": {
+      "tr": "Neue Prüfung",
+      "en": "New exam",
+      "de": "Neue Prüfung"
+    },
+    "41b523708072374cd581bdf7": {
+      "tr": "Tekrar çöz",
+      "en": "Retry",
+      "de": "Erneut üben"
+    },
+    "4471d9aa711ab393f8c340f5": {
+      "tr": "cevaplandı",
+      "en": "answered",
+      "de": "beantwortet"
+    },
+    "47c5018a644f04e4b958c488": {
+      "tr": "Sınavdan çıkılsın mı?",
+      "en": "Leave the exam?",
+      "de": "Prüfung verlassen?"
+    },
+    "4c544b0acbd2da8eab8dd16b": {
+      "tr": "Übungsansicht",
+      "en": "Answer layout",
+      "de": "Übungsansicht"
+    },
+    "59c1c2fcfd1147876b2b9cef": {
+      "tr": "Başarılı",
+      "en": "Passed",
+      "de": "Bestanden"
+    },
+    "62ae7c8a7bcdedb3cd7ff7f1": {
+      "tr": "Boş sorular var. Yine de değerlendirilsin mi?",
+      "en": "Some questions are unanswered. Submit anyway?",
+      "de": "Einige Fragen sind offen. Trotzdem auswerten?"
+    },
+    "638f928c73e97263f0f552f6": {
+      "tr": "Tek tek çöz",
+      "en": "One at a time",
+      "de": "Einzelfragen"
+    },
+    "76a3bd93c424c95540713fb4": {
+      "tr": "Blockgröße",
+      "en": "Group size",
+      "de": "Blockgröße"
+    },
+    "88ec8ce059bb5f007afbb2d7": {
+      "tr": "Grubu değerlendir",
+      "en": "Check answers",
+      "de": "Auswerten"
+    },
+    "953f1308d403dbe8dcc82014": {
+      "tr": "Erneut üben",
+      "en": "Retry",
+      "de": "Erneut üben"
+    },
+    "97ca49b13a4166b91dd87fc6": {
+      "tr": ">← Zurück",
+      "en": ">← Back",
+      "de": ">← Zurück"
+    },
+    "a4d3dbb16848ca9865c6efa5": {
+      "tr": "Prüfungssimulation",
+      "en": "Exam simulation",
+      "de": "Prüfungssimulation"
+    },
+    "b33df6bbdde0e30c370ab776": {
+      "tr": "Blockweise üben",
+      "en": "Batch practice",
+      "de": "Blockweise üben"
+    },
+    "bce6f8c193d4b68a87a9f167": {
+      "tr": "Çözüm biçimi",
+      "en": "Answer layout",
+      "de": "Übungsansicht"
+    },
+    "d1b82030d131e65fea09d630": {
+      "tr": "Prüfung abgeben",
+      "en": "Submit exam",
+      "de": "Prüfung abgeben"
+    },
+    "d34170ea6a73b67f348c2c82": {
+      "tr": "Einbürgerungstest: 17 / 33 ·",
+      "en": "Citizenship test: 17 / 33 ·",
+      "de": "Einbürgerungstest: 17 / 33 ·"
+    },
+    "d8e1ce802374cf501c55bdf9": {
+      "tr": "Boş",
+      "en": "Unanswered",
+      "de": "Offen"
+    },
+    "dd9759597c125cb49fc51f4c": {
+      "tr": "Mevcut sınav sona erecek. Devam edilsin mi?",
+      "en": "End the current exam and start again?",
+      "de": "Aktuelle Prüfung beenden und neu starten?"
+    },
+    "debc2d0431183ad2547bd27f": {
+      "tr": "Prüfung verlassen?",
+      "en": "Leave the exam?",
+      "de": "Prüfung verlassen?"
+    },
+    "e662b76d11ca5a8f3ef978a2": {
+      "tr": "Aktuelle Prüfung beenden und neu starten?",
+      "en": "End the current exam and start again?",
+      "de": "Aktuelle Prüfung beenden und neu starten?"
+    },
+    "ed869fef39105656ec7a81cd": {
+      "tr": "Yeni sınav",
+      "en": "New exam",
+      "de": "Neue Prüfung"
+    },
+    "f0873175a8812f943db0bbdb": {
+      "tr": "Başarısız",
+      "en": "Not passed",
+      "de": "Nicht bestanden"
+    },
+    "f260666b8f3a55f773c1d5a1": {
+      "tr": "Grup büyüklüğü",
+      "en": "Group size",
+      "de": "Blockgröße"
+    },
+    "f43a65ad826800a3f3cef779": {
+      "tr": "Tümü",
+      "en": "All",
+      "de": "Alle"
+    },
+    "f4b49a7f62bd5c58941a451e": {
+      "tr": "Prüfung endgültig abgeben? Noch offene Fragen werden als falsch gewertet.",
+      "en": "Submit the exam? Unanswered questions count as incorrect.",
+      "de": "Prüfung endgültig abgeben? Noch offene Fragen werden als falsch gewertet."
+    },
+    "fa810d770cc30071d4af0e85": {
+      "tr": "Toplu çöz",
+      "en": "Batch practice",
+      "de": "Blockweise üben"
+    },
+    "fe2ef5e6bbd3bd69e84f65ed": {
+      "tr": "Gerçek sınav simülasyonu",
+      "en": "Real exam simulation",
+      "de": "Realistische Prüfungssimulation"
+    }
+  }
+}

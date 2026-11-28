@@ -4,7 +4,7 @@ const {translatedRoutes}=require('./i18n-registry.js');
 const {fileFromPath,translatedHtml}=require('./bulk-i18n-lib.js');
 
 const CATALOG='data/i18n-bulk-translations.json';
-const catalog=JSON.parse(fs.readFileSync(CATALOG,'utf8'));
+const catalog=require('./load-bulk-translation-catalog.js')();
 const routes=new Set(translatedRoutes());
 const pages=Object.entries(catalog.pages||{});
 const strings=catalog.strings||{};
