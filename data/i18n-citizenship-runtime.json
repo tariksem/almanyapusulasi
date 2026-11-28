@@ -43,6 +43,7 @@
     "47c5018a644f04e4b958c488",
     "489a38bb4ae9f8f64390e139",
     "4981f74db9f8a52a46657bb2",
+    "4abe6f1290d742ef2991d595",
     "4c544b0acbd2da8eab8dd16b",
     "53b14f304c480cb85fd97e34",
     "5746a58b35815df8af090444",
@@ -125,6 +126,7 @@
     "d0eba658792195727be0d9e0",
     "d1b82030d131e65fea09d630",
     "d2cd232985bb9e480a89a902",
+    "d2eee38da02cb00513ce4856",
     "d321b847bf52b604a1edb6e8",
     "d34170ea6a73b67f348c2c82",
     "d4255e13ad190a5d92db3df3",
@@ -316,6 +318,16 @@
       "tr": "Gerçek sınav simülasyonu",
       "en": "Real exam simulation",
       "de": "Realistische Prüfungssimulation"
+    },
+    "d2eee38da02cb00513ce4856": {
+      "tr": "Türkçe çevirileri göster",
+      "en": "Show Turkish translations",
+      "de": "Türkische Übersetzungen anzeigen"
+    },
+    "4abe6f1290d742ef2991d595": {
+      "tr": "Türkische Übersetzungen anzeigen",
+      "en": "Show Turkish translations",
+      "de": "Türkische Übersetzungen anzeigen"
     }
   }
 }

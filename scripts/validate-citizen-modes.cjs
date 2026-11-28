@@ -3,7 +3,7 @@ const elements=new Map(),store=new Map();
 function el(id){if(!elements.has(id))elements.set(id,{value:id==='citizenState'?'nw':id==='citizenFilter'?'all':'',style:{},classList:{toggle(){}},querySelectorAll(){return[]},scrollIntoView(){}});return elements.get(id);}
 const context={document:{readyState:'loading',documentElement:{lang:'tr'},addEventListener(){},getElementById:el,querySelectorAll(){return[]}},localStorage:{getItem:k=>store.get(k),setItem:(k,v)=>store.set(k,v)},window:{},confirm:()=>true,alert:()=>{},setInterval:()=>1,clearInterval(){},Date,Math};
 vm.createContext(context);
-const src=fs.readFileSync('assets/js/einbuergerungstest.js','utf8').replace(/\}\)\(\);\s*$/, 'globalThis.test={startExam,finishExam,renderBatch,renderStrictExam,saveExam,loadStore,solutionIndex,choosePool,seed:(rows)=>{data=rows;splitData();pool=[...general,...state];},getExam:()=>exam,setBatch:()=>{mode="study";view="batch";index=0;batchDraft={};},getDraft:()=>batchDraft};})();');
+const src=fs.readFileSync('assets/js/einbuergerungstest.js','utf8').replace(/\}\)\(\);\s*$/, 'globalThis.test={startExam,finishExam,renderBatch,renderQuestion,renderStrictExam,setTranslationPreference,saveExam,loadStore,solutionIndex,choosePool,seed:(rows)=>{data=rows;splitData();pool=[...general,...state];},getExam:()=>exam,setBatch:()=>{mode="study";view="batch";index=0;batchDraft={};},getDraft:()=>batchDraft,setSingle:()=>{mode="study";view="single";index=0;}};})();');
 vm.runInContext(src,context);
 const q=(num)=>({num:String(num),id:String(num),question:'Frage '+num,answers:['ja','nein','vielleicht','nie'],solution:'a',tr:{question:'Türkçe',answers:['evet','hayır','belki','asla']}});
 const rows=[...Array.from({length:300},(_,i)=>q(i+1)),...Array.from({length:10},(_,i)=>q('NW-'+(i+1)))];
@@ -12,10 +12,26 @@ assert.equal((el('citizenQuestionHost').innerHTML.match(/data-batch="/g)||[]).le
 assert.match(el('citizenQuestionHost').innerHTML,/Türkçe/);
 t.getDraft()['1']=0;t.getDraft()['2']=1;t.renderBatch();
 assert.match(el('citizenQuestionHost').innerHTML,/2 \/ 10/);
+t.setTranslationPreference(false);
+assert.doesNotMatch(el('citizenQuestionHost').innerHTML,/citizen-tr"|citizen-answer-tr/);
+assert.equal(t.loadStore().showTranslations,false);
+assert.equal(t.getDraft()['1'],0);
+assert.equal(t.getDraft()['2'],1);
+t.setTranslationPreference(true);
+assert.match(el('citizenQuestionHost').innerHTML,/citizen-answer-tr/);
+assert.equal(t.loadStore().showTranslations,true);
 el('batchFinish').onclick();assert.match(el('citizenQuestionHost').innerHTML,/1 \/ 10/);
 assert.equal(t.loadStore().answers['1'].correct,true);assert.equal(t.loadStore().answers['2'].correct,false);
-t.startExam(true);const e=t.getExam();assert.equal(e.questions.length,33);assert.equal(new Set(e.questions.map(q=>q.id)).size,33);assert.equal(e.questions.filter(q=>q.num.startsWith('NW-')).length,3);assert.equal(e.ends-e.started,3600000);
-assert.doesNotMatch(el('citizenQuestionHost').innerHTML,/Türkçe|citizen-answer-tr/);assert.equal((el('citizenQuestionHost').innerHTML.match(/data-exam-jump="/g)||[]).length,33);
+t.setSingle();t.renderQuestion();assert.match(el('citizenQuestionHost').innerHTML,/citizen-tr"/);
+t.setTranslationPreference(false);assert.doesNotMatch(el('citizenQuestionHost').innerHTML,/citizen-tr"|citizen-answer-tr|citizen-correct-tr|citizen-translation-pending/);
+assert.equal(t.loadStore().answers['1'].correct,true);
+t.startExam(false);assert.doesNotMatch(el('citizenQuestionHost').innerHTML,/citizen-tr"|citizen-answer-tr/);
+t.getExam().answers[0]=1;t.setTranslationPreference(true);
+assert.equal(t.getExam().answers[0],1);assert.match(el('citizenQuestionHost').innerHTML,/citizen-answer-tr/);
+t.startExam(true);assert.equal(el('citizenShowTranslations').disabled,true);const e=t.getExam();assert.equal(e.questions.length,33);assert.equal(new Set(e.questions.map(q=>q.id)).size,33);assert.equal(e.questions.filter(q=>q.num.startsWith('NW-')).length,3);assert.equal(e.ends-e.started,3600000);
+t.setTranslationPreference(false);assert.equal(t.loadStore().showTranslations,true);assert.doesNotMatch(el('citizenQuestionHost').innerHTML,/Türkçe|citizen-answer-tr/);assert.equal((el('citizenQuestionHost').innerHTML.match(/data-exam-jump="/g)||[]).length,33);
 for(let i=0;i<17;i++)e.answers[i]=0;t.saveExam();assert.equal(Object.keys(t.loadStore().strictExam.answers).length,17);
 t.finishExam();assert.equal(e.correct,17);assert.equal(e.passed,true);assert.match(el('citizenQuestionHost').innerHTML,/17 \/ 33/);
 console.log('PASS: batch rendering, editable selections, partial grading, progress; strict exam 30+3, timer, unique questions, no translation, saved answers, pass threshold.');
+
+assert.equal(el('citizenShowTranslations').disabled,false);t.setTranslationPreference(false);assert.doesNotMatch(el('citizenQuestionHost').innerHTML,/citizen-answer-tr|citizen-correct-tr/);console.log('PASS: optional translations across single, batch, practice exam and exam results; preference saved, answers preserved, strict exam locked.');
