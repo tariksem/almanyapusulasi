@@ -4072,6 +4072,390 @@
           "date": "2026-11-26"
         }
       ]
+    },
+    "inflation-oktober-korrektur-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-17",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html",
+      "sourceName": "Destatis",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-12",
+      "tr": {
+        "title": "Ekimde enflasyon yüzde 2,8: Enerji fiyatları hâlâ baskı oluşturuyor",
+        "description": "Destatis’in 17 Kasım’da düzelttiği ekim verilerinde yıllık enflasyon yüzde 2,8 olarak kaldı.",
+        "category": "Ekonomi ve cüzdan",
+        "heading": "Enerji maliyetleri ile genel fiyat endeksi ayrışıyor",
+        "paragraphs": [
+          "Ekim 2026 tüketici fiyatları, bir önceki yılın aynı ayına göre yüzde 2,8 arttı. Eylül ayında bu oran yüzde 3,3 idi. Federal İstatistik Dairesi gazlı merkezi ısıtma işletme giderlerinde veri toplama hatasını düzeltti; yıllık genel oran değişmedi.",
+          "Enerji ürünlerinde yıllık artış yüzde 12,7, gıda fiyatlarında yüzde 0,4 oldu. Akaryakıt yüzde 28,9 pahalanırken elektrik yüzde 5,2 ucuzladı. Bu farklılıklar nedeniyle ortalama enflasyon her hanenin bütçesini aynı şekilde yansıtmıyor.",
+          "Ekimde genel endeks önceki aya göre yüzde 0,1 geriledi. Aylık düşüş, fiyat düzeyinin önceki yılın altına indiği anlamına gelmiyor."
+        ]
+      },
+      "en": {
+        "title": "October inflation at 2.8 percent: Energy prices remain a burden",
+        "description": "The annual inflation rate remained 2.8 percent in the October figures corrected by Destatis on 17 November.",
+        "category": "Economy and money",
+        "heading": "Energy costs and the overall price index diverge",
+        "paragraphs": [
+          "Consumer prices in October 2026 increased by 2.8 percent compared with the same month a year earlier. The September rate was 3.3 percent. The Federal Statistical Office corrected a data collection error involving gas central heating operating costs; the annual headline rate did not change.",
+          "Energy products rose 12.7 percent year on year and food prices rose 0.4 percent. Motor fuel cost 28.9 percent more, while electricity was 5.2 percent cheaper. These differences mean average inflation does not reflect every household budget in the same way.",
+          "The overall index fell 0.1 percent from the previous month in October. A monthly decline does not mean prices fell below the previous year’s level."
+        ]
+      },
+      "de": {
+        "title": "Inflation im Oktober bei 2,8 Prozent: Energie bleibt teuer",
+        "description": "In den am 17. November korrigierten Oktoberzahlen von Destatis bleibt die jährliche Inflationsrate bei 2,8 Prozent.",
+        "category": "Wirtschaft und Geld",
+        "heading": "Energiekosten und Gesamtindex entwickeln sich unterschiedlich",
+        "paragraphs": [
+          "Im Oktober 2026 lagen die Verbraucherpreise 2,8 Prozent über dem Vorjahresmonat. Im September betrug die Rate 3,3 Prozent. Das Statistische Bundesamt korrigierte einen Erfassungsfehler bei den Betriebskosten von Gaszentralheizungen; die jährliche Gesamtrate blieb unverändert.",
+          "Energieprodukte verteuerten sich binnen Jahresfrist um 12,7 Prozent, Lebensmittel um 0,4 Prozent. Kraftstoffe kosteten 28,9 Prozent mehr, Strom war 5,2 Prozent günstiger. Daher bildet die durchschnittliche Inflation nicht jedes Haushaltsbudget gleichermaßen ab.",
+          "Im Oktober sank der Gesamtindex gegenüber dem Vormonat um 0,1 Prozent. Der monatliche Rückgang bedeutet nicht, dass das Preisniveau unter das des Vorjahres gefallen ist."
+        ]
+      }
+    },
+    "bonitaetspruefung-zahlungsart-dsk-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.datenschutzkonferenz-online.de/media/pm/DSK_PM_112DSK_Scoring_Bonitaet_KIS.pdf",
+      "sourceName": "Datenschutzkonferenz",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Çevrim içi alışverişte kredi kontrolüne veri koruma sınırı",
+        "description": "Alman veri koruma denetim makamları, ödeme seçilmeden önce yapılan genel kredi değerliliği sorgularına ilişkin yeni kararını açıkladı.",
+        "category": "Tüketici ve fırsatlar",
+        "heading": "Ödeme riski taşıyan seçenek belirleyici",
+        "paragraphs": [
+          "Federal ve eyalet veri koruma makamlarının konferansı, 26 Kasım tarihli açıklamasında alışveriş sırasında kredi değerliliğinin ne zaman sorgulanabileceğini ele aldı. Müşterinin fatura ile ödeme veya taksit gibi satıcı açısından ödeme temerrüdü riski taşıyan bir yöntemi seçmesi gerektiği belirtiliyor.",
+          "Müşterilere hangi ödeme seçeneklerinin sunulacağını belirlemek amacıyla, henüz seçim yapılmadan kredi kontrolü gerçekleştirilmesini konferans kural olarak veri koruma hukukuna aykırı değerlendiriyor.",
+          "Bu açıklama, denetim makamlarının ortak hukuki değerlendirmesini yansıtıyor; tek başına yeni bir yasa değil. Somut işlemin koşulları ve uygulanabilir veri koruma hükümleri ayrıca önem taşıyor."
+        ]
+      },
+      "en": {
+        "title": "Data protection limits on online shopping credit checks",
+        "description": "Germany’s data protection authorities have explained their position on general creditworthiness checks before customers choose a payment method.",
+        "category": "Consumer news and offers",
+        "heading": "Payment methods carrying a default risk are decisive",
+        "paragraphs": [
+          "In a statement on 26 November, the conference of federal and state data protection authorities addressed when retailers may check a customer’s creditworthiness. It said customers should first select a method that presents a risk of non-payment to the retailer, such as purchase on account or instalments.",
+          "The conference considers it generally unlawful under data protection law to conduct a credit check before the customer makes that choice in order to determine which methods will be offered.",
+          "The statement expresses the authorities’ joint legal assessment; it is not itself a new law. The circumstances of each transaction and the applicable data protection provisions also matter."
+        ]
+      },
+      "de": {
+        "title": "Datenschutzgrenzen für Bonitätsprüfungen beim Online-Einkauf",
+        "description": "Die deutschen Datenschutzaufsichtsbehörden haben ihre Position zu allgemeinen Bonitätsprüfungen vor der Wahl einer Zahlungsart erläutert.",
+        "category": "Verbraucher und Angebote",
+        "heading": "Zahlungsarten mit Ausfallrisiko sind entscheidend",
+        "paragraphs": [
+          "In ihrer Mitteilung vom 26. November erläuterte die Datenschutzkonferenz von Bund und Ländern, wann Händler die Bonität von Kunden prüfen dürfen. Zunächst müsse eine Zahlungsart gewählt werden, die für den Händler ein Zahlungsausfallrisiko birgt, etwa Rechnungskauf oder Ratenzahlung.",
+          "Eine Prüfung vor der Auswahl, um das Angebot von Zahlungsarten von der Bonität abhängig zu machen, hält die Konferenz grundsätzlich für datenschutzrechtlich unzulässig.",
+          "Die Mitteilung gibt die gemeinsame rechtliche Bewertung der Aufsichtsbehörden wieder und ist selbst kein neues Gesetz. Die Umstände des Einzelfalls und die anwendbaren Datenschutzvorschriften bleiben relevant."
+        ]
+      }
+    },
+    "bad-bederkesa-autonomer-kleinbus-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/autonomer-bus-in-bad-bederkesa-erste-fahrgaeste-ab-januar%2Caktuelloldenburg-5012.html",
+      "sourceName": "NDR",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-15",
+      "city": "Bad Bederkesa",
+      "state": "Niedersachsen",
+      "tr": {
+        "title": "Bad Bederkesa’da sürücüsüz minibüs denemeleri başladı",
+        "description": "Cuxhaven ilçesindeki otonom araç projesinde ilk yolcuların ocak ayında taşınması hedefleniyor; izin henüz kesinleşmedi.",
+        "category": "Bilim ve teknoloji",
+        "heading": "Yolcu almadan güzergâh öğreniliyor",
+        "paragraphs": [
+          "NDR’nin 27 Kasım tarihli haberine göre minibüs, Bad Bederkesa merkezinden ticaret ve iş bölgesine uzanan hatta yolcusuz test ediliyor. Şimdilik direksiyon başında bir güvenlik sürücüsü bulunuyor.",
+          "Sonraki aşamada sürüşün yapay zekâya bırakılması ve güvenlik sürücüsünün yolcu koltuğuna geçmesi planlanıyor. Ocak ayında uygulama üzerinden yer ayırtan yolcuların araca alınması hedefleniyor.",
+          "Gerçek yolcu işletmesi Federal Motorlu Taşıtlar Dairesinin onayına bağlı. Berlin merkezli Motor AI şirketinin pilot uygulaması federal Smart Cities programına dâhil."
+        ]
+      },
+      "en": {
+        "title": "Driverless minibus trials begin in Bad Bederkesa",
+        "description": "The autonomous vehicle project in Cuxhaven district aims to carry its first passengers in January, subject to approval.",
+        "category": "Science and technology",
+        "heading": "Learning the route before carrying passengers",
+        "paragraphs": [
+          "According to NDR’s report on 27 November, the minibus is being tested without passengers between central Bad Bederkesa and the commercial and business park. A safety driver is currently behind the wheel.",
+          "The next phase envisages AI taking over driving while the safety driver moves to the passenger seat. The aim is to carry passengers who book through an app in January.",
+          "Actual passenger operations depend on approval by the Federal Motor Transport Authority. The pilot by Berlin-based Motor AI is part of the federal Smart Cities programme."
+        ]
+      },
+      "de": {
+        "title": "Autonomer Kleinbus wird in Bad Bederkesa erprobt",
+        "description": "Das autonome Fahrzeugprojekt im Landkreis Cuxhaven soll ab Januar erste Fahrgäste befördern, sofern die Genehmigung vorliegt.",
+        "category": "Wissenschaft und Technik",
+        "heading": "Zunächst wird die Strecke ohne Fahrgäste erlernt",
+        "paragraphs": [
+          "Laut NDR-Bericht vom 27. November fährt der Kleinbus im Testbetrieb ohne Fahrgäste zwischen der Ortsmitte von Bad Bederkesa und dem Handels- und Gewerbepark. Derzeit sitzt ein Sicherheitsfahrer am Steuer.",
+          "Im nächsten Schritt soll die KI das Fahren übernehmen, der Sicherheitsfahrer auf den Beifahrersitz wechseln. Ab Januar sollen Fahrgäste per App buchen und mitfahren können.",
+          "Der tatsächliche Fahrgastbetrieb hängt von der Genehmigung des Kraftfahrt-Bundesamtes ab. Das Pilotprojekt des Berliner Unternehmens Motor AI ist Teil des Bundesprogramms Smart Cities."
+        ]
+      }
+    },
+    "werder-gladbach-bundesliga-3-3-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen%2Cspielbericht-werder-bremen-borussia-moenchengladbach-114.html",
+      "sourceName": "Sportschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-05",
+      "city": "Bremen",
+      "state": "Bremen",
+      "tr": {
+        "title": "Werder Bremen iki farkı kapattı: Gladbach ile 3:3",
+        "description": "Bundesliga’nın 27 Kasım karşılaşmasında Bremen, Mönchengladbach karşısında 1:3 geriden gelerek beraberliği yakaladı.",
+        "category": "Spor Arenası",
+        "heading": "Füllkrug uzatmada, Dinkçi iki kez ağları buldu",
+        "paragraphs": [
+          "Weserstadion’daki mücadelede Kevin Diks penaltıyla Gladbach’ı öne geçirdi. Eren Dinkçi devre arasından önce skoru 1:1 yaptı. İkinci yarıda Franck Honorat iki golle konuk ekibi yeniden üstünlüğe taşıdı.",
+          "Dinkçi 85. dakikada farkı bire indirdi; Niclas Füllkrug 90+2. dakikada karşılaşmanın son golünü attı. Sportschau’nun maç raporuna göre ev sahibi takım 3:3’lük sonuçla bir puan aldı.",
+          "Gladbach, deplasmanda etkili hücumuna rağmen iki farklı üstünlüğünü koruyamadı. Bremen ise son dakikaya kadar sürdürdüğü baskıyla yenilgiden kurtuldu."
+        ]
+      },
+      "en": {
+        "title": "Werder Bremen recover two-goal deficit to draw 3–3 with Gladbach",
+        "description": "In the Bundesliga match on 27 November, Bremen came back from 1–3 down against Borussia Mönchengladbach.",
+        "category": "Sports Arena",
+        "heading": "Füllkrug scores in stoppage time, Dinkçi strikes twice",
+        "paragraphs": [
+          "At the Weserstadion, Kevin Diks put Gladbach ahead from the penalty spot. Eren Dinkçi made it 1–1 before half-time. In the second half Franck Honorat scored twice to put the visitors back in front.",
+          "Dinkçi reduced the deficit in the 85th minute; Niclas Füllkrug scored the final goal in the 90+2 minute. According to Sportschau’s match report, the home side took a point from the 3–3 draw.",
+          "Despite an effective attacking display away from home, Gladbach could not preserve their two-goal lead. Bremen kept pressing until the final minutes to avoid defeat."
+        ]
+      },
+      "de": {
+        "title": "Werder Bremen holt Zwei-Tore-Rückstand auf: 3:3 gegen Gladbach",
+        "description": "Im Bundesligaspiel am 27. November kam Bremen gegen Borussia Mönchengladbach nach einem 1:3-Rückstand noch zum Ausgleich.",
+        "category": "Sportarena",
+        "heading": "Füllkrug trifft in der Nachspielzeit, Dinkçi doppelt",
+        "paragraphs": [
+          "Im Weserstadion brachte Kevin Diks Gladbach per Elfmeter in Führung. Eren Dinkçi erzielte noch vor der Pause das 1:1. In der zweiten Halbzeit schoss Franck Honorat die Gäste mit zwei Toren erneut in Führung.",
+          "Dinkçi verkürzte in der 85. Minute; Niclas Füllkrug erzielte in der 90+2 Minute den letzten Treffer. Laut Spielbericht der Sportschau sicherte sich die Heimmannschaft mit dem 3:3 einen Punkt.",
+          "Gladbach konnte trotz eines starken Offensivauftritts auswärts den Zwei-Tore-Vorsprung nicht halten. Bremen verhinderte mit Druck bis in die Schlussphase die Niederlage."
+        ]
+      }
+    },
+    "wetten-dass-kaulitz-gaeste-dezember-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.presseportal.de/pm/7840/6399264",
+      "sourceName": "ZDF (Presseportal)",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-06",
+      "city": "Halle (Saale)",
+      "state": "Sachsen-Anhalt",
+      "tr": {
+        "title": "Wetten, dass..? dönüşünde Kaulitz kardeşlerin konukları belli oldu",
+        "description": "ZDF’nin 5 Aralık’ta Halle’de yapılacak canlı gösterisi için yeni isimler ve yayın akışı açıklandı.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Müzik, sinema ve spor aynı gösteride",
+        "paragraphs": [
+          "ZDF, 27 Kasım’da Bill ve Tom Kaulitz’in sunacağı yeni Wetten, dass..? yayınının ayrıntılarını duyurdu. Herbert Grönemeyer yeni bir şarkı sunacak; Nina Chuba ve İngiliz şarkıcı Jamie Miller da programda yer alacak.",
+          "Dwayne Johnson, Kevin Hart, komedyen Tedros Teclebrhan, dekatlon dünya şampiyonu Leo Neugebauer, Heino Ferch ve Lili Epply açıklanan diğer konuklar arasında. İsviçre’deki dış mekân yarışmasını Hazel Brugger takip edecek.",
+          "Canlı gösteri 5 Aralık saat 20:15’te ZDF’de ve yayın platformunda başlayacak. Hazırlıkları aktaran ön program ise 19:25’te başlayacak. Sesli betimleme ve Alman işaret dili seçenekleri duyuruldu."
+        ]
+      },
+      "en": {
+        "title": "Guests announced for the Kaulitz brothers’ Wetten, dass..? comeback",
+        "description": "ZDF has unveiled further guests and broadcast details for its live show in Halle on 5 December.",
+        "category": "German entertainment and culture",
+        "heading": "Music, cinema and sport in one show",
+        "paragraphs": [
+          "On 27 November, ZDF announced details of the new Wetten, dass..? edition hosted by Bill and Tom Kaulitz. Herbert Grönemeyer will present a new song; Nina Chuba and British singer Jamie Miller will also appear.",
+          "Dwayne Johnson, Kevin Hart, comedian Tedros Teclebrhan, world decathlon champion Leo Neugebauer, Heino Ferch and Lili Epply are among the other announced guests. Hazel Brugger will follow the outdoor bet in Switzerland.",
+          "The live show starts on 5 December at 20:15 on ZDF and its streaming platform. A preview programme begins at 19:25. Audio description and German sign language options have been announced."
+        ]
+      },
+      "de": {
+        "title": "Gäste für Wetten, dass..? mit den Kaulitz-Brüdern stehen fest",
+        "description": "Das ZDF hat weitere Gäste und den Sendeablauf für die Liveshow am 5. Dezember in Halle bekannt gegeben.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Musik, Kino und Sport in einer Show",
+        "paragraphs": [
+          "Am 27. November stellte das ZDF Details zur neuen Wetten, dass..?-Ausgabe mit Bill und Tom Kaulitz vor. Herbert Grönemeyer präsentiert einen neuen Song; auch Nina Chuba und der britische Sänger Jamie Miller treten auf.",
+          "Dwayne Johnson, Kevin Hart, Comedian Tedros Teclebrhan, Zehnkampfweltmeister Leo Neugebauer, Heino Ferch und Lili Epply zählen zu den weiteren angekündigten Gästen. Hazel Brugger begleitet die Außenwette in der Schweiz.",
+          "Die Liveshow beginnt am 5. Dezember um 20:15 Uhr im ZDF und im Streaming. Der Countdown startet um 19:25 Uhr. Audiodeskription und Deutsche Gebärdensprache sind angekündigt."
+        ]
+      }
+    },
+    "advent-schokolade-lebkuchen-statistik-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
+      "sourceName": "Destatis",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-27",
+      "tr": {
+        "title": "Advent sofrası rakamlarla: Almanya’da çikolata ve Lebkuchen",
+        "description": "Destatis, Noel hazırlıkları öncesinde Alman çikolata ve geleneksel zencefilli kek üretimine ilişkin verileri yayımladı.",
+        "category": "Kahve Molası",
+        "heading": "Kişi başına üretim tüketim demek değil",
+        "paragraphs": [
+          "2025 yılında Almanya’da 1 milyon ton çikolatalı ürün üretildi. 26 Kasım açıklamasına göre bu miktar, bir önceki yıla kıyasla yüzde 5,7 daha düşük ve nüfusa bölündüğünde kişi başına 12,1 kilograma denk geliyor.",
+          "Üretim rakamı gerçek tüketim miktarını göstermiyor: Almanya 2025’te 916.200 ton çikolata ihraç ederken 532.000 ton ithal etti. En fazla ithalat Belçika’dan geldi.",
+          "Almanya, Lebkuchen ve benzer ürünlerde Avrupa Birliği’nin en büyük üreticisiydi. 2025 yılında 72.800 tonluk miktar AB üretiminin yüzde 39,4’ünü oluşturdu."
+        ]
+      },
+      "en": {
+        "title": "Advent by the numbers: Chocolate and Lebkuchen in Germany",
+        "description": "Ahead of Christmas preparations, Destatis has released figures on German chocolate and traditional gingerbread production.",
+        "category": "Coffee Break",
+        "heading": "Production per person is not consumption",
+        "paragraphs": [
+          "In 2025 Germany produced 1 million tonnes of chocolate products. According to the 26 November release, this was 5.7 percent less than the previous year and corresponds to 12.1 kilograms per person when divided by the population.",
+          "Production figures do not show actual consumption: In 2025 Germany exported 916,200 tonnes of chocolate and imported 532,000 tonnes. Belgium was the largest source of imports.",
+          "Germany was the European Union’s largest producer of Lebkuchen and similar products. In 2025 its 72,800 tonnes accounted for 39.4 percent of EU production."
+        ]
+      },
+      "de": {
+        "title": "Advent in Zahlen: Schokolade und Lebkuchen in Deutschland",
+        "description": "Vor den Weihnachtsvorbereitungen hat Destatis Zahlen zur deutschen Herstellung von Schokolade und traditionellem Lebkuchen veröffentlicht.",
+        "category": "Kaffeepause",
+        "heading": "Pro-Kopf-Produktion ist nicht gleich Verbrauch",
+        "paragraphs": [
+          "2025 wurden in Deutschland 1 Million Tonnen Schokoladenerzeugnisse hergestellt. Laut Mitteilung vom 26. November waren das 5,7 Prozent weniger als im Vorjahr und rechnerisch 12,1 Kilogramm je Einwohner.",
+          "Die Produktion zeigt nicht den tatsächlichen Verbrauch: Deutschland exportierte 2025 916.200 Tonnen Schokolade und importierte 532.000 Tonnen. Die größte Importmenge kam aus Belgien.",
+          "Bei Lebkuchen und ähnlichen Waren war Deutschland der größte Produzent der Europäischen Union. Die 72.800 Tonnen im Jahr 2025 entsprachen 39,4 Prozent der EU-Produktion."
+        ]
+      }
+    },
+    "biodiversitaetspreis-moore-auen-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.presseportal.de/pm/59569/6399324",
+      "sourceName": "Heinz Sielmann Stiftung (Presseportal)",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Biyoçeşitlilik ödülü sulak alanları canlandıran iki projeye",
+        "description": "Heinz Sielmann Vakfı, Donaumoos’taki bataklık restorasyonunu ve Tirschenreuth’taki nehir taşkın alanı projesini ödüllendirdi.",
+        "category": "İyi Haberler",
+        "heading": "Doğal yaşam alanları için tarımla işbirliği",
+        "paragraphs": [
+          "Vakıf, 27 Kasım’da yaptığı açıklamada bir önceki akşam Berlin’de verilen 7. Alman Biyoçeşitlilik Ödülü’nün iki Bavyera projesine gittiğini bildirdi. Her projeye 25.000 avro ödül verildi.",
+          "Schwäbisches Donaumoos’ta drenaj kanallarının su tutacak şekilde düzenlenmesiyle nemli toprağa bağımlı türlerin yaşam alanları iyileştiriliyor. Yaklaşık 4.000 hektarlık bataklık kompleksi Bavyera ve Baden-Württemberg’e uzanıyor.",
+          "Tirschenreuth ilçesinde ise Waldnaab nehri kıyılarında düşük yoğunluklu otlatma yoluyla doğal taşkın alanı yeniden oluşturuluyor. İki çalışma da yerel tarım işletmeleriyle işbirliğine dayanıyor."
+        ]
+      },
+      "en": {
+        "title": "Biodiversity award recognises two wetland restoration projects",
+        "description": "The Heinz Sielmann Foundation has honoured moorland restoration in Donaumoos and a river floodplain project in Tirschenreuth.",
+        "category": "Good news",
+        "heading": "Working with agriculture to restore natural habitats",
+        "paragraphs": [
+          "On 27 November the foundation announced that the 7th German Biodiversity Award, presented the previous evening in Berlin, went to two Bavarian projects. Each received 25,000 euros.",
+          "In Schwäbisches Donaumoos, adapting drainage channels to retain water is improving habitats for species dependent on wet soils. The approximately 4,000-hectare moorland complex extends across Bavaria and Baden-Württemberg.",
+          "In Tirschenreuth district, extensive grazing is helping restore a natural floodplain along the Waldnaab river. Both projects rely on cooperation with local farms."
+        ]
+      },
+      "de": {
+        "title": "Biodiversitätspreis für zwei Renaturierungsprojekte in Feuchtgebieten",
+        "description": "Die Heinz Sielmann Stiftung hat die Moorrenaturierung im Donaumoos und ein Flussauenprojekt im Landkreis Tirschenreuth ausgezeichnet.",
+        "category": "Gute Nachrichten",
+        "heading": "Natürliche Lebensräume gemeinsam mit der Landwirtschaft",
+        "paragraphs": [
+          "Am 27. November teilte die Stiftung mit, dass der am Vorabend in Berlin verliehene 7. Deutsche Biodiversitätspreis an zwei bayerische Projekte ging. Jedes erhielt 25.000 Euro.",
+          "Im Schwäbischen Donaumoos wird durch den Umbau von Entwässerungsgräben mehr Wasser zurückgehalten und damit Lebensraum für auf nasse Böden angewiesene Arten verbessert. Der rund 4.000 Hektar große Moorkomplex erstreckt sich über Bayern und Baden-Württemberg.",
+          "Im Landkreis Tirschenreuth entsteht an der Waldnaab mithilfe extensiver Beweidung wieder eine naturnahe Flussaue. Beide Projekte setzen auf Zusammenarbeit mit örtlichen Landwirtschaftsbetrieben."
+        ]
+      }
+    },
+    "ki-nutzung-unternehmen-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-24",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html",
+      "sourceName": "Destatis",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Alman şirketlerinde yapay zekâ kullanımı yüzde 37’ye ulaştı",
+        "description": "En az 10 çalışanı olan işletmelerde yapay zekâ kullanımı 2026’da önceki yıla göre 11 puan arttı.",
+        "category": "Bilim ve teknoloji",
+        "heading": "Büyük ve küçük işletmeler arasındaki fark sürüyor",
+        "paragraphs": [
+          "Destatis’in 24 Kasım’da yayımladığı araştırmada en az 250 çalışanı olan şirketlerin yüzde 73’ünün yapay zekâ kullandığı görüldü. 50 ile 249 çalışanlı şirketlerde oran yüzde 49, 10 ile 49 çalışanlı şirketlerde yüzde 33 oldu.",
+          "Yapay zekâ kullanan şirketlerde görüntü, video ve ses üretimi, yazılı dil çözümleme ve konuşma tanıma önde gelen kullanım biçimleri arasında. Pazarlama, yönetim ve finansal süreçlerde bu teknolojilerden yararlanılıyor.",
+          "Henüz kullanmayan ve kullanmayı değerlendirmiş işletmeler, başlıca engeller arasında bilgi eksikliğini, veri koruma endişelerini ve hukuki belirsizlikleri belirtti. Araştırma, 10’dan az çalışanı olan işletmeleri kapsamıyor."
+        ]
+      },
+      "en": {
+        "title": "AI use reaches 37 percent among German enterprises",
+        "description": "The share of businesses with at least 10 employees using AI rose by 11 percentage points in 2026 from the previous year.",
+        "category": "Science and technology",
+        "heading": "The gap between large and small companies persists",
+        "paragraphs": [
+          "In the survey published by Destatis on 24 November, 73 percent of companies with at least 250 employees used AI. The share was 49 percent for companies with 50 to 249 employees and 33 percent for those with 10 to 49 employees.",
+          "Image, video and audio generation, written-language analysis and speech recognition are among the leading applications for AI-using firms. They use these technologies in marketing, management and financial processes.",
+          "Businesses that do not yet use AI but have considered doing so cited lack of knowledge, data protection concerns and legal uncertainty among the main obstacles. The survey does not cover businesses with fewer than 10 employees."
+        ]
+      },
+      "de": {
+        "title": "KI-Nutzung erreicht 37 Prozent der deutschen Unternehmen",
+        "description": "Bei Unternehmen mit mindestens 10 Beschäftigten ist die KI-Nutzung 2026 um 11 Prozentpunkte gegenüber dem Vorjahr gestiegen.",
+        "category": "Wissenschaft und Technik",
+        "heading": "Unterschied zwischen großen und kleinen Unternehmen bleibt",
+        "paragraphs": [
+          "In der am 24. November veröffentlichten Destatis-Erhebung nutzten 73 Prozent der Unternehmen mit mindestens 250 Beschäftigten KI. Bei 50 bis 249 Beschäftigten lag der Anteil bei 49 Prozent, bei 10 bis 49 Beschäftigten bei 33 Prozent.",
+          "Bild-, Video- und Audioerzeugung, Analyse von Schriftsprache und Spracherkennung zählen zu den wichtigsten Anwendungen der KI-nutzenden Firmen. Die Technologien kommen im Marketing, in der Verwaltung und in Finanzprozessen zum Einsatz.",
+          "Unternehmen, die KI noch nicht nutzen, ihren Einsatz aber erwogen haben, nannten fehlendes Wissen, Datenschutzbedenken und rechtliche Unsicherheit als zentrale Hindernisse. Betriebe mit weniger als 10 Beschäftigten umfasst die Erhebung nicht."
+        ]
+      }
+    },
+    "bundespolizei-grenzfeststellungen-oktober-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-04",
+      "source": "https://bundespolizei.de/fileadmin/user_upload/Downloads/Aktuelles/Pressemitteilungen/2026/261104_PM_uE_VWBGK_Oktober_2026.pdf",
+      "sourceName": "Bundespolizei",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-10",
+      "tr": {
+        "title": "Federal Polis ekim ayı sınır tespitlerini açıkladı",
+        "description": "Almanya’nın kara, hava ve deniz sınırlarındaki izinsiz giriş tespitleri ekimde 3.270 olarak kaydedildi.",
+        "category": "Göç ve vatandaşlık",
+        "heading": "Tespit sayıları tüm göç hareketlerini kapsamıyor",
+        "paragraphs": [
+          "Federal Polis, 4 Kasım tarihli istatistik açıklamasında 2026’nın ekim ayında 3.270 izinsiz giriş tespiti bildirdi. Eylül ayında kaydedilen sayı 3.668, bir önceki yılın ekim ayında ise 5.093 idi.",
+          "Ocak ile ekim 2026 arasındaki toplam tespit sayısı 40.193 olarak açıklandı. Veriler yalnızca Federal Polisin kendi görev alanındaki tespitlerini yansıtıyor.",
+          "Bu istatistik tek başına Almanya’ya gelen tüm insanların sayısını, bütün ikamet izinlerini ya da sığınma başvurularının sonucunu göstermiyor. Bireysel hukuki durum, ilgili yetkili makamların değerlendirmesine bağlı."
+        ]
+      },
+      "en": {
+        "title": "Federal Police report October border detections",
+        "description": "Germany recorded 3,270 detections of unauthorised entries at its land, air and maritime borders in October.",
+        "category": "Migration and citizenship",
+        "heading": "Detections do not cover all migration movements",
+        "paragraphs": [
+          "In its statistical release dated 4 November, the Federal Police reported 3,270 detections of unauthorised entries in October 2026. The September figure was 3,668, and in October the previous year it was 5,093.",
+          "The total number of detections between January and October 2026 was reported as 40,193. The figures reflect detections within the Federal Police’s remit only.",
+          "This statistic alone does not show the total number of people coming to Germany, all residence permits, or the outcomes of asylum applications. Individual legal status depends on the assessment of the competent authorities."
+        ]
+      },
+      "de": {
+        "title": "Bundespolizei veröffentlicht Grenzfeststellungen für Oktober",
+        "description": "An den deutschen Land-, Luft- und Seegrenzen wurden im Oktober 3.270 unerlaubte Einreisen festgestellt.",
+        "category": "Migration und Einbürgerung",
+        "heading": "Feststellungen erfassen nicht alle Migration",
+        "paragraphs": [
+          "In ihrer Statistikmitteilung vom 4. November meldete die Bundespolizei 3.270 Feststellungen unerlaubter Einreisen im Oktober 2026. Im September waren es 3.668, im Oktober des Vorjahres 5.093.",
+          "Von Januar bis Oktober 2026 wurden insgesamt 40.193 Feststellungen gemeldet. Die Zahlen geben ausschließlich die Feststellungen im Zuständigkeitsbereich der Bundespolizei wieder.",
+          "Diese Statistik allein zeigt weder die Gesamtzahl der nach Deutschland einreisenden Menschen noch sämtliche Aufenthaltstitel oder die Ergebnisse von Asylverfahren. Der individuelle Rechtsstatus hängt von der Bewertung der zuständigen Behörden ab."
+        ]
+      }
     }
   },
   "revisions": {

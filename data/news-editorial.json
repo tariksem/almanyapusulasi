@@ -1244,6 +1244,112 @@
       "source": "https://www.deutscher-engagementpreis.de/preisverleihung-2026",
       "city": "Berlin",
       "region": "Berlin"
+    },
+    "inflation-oktober-korrektur-2026": {
+      "state": "published",
+      "category": "Ekonomi ve cüzdan",
+      "topic": "money",
+      "sourceDate": "2026-11-17",
+      "reviewBy": "2026-12-12",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_statistics",
+      "priority": 13,
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html"
+    },
+    "bonitaetspruefung-zahlungsart-dsk-2026": {
+      "state": "published",
+      "category": "Tüketici ve fırsatlar",
+      "topic": "consumer",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.datenschutzkonferenz-online.de/media/pm/DSK_PM_112DSK_Scoring_Bonitaet_KIS.pdf"
+    },
+    "bad-bederkesa-autonomer-kleinbus-2026": {
+      "state": "published",
+      "category": "Bilim ve teknoloji",
+      "topic": "tech",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2027-01-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 10,
+      "source": "https://www.ndr.de/nachrichten/niedersachsen/oldenburg_ostfriesland/autonomer-bus-in-bad-bederkesa-erste-fahrgaeste-ab-januar%2Caktuelloldenburg-5012.html",
+      "city": "Bad Bederkesa",
+      "region": "Niedersachsen"
+    },
+    "werder-gladbach-bundesliga-3-3-2026": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-05",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen%2Cspielbericht-werder-bremen-borussia-moenchengladbach-114.html",
+      "city": "Bremen",
+      "region": "Bremen"
+    },
+    "wetten-dass-kaulitz-gaeste-dezember-2026": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-06",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.presseportal.de/pm/7840/6399264",
+      "city": "Halle (Saale)",
+      "region": "Sachsen-Anhalt",
+      "expiresOn": "2026-12-06"
+    },
+    "advent-schokolade-lebkuchen-statistik-2026": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-27",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_statistics",
+      "priority": 11,
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html"
+    },
+    "biodiversitaetspreis-moore-auen-2026": {
+      "state": "published",
+      "category": "İyi Haberler",
+      "topic": "good",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 11,
+      "source": "https://www.presseportal.de/pm/59569/6399324"
+    },
+    "ki-nutzung-unternehmen-2026": {
+      "state": "published",
+      "category": "Bilim ve teknoloji",
+      "topic": "tech",
+      "sourceDate": "2026-11-24",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_statistics",
+      "priority": 12,
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
+    },
+    "bundespolizei-grenzfeststellungen-oktober-2026": {
+      "state": "published",
+      "category": "Göç ve vatandaşlık",
+      "topic": "migration",
+      "sourceDate": "2026-11-04",
+      "reviewBy": "2026-12-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_statistics",
+      "priority": 10,
+      "source": "https://bundespolizei.de/fileadmin/user_upload/Downloads/Aktuelles/Pressemitteilungen/2026/261104_PM_uE_VWBGK_Oktober_2026.pdf"
     }
   }
 }
