@@ -67,6 +67,12 @@ jobs:
           node scripts/validate-worker.mjs
           node scripts/validate-consent.js
           node scripts/validate-commercial-consent.js
+      - name: Normalize and verify reciprocal hreflang on sitemap pages
+        run: |
+          python scripts/test-normalize-hreflang.py
+          python scripts/normalize-hreflang.py . --apply
+          python scripts/normalize-hreflang.py .
+
       - name: Audit internal links, canonicals and SEO basics
         run: python3 scripts/validate-site-structure.py
       - name: Validate locked brand identity
