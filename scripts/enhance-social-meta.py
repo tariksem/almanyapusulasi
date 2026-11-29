@@ -89,7 +89,6 @@ def enhance(path):
     preserve_values = [
         ('property', 'og:type', 'website'),
         ('property', 'og:site_name', 'Almanya Pusulası'),
-        ('property', 'og:locale', {'tr': 'tr_TR', 'en': 'en_GB', 'de': 'de_DE'}[lang]),
         ('property', 'og:title', title),
         ('property', 'og:description', desc),
         ('property', 'og:url', url),
@@ -102,6 +101,7 @@ def enhance(path):
 
     # Non-news pages retain uniform V4.1 previews; news uses its licensed image.
     normalized_values = [
+        ('property', 'og:locale', {'tr': 'tr_TR', 'en': 'en_GB', 'de': 'de_DE'}[lang]),
         ('property', 'og:image', image),
         ('property', 'og:image:secure_url', image),
         ('property', 'og:image:width', width),
