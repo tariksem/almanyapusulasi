@@ -19,12 +19,14 @@ const html=fs.readFileSync('haberler/'+x+'/index.html','utf8');return html.inclu
 });
 for(const slug of required)assert.ok(data.items[slug],'Untracked NewsArticle: '+slug);
 const hub=fs.readFileSync('haberler/index.html','utf8');
-assert.ok(hub.includes('id="arsiv"'),'Archive hub missing');
-const expired='ruhr-tren-kapanmasi-ekim-2026';
-const start=hub.indexOf('<section class="section news-archive"');
-assert.ok(start>0);
-assert.ok(hub.slice(start).includes('/haberler/'+expired+'/'),'Expired article missing from archive');
-assert.ok(!hub.slice(0,start).includes('/haberler/'+expired+'/'),'Expired article still featured');
+assert.ok(!hub.includes('id="arsiv"'),'Public archive must not exist');
 const rss=fs.readFileSync('rss.xml','utf8');
-assert.ok(!rss.includes('/haberler/'+expired+'/'),'Expired article remains in RSS');
+const home=fs.readFileSync('index.html','utf8');
+for(const [slug,e] of Object.entries(data.items)){
+ const excluded=e.state!=='published'||(e.expiresOn&&e.expiresOn<asOf)||(e.reviewBy&&e.reviewBy<asOf);
+ if(excluded){
+  const href='/haberler/'+slug+'/';
+  for(const [name,html] of [['hub',hub],['home',home],['RSS',rss]])assert.ok(!html.includes(href),slug+': excluded story in '+name);
+ }
+}
 console.log('News editorial QA: '+active+' live, '+archived+' archived, '+review+' under review as of '+asOf);
