@@ -12,5 +12,10 @@ module.exports=function loadBulkCatalog(){
     delete catalog.pages[route];
   }
   if(Object.keys(catalog.pages).length!==185-routes.length)throw Error('Unexpected change to reviewed baseline catalog');
+  // A legacy news route may be promoted to independently authored editions.
+  // Preserve the frozen source catalog but publish that route through one pipeline.
+  const curated=JSON.parse(fs.readFileSync('data/news-languages.json','utf8')).items;
+  catalog.promotedNewsRoutes=Object.keys(catalog.pages).filter(route=>route.startsWith('haberler/')&&curated[route.slice(9)]);
+  for(const route of catalog.promotedNewsRoutes)delete catalog.pages[route];
   return catalog;
 };

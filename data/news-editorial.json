@@ -4,11 +4,14 @@
   "items": {
     "db-2027-aile-bileti-tarife": {
       "state": "published",
-      "category": "Ulaşım & Aile",
+      "category": "Tüketici ve fırsatlar",
       "reviewBy": "2026-12-01",
       "note": "26 Ekim 2026'dan beri satışta; kontenjana ve tren bağlantısına bağlı kalıcı DB Familienticket.",
-      "verifiedOn": "2026-11-12",
-      "source": "https://www.deutschebahn.com/de/presse/Newsblog-12829716"
+      "verifiedOn": "2026-11-29",
+      "source": "https://www.deutschebahn.com/de/presse/Newsblog-12829716",
+      "sourceDate": "2026-10-07",
+      "legalStatus": "reported_offer",
+      "topic": "consumer"
     },
     "tankrabatt-energiesteuer-ekim-2026": {
       "state": "published",

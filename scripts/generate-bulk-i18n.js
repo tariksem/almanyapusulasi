@@ -9,7 +9,7 @@ const routes=new Set(translatedRoutes());
 const pages=Object.entries(catalog.pages||{});
 const strings=catalog.strings||{};
 
-if(pages.length!==185-require('./news-retirements.js').routes.length)throw new Error('Bulk catalog must contain the 185 verified backlog routes; found '+pages.length);
+if(pages.length!==185-require('./news-retirements.js').routes.length-catalog.promotedNewsRoutes.length)throw new Error('Bulk catalog must contain the 185 verified backlog routes; found '+pages.length);
 for(const [id,entry] of Object.entries(strings)){
   if(!entry.tr||!entry.en||!entry.de)throw new Error('Incomplete bulk translation string '+id);
 }

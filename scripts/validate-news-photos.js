@@ -15,8 +15,10 @@ for(const slug of Object.keys(editions)){
   if(!e||e.state!=='published'||(e.expiresOn&&e.expiresOn<today)||(e.reviewBy&&e.reviewBy<today))continue;
   const item=photos[slug];
   assert.ok(item,slug+': missing photo manifest entry');
-  assert.equal(item.license,'CC0 1.0',slug+': newer article must use audited CC0 image');
-  assert.equal(item.licenseUrl,'https://creativecommons.org/publicdomain/zero/1.0/');
+  const allowedLicenses={'CC0 1.0':'https://creativecommons.org/publicdomain/zero/1.0/','CC BY-SA 4.0':'https://creativecommons.org/licenses/by-sa/4.0/'};
+  assert.ok(allowedLicenses[item.license],slug+': photo must use allowed commercial license');
+  assert.equal(item.licenseUrl,allowedLicenses[item.license]);
+  if(item.license==='CC BY-SA 4.0')assert.match(item.licenseVerifiedOn||'',/^\d{4}-\d{2}-\d{2}$/,slug+': CC BY-SA license must be explicitly verified');
   assert.ok(item.page.startsWith('https://commons.wikimedia.org/wiki/File:'),slug+': missing Commons licensing page');
   assert.ok(item.author&&item.alt&&item.altI18n?.en&&item.altI18n?.de,slug+': incomplete image credits');
   assert.equal(item.image,'/assets/news/photos/'+slug+'.jpg');

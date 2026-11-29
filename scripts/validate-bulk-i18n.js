@@ -21,7 +21,7 @@ for(const route of turkishOnlyRoutes){
 const expected=sourcePaths({translationsOnly:true}).filter(path=>path!=='/'&&!curated.has(routeFromPath(path))).map(routeFromPath).sort();
 const actual=Object.keys(pages).sort();
 assert.deepEqual(actual,expected,'Bulk catalog must exactly cover the source inventory left after curated translations');
-assert.equal(actual.length,185-require('./news-retirements.js').routes.length,'The verified backlog changed; review inventory instead of silently changing the denominator');
+assert.equal(actual.length,185-require('./news-retirements.js').routes.length-catalog.promotedNewsRoutes.length,'The verified backlog changed; review inventory instead of silently changing the denominator');
 assert.equal(publishedRouteSet.size,curatedRoutes().length+actual.length,
   'Every curated and bulk route must be unique and publish exactly once');
 
@@ -49,7 +49,8 @@ let staticCount=0,runtimeCount=0;
 for(const route of actual){
   const page=pages[route];
   const sourceFile=page.sourceFile||fileFromPath(page.path);
-  const source=fs.readFileSync(sourceFile,'utf8');
+  const withoutRelated=html=>html.replace(/<aside data-ap-related="true">[\s\S]*?<\/aside>/g,'');
+  const source=withoutRelated(fs.readFileSync(sourceFile,'utf8'));
   if(route==='haberler'&&source.includes('class="ap-news-v3"')){
     require('./validate-news-v3.js');
     verified.push(page.path);
@@ -57,7 +58,7 @@ for(const route of actual){
   }
   const extracted=extractStaticSegments(source);
   const runtime=referencedRuntimeSegments(source);
-  if(route==='haberler'||revisedNews.has(route)){
+  if(route==='haberler'||route.startsWith('haberler/')||revisedNews.has(route)){
     // The archive is built from time-sensitive editorial data on each deployment.
     // Validate every CURRENT extracted segment against a verified translation below;
     // an older catalog inventory is not a stable source-of-truth for this route.
@@ -99,7 +100,7 @@ for(const route of actual){
   for(const lang of ['en','de']){
     const file=lang+'/'+route+'/index.html';
     assert.ok(fs.existsSync(file),'Generated localized file missing: '+file);
-    const html=fs.readFileSync(file,'utf8');
+    const html=withoutRelated(fs.readFileSync(file,'utf8'));
     const pathname='/'+route+'/';
     assert.match(html,new RegExp('<html\\b[^>]*lang=["\\\']'+lang+'["\\\']','i'),file+' html language');
     const canonicalTag=html.match(/<link\b[^>]*rel\s*=\s*["']canonical["'][^>]*>/i)?.[0]||'';

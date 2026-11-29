@@ -4745,7 +4745,7 @@
     "db-2027-aile-bileti-tarife": {
       "format": "report",
       "published": "2026-10-13",
-      "sourceDate": "2026-10-13",
+      "sourceDate": "2026-10-07",
       "source": "https://www.deutschebahn.com/de/presse/Newsblog-12829716",
       "sourceName": "Deutsche Bahn",
       "legalStatus": "reported_offer",
@@ -4764,7 +4764,7 @@
       "en": {
         "title": "DB family ticket: €99.99 return",
         "description": "The family ticket has been on sale since 26 October 2026.",
-        "category": "Consumer and offers",
+        "category": "Consumer news and offers",
         "heading": "Prices and conditions",
         "paragraphs": [
           "Travel began on 1 November 2026. Second-class return travel costs €99.99, or €59.99 one way, including seat reservations.",

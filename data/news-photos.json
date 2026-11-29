@@ -58,10 +58,15 @@
       "file": "ICE in Oostende (2026-08-29)-3.jpg",
       "author": "Sneeuwvlakte",
       "license": "CC BY-SA 4.0",
-      "alt": "İstasyonda bir ICE treni; aile treni bileti haberine ilişkin temsili fotoğraf",
+      "alt": "Oostende istasyonunda ICE treni, 2026 arşiv fotoğrafı",
       "page": "https://commons.wikimedia.org/wiki/File:ICE_in_Oostende_(2026-08-29)-3.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/db-2027-aile-bileti-tarife.jpg"
+      "image": "/assets/news/photos/db-2027-aile-bileti-tarife.jpg",
+      "altI18n": {
+        "en": "ICE train at Oostende station, 2026 archive photo",
+        "de": "ICE am Bahnhof Oostende, Archivfoto 2026"
+      },
+      "licenseVerifiedOn": "2026-11-29"
     },
     "tankrabatt-energiesteuer-ekim-2026": {
       "file": "Tankstelle Esens-2026-09-msu--.jpg",
