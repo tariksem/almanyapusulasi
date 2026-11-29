@@ -64,12 +64,13 @@ def enhance(path):
             width, height = map(str, im.size)
             mime = Image.MIME[im.format]
     else:
-        lang = 'tr'
+        lang = 'en' if url.startswith(BASE + '/en/') else 'de' if url.startswith(BASE + '/de/') else 'tr'
+        alt = {'tr': alt, 'en': 'Almanya Pusulası — Guides to Germany and free decision tools', 'de': 'Almanya Pusulası — Ratgeber für Deutschland und kostenlose Entscheidungshilfen'}[lang]
     changed = False
     preserve_values = [
         ('property', 'og:type', 'website'),
         ('property', 'og:site_name', 'Almanya Pusulası'),
-        ('property', 'og:locale', 'tr_TR'),
+        ('property', 'og:locale', {'tr': 'tr_TR', 'en': 'en_GB', 'de': 'de_DE'}[lang]),
         ('property', 'og:title', title),
         ('property', 'og:description', desc),
         ('property', 'og:url', url),

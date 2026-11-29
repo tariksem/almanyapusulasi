@@ -28,7 +28,10 @@ for(const id of Object.keys(editorial)){
 }
 const base=[...editions.values()].map(v=>v.tr);
 const active=select(base,editorial,today,base.length).sort((a,b)=>editions.get(b.id).tr.date.localeCompare(editions.get(a.id).tr.date)||b.priority-a.priority||a.id.localeCompare(b.id));
-const lead=select(base,editorial,today,5);
+// The main portal highlights everyday decisions; the news archive retains all topics.
+const homePriority=new Set(['money','migration','consumer','local','general']);
+const homeLead=select(base.filter(n=>homePriority.has(editorial[n.id].topic)),editorial,today,5);
+const lead=[...homeLead,...select(base.filter(n=>!homeLead.some(x=>x.id===n.id)),editorial,today,5-homeLead.length)];
 const featured=select(base.filter(n=>photos[n.id]?.image),editorial,today,10);
 const featuredIds=new Set(featured.map(n=>n.id));
 const spotlight=active.filter(n=>!featuredIds.has(n.id)&&photos[n.id]?.image).slice(0,4);
