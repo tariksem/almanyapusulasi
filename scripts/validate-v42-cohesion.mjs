@@ -24,7 +24,7 @@ for(const p of pages){
   }
   if(/<header[^>]*class=["'][^"']*site-header[^"']*["'][^>]*>\s*<(?!\/header)/i.test(src))inlineHeaders++;
   if(!src.includes('rel="canonical"')&&!/rel='canonical'/.test(src))warnings.push(p+": missing canonical");
-  if(slug==="/"&&(!src.includes('id="findForm"')||!src.includes('home-hubs-disclosure')))problems.push("Homepage search/disclosure removed");
+  if(slug==="/"&&(!src.includes('id="findForm"')||!src.includes('id="topics"')))problems.push("Homepage search/topic grid removed");
 }
 for(const p of ["assets/style.css","assets/site-shell.css","assets/v42-unified.css","assets/v42-preview.css","assets/js/analytics-consent.js"]){
  if(!fs.existsSync(p))problems.push("Missing central asset: "+p);

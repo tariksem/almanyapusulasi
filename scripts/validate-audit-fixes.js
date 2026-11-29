@@ -42,6 +42,11 @@ assert.equal(result({partial:'4'}).className,'result result-ok');
 assert(fs.readFileSync('.github/workflows/deploy-cloudflare.yml','utf8').includes('cp data/almanya-2026-esikler.json dist/data/almanya-2026-esikler.json'));
 JSON.parse(fs.readFileSync('data/almanya-2026-esikler.json','utf8'));
 const news=files.filter(f=>f.startsWith('haberler/')&&!redirects.has('/'+f.slice(0,-10))).map(f=>fs.readFileSync(f,'utf8')).flatMap(t=>[...t.matchAll(/"datePublished":"([^"]+)"/g)].map(m=>m[1])).sort().at(-1);
-assert(fs.readFileSync('index.html','utf8').includes('datetime="'+news.slice(0,10)+'"'));
+const homeNews=fs.readFileSync('index.html','utf8').match(/<!-- AP_HOME_NEWS_START -->([\s\S]*?)<!-- AP_HOME_NEWS_END -->/)?.[1]||'';
+const editorial=JSON.parse(fs.readFileSync('data/news-editorial.json','utf8')).items;
+for(const m of homeNews.matchAll(/href="\/haberler\/([^/]+)\/"[\s\S]*?<time datetime="([^"]+)"/g)){
+ const entry=editorial[m[1]];assert(entry&&entry.sourceDate===m[2],'Homepage source date mismatch: '+m[1]);
+}
+assert(homeNews.includes('class="news-card"'),'Missing service news');
 assert(fs.readFileSync('rss.xml','utf8').includes(new Date(news).toUTCString()));
 console.log('PASS audit regressions: '+files.length+' HTML files, '+blocks+' valid JSON-LD blocks, '+scripts+' valid inline scripts, '+urls.length+' unique sitemap URLs; Chancenkarte routes, links and news verified.');

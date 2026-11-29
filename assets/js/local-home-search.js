@@ -1,18 +1,42 @@
 (function(){
 "use strict";
+const rows=(...values)=>values;
+const LIVE_HOME_SEARCH=[
+ ['gunluk-almanca','learnType',rows('Almanya’da Günlük Almanca','Everyday German','Deutsch im Alltag'),'almanca günlük dinleme kurs doktor alışveriş randevu a1 a2 b1 deutsch german everyday',true],
+ ['blue-card-uygunluk-kontrolu-2026','tool',rows('Blue Card uygunluk kontrolü','EU Blue Card eligibility','Blaue Karte EU prüfen'),'mavi kart oturum calisma vize work visa bluecard'],
+ ['chancenkarte-puan-hesaplayici-2026','tool',rows('Chancenkarte puan hesabı','Opportunity Card points check','Chancenkarte-Punktecheck'),'fırsat kartı is bulma puan iş arama opportunity'],
+ ['brutto-netto-hesaplayici-2026','tool',rows('Brüt–Net maaş hesaplayıcı','Gross-net salary calculator','Brutto-Netto-Gehaltsrechner'),'maas brutto netto vergi ücret salary steuer gehalt'],
+ ['kindergeld','guide',rows('Kindergeld çocuk parası','Child benefit (Kindergeld)','Kindergeld'),'çocuk yardımı aile family child benefit'],
+ ['kindergeld-hesaplayici-2026','tool',rows('Kindergeld hesaplayıcı','Kindergeld calculator','Kindergeld-Rechner'),'çocuk parası aile desteği child benefit'],
+ ['wohngeld','guide',rows('Wohngeld kira yardımı','Housing allowance (Wohngeld)','Wohngeld'),'konut yardımı kira desteği rent miete'],
+ ['nebenkosten-abrechnung-kontrolu','tool',rows('Nebenkosten hesap dökümü kontrolü','Service charge statement check','Nebenkostenabrechnung prüfen'),'ek gider kiracı faturası nachzahlung rent'],
+ ['krankenkasse-degistirme','guide',rows('Krankenkasse değiştirme','Switch health insurers','Krankenkasse wechseln'),'sigorta sağlık aok tk barmer health'],
+ ['familienversicherung','guide',rows('Familienversicherung aile sigortası','Family health insurance','Familienversicherung'),'aile sağlık gkv family health'],
+ ['sigorta-secim-araci','tool',rows('Sigorta seçim aracı','Insurance selection tool','Versicherung auswählen'),'haftpflicht hausrat berufsunfaehigkeit insurance'],
+ ['blue-card-suresiz-oturum','guide',rows('Blue Card – süresiz oturum','EU Blue Card to permanent residence','Blaue Karte EU zur Niederlassungserlaubnis'),'mavi kart niederlassungserlaubnis 21 27 ay permanent residence'],
+ ['almanya-2026-resmi-esikler','guide',rows('Almanya 2026 resmî eşikleri','2026 official thresholds','Amtliche Grenzwerte 2026'),'resmi rakamlar kindergeld maaş official threshold'],
+ ['araba-toplam-maliyet-hesaplayici','tool',rows('Araba toplam maliyet hesaplayıcı','Car total cost calculator','Autokostenrechner'),'oto maliyet kfz araç masraf car auto'],
+ ['haberler','newsType',rows('Güncel haberler','Latest news','Aktuelle Nachrichten'),'haber güncel news nachrichten 2027']
+];
+
 function init(){
  const form=document.getElementById("findForm");
  const input=document.getElementById("site-search");
  const panel=document.getElementById("searchResults");
  if(!form||!input||!panel)return;
- const lang=document.documentElement.lang==="de"?"de":"en";
- const labels=lang==="de"?{none:"Keine passenden Ergebnisse",type:"Ratgeber",tr:"Auf Türkisch",open:"Öffnen"}:{none:"No matching results",type:"Guide",tr:"In Turkish",open:"Open"};
- const fold=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss");
- const entries=[...document.querySelectorAll(".journey,.tool,.guide,.ap-live-cards a,.ap-hub-links a,.news-home a.news-card")].map(a=>({
-  url:a.getAttribute("href")||"",title:a.textContent.replace(/\s+/g," ").trim(),tr:a.hasAttribute("data-tr-only")
- })).filter(x=>x.title&&x.url&&!x.url.startsWith("#"));
- const extras=[["Blue Card","/"+lang+"/blue-card/"],["Chancenkarte","/"+lang+"/chancenkarte-firsat-karti/"],[lang==="de"?"Blaue Karte prüfen":"Check EU Blue Card","/"+lang+"/blue-card-uygunluk-kontrolu-2026/"],[lang==="de"?"Chancenkarte Punkte":"Opportunity Card points","/"+lang+"/chancenkarte-puan-hesaplayici-2026/"]];
- for(const [title,url] of extras)if(!entries.some(x=>x.url===url))entries.unshift({url,title,tr:false});
+ const lang=["tr","en","de"].includes(document.documentElement.lang)?document.documentElement.lang:"tr";
+ const idx=["tr","en","de"].indexOf(lang);
+ const prefix=lang==="tr"?"":"/"+lang;
+ const labels=lang==="tr"?{none:"Eşleşen sonuç bulunamadı",type:"Rehber",tr:"Türkçe",open:"Aç"}:lang==="de"?{none:"Keine passenden Ergebnisse",type:"Ratgeber",tr:"Auf Türkisch",open:"Öffnen"}:{none:"No matching results",type:"Guide",tr:"In Turkish",open:"Open"};
+ const fold=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss").replace(/ı/g,"i");
+ const entries=LIVE_HOME_SEARCH.map(([slug,type,titles,tags,onlyTR])=>({url:(onlyTR?"":prefix)+"/"+slug+"/",title:titles[idx],tags,tr:lang!=="tr"&&!!onlyTR,type:({tr:{tool:"Araç",guide:"Rehber",learnType:"Öğrenme",newsType:"Haber"},en:{tool:"Tool",guide:"Guide",learnType:"Learning",newsType:"News"},de:{tool:"Rechner",guide:"Ratgeber",learnType:"Lernen",newsType:"Nachrichten"}})[lang][type]}));
+ for(const a of document.querySelectorAll("main.ap-home-v53-main a[href^='/']")){
+  const url=a.getAttribute("href");
+  if(entries.some(e=>e.url===url)||url.includes("#"))continue;
+  const heading=a.querySelector("h2,h3,h4,strong");
+  const title=(heading?.textContent||a.textContent).replace(/\s+/g," ").trim();
+  if(title)entries.push({url,title,tags:a.textContent,tr:a.hasAttribute("data-tr-only")});
+ }
  const news=document.getElementById("ap-news-search");
  if(news)for(const item of JSON.parse(news.textContent)){entries.push({...item,tr:false});}
  const unique=[...new Map(entries.map(x=>[x.url,x])).values()];
