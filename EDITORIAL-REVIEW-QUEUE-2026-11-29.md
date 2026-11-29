@@ -19,6 +19,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | 1 | https://almanyapusulasi.de/de/almanyada-elektroniker-ausbildung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/almanyada-ev-kiralama-rehberi/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/almanyada-ev-kredisi/ | evet | incelenmedi |
+| 1 | https://almanyapusulasi.de/de/almanyada-nebengewerbe-ek-is/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/almanyada-pflegefachkraft-hemsire-kariyeri/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/almanyada-vergi-beyannamesi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/almanyada-vergiden-dusulen-masraflar/ | evet | incelenmedi |
@@ -69,6 +70,8 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | 1 | https://almanyapusulasi.de/de/kinderzuschlag/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kirchensteuer-kilise-vergisi-cikma/ | evet | incelenmedi |
+| 1 | https://almanyapusulasi.de/de/kleinunternehmer-ciro-kontrolu/ | evet | incelenmedi |
+| 1 | https://almanyapusulasi.de/de/kleinunternehmerregelung-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/krankenzusatzversicherung-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kredi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kredit-karsilastirma-2026/ | evet | incelenmedi |
@@ -117,6 +120,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | 1 | https://almanyapusulasi.de/en/almanyada-elektroniker-ausbildung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/almanyada-ev-kiralama-rehberi/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/almanyada-ev-kredisi/ | evet | incelenmedi |
+| 1 | https://almanyapusulasi.de/en/almanyada-nebengewerbe-ek-is/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/almanyada-pflegefachkraft-hemsire-kariyeri/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/almanyada-vergi-beyannamesi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/almanyada-vergiden-dusulen-masraflar/ | evet | incelenmedi |
@@ -167,6 +171,8 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | 1 | https://almanyapusulasi.de/en/kinderzuschlag/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kirchensteuer-kilise-vergisi-cikma/ | evet | incelenmedi |
+| 1 | https://almanyapusulasi.de/en/kleinunternehmer-ciro-kontrolu/ | evet | incelenmedi |
+| 1 | https://almanyapusulasi.de/en/kleinunternehmerregelung-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/krankenzusatzversicherung-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kredi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kredit-karsilastirma-2026/ | evet | incelenmedi |
@@ -267,7 +273,6 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | 3 | https://almanyapusulasi.de/de/almanyada-lkw-fahrer-sofor-kariyeri/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/almanyada-lojistik-depo-kariyeri/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/almanyada-muhendis-kariyeri/ | evet | incelenmedi |
-| 3 | https://almanyapusulasi.de/de/almanyada-nebengewerbe-ek-is/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/almanyada-ogretmen-schulbegleitung-kariyeri/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/almanyada-satis-office-kariyeri/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/almanyada-universite-okumak/ | evet | incelenmedi |
@@ -318,8 +323,6 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | 3 | https://almanyapusulasi.de/de/isyerinde-irkcilik-ayrimcilik/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/kamu-kurumunda-irkcilik-ayrimcilik/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/kita-platz-almanya/ | hayır | incelenmedi |
-| 3 | https://almanyapusulasi.de/de/kleinunternehmer-ciro-kontrolu/ | evet | incelenmedi |
-| 3 | https://almanyapusulasi.de/de/kleinunternehmerregelung-2026/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/krankenkasse-degistirme/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/mobilite-arac/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/de/muenster-ev-satin-alma/ | evet | incelenmedi |
@@ -372,7 +375,6 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | 3 | https://almanyapusulasi.de/en/almanyada-lkw-fahrer-sofor-kariyeri/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/almanyada-lojistik-depo-kariyeri/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/almanyada-muhendis-kariyeri/ | evet | incelenmedi |
-| 3 | https://almanyapusulasi.de/en/almanyada-nebengewerbe-ek-is/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/almanyada-ogretmen-schulbegleitung-kariyeri/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/almanyada-satis-office-kariyeri/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/almanyada-universite-okumak/ | evet | incelenmedi |
@@ -423,8 +425,6 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | 3 | https://almanyapusulasi.de/en/isyerinde-irkcilik-ayrimcilik/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/kamu-kurumunda-irkcilik-ayrimcilik/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/kita-platz-almanya/ | hayır | incelenmedi |
-| 3 | https://almanyapusulasi.de/en/kleinunternehmer-ciro-kontrolu/ | evet | incelenmedi |
-| 3 | https://almanyapusulasi.de/en/kleinunternehmerregelung-2026/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/krankenkasse-degistirme/ | hayır | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/mobilite-arac/ | evet | incelenmedi |
 | 3 | https://almanyapusulasi.de/en/muenster-ev-satin-alma/ | evet | incelenmedi |
@@ -758,6 +758,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/almanyada-dogan-cocuk-vatandaslik/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/almanyada-elektroniker-ausbildung/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/almanyada-ev-kiralama-rehberi/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/almanyada-nebengewerbe-ek-is/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/almanyada-pflegefachkraft-hemsire-kariyeri/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/almanyada-vergi-beyannamesi/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/almanyada-vergiden-dusulen-masraflar/ | incelenmedi |
@@ -773,6 +774,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/cifte-vatandaslik-turkiye-almanya/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/almanya-vergi-siniflari/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/almanyada-dogan-cocuk-vatandaslik/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/de/almanyada-nebengewerbe-ek-is/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/almanyada-vergi-beyannamesi/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/almanyada-vergiden-dusulen-masraflar/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/arbeitslosengeld-basvuru/ | incelenmedi |
@@ -799,6 +801,8 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/de/kinderkrankengeld-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kirchensteuer-kilise-vergisi-cikma/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/de/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/de/kleinunternehmerregelung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/krankenzusatzversicherung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kredi-secim-araci/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kredi/ | incelenmedi |
@@ -806,6 +810,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/de/lkw-fahrer-turk-ehliyeti-almanya/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/motorradversicherung-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/netto-brutto-hesaplayici-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/de/pendlerpauschale-2026-hesaplama/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/pflegezusatzversicherung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/private-krankenversicherung-pkv-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/private-unfallversicherung-2026/ | incelenmedi |
@@ -843,6 +848,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/en/almanyada-dogan-cocuk-vatandaslik/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/almanyada-elektroniker-ausbildung/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/almanyada-ev-kiralama-rehberi/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/en/almanyada-nebengewerbe-ek-is/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/almanyada-pflegefachkraft-hemsire-kariyeri/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/arbeitslosengeld-basvuru/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/berufsunfaehigkeitsversicherung/ | incelenmedi |
@@ -874,6 +880,8 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/en/kinderkrankengeld-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kirchensteuer-kilise-vergisi-cikma/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/en/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/en/kleinunternehmerregelung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/krankenzusatzversicherung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kredi-secim-araci/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kredi/ | incelenmedi |
@@ -883,6 +891,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/en/minijob-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/motorradversicherung-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/netto-brutto-hesaplayici-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/en/pendlerpauschale-2026-hesaplama/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/pflegezusatzversicherung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/private-krankenversicherung-pkv-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/private-unfallversicherung-2026/ | incelenmedi |
@@ -917,28 +926,31 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/evli-ciftler-vergi-sinifi-secimi/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/eyt-emekliligi-almanyada-bildirim/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/gewerbeanmeldung-kleinunternehmer/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/girokonto-basiskonto-farki/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/girokonto-basiskonto-farki/ | incelendi (TR; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/haftpflichtversicherung/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/hausratversicherung/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/irkcilik-ayrimcilik-yardim-destek/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kaution-depozito-geri-alma/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/kfz-steuer/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/kfz-steuer/ | incelendi (TR; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/kfz-versicherung-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kfz-versicherung-wechseln-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kfz-versicherung/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/kindergeld-18-yas/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/kinderkrankengeld-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/kindergeld-18-yas/ | incelendi (TR; belirtilen kapsam) |
+| Yüksek | https://almanyapusulasi.de/kinderkrankengeld-2026/ | incelendi (TR; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kirchensteuer-kilise-vergisi-cikma/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/kleinunternehmerregelung-2026/ | incelendi (TR; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/krankenzusatzversicherung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kredi-secim-araci/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kredi/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kredit-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kreditkarte-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/lkw-fahrer-turk-ehliyeti-almanya/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/minijob-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/minijob-2026/ | incelendi (TR; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/motorradversicherung-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/netto-brutto-hesaplayici-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/pendlerpauschale-2026-hesaplama/ | incelendi (TR; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/pflegezusatzversicherung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/private-krankenversicherung-pkv-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/private-unfallversicherung-2026/ | incelenmedi |
@@ -950,8 +962,8 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/sigorta-secim-araci/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/sigorta-secim-rehberi/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/sigorta/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/sperrkonto/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/steuer-id-vergi-kimlik-numarasi/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/sperrkonto/ | incelendi (TR; belirtilen kapsam) |
+| Yüksek | https://almanyapusulasi.de/steuer-id-vergi-kimlik-numarasi/ | incelendi (TR; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/steuer-software-vergleich-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/steuererklaerung-kim-yapmali/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/steuererklaerung-son-tarih/ | incelenmedi |
@@ -961,7 +973,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Yüksek | https://almanyapusulasi.de/turkiye-emeklisi-almanyada/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/vatandaslik-basvuru-sureci-adim-adim/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/vatandaslik-basvurusu-belgeler/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/vatandaslik-dil-sarti-b1/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/vatandaslik-dil-sarti-b1/ | incelendi (TR; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/vatandaslik-testi/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/vatandaslik/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/vergi-yontemi-secim-araci/ | incelenmedi |
@@ -1066,7 +1078,6 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Düşük | https://almanyapusulasi.de/almanyada-irkcilik-ayrimcilik-nedir/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/almanyada-irkcilik/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/almanyada-isten-ayrilma-kundigung-kundigungsfrist/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/almanyada-nebengewerbe-ek-is/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/almanyada-yasam/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/almanyada-yasam/arkadas-edinmek/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/almanyada-yasam/cop-ayristirma-takvimi/ | incelenmedi |
@@ -1092,7 +1103,6 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Düşük | https://almanyapusulasi.de/de/almanyada-irkcilik-ayrimcilik-nedir/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/almanyada-irkcilik/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/almanyada-isten-ayrilma-kundigung-kundigungsfrist/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/de/almanyada-nebengewerbe-ek-is/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/almanyada-universite-okumak/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/almanyada-yasam/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/almanyada-yasam/arkadas-edinmek/ | incelenmedi |
@@ -1120,12 +1130,9 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Düşük | https://almanyapusulasi.de/de/irkcilik-olayini-belgeleme/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/kamu-kurumunda-irkcilik-ayrimcilik/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/kita-platz-almanya/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/de/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/de/kleinunternehmerregelung-2026/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/mutterschutz-mutterschaftsgeld/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/nebenkosten-yan-giderler-hesabi/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/para-transferi-maliyet-hesaplayici/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/de/pendlerpauschale-2026-hesaplama/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/pratik-rehberler/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/privacy/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/de/rechtsschutz-gerekli-mi/ | incelenmedi |
@@ -1149,7 +1156,6 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Düşük | https://almanyapusulasi.de/en/almanyada-irkcilik-ayrimcilik-nedir/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/almanyada-irkcilik/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/almanyada-isten-ayrilma-kundigung-kundigungsfrist/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/en/almanyada-nebengewerbe-ek-is/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/almanyada-yasam/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/almanyadan-turkiyeye-arabayla/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/almanyadan-turkiyeye-para-transferi/ | incelenmedi |
@@ -1178,13 +1184,10 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Düşük | https://almanyapusulasi.de/en/isyerinde-irkcilik-ayrimcilik/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/kamu-kurumunda-irkcilik-ayrimcilik/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/kita-platz-almanya/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/en/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/en/kleinunternehmerregelung-2026/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/mutterschutz-mutterschaftsgeld/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/nebenkosten-abrechnung-kontrolu/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/nebenkosten-yan-giderler-hesabi/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/para-transferi-maliyet-hesaplayici/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/en/pendlerpauschale-2026-hesaplama/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/pratik-rehberler/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/privacy/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/en/rechtsschutz-gerekli-mi/ | incelenmedi |
@@ -1209,13 +1212,10 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Düşük | https://almanyapusulasi.de/isyerinde-irkcilik-ayrimcilik/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/kamu-kurumunda-irkcilik-ayrimcilik/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/kita-platz-almanya/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/kleinunternehmerregelung-2026/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/mutterschutz-mutterschaftsgeld/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/nebenkosten-abrechnung-kontrolu/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/nebenkosten-yan-giderler-hesabi/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/para-transferi-maliyet-hesaplayici/ | incelenmedi |
-| Düşük | https://almanyapusulasi.de/pendlerpauschale-2026-hesaplama/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/pratik-rehberler/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/privacy/ | incelenmedi |
 | Düşük | https://almanyapusulasi.de/rechtsschutz-gerekli-mi/ | incelenmedi |
@@ -1231,7 +1231,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 | Düşük | https://almanyapusulasi.de/tuv-hu-muayene/ | incelenmedi |
 
 ## Dil taraması (statik HTML; çalışma zamanı kontrolü değil)
-- Dil URL sayısı: 740; katalog: 364; tarih adayları: {'Düşük': 176, 'Orta': 85, 'Yüksek': 219}.
+- Dil URL sayısı: 740; katalog: 364; tarih adayları: {'Düşük': 164, 'Orta': 85, 'Yüksek': 231}.
 - Belirtilen başlık ve alt metin desenleri: 6. Türkçe kökenli ortak slug yapısı korunur.
 - https://almanyapusulasi.de/en/kfz-versicherung-30-kasim/ — KFZ insurance
 - https://almanyapusulasi.de/en/kfz-versicherung-30-kasim/ — Kfz Insurance
