@@ -146,4 +146,21 @@ assert.ok(page.includes('rel="canonical" href="' + url + '"'), 'Canonical URL');
 assert.ok(!page.includes('noindex'), 'The first release is indexable');
 assert.ok(read('index.html').includes('href="/gunluk-almanca/"'), 'Homepage entry');
 assert.ok(xmlMap.includes('<loc>' + url + '</loc>'), 'Public sitemap entry');
+const a1Path = coursePath + 'a1/';
+const a1 = read('gunluk-almanca/a1/index.html');
+const units = [...a1.matchAll(/<article id="([^"]+)"[^>]* data-chapter data-level="(A1\.[12])"[^>]*>([\s\S]*?)<\/article>/g)];
+assert.equal(units.length, 14, 'A1 has fourteen lessons');
+assert.equal(new Set(units.map(([, id]) => id)).size, 14, 'Unique A1 lesson anchors');
+assert.equal(units.filter(([, , level]) => level === 'A1.1').length, 7);
+assert.equal(units.filter(([, , level]) => level === 'A1.2').length, 7);
+for (const [, id, , body] of units) {
+  const exampleTable = body.match(/<table class="a1-pairs examples">[\s\S]*?<tbody>([\s\S]*?)<\/tbody>/)?.[1];
+  assert.equal((exampleTable?.match(/<tr>/g) || []).length, 8, id + ' bilingual examples');
+  assert.equal((body.match(/<fieldset data-answer/g) || []).length, 4, id + ' quick checks');
+  assert.ok(body.includes('Örnek yanıtı gör'), id + ' has a production task');
+}
+assert.ok(a1.includes('rel="canonical" href="' + url + 'a1/"'), 'A1 canonical URL');
+assert.ok(!a1.includes('noindex') && !a1.includes('a1-ders-dizini.html'), 'No local preview links in the published course');
+assert.ok(page.includes('href="' + a1Path + '"'), 'A1 entry in the course directory');
+assert.ok(siteMap.includes('href="' + a1Path + '"') && xmlMap.includes('<loc>' + url + 'a1/</loc>'), 'A1 sitemap entries');
 console.log('Günlük Almanca QA başarılı. 12 ders, 12 ses kaydı ve ' + Object.values(cases).flat().length + ' farklı yanıt doğrulandı.');

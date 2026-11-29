@@ -6,6 +6,7 @@ const BULK_CATALOG='data/i18n-bulk-translations.json';
 // on the Turkish homepage.
 const turkishOnlyRoutes=Object.freeze([
  'gunluk-almanca',
+ 'gunluk-almanca/a1',
  'gunluk-almanca/telefon',
  'gunluk-almanca/randevu',
  'gunluk-almanca/pazar',

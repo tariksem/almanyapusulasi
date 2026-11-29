@@ -48,6 +48,7 @@ module.exports={
 ['Stromtarif karşılaştırma 2026','Elektrik tarifesi rehberi 2026','Electricity tariff guide 2026','Stromtarif-Ratgeber 2026'],
 [null,'Günlük Almanca','Everyday German (in Turkish)','Alltagsdeutsch (auf Türkisch)'],
 [null,'Almanya’da Günlük Almanca · Ders dizini','Everyday German in Germany · Course overview','Alltagsdeutsch in Deutschland · Kursübersicht'],
+[null,'Almanca A1 kursu · 14 ünite','German A1 course · 14 units','Deutschkurs A1 · 14 Einheiten'],
 [null,'Telefonda numara doğrulama','Confirming a phone number','Telefonnummer am Telefon bestätigen'],
 [null,'Randevu alma','Making an appointment','Einen Termin vereinbaren'],
 [null,'Pazarda ödeme','Paying at the market','Auf dem Markt bezahlen'],

@@ -1,0 +1,23 @@
+.a1-full-layout { display: grid; gap: 16px; padding-block: 20px 38px; }
+.a1-entry, .a1-chapter { scroll-margin-block-start: 84px; }
+.a1-entry summary, .a1-chapter summary { color: var(--blue); font-weight: 700; cursor: pointer; }
+.a1-entry details { margin-top: 19px; }
+.a1-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; margin-top: 14px; }
+.a1-links ol { padding-inline-start: 21px; }
+.a1-links li { padding-block: 4px; }
+.a1-forms { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit,minmax(156px,1fr)); gap: 10px; }
+.a1-forms li { display: flex; flex-direction: column; gap: 3px; min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px; overflow-wrap: anywhere; }
+.a1-forms strong { color: var(--navy); font-size: 1.08rem; }
+.a1-chapter h3 { margin-top: 24px; }
+.a1-pairs { border-collapse: collapse; width: 100%; table-layout: fixed; }
+.a1-pairs th, .a1-pairs td { width: 50%; border-bottom: 1px solid var(--border); padding: 7px 10px; vertical-align: top; text-align: start; overflow-wrap: anywhere; }
+.a1-chapter .grammar-note { margin-block: 12px; padding: 10px 12px; background: var(--background); border-inline-start: 3px solid var(--gold); }
+.a1-chapter .grammar-note p { margin: 5px 0 0; }
+.a1-chapter .short-text { white-space: pre-line; margin: 0; }
+.a1-chapter fieldset { min-width: 0; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 13px; padding: 9px 12px; }
+.a1-chapter fieldset label { display: block; padding-block: 5px; }
+.a1-chapter output:not(:empty) { display: block; margin-block: 8px; }
+.a1-chapter details { margin-block: 10px; }
+.a1-answers li + li { margin-block-start: 8px; }
+.a1-answers span { display: block; }
+@media(max-width:700px){.a1-links{grid-template-columns:1fr;gap:8px}.a1-full-layout{gap:12px}}
