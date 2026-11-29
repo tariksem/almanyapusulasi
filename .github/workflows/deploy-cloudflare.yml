@@ -67,6 +67,10 @@ jobs:
           node scripts/validate-nebenkosten-parser.js
           node scripts/validate-insurance-tools.js
           node scripts/validate-academy-demo.mjs
+          node scripts/apply-news-detail-v4.js
+          node scripts/validate-news-detail-v4.js
+          node scripts/validate-news-editions.js
+          node scripts/validate-news-photos.js
 
       - name: Enforce production release gates before deployment
         run: |
