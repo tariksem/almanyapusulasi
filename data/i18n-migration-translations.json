@@ -1168,7 +1168,7 @@
         "description": "Kinderzuschlag (KiZ) in Germany 2026: maximum €297 per child, €900/€600 gross-income criteria, Wohngeld, documentation and application.",
         "badge": "Family and children · Kinderzuschlag 2026",
         "heading": "Kinderzuschlag 2026: Check Eligibility Before Preparing Your Application",
-        "meta": "Turkish source last reviewed September 2026 · Familienkasse",
+        "meta": "Partial review: 29 November 2026 · 2026 amount, minimum income, basic eligibility and timing (Familienkasse / BKGG § 6a)",
         "intro": "<strong>Kinderzuschlag (KiZ)</strong> supplements Kindergeld for eligible families whose income covers the parents' needs but may not be sufficient for the entire household. In the 2026 Turkish source, the maximum is <strong>€297 per child per month</strong>. It is a maximum—not a guaranteed payment. The final amount depends on household income, housing costs, children's income and the relevant legal conditions.",
         "sections": [
           [
@@ -1185,7 +1185,7 @@
           ],
           [
             "1. Who is most likely to consider KiZ?",
-            "KiZ is particularly relevant to working parents or others with some income who still face pressure from the needs of a larger family. In addition to the four core conditions, the household must generally be able to cover its basic needs when income, KiZ and, where appropriate, <a href='/wohngeld/' lang='tr' hreflang='tr'>Wohngeld (Turkish)</a> are considered together."
+            "KiZ is particularly relevant to working parents or others with some income who still face pressure from the needs of a larger family. In addition to the four core conditions, the household must generally be able to cover its basic needs when income, KiZ and, where appropriate, <a href='/wohngeld/' lang='tr' hreflang='tr'>Wohngeld (Turkish)</a> are considered together. <p>Under <a href='https://www.gesetze-im-internet.de/bkgg_1996/__6a.html'>BKGG § 6a(1a)</a>, an exception may apply if the remaining household shortfall is at most €100, statutory employment-income deductions are at least €100, and no member of the benefit household receives or has applied for SGB II or XII benefits.</p>"
           ],
           [
             "2. Why €900 or €600 does not guarantee eligibility",
@@ -1234,7 +1234,7 @@
         "description": "Kinderzuschlag 2026: maximal 297 € je Kind, Mindestbruttoeinkommen 900 €/600 €, Wohngeld, Unterlagen und KiZ-Lotse.",
         "badge": "Familie und Kinder · Kinderzuschlag 2026",
         "heading": "Kinderzuschlag 2026: Erst die Voraussetzungen, dann den Antrag prüfen",
-        "meta": "Türkischer Ausgangstext zuletzt September 2026 geprüft · Familienkasse",
+        "meta": "Teilprüfung: 29. November 2026 · Betrag 2026, Mindesteinkommen, Grundvoraussetzungen und Fristen (Familienkasse / § 6a BKGG)",
         "intro": "Der <strong>Kinderzuschlag (KiZ)</strong> ergänzt das Kindergeld für Familien, deren Einkommen für den eigenen Bedarf ausreicht, jedoch nicht unbedingt für den gesamten Familienbedarf. Der türkische Ausgangstext nennt für 2026 einen Höchstbetrag von <strong>297 € monatlich je Kind</strong>. Dies ist keine automatische Zahlung. Maßgeblich sind Einkommen, Wohnkosten, Einkommen der Kinder und die gesetzlichen Voraussetzungen.",
         "sections": [
           [
@@ -1251,7 +1251,7 @@
           ],
           [
             "1. Für wen kommt KiZ infrage?",
-            "KiZ ist besonders für arbeitende Eltern und andere Familien mit eigenem Einkommen vorgesehen, deren Gesamtbedarf dadurch noch nicht gedeckt ist. Zusätzlich zu den Grundvoraussetzungen muss der Familienbedarf grundsätzlich mit Einkommen, Kinderzuschlag und gegebenenfalls <a href='/wohngeld/' lang='tr' hreflang='tr'>Wohngeld (Türkisch)</a> gedeckt werden können."
+            "KiZ ist besonders für arbeitende Eltern und andere Familien mit eigenem Einkommen vorgesehen, deren Gesamtbedarf dadurch noch nicht gedeckt ist. Zusätzlich zu den Grundvoraussetzungen muss der Familienbedarf grundsätzlich mit Einkommen, Kinderzuschlag und gegebenenfalls <a href='/wohngeld/' lang='tr' hreflang='tr'>Wohngeld (Türkisch)</a> gedeckt werden können. <p>Nach <a href='https://www.gesetze-im-internet.de/bkgg_1996/__6a.html'>§ 6a Abs. 1a BKGG</a> kann ausnahmsweise ein Anspruch bestehen, wenn höchstens 100 € zur Bedarfsdeckung fehlen, die gesetzlichen Absetzbeträge aus Erwerbseinkommen mindestens 100 € betragen und kein Mitglied der Bedarfsgemeinschaft Leistungen nach SGB II oder XII bezieht oder beantragt hat.</p>"
           ],
           [
             "2. Warum 900 € oder 600 € keinen Anspruch garantieren",
