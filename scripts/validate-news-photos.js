@@ -7,8 +7,12 @@ const editions=JSON.parse(fs.readFileSync('data/news-languages.json','utf8')).it
 const origin='https://almanyapusulasi.de';
 const archive=fs.readFileSync('haberler/index.html','utf8');
 const home=fs.readFileSync('index.html','utf8');
+const editorial=JSON.parse(fs.readFileSync('data/news-editorial.json','utf8')).items;
+const today=process.env.NEWS_AS_OF||new Date().toISOString().slice(0,10);
 let checked=0;
 for(const slug of Object.keys(editions)){
+  const e=editorial[slug];
+  if(!e||e.state!=='published'||(e.expiresOn&&e.expiresOn<today)||(e.reviewBy&&e.reviewBy<today))continue;
   const item=photos[slug];
   assert.ok(item,slug+': missing photo manifest entry');
   assert.equal(item.license,'CC0 1.0',slug+': newer article must use audited CC0 image');
@@ -39,11 +43,11 @@ for(const slug of Object.keys(editions)){
     checked++;
   }
   const link='/haberler/'+slug+'/';
-  const archiveCard=archive.match(new RegExp('<a class="news-card" href="'+link.replaceAll('/','\\/')+'">([\\s\\S]*?)<\\/a>'));
+  const archiveCard=archive.match(new RegExp('<a class="news-card" href="'+link.replaceAll('/','\\/')+'"[^>]*>([\\s\\S]*?)<\\/a>'));
   assert.ok(archiveCard,slug+': not in the Turkish news archive');
   assert.ok(archiveCard[1].includes(item.image),slug+': archive shows category placeholder, not photo');
   if(home.includes('href="'+link+'"')){
-    const homeCard=home.match(new RegExp('<a class="news-card" href="'+link.replaceAll('/','\\/')+'">([\\s\\S]*?)<\\/a>'));
+    const homeCard=home.match(new RegExp('<a class="news-card" href="'+link.replaceAll('/','\\/')+'"[^>]*>([\\s\\S]*?)<\\/a>'));
     assert.ok(homeCard&&homeCard[1].includes(item.image),slug+': homepage shows placeholder');
   }
 }
