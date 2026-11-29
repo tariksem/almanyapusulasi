@@ -184,6 +184,17 @@ jobs:
       - name: Normalize legacy site headers in production bundle
         run: node scripts/normalize-site-headers.mjs dist
 
+      - name: Integrate validated 2026 payroll calculator into production bundle
+        run: |
+          node --test scripts/payroll/test-net.mjs
+          python scripts/payroll/make_integrated_preview.py dist
+          npm install --no-save --package-lock=false playwright@1.57.0
+          python -m http.server 8765 --directory dist >/tmp/payroll-release.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in {1..10}; do curl -fsS http://127.0.0.1:8765/brutto-netto-hesaplayici-2026/ >/dev/null && break; sleep 1; done
+          AP_BROWSER_CHANNEL=chrome node scripts/payroll/browser-integrated.cjs
+
       - name: Verify and stamp production news bundle
         run: node scripts/verify-news-release.mjs bundle
 
