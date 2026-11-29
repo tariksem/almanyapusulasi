@@ -88,7 +88,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/de/kindergeld-basvuru/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kindergeld-turkiyedeki-cocuk-2026/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kindergeld/ | hayır | incelenmedi |
-| 1 | https://almanyapusulasi.de/de/kinderkrankengeld-2026/ | hayır | inceleniyor (P4; EN/DE insan incelemesi bekleniyor) |
+| 1 | https://almanyapusulasi.de/de/kinderkrankengeld-2026/ | hayır | incelendi (PR #163; değiştirilen kapsam) |
 | 1 | https://almanyapusulasi.de/de/kinderzuschlag-uygunluk-kontrolu-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kinderzuschlag/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | evet | incelenmedi |
@@ -189,7 +189,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/en/kindergeld-basvuru/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kindergeld-turkiyedeki-cocuk-2026/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kindergeld/ | hayır | incelenmedi |
-| 1 | https://almanyapusulasi.de/en/kinderkrankengeld-2026/ | hayır | inceleniyor (P4; EN/DE insan incelemesi bekleniyor) |
+| 1 | https://almanyapusulasi.de/en/kinderkrankengeld-2026/ | hayır | incelendi (PR #163; değiştirilen kapsam) |
 | 1 | https://almanyapusulasi.de/en/kinderzuschlag-uygunluk-kontrolu-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kinderzuschlag/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | evet | incelenmedi |
@@ -829,7 +829,7 @@ PR #162 yayını ve 1.116 canlı URL üzerinde yeni, bağımsız görünür tari
 | Yüksek | https://almanyapusulasi.de/de/kfz-versicherung-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kfz-versicherung-wechseln-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kindergeld-18-yas/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/de/kinderkrankengeld-2026/ | inceleniyor (P4; EN/DE insan incelemesi bekleniyor) |
+| Yüksek | https://almanyapusulasi.de/de/kinderkrankengeld-2026/ | incelendi (PR #163; değiştirilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/de/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kirchensteuer-kilise-vergisi-cikma/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
@@ -908,7 +908,7 @@ PR #162 yayını ve 1.116 canlı URL üzerinde yeni, bağımsız görünür tari
 | Yüksek | https://almanyapusulasi.de/en/kfz-versicherung-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kfz-versicherung-wechseln-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kindergeld-18-yas/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/en/kinderkrankengeld-2026/ | inceleniyor (P4; EN/DE insan incelemesi bekleniyor) |
+| Yüksek | https://almanyapusulasi.de/en/kinderkrankengeld-2026/ | incelendi (PR #163; değiştirilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/en/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kirchensteuer-kilise-vergisi-cikma/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
@@ -967,7 +967,7 @@ PR #162 yayını ve 1.116 canlı URL üzerinde yeni, bağımsız görünür tari
 | Yüksek | https://almanyapusulasi.de/kfz-versicherung-wechseln-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kfz-versicherung/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kindergeld-18-yas/ | incelendi (TR; belirtilen kapsam) |
-| Yüksek | https://almanyapusulasi.de/kinderkrankengeld-2026/ | inceleniyor (P4; kaynak kontrolü tamam, yeni metin onay bekliyor) |
+| Yüksek | https://almanyapusulasi.de/kinderkrankengeld-2026/ | incelendi (PR #163; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kirchensteuer-kilise-vergisi-cikma/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kleinunternehmer-ciro-kontrolu/ | incelenmedi |

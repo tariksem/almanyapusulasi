@@ -28,4 +28,4 @@ Sekiz alt site haritasından 1.116 benzersiz URL okundu; tamamı HTTP 200. Ana i
 
 - Üretim sırası: translated guides, calculators, priority guides, bulk i18n; çıktıdan üç dilde 6 bölüm, 11 metin kontrolü, 2 yeni resmî kaynak bağlantısı ve canonical doğrulandı. Diğer JSON kayıtları içerik olarak aynı.
 - Priority guides, family parity, family care, i18n registry, bulk i18n, brand lock ve git diff --check başarılı.
-- **İnceleniyor:** Resmî kaynak kontrolü ve teknik doğrulama tamamlandı. Hukuki kapsamın site sahibi onayı ve değişen EN/DE metinlerinin insan incelemesi bekleniyor. Onaydan önce main'e birleşim veya yeni canlı yayın yok.
+- **İncelendi:** Resmî kaynak kontrolü ve teknik doğrulama tamamlandı. Site sahibi 29 Kasım 2026 tarihinde PR #163 kapsamındaki hukuki açıklama değişikliklerini onayladı ve değişen EN/DE metinlerinin insan incelemesi teyidini verdi. İlk [Site Quality Audit](https://github.com/tariksem/almanyapusulasi/actions/runs/46308376858) başarılı. Bu kayıt yalnız değiştirilen ve burada belirtilen kapsamı içerir; inceleme teyidi site metnini değiştirmez.
