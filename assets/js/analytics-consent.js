@@ -446,6 +446,8 @@
     renderSkipLink();
     renderContext();
     renderFooter();
+    document.documentElement.dataset.apShellReady="1";
+    document.dispatchEvent(new Event("ap:shell-ready"));
     renderReturnRail();
     renderContentNavigation();
     bindGrowthTracking();

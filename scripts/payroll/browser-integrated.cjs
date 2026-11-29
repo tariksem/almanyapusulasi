@@ -8,6 +8,16 @@ for(const lang of ['tr','en','de']){
  await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8765/')?route.continue():route.abort());
  await page.goto('http://127.0.0.1:8765/'+(lang==='tr'?'':lang+'/')+'brutto-netto-hesaplayici-2026/');
  assert.equal(await page.locator('html').getAttribute('lang'),lang);
+ const picker=page.locator('.ap-lang-picker');
+ await picker.waitFor({state:'visible'});
+ await page.locator('.ap-share-page').waitFor();
+ const base='/brutto-netto-hesaplayici-2026/';
+ for(const code of ['tr','en','de'])assert.equal(await picker.locator('a[hreflang='+code+']').getAttribute('href'),code==='tr'?base:'/'+code+base);
+ assert.equal(await page.locator('.site-brand-copy strong').textContent(),'Almanya Pusulası');
+ assert.equal(await page.locator('.footer-brand-name').textContent(),'Almanya Pusulası');
+ assert.equal(await page.locator('.ap-share-page .ap-share-label').textContent(),{tr:'Paylaş',en:'Share',de:'Teilen'}[lang]);
+ assert.equal(await page.locator('.ap-share-page .ap-native').getAttribute('aria-label'),{tr:'Diğer uygulamalarla paylaş',en:'Share with other apps',de:'Mit anderen Apps teilen'}[lang]);
+
  const title=await page.title();
  assert(!/Turkish|Türkisch/.test(title));
  const main=await page.locator('main').innerText();

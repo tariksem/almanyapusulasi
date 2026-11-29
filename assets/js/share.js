@@ -11,6 +11,12 @@
     share:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/></svg>'
   };
 
+  const locale=/^\/en(?:\/|$)/.test(location.pathname)?'en':/^\/de(?:\/|$)/.test(location.pathname)?'de':'tr';
+  const labels={
+    tr:{share:'Paylaş',result:'Sonucunu paylaş',wa:'WhatsApp ile paylaş',tg:'Telegram ile paylaş',other:'Diğer uygulamalarla paylaş',copied:'Kopyalandı',resultText:' sonucum: '},
+    en:{share:'Share',result:'Share your result',wa:'Share via WhatsApp',tg:'Share via Telegram',other:'Share with other apps',copied:'Copied',resultText:' — my result: '},
+    de:{share:'Teilen',result:'Ergebnis teilen',wa:'Über WhatsApp teilen',tg:'Über Telegram teilen',other:'Mit anderen Apps teilen',copied:'Kopiert',resultText:' – mein Ergebnis: '}
+  }[locale];
   const cleanUrl=()=>location.origin+location.pathname;
   const title=()=>{const h=document.querySelector('h1');return (h?h.textContent:document.title.split('|')[0]).trim();};
   const track=(channel,kind)=>{if(typeof window.gtag==='function')window.gtag('event',kind==='result'?'tool_result_share':'content_share',{share_channel:channel,page_path:location.pathname});};
@@ -21,6 +27,7 @@
   function resultMessage(box){
     const path=location.pathname;
     const raw=cleanText(box);
+    if(locale!=='tr')return title()+labels.resultText+raw.slice(0,240)+(raw.length>240?'…':'');
     if(path.includes('/blue-card-uygunluk-kontrolu-2026/')){
       const state=(box.querySelector('h2')||{}).textContent||'Blue Card ön kontrol sonucu';
       const salary=(box.querySelector('.salary-gap')||{}).textContent||'';
@@ -56,11 +63,11 @@
 
   function bar(kind,box){
     const el=document.createElement('div');el.className='ap-share ap-share-'+kind;el.setAttribute('data-ap-share','1');
-    const label=kind==='result'?'Sonucunu paylaş':'Paylaş';
-    el.innerHTML='<span class="ap-share-label">'+label+'</span><button type="button" class="ap-share-btn ap-wa" aria-label="WhatsApp ile paylaş">'+ICONS.whatsapp+'<span>WhatsApp</span></button><button type="button" class="ap-share-btn ap-tg" aria-label="Telegram ile paylaş">'+ICONS.telegram+'<span>Telegram</span></button><button type="button" class="ap-share-btn ap-native" aria-label="Diğer uygulamalarla paylaş">'+ICONS.share+'<span>Paylaş</span></button>';
+    const label=kind==='result'?labels.result:labels.share;
+    el.innerHTML='<span class="ap-share-label">'+label+'</span><button type="button" class="ap-share-btn ap-wa" aria-label="'+labels.wa+'">'+ICONS.whatsapp+'<span>WhatsApp</span></button><button type="button" class="ap-share-btn ap-tg" aria-label="'+labels.tg+'">'+ICONS.telegram+'<span>Telegram</span></button><button type="button" class="ap-share-btn ap-native" aria-label="'+labels.other+'">'+ICONS.share+'<span>'+labels.share+'</span></button>';
     el.querySelector('.ap-wa').onclick=()=>{track('whatsapp',kind);popup('https://wa.me/?text='+encodeURIComponent(textFor(kind,box,'whatsapp')));};
     el.querySelector('.ap-tg').onclick=()=>{track('telegram',kind);const url=sharedUrl('telegram',kind);const txt=textFor(kind,box,'telegram').replace(url,'').trim();popup('https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(txt));};
-    el.querySelector('.ap-native').onclick=async()=>{track('native',kind);const url=sharedUrl('native',kind);const text=textFor(kind,box,'native').replace(url,'').trim();if(navigator.share){try{await navigator.share({title:title(),text:text,url:url});return;}catch(e){if(e&&e.name==='AbortError')return;}}try{await navigator.clipboard.writeText(text+'\n'+url);const span=el.querySelector('.ap-native span');const old=span.textContent;span.textContent='Kopyalandı';setTimeout(()=>span.textContent=old,1600);}catch(_){popup('mailto:?subject='+encodeURIComponent(title())+'&body='+encodeURIComponent(text+'\n'+url));}};
+    el.querySelector('.ap-native').onclick=async()=>{track('native',kind);const url=sharedUrl('native',kind);const text=textFor(kind,box,'native').replace(url,'').trim();if(navigator.share){try{await navigator.share({title:title(),text:text,url:url});return;}catch(e){if(e&&e.name==='AbortError')return;}}try{await navigator.clipboard.writeText(text+'\n'+url);const span=el.querySelector('.ap-native span');const old=span.textContent;span.textContent=labels.copied;setTimeout(()=>span.textContent=old,1600);}catch(_){popup('mailto:?subject='+encodeURIComponent(title())+'&body='+encodeURIComponent(text+'\n'+url));}};
     return el;
   }
 
