@@ -110,12 +110,12 @@ def enhance(path):
         ('property', 'og:image:alt', alt),
         ('name', 'twitter:card', 'summary_large_image'),
         ('name', 'twitter:image', image),
+        ('name', 'twitter:image:alt', alt),
     ]
     if news_match and news_match.group(2) in NEWS_PHOTOS:
         normalized_values.extend([
             ('property', 'og:type', 'article'),
             ('property', 'og:locale', {'tr': 'tr_TR', 'en': 'en_GB', 'de': 'de_DE'}[lang]),
-            ('name', 'twitter:image:alt', alt),
         ])
     for attr, key, value in normalized_values:
         text, did = upsert(text, attr, key, value, replace=True)
