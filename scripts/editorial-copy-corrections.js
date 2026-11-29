@@ -8,6 +8,9 @@ module.exports={
 ['Almanya Stromtarif karşılaştırma 2026: sabit mi dinamik tarife mi?','Almanya elektrik tarifesi rehberi 2026: sabit mi dinamik tarife mi?','Germany electricity tariff guide 2026: fixed or dynamic tariff?','Stromtarif-Ratgeber Deutschland 2026: Festpreis oder dynamischer Tarif?']
 ],
 'brutto-netto-hesaplayici-2026':[
+['2026 vergi tarifesi, 1.230 € Arbeitnehmer-Pauschbetrag ve sosyal sigorta sınırlarına göre yaklaşık bir çalışan maaşı tahmini. Vergi sınıfı ve kişisel durumunuzdaki bütün bordro kesintileri hesaplanmadığı için sonuç karar desteğidir; resmi bordro hesabı değildir.','2026 vergi tarifesi, 1.230 € Arbeitnehmer-Pauschbetrag ve sosyal sigorta sınırlarına göre yaklaşık bir çalışan maaşı tahmini. Vergi sınıfı ve kişisel durumunuzdaki bütün bordro kesintileri hesaplanmadığı için sonuç karar desteğidir; resmi bordro hesabı değildir. Minijob ve Midijob için bu tahmini kullanmayın. Vergi sınıfınıza göre ücret vergisi için şurayı kullanın:','Approximate employee salary estimate based on the 2026 tax scale, the €1,230 standard employee deduction and social insurance limits. Tax classes and all individual payroll deductions are not modelled; this is not an official payroll calculation. Do not use this estimate for a Minijob or Midijob. For wage tax by tax class, use the','Ungefähre Gehaltsschätzung nach dem Steuertarif 2026, dem Arbeitnehmer-Pauschbetrag von 1.230 € und den Sozialversicherungsgrenzen. Steuerklassen und alle individuellen Lohnabzüge sind nicht abgebildet; dies ist keine amtliche Gehaltsabrechnung. Nutzen Sie die Schätzung nicht für Minijobs oder Midijobs. Für die Lohnsteuer nach Steuerklasse nutzen Sie den'],
+[null,'BMF resmî ücret vergisi hesaplayıcısı','official BMF wage tax calculator','amtlichen Lohnsteuerrechner des BMF'],
+
 ['AB Mavi Kart uygunluk kontrolü','Blue Card (AB Mavi Kart) uygunluk kontrolü','EU Blue Card eligibility check','Eignungscheck für die Blaue Karte EU']
 ],
 'embed-araclar':[
