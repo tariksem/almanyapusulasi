@@ -22,7 +22,9 @@ for(const slug of [
   'almanya-emeklilik-hesaplayici-2026',
   'chancenkarte-puan-hesaplayici-2026',
   'blue-card-uygunluk-kontrolu-2026',
-  'brutto-netto-hesaplayici-2026'
+  'brutto-netto-hesaplayici-2026',
+  'en/brutto-netto-hesaplayici-2026',
+  'de/brutto-netto-hesaplayici-2026'
 ]){
   const embed=await worker.fetch(new Request('https://almanyapusulasi.de/'+slug+'/?embed=1'),env);
   assert(embed.headers.get('Content-Security-Policy').includes('https:'),'Allowed tool embed must remain available: '+slug);
