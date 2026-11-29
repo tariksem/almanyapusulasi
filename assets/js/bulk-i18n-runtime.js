@@ -26,7 +26,7 @@
         return leading+result+trailing;
       };
       const processElement=element=>{
-        if(!element||skip.has(element.tagName)||element.closest?.('[data-no-i18n]'))return;
+        if(!element||skip.has(element.tagName)||element.closest?.('[data-no-i18n], .ap-lang-picker'))return;
         for(const name of ['aria-label','placeholder','title','alt'])if(element.hasAttribute&&element.hasAttribute(name))element.setAttribute(name,translate(element.getAttribute(name)));
         if(element.matches&&element.matches('input[type="submit"],input[type="button"],input[type="reset"]'))element.value=translate(element.value);
         if(element.matches&&element.matches('a[href],form[action]')){
@@ -45,7 +45,7 @@
       };
       const processNode=node=>{
         if(node.nodeType===Node.TEXT_NODE){
-          if(!node.parentElement||skip.has(node.parentElement.tagName)||node.parentElement.closest?.('[data-no-i18n]'))return;
+          if(!node.parentElement||skip.has(node.parentElement.tagName)||node.parentElement.closest?.('[data-no-i18n], .ap-lang-picker'))return;
           const next=translate(node.nodeValue);
           if(next!==node.nodeValue)node.nodeValue=next;
           return;
