@@ -81,5 +81,12 @@ module.exports={
 ],
 'almanya-2026-resmi-esikler':[
 ['Kinderzuschlag blokaj ön kontrolü','Kinderzuschlag uygunluk ön kontrolü','Preliminary Kinderzuschlag eligibility check','Kinderzuschlag: Anspruch vorab prüfen']
+],
+'cifte-vatandaslik-turkiye-almanya':[
+["T.C. Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü, yabancı bir devlet vatandaşlığını kazanan Türk vatandaşlarının çok vatandaşlık durumunu bildirebileceğini belirtir. Yurt dışında bildirim dış temsilciliklere yapılabilir. Belgeler ve usul kişisel duruma göre değişebileceğinden başvuru öncesi konsolosluk veya NVI sayfasındaki güncel liste kontrol edilmelidir.","T.C. Konsolosluk Portalı, yabancı bir devlet vatandaşlığını kazanan Türk vatandaşlarının çok vatandaşlık durumunu bildirebileceğini belirtir. Yurt dışında bildirim dış temsilciliklere bizzat veya bu hak için düzenlenmiş özel vekâletname ile yapılır; posta yoluyla başvuru kabul edilmez. Gerekli belgeler kişisel duruma göre değişebileceğinden başvuru öncesi Konsolosluk Portalı’ndaki güncel bilgiler kontrol edilmelidir.","The Republic of Türkiye Consular Portal states that Turkish citizens who acquire citizenship of a foreign state may declare their multiple-citizenship status. Abroad, the declaration must be submitted to a Turkish mission in person or through a person holding a special power of attorney for this purpose; applications by post are not accepted. Because the required documents may vary by individual circumstances, check the current information on the Consular Portal before applying.","Das Konsularportal der Republik Türkiye weist darauf hin, dass türkische Staatsangehörige, die die Staatsangehörigkeit eines ausländischen Staates erwerben, ihre Mehrstaatigkeit melden können. Im Ausland ist die Meldung persönlich bei einer Auslandsvertretung oder durch eine hierfür besonders bevollmächtigte Person einzureichen; Anträge per Post werden nicht angenommen. Da die erforderlichen Unterlagen je nach Einzelfall variieren können, sollten vor der Antragstellung die aktuellen Angaben im Konsularportal geprüft werden."],
+["T.C. NVI — Çok Vatandaşlık","T.C. Dışişleri Bakanlığı Konsolosluk Portalı — Çok vatandaşlık bildirimi","Republic of Türkiye Ministry of Foreign Affairs Consular Portal — multiple-citizenship declaration","Konsularportal des Außenministeriums der Republik Türkiye — Meldung der Mehrstaatigkeit"]
+],
+'kredit-karsilastirma-2026':[
+["Verbraucherzentrale — Kredite und Darlehen","BaFin — Konsumentenkredite vergleichen","BaFin — compare consumer loans","BaFin — Konsumentenkredite vergleichen"]
 ]
 };
