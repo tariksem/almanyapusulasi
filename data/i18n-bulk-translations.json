@@ -32129,8 +32129,8 @@
     },
     "71731bdd8be29a52c115522b": {
       "tr": "Hazır olunca haber ver",
-      "en": "Let me know when you're ready",
-      "de": "Sag mir Bescheid, wenn du bereit bist"
+      "en": "Notify me when it is ready",
+      "de": "Benachrichtigen Sie mich, sobald es so weit ist"
     },
     "fee02379a7ed2700af867af9": {
       "tr": "Yeni kontrol",
@@ -33104,8 +33104,8 @@
     },
     "5bac232c8b106476d0b389e0": {
       "tr": "Doğru durumda doğru Almanca mektubu oluşturun.",
-      "en": "Create the correct German letter in the correct situation.",
-      "de": "Bilden Sie den richtigen deutschen Buchstaben in der richtigen Situation."
+      "en": "Draft the right German letter for your situation.",
+      "de": "Verfassen Sie den passenden Brief auf Deutsch für Ihre Situation."
     },
     "64c20ab0648ad9c941232bc6": {
       "tr": "Ev sahibi, sağlayıcı, makam, okul veya Krankenkasse için yapılandırılmış resmî taslak hazırlayın. Yazdığınız kişisel bilgiler cihazınızdan çıkmaz.",
@@ -33120,12 +33120,12 @@
     "1285783d4620a82195a6c4de": {
       "tr": "1. Mektup türü",
       "en": "1. Letter type",
-      "de": "1. Buchstabentyp"
+      "de": "1. Briefart"
     },
     "78b8db27befc4ed1ea365782": {
       "tr": "Kime ve neden yazıyorsunuz?",
       "en": "Who are you writing to and why?",
-      "de": "An wen schreibst du und warum?"
+      "de": "An wen schreiben Sie und warum?"
     },
     "a4c0eb843bae6499445ac33b": {
       "tr": "Mektup senaryosu",
@@ -33194,8 +33194,8 @@
     },
     "b0e4e5b1f240fc0b1f3d9adb": {
       "tr": "Mektubunuz",
-      "en": "your letter",
-      "de": "Dein Brief"
+      "en": "Your letter",
+      "de": "Ihr Brief"
     },
     "82d644a464610f2ffa293fdc": {
       "tr": "Oluşturulan Almanca mektup",
@@ -33249,8 +33249,8 @@
     },
     "ba59533048ee78b9876a237c": {
       "tr": "Asistan mektubun yapısını ve nötr Almanca ifadeleri hazırlar. Fesih süresi, yasal hak, tazminat veya kesin sonuç uydurmaz; sözleşme ve kurum koşullarını sizin doğrulamanız gerekir.",
-      "en": "The assistant prepares the structure of the letter and neutral German expressions. It does not fabricate a termination period, legal rights, compensation or final outcome; You must verify the contract and institution terms yourself.",
-      "de": "Der Assistent bereitet den Aufbau des Briefes und neutrale deutsche Ausdrücke vor. Es werden keine Kündigungsfrist, keine gesetzlichen Rechte, keine Entschädigung oder kein Endergebnis erfunden; Sie müssen den Vertrag und die Bedingungen der Institution selbst überprüfen."
+      "en": "The assistant prepares the structure of the letter and neutral German phrasing. It does not make up a notice period, legal rights, compensation or a final outcome; you must verify the contract and the institution’s terms yourself.",
+      "de": "Der Assistent bereitet den Aufbau des Briefes und neutrale deutsche Formulierungen vor. Er erfindet keine Kündigungsfrist, keine gesetzlichen Ansprüche, keine Entschädigung und kein Ergebnis; Vertrag und Bedingungen der Institution müssen Sie selbst prüfen."
     },
     "f0776a47200d991d2667d499": {
       "tr": "Yerel üretim",
@@ -33599,8 +33599,8 @@
     },
     "c9d9c1b36449f428905462b6": {
       "tr": "Almanya 2026 resmî eşikler: tek sayfada doğrulanmış veri merkezi",
-      "en": "Germany 2026 official thresholds: verified data center in one page",
-      "de": "Offizielle Schwellenwerte für Deutschland 2026: Verifiziertes Rechenzentrum auf einer Seite"
+      "en": "Official thresholds in Germany for 2026: verified reference data on one page",
+      "de": "Amtliche Grenzwerte in Deutschland 2026: geprüfte Daten auf einer Seite"
     },
     "c873c7fe68bcd3119d6cc862": {
       "tr": "Bu sayfa sık kullanılan 2026 rakamlarını ikincil bloglardan değil,",
@@ -36789,8 +36789,8 @@
     },
     "03cea743793d2cfcf4754930": {
       "tr": "Önce banka profilinizi çıkarın; sonra hesapları aynı maliyet çerçevesinde karşılaştırın.",
-      "en": "First, extract your bank profile; then compare the accounts within the same cost framework.",
-      "de": "Extrahieren Sie zunächst Ihr Bankprofil. Vergleichen Sie dann die Konten im gleichen Kostenrahmen."
+      "en": "First identify your banking needs, then compare the accounts using the same cost criteria.",
+      "de": "Ermitteln Sie zunächst Ihren Bedarf und vergleichen Sie dann die Konten anhand derselben Kostenkriterien."
     },
     "09946a503c2366e925ead806": {
       "tr": "“Ücretsiz hesap” etiketine değil, kullanımınıza göre toplam maliyete bakın. Aylık ücret, kart, ATM, nakit, yurtdışı kullanım ve Dispo birlikte değerlendirilmelidir.",
@@ -40400,7 +40400,7 @@
     "06d979523a6e33e0bcd619e6": {
       "tr": "Almanya'dan Türkiye'ye Arabayla Gitmek: Uzun Yol Rehberi",
       "en": "Driving from Germany to Türkiye: Long Distance Guide",
-      "de": "Mit dem Auto von Deutschland in die Türkei: Fernführer"
+      "de": "Mit dem Auto von Deutschland in die Türkei: Ratgeber für die Fernreise"
     },
     "4dfbcf018446e2be7833975f": {
       "tr": "Almanya'dan Türkiye'ye arabayla gitmek isteyenler için rota, mola, belge, güvenlik ve yabancı plakalı araçla giriş (185/730 gün) rehberi.",
@@ -42129,8 +42129,8 @@
     },
     "58a9e832540553bd768fcda3": {
       "tr": "Almanya'da yalnızca okumayın: kararınızı araçlarla netleştirin.",
-      "en": "Don't just study in Germany: clarify your decision with the tools.",
-      "de": "Studieren Sie nicht nur in Deutschland: Klären Sie Ihre Entscheidung mit den Tools."
+      "en": "Do not just read about life in Germany: use our tools to make an informed decision.",
+      "de": "Lesen Sie nicht nur über das Leben in Deutschland: Nutzen Sie unsere Tools für fundierte Entscheidungen."
     },
     "91114259cf4c5c94e64dbe20": {
       "tr": "Göç, iş, maaş, vergi, sigorta, banka, kredi, internet, kira ve aile konularında ücretsiz araçları kullanın; yalnız ihtiyacınız varsa ilgili karşılaştırmaya geçin.",
@@ -42439,8 +42439,8 @@
     },
     "5fbfdfac612094b25e64a4ef": {
       "tr": "Arbeitslosengeld 2026: İşiniz bittiğinde hangi adımları hangi sırayla atmalısınız?",
-      "en": "Arbeitslosengeld 2026: Which steps should you take and in what order when you are finished?",
-      "de": "Arbeitslosengeld 2026: Wenn Sie fertig sind, welche Schritte sollten Sie in welcher Reihenfolge unternehmen?"
+      "en": "Arbeitslosengeld 2026: What steps should you take, and in what order, when your employment ends?",
+      "de": "Arbeitslosengeld 2026: Welche Schritte sollten Sie in welcher Reihenfolge unternehmen, wenn Ihr Arbeitsverhältnis endet?"
     },
     "72be32490920be5a5e10518a": {
       "tr": "Son güncelleme: Eylül 2026 · Okuma süresi: 8 dakika",
@@ -42479,8 +42479,8 @@
     },
     "cda63c4393b337d0b7f35f1e": {
       "tr": "Arbeitsuchendmeldung işinizin biteceğini önceden bildirir. Bundesagentur für Arbeit, bitiş tarihi biliniyorsa en geç 3 ay önce; daha kısa sürede öğrenilmişse 3 gün içinde bildirim yapılmasını ister. Arbeitslosmeldung ise işsizliğin fiilen başladığı döneme ilişkindir ve Arbeitslosengeld için temel şartlardan biridir.",
-      "en": "Arbeitsuchendmeldung foretells that your work will be finished. Bundesagentur für Arbeit, at least 3 months in advance if the expiry date is known; If it is learned in a shorter time, it requests notification within 3 days. Arbeitslosmeldung relates to the period when unemployment actually begins and is one of the basic conditions for Arbeitslosengeld.",
-      "de": "Die Arbeitssuchendmeldung sagt voraus, dass Ihre Arbeit beendet sein wird. Bundesagentur für Arbeit, wenn das Enddatum bekannt ist, spätestens 3 vor Monaten; Wenn es in kürzerer Zeit gelernt wird, fordert 3 eine Benachrichtigung innerhalb des Tages an. Die Arbeitslosmeldung bezieht sich auf den Zeitpunkt des tatsächlichen Beginns der Arbeitslosigkeit und ist eine der Grundvoraussetzungen für den Bezug von Arbeitslosengeld."
+      "en": "The Arbeitsuchendmeldung informs the agency in advance that your employment will end. The Bundesagentur für Arbeit asks for it at least 3 months in advance if the end date is known, or within 3 days if you learn of it at shorter notice. The Arbeitslosmeldung relates to the point when unemployment actually begins and is one of the basic requirements for Arbeitslosengeld.",
+      "de": "Die Arbeitsuchendmeldung teilt der Agentur im Voraus mit, dass Ihr Beschäftigungsverhältnis enden wird. Die Bundesagentur für Arbeit verlangt sie spätestens 3 Monate vorher, wenn das Enddatum bekannt ist, oder innerhalb von 3 Tagen, wenn Sie später davon erfahren. Die Arbeitslosmeldung bezieht sich auf den Zeitpunkt, zu dem die Arbeitslosigkeit tatsächlich beginnt, und ist eine der Grundvoraussetzungen für den Bezug von Arbeitslosengeld."
     },
     "8e6fdf4f57eab2d7cffffb5e": {
       "tr": "Arbeitslosmeldung ne zaman yapılmalı?",
@@ -42850,7 +42850,7 @@
     "f9d35c7d54abd1244ff1e759": {
       "tr": "Almanya'da banka hesabı açmak için SCHUFA gerekli mi?",
       "en": "Is SCHUFA required to open a bank account in Germany?",
-      "de": "Muss die SCHUFA ein Bankkonto in Deutschland eröffnen?"
+      "de": "Braucht man für die Eröffnung eines Bankkontos in Deutschland eine SCHUFA-Auskunft?"
     },
     "c9cb1dd201a6a74105d13e74": {
       "tr": "Son doğrulama: 12 Eylül 2026 · Kaynak: BaFin",
@@ -43049,8 +43049,8 @@
     },
     "bb30fd90f826c90d95d80432": {
       "tr": "Önce banka profilinizi çıkarın, sonra gerçek Girokonto tekliflerini aynı sayfada karşılaştırın.",
-      "en": "First extract your bank profile, then compare real Girokonto offers on the same page.",
-      "de": "Extrahieren Sie zunächst Ihr Bankprofil und vergleichen Sie dann auf derselben Seite echte Girokonto-Angebote."
+      "en": "First identify your banking needs, then compare current-account offers on the same page.",
+      "de": "Ermitteln Sie zunächst Ihren Bedarf und vergleichen Sie dann Girokonto-Angebote auf derselben Seite."
     },
     "a15f38856a874dfe9d48b2f1": {
       "tr": "8 kısa soruya cevap verin.",
@@ -45100,7 +45100,7 @@
     "2f0eb8a6928018813785974b": {
       "tr": "Almanya–Türkiye çifte vatandaşlık 2026: kimler başvurabilir?",
       "en": "Germany–Türkiye dual citizenship 2026: who can apply?",
-      "de": "Wer kann die doppelte Staatsbürgerschaft Deutschland-Türkei 2026: beantragen?"
+      "de": "Doppelte Staatsangehörigkeit Deutschland–Türkei 2026: Wer kann einen Antrag stellen?"
     },
     "6c4240135c6515a566808814": {
       "tr": "Almanya'da genel Einbürgerung yolu 2026 itibarıyla en erken beş yıllık yasal ve olağan ikametten sonra açılır; üç yıllık “Turbo-Einbürgerung” yolu 30 Ekim 2025'te kaldırıldı. Başvuru için yalnızca süre yetmez: uygun oturum statüsü, B1 düzeyi Almanca, hukuk ve toplum bilgisi, kimlik tespiti ve diğer yasal şartlar birlikte değerlendirilir.",
@@ -46604,8 +46604,8 @@
     },
     "f95241dcc874ee1205587460": {
       "tr": "Türkçe Almanya araçlarını kendi sitenizde ücretsiz yayınlayın",
-      "en": "Publish Turkish Germany vehicles on your own site for free",
-      "de": "Veröffentlichen Sie kostenlos türkische Deutschland-Fahrzeuge auf Ihrer eigenen Website"
+      "en": "Embed our Turkish-language tools for life in Germany on your website for free.",
+      "de": "Binden Sie unsere türkischsprachigen Tools für den Alltag in Deutschland kostenlos auf Ihrer Website ein."
     },
     "716e57a020d68a291ad0bd6e": {
       "tr": "Almanya'da yaşayan veya Almanya'ya gelmeyi planlayan Türkçe konuşanlara içerik üreten dernekler, bloglar, öğrenci toplulukları, eğitim kurumları ve danışmanlık merkezleri Almanya Pusulası araçlarını ücretsiz kullanabilir. Hazır iframe kodunu eklemeniz yeterlidir.",
@@ -61925,7 +61925,7 @@
     "5c2a6f6ff1765c2fa72b9b20": {
       "tr": "Lohnsteuerhilfeverein 2026: 1 Eylül'den sonra kimler yararlanabilir?",
       "en": "Lohnsteuerhilfeverein 2026: Who can benefit after September 1?",
-      "de": "Lohnsteuerhilfeverein 2026: 1 Wer kann nach September profitieren?"
+      "de": "Lohnsteuerhilfeverein 2026: Wer kann die Leistungen nach dem 1. September nutzen?"
     },
     "abf1268ed2363f4618b99027": {
       "tr": "Son doğrulama: 6 Eylül 2026 · Kaynak: Bundesregierung / Bundesfinanzministerium",
@@ -66119,8 +66119,8 @@
     },
     "fd1c0c4c19cc9045eb72b4e1": {
       "tr": "PKV 2026: özel sağlık sigortası teklifini imzalamadan nasıl karşılaştırırsınız?",
-      "en": "PKV 2026: how to compare private health insurance offer without signing?",
-      "de": "Wie vergleicht man ein PKV 2026: Angebot einer privaten Krankenversicherung ohne Unterschrift?"
+      "en": "Private health insurance (PKV) 2026: How do you compare an offer before signing?",
+      "de": "Private Krankenversicherung (PKV) 2026: Wie vergleichen Sie ein Angebot vor der Unterschrift?"
     },
     "ae28951f087871699ab5f17b": {
       "tr": "PKV kararı yalnız bugünkü aylık prime göre verilmemelidir.",
@@ -67344,8 +67344,8 @@
     },
     "017e3cbf2d4426ec5b8d388a": {
       "tr": "Risikolebensversicherung: önce ne kadar teminata ihtiyacınız olduğunu hesaplayın",
-      "en": "Riskolebensversicherung: first calculate how much cover you need",
-      "de": "Riskolebensversicherung: Berechnen Sie zunächst, wie viel Deckung Sie benötigen"
+      "en": "Term life insurance: first calculate how much cover you need",
+      "de": "Risikolebensversicherung: Berechnen Sie zunächst die benötigte Versicherungssumme."
     },
     "99fa82c3c67cb055caa2f079": {
       "tr": "Önce ölüm halinde oluşacak finansal açığı hesaplayın, sonra poliçe süresini belirleyin, en son teklifleri karşılaştırın. Risikolebensversicherung birikim ürünü değildir; sözleşme süresi içinde sigortalı kişinin ölümü halinde belirlenen ölüm teminatını öder.",
@@ -68675,7 +68675,7 @@
     "2084518e04b4a7dc1ac6163d": {
       "tr": "SCHUFA skorunu yükseltmek: 12 kriteri doğru sırayla kullanın",
       "en": "Increasing the SCHUFA score: use the 12 criteria in the correct order",
-      "de": "SCHUFA-Score erhöhen: Kriterien 12 in der richtigen Reihenfolge verwenden"
+      "de": "SCHUFA-Score verbessern: 12 Kriterien in der richtigen Reihenfolge prüfen"
     },
     "44ebe84deeb4b28a5be8db5f": {
       "tr": "SCHUFA skorunu belirli sayıda puan ve belirli sürede yükseltmenin garantili yolu yoktur. En doğru sıra: önce verinin doğru olduğunu kontrol etmek, hataları düzeltmek, sonra yeni skorun açıkladığı kriterlerde kontrol edebildiğiniz davranışları yönetmektir.",
@@ -69279,8 +69279,8 @@
     },
     "5e7f4078069631aa42d0694f": {
       "tr": "Hangi şehir daha ucuz değil; hangi şehirde size daha fazla para kalıyor?",
-      "en": "Which city is not cheaper? In which city do you have more money?",
-      "de": "Welche Stadt ist nicht günstiger? In welcher Stadt hast du mehr Geld?"
+      "en": "Which city leaves you with more money, rather than simply having lower prices?",
+      "de": "Entscheidend ist nicht, welche Stadt günstiger ist, sondern wo Ihnen mehr Geld übrig bleibt."
     },
     "8e5026535c69ab35b251d21d": {
       "tr": "Üç şehir adayını kendi gerçek teklif ve giderlerinizle karşılaştırın. Araç güncel kira fiyatı uydurmaz; sizin girdiğiniz Warmmiete, net gelir ve sabit giderleri kullanır.",
@@ -70409,13 +70409,13 @@
     },
     "f3a626d8f7cb5a224a59728f": {
       "tr": "Almanya Sigorta Rehberi 2026 | Hangi Sigorta Gerekli?",
-      "en": "Germany Insurance Guide 2026 | What Insurance is Required?",
-      "de": "Deutschland Versicherungsführer 2026 | Welche Versicherung ist erforderlich?"
+      "en": "Germany Insurance Guide 2026 | Which Insurance Do You Need?",
+      "de": "Versicherungsratgeber Deutschland 2026 | Welche Versicherung brauchen Sie?"
     },
     "7fbc59da92d4e04f759a143f": {
       "tr": "Almanya sigorta rehberi 2026: Haftpflicht, Hausrat, Rechtsschutz, BU, Kfz, PKV, Unfall, Risikoleben ve seyahat sağlık sigortalarında risk bazlı seçim.",
       "en": "Germany insurance guide 2026: Risk-based selection in Haftpflicht, Hausrat, Rechtsschutz, BU, Kfz, PKV, Unfall, Risikoleben and travel health insurance.",
-      "de": "Versicherungsführer Deutschland 2026: Risikobasierte Auswahl in den Bereichen Haftpflicht, Hausrat, Rechtsschutz, BU, Kfz, PKV, Unfall, Risikoleben und Reisekrankenversicherung."
+      "de": "Versicherungsratgeber Deutschland 2026: Risikobasierte Auswahl bei Haftpflicht, Hausrat, Rechtsschutz, BU, Kfz, PKV, Unfall, Risikoleben und Reisekrankenversicherung."
     },
     "c7843f90d76e04a6cbc3a182": {
       "tr": "Sigorta Rehberi + Karar Motoru",
@@ -70424,8 +70424,8 @@
     },
     "035eca91937a1cde2ef3acc6": {
       "tr": "Almanya'da her sigortayı almayın. Önce hangi büyük riski taşıyamayacağınızı belirleyin.",
-      "en": "Do not buy any insurance in Germany. First determine which major risk you cannot take.",
-      "de": "Schließen Sie in Deutschland keine Versicherung ab. Stellen Sie zunächst fest, welches große Risiko Sie nicht eingehen dürfen."
+      "en": "Do not buy every insurance policy in Germany. First identify the major risks you cannot afford to cover yourself.",
+      "de": "Schließen Sie nicht jede Versicherung ab. Ermitteln Sie zunächst, welche großen Risiken Sie finanziell nicht selbst tragen können."
     },
     "fddba7987bc10410ea5d8f69": {
       "tr": "Sigorta seçimini ürün isimlerinden değil, olası zararın bütçenizi ne kadar sarsacağından başlatın. Üçüncü kişiye verilen büyük zarar, çalışma gelirinin kaybı, ev/araç kaybı, sağlık ve hukuki uyuşmazlık risklerini ayrı ayrı değerlendirin.",
@@ -70625,7 +70625,7 @@
     "b2d1b18a9fec3a2358d17b4d": {
       "tr": "PKV tarifesinde Selbstbehalt, sağlık soruları, aile yapısı ve uzun vadeli prim riskini karşılaştırın.",
       "en": "Compare Selbstbehalt, health questions, family structure and long-term premium risk in the PKV tariff.",
-      "de": "Vergleichen Sie Selbstverhalten, Gesundheitsfragen, Familienstruktur und langfristiges Prämienrisiko im PKV-Tarif."
+      "de": "Vergleichen Sie Selbstbehalt, Gesundheitsfragen, Familienstruktur und langfristiges Beitragsrisiko im PKV-Tarif."
     },
     "e9544bfcc366be1630fc7388": {
       "tr": "Krankenzusatz",
@@ -70759,7 +70759,7 @@
     },
     "9b9223c5ed76e945a761f6c6": {
       "tr": "Sigorta, küçük ve sık giderleri mutlaka sigortalamak için değil; kendi bütçenizin taşıyamayacağı büyük riskleri transfer etmek için en değerlidir.",
-      "en": "Insurance is not necessarily for insuring small and frequent expenses; It is most valuable for transferring large risks that your own budget cannot bear.",
+      "en": "Insurance is not necessarily meant to cover small, frequent expenses. It is most valuable for transferring large risks that your own budget cannot absorb.",
       "de": "Eine Versicherung dient nicht unbedingt dazu, kleine und häufige Ausgaben abzusichern. Es ist am wertvollsten für die Übertragung großer Risiken, die Ihr eigenes Budget nicht tragen kann."
     },
     "a66d01811e660308de14ce54": {
@@ -72254,8 +72254,8 @@
     },
     "a1c6927dd38e1c0cd237371d": {
       "tr": "Almanya'da Stromanbieter değiştirme 2026: 24 saat kuralı",
-      "en": "Stromanbieter replacement in Germany 2026: 24 hour rule",
-      "de": "Stromanbieter Ersatz 2026: 24 Zeitregel in Deutschland"
+      "en": "Switching electricity providers in Germany 2026: the 24-hour rule",
+      "de": "Stromanbieter wechseln in Deutschland 2026: Die 24-Stunden-Regel"
     },
     "8d80d9dd56b977ba5ed7e36d": {
       "tr": "Almanya'da elektrik sağlayıcısı gerçekten 24 saatte değişir mi?",
@@ -72265,7 +72265,7 @@
     "882ffc8bc42af308c5b37b57": {
       "tr": "24 saat kuralı teknik tedarikçi değişim sürecini ifade eder. Mevcut sözleşmenin fesih süresi ve minimum sözleşme süresi ortadan kalkmaz.",
       "en": "The 24-hour rule refers to the technical supplier change process. The termination period and minimum contract period of the existing contract do not disappear.",
-      "de": "Die Stundenregel 24 bezieht sich auf den technischen Lieferantenwechselprozess. Die Kündigungsfrist und Mindestvertragslaufzeit des bestehenden Vertrages entfallen nicht."
+      "de": "Die 24-Stunden-Regel bezieht sich auf den technischen Wechselprozess zwischen Lieferanten. Die Kündigungsfrist und die Mindestvertragslaufzeit des bestehenden Vertrags entfallen dadurch nicht."
     },
     "2d668d45566ecc3784f6e1a1": {
       "tr": "Stromanbieter değiştirmek ücretli mi?",
@@ -72289,13 +72289,13 @@
     },
     "47573ac85da4c5df6c9a388b": {
       "tr": "Stromanbieter Değiştirme 2026 | 24 Saat Kuralı",
-      "en": "Stromanbieter Replacement 2026 | 24 Hour Rule",
-      "de": "Stromanbieter Ersatz 2026 | 24 Zeitregel"
+      "en": "Switching Electricity Providers 2026 | The 24-Hour Rule",
+      "de": "Stromanbieter wechseln 2026 | Die 24-Stunden-Regel"
     },
     "4441deeda2844e729a0aaafd": {
       "tr": "Almanya'da Stromanbieter değiştirme 2026: 24 saatlik teknik geçiş, Kündigungsfrist, taşınma, sayaç, Grundversorgung ve doğru tarife seçimi.",
-      "en": "Stromanbieter replacement in Germany 2026: 24-hour technical transition, Kündigungsfrist, relocation, metering, Grundversorgung and choosing the right tariff.",
-      "de": "Stromanbieteraustausch in Deutschland 2026: 24 Stundentechnischer Pass, Kündigungsfrist, Umzug, Messung, Grundversorgung und Auswahl des richtigen Tarifs."
+      "en": "Switching electricity providers in Germany 2026: 24-hour technical switch, Kündigungsfrist, moving, meter, Grundversorgung and choosing the right tariff.",
+      "de": "Stromanbieter wechseln in Deutschland 2026: technischer Wechsel in 24 Stunden, Kündigungsfrist, Umzug, Zähler, Grundversorgung und Wahl des passenden Tarifs."
     },
     "54ae4c8a0de2be07afb9a6bb": {
       "tr": "Elektrik · 2026",
@@ -72304,8 +72304,8 @@
     },
     "9ebd80ed0d8720d715b43982": {
       "tr": "Stromanbieter değiştirme 2026: 24 saat kuralı nasıl çalışıyor?",
-      "en": "Stromanbieter replacement 2026: How does the 24 hour rule work?",
-      "de": "Stromanbieter Ersatz 2026: 24 Wie funktioniert die Stundenregel?"
+      "en": "Switching electricity providers in 2026: How does the 24-hour rule work?",
+      "de": "Stromanbieter wechseln 2026: Wie funktioniert die 24-Stunden-Regel?"
     },
     "d09e046dcd90a6c5f67de210": {
       "tr": "6 Haziran 2025'ten beri elektrik tedarikçisinin",
@@ -72339,8 +72339,8 @@
     },
     "293045e637d4f7c66cc52a92": {
       "tr": "“24 saat” teknik veri/değişim sürecidir; sözleşmenizin kalan süresini silmez. Önce Kündigungsfrist'i kontrol edin, sonra yeni sağlayıcıyı seçin.",
-      "en": "“24 hour” is the technical data/change process; It does not delete the remaining term of your contract. Check Kündigungsfrist first, then choose the new provider.",
-      "de": "„24 Stunden“ sind technische Daten/Änderungsprozess; Die Restlaufzeit Ihres Vertrages wird dadurch nicht gelöscht. Prüfen Sie zunächst die Kündigungsfrist und wählen Sie dann den neuen Anbieter aus."
+      "en": "The “24 hours” refers to the technical switching process; it does not cancel the remaining term of your contract. Check the Kündigungsfrist first, then choose the new provider.",
+      "de": "Die „24 Stunden“ betreffen den technischen Wechselprozess; die Restlaufzeit Ihres Vertrags wird dadurch nicht aufgehoben. Prüfen Sie zunächst die Kündigungsfrist und wählen Sie dann den neuen Anbieter aus."
     },
     "d833d6cce75327a25317a8aa": {
       "tr": "24 saatlik Stromanbieterwechsel tam olarak nedir?",
@@ -72469,8 +72469,8 @@
     },
     "254c6a4b08b7218312b97bd5": {
       "tr": "Hayır. Teknik değişim hızlandı; mevcut sözleşmenin fesih şartları aynen devam eder.",
-      "en": "No. Technical change accelerated; The termination conditions of the current contract remain the same.",
-      "de": "Nein. Technischer Wandel beschleunigt; Die Kündigungsbedingungen des aktuellen Vertrages bleiben bestehen."
+      "en": "No. The technical switch has become faster; the termination conditions of the current contract remain unchanged.",
+      "de": "Nein. Der technische Wechsel ist schneller geworden; die Kündigungsbedingungen des bestehenden Vertrags bleiben unverändert."
     },
     "8e61c09059dd799b6bf6ee53": {
       "tr": "Geçiş sırasında elektrik kesilir mi?",
@@ -73750,7 +73750,7 @@
     "6395eff53d1e0a0d9f42bf15": {
       "tr": "Önce bağlantı türünü seçin, sonra 24 aylık gerçek maliyeti karşılaştırın.",
       "en": "First choose the connection type, then compare the actual cost for 24 months.",
-      "de": "Wählen Sie zunächst den Verbindungstyp aus und vergleichen Sie dann die tatsächlichen monatlichen Kosten von 24."
+      "de": "Wählen Sie zuerst die Anschlussart und vergleichen Sie dann die tatsächlichen Gesamtkosten über 24 Monate."
     },
     "f87a13c19ebd7b8d79d5e4b0": {
       "tr": "DSL, Kabel ve Glasfaser arasında kullanım profilinize göre karar verin; ardından sözleşme süresi, aktivasyon, router ve indirimleri tek toplam maliyette değerlendirin.",
@@ -73800,7 +73800,7 @@
     "717ff029b9d94881b9a798bc": {
       "tr": "Adres uygunluğu, hız, kampanyalı aylar, router, aktivasyon ve 24 aylık toplam maliyeti aynı çerçevede karşılaştırın.",
       "en": "Compare address availability, speed, promotional months, router, activation and 24-month total cost in the same framework.",
-      "de": "Vergleichen Sie Adressverfügbarkeit, Geschwindigkeit, Aktionsmonate, Router, Aktivierung und 24 monatliche Gesamtkosten im gleichen Rahmen."
+      "de": "Vergleichen Sie Adressverfügbarkeit, Geschwindigkeit, Aktionsmonate, Router, Aktivierung und die Gesamtkosten über 24 Monate im gleichen Rahmen."
     },
     "42242b3a36dfeea2ff615164": {
       "tr": "Hane, homeoffice, streaming/oyun ve önceliklerinize göre DSL, Kabel veya Glasfaser seçeneklerinden hangisini önce incelemeniz gerektiğini bulun.",
@@ -73834,8 +73834,8 @@
     },
     "de7222245f8ddfe20e44856b": {
       "tr": "24/12 ay kuralı, otomatik uzama, taşınma ve Sonderkündigung noktaları.",
-      "en": "24/12 month rule, automatic extension, relocation and Sonderkündigung points.",
-      "de": "24/12 Mondregel, automatische Verlängerung, Umzugs- und Sonderkündigungspunkte."
+      "en": "Rules on 24- and 12-month terms, automatic renewal, moving and Sonderkündigung points.",
+      "de": "Regelungen zu 24 bzw. 12 Monaten, automatische Verlängerung, Umzugs- und Sonderkündigungspunkte."
     },
     "0f76e3231042baff9fd300b2": {
       "tr": "İnternet Yavaşsa Haklarınız",
@@ -74134,8 +74134,8 @@
     },
     "b3baf024359d485f8a79f657": {
       "tr": "Türkiye-Almanya Emeklilik İlişkisi: Prim, Hizmet ve Kurumlar",
-      "en": "Türkiye-Germany Pension Relationship: Premiums, Services and Institutions",
-      "de": "Rentenbeziehung zwischen der Türkei und Deutschland: Prämien, Dienstleistungen und Institutionen"
+      "en": "Pensions in Türkiye and Germany: contributions, insurance periods and institutions",
+      "de": "Rente in der Türkei und Deutschland: Beiträge, Versicherungszeiten und zuständige Stellen"
     },
     "4642e046bafa771452b94288": {
       "tr": "Türkiye-Almanya sosyal güvenlik anlaşması: sigortalılık sürelerinin birlikte değerlendirilmesi, ayrı maaş hesabı, başvuru kuralı ve Türk priminin Alman emekliliğine etkisi.",
@@ -74259,8 +74259,8 @@
     },
     "3cb835ed724b41b54b64bdcd": {
       "tr": "Türkiye'den Emekli Olup Almanya'da Yaşamak",
-      "en": "Retiring from Türkiye and Living in Germany",
-      "de": "Rückzug aus der Türkei und Leben in Deutschland"
+      "en": "Living in Germany while receiving a pension from Türkiye",
+      "de": "Mit einer Rente aus der Türkei in Deutschland leben"
     },
     "4a6c28650a6674e6615d90dd": {
       "tr": "Türkiye'den emekli maaşı alırken Almanya'da yaşamak: sosyal güvenlik anlaşması, ayrı maaş hesabı, DBA vergi çerçevesi, KVdR ve bildirim.",
@@ -74269,8 +74269,8 @@
     },
     "b1df74c19633f47e3589cccc": {
       "tr": "Türkiye'den emekli olup Almanya'da yaşamak mümkündür; ancak bu, yalnızca maaşın bankaya yatmasından ibaret değildir. Almanya'da ikamet, vergi, sağlık sigortası ve sosyal güvenlik açısından bazı bildirim ve değerlendirme konuları ortaya çıkar. Genel bakış için",
-      "en": "It is possible to retire from Türkiye and live in Germany; However, this is not just about depositing the salary into the bank. In Germany, some reporting and evaluation issues arise in terms of residence, tax, health insurance and social security. For an overview",
-      "de": "Es ist möglich, sich aus der Türkei zurückzuziehen und in Deutschland zu leben; Dabei geht es jedoch nicht nur um die Einzahlung des Gehalts auf die Bank. In Deutschland ergeben sich einige Melde- und Bewertungsprobleme hinsichtlich des Wohnsitzes, der Steuern, der Krankenversicherung und der Sozialversicherung. Für einen Überblick"
+      "en": "It is possible to live in Germany while receiving a pension from Türkiye. However, this is not just a matter of the pension being paid into a bank account. In Germany, some reporting and assessment issues arise in connection with residence, taxes, health insurance and social security. For an overview",
+      "de": "Es ist möglich, mit einer Rente aus der Türkei in Deutschland zu leben. Das erschöpft sich jedoch nicht darin, dass die Rente auf ein Bankkonto überwiesen wird. In Deutschland ergeben sich einige Melde- und Prüfpflichten hinsichtlich Wohnsitz, Steuern, Krankenversicherung und Sozialversicherung. Für einen Überblick"
     },
     "4db88348898088e04a7286f3": {
       "tr": "Almanya-Türkiye sosyal güvenlik anlaşması",
@@ -74969,8 +74969,8 @@
     },
     "e82557a6e3b4e9173c3b53b4": {
       "tr": "Türkiye Yolu Maliyeti: Yakıt, Vinyet, Otoyol ve Mola Giderleri",
-      "en": "Türkiye Road Cost: Fuel, Vignette, Highway and Break Expenses",
-      "de": "Straßenkosten in der Türkei: Kraftstoff-, Vignetten-, Autobahn- und Pausenkosten"
+      "en": "Cost of driving to Türkiye: fuel, vignettes, tolls and rest stops",
+      "de": "Kosten der Autofahrt in die Türkei: Kraftstoff, Vignetten, Maut und Pausen"
     },
     "8f420ad48c813176cfbe16ea": {
       "tr": "Almanya'dan Türkiye'ye arabayla: 2026 Avusturya, Slovenya, Macaristan ve Bulgaristan vinyet ücretleri, Sırbistan-Hırvatistan gişe sistemi ve yakıt maliyeti planlama.",
