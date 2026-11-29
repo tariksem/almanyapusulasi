@@ -74,6 +74,8 @@
     if(document.querySelector('.ap-share-page'))return;
     const root=document.querySelector('main article,main .article,.article-wrap article,.hero .container,main');if(!root)return;
     const h1=root.querySelector('h1')||document.querySelector('h1');const el=bar('page');
+    // Portal sharing stays available, but never inject interactive buttons inside a headline link.
+    if(root.matches('main.ap-news-v3')){el.classList.add('ap-home-share');root.appendChild(el);return;}
     const isHome=location.pathname==='/'||location.pathname==='/index.html';
     if(isHome){
       el.classList.add('ap-home-share');

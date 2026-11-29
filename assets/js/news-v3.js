@@ -14,7 +14,7 @@ if(slider){
  const prev=slider.querySelector(".news-slider-prev"),next=slider.querySelector(".news-slider-next"),pause=slider.querySelector(".news-slider-pause"),controls=slider.querySelector(".news-slider-controls"),count=slider.querySelector(".news-slider-count"),stage=slider.querySelector(".news-slider-stage");
  if(slides.length>1){
   let index=0,playing=!window.matchMedia("(prefers-reduced-motion: reduce)").matches,hover=false,focused=false,touchX=null,touchY=null;
-  const toggle=()=>{pause.textContent=playing?"Ⅱ":"▶";pause.setAttribute("aria-label",playing?slider.dataset.sliderPause:slider.dataset.sliderPlay);};
+  const toggle=()=>{pause.textContent=playing?"Ⅱ":"▶";pause.dataset.playing=String(playing);pause.setAttribute("aria-label",playing?slider.dataset.sliderPause:slider.dataset.sliderPlay);};
   const show=(i,manual=false)=>{index=(i+slides.length)%slides.length;slides.forEach((slide,n)=>slide.hidden=n!==index);dots.forEach((dot,n)=>{if(n===index)dot.setAttribute("aria-current","true");else dot.removeAttribute("aria-current");});count.setAttribute("aria-live",manual?"polite":"off");count.textContent=slider.dataset.sliderLabel+" "+(index+1)+" / "+slides.length;};
   const manual=i=>{playing=false;toggle();show(i,true);};
   [prev,next,pause,controls,count].forEach(el=>el.hidden=false);
@@ -51,5 +51,5 @@ function apply(){
 }
 search.addEventListener("input",apply);
 select.addEventListener("change",apply);
-keys.forEach((key,i)=>{const b=document.createElement("button");b.type="button";b.textContent=labels[i]||key;b.setAttribute("aria-pressed",String(i===0));b.addEventListener("click",()=>{for(const x of nav.querySelectorAll("button"))x.setAttribute("aria-pressed",String(x===b));topic=key;if(key!=="local")select.value="";apply();});nav.append(b);});nav.append(select,search);
+keys.forEach((key,i)=>{const b=document.createElement("button");b.type="button";b.textContent=labels[i]||key;b.setAttribute("aria-pressed",String(i===0));b.addEventListener("click",()=>{for(const x of nav.querySelectorAll("button"))x.setAttribute("aria-pressed",String(x===b));topic=key;if(key!=="local")select.value="";apply();});nav.append(b);});(main.querySelector(".news-hero-actions")||nav).append(select,search);
 })();
