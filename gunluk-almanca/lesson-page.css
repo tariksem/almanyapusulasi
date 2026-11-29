@@ -1,0 +1,26 @@
+.lesson-panel > section + section { margin-block-start: 22px; }
+.lesson-nav a[aria-current="page"] {
+  background: var(--background);
+  color: var(--navy);
+  font-weight: 700;
+  box-shadow: inset 3px 0 var(--gold);
+}
+.lesson-examples {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+.lesson-examples :is(th, td) {
+  width: 50%;
+  padding: 7px 13px;
+  text-align: start;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.lesson-exercises li + li { margin-block-start: 12px; }
+.lesson-exercises summary {
+  cursor: pointer;
+  color: var(--blue);
+  font-weight: 700;
+}
