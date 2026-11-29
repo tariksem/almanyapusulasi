@@ -19,7 +19,13 @@ for(const lang of ['tr','en','de']){
  assert.equal(new Set(slideLinks.map(m=>m[2])).size,slideLinks.length,lang+': duplicate headlines');
  slideLinks.forEach((m,i)=>{assert.equal(Number(m[1]),i);assert.equal(Boolean(m[3]),i!==0);assert.ok(portal.includes(m[2]),lang+': slider links outside active portal');});
  assert.equal([...hub.matchAll(/data-slider-go="\d+"/g)].length,slideLinks.length,lang+': slide control count');
- assert.ok(!home.includes('class="news-featured"'),lang+': slider leaked to general homepage');
+ const spotlightLinks=[...hub.matchAll(/<a class="news-spotlight-card" href="([^"]+)">/g)].map(m=>m[1]);
+ assert.equal(spotlightLinks.length,Math.min(4,Math.max(0,imageCount-slideLinks.length)),lang+': spotlight count');
+ assert.equal(new Set(spotlightLinks).size,spotlightLinks.length,lang+': duplicate spotlight links');
+ spotlightLinks.forEach(h=>{assert.ok(portal.includes(h),lang+': spotlight outside active portal');assert.ok(!slideLinks.some(m=>m[2]===h),lang+': duplicate slider/spotlight story');});
+ assert.ok(hub.includes('class="news-hero-actions"'),lang+': compact filter layout missing');
+ if(slideLinks.length)assert.ok(hub.includes('class="news-featured-layout'),lang+': editorial layout missing');
+ assert.ok(!home.includes('class="news-featured"')&&!home.includes('class="news-spotlight-card"'),lang+': slider leaked to general homepage');
  if(slideLinks.length)assert.ok(hub.indexOf('class="news-featured"')<hub.indexOf('class="section news-latest"'),lang+': slider must precede news feed');
 
  for(const href of portal){
@@ -64,6 +70,7 @@ for(const lang of ['tr','en','de']){
  const ids=portal.map(h=>h.split('/').filter(Boolean).at(-1));
  const selected=featured.map(h=>h.split('/').filter(Boolean).at(-1));
  const slides=slideLinks.map(m=>m[2].split('/').filter(Boolean).at(-1));
- if(baseline)assert.deepEqual({ids,selected,slides},baseline);else baseline={ids,selected,slides};
+ const spotlight=spotlightLinks.map(h=>h.split('/').filter(Boolean).at(-1));
+ if(baseline)assert.deepEqual({ids,selected,slides,spotlight},baseline);else baseline={ids,selected,slides,spotlight};
 }
 console.log('V3 multilingual portal and homepage parity passed');
