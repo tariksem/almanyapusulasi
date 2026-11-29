@@ -3399,6 +3399,443 @@
           "Nach den Projektinformationen des Museums soll die Baumaßnahme 2027 beginnen und 2032 abgeschlossen sein. Das sind Planungsziele; das Hauptgebäude ist noch nicht für Besucher geöffnet."
         ]
       }
+    },
+    "berlin-azubiwerk-kurulus-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.berlin.de/sen/asgiva/presse/pressemitteilungen/2026/pressemitteilung.1744352.php",
+      "sourceName": "Land Berlin",
+      "legalStatus": "announced_event",
+      "reviewBy": "2026-12-15",
+      "city": "Berlin",
+      "state": "Berlin",
+      "tr": {
+        "title": "Berlin meslek eğitimi öğrencileri için Azubiwerk kuruyor",
+        "description": "Yeni dernek, uygun fiyatlı barınma ve eğitim konusunda destek sunmayı hedefliyor.",
+        "category": "Yerel haberler",
+        "heading": "Çıraklık dönemindeki gençlere yeni destek",
+        "paragraphs": [
+          "Berlin Senatosunun 26 Kasım duyurusuna göre yeni derneğin kuruluşu 30 Kasım’da planlanıyor. Amaç, mesleki eğitim gören gençlerin barınma, öğrenme ve zor yaşam koşullarında danışmanlık ihtiyaçlarını tek bir çatı altında toplamak.",
+          "Derneğin kurulmasına eyaletin yanı sıra ticaret ve zanaat odaları, işveren örgütleri ve sendikalar katılıyor. Bu iş birliği, mesleki eğitimde karşılaşılan sosyal sorunlara birlikte çözüm aramayı amaçlıyor.",
+          "Özellikle başka bir şehirden Berlin’e eğitim için gelen gençler açısından girişim önemli olabilir. Duyuru henüz bireysel konut tahsisi veya başvuru hakkı oluşturmadığından, hizmetlerin başlangıcı ve koşulları ayrıca takip edilmeli."
+        ]
+      },
+      "en": {
+        "title": "Berlin plans a new support organisation for apprentices",
+        "description": "The Azubiwerk association aims to help apprentices with affordable accommodation, advice and learning.",
+        "category": "Local news",
+        "heading": "New support during vocational training",
+        "paragraphs": [
+          "In a statement dated 26 November, Berlin announced that the association is scheduled to be founded on 30 November. It aims to bring housing assistance, learning support and advice in difficult personal circumstances together.",
+          "The state is working with chambers of commerce and crafts, employers’ organisations and trade unions to establish the association. They intend to address the social challenges of vocational training jointly.",
+          "The initiative could be particularly valuable to young people moving to Berlin for training. The announcement does not yet confer entitlement to housing or applications; the start dates and eligibility of individual services remain to be clarified."
+        ]
+      },
+      "de": {
+        "title": "Berlin plant ein eigenes Azubiwerk",
+        "description": "Der neue Verein soll Auszubildende bei bezahlbarem Wohnen, Beratung und Lernen unterstützen.",
+        "category": "Regionalnachrichten",
+        "heading": "Neue Unterstützung während der Ausbildung",
+        "paragraphs": [
+          "Der Berliner Senat kündigte am 26. November an, dass die Vereinsgründung am 30. November stattfinden soll. Das Angebot soll Hilfen beim Wohnen, Lernen und in schwierigen Lebenslagen bündeln.",
+          "Neben dem Land wirken Wirtschafts- und Handwerkskammern, Arbeitgeberverbände und Gewerkschaften an der Gründung mit. Gemeinsam wollen sie soziale Schwierigkeiten während der Berufsausbildung angehen.",
+          "Besonders für junge Menschen, die für ihre Ausbildung nach Berlin ziehen, könnte das Vorhaben wichtig werden. Die Ankündigung begründet noch keinen Anspruch auf Wohnung oder Antragsstellung; Start und Bedingungen der Angebote bleiben abzuwarten."
+        ]
+      }
+    },
+    "berlin-multeci-katilim-raporu-2025-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-24",
+      "source": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1742930.php",
+      "sourceName": "Berliner Senat",
+      "legalStatus": "official_report",
+      "reviewBy": "2026-12-29",
+      "city": "Berlin",
+      "state": "Berlin",
+      "tr": {
+        "title": "Berlin’in mülteci katılım raporu: istihdam arttı, konut sorunu sürüyor",
+        "description": "Eyaletin 2025 değerlendirmesine göre istihdam ve erken çocukluk eğitimi ilerledi; konut ve sağlık hizmetlerine erişim hâlâ zor.",
+        "category": "Göç ve vatandaşlık",
+        "heading": "İyileşme ve çözüm bekleyen sorunlar",
+        "paragraphs": [
+          "Berlin Senatosu 24 Kasım’da 2025 yılına ilişkin mülteci katılımı raporunu kabul etti. Raporda Ukrayna ve başlıca sekiz iltica köken ülkesinden gelen insanların istihdam oranı yaklaşık yüzde 47 olarak veriliyor; önceki yıla göre üç puan artış söz konusu.",
+          "Toplu konaklama merkezlerinde kalan altı yaşından küçük çocukların yaklaşık yüzde 45’i düzenli bir kreşe gidiyor. Buna karşılık rapor, barınma merkezlerinden bağımsız konuta geçişte güçlüklerin ve özellikle psikoterapi hizmetlerine erişimde sorunların sürdüğünü bildiriyor.",
+          "Bulgular Berlin’e özgü ve belirli grupları kapsıyor; tüm göçmenlerin durumunu ya da ülke çapındaki oranları temsil etmiyor. Rapor yeni bir oturum veya vatandaşlık hakkı getirmiyor."
+        ]
+      },
+      "en": {
+        "title": "Berlin refugee participation report: employment rises, housing remains difficult",
+        "description": "The state’s 2025 assessment identifies progress in employment and early education but continuing barriers to housing and healthcare.",
+        "category": "Migration and citizenship",
+        "heading": "Progress and unresolved problems",
+        "paragraphs": [
+          "On 24 November the Berlin Senate adopted its refugee participation report for 2025. It puts employment among people from Ukraine and eight main asylum-origin countries at about 47 percent, three percentage points above the previous year.",
+          "About 45 percent of children under six living in communal accommodation attend a regular childcare facility. The report nevertheless identifies continuing difficulties in moving into independent housing and accessing healthcare, particularly psychotherapy.",
+          "These figures cover specific groups in Berlin, not every migrant or nationwide rates. The report does not create any new residence or citizenship rights."
+        ]
+      },
+      "de": {
+        "title": "Berliner Bericht zur Teilhabe Geflüchteter: mehr Beschäftigung, Wohnungsprobleme bleiben",
+        "description": "Die Auswertung für 2025 zeigt Fortschritte bei Arbeit und frühkindlicher Bildung, aber anhaltende Schwierigkeiten bei Wohnen und Gesundheit.",
+        "category": "Migration und Einbürgerung",
+        "heading": "Fortschritte und offene Probleme",
+        "paragraphs": [
+          "Der Berliner Senat beschloss am 24. November den Teilhabebericht für 2025. Danach liegt die Beschäftigungsquote von Menschen aus der Ukraine und acht wichtigen Asylherkunftsländern bei etwa 47 Prozent, drei Prozentpunkte höher als im Vorjahr.",
+          "Rund 45 Prozent der unter Sechsjährigen in Gemeinschaftsunterkünften besuchen eine reguläre Kita. Beim Übergang in eigenen Wohnraum und bei der medizinischen Versorgung, insbesondere Psychotherapie, bestehen laut Bericht weiterhin Schwierigkeiten.",
+          "Die Zahlen betreffen bestimmte Gruppen in Berlin und sind keine Quoten für alle Eingewanderten oder ganz Deutschland. Der Bericht schafft keine neuen Aufenthalts- oder Einbürgerungsansprüche."
+        ]
+      }
+    },
+    "bremen-alstom-tren-bakim-atolyesi-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.butenunbinnen.de/nachrichten/bremen-groepelingen-alstom-bahnhersteller-werkstatt-100.html",
+      "sourceName": "Radio Bremen / buten un binnen",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-29",
+      "city": "Bremen",
+      "state": "Bremen",
+      "tr": {
+        "title": "Bremen’de yeni tren bakım atölyesi için 2027 hedefi",
+        "description": "Alstom, Bremen-Gröpelingen’deki bakım tesisinin inşaatına gelecek yıl başında başlamayı planlıyor.",
+        "category": "Yerel haberler",
+        "heading": "Bölgesel trenlerin bakım altyapısı",
+        "paragraphs": [
+          "Radio Bremen’in 27 Kasım haberine göre Alstom temsilcileri, Bremen Parlamentosunun ulaşım komisyonuna yeni bakım tesisi hakkında bilgi verdi. Şirket inşaata 2027 başında başlamayı ve yaklaşık iki yılda bitirmeyi hedefliyor.",
+          "Tesis, Bremen ve Niedersachsen arasındaki bölgesel tren ağı için sipariş edilen çift katlı araçların bakımında kullanılacak. Ancak ilgili sözleşmelerin en erken aralık ayında imzalanabileceği bildirildi.",
+          "Planlanan 34 trenin teslimatında gecikme yaşandı; teslimat hedefi Mart 2028 olarak açıklandı. Yolcular için yeni araçların hangi tarihte hizmete gireceği, inşaat ve teslimat sürecinin ilerleyişine bağlı."
+        ]
+      },
+      "en": {
+        "title": "Bremen rail maintenance workshop targets a 2027 construction start",
+        "description": "Alstom plans to begin building its maintenance site in Bremen-Gröpelingen early next year.",
+        "category": "Local news",
+        "heading": "Maintenance infrastructure for regional trains",
+        "paragraphs": [
+          "Radio Bremen reported on 27 November that Alstom representatives briefed the Bremen parliament’s transport committee about the workshop. The company intends to start in early 2027 and finish construction in roughly two years.",
+          "The workshop will maintain the double-decker trains ordered for the Bremen and Lower Saxony regional network. The necessary contracts reportedly cannot be signed before December.",
+          "Delivery of the 34 ordered trains has been delayed, with March 2028 now given as the target. For passengers, the date when the new trains enter service depends on construction and delivery progress."
+        ]
+      },
+      "de": {
+        "title": "Bremer Bahnwerkstatt soll 2027 in Bau gehen",
+        "description": "Alstom plant, Anfang nächsten Jahres mit dem Bau der Werkstatt in Bremen-Gröpelingen zu beginnen.",
+        "category": "Regionalnachrichten",
+        "heading": "Wartungsinfrastruktur für Regionalzüge",
+        "paragraphs": [
+          "Radio Bremen berichtete am 27. November, dass Alstom-Vertreter der Verkehrsdeputation über die Werkstatt berichtet haben. Das Unternehmen will Anfang 2027 beginnen und den Bau in etwa zwei Jahren abschließen.",
+          "In der Werkstatt sollen die für den Regionalverkehr in Bremen und Niedersachsen bestellten Doppelstockzüge gewartet werden. Die erforderlichen Verträge können laut Bericht frühestens im Dezember unterzeichnet werden.",
+          "Die Lieferung der 34 bestellten Züge hat sich verzögert; als Ziel wurde März 2028 genannt. Wann Fahrgäste die neuen Züge nutzen können, hängt vom Fortschritt der Bau- und Lieferarbeiten ab."
+        ]
+      }
+    },
+    "hamburg-limanlar-organize-suc-isbirligi-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/aktuelles/pressemeldungen/hamburg-rotterdam-und-antwerpen-verstaerken-zusammenarbeit-im-kampf-gegen-internationale-drogenkriminalitaet-1242580",
+      "sourceName": "Hamburger Senatskanzlei",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-29",
+      "city": "Hamburg",
+      "state": "Hamburg",
+      "tr": {
+        "title": "Hamburg, Rotterdam ve Anvers liman güvenliğinde iş birliğini büyütüyor",
+        "description": "Üç liman kenti organize suç ve uyuşturucu kaçakçılığıyla mücadele için ortak bir açıklama imzaladı.",
+        "category": "Asayiş ve güvenlik",
+        "heading": "Sınır ötesi ortak güvenlik çalışması",
+        "paragraphs": [
+          "26 Kasım’da Rotterdam’da yapılan Three Ports Summit toplantısında üç kentin belediye başkanları iş birliğini genişletme kararı aldı. Hamburg Senatosuna göre amaç, uluslararası suç ağlarına karşı bilgi paylaşımını ve ortak güvenlik uygulamalarını geliştirmek.",
+          "Toplantıda Avrupa Birliği ve Europol ile koordinasyonun yanı sıra liman çalışanlarının ve gençlerin suç ağlarına çekilmesini önlemeye yönelik çalışmalar ele alındı. Ticaret, lojistik ve enerji dönüşümü de anlaşmanın kapsamına giriyor.",
+          "Bu iş birliği liman çalışanları ve bölgedeki lojistik işletmeleri açısından önemli. Açıklama ortak hedefleri belirliyor; suç oranlarının düştüğü veya yeni kontrollerin hemen başladığı anlamına gelmiyor."
+        ]
+      },
+      "en": {
+        "title": "Hamburg, Rotterdam and Antwerp expand port security cooperation",
+        "description": "The three port cities signed a joint declaration on tackling organised crime and drug trafficking.",
+        "category": "Crime and safety",
+        "heading": "Cross-border work on port security",
+        "paragraphs": [
+          "At the Three Ports Summit in Rotterdam on 26 November, the mayors agreed to widen cooperation. Hamburg says they intend to strengthen information exchange and shared security practices against international criminal networks.",
+          "The meeting considered coordination with the EU and Europol as well as ways to prevent criminal groups recruiting port workers and young people. Trade, logistics and the energy transition also feature in the agreement.",
+          "The initiative is relevant to port workers and logistics companies. The declaration establishes shared objectives; it does not demonstrate falling crime rates or the immediate introduction of new checks."
+        ]
+      },
+      "de": {
+        "title": "Hamburg, Rotterdam und Antwerpen vertiefen Zusammenarbeit zur Hafensicherheit",
+        "description": "Die drei Hafenstädte haben eine gemeinsame Erklärung zur Bekämpfung von organisierter Kriminalität und Drogenschmuggel unterzeichnet.",
+        "category": "Polizei und Sicherheit",
+        "heading": "Grenzüberschreitende Sicherheitsarbeit",
+        "paragraphs": [
+          "Beim Three Ports Summit am 26. November in Rotterdam vereinbarten die Stadtoberhäupter eine engere Zusammenarbeit. Laut Hamburger Senat sollen der Informationsaustausch und gemeinsame Sicherheitsmaßnahmen gegen internationale kriminelle Netzwerke verbessert werden.",
+          "Themen waren die Abstimmung mit EU und Europol sowie die Vorbeugung gegen die Anwerbung von Hafenbeschäftigten und Jugendlichen durch kriminelle Gruppen. Auch Handel, Logistik und Energiewende sind Bestandteil der Vereinbarung.",
+          "Für Hafenbeschäftigte und Logistikunternehmen ist die Zusammenarbeit relevant. Die Erklärung formuliert gemeinsame Ziele, belegt aber weder einen Rückgang der Kriminalität noch die sofortige Einführung neuer Kontrollen."
+        ]
+      }
+    },
+    "hamburg-okul-kayit-2027-2028": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-24",
+      "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/pressemeldungen/schulwahl-fuer-2027-28-hamburger-schulen-starten-informations-und-anmelderunde-1241562",
+      "sourceName": "Hamburger Schulbehörde",
+      "legalStatus": "official_announced_target",
+      "reviewBy": "2027-02-05",
+      "city": "Hamburg",
+      "state": "Hamburg",
+      "tr": {
+        "title": "Hamburg’da 2027/28 okul kayıtları öncesi bilgilendirme dönemi başladı",
+        "description": "İlkokul ve 5. sınıfa geçecek çocukların aileleri ocak ve şubat aylarındaki kayıt tarihlerine hazırlanabilir.",
+        "category": "Yerel haberler",
+        "heading": "Kayıt takvimini not edin",
+        "paragraphs": [
+          "Hamburg Eğitim İdaresi 24 Kasım’da, yaklaşan okul seçimi için bilgilendirme günleri ve danışmanlık etkinliklerinin başladığını duyurdu. Yeni eğitim yılında yaklaşık 19 bin birinci sınıf ve 19 bin 500 beşinci sınıf öğrencisi bekleniyor.",
+          "Birinci sınıf kayıtları 4–22 Ocak 2027, beşinci sınıf kayıtları ise 1–5 Şubat 2027 arasında yapılacak. Her iki kayıt sürecinde de aileler tercih sırasına göre en fazla üç okul belirtebiliyor.",
+          "Özellikle Almanya eğitim sistemine yeni aşina olan aileler, okulun eğitim modelini ve ulaşım imkânlarını açık günlerde öğrenebilir. Beşinci sınıfta Stadtteilschule ile Gymnasium arasındaki seçenekleri değerlendirmek için rehber öğretmenlerle görüşmek yararlı olabilir."
+        ]
+      },
+      "en": {
+        "title": "Hamburg schools begin information sessions ahead of 2027/28 enrolment",
+        "description": "Families preparing for grade 1 or grade 5 can mark the registration periods in January and February.",
+        "category": "Local news",
+        "heading": "Save the enrolment dates",
+        "paragraphs": [
+          "On 24 November Hamburg’s education authority announced that school information and advice sessions are starting. Around 19,000 first-grade and 19,500 fifth-grade pupils are expected in the next school year.",
+          "First-grade registration takes place from 4 to 22 January 2027; registration for grade five is from 1 to 5 February 2027. Families may list up to three school preferences in order for either process.",
+          "Families unfamiliar with Germany’s education system can explore teaching approaches and school journeys during open days. For grade five, speaking with education advisers may help them compare Stadtteilschule and Gymnasium options."
+        ]
+      },
+      "de": {
+        "title": "Hamburger Schulen informieren zur Anmeldung für 2027/28",
+        "description": "Familien mit Kindern für Klasse 1 oder 5 können sich auf die Anmeldezeiten im Januar und Februar vorbereiten.",
+        "category": "Regionalnachrichten",
+        "heading": "Anmeldefristen vormerken",
+        "paragraphs": [
+          "Am 24. November gab die Hamburger Schulbehörde den Beginn der Informations- und Beratungstermine bekannt. Für das kommende Schuljahr werden etwa 19.000 Erstklässler und 19.500 Fünftklässler erwartet.",
+          "Die Anmeldung für Klasse eins ist vom 4. bis 22. Januar 2027 möglich; für Klasse fünf vom 1. bis 5. Februar 2027. In beiden Verfahren können Familien bis zu drei Schulwünsche in einer Rangfolge angeben.",
+          "Gerade Familien, die das deutsche Schulsystem noch nicht gut kennen, können sich bei Tagen der offenen Tür über Unterrichtskonzepte und Schulwege informieren. Bei der Wahl zwischen Stadtteilschule und Gymnasium kann eine Beratung helfen."
+        ]
+      }
+    },
+    "mainz-bibliothek-aralik-calisma-saatleri-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-09",
+      "source": "https://www.mainz.de/pressemeldungen/Mainz/2026/fruehere-schliessung-der-oeffentlichen-buecherei-anna-seghers-am-26.november-sowie-und-17.dezember-2026",
+      "sourceName": "Stadt Mainz",
+      "legalStatus": "announced_event",
+      "reviewBy": "2026-12-17",
+      "city": "Mainz",
+      "state": "Rheinland-Pfalz",
+      "expiresOn": "2026-12-17",
+      "tr": {
+        "title": "Mainz kütüphaneleri 17 Aralık’ta erken kapanacak",
+        "description": "Merkez kütüphane ve dört bölge şubesi teknik bakım nedeniyle saat 18.00’de kapanacak.",
+        "category": "Yerel haberler",
+        "heading": "Kütüphane ziyaretinizi önceden planlayın",
+        "paragraphs": [
+          "Mainz Belediyesi 9 Kasım’da bilişim sistemlerinin bakımı nedeniyle 26 Kasım ve 17 Aralık tarihlerindeki çalışma saatlerini değiştirdiğini bildirdi. İlk tarih geçti; bir sonraki erken kapanış 17 Aralık Perşembe günü saat 18.00’de olacak.",
+          "Düzenleme Anna Seghers merkez kütüphanesi ile Gonsenheim, Hechtsheim, Lerchenberg ve Mombach şubelerini kapsıyor.",
+          "Özellikle iş çıkışında kitap almak veya iade etmek isteyenler için bu tek günlük değişiklik önemli. Ziyaret öncesinde belediyenin güncel kütüphane duyurularını kontrol etmekte fayda var."
+        ]
+      },
+      "en": {
+        "title": "Mainz libraries will close early on 17 December",
+        "description": "The central library and four branches will close at 18:00 for IT maintenance.",
+        "category": "Local news",
+        "heading": "Plan your library visit",
+        "paragraphs": [
+          "On 9 November the city of Mainz announced changed hours for 26 November and 17 December due to IT maintenance. The first date has passed; the next early closing is at 18:00 on Thursday, 17 December.",
+          "The arrangement applies to the Anna Seghers central library and branches in Gonsenheim, Hechtsheim, Lerchenberg and Mombach.",
+          "The one-day change matters particularly for visitors who borrow or return books after work. Check the city’s current library notices before travelling."
+        ]
+      },
+      "de": {
+        "title": "Mainzer Büchereien schließen am 17. Dezember früher",
+        "description": "Die Zentralbibliothek und vier Stadtteilbüchereien schließen wegen IT-Wartung bereits um 18:00 Uhr.",
+        "category": "Regionalnachrichten",
+        "heading": "Bibliotheksbesuch vorher planen",
+        "paragraphs": [
+          "Die Stadt Mainz kündigte am 9. November wegen IT-Wartung geänderte Öffnungszeiten am 26. November und 17. Dezember an. Der erste Termin ist vorbei; am Donnerstag, 17. Dezember, schließen die Einrichtungen um 18 Uhr.",
+          "Betroffen sind die Zentralbibliothek Anna Seghers sowie die Stadtteilbüchereien Gonsenheim, Hechtsheim, Lerchenberg und Mombach.",
+          "Wer nach der Arbeit Bücher ausleihen oder zurückgeben möchte, sollte die einmalige Änderung beachten. Prüfen Sie vor dem Besuch die aktuellen Mitteilungen der Stadt."
+        ]
+      }
+    },
+    "mainz-mobilite-2035-ilke-karari-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-25",
+      "source": "https://bi.mainz.de/si0056.php?__ksinr=4961&smcbs=2",
+      "sourceName": "Stadtrat Mainz (TOP 79)",
+      "legalStatus": "official_announced_target",
+      "reviewBy": "2026-12-29",
+      "city": "Mainz",
+      "state": "Rheinland-Pfalz",
+      "tr": {
+        "title": "Mainz, 2035 sonrası ulaşım planı için temel ilkeleri kabul etti",
+        "description": "Belediye meclisi uzun vadeli sürdürülebilir şehir içi hareketlilik planının yönünü belirledi.",
+        "category": "Yerel haberler",
+        "heading": "Henüz uygulanacak projelerin listesi değil",
+        "paragraphs": [
+          "Mainz Belediyesi’nin meclis kayıtlarına göre, yaklaşık bir yıldır danışma kurulu ve halkın katılımıyla üzerinde çalışılan ulaşım planının temel ilkeleri 25 Kasım’da çoğunlukla kabul edildi.",
+          "Kabul edilen belgeler mevcut hareketlilik durumunun değerlendirmesi ile 2035 sonrasına ilişkin genel yaklaşımı kapsıyor. Bu, uzun vadeli planlama için bir çerçeve; bütün uygulama adımlarının veya projelerin kesinleştiği anlamına gelmiyor.",
+          "Günlük ulaşımını otomobille, bisikletle veya toplu taşımayla sağlayan Mainz sakinleri için sonraki somut kararlar önem taşıyacak. Bugünkü güzergâhlar ve kurallar bu çerçeve kararıyla kendiliğinden değişmedi."
+        ]
+      },
+      "en": {
+        "title": "Mainz adopts guiding principles for mobility beyond 2035",
+        "description": "The city council set the direction for its long-term sustainable urban mobility plan.",
+        "category": "Local news",
+        "heading": "Not yet a list of implemented projects",
+        "paragraphs": [
+          "According to council records, Mainz adopted guiding principles for a mobility plan on 25 November by majority vote. The plan had been developed over roughly a year with an advisory council and public involvement.",
+          "The adopted documents cover an assessment of current mobility and the broader vision beyond 2035. This is a framework for long-term planning, not confirmation that every measure or project has been settled.",
+          "Residents who drive, cycle or use public transport will want to watch for subsequent concrete decisions. Current routes and rules did not change automatically as a result of this framework decision."
+        ]
+      },
+      "de": {
+        "title": "Mainz beschließt Leitbild für die Mobilität 2035+",
+        "description": "Der Stadtrat hat die Richtung für den langfristigen Plan nachhaltiger städtischer Mobilität festgelegt.",
+        "category": "Regionalnachrichten",
+        "heading": "Noch keine Liste umgesetzter Projekte",
+        "paragraphs": [
+          "Laut Ratsinformationssystem beschloss der Mainzer Stadtrat am 25. November mehrheitlich das Leitbild für einen seit rund einem Jahr unter Beteiligung des Mobilitätsbeirats und der Öffentlichkeit erarbeiteten Plan.",
+          "Die beschlossenen Dokumente umfassen eine Bestandsaufnahme und das Leitbild für die Zeit ab 2035. Sie bilden einen langfristigen Planungsrahmen; nicht alle Maßnahmen oder Projekte sind damit abschließend entschieden.",
+          "Für Mainzerinnen und Mainzer, die Auto, Fahrrad oder öffentliche Verkehrsmittel nutzen, werden die folgenden konkreten Entscheidungen wichtig. Aktuelle Linien und Verkehrsregeln ändern sich durch den Rahmenbeschluss nicht automatisch."
+        ]
+      }
+    },
+    "neubrandenburg-kapida-elektrik-sozlesmesi-uyarisi-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/haff-mueritz/stadtwerke-neubrandenburg-warnen-vor-haustuergeschaeften%2Cmvregioneubrandenburg-5986.html",
+      "sourceName": "NDR",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-20",
+      "city": "Neubrandenburg",
+      "state": "Mecklenburg-Vorpommern",
+      "tr": {
+        "title": "Neubrandenburg’da kapıda elektrik sözleşmesi baskısına karşı uyarı",
+        "description": "Yerel enerji şirketi, elektriğin kesileceği iddiasıyla yeni sözleşme imzalatmaya çalışıldığı yönünde bildirimler aldı.",
+        "category": "Asayiş ve güvenlik",
+        "heading": "Kapıda aceleyle karar vermeyin",
+        "paragraphs": [
+          "NDR’nin 27 Kasım haberine göre Neubrandenburger Stadtwerke, Reitbahnviertel, Oststadt ve Datzeberg mahallelerindeki müşterilerden şüpheli satış girişimlerine ilişkin bildirimler aldı. Bazı kişilere yeni elektrik sözleşmesi imzalanmazsa kesinti yaşanacağı söylendiği aktarıldı.",
+          "Şirket, çalışanlarının önceden haber vermeden ev kapısında elektrik sözleşmesi yapmadığını belirtti. Bildirimler satış girişimlerini konu alıyor; olaya karışan kişiler hakkında kesinleşmiş bir mahkeme kararı olduğu anlamına gelmiyor.",
+          "Böyle bir durumda sözleşmeyi hemen imzalamak yerine enerji sağlayıcınızın kendi resmî iletişim kanalına başvurun. Kişisel bilgileriniz veya sayaç bilgilerinizi tanımadığınız kişilere vermeyin."
+        ]
+      },
+      "en": {
+        "title": "Neubrandenburg warns of pressure to sign electricity contracts at the door",
+        "description": "The local utility received reports of residents being told to sign new contracts to avoid power cuts.",
+        "category": "Crime and safety",
+        "heading": "Do not rush into a decision at the door",
+        "paragraphs": [
+          "NDR reported on 27 November that Neubrandenburger Stadtwerke received reports from customers in Reitbahnviertel, Oststadt and Datzeberg about suspicious sales approaches. Residents were reportedly told electricity would be cut off unless they signed new contracts.",
+          "The utility says its staff do not visit homes unannounced to conclude electricity supply contracts. These are reports about sales approaches, not a finding of guilt by a court.",
+          "If approached this way, avoid signing immediately and contact your energy supplier through its own official channel. Do not give strangers personal information or meter details."
+        ]
+      },
+      "de": {
+        "title": "Neubrandenburg warnt vor Druck bei Stromverträgen an der Haustür",
+        "description": "Die Stadtwerke erhielten Meldungen über angeblich drohende Stromabschaltungen, mit denen neue Verträge verkauft werden sollten.",
+        "category": "Polizei und Sicherheit",
+        "heading": "Nicht unter Zeitdruck entscheiden",
+        "paragraphs": [
+          "Laut NDR vom 27. November gingen bei den Neubrandenburger Stadtwerken Meldungen aus dem Reitbahnviertel, der Oststadt und vom Datzeberg über verdächtige Verkaufsgespräche ein. Kunden sei mit einer Unterbrechung der Stromversorgung gedroht worden, falls sie keinen neuen Vertrag abschlössen.",
+          "Das Unternehmen erklärte, dass seine Beschäftigten nicht unangekündigt an Haustüren Stromlieferverträge abschließen. Die Berichte betreffen Verkaufsversuche und stellen keine rechtskräftige Verurteilung beteiligter Personen dar.",
+          "Unterschreiben Sie in einer solchen Situation nicht sofort, sondern fragen Sie über einen offiziellen Kontaktweg bei Ihrem Versorger nach. Geben Sie Unbekannten keine persönlichen Daten oder Zählerdaten."
+        ]
+      }
+    },
+    "online-ikamet-kaydi-ulke-geneli-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-04",
+      "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/aktuelles/pressemeldungen/elektronische-wohnsitzanmeldung-1234656",
+      "sourceName": "Hamburger Senatskanzlei / BMDS",
+      "legalStatus": "cabinet_decision",
+      "reviewBy": "2026-12-15",
+      "tr": {
+        "title": "Online adres kaydının Almanya genelinde yaygınlaşması hedefleniyor",
+        "description": "Federal kabinenin kabul ettiği düzenleme, Hamburg’da geliştirilen elektronik ikamet kaydı sistemini ülke çapında standart hâline getirmeyi amaçlıyor.",
+        "category": "Bilim ve teknoloji",
+        "heading": "Taşınanlar için dijital işlem kolaylığı",
+        "paragraphs": [
+          "Hamburg Senatosu 4 Kasım’da federal kabinenin IT bileşenleri düzenlemesini kabul ettiğini bildirdi. Düzenleme, belediyelerde elektronik ikamet kaydının tek bir ortak sistem üzerinden kullanılmasını öngörüyor.",
+          "Açıklama sırasında 3.800’den fazla kayıt makamı hizmete bağlıydı; yaklaşık 74,2 milyon kişi hizmetin kapsama alanında bulunuyordu. Sistem taşınma sonrası adres kayıt işlemlerinin dijital olarak yapılmasını amaçlıyor.",
+          "Kabine kararı, her belediyede hizmetin bugün kesinlikle çalıştığı anlamına gelmez. Taşınan kişiler wohnsitzanmeldung.gov.de adresinden yerel hizmetin kullanılabilirliğini kontrol etmeli; kayıt işlemi ile oturum izni başvurusu birbirinden farklı işlemlerdir."
+        ]
+      },
+      "en": {
+        "title": "Online residence registration aims for nationwide coverage in Germany",
+        "description": "A federal cabinet decision aims to make Hamburg’s electronic residence registration system the national standard.",
+        "category": "Science and technology",
+        "heading": "A digital option for people moving home",
+        "paragraphs": [
+          "On 4 November Hamburg announced that the federal cabinet had approved the IT components regulation. It envisages municipalities using a shared system for electronic residence registration.",
+          "At the time of the announcement more than 3,800 registration authorities were connected and approximately 74.2 million people were covered. The service is intended to let people register their new address digitally after moving.",
+          "The cabinet decision does not mean the service is already available everywhere. People moving home should check local availability at wohnsitzanmeldung.gov.de; address registration is separate from applying for a residence permit."
+        ]
+      },
+      "de": {
+        "title": "Online-Wohnsitzanmeldung soll bundesweit verfügbar werden",
+        "description": "Ein Kabinettsbeschluss soll den in Hamburg entwickelten Dienst als bundesweiten Standard etablieren.",
+        "category": "Wissenschaft und Technik",
+        "heading": "Digitale Erleichterung beim Umzug",
+        "paragraphs": [
+          "Die Hamburger Senatskanzlei teilte am 4. November mit, dass das Bundeskabinett die IT-Komponentenverordnung beschlossen hat. Sie sieht die Nutzung eines gemeinsamen Dienstes für die elektronische Wohnsitzanmeldung durch Meldebehörden vor.",
+          "Zum Zeitpunkt der Mitteilung waren mehr als 3.800 Meldebehörden angeschlossen und rund 74,2 Millionen Menschen im Einzugsbereich. Der Dienst soll die Anmeldung nach einem Umzug digital ermöglichen.",
+          "Der Kabinettsbeschluss bedeutet nicht, dass der Dienst schon überall verfügbar ist. Prüfen Sie bei einem Umzug die Verfügbarkeit unter wohnsitzanmeldung.gov.de; die Wohnsitzanmeldung ist von der Beantragung eines Aufenthaltstitels zu unterscheiden."
+        ]
+      }
+    },
+    "reallohn-drittes-quartal-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html",
+      "sourceName": "Destatis",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2027-01-15",
+      "tr": {
+        "title": "Almanya’da reel ücretler üçüncü çeyrekte yüzde 1,3 arttı",
+        "description": "Destatis’in yeni verilerinde ücretlerin ortalama artışı tüketici fiyatlarındaki artışın üzerinde kaldı.",
+        "category": "Ekonomi ve cüzdan",
+        "heading": "Satın alma gücünde sınırlı iyileşme",
+        "paragraphs": [
+          "26 Kasım’da açıklanan verilere göre 2026’nın üçüncü çeyreğinde brüt ücret endeksi bir önceki yılın aynı dönemine kıyasla yüzde 4,3 yükseldi. Tüketici fiyatlarındaki yüzde 2,9 artış dikkate alındığında reel ücret artışı yüzde 1,3 oldu.",
+          "Tam zamanlı çalışanlarda en düşük ücretli beşte birlik grubun nominal ücret artışı yüzde 6,6 olarak hesaplandı; yüksek ücretli beşte birlik grupta ise artış yüzde 3,4 düzeyinde kaldı.",
+          "Bu ortalamalar herkesin maaşına zam yapıldığı anlamına gelmez. Kişisel satın alma gücünü belirlerken kendi net gelirinizi, kiranızı ve harcama kalemlerinizi dikkate almanız gerekir."
+        ]
+      },
+      "en": {
+        "title": "German real wages increased by 1.3 percent in the third quarter",
+        "description": "Destatis figures show wage growth outpacing the increase in consumer prices on average.",
+        "category": "Economy and money",
+        "heading": "A modest improvement in purchasing power",
+        "paragraphs": [
+          "Figures published on 26 November show that gross nominal wages grew by 4.3 percent in the third quarter of 2026 compared with the same quarter a year earlier. Accounting for a 2.9 percent rise in consumer prices, real wage growth was 1.3 percent.",
+          "Among full-time employees, nominal wage growth averaged 6.6 percent for the lowest-paid fifth, compared with 3.4 percent for the highest-paid fifth.",
+          "These averages do not mean that everyone received a pay rise. To assess your own purchasing power, consider your net income, rent and individual spending patterns."
+        ]
+      },
+      "de": {
+        "title": "Reallöhne in Deutschland im dritten Quartal um 1,3 Prozent gestiegen",
+        "description": "Nach den neuen Destatis-Zahlen stiegen die Löhne im Durchschnitt stärker als die Verbraucherpreise.",
+        "category": "Wirtschaft und Geld",
+        "heading": "Begrenzte Verbesserung der Kaufkraft",
+        "paragraphs": [
+          "Nach den am 26. November veröffentlichten Daten lagen die nominalen Bruttoverdienste im dritten Quartal 2026 um 4,3 Prozent über dem Vorjahresquartal. Bei einem Verbraucherpreisanstieg von 2,9 Prozent ergab sich ein Reallohnzuwachs von 1,3 Prozent.",
+          "Bei Vollzeitbeschäftigten stiegen die Nominallöhne im untersten Verdienstfünftel durchschnittlich um 6,6 Prozent, im obersten um 3,4 Prozent.",
+          "Die Durchschnittswerte bedeuten nicht, dass alle Beschäftigten eine Gehaltserhöhung bekommen haben. Zur Einschätzung der eigenen Kaufkraft zählen das persönliche Nettoeinkommen, die Miete und die individuellen Ausgaben."
+        ]
+      }
     }
   },
   "revisions": {
