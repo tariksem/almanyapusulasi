@@ -17,6 +17,9 @@ for(const lang of ['tr','en','de']){
  await page.locator('#rent').fill('4000');
  assert(await page.locator('#shareResult').isDisabled());await page.locator('#payroll button[type=submit]').click();
  assert((await page.locator('[data-metric=afterRentCents]').textContent()).includes('-'));
+ await page.locator('#gross').fill('6450.01');await page.locator('#payroll button[type=submit]').click();
+ assert.equal(await page.locator('[data-metric=netCents]').count(),0);
+ await page.locator('#gross').fill('4000');
  await page.locator('#taxClass').selectOption('6');await page.locator('#payroll button[type=submit]').click();
  assert.equal(await page.locator('[data-metric=netCents]').count(),0);
  await page.locator('#taxOnly').check();await page.locator('#payroll button[type=submit]').click();
