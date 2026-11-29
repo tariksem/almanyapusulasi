@@ -6,7 +6,7 @@ Durumlar: incelendi / inceleniyor / incelenmedi. Teknik katalog etiketi editorya
 
 ### P3 ilk inceleme grubu
 
-Beş katalog rotasında Türkçe kaynak metin, EN/DE başlıklar ve gövde metni karşılaştırıldı. Maaş aracının sonuç etiketleri de incelemeye dahil edildi. Bu grupta 149 katalog girdisindeki 285 EN/DE alanı için düzeltme hazırlandı. Aşağıdaki on dil sayfası insan incelemesi tamamlanana kadar **inceleniyor** durumunda.
+Beş katalog rotasında Türkçe kaynak metin, EN/DE başlıklar ve gövde metni karşılaştırıldı. Maaş aracının sonuç etiketleri de incelemeye dahil edildi. Site sahibi, [PR #158](https://github.com/tariksem/almanyapusulasi/pull/158) kapsamındaki 149 katalog girdisinde yer alan 285 EN/DE düzeltmesinin insan incelemesinden geçtiğini teyit etti. Kuyruktaki on dil sayfası bu çeviri incelemesi kapsamında **incelendi** durumuna alındı.
 
 | Rota | Düzeltilen örnek | Karşılaştırma kaynağı |
 |---|---|---|
@@ -44,7 +44,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/de/berufsunfaehigkeitsversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/blue-card-aile-birlesimi/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/blue-card-ile-seyahat/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/de/blue-card-is-kaybi-chancenkarte/ | evet | inceleniyor |
+| 1 | https://almanyapusulasi.de/de/blue-card-is-kaybi-chancenkarte/ | evet | incelendi |
 | 1 | https://almanyapusulasi.de/de/blue-card-maas-sarti/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/blue-card-suresiz-oturum/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/blue-card-uygunluk-kontrolu-2026/ | hayır | incelenmedi |
@@ -64,7 +64,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/de/eyt-emekliligi-almanyada-bildirim/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/familienversicherung/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/gewerbeanmeldung-kleinunternehmer/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/de/girokonto-basiskonto-farki/ | evet | inceleniyor |
+| 1 | https://almanyapusulasi.de/de/girokonto-basiskonto-farki/ | evet | incelendi |
 | 1 | https://almanyapusulasi.de/de/haftpflichtversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/hausratversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/irkcilik-ayrimcilik-yardim-destek/ | evet | incelenmedi |
@@ -101,14 +101,14 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/de/rechtsschutzversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/risikolebensversicherung-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/rundfunkbeitrag-nedir-nasil-odenir/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/de/saglik-sigortasi/ | evet | inceleniyor |
+| 1 | https://almanyapusulasi.de/de/saglik-sigortasi/ | evet | incelendi |
 | 1 | https://almanyapusulasi.de/de/seyahat-saglik-sigortasi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/sigorta-secim-rehberi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/sigorta/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/sperrkonto/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/steuer-id-vergi-kimlik-numarasi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/steuer-software-vergleich-2026/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/de/steuererklaerung-kim-yapmali/ | evet | inceleniyor |
+| 1 | https://almanyapusulasi.de/de/steuererklaerung-kim-yapmali/ | evet | incelendi |
 | 1 | https://almanyapusulasi.de/de/steuererklaerung-son-tarih/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/telefon-internet-sozlesmesi-fesih-tasinma/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/turk-ehliyeti-almanyada-degistirme/ | evet | incelenmedi |
@@ -145,7 +145,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/en/berufsunfaehigkeitsversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/blue-card-aile-birlesimi/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/blue-card-ile-seyahat/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/en/blue-card-is-kaybi-chancenkarte/ | evet | inceleniyor |
+| 1 | https://almanyapusulasi.de/en/blue-card-is-kaybi-chancenkarte/ | evet | incelendi |
 | 1 | https://almanyapusulasi.de/en/blue-card-maas-sarti/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/blue-card-suresiz-oturum/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/blue-card-uygunluk-kontrolu-2026/ | hayır | incelenmedi |
@@ -165,7 +165,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/en/eyt-emekliligi-almanyada-bildirim/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/familienversicherung/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/gewerbeanmeldung-kleinunternehmer/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/en/girokonto-basiskonto-farki/ | evet | inceleniyor |
+| 1 | https://almanyapusulasi.de/en/girokonto-basiskonto-farki/ | evet | incelendi |
 | 1 | https://almanyapusulasi.de/en/haftpflichtversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/hausratversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/irkcilik-ayrimcilik-yardim-destek/ | evet | incelenmedi |
@@ -202,14 +202,14 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/en/rechtsschutzversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/risikolebensversicherung-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/rundfunkbeitrag-nedir-nasil-odenir/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/en/saglik-sigortasi/ | evet | inceleniyor |
+| 1 | https://almanyapusulasi.de/en/saglik-sigortasi/ | evet | incelendi |
 | 1 | https://almanyapusulasi.de/en/seyahat-saglik-sigortasi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/sigorta-secim-rehberi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/sigorta/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/sperrkonto/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/steuer-id-vergi-kimlik-numarasi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/steuer-software-vergleich-2026/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/en/steuererklaerung-kim-yapmali/ | evet | inceleniyor |
+| 1 | https://almanyapusulasi.de/en/steuererklaerung-kim-yapmali/ | evet | incelendi |
 | 1 | https://almanyapusulasi.de/en/steuererklaerung-son-tarih/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/telefon-internet-sozlesmesi-fesih-tasinma/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/turk-ehliyeti-almanyada-degistirme/ | evet | incelenmedi |
@@ -235,7 +235,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 2 | https://almanyapusulasi.de/de/kindergeld-hesaplayici-2026/ | evet | incelenmedi |
 | 2 | https://almanyapusulasi.de/de/kredi-secim-araci/ | evet | incelenmedi |
 | 2 | https://almanyapusulasi.de/de/meslek-almanya-yolu-karar-araci/ | evet | incelenmedi |
-| 2 | https://almanyapusulasi.de/de/netto-brutto-hesaplayici-2026/ | evet | inceleniyor |
+| 2 | https://almanyapusulasi.de/de/netto-brutto-hesaplayici-2026/ | evet | incelendi |
 | 2 | https://almanyapusulasi.de/de/para-transferi-maliyet-hesaplayici/ | evet | incelenmedi |
 | 2 | https://almanyapusulasi.de/de/pendlerpauschale-2026-hesaplama/ | evet | incelenmedi |
 | 2 | https://almanyapusulasi.de/de/sehir-butce-karsilastirma-araci/ | evet | incelenmedi |
@@ -256,7 +256,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 2 | https://almanyapusulasi.de/en/kindergeld-hesaplayici-2026/ | evet | incelenmedi |
 | 2 | https://almanyapusulasi.de/en/kredi-secim-araci/ | evet | incelenmedi |
 | 2 | https://almanyapusulasi.de/en/meslek-almanya-yolu-karar-araci/ | evet | incelenmedi |
-| 2 | https://almanyapusulasi.de/en/netto-brutto-hesaplayici-2026/ | evet | inceleniyor |
+| 2 | https://almanyapusulasi.de/en/netto-brutto-hesaplayici-2026/ | evet | incelendi |
 | 2 | https://almanyapusulasi.de/en/para-transferi-maliyet-hesaplayici/ | evet | incelenmedi |
 | 2 | https://almanyapusulasi.de/en/pendlerpauschale-2026-hesaplama/ | evet | incelenmedi |
 | 2 | https://almanyapusulasi.de/en/sehir-butce-karsilastirma-araci/ | evet | incelenmedi |
