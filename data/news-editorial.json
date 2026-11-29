@@ -1185,6 +1185,65 @@
       "legalStatus": "official_statistics",
       "priority": 12,
       "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html"
+    },
+    "energiearmut-deutschland-2025-november-2026": {
+      "state": "published",
+      "category": "Ekonomi ve cüzdan",
+      "topic": "money",
+      "sourceDate": "2026-11-19",
+      "reviewBy": "2027-01-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 16,
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N081_61_63.html"
+    },
+    "zoll-finanzkriminalitaet-bundestag-november-2026": {
+      "state": "published",
+      "category": "Asayiş ve güvenlik",
+      "topic": "crime",
+      "sourceDate": "2026-11-12",
+      "reviewBy": "2026-12-11",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "parliament_passed_not_enacted",
+      "priority": 16,
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/zollfinanzgerechtigkeitsgesetz-2449398"
+    },
+    "euclid-universum-daten-november-2026": {
+      "state": "published",
+      "category": "Bilim ve teknoloji",
+      "topic": "tech",
+      "sourceDate": "2026-11-12",
+      "reviewBy": "2027-02-01",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 15,
+      "source": "https://www.dlr.de/de/aktuelles/nachrichten/2026/euclid-legt-den-grundstein-fuer-umfangreichste-3d-karte-des-universums"
+    },
+    "koeln-elversberg-bundesliga-5-0-2026": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-11-28",
+      "reviewBy": "2026-12-06",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 15,
+      "source": "https://datencenter.dfb.de/de/competitions/bundesliga/seasons/2026-2027/matchday/11",
+      "city": "Köln",
+      "region": "Nordrhein-Westfalen"
+    },
+    "deutscher-engagementpreis-2026": {
+      "state": "published",
+      "category": "İyi Haberler",
+      "topic": "good",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2027-01-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 15,
+      "source": "https://www.deutscher-engagementpreis.de/preisverleihung-2026",
+      "city": "Berlin",
+      "region": "Berlin"
     }
   }
 }
