@@ -7,6 +7,13 @@ for(const lang of ['tr','en','de']){
  const errors=[];page.on('pageerror',e=>errors.push(String(e)));
  await page.route('**/*',route=>route.request().url().startsWith('http://127.0.0.1:8765/')?route.continue():route.abort());
  await page.goto('http://127.0.0.1:8765/'+(lang==='tr'?'':lang+'/')+'brutto-netto-hesaplayici-2026/');
+ assert.equal(await page.locator('html').getAttribute('lang'),lang);
+ const title=await page.title();
+ assert(!/Turkish|Türkisch/.test(title));
+ const main=await page.locator('main').innerText();
+ assert(!/must be 25 years of age|ein Alter von 25 haben/.test(main));
+ if(lang==='en')assert(main.includes('under 25'));
+ if(lang==='de')assert(main.includes('unter 25 Jahren'));
  await page.locator('#pvz').check();await page.locator('#scope').check();await page.locator('#payroll button[type=submit]').click();
  assert((await page.locator('[data-metric=netCents]').textContent()).replace(/\D/g,'').includes('260550'));
  assert((await page.locator('[data-metric=afterRentCents]').textContent()).replace(/\D/g,'').includes('140550'));
