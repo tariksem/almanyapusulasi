@@ -11,6 +11,10 @@ for(const lang of ['tr','en','de']){
  const picker=page.locator('.ap-lang-picker');
  await picker.waitFor({state:'visible'});
  await page.locator('.ap-share-page').waitFor();
+ await page.locator('.cookie-banner .cookie-reject').click();
+ await page.locator('.privacy-settings-link').click();
+ await page.locator('.cookie-banner .cookie-reject').click();
+ assert.equal(await page.evaluate(()=>localStorage.getItem('ap_cookie_consent')),'rejected');
  const base='/brutto-netto-hesaplayici-2026/';
  for(const code of ['tr','en','de'])assert.equal(await picker.locator('a[hreflang='+code+']').getAttribute('href'),code==='tr'?base:'/'+code+base);
  assert.equal(await page.locator('.site-brand-copy strong').textContent(),'Almanya Pusulası');
