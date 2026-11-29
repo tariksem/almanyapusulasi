@@ -6,7 +6,9 @@ const EMBED_PATHS=new Set([
   '/almanya-emeklilik-hesaplayici-2026/',
   '/chancenkarte-puan-hesaplayici-2026/',
   '/blue-card-uygunluk-kontrolu-2026/',
-  '/brutto-netto-hesaplayici-2026/'
+  '/brutto-netto-hesaplayici-2026/',
+  '/en/brutto-netto-hesaplayici-2026/',
+  '/de/brutto-netto-hesaplayici-2026/'
 ]);
 // These four comparison pages were verified in live Chrome with and without
 // analytics consent. Their partner offers are outbound links, not embeds.
