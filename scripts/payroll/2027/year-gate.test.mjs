@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {calculateForYear} from './year-gate.mjs';
+import {calculateNet2026} from '../net2026.mjs';
+const d=JSON.parse(readFileSync(new URL('./thresholds.json',import.meta.url)));
+const o={grossCents:400000,taxClass:1,childAllowanceTenths:0,childlessSurcharge:true,saxonEmployment:false,pvDiscountCount:0,churchRate:0,extraRateHundredths:290,scopeConfirmed:true};
+test('2026 behavior unchanged',()=>assert.deepEqual(calculateForYear(2026,o),calculateNet2026(o)));
+test('2027 and unknown years fail closed',()=>{for(const y of [2027,2028,'2026',null])assert.throws(()=>calculateForYear(y,o),RangeError)});
+test('candidate cannot claim production readiness',()=>{assert.equal(d.release_ready,false);assert.equal(d.final_pap,null);assert.equal(d.official_comparison_count,0)});
+test('unverified values are null and confirmed values have dated official sources',()=>{for(const v of Object.values(d.values)){assert.ok(v.source.startsWith('https://'));if(v.status==='unverified')assert.equal(v.value,null);if(v.status==='confirmed'){assert.equal(typeof v.value,'number');assert.equal(v.effective_from,'2027-01-01');assert.ok(v.effective_until)}}});
+test('pension point is not extrapolated past June',()=>assert.equal(d.values.pension_point_eur.effective_until,'2027-06-30'));
