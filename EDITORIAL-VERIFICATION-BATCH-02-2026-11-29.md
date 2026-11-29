@@ -28,3 +28,5 @@ TR, EN ve DE ana içeriklerinde doğrulama veya kaynak kontrolü ifadesiyle birl
 Adım adım vergi beyannamesi rehberinde (`/almanyada-vergi-beyannamesi/`) de aynı eski tarih vardı. Danışmansız zorunlu 2025 ve 2026 beyanlarının süreleri ilgili bölümde düzeltildi ve kısmi doğrulama açıkça bu bölümle sınırlandı. [§ 108 AO](https://www.gesetze-im-internet.de/ao_1977/__108.html), [§ 149 AO](https://www.gesetze-im-internet.de/ao_1977/__149.html) ve [ELSTER 2025](https://www.elster.de/elsterweb/helpGlobal?themaGlobal=help_est_ufa_10_2025).
 
 Rehberlere eklenen tarihler, yukarıdaki vergi kurallarıyla sınırlı. İlk envanterdeki diğer sayfalara tarih eklenmedi. Bireysel Finanzamt yazıları ve özel süre kuralları kendi koşullarına göre değerlendirilir.
+
+Site sahibi, [PR #160](https://github.com/tariksem/almanyapusulasi/pull/160) kapsamındaki EN/DE değişikliklerinin insan incelemesinden geçtiğini teyit etti. Bu kayıt üç rehberdeki değiştirilen ifadeleri kapsar.
