@@ -1,0 +1,20 @@
+{
+  "asOf": "2026-11-29",
+  "status": "pending coordinated removal",
+  "retired": [
+    {
+      "id": "ruhr-tren-kapanmasi-ekim-2026",
+      "reason": "Planlanan hat kesintisi sona erdi; haber yalnız tarihsel bilgi.",
+      "expiresOn": "2026-10-30"
+    },
+    {
+      "id": "eylul-2026-yeni-kurallar",
+      "reason": "Eylül ayı özetinin tarihsel arşivi.",
+      "expiresOn": "2026-09-30"
+    }
+  ],
+  "reviewRequired": [
+    "vergi-kindergeld-2027",
+    "strom-netzentgelte-2027"
+  ]
+}

@@ -36,6 +36,11 @@ jobs:
           node scripts/generate-bulk-i18n.js
           node --check scripts/generate-home-parity.js
           node scripts/generate-home-parity.js
+          node --check scripts/generate-news-v3.js
+          node --check assets/js/news-v3.js
+          node --test tests/news-selection.test.cjs
+          node scripts/generate-news-v3.js
+          node scripts/validate-news-v3.js
           node --check assets/js/local-home-search.js
           node scripts/validate-news-editorial.js
           node scripts/validate-audit-fixes.js
