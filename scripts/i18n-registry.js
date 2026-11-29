@@ -18,7 +18,7 @@ function curatedRoutes(){
  for(const [slug,edition] of Object.entries(news)){
   if(!/^[a-z0-9-]+$/.test(slug)||!edition.tr||!edition.en||!edition.de)
    throw new Error('Incomplete multilingual news: '+slug);
-  result.add('haberler/'+slug);
+  if(edition.format!=='catalog')result.add('haberler/'+slug);
  }
  return [...result];
 }

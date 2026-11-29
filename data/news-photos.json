@@ -7,7 +7,11 @@
       "alt": "Berlin'de Krankenhaus Am Urban hastanesi; sağlık sigortası haberinin temsili fotoğrafı",
       "page": "https://commons.wikimedia.org/wiki/File:Berlin_-_Krankenhaus_Am_Urban_from_Landwehrkanal_01.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/krankenkasse-zusatzbeitrag-2027.jpg"
+      "image": "/assets/news/photos/krankenkasse-zusatzbeitrag-2027.jpg",
+      "altI18n": {
+        "en": "Krankenhaus Am Urban in Berlin; illustrative photograph for health insurance news",
+        "de": "Krankenhaus Am Urban in Berlin; Symbolfoto zur Krankenversicherung"
+      }
     },
     "vergi-kindergeld-2027": {
       "file": "Reichstag, Berlin.jpg",
@@ -16,7 +20,11 @@
       "alt": "Berlin'deki Reichstag binası; 2027 vergi reformuna ilişkin temsili fotoğraf",
       "page": "https://commons.wikimedia.org/wiki/File:Reichstag%2C_Berlin.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/vergi-kindergeld-2027.jpg"
+      "image": "/assets/news/photos/vergi-kindergeld-2027.jpg",
+      "altI18n": {
+        "en": "Reichstag building in Berlin; illustrative photograph",
+        "de": "Reichstagsgebäude in Berlin; Symbolfoto"
+      }
     },
     "kindergeld-2027-basvurusuz": {
       "file": "Kindergarten des Bundestags.jpg",
@@ -25,7 +33,11 @@
       "alt": "Berlin'de Bundestag kreşi; Kindergeld haberine ilişkin temsili fotoğraf",
       "page": "https://commons.wikimedia.org/wiki/File:Kindergarten_des_Bundestags.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/kindergeld-2027-basvurusuz.jpg"
+      "image": "/assets/news/photos/kindergeld-2027-basvurusuz.jpg",
+      "altI18n": {
+        "en": "Bundestag childcare centre; illustrative photograph",
+        "de": "Kindertagesstätte des Bundestages; Symbolfoto"
+      }
     },
     "strom-netzentgelte-2027": {
       "file": "Strommast Bonnhof 20250202 164815.jpg",
@@ -34,7 +46,11 @@
       "alt": "Almanya'da elektrik şebekesi direği; enerji maliyetlerine ilişkin temsili fotoğraf",
       "page": "https://commons.wikimedia.org/wiki/File:Strommast_Bonnhof_20250202_164815.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/strom-netzentgelte-2027.jpg"
+      "image": "/assets/news/photos/strom-netzentgelte-2027.jpg",
+      "altI18n": {
+        "en": "Electricity pylon in Germany; illustrative photograph",
+        "de": "Strommast in Deutschland; Symbolfoto"
+      }
     },
     "elster-vergi-bescheidleri-2027": {
       "file": "Reichstagsgebäude Bundestag.jpg",
@@ -43,7 +59,11 @@
       "alt": "Alman Federal Meclisi binası; ELSTER vergi tebligatı haberi temsili fotoğrafı",
       "page": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_Bundestag.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/elster-vergi-bescheidleri-2027.jpg"
+      "image": "/assets/news/photos/elster-vergi-bescheidleri-2027.jpg",
+      "altI18n": {
+        "en": "German parliament building; illustrative photograph for ELSTER news",
+        "de": "Deutsches Parlamentsgebäude; Symbolfoto zur ELSTER-Meldung"
+      }
     },
     "kita-kalite-reformu-2026": {
       "file": "Kindergarten - Gebäude.jpg",
@@ -52,7 +72,11 @@
       "alt": "Almanya'da bir anaokulu binası; Kita reformu haberi temsili fotoğrafı",
       "page": "https://commons.wikimedia.org/wiki/File:Kindergarten_-_Geb%C3%A4ude.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/kita-kalite-reformu-2026.jpg"
+      "image": "/assets/news/photos/kita-kalite-reformu-2026.jpg",
+      "altI18n": {
+        "en": "Childcare centre building in Germany; illustrative photograph",
+        "de": "Kindertagesstättengebäude in Deutschland; Symbolfoto"
+      }
     },
     "db-2027-aile-bileti-tarife": {
       "file": "ICE in Oostende (2026-08-29)-3.jpg",
@@ -75,7 +99,11 @@
       "alt": "Esens'te bir akaryakıt istasyonu; yakıt vergisi haberinin temsili fotoğrafı",
       "page": "https://commons.wikimedia.org/wiki/File:Tankstelle_Esens-2026-09-msu--.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/tankrabatt-energiesteuer-ekim-2026.jpg"
+      "image": "/assets/news/photos/tankrabatt-energiesteuer-ekim-2026.jpg",
+      "altI18n": {
+        "en": "Filling station in Esens; illustrative photograph",
+        "de": "Tankstelle in Esens; Symbolfoto"
+      }
     },
     "ganztag-hakki-2026": {
       "file": "Kindergarten 4.jpg",
@@ -84,7 +112,11 @@
       "alt": "Anaokulu görseli; Ganztag bakım hakkına ilişkin temsili fotoğraf",
       "page": "https://commons.wikimedia.org/wiki/File:Kindergarten_4.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/ganztag-hakki-2026.jpg"
+      "image": "/assets/news/photos/ganztag-hakki-2026.jpg",
+      "altI18n": {
+        "en": "Kindergarten building; illustrative photograph for childcare news",
+        "de": "Kindergartengebäude; Symbolfoto zur Kinderbetreuung"
+      }
     },
     "afd-saksonya-anhalt-secim-2026": {
       "file": "Deutscher Bundestag.jpg",
@@ -93,7 +125,11 @@
       "alt": "Alman federal parlamentosu binası; seçim sonuçlarına ilişkin temsili fotoğraf",
       "page": "https://commons.wikimedia.org/wiki/File:Deutscher_Bundestag.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "image": "/assets/news/photos/afd-saksonya-anhalt-secim-2026.jpg"
+      "image": "/assets/news/photos/afd-saksonya-anhalt-secim-2026.jpg",
+      "altI18n": {
+        "en": "German federal parliament building; illustrative photograph",
+        "de": "Gebäude des Deutschen Bundestages; Symbolfoto"
+      }
     },
     "arbeitsrechtspaket-2026-befristung": {
       "file": "Businesswoman working at table (Unsplash).jpg",

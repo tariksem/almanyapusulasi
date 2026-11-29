@@ -39,10 +39,11 @@ for(const file of files.filter(f=>f==='index.html'||f.endsWith('/index.html'))){
   const schemas=[...html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].map(m=>JSON.parse(m[1]));
   const nodes=schemas.flatMap(s=>s['@graph']||[s]);
   const article=nodes.find(s=>s['@type']==='NewsArticle');
+  if(article){const e=editorialState({url:canonical});if(e.state!=='published'||(e.reviewBy&&e.reviewBy<today))continue;}
   const modified=nodes.map(s=>s.dateModified||s.datePublished).filter(Boolean).sort().at(-1)?.slice(0,10);
   const date=[modified,lastmods.get(canonical),changed.has(file)?new Date().toISOString().slice(0,10):null].filter(Boolean).sort().at(-1);
   pages.push({url:canonical,path,date});
-  if(article&&path.startsWith('/haberler/')){
+  if(article&&/^\/(?:en\/|de\/)?haberler\//.test(path)){
     news.push({url:canonical,title:article.headline,description:article.description||metaDescription(html)||'',date:article.datePublished,modified:article.dateModified||article.datePublished,category:article.articleSection||'Gündem'});
   }
 }
@@ -66,46 +67,11 @@ for(const group of groups){
 news.sort((a,b)=>b.date.localeCompare(a.date)||b.modified.localeCompare(a.modified)||a.url.localeCompare(b.url));
 const activeNews=news.filter(n=>{const e=editorialState(n);return e.state==='published'&&(!e.reviewBy||e.reviewBy>=today);});
 const archiveNews=news.filter(n=>!activeNews.includes(n));
-for(const n of news){
-  const e=editorialState(n);
-  const file=new URL(n.url).pathname.slice(1)+'index.html';
-  const original=fs.readFileSync(file,'utf8');
-  const clean=original.replace(/<aside data-editorial-status="true"[\s\S]*?<\/aside>/g,'');
-  let html=clean;
-  if(e.state!=='published'){
-    const label=e.state==='review'?'Güncellik kontrolü bekliyor':'Arşiv kaydı';
-    const note=e.note||'Bu haberin güncel durumunu resmî kaynaklardan kontrol edin.';
-    const banner='<aside data-editorial-status="true" role="note" style="border-left:4px solid #F57C00;padding:14px 18px;margin:20px 0;background:#fff7ee;color:#102A43"><strong>'+escape(label)+'</strong><p>'+escape(note)+'</p><p>Yayın tarihi geçmiş bir içeriğin bugün geçerli olduğu varsayılmamalıdır.</p></aside>';
-    if(!html.includes('<article class="article">'))throw new Error('Article body missing: '+file);
-    html=html.replace('<article class="article">','<article class="article">'+banner);
-  }
-  if(html!==original)fs.writeFileSync(file,html);
-}
-if(activeNews.length){
-  const displayDate=n=>new Date(n.date.slice(0,10)+'T12:00:00Z').toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
-  const cards=activeNews.slice(0,3).map(n=>'<a class="news-card" href="'+new URL(n.url).pathname+'">'+photoCard(n)+'<div class="news-card-body"><div class="news-meta"><span class="news-tag">'+escape(n.category)+'</span><time datetime="'+n.date.slice(0,10)+'">'+displayDate(n)+'</time></div><h3>'+escape(n.title)+'</h3><p>'+escape(n.description)+'</p><span class="news-read">Haberi ve etkisini oku →</span></div></a>').join('');
-  const home=fs.readFileSync('index.html','utf8');
-  const updated=home.replace(/(<section class="section news-home">[\s\S]*?<div class="news-grid">)[\s\S]*?(<\/div><\/div><\/section>)/,(_,a,b)=>a+cards+b);
-  if(updated===home&&!home.includes(cards))throw new Error('Homepage news block not found');
-  fs.writeFileSync('index.html',updated);
-  // News archive is generated from the same NewsArticle metadata as homepage and RSS.
-  // This avoids a manually maintained featured story/list becoming stale.
-  const formatNewsDate=n=>displayDate(n);
-  const featured=activeNews[0];
-  const featuredBody=photoCard(featured)+'<div class="news-meta"><span class="news-tag">'+escape(featured.category)+'</span><time datetime="'+featured.date.slice(0,10)+'">'+formatNewsDate(featured)+'</time></div><h2>'+escape(featured.title)+'</h2><p>'+escape(featured.description)+'</p><a class="btn btn-primary" href="'+new URL(featured.url).pathname+'">Haberi oku →</a>';
-  const archive=fs.readFileSync('haberler/index.html','utf8');
-  const featurePattern=/(<div class="news-feature"><div class="news-feature-body">)[\s\S]*?(<\/div><\/div><\/div><\/section><section class="section news-latest">)/;
-  const archivePattern=/(<section class="section news-latest">[\s\S]*?<div class="news-grid">)[\s\S]*?(<\/div><\/div><\/section>)/;
-  const hasFeature=featurePattern.test(archive);
-  const archiveCards=activeNews.slice(hasFeature?1:0).map(n=>'<a class="news-card" href="'+new URL(n.url).pathname+'">'+photoCard(n)+'<div class="news-card-body"><div class="news-meta"><span class="news-tag">'+escape(n.category)+'</span><time datetime="'+n.date.slice(0,10)+'">'+formatNewsDate(n)+'</time></div><h3>'+escape(n.title)+'</h3><p>'+escape(n.description)+'</p><span class="news-read">Haberi oku →</span></div></a>').join('');
-  if(!archivePattern.test(archive))throw new Error('News archive list markup not found');
-  let refreshed=hasFeature?archive.replace(featurePattern,(_,a,b)=>a+featuredBody+b):archive;
-  refreshed=refreshed.replace(archivePattern,(_,a,b)=>a+archiveCards+b).replace(/<section class="section news-archive" id="arsiv">[\s\S]*?<\/section>/,'');
-  if(refreshed.includes('id="arsiv"'))throw new Error('Public archive must not be rendered');
-  if(!refreshed.includes('href="'+new URL(featured.url).pathname+'"'))throw new Error('News archive latest article missing');
-  fs.writeFileSync('haberler/index.html',refreshed);
-  const items=activeNews.map(n=>'<item><title>'+escape(n.title)+'</title><link>'+escape(n.url)+'</link><guid isPermaLink="true">'+escape(n.url)+'</guid><pubDate>'+new Date(n.date).toUTCString()+'</pubDate><category>'+escape(n.category)+'</category><description>'+escape(n.description)+'</description></item>').join('\n');
-  fs.writeFileSync('rss.xml','<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Almanya Pusulası — Haberler</title><link>'+SITE+'/haberler/</link><description>Almanya’dan seçilmiş ve doğrulanmış güncel haberler.</description><language>tr</language><lastBuildDate>'+new Date(activeNews[0].date).toUTCString()+'</lastBuildDate>\n'+items+'\n</channel></rss>\n');
+for(const [lang,prefix,title,description] of [['tr','','Haberler','Almanya’dan güncel haberler'],['en','en/','News','Current news from Germany'],['de','de/','Nachrichten','Aktuelle Nachrichten aus Deutschland']]){
+ const local=activeNews.filter(n=>new URL(n.url).pathname.startsWith('/'+prefix+'haberler/'));
+ const items=local.map(n=>'<item><title>'+escape(n.title)+'</title><link>'+escape(n.url)+'</link><guid isPermaLink="true">'+escape(n.url)+'</guid><pubDate>'+new Date(n.date).toUTCString()+'</pubDate><category>'+escape(n.category)+'</category><description>'+escape(n.description)+'</description></item>').join('\n');
+ const file=prefix+'rss.xml';
+ fs.writeFileSync(file,'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Almanya Pusulası — '+title+'</title><link>'+SITE+'/'+prefix+'haberler/</link><description>'+description+'</description><language>'+lang+'</language>'+ (local.length?'<lastBuildDate>'+new Date(local[0].date).toUTCString()+'</lastBuildDate>':'')+'\n'+items+'\n</channel></rss>\n');
 }
 fs.writeFileSync('scripts/redirect-map.json',JSON.stringify(Object.fromEntries(redirects),null,2)+'\n');
 console.log('Generated '+pages.length+' unique sitemap URLs, '+activeNews.length+' active news, '+archiveNews.length+' archive/review items.');

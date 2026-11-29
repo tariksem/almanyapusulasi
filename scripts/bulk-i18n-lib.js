@@ -321,6 +321,7 @@ if(fs.existsSync(newsFile)){
   const newsCatalog=JSON.parse(fs.readFileSync(newsFile,'utf8'));
   const editions=newsCatalog.items||{};
   for(const [slug,article] of Object.entries(editions)){
+    if(article.format==='catalog')continue; // full reviewed legacy catalog supplies every original segment
     for(const field of ['title','description','category']){
       const entry={tr:article.tr?.[field],en:article.en?.[field],de:article.de?.[field]};
       if(!entry.tr||!entry.en||!entry.de)
@@ -359,7 +360,7 @@ if(fs.existsSync(photoFile)){
     }
     for(const credit of [
       {tr:'Fotoğraf:',en:'Photo:',de:'Foto:'},
-      {tr:'· Wikimedia Commons · Kartta kırpılmış görünüm',en:'· Wikimedia Commons · Illustrative photo, cropped in preview',de:'· Wikimedia Commons · Symbolfoto, in der Vorschau beschnitten'}
+      {tr:'· Wikimedia Commons · Temsili fotoğraf, kartta kırpılmış görünüm',en:'· Wikimedia Commons · Illustrative photo, cropped in preview',de:'· Wikimedia Commons · Symbolfoto, in der Vorschau beschnitten'}
     ])NEWS_TRANSLATIONS.set(segmentId(credit.tr),credit);
     const entry={tr:photo.alt,en:photo.altI18n.en,de:photo.altI18n.de};
     if(!entry.tr||!entry.en||!entry.de)

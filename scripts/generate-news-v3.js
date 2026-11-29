@@ -2,6 +2,7 @@ const fs=require('node:fs');
 const {select}=require('../assets/js/news-selection.js');
 const editorial=JSON.parse(fs.readFileSync('data/news-editorial.json','utf8')).items;
 const photos=JSON.parse(fs.readFileSync('data/news-photos.json','utf8')).items;
+const languageItems=JSON.parse(fs.readFileSync('data/news-languages.json','utf8')).items;
 const today=process.env.NEWS_AS_OF||new Date().toISOString().slice(0,10);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={tr:['HABER','Almanya’nın gündemi. Hayatınızın gündemi.','Son haberler','Haberi oku','Tüm haberler','Temsili görsel'],en:['NEWS','Germany’s news. Your everyday life.','Latest news','Read story','All news','Illustrative image'],de:['NACHRICHTEN','Deutschlands Nachrichten. Ihr Alltag.','Aktuelle Nachrichten','Artikel lesen','Alle Nachrichten','Symbolbild']};
@@ -13,7 +14,7 @@ function metadata(l,id){
  const html=fs.readFileSync(file,'utf8');
  for(const m of html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
   const s=JSON.parse(m[1]);const a=(s['@graph']||[s]).find(x=>x['@type']==='NewsArticle');
-  if(a&&a.headline&&a.datePublished)return {id,title:a.headline,description:a.description||'',category:a.articleSection||'',date:a.datePublished.slice(0,10)};
+  if(a&&a.headline&&a.datePublished)return {id,title:a.headline,description:a.description||languageItems[id]?.[l]?.description||'',category:a.articleSection||languageItems[id]?.[l]?.category||'',date:a.datePublished.slice(0,10)};
  }
  return null;
 }
@@ -26,7 +27,7 @@ for(const id of Object.keys(editorial)){
  else if(editorial[id].state==='published')throw Error('Missing localized article: '+id);
 }
 const base=[...editions.values()].map(v=>v.tr);
-const active=select(base,editorial,today,base.length);
+const active=select(base,editorial,today,base.length).sort((a,b)=>b.date.localeCompare(a.date)||b.priority-a.priority||a.id.localeCompare(b.id));
 const lead=select(base,editorial,today,5);
 function card(l,id){
  const n=editions.get(id)[l],p=photos[id],label=labels[l];
@@ -70,6 +71,8 @@ for(const l of langs){
  const extras=Object.entries(sections[l]).map(([key,title])=>{const stories=active.filter(n=>(editorial[n.id].topic||topic(editorial[n.id].category||n.category))===key);return stories.length?'<section class="section v3-topic v3-'+key+'"><div class="container"><h2>'+esc(title)+'</h2><ul>'+stories.slice(0,4).map(n=>'<li><a href="'+path(l,n.id)+'">'+esc(editions.get(n.id)[l].title)+'</a></li>').join('')+'</ul></div></section>':'';}).join('');
  const main='<main class="ap-news-v3"><section class="news-hero"><div class="container"><span class="badge">Almanya Pusulası · '+label[0]+'</span><h1>'+label[1]+'</h1><div class="news-topic-strip"></div></div></section><section class="section news-latest"><div class="container"><div class="section-header"><h2>'+label[2]+'</h2></div><div class="news-grid">'+active.map(n=>card(l,n.id)).join('')+'</div></div></section>'+extras+'</main>';
  let html=existing.replace(/<main\b[^>]*>[\s\S]*?<\/main>/,()=>main).replace(/<html lang="[^"]+"/,'<html lang="'+l+'"').replace(/<link rel="canonical" href="[^"]+"/,'<link rel="canonical" href="https://almanyapusulasi.de'+path(l)+'"');
+ const alternates=langs.concat('x-default').map(code=>'<link rel="alternate" hreflang="'+code+'" href="https://almanyapusulasi.de'+path(code==='x-default'?'tr':code)+'">').join('');
+ html=html.replace(/<link\b[^>]*rel="alternate"[^>]*hreflang="[^"]+"[^>]*>/g,'').replace('</head>',alternates+'</head>');
  if(!html.includes('/assets/news-v3.css'))html=html.replace('</head>','<link rel="stylesheet" href="/assets/news-v3.css"></head>');
  if(!html.includes('/assets/js/news-v3.js'))html=html.replace('</head>','<script defer src="/assets/js/news-v3.js"></script></head>');
  fs.mkdirSync(file.slice(0,file.lastIndexOf('/')),{recursive:true});fs.writeFileSync(file,html);

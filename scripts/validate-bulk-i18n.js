@@ -43,14 +43,20 @@ const sourceLikelyTurkish=value=>/[çğıİşÇĞŞ]/.test(String(value))||suspi
 const digits=value=>(String(value).match(/\d+/g)||[]).sort();
 
 // Only the news archive and explicitly source-reviewed corrections are dynamic.
-const revisedNews=new Set(Object.keys(JSON.parse(fs.readFileSync('data/news-languages.json','utf8')).revisions||{}).map(slug=>'haberler/'+slug));
+const newsCatalog=JSON.parse(fs.readFileSync('data/news-languages.json','utf8'));
+const revisedNews=new Set([...Object.keys(newsCatalog.revisions||{}),...Object.entries(newsCatalog.items).filter(([,v])=>v.format==='catalog').map(([k])=>k)].map(slug=>'haberler/'+slug));
+const legacyMetadata={};
+for(const story of Object.values(newsCatalog.items).filter(v=>v.format==='catalog'))for(const field of ['title','description','category']){
+ const tr=story.tr[field];legacyMetadata[segmentId(tr)]={tr,en:story.en[field],de:story.de[field]};
+}
+const reviewedStrings={...legacyMetadata,...strings};
+const stripRelated=html=>html.replace(/<aside data-ap-related="true">[\s\S]*?<\/aside>/g,'');
 const verified=[];
 let staticCount=0,runtimeCount=0;
 for(const route of actual){
   const page=pages[route];
   const sourceFile=page.sourceFile||fileFromPath(page.path);
-  const withoutRelated=html=>html.replace(/<aside data-ap-related="true">[\s\S]*?<\/aside>/g,'');
-  const source=withoutRelated(fs.readFileSync(sourceFile,'utf8'));
+  const source=stripRelated(fs.readFileSync(sourceFile,'utf8'));
   if(route==='haberler'&&source.includes('class="ap-news-v3"')){
     require('./validate-news-v3.js');
     verified.push(page.path);
@@ -66,7 +72,7 @@ for(const route of actual){
     assert.equal(new Set(currentIds).size,currentIds.length,
       'News archive contains duplicated translatable source segments');
     const missing=extracted.filter(item=>{
-      const entry=translationEntry(item.source,strings);
+      const entry=translationEntry(item.source,reviewedStrings);
       return !entry||!entry.en||!entry.de;
     }).map(item=>({id:item.id,text:item.source}));
     assert.deepEqual(missing,[],
@@ -82,7 +88,7 @@ for(const route of actual){
   staticCount+=extracted.length;runtimeCount+=runtime.length;
 
   for(const item of [...extracted,...runtime]){
-    const entry=translationEntry(item.source,strings);
+    const entry=translationEntry(item.source,reviewedStrings);
     assert.ok(entry,route+' missing catalog entry '+item.id);
     assert.equal(segmentId(entry.tr),item.id,route+' catalog source hash mismatch');
     for(const lang of ['en','de']){
@@ -100,7 +106,7 @@ for(const route of actual){
   for(const lang of ['en','de']){
     const file=lang+'/'+route+'/index.html';
     assert.ok(fs.existsSync(file),'Generated localized file missing: '+file);
-    const html=withoutRelated(fs.readFileSync(file,'utf8'));
+    const html=stripRelated(fs.readFileSync(file,'utf8'));
     const pathname='/'+route+'/';
     assert.match(html,new RegExp('<html\\b[^>]*lang=["\\\']'+lang+'["\\\']','i'),file+' html language');
     const canonicalTag=html.match(/<link\b[^>]*rel\s*=\s*["']canonical["'][^>]*>/i)?.[0]||'';

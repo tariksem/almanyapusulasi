@@ -5977,6 +5977,259 @@
           "Laut MDR ist die Ausstellung bis 29. März 2027 zu sehen. Sie macht neben den Medaillen auch die Rolle von Chemnitz in der internationalen Sportgeschichte und die Verbundenheit der Trainerin mit der Stadt sichtbar."
         ]
       }
+    },
+    "tankrabatt-energiesteuer-ekim-2026": {
+      "format": "catalog",
+      "published": "2026-09-27",
+      "sourceDate": "2026-09-25",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-versicherung-aufsicht-1216898",
+      "legalStatus": "temporary_tax_reduction_in_force",
+      "reviewBy": "2026-12-15",
+      "tr": {
+        "title": "Almanya'da Tankrabatt: Benzin ve dizelde Ekim–Aralık 2026 vergi indirimi",
+        "description": "Almanya'da 1 Ekim–31 Aralık 2026 arasında benzin ve dizel Energiesteuer litre başına 14,04 cent düşüyor. KDV etkisiyle yaklaşık 17 cent/litre brüt etki.",
+        "category": "Ekonomi ve cüzdan"
+      },
+      "en": {
+        "title": "Tankrabatt in Germany: October–December 2026 tax reduction on gasoline and diesel",
+        "description": "In Germany, between October 1 and December 31, 2026, gasoline and diesel Energiesteuer decreases by 14.04 cents per liter. Gross impact of approximately 17 cents/litre with VAT effect.",
+        "category": "Money & Economy"
+      },
+      "de": {
+        "title": "Tankrabatt in Deutschland: Oktober–Dezember 2026 Steuerermäßigung auf Benzin und Diesel",
+        "description": "In Deutschland sinkt die Energiesteuer für Benzin und Diesel zwischen 1 Oktober und 31 Dezember 2026 um 14,04 Cent pro Liter. Bruttoauswirkungen von ca. 17 Cent/Liter mit Auswirkungen auf die Mehrwertsteuer.",
+        "category": "Geld & Wirtschaft"
+      }
+    },
+    "afd-saksonya-anhalt-secim-2026": {
+      "format": "catalog",
+      "published": "2026-09-08",
+      "sourceDate": "2026-09-06",
+      "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
+      "legalStatus": "official_election_result",
+      "reviewBy": "2026-12-15",
+      "tr": {
+        "title": "AfD Saksonya-Anhalt'ta birinci oldu: Almanya'daki Türkler için ne değişiyor?",
+        "description": "Saksonya-Anhalt seçim sonucunun Türkler ve göçmenler için anlamını inceleyin. Oturum ve vatandaşlıkta neyin değişmediğini ve izlenecek adımları görün.",
+        "category": "Gündem ve siyaset"
+      },
+      "en": {
+        "title": "AfD came first in Saxony-Anhalt: What's changing for Turks in Germany?",
+        "description": "Examine what the Saxony-Anhalt election result means for Turks and immigrants. See what hasn't changed regarding residence and citizenship and the steps to follow.",
+        "category": "Current affairs and politics"
+      },
+      "de": {
+        "title": "AfD landete in Sachsen-Anhalt auf Platz eins: Was ändert sich für Türken in Deutschland?",
+        "description": "Untersuchen Sie, was das Wahlergebnis in Sachsen-Anhalt für Türken und Einwanderer bedeutet. Sehen Sie, was sich in Bezug auf Wohnsitz und Staatsbürgerschaft nicht geändert hat und welche Schritte zu befolgen sind.",
+        "category": "Politik und Zeitgeschehen"
+      }
+    },
+    "pflege-yabanci-calisan-sinir-disi-riski-2026": {
+      "format": "catalog",
+      "published": "2026-09-08",
+      "sourceDate": "2026-09-08",
+      "source": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/pfleger-abschiebung-100.html",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Almanya'da bakım sektöründe çelişki: yabancı çalışanlar ve sınır dışı riski",
+        "description": "Almanya’da Pflege işi veya Ausbildung neden tek başına oturum güvencesi sağlamaz? Çalışma izni, iltica durumu ve sınır dışı riskindeki ayrımı görün.",
+        "category": "Göç ve vatandaşlık"
+      },
+      "en": {
+        "title": "Conflict in the care sector in Germany: foreign workers and the risk of deportation",
+        "description": "Why does a Pflege job or Ausbildung alone not guarantee residence in Germany? See the breakdown in work permit, asylum status and deportation risk.",
+        "category": "Migration and citizenship"
+      },
+      "de": {
+        "title": "Konflikt im Pflegesektor in Deutschland: Ausländische Arbeitnehmer und die Gefahr einer Abschiebung",
+        "description": "Warum garantiert ein Pflegejob oder eine Ausbildung allein keinen Aufenthalt in Deutschland? Sehen Sie sich die Aufschlüsselung nach Arbeitserlaubnis, Asylstatus und Abschiebungsrisiko an.",
+        "category": "Migration und Einbürgerung"
+      }
+    },
+    "vergi-kindergeld-2027": {
+      "format": "catalog",
+      "published": "2026-09-06",
+      "sourceDate": "2026-10-08",
+      "source": "https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787",
+      "legalStatus": "government_bill_not_enacted",
+      "reviewBy": "2026-12-09",
+      "tr": {
+        "title": "2027 vergi ve Kindergeld reformu: Taslak rakamlar henüz kesinleşmedi",
+        "description": "2027 gelir vergisi reformu taslağındaki Kindergeld 267 €, Grundfreibetrag 12.564 € ve diğer tutarlar kesinleşmiş olarak doğrulanmadı; 29 Kasım 2026 resmî kontrolü.",
+        "category": "Ekonomi ve cüzdan"
+      },
+      "en": {
+        "title": "2027 tax and Kindergeld reform: Draft figures not yet final",
+        "description": "The proposed 2027 income tax reform figures (child benefit €267, basic allowance €12,564 and other figures) are not confirmed as enacted; official check 29 November 2026.",
+        "category": "Money & Economy"
+      },
+      "de": {
+        "title": "2027 Steuer- und Kindergeldreform: Zahlenentwurf noch nicht final",
+        "description": "Die vorgeschlagenen Werte der Einkommensteuerreform 2027 (Kindergeld 267 €, Grundfreibetrag 12.564 € und weitere Beträge) sind nicht als geltendes Recht bestätigt; amtliche Prüfung am 29. November 2026.",
+        "category": "Geld & Wirtschaft"
+      }
+    },
+    "kindergeld-2027-basvurusuz": {
+      "format": "catalog",
+      "published": "2026-09-06",
+      "sourceDate": "2026-09-25",
+      "source": "https://dip.bundestag.de/vorgang/gesetz-zur-einf%C3%BChrung-eines-antragslosen-kindergeldes/333136",
+      "legalStatus": "promulgated_effective_2027-01-01",
+      "reviewBy": "2027-02-15",
+      "tr": {
+        "title": "Kindergeld 2027: başvurusuz ödeme iki aşamada başlayacak",
+        "description": "Kindergeld 2027'de kademeli olarak başvurusuz ödemeye geçiyor. Mart ve Kasım 2027 için öngörülen aşamalar, ilk çocuk şartları ve IBAN işlemi.",
+        "category": "Ekonomi ve cüzdan"
+      },
+      "en": {
+        "title": "Child benefit without an application: two stages planned for 2027",
+        "description": "Germany will gradually introduce application-free child benefit in 2027. The planned March and November 2027 stages, conditions for a first child and bank details.",
+        "category": "Money & Economy"
+      },
+      "de": {
+        "title": "Kindergeld ohne Antrag: zwei Stufen ab 2027 vorgesehen",
+        "description": "Die antragslose Kindergeldzahlung wird 2027 schrittweise eingeführt. Geplante Stufen im März und November 2027, Voraussetzungen beim ersten Kind und Bankverbindung.",
+        "category": "Geld & Wirtschaft"
+      }
+    },
+    "krankenkasse-zusatzbeitrag-2027": {
+      "format": "catalog",
+      "published": "2026-09-06",
+      "sourceDate": "2026-10-30",
+      "source": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt",
+      "legalStatus": "official_average_rate_announced",
+      "reviewBy": "2026-12-01",
+      "tr": {
+        "title": "Krankenkasse 2027: Ortalama Zusatzbeitrag %2,9 olarak açıklandı",
+        "description": "BMG 30 Ekim 2026'da 2027 ortalama Zusatzbeitrag oranını %2,9 olarak belirledi. Her Krankenkasse'nin bireysel primi değişebilir; ne yapmalı?",
+        "category": "Ekonomi ve cüzdan"
+      },
+      "en": {
+        "title": "Statutory health insurance 2027: average additional contribution set at 2.9%",
+        "description": "On 30 October 2026, the BMG set the average additional contribution for 2027 at 2.9%. Individual insurers may set different rates.",
+        "category": "Money & Economy"
+      },
+      "de": {
+        "title": "Krankenkassen 2027: durchschnittlicher Zusatzbeitrag auf 2,9 % festgelegt",
+        "description": "Das BMG hat am 30. Oktober 2026 den durchschnittlichen Zusatzbeitrag für 2027 auf 2,9 % festgelegt. Der kassenindividuelle Satz kann abweichen.",
+        "category": "Geld & Wirtschaft"
+      }
+    },
+    "strom-netzentgelte-2027": {
+      "format": "catalog",
+      "published": "2026-09-06",
+      "sourceDate": "2026-11-20",
+      "source": "https://dserver.bundestag.de/brd/2026/0656-26B.pdf",
+      "legalStatus": "bundestag_approved_bundesrat_no_mediation_publication_unconfirmed",
+      "reviewBy": "2026-12-13",
+      "tr": {
+        "title": "2027–2029 elektrik şebeke desteği: Bundesrat arabuluculuk başvurusu yapmadı",
+        "description": "Almanya 2027 elektrik faturaları: Bundestag 12 Kasım'da 2027–2029 için yıllık 5,525 milyar € şebeke desteğini kabul etti; Bundesrat 20 Kasım'da arabuluculuk başvurusu yapmadı.",
+        "category": "Ekonomi ve cüzdan"
+      },
+      "en": {
+        "title": "Electricity grid subsidy 2027–2029: Bundesrat opts against mediation",
+        "description": "Germany's 2027 electricity bills: The Bundestag approved €5.525 billion in annual grid support for 2027–2029 on 12 November; the Bundesrat decided against mediation on 20 November.",
+        "category": "Money & Economy"
+      },
+      "de": {
+        "title": "Netzentgelt-Zuschuss 2027–2029: Bundesrat verzichtet auf Vermittlung",
+        "description": "Stromrechnungen 2027: Der Bundestag billigte am 12. November jährlich 5,525 Milliarden Euro Zuschuss für 2027–2029; am 20. November sah der Bundesrat von einer Vermittlung ab.",
+        "category": "Geld & Wirtschaft"
+      }
+    },
+    "ganztag-hakki-2026": {
+      "format": "catalog",
+      "published": "2026-08-01",
+      "sourceDate": "2026-08-01",
+      "source": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/gesetzliche-neuregelungen-2448548",
+      "legalStatus": "in_force",
+      "reviewBy": "2027-01-15",
+      "tr": {
+        "title": "Almanya'da Ganztag hakkı başladı: 2026/27'de kimleri kapsıyor?",
+        "description": "1 Ağustos 2026'da başlayan ilkokul Ganztag hakkı: 2026/27'de birinci sınıflar, kademeli genişleme ve ailelerin bilmesi gerekenler.",
+        "category": "Gündem ve siyaset"
+      },
+      "en": {
+        "title": "Full-day primary school provision: who is entitled in 2026/27?",
+        "description": "The legal entitlement to full-day primary school care began on 1 August 2026 for first-year pupils in 2026/27, with phased expansion.",
+        "category": "Current affairs and politics"
+      },
+      "de": {
+        "title": "Ganztagsanspruch an Grundschulen: Wer ist 2026/27 anspruchsberechtigt?",
+        "description": "Der Rechtsanspruch auf Ganztagsbetreuung an Grundschulen gilt seit dem 1. August 2026 zunächst für Erstklässler im Schuljahr 2026/27 und wird schrittweise ausgeweitet.",
+        "category": "Politik und Zeitgeschehen"
+      }
+    },
+    "elster-vergi-bescheidleri-2027": {
+      "format": "catalog",
+      "published": "2026-08-12",
+      "sourceDate": "2026-11-12",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-jahressteuergesetz-1232588",
+      "legalStatus": "bundestag_approved_not_enacted",
+      "reviewBy": "2026-12-01",
+      "tr": {
+        "title": "2027 ELSTER elektronik tebligatı: Bundestag kabul etti",
+        "description": "Jahressteuergesetz 2026 taslağındaki elektronik tebligat düzenlemesi: 2027'den itibaren aktif ELSTER hesabı olanlar için vergi kararları nasıl gelecek?",
+        "category": "Ekonomi ve cüzdan"
+      },
+      "en": {
+        "title": "2027 ELSTER electronic notices: Bundestag approves bill",
+        "description": "Electronic notification regulation in the draft Jahressteuergesetz 2026: How will the tax decisions come for those with active ELSTER accounts from 2027?",
+        "category": "Money & Economy"
+      },
+      "de": {
+        "title": "ELSTER-Bescheide ab 2027: Bundestag stimmt Gesetzentwurf zu",
+        "description": "Regelung zur elektronischen Zustellung im Jahressteuergesetz 2026: Wie erhalten Nutzer mit einem aktiven ELSTER-Konto ab 2027 ihre Steuerbescheide?",
+        "category": "Geld & Wirtschaft"
+      }
+    },
+    "leiharbeit-mindestlohn-eylul-2026": {
+      "format": "catalog",
+      "published": "2026-09-01",
+      "sourceDate": "2026-09-01",
+      "source": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/siebte-verordnung-lohnuntergrenze-arbeitnehmerueberlassung.html",
+      "legalStatus": "in_force",
+      "reviewBy": "2027-03-01",
+      "tr": {
+        "title": "Leiharbeit asgari ücreti Eylül 2026'da 15,33 Euro oldu",
+        "description": "Almanya'da Zeitarbeit/Leiharbeit sektöründe bağlayıcı ücret tabanı 1 Eylül 2026'dan itibaren saatlik 15,33 Euro. Kimleri kapsıyor ve ne kontrol edilmeli?",
+        "category": "Ekonomi ve cüzdan"
+      },
+      "en": {
+        "title": "Temporary agency work minimum wage rises to €15.33 in September 2026",
+        "description": "The binding hourly gross wage floor in temporary agency work is €15.33 from 1 September 2026. Who is covered and what should workers check?",
+        "category": "Money & Economy"
+      },
+      "de": {
+        "title": "Mindestlohn in der Leiharbeit steigt im September 2026 auf 15,33 Euro",
+        "description": "Seit dem 1. September 2026 gilt in der Zeitarbeit eine verbindliche Lohnuntergrenze von 15,33 Euro brutto pro Stunde. Für wen gilt sie und was sollten Beschäftigte prüfen?",
+        "category": "Geld & Wirtschaft"
+      }
+    },
+    "kita-kalite-reformu-2026": {
+      "format": "catalog",
+      "published": "2026-09-02",
+      "sourceDate": "2026-09-02",
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundespresseamt/startchancen-kinder-kita-qualitaetsgesetz-2451062",
+      "legalStatus": "parliament_passed_not_enacted",
+      "reviewBy": "2026-12-15",
+      "tr": {
+        "title": "Almanya'da Kita reformu 2026: Yasama sürecinde arabuluculuk",
+        "description": "Kita kalite reformu: Bundestag 12 Kasım 2026'da kabul etti, Bundesrat 20 Kasım'da arabuluculuk komitesine başvurdu.",
+        "category": "Gündem ve siyaset"
+      },
+      "en": {
+        "title": "Germany’s Kita reform 2026: Legislative mediation",
+        "description": "Kita quality reform: The Bundestag passed the bill on 12 November 2026; the Bundesrat sought mediation on 20 November.",
+        "category": "Current affairs and politics"
+      },
+      "de": {
+        "title": "Kita-Reform in Deutschland 2026: Vermittlungsverfahren",
+        "description": "Kita-Qualitätsreform: Der Bundestag beschloss das Gesetz am 12. November 2026, der Bundesrat rief am 20. November den Vermittlungsausschuss an.",
+        "category": "Politik und Zeitgeschehen"
+      }
     }
   },
   "revisions": {

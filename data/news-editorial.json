@@ -20,7 +20,10 @@
       "reviewBy": "2026-12-15",
       "note": "1 Ekim–31 Aralık 2026 için 14,04 cent/litre Energiesteuer indirimi; pompa fiyatına birebir yansıma garantisi yok.",
       "verifiedOn": "2026-11-12",
-      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-versicherung-aufsicht-1216898"
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-versicherung-aufsicht-1216898",
+      "topic": "money",
+      "legalStatus": "temporary_tax_reduction_in_force",
+      "sourceDate": "2026-09-25"
     },
     "afd-saksonya-anhalt-secim-2026": {
       "state": "published",
@@ -28,7 +31,10 @@
       "reviewBy": "2026-12-15",
       "note": "6 Eylül 2026 seçiminde resmî ikinci oy oranı %43,8; bu, tek başına federal oturum yasasını değiştirmez.",
       "verifiedOn": "2026-11-12",
-      "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-15.html"
+      "source": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
+      "topic": "general",
+      "legalStatus": "official_election_result",
+      "sourceDate": "2026-09-06"
     },
     "pflege-yabanci-calisan-sinir-disi-riski-2026": {
       "state": "published",
@@ -37,7 +43,9 @@
       "note": "Genel hukuki açıklama; bireysel değerlendirme gerekir.",
       "source": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/pfleger-abschiebung-100.html",
       "sourceDate": "2026-09-08",
-      "verifiedOn": "2026-11-29"
+      "verifiedOn": "2026-11-29",
+      "topic": "migration",
+      "legalStatus": "reported_event"
     },
     "vergi-kindergeld-2027": {
       "state": "published",
@@ -46,7 +54,9 @@
       "note": "BMF taslağı ve Bundestag DIP dosyası yeniden kontrol edildi; kesin yasalaşma veya yürürlük doğrulanamadı. 2027 tutarları yalnızca taslak rakamlardır.",
       "verifiedOn": "2026-11-29",
       "legalStatus": "government_bill_not_enacted",
-      "source": "https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787"
+      "source": "https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787",
+      "topic": "money",
+      "sourceDate": "2026-10-08"
     },
     "kindergeld-2027-basvurusuz": {
       "state": "published",
@@ -55,7 +65,9 @@
       "note": "Yasa 20.10.2026 yayımlandı; Mart/Kasım 2027 fiilî uygulama hedefleri kesin tarih değil.",
       "verifiedOn": "2026-11-12",
       "legalStatus": "promulgated_effective_2027-01-01",
-      "source": "https://dip.bundestag.de/vorgang/gesetz-zur-einf%C3%BChrung-eines-antragslosen-kindergeldes/333136"
+      "source": "https://dip.bundestag.de/vorgang/gesetz-zur-einf%C3%BChrung-eines-antragslosen-kindergeldes/333136",
+      "topic": "money",
+      "sourceDate": "2026-09-25"
     },
     "krankenkasse-zusatzbeitrag-2027": {
       "state": "published",
@@ -64,7 +76,9 @@
       "note": "BMG 30.10.2026: 2027 resmî ortalama Zusatzbeitrag %2,9. Kasa bazında oran değişebilir.",
       "verifiedOn": "2026-11-12",
       "legalStatus": "official_average_rate_announced",
-      "source": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+      "source": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt",
+      "topic": "money",
+      "sourceDate": "2026-10-30"
     },
     "strom-netzentgelte-2027": {
       "state": "published",
@@ -74,7 +88,8 @@
       "verifiedOn": "2026-11-29",
       "legalStatus": "bundestag_approved_bundesrat_no_mediation_publication_unconfirmed",
       "source": "https://dserver.bundestag.de/brd/2026/0656-26B.pdf",
-      "sourceDate": "2026-11-20"
+      "sourceDate": "2026-11-20",
+      "topic": "money"
     },
     "ganztag-hakki-2026": {
       "state": "published",
@@ -82,7 +97,10 @@
       "reviewBy": "2027-01-15",
       "note": "1 Ağustos 2026'dan itibaren birinci sınıflar için yasal Ganztag hakkı, sonraki yıllarda kademeli genişleme.",
       "verifiedOn": "2026-11-12",
-      "source": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/gesetzliche-neuregelungen-2448548"
+      "source": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/gesetzliche-neuregelungen-2448548",
+      "topic": "general",
+      "legalStatus": "in_force",
+      "sourceDate": "2026-08-01"
     },
     "elster-vergi-bescheidleri-2027": {
       "state": "published",
@@ -92,7 +110,8 @@
       "verifiedOn": "2026-11-19",
       "legalStatus": "bundestag_approved_not_enacted",
       "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-jahressteuergesetz-1232588",
-      "sourceDate": "2026-11-12"
+      "sourceDate": "2026-11-12",
+      "topic": "money"
     },
     "leiharbeit-mindestlohn-eylul-2026": {
       "state": "published",
@@ -101,7 +120,10 @@
       "reviewBy": "2027-03-01",
       "note": "BMAS: 15,33 €/saat 1 Eylül 2026–31 Mart 2027; 1 Nisan 2027'de 15,87 €.",
       "verifiedOn": "2026-11-12",
-      "source": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/siebte-verordnung-lohnuntergrenze-arbeitnehmerueberlassung.html"
+      "source": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/siebte-verordnung-lohnuntergrenze-arbeitnehmerueberlassung.html",
+      "topic": "money",
+      "legalStatus": "in_force",
+      "sourceDate": "2026-09-01"
     },
     "kita-kalite-reformu-2026": {
       "state": "published",
@@ -110,7 +132,9 @@
       "note": "Bundestag 12 Kasım 2026 kabulü; Bundesrat 20 Kasım 2026 arabuluculuk komitesine başvurdu; henüz yürürlükte genel zorunluluk değil.",
       "verifiedOn": "2026-11-29",
       "legalStatus": "parliament_passed_not_enacted",
-      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundespresseamt/startchancen-kinder-kita-qualitaetsgesetz-2451062"
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundespresseamt/startchancen-kinder-kita-qualitaetsgesetz-2451062",
+      "topic": "general",
+      "sourceDate": "2026-09-02"
     },
     "arbeitsrechtspaket-2026-befristung": {
       "state": "published",
@@ -121,7 +145,8 @@
       "legalStatus": "government_bill_not_enacted",
       "priority": 9,
       "note": "18 Kasım 2026 itibarıyla bu yalnızca kabinece kabul edilmiş bir kanun tasarısıdır. Meclis sürecinde değişebilir.",
-      "source": "https://www.bundesregierung.de/breg-de/aktuelles/arbeitsrechtspaket-kabinett-2461564"
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/arbeitsrechtspaket-kabinett-2461564",
+      "topic": "money"
     },
     "rentenbericht-2026-beitrag-2027": {
       "state": "published",
@@ -132,7 +157,8 @@
       "legalStatus": "official_model_report",
       "priority": 8,
       "note": "Rentenversicherungsbericht 2026, geçerli kurallara ve varsayımlara dayanan resmî model hesapları içerir. Bireysel emekli maaşını kesinleştirmez.",
-      "source": "https://www.bundesregierung.de/breg-de/aktuelles/rentenversicherungsbericht-2026-2461526"
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/rentenversicherungsbericht-2026-2461526",
+      "topic": "money"
     },
     "elterngeld-reform-2027-entwurf": {
       "state": "published",
@@ -143,7 +169,8 @@
       "legalStatus": "government_bill_not_enacted",
       "priority": 9,
       "note": "Hükümet yeni kuralların 1 Kasım 2027'de başlamasını hedefliyor. Bu tarih ve tutarlar yasama sürecinde değişebilir.",
-      "source": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-reform-elterngeld-2460372"
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-reform-elterngeld-2460372",
+      "topic": "general"
     },
     "deutschlandticket-2027-preis": {
       "state": "published",
@@ -154,7 +181,8 @@
       "legalStatus": "future_tariff_announced",
       "priority": 9,
       "note": "Deutschlandticket, genel olarak ICE, IC ve EC gibi uzun mesafe trenlerinde geçmez. İş veya öğrenci indirimleri yerel koşullara bağlı olabilir.",
-      "source": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/deutschlandticket-2134074"
+      "source": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/deutschlandticket-2134074",
+      "topic": "consumer"
     },
     "sozialversicherung-grenzen-2027": {
       "state": "published",
@@ -165,7 +193,8 @@
       "legalStatus": "bundesrat_approved_promulgation_unverified",
       "priority": 9,
       "note": "Bundesrat 20 Kasım 2026'da 2027 sosyal sigorta hesaplama sınırlarını onayladı. 1 Ocak 2027 için öngörülüyor; Bundesgesetzblatt yayımı ayrıca kontrol edilmeli.",
-      "source": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638"
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638",
+      "topic": "money"
     },
     "stromsteuer-2027-bundestag-november": {
       "state": "published",

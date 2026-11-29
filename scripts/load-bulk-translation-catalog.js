@@ -4,7 +4,7 @@ module.exports=function loadBulkCatalog(){
   const catalog=JSON.parse(fs.readFileSync('data/i18n-bulk-translations.json','utf8'));
   const update=JSON.parse(fs.readFileSync('data/i18n-citizenship-runtime.json','utf8'));
   if(!catalog.pages[update.route])throw Error('Unknown citizenship translation route');
-  Object.assign(catalog.strings,update.strings);
+  Object.assign(catalog.strings,update.strings,JSON.parse(fs.readFileSync("data/news-legacy-translation-overrides.json","utf8")));
   catalog.pages[update.route].runtime=update.runtime;
   // Explicit, source-verified photo substitutions in two existing news routes.
   // Keep the rest of each frozen translation inventory unchanged.
@@ -24,7 +24,7 @@ module.exports=function loadBulkCatalog(){
   // A legacy news route may be promoted to independently authored editions.
   // Preserve the frozen source catalog but publish that route through one pipeline.
   const curated=JSON.parse(fs.readFileSync('data/news-languages.json','utf8')).items;
-  catalog.promotedNewsRoutes=Object.keys(catalog.pages).filter(route=>route.startsWith('haberler/')&&curated[route.slice(9)]);
+  catalog.promotedNewsRoutes=Object.keys(catalog.pages).filter(route=>route.startsWith('haberler/')&&curated[route.slice(9)]&&curated[route.slice(9)].format!=='catalog');
   for(const route of catalog.promotedNewsRoutes)delete catalog.pages[route];
   return catalog;
 };

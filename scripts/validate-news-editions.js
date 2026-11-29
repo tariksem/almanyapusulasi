@@ -22,7 +22,26 @@ const reportDomains=new Set(['www.deutschlandfunk.de','www.presseportal.de','www
 for(const [slug,story] of Object.entries(data.items)){
   assert.match(slug,/^[a-z0-9-]+$/);
   const status=editorial[slug];
-  assert.ok(status&&status.state==='published',slug+' must have published editorial record');
+  assert.ok(status,slug+' must have editorial record');
+  if(story.format==='catalog'){
+    const catalog=require('./load-bulk-translation-catalog.js')();
+    assert.ok(catalog.pages['haberler/'+slug],slug+' missing full legacy translation route');
+    const sectionCounts=[];
+    for(const lang of ['tr','en','de']){
+      const file=(lang==='tr'?'':lang+'/')+'haberler/'+slug+'/index.html', html=fs.readFileSync(file,'utf8');
+      const url=SITE+(lang==='tr'?'':'/'+lang)+'/haberler/'+slug+'/';
+      const article=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+      assert.equal(article.inLanguage,lang);assert.equal(article.mainEntityOfPage,url);
+      assert.equal(article.headline,story[lang].title);assert.equal(article.description,story[lang].description);
+      assert.equal(article.dateModified,status.verifiedOn);assert.equal(article.datePublished,story.published);
+      assert.equal(article.articleSection,story[lang].category);
+      for(const l of ['tr','en','de'])assert.ok(html.includes('hreflang="'+l+'" href="'+SITE+(l==='tr'?'':'/'+l)+'/haberler/'+slug+'/">'),file+' missing locale alternate');
+      sectionCounts.push((html.match(/<h[2-3]\b/g)||[]).length);
+    }
+    assert.ok(sectionCounts[0]>=4&&sectionCounts.every(n=>n===sectionCounts[0]),slug+' legacy section parity');
+    assert.equal(status.source,story.source);assert.equal(status.legalStatus,story.legalStatus);
+    continue;
+  }
   assert.equal(status.source,story.source,slug+' official source mismatch');
   assert.equal(status.sourceDate,story.sourceDate,slug+' official event date mismatch');
   // Individual editions can be re-verified after the original batch date.

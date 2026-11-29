@@ -33,7 +33,7 @@ async function main(){
     const file=(lang==='tr'?'':lang+'/')+'haberler/'+slug+'/index.html';
     if(!fs.existsSync(file)){
       // Legacy translations are generated from the Turkish source later in the build.
-      if(lang!=='tr'&&!curated[slug])continue;
+      if(lang!=='tr'&&(!curated[slug]||curated[slug].format==='catalog'))continue;
       throw Error('Missing article '+file);
     }
     let html=fs.readFileSync(file,'utf8');
@@ -42,7 +42,7 @@ async function main(){
     // Replace obsolete static thumbnail figures, where the article already has one.
     html=html.replace(/<figure><img src="\/assets\/news\/[^"]+"[\s\S]*?<\/figure>/,'');
     const creditLabel=lang==='en'?'Photo: ':lang==='de'?'Foto: ':'Fotoğraf: ';
-    const cropLabel=lang==='en'?' · Illustrative photo, cropped in preview':lang==='de'?' · Symbolfoto, in der Vorschau beschnitten':' · Kartta kırpılmış görünüm';
+    const cropLabel=lang==='en'?' · Illustrative photo, cropped in preview':lang==='de'?' · Symbolfoto, in der Vorschau beschnitten':' · Temsili fotoğraf, kartta kırpılmış görünüm';
     const credit=creditLabel+'<a href="'+escape(entry.page)+'" target="_blank" rel="noopener noreferrer">'+escape(entry.author)+'</a> · <a href="'+escape(entry.licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+escape(entry.license)+'</a> · Wikimedia Commons'+cropLabel;
     const alt=lang==='tr'?entry.alt:entry.altI18n[lang];
     const figure='<figure data-news-photo="licensed" style="margin:20px 0 26px"><img src="'+escape(entry.image)+'" alt="'+escape(alt)+'" loading="lazy" decoding="async" width="1200" height="675" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px"><figcaption style="font-size:.8rem;color:#516578;margin-top:8px">'+credit+'</figcaption></figure>';
