@@ -1350,6 +1350,77 @@
       "legalStatus": "official_statistics",
       "priority": 10,
       "source": "https://bundespolizei.de/fileadmin/user_upload/Downloads/Aktuelles/Pressemitteilungen/2026/261104_PM_uE_VWBGK_Oktober_2026.pdf"
+    },
+    "weimar-televisionale-preise-2026": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2027-01-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 17,
+      "source": "https://televisionale.de/pressemitteilung/televisionale-2026-landkrimi-acht-babylon-berlin-ausgezeichnet",
+      "city": "Weimar",
+      "region": "Thüringen"
+    },
+    "einwanderung-erwerbstaetigkeit-destatis-2026": {
+      "state": "published",
+      "category": "Göç ve vatandaşlık",
+      "topic": "migration",
+      "sourceDate": "2026-11-11",
+      "reviewBy": "2027-01-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 17,
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N078_13.html"
+    },
+    "energie-monitoringbericht-november-2026": {
+      "state": "published",
+      "category": "Tüketici ve fırsatlar",
+      "topic": "consumer",
+      "sourceDate": "2026-11-25",
+      "reviewBy": "2027-01-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 18,
+      "source": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html?r=1"
+    },
+    "finanzbildungsstrategie-bund-november-2026": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "sourceDate": "2026-11-18",
+      "reviewBy": "2027-01-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 15,
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/finanzbildungsstrategie-beschlossen-2461576"
+    },
+    "bafin-identitaetsmissbrauch-stock3-november-2026": {
+      "state": "published",
+      "category": "Asayiş ve güvenlik",
+      "topic": "crime",
+      "sourceDate": "2026-11-20",
+      "reviewBy": "2026-12-20",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 16,
+      "source": "https://bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_20_stock3_ai_ki.html?nn=160134"
+    },
+    "quedlinburg-advent-hoefe-auszeichnung-2026": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-20",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 14,
+      "source": "https://www.tagesschau.de/inland/regional/sachsenanhalt/auszeichnung-europa%2Cweihnachtsmarkt-quedlinburg-144.html",
+      "city": "Quedlinburg",
+      "region": "Sachsen-Anhalt",
+      "expiresOn": "2026-12-24"
     }
   }
 }
