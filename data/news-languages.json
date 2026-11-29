@@ -4783,6 +4783,426 @@
           "Vergleichen Sie bei der Buchung die Sparpreis-Angebote. Der neue Fahrplan beginnt am 13. Dezember 2026; prüfen Sie Ihre Verbindung im DB Navigator."
         ]
       }
+    },
+    "gaz-rezervi-kriz-tasarisi-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-11",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-11-november-2026-2460578",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "government_bill_not_enacted",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Gaz arzı krizleri için federal rezerv planı",
+        "description": "Kabinenin tasarısı olağanüstü arz kesintilerine karşı ek hazırlık öngörüyor.",
+        "category": "Gündem ve siyaset",
+        "heading": "Kış ayları için yeni bir güvence",
+        "paragraphs": [
+          "Federal hükümet 11 Kasım’da doğal gaz rezervi kurulmasına ilişkin tasarıyı açıkladı. Amaç, ciddi tedarik kesintilerinde kullanılabilecek ayrı bir acil durum rezervi oluşturmaktır.",
+          "Mevcut depolama düzeninden farklı olan planın 2027/28 kışına yönelik uygulanması hedefleniyor. Henüz kesinleşmiş bir kanun veya haneler için yeni bir tarife değildir.",
+          "Özellikle gazla ısınan haneler açısından arz güvenliği önemlidir. Fatura üzerindeki olası sonuçlar, düzenlemenin nihai şekline ve enerji piyasasına bağlıdır."
+        ]
+      },
+      "en": {
+        "title": "Federal plans for an emergency gas reserve",
+        "description": "The cabinet proposal aims to improve readiness for exceptional supply disruptions.",
+        "category": "Current affairs and politics",
+        "heading": "An additional safeguard for winter",
+        "paragraphs": [
+          "On 11 November the federal government announced a bill to establish a natural gas reserve. It would create a separate emergency reserve for use in serious supply disruptions.",
+          "The plan differs from existing storage arrangements and is intended for winter 2027/28. It is not yet an enacted law or a new household tariff.",
+          "Supply security matters especially to gas-heated households. Any impact on bills depends on the final rules and energy markets."
+        ]
+      },
+      "de": {
+        "title": "Bund plant Gasreserve für Krisen",
+        "description": "Der Kabinettsentwurf soll die Vorsorge bei außergewöhnlichen Lieferausfällen verbessern.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Zusätzliche Absicherung für den Winter",
+        "paragraphs": [
+          "Die Bundesregierung stellte am 11. November einen Gesetzentwurf für eine Erdgasreserve vor. Ziel ist eine gesonderte Notfallreserve für schwerwiegende Lieferstörungen.",
+          "Die Regelung unterscheidet sich von bisherigen Speichervorgaben und ist für den Winter 2027/28 vorgesehen. Sie ist noch kein verabschiedetes Gesetz oder neuer Haushaltstarif.",
+          "Versorgungssicherheit ist besonders für Haushalte mit Gasheizung wichtig. Auswirkungen auf Rechnungen hängen von der endgültigen Regelung und den Energiemärkten ab."
+        ]
+      }
+    },
+    "velayet-reformu-kabine-kasim-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-18",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/reform-kindschaftsrecht-2461272",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "government_bill_not_enacted",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Velayet ve çocukla görüşme hukukunda reform tasarısı",
+        "description": "Kabine, çocukların iyiliğini ve aile içi şiddetten korunmasını güçlendirmeyi amaçlıyor.",
+        "category": "Gündem ve siyaset",
+        "heading": "Aileler için önerilen değişiklikler",
+        "paragraphs": [
+          "Federal kabinenin 18 Kasım’da ele aldığı çocuk hukukuna ilişkin reform, velayet ve çocukla kişisel ilişki kararlarında çocuğun güvenliğine daha fazla ağırlık vermeyi amaçlıyor. Aile içi şiddet vakalarında görüşmenin sınırlandırılması gündeme gelebilecek.",
+          "Evli olmayan anne ve babalar için ortak velayete ilişkin işlemlerin kolaylaştırılması da planlanıyor. Çocukların kendi hayatlarını etkileyen kararlara katılımının güçlendirilmesi hedefleniyor.",
+          "Bunlar henüz tasarı aşamasındaki değişikliklerdir. Aileler, mevcut velayet kararlarının kendiliğinden değiştiğini varsaymamalı; kişisel durumlar için Jugendamt veya uzman hukuk danışmanlığına başvurabilir."
+        ]
+      },
+      "en": {
+        "title": "Cabinet proposes reforms to custody and contact law",
+        "description": "The proposal aims to strengthen children’s welfare and protection from domestic violence.",
+        "category": "Current affairs and politics",
+        "heading": "Proposed changes for families",
+        "paragraphs": [
+          "The child law reform considered by the federal cabinet on 18 November aims to place greater weight on children’s safety in custody and contact decisions. Restrictions on contact could be considered in cases of domestic violence.",
+          "The proposal also seeks to simplify joint custody arrangements for unmarried parents and give children a stronger role in decisions affecting their lives.",
+          "These are draft changes, not current law. Families should not assume existing custody arrangements change automatically; the Jugendamt or qualified legal advice can help clarify individual circumstances."
+        ]
+      },
+      "de": {
+        "title": "Kabinett plant Reform des Kindschaftsrechts",
+        "description": "Kindeswohl und Schutz vor häuslicher Gewalt sollen gestärkt werden.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Geplante Änderungen für Familien",
+        "paragraphs": [
+          "Die am 18. November im Bundeskabinett behandelte Reform soll der Sicherheit von Kindern bei Entscheidungen über Sorge und Umgang mehr Gewicht geben. Bei häuslicher Gewalt können Einschränkungen des Umgangs in Betracht kommen.",
+          "Auch die gemeinsame Sorge unverheirateter Eltern soll vereinfacht werden. Kinder sollen mehr Mitsprache bei Entscheidungen erhalten, die ihr Leben betreffen.",
+          "Es handelt sich um einen Entwurf, nicht um geltendes Recht. Bestehende Sorgerechtsentscheidungen ändern sich nicht automatisch; das Jugendamt oder fachkundiger Rechtsrat können bei individuellen Fragen helfen."
+        ]
+      }
+    },
+    "ulusal-egitim-raporu-kabine-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-18",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-nationaler-bildungsbericht-2461534",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "official_report",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Ulusal eğitim raporu kabinenin gündeminde",
+        "description": "Demografik değişim, göç ve dijitalleşme eğitim politikasının önemli başlıkları arasında.",
+        "category": "Gündem ve siyaset",
+        "heading": "Eğitimde fırsatların geliştirilmesi",
+        "paragraphs": [
+          "Federal kabine 18 Kasım’da ulusal eğitim raporuna ilişkin tutumunu ele aldı. Yaş yapısındaki değişim, göç ve dijitalleşmenin eğitim kurumlarını nasıl etkilediği üzerinde duruluyor.",
+          "Dijital eğitim altyapısı için DigitalPakt 2.0 kapsamında federal düzeyde 2,5 milyar avroluk katkı öngörülüyor. Bu tutar ailelere doğrudan yapılacak bir ödeme değildir.",
+          "Okul ve mesleki eğitim çağındaki çocukları olan aileler açısından uygulama eyaletlere ve eğitim kurumlarına göre değişebilir. Somut destekler için yerel duyuruları takip etmek önemlidir."
+        ]
+      },
+      "en": {
+        "title": "Cabinet considers national education report",
+        "description": "Demographic change, migration and digitalisation are major themes in education policy.",
+        "category": "Current affairs and politics",
+        "heading": "Improving educational opportunities",
+        "paragraphs": [
+          "On 18 November the federal cabinet considered its position on the national education report. The discussion addresses the impact of demographic change, migration and digitalisation on educational institutions.",
+          "DigitalPakt 2.0 envisages a federal contribution of 2.5 billion euros for digital education infrastructure. This is not a direct payment to families.",
+          "For families with school-age children or young people in vocational training, implementation may vary by state and institution. Follow local announcements about concrete support."
+        ]
+      },
+      "de": {
+        "title": "Nationaler Bildungsbericht im Bundeskabinett",
+        "description": "Demografie, Migration und Digitalisierung gehören zu den zentralen bildungspolitischen Themen.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Bildungschancen weiterentwickeln",
+        "paragraphs": [
+          "Am 18. November befasste sich das Bundeskabinett mit seiner Stellungnahme zum nationalen Bildungsbericht. Im Mittelpunkt stehen Auswirkungen von Demografie, Migration und Digitalisierung auf Bildungseinrichtungen.",
+          "Für die digitale Bildungsinfrastruktur sieht der DigitalPakt 2.0 einen Bundesbeitrag von 2,5 Milliarden Euro vor. Das ist keine direkte Zahlung an Familien.",
+          "Für Familien mit Schulkindern oder Jugendlichen in Ausbildung kann sich die Umsetzung je nach Land und Bildungseinrichtung unterscheiden. Konkrete Angebote sollten vor Ort geprüft werden."
+        ]
+      }
+    },
+    "dijital-zirve-yapay-zeka-hedefleri-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-02",
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/digital-gipfel-2026-2457634",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "official_announced_target",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Dijital zirvede yapay zekâ kullanımına yeni hedefler",
+        "description": "Federal hükümet işletmelerde ve kamu yönetiminde yapay zekâ kullanımını yaygınlaştırmayı amaçlıyor.",
+        "category": "Bilim ve teknoloji",
+        "heading": "İş dünyası ve kamu için hedefler",
+        "paragraphs": [
+          "Federal hükümet 2 Kasım’daki Dijital Zirve kapsamında yapay zekâ stratejisine ilişkin hedeflerini duyurdu. 2030 yılına kadar büyük işletmelerin yüzde 80’inin, küçük ve orta ölçekli işletmelerin yüzde 55’inin yapay zekâ kullanması hedefleniyor.",
+          "Federal idarede de kurumların yüzde 90’ının temel görevlerinden en az birinde yapay zekâ uygulamasından yararlanması amaçlanıyor. Bunlar ölçülmüş mevcut kullanım oranları değil, ileriye dönük hedeflerdir.",
+          "Çalışanlar açısından dijital beceriler, veri güvenliği ve iş süreçlerindeki değişim önemli olacak. Duyuru tek başına her işyerinde yapay zekâ kullanma zorunluluğu getirmiyor."
+        ]
+      },
+      "en": {
+        "title": "Digital summit sets new AI adoption targets",
+        "description": "The federal government wants to expand AI use in businesses and public administration.",
+        "category": "Science and technology",
+        "heading": "Objectives for business and government",
+        "paragraphs": [
+          "At the Digital Summit on 2 November the federal government announced its AI objectives. By 2030 it aims for adoption by 80 percent of large companies and 55 percent of small and medium-sized businesses.",
+          "It also aims for 90 percent of federal authorities to use at least one AI application for a core task. These are future targets, not measured current adoption rates.",
+          "Digital skills, data security and changes in working practices will matter to employees. The announcement itself does not require every workplace to use AI."
+        ]
+      },
+      "de": {
+        "title": "Digitalgipfel setzt neue KI-Ziele",
+        "description": "Der Bund will den Einsatz künstlicher Intelligenz in Unternehmen und Verwaltung ausbauen.",
+        "category": "Wissenschaft und Technik",
+        "heading": "Ziele für Wirtschaft und Verwaltung",
+        "paragraphs": [
+          "Beim Digitalgipfel am 2. November stellte die Bundesregierung ihre KI-Ziele vor. Bis 2030 sollen 80 Prozent der Großunternehmen und 55 Prozent der kleinen und mittleren Unternehmen KI einsetzen.",
+          "Zudem sollen 90 Prozent der Bundesbehörden mindestens eine KI-Anwendung bei einer Kernaufgabe nutzen. Das sind Zukunftsziele und keine gemessenen aktuellen Nutzungsquoten.",
+          "Für Beschäftigte werden digitale Fähigkeiten, Datensicherheit und veränderte Arbeitsabläufe wichtig. Die Ankündigung verpflichtet nicht jeden Betrieb zum KI-Einsatz."
+        ]
+      }
+    },
+    "internet-sahte-magaza-kontrolu-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-23",
+      "source": "https://mleuv.brandenburg.de/mleuv/de/aktuelles/presseinformationen/detail/~23-11-2026-warnung_fakeshops",
+      "sourceName": "Land Brandenburg",
+      "legalStatus": "official_announcement",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Sahte internet mağazalarına karşı tek tıklamalı kontrol",
+        "description": "Brandenburg tüketicileri indirim döneminde şüpheli alışveriş sitelerini kontrol etmeye çağırıyor.",
+        "category": "Tüketici ve fırsatlar",
+        "heading": "Siparişten önce mağazayı inceleyin",
+        "paragraphs": [
+          "23 Kasım’da Brandenburg tüketici koruma makamı sahte mağazaların oluşturduğu riske dikkat çekti. Yeni tarayıcı yer imi üzerinden bir mağazanın adresi hızlıca Fakeshop-Finder aracında kontrol edilebiliyor.",
+          "Araç şüpheli siteleri ve yönlendirmeleri inceliyor; sonuçların renklerle gösterilmesi tüketicilerin ilk değerlendirmesini kolaylaştırıyor. Olumlu sonuç ise alışverişin tamamen risksiz olduğunun garantisi değil.",
+          "Beklenmedik derecede düşük fiyatlar, belirsiz şirket bilgileri ve yalnızca peşin havale seçeneği uyarı işaretleri olabilir. Ödeme yapmadan önce mağazayı bağımsız biçimde araştırmak önemlidir."
+        ]
+      },
+      "en": {
+        "title": "One-click checks aim to expose fake online shops",
+        "description": "Brandenburg urges consumers to check suspicious shopping sites during the sales season.",
+        "category": "Consumer news and offers",
+        "heading": "Check the shop before ordering",
+        "paragraphs": [
+          "On 23 November Brandenburg’s consumer protection authority highlighted the risks of fake shops. A new browser bookmark enables shoppers to check a store address quickly with Fakeshop-Finder.",
+          "The tool examines suspicious sites and redirects; colour-coded results make an initial assessment easier. A favourable result is not a guarantee of a risk-free purchase.",
+          "Unexpectedly low prices, unclear company details and payment only by advance bank transfer can be warning signs. Research the seller independently before paying."
+        ]
+      },
+      "de": {
+        "title": "Fakeshops mit einem Klick prüfen",
+        "description": "Brandenburg rät in der Rabattsaison zur Überprüfung verdächtiger Online-Shops.",
+        "category": "Verbraucher und Angebote",
+        "heading": "Vor der Bestellung den Shop prüfen",
+        "paragraphs": [
+          "Am 23. November warnte Brandenburgs Verbraucherschutz vor betrügerischen Shops. Über ein neues Browser-Lesezeichen lässt sich eine Shop-Adresse schnell mit dem Fakeshop-Finder überprüfen.",
+          "Das Werkzeug untersucht verdächtige Seiten und Weiterleitungen; farblich gekennzeichnete Ergebnisse erleichtern eine erste Einschätzung. Ein positives Ergebnis garantiert jedoch keinen risikofreien Einkauf.",
+          "Ungewöhnlich niedrige Preise, unklare Anbieterangaben und ausschließlich angebotene Vorkasse können Warnsignale sein. Vor der Zahlung sollte der Anbieter unabhängig geprüft werden."
+        ]
+      }
+    },
+    "yabanci-ciraklar-mesleki-egitim-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.bibb.de/de/pressemitteilung_231455.php",
+      "sourceName": "Bundesinstitut für Berufsbildung (BIBB)",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Yabancı uyruklu meslek eğitimi mezunlarının sayısı artıyor",
+        "description": "BIBB verileri, yabancı uyruklu gençlerin nitelikli işgücü yetişmesindeki artan rolüne işaret ediyor.",
+        "category": "Göç ve vatandaşlık",
+        "heading": "Mesleki eğitimi tamamlayanlar",
+        "paragraphs": [
+          "BIBB’nin 26 Kasım’da yayımladığı bilgiye göre 2025 yılında Alman vatandaşlığı olmayan yaklaşık 33.200 kişi ikili mesleki eğitimi başarıyla tamamladı. Sayı önceki yıla göre yaklaşık yüzde 12 arttı.",
+          "Başarılı mezunların yaklaşık her 10 kişisinden biri yabancı uyrukluydu. İstatistik vatandaşlığa göre hazırlanıyor; göç geçmişi olan tüm Alman vatandaşlarını ayrı olarak kapsamıyor.",
+          "Veriler eğitim yoluyla iş piyasasına katılımın önemini gösteriyor. Mesleki eğitim düşünen kişiler için dil desteği, yerel meslek danışmanlığı ve ilgili eğitim koşullarını araştırmak yararlı olabilir."
+        ]
+      },
+      "en": {
+        "title": "More foreign nationals complete vocational training",
+        "description": "BIBB data show the growing contribution of foreign nationals to Germany’s skilled workforce.",
+        "category": "Migration and citizenship",
+        "heading": "Successful vocational training graduates",
+        "paragraphs": [
+          "According to information published by BIBB on 26 November, around 33,200 people without German citizenship successfully completed dual vocational training in 2025. The figure was almost 12 percent higher than in the previous year.",
+          "Approximately 1 in 10 successful graduates was a foreign national. The statistics are based on citizenship; they do not separately include all German citizens with a migration background.",
+          "The figures highlight the importance of training for labour market participation. Prospective apprentices may benefit from researching language support, local career guidance and training requirements."
+        ]
+      },
+      "de": {
+        "title": "Mehr ausländische Auszubildende bestehen Berufsabschluss",
+        "description": "BIBB-Daten zeigen die wachsende Bedeutung ausländischer Staatsangehöriger für den Fachkräftenachwuchs.",
+        "category": "Migration und Einbürgerung",
+        "heading": "Erfolgreiche Ausbildungsabschlüsse",
+        "paragraphs": [
+          "Nach Angaben des BIBB vom 26. November schlossen 2025 rund 33.200 Menschen ohne deutsche Staatsangehörigkeit eine duale Berufsausbildung erfolgreich ab. Das waren knapp 12 Prozent mehr als im Vorjahr.",
+          "Etwa 1 von 10 erfolgreichen Absolventinnen und Absolventen hatte eine ausländische Staatsangehörigkeit. Die Statistik erfasst die Staatsangehörigkeit, nicht gesondert alle Deutschen mit Einwanderungsgeschichte.",
+          "Die Zahlen verdeutlichen die Bedeutung der Ausbildung für die Arbeitsmarktteilhabe. Ausbildungsinteressierte können sich über Sprachförderung, Berufsberatung vor Ort und Zugangsvoraussetzungen informieren."
+        ]
+      }
+    },
+    "noel-pazarlari-yankesicilik-uyarisi-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.presseportal.de/blaulicht/pm/70139/6398879",
+      "sourceName": "Bundespolizeiinspektion Kaiserslautern",
+      "legalStatus": "official_announcement",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Federal polis Noel döneminde yankesiciliğe karşı uyarıyor",
+        "description": "Kalabalık istasyonlar, trenler ve Noel pazarlarında kişisel eşyaları korumak önem taşıyor.",
+        "category": "Asayiş ve güvenlik",
+        "heading": "Kalabalıkta dikkat",
+        "paragraphs": [
+          "Federal polisin Kaiserslautern birimi 27 Kasım’da alışveriş ve etkinlik kalabalıklarında yankesicilik riskine karşı uyardı. Hırsızlar dikkat dağıtma ve kalabalıktaki yakın temastan yararlanabiliyor.",
+          "Polis yalnızca ihtiyaç kadar nakit taşınmasını, değerli eşyaların güvenli iç ceplerde tutulmasını ve çantaların gözetimsiz bırakılmamasını öneriyor.",
+          "Uyarı genel bir önleyici bilgilendirmedir; belirli bir pazarın güvensiz olduğu anlamına gelmez. Eşyalar kaybolduğunda ödeme kartlarını kapattırmak ve polise haber vermek önemlidir."
+        ]
+      },
+      "en": {
+        "title": "Federal police warn of pickpocketing during Christmas season",
+        "description": "Keeping personal belongings secure matters in crowded stations, trains and Christmas markets.",
+        "category": "Crime and safety",
+        "heading": "Stay alert in crowds",
+        "paragraphs": [
+          "On 27 November the federal police inspectorate in Kaiserslautern warned about pickpocketing in crowded shopping areas and events. Thieves may use distractions and close contact in crowds.",
+          "Police recommend carrying only the cash needed, keeping valuables in secure inner pockets and never leaving bags unattended.",
+          "The advice is general prevention guidance, not an assertion that a particular market is unsafe. If belongings go missing, block payment cards and inform the police."
+        ]
+      },
+      "de": {
+        "title": "Bundespolizei warnt vor Taschendiebstahl in der Weihnachtszeit",
+        "description": "In vollen Bahnhöfen, Zügen und auf Weihnachtsmärkten sollten persönliche Wertsachen geschützt werden.",
+        "category": "Polizei und Sicherheit",
+        "heading": "Aufmerksamkeit im Gedränge",
+        "paragraphs": [
+          "Die Bundespolizeiinspektion Kaiserslautern warnte am 27. November vor Taschendiebstahl im Einkaufs- und Veranstaltungstrubel. Täter können Ablenkung und engen Körperkontakt im Gedränge ausnutzen.",
+          "Die Polizei rät, nur notwendiges Bargeld mitzunehmen, Wertsachen in sicheren Innentaschen aufzubewahren und Taschen nicht unbeaufsichtigt zu lassen.",
+          "Es handelt sich um allgemeine Prävention, nicht um eine Aussage, dass ein bestimmter Weihnachtsmarkt unsicher sei. Bei Verlust sollten Zahlungskarten gesperrt und die Polizei informiert werden."
+        ]
+      }
+    },
+    "nafaka-avansi-reform-tasarisi-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-18",
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinett-unterhaltsvorschuss-2461538",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "government_bill_not_enacted",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Nafaka avansında geri ödeme reformu gündemde",
+        "description": "Federal kabine, ödeme yükümlülüğünü yerine getirmeyen ebeveynlerden alacakların tahsilini kolaylaştırmayı planlıyor.",
+        "category": "Ekonomi ve cüzdan",
+        "heading": "Tek ebeveynli aileleri ilgilendiren tasarı",
+        "paragraphs": [
+          "18 Kasım’da kabinenin kabul ettiği tasarı, çocuk adına devlet tarafından verilen nafaka avansının yükümlü ebeveynden geri alınmasını güçlendirmeyi amaçlıyor. Gelir bilgisi talep edilmesi ve yükümlülükleri yerine getirmeyenlere yönelik yaptırımlar reformda yer alıyor.",
+          "Tasarı ayrıca ileriki yıllarda gelir şartlarına ilişkin değişiklikler öngörüyor. Bunlar henüz yürürlüğe girmediği için mevcut yardım şartlarıyla karıştırılmamalı.",
+          "Nafaka ödemesi alamayan ebeveynler mevcut koşulları Jugendamt üzerinden öğrenebilir. Reform, onaylanmış mevcut bir yardımın otomatik olarak kesildiği anlamına gelmez."
+        ]
+      },
+      "en": {
+        "title": "Proposed reform of maintenance advance recovery",
+        "description": "The federal cabinet plans to make it easier to recover payments from parents failing to meet maintenance obligations.",
+        "category": "Economy and money",
+        "heading": "A proposal relevant to single-parent families",
+        "paragraphs": [
+          "The cabinet bill approved on 18 November aims to strengthen recovery of maintenance advances paid by the state on behalf of children. Requests for income information and sanctions for failure to meet obligations are part of the reform.",
+          "The bill also envisages changes to income conditions in later years. They have not entered into force and should not be confused with current benefit conditions.",
+          "Parents not receiving maintenance can check current eligibility through the Jugendamt. The reform does not automatically terminate an existing approved benefit."
+        ]
+      },
+      "de": {
+        "title": "Reform des Unterhaltsrückgriffs geplant",
+        "description": "Der Bund will die Rückforderung von Unterhaltsvorschüssen bei säumigen Eltern erleichtern.",
+        "category": "Wirtschaft und Geld",
+        "heading": "Ein Entwurf für Alleinerziehende",
+        "paragraphs": [
+          "Der am 18. November im Kabinett beschlossene Entwurf soll den Rückgriff auf unterhaltspflichtige Eltern bei staatlichen Unterhaltsvorschüssen stärken. Auskunftspflichten und Sanktionen bei Pflichtverletzungen sind Bestandteil der Reform.",
+          "Der Entwurf sieht außerdem Änderungen bei Einkommensvoraussetzungen in späteren Jahren vor. Diese sind noch nicht in Kraft und dürfen nicht mit heutigen Anspruchsbedingungen verwechselt werden.",
+          "Eltern, die keinen Unterhalt erhalten, können beim Jugendamt die geltenden Voraussetzungen klären. Die Reform beendet nicht automatisch eine bereits bewilligte Leistung."
+        ]
+      }
+    },
+    "uretim-fiyatlari-ekim-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-20",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_407_61241.html",
+      "sourceName": "Destatis",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Üretici fiyatları ekimde yüzde 8,1 yükseldi",
+        "description": "Enerji fiyatları Almanya’daki sanayi üretici fiyatlarının artışında önemli rol oynadı.",
+        "category": "Ekonomi ve cüzdan",
+        "heading": "Fiyatların üretim aşamasındaki değişimi",
+        "paragraphs": [
+          "Destatis’in 20 Kasım açıklamasına göre ekim 2026’da sanayi üretici fiyatları geçen yılın aynı ayından yüzde 8,1 daha yüksekti. Enerji fiyatları yüzde 18,7 artarken enerji hariç artış yüzde 3,6 oldu.",
+          "Almanya’da üretilip satılan dayanıksız tüketim mallarında ise üretici fiyatları yüzde 1,3 geriledi. Bu nedenle tüm ürünlerde aynı yönde fiyat değişimi yaşanmadı.",
+          "Üretici fiyatı, marketteki perakende fiyatıyla aynı değildir. Haneler açısından kira, gıda ve enerji faturalarındaki gerçek değişimi kendi harcamaları üzerinden takip etmek daha anlamlıdır."
+        ]
+      },
+      "en": {
+        "title": "Producer prices rose 8.1 percent in October",
+        "description": "Energy prices were an important driver of the increase in German industrial producer prices.",
+        "category": "Economy and money",
+        "heading": "Prices at the production stage",
+        "paragraphs": [
+          "Destatis reported on 20 November that industrial producer prices in October 2026 were 8.1 percent above the same month a year earlier. Energy prices rose 18.7 percent; excluding energy the increase was 3.6 percent.",
+          "Producer prices for non-durable consumer goods made and sold in Germany fell 1.3 percent. Not every product group therefore experienced the same price movement.",
+          "Producer prices are not the same as retail prices. Households should track changes in actual spending on rent, food and energy bills."
+        ]
+      },
+      "de": {
+        "title": "Erzeugerpreise stiegen im Oktober um 8,1 Prozent",
+        "description": "Energiepreise waren ein wesentlicher Treiber der industriellen Erzeugerpreisentwicklung.",
+        "category": "Wirtschaft und Geld",
+        "heading": "Preise auf der Produktionsstufe",
+        "paragraphs": [
+          "Laut Destatis vom 20. November lagen die industriellen Erzeugerpreise im Oktober 2026 um 8,1 Prozent über dem Vorjahresmonat. Energie verteuerte sich um 18,7 Prozent; ohne Energie betrug der Anstieg 3,6 Prozent.",
+          "Die Erzeugerpreise für in Deutschland hergestellte und verkaufte Verbrauchsgüter sanken dagegen um 1,3 Prozent. Nicht alle Produktgruppen entwickelten sich gleich.",
+          "Erzeugerpreise sind keine Einzelhandelspreise. Für Haushalte ist es sinnvoll, die tatsächlichen Ausgaben für Miete, Lebensmittel und Energie im Blick zu behalten."
+        ]
+      }
+    },
+    "kritik-altyapi-sabotaj-koruma-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-24",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/aenderungen-suefv-2458814",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "official_announcement",
+      "reviewBy": "2027-01-10",
+      "tr": {
+        "title": "Kritik altyapıda sabotaja karşı güvenlik kontrolleri genişletiliyor",
+        "description": "Federal hükümetin iki ayrı düzenlemesinin yürürlük durumları birbirinden farklı.",
+        "category": "Asayiş ve güvenlik",
+        "heading": "Hangi düzenleme yürürlükte?",
+        "paragraphs": [
+          "Federal hükümet 24 Kasım’da kritik altyapıda sabotaj riskini azaltmak için güvenlik incelemelerine ilişkin yeni düzenlemeleri duyurdu. Federal sabotaj koruma düzenlemesi aynı gün yürürlüğe girdi; kapsamına yeni sektör ve tesisler alındı.",
+          "Eyalet yayın kuruluşlarında afet ve kriz uyarı altyapısıyla çalışan teknik personeli kapsaması planlanan diğer düzenleme ise Bundesrat onayını bekliyor. İki düzenlemenin hukuki durumları aynı değil.",
+          "Kritik altyapı çalışanları açısından güvenlik incelemesinin kapsamı görev ve sektöre göre değişebilir. Duyuru tüm vatandaşlara yönelik yeni bir kontrol zorunluluğu anlamına gelmiyor."
+        ]
+      },
+      "en": {
+        "title": "Security checks expand to protect critical infrastructure from sabotage",
+        "description": "Two separate federal regulations have different implementation statuses.",
+        "category": "Crime and safety",
+        "heading": "Which rules are already in force?",
+        "paragraphs": [
+          "On 24 November the federal government announced new security screening regulations to reduce sabotage risks at critical infrastructure. The federal sabotage protection regulation took effect that day and covers additional sectors and facilities.",
+          "A separate regulation intended to cover technical staff at state broadcasters working on disaster and crisis warning systems still requires Bundesrat approval. The two measures have different legal statuses.",
+          "For critical infrastructure workers the scope of screening may depend on duties and sector. The announcement does not establish a new screening requirement for all citizens."
+        ]
+      },
+      "de": {
+        "title": "Sicherheitsüberprüfungen zum Schutz kritischer Infrastruktur werden ausgeweitet",
+        "description": "Zwei getrennte Bundesverordnungen befinden sich in unterschiedlichen Verfahrensstadien.",
+        "category": "Polizei und Sicherheit",
+        "heading": "Welche Regelung gilt bereits?",
+        "paragraphs": [
+          "Am 24. November informierte die Bundesregierung über neue Regelungen zu Sicherheitsüberprüfungen gegen Sabotage an kritischer Infrastruktur. Die Sabotageschutzverordnung des Bundes trat am selben Tag in Kraft und erfasst weitere Branchen und Einrichtungen.",
+          "Eine separate Regelung für technisches Personal der Landesrundfunkanstalten, das an Krisen- und Katastrophenwarnsystemen arbeitet, benötigt noch die Zustimmung des Bundesrates. Die Rechtsstände unterscheiden sich.",
+          "Für Beschäftigte kritischer Infrastruktur hängt der Umfang der Überprüfung von Tätigkeit und Branche ab. Eine allgemeine neue Überprüfungspflicht für alle Bürger entsteht dadurch nicht."
+        ]
+      }
     }
   },
   "revisions": {

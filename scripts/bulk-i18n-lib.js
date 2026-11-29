@@ -349,6 +349,14 @@ if(fs.existsSync(photoFile)){
   const photoCatalog=JSON.parse(fs.readFileSync(photoFile,'utf8')).items||{};
   for(const [slug,photo] of Object.entries(photoCatalog)){
     if(!photo.altI18n)continue;
+    // Photo credit names and license identifiers are language independent.
+    for(const value of [photo.author,photo.license,'Wikimedia Commons']){
+      if(value)NEWS_TRANSLATIONS.set(segmentId(value),{tr:value,en:value,de:value});
+    }
+    for(const credit of [
+      {tr:'Fotoğraf:',en:'Photo:',de:'Foto:'},
+      {tr:'· Wikimedia Commons · Kartta kırpılmış görünüm',en:'· Wikimedia Commons · Illustrative photo, cropped in preview',de:'· Wikimedia Commons · Symbolfoto, in der Vorschau beschnitten'}
+    ])NEWS_TRANSLATIONS.set(segmentId(credit.tr),credit);
     const entry={tr:photo.alt,en:photo.altI18n.en,de:photo.altI18n.de};
     if(!entry.tr||!entry.en||!entry.de)
       throw new Error('Missing localized photo alt: '+slug);

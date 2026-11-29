@@ -2,6 +2,7 @@
 // Every photo must have an explicit Commons file page, author and license in the manifest.
 const fs=require('node:fs');
 const path=require('node:path');
+const curated=JSON.parse(fs.readFileSync('data/news-languages.json','utf8')).items;
 const photos=JSON.parse(fs.readFileSync('data/news-photos.json','utf8')).items;
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const fetchPhotos=process.argv.includes('--download');
@@ -30,7 +31,11 @@ async function main(){
     // Curated news editions are authored independently in three languages.
     for(const lang of (entry.altI18n?['tr','en','de']:['tr'])){
     const file=(lang==='tr'?'':lang+'/')+'haberler/'+slug+'/index.html';
-    if(!fs.existsSync(file))throw Error('Missing article '+file);
+    if(!fs.existsSync(file)){
+      // Legacy translations are generated from the Turkish source later in the build.
+      if(lang!=='tr'&&!curated[slug])continue;
+      throw Error('Missing article '+file);
+    }
     let html=fs.readFileSync(file,'utf8');
     // Remove only the previously injected photograph; preserve editorial content.
     html=html.replace(/<figure\b[^>]*data-news-photo="licensed"[^>]*>[\s\S]*?<\/figure>/g,'');

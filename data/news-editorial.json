@@ -30,8 +30,11 @@
     "pflege-yabanci-calisan-sinir-disi-riski-2026": {
       "state": "published",
       "category": "Göç & İş",
-      "reviewBy": "2026-11-30",
-      "note": "Genel hukuki açıklama; bireysel değerlendirme gerekir."
+      "reviewBy": "2027-01-10",
+      "note": "Genel hukuki açıklama; bireysel değerlendirme gerekir.",
+      "source": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/pfleger-abschiebung-100.html",
+      "sourceDate": "2026-09-08",
+      "verifiedOn": "2026-11-29"
     },
     "vergi-kindergeld-2027": {
       "state": "published",
@@ -1421,6 +1424,116 @@
       "city": "Quedlinburg",
       "region": "Sachsen-Anhalt",
       "expiresOn": "2026-12-24"
+    },
+    "gaz-rezervi-kriz-tasarisi-2026": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "sourceDate": "2026-11-11",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "government_bill_not_enacted",
+      "priority": 12,
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-11-november-2026-2460578"
+    },
+    "velayet-reformu-kabine-kasim-2026": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "sourceDate": "2026-11-18",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "government_bill_not_enacted",
+      "priority": 12,
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/reform-kindschaftsrecht-2461272"
+    },
+    "ulusal-egitim-raporu-kabine-2026": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "sourceDate": "2026-11-18",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_report",
+      "priority": 12,
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-nationaler-bildungsbericht-2461534"
+    },
+    "dijital-zirve-yapay-zeka-hedefleri-2026": {
+      "state": "published",
+      "category": "Bilim ve teknoloji",
+      "topic": "tech",
+      "sourceDate": "2026-11-02",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_announced_target",
+      "priority": 12,
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/digital-gipfel-2026-2457634"
+    },
+    "internet-sahte-magaza-kontrolu-2026": {
+      "state": "published",
+      "category": "Tüketici ve fırsatlar",
+      "topic": "consumer",
+      "sourceDate": "2026-11-23",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_announcement",
+      "priority": 12,
+      "source": "https://mleuv.brandenburg.de/mleuv/de/aktuelles/presseinformationen/detail/~23-11-2026-warnung_fakeshops"
+    },
+    "yabanci-ciraklar-mesleki-egitim-2026": {
+      "state": "published",
+      "category": "Göç ve vatandaşlık",
+      "topic": "migration",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_statistics",
+      "priority": 12,
+      "source": "https://www.bibb.de/de/pressemitteilung_231455.php"
+    },
+    "noel-pazarlari-yankesicilik-uyarisi-2026": {
+      "state": "published",
+      "category": "Asayiş ve güvenlik",
+      "topic": "crime",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_announcement",
+      "priority": 12,
+      "source": "https://www.presseportal.de/blaulicht/pm/70139/6398879"
+    },
+    "nafaka-avansi-reform-tasarisi-2026": {
+      "state": "published",
+      "category": "Ekonomi ve cüzdan",
+      "topic": "money",
+      "sourceDate": "2026-11-18",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "government_bill_not_enacted",
+      "priority": 12,
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/kabinett-unterhaltsvorschuss-2461538"
+    },
+    "uretim-fiyatlari-ekim-2026": {
+      "state": "published",
+      "category": "Ekonomi ve cüzdan",
+      "topic": "money",
+      "sourceDate": "2026-11-20",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_statistics",
+      "priority": 12,
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_407_61241.html"
+    },
+    "kritik-altyapi-sabotaj-koruma-2026": {
+      "state": "published",
+      "category": "Asayiş ve güvenlik",
+      "topic": "crime",
+      "sourceDate": "2026-11-24",
+      "reviewBy": "2027-01-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_announcement",
+      "priority": 12,
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/aenderungen-suefv-2458814"
     }
   }
 }

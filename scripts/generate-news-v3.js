@@ -31,9 +31,21 @@ const lead=select(base,editorial,today,5);
 function card(l,id){
  const n=editions.get(id)[l],p=photos[id],label=labels[l];
  const photo=p&&p.image?'<div class="news-card-photo"><img src="'+esc(p.image)+'" alt="'+esc(p.altI18n?.[l]||(l==='tr'?p.alt:label[5]))+'" loading="lazy" decoding="async" width="1200" height="675"></div>':'';
- return '<a class="news-card" href="'+path(l,id)+'" data-topic="'+(editorial[id].topic||topic(editorial[id].category||n.category))+'">'+photo+'<div class="news-card-body"><div class="news-meta"><span class="news-tag">'+esc(n.category)+'</span><time datetime="'+esc(n.date)+'">'+esc(new Intl.DateTimeFormat(l,{dateStyle:'long',timeZone:'UTC'}).format(new Date(n.date+'T12:00:00Z')))+'</time></div><h3>'+esc(n.title)+'</h3><p>'+esc(n.description)+'</p>'+(editorial[id].city?'<p class="news-location">'+esc(editorial[id].city+', '+editorial[id].region)+'</p>':'')+'<span class="news-read">'+label[3]+' →</span></div></a>';
+ return '<a class="news-card" href="'+path(l,id)+'" data-topic="'+(editorial[id].topic||topic(editorial[id].category||n.category))+'" data-region="'+esc(editorial[id].region||'')+'">'+photo+'<div class="news-card-body"><div class="news-meta"><span class="news-tag">'+esc(n.category)+'</span><time datetime="'+esc(n.date)+'">'+esc(new Intl.DateTimeFormat(l,{dateStyle:'long',timeZone:'UTC'}).format(new Date(n.date+'T12:00:00Z')))+'</time></div><h3>'+esc(n.title)+'</h3><p>'+esc(n.description)+'</p>'+(editorial[id].city?'<p class="news-location">'+esc(editorial[id].city+', '+editorial[id].region)+'</p>':'')+'<span class="news-read">'+label[3]+' →</span></div></a>';
 }
 for(const l of langs){
+ const relatedTitles={tr:'İlgili haberler',en:'Related news',de:'Verwandte Nachrichten'};
+ for(const {id} of active){
+  const file=path(l,id).slice(1)+'index.html';
+  const key=editorial[id].topic||topic(editorial[id].category);
+  const related=active.filter(n=>n.id!==id&&(editorial[n.id].topic||topic(editorial[n.id].category))===key).slice(0,3);
+  let html=fs.readFileSync(file,'utf8').replace(/<aside data-ap-related="true">[\s\S]*?<\/aside>/g,'');
+  if(related.length){
+   const block='<aside data-ap-related="true"><h3>'+relatedTitles[l]+'</h3>'+related.map(n=>'<p><a href="'+path(l,n.id)+'">'+esc(editions.get(n.id)[l].title)+'</a></p>').join('')+'</aside>';
+   html=html.replace('</article>',block+'</article>');
+  }
+  fs.writeFileSync(file,html);
+ }
  const label=labels[l],home=(prefix(l)||'')+'/index.html',homeFile=home.slice(1);
  const file=path(l).slice(1)+'index.html';
  const original=fs.readFileSync(homeFile,'utf8');
@@ -54,7 +66,7 @@ for(const l of langs){
  if(!homeHtml.includes(searchPayload))throw Error('Failed to install localized news search index: '+l);
  fs.writeFileSync(homeFile,homeHtml);
  const existing=fs.existsSync(file)?fs.readFileSync(file,'utf8'):fs.readFileSync('haberler/index.html','utf8');
- const sections={tr:{sport:'Spor Arenası',culture:'Magazin & Kültür',crime:'3. Sayfa · Asayiş',coffee:'Kahve Molası',money:'Cüzdan & Ekonomi',local:'Yerel Haberler',good:'İyi Haberler',consumer:'Tüketici ve Fırsatlar',tech:'Bilim ve Teknoloji'},en:{sport:'Sports Arena',culture:'Culture & Entertainment',crime:'Crime & Safety',coffee:'Coffee Break',money:'Money & Economy',local:'Local News',good:'Good News',consumer:'Consumer News',tech:'Science and Technology'},de:{sport:'Sportarena',culture:'Kultur & Unterhaltung',crime:'Polizei & Sicherheit',coffee:'Kaffeepause',money:'Geld & Wirtschaft',local:'Regionalnachrichten',good:'Gute Nachrichten',consumer:'Verbraucher und Angebote',tech:'Wissenschaft und Technik'}};
+ const sections={tr:{general:'Gündem ve siyaset',migration:'Göç ve vatandaşlık',sport:'Spor Arenası',culture:'Magazin & Kültür',crime:'3. Sayfa · Asayiş',coffee:'Kahve Molası',money:'Cüzdan & Ekonomi',local:'Yerel Haberler',good:'İyi Haberler',consumer:'Tüketici ve Fırsatlar',tech:'Bilim ve Teknoloji'},en:{general:'Current affairs and politics',migration:'Migration and citizenship',sport:'Sports Arena',culture:'Culture & Entertainment',crime:'Crime & Safety',coffee:'Coffee Break',money:'Money & Economy',local:'Local News',good:'Good News',consumer:'Consumer News',tech:'Science and Technology'},de:{general:'Politik und Zeitgeschehen',migration:'Migration und Einbürgerung',sport:'Sportarena',culture:'Kultur & Unterhaltung',crime:'Polizei & Sicherheit',coffee:'Kaffeepause',money:'Geld & Wirtschaft',local:'Regionalnachrichten',good:'Gute Nachrichten',consumer:'Verbraucher und Angebote',tech:'Wissenschaft und Technik'}};
  const extras=Object.entries(sections[l]).map(([key,title])=>{const stories=active.filter(n=>(editorial[n.id].topic||topic(editorial[n.id].category||n.category))===key);return stories.length?'<section class="section v3-topic v3-'+key+'"><div class="container"><h2>'+esc(title)+'</h2><ul>'+stories.slice(0,4).map(n=>'<li><a href="'+path(l,n.id)+'">'+esc(editions.get(n.id)[l].title)+'</a></li>').join('')+'</ul></div></section>':'';}).join('');
  const main='<main class="ap-news-v3"><section class="news-hero"><div class="container"><span class="badge">Almanya Pusulası · '+label[0]+'</span><h1>'+label[1]+'</h1><div class="news-topic-strip"></div></div></section><section class="section news-latest"><div class="container"><div class="section-header"><h2>'+label[2]+'</h2></div><div class="news-grid">'+active.map(n=>card(l,n.id)).join('')+'</div></div></section>'+extras+'</main>';
  let html=existing.replace(/<main\b[^>]*>[\s\S]*?<\/main>/,()=>main).replace(/<html lang="[^"]+"/,'<html lang="'+l+'"').replace(/<link rel="canonical" href="[^"]+"/,'<link rel="canonical" href="https://almanyapusulasi.de'+path(l)+'"');

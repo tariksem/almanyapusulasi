@@ -7,7 +7,7 @@
       const e=editorial[item.id];
       if(!e || e.state!=="published" || (e.expiresOn && e.expiresOn<today) || (e.reviewBy && e.reviewBy<today) || seen.has(item.id)) return false;
       seen.add(item.id); return true;
-    }).map(item=>({...item,category:editorial[item.id].category||item.category||"general",priority:Number(editorial[item.id].priority)||0,date:editorial[item.id].sourceDate||item.date||""}));
+    }).map(item=>({...item,category:editorial[item.id].topic||editorial[item.id].category||item.category||"general",priority:Number(editorial[item.id].priority)||0,date:editorial[item.id].sourceDate||item.date||""}));
     eligible.sort((a,b)=>b.date.localeCompare(a.date)||b.priority-a.priority||a.id.localeCompare(b.id));
     if(!eligible.length||limit<=0)return [];
     const lead=eligible.slice().sort((a,b)=>b.priority-a.priority||b.date.localeCompare(a.date)||a.id.localeCompare(b.id))[0];
