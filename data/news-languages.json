@@ -1319,6 +1319,478 @@
           "date": "2026-02-25"
         }
       ]
+    },
+    "bip-drittes-quartal-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-25",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_409_811.html",
+      "sourceName": "Destatis",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-20",
+      "tr": {
+        "title": "Alman ekonomisi üçüncü çeyrekte yüzde 0,1 büyüdü",
+        "description": "Almanya’nın reel gayrisafi yurt içi hasılası 2026’nın üçüncü çeyreğinde önceki çeyreğe göre yüzde 0,1 arttı.",
+        "category": "Ekonomi ve cüzdan",
+        "heading": "Büyüme tahmini aşağı yönlü revize edildi",
+        "paragraphs": [
+          "Federal İstatistik Dairesi, 25 Kasım’da yayımladığı ayrıntılı hesaplamalarla ekim ayındaki ilk büyüme tahminini 0,1 puan aşağı çekti. Sonuç, fiyat ve mevsim etkileri ile takvim farklılıkları düzeltilerek hesaplandı.",
+          "Eylül ayındaki ihracat ve perakende ciroları ilk tahminlerin altında kaldı. Yıllık karşılaştırmada ise reel ekonomik üretim yüzde 1,2 daha yüksek ölçüldü.",
+          "Çeyreklik ve yıllık büyüme oranları farklı dönemleri karşılaştırır. Dolayısıyla bu veriler, hane gelirlerinin ya da her sektörün aynı oranda değiştiği anlamına gelmez."
+        ]
+      },
+      "en": {
+        "title": "German economy grows by 0.1 percent in the third quarter",
+        "description": "Germany’s real gross domestic product increased by 0.1 percent in the third quarter of 2026 compared with the previous quarter.",
+        "category": "Economy and money",
+        "heading": "Growth estimate revised down",
+        "paragraphs": [
+          "In detailed figures released on 25 November, Germany’s Federal Statistical Office reduced its initial October growth estimate by 0.1 percentage points. The calculation adjusts for price, seasonal and calendar effects.",
+          "Exports and retail turnover in September were weaker than initially estimated. In the year-on-year comparison, real economic output was 1.2 percent higher.",
+          "Quarterly and annual growth rates cover different periods. These figures do not mean household incomes or every industry changed at the same rate."
+        ]
+      },
+      "de": {
+        "title": "Deutsche Wirtschaft wächst im dritten Quartal um 0,1 Prozent",
+        "description": "Das reale Bruttoinlandsprodukt Deutschlands stieg im dritten Quartal 2026 gegenüber dem Vorquartal um 0,1 Prozent.",
+        "category": "Wirtschaft und Geld",
+        "heading": "Wachstumsschätzung nach unten korrigiert",
+        "paragraphs": [
+          "Mit den ausführlichen Berechnungen vom 25. November senkte das Statistische Bundesamt seine erste Schätzung vom Oktober um 0,1 Prozentpunkte. Das Ergebnis berücksichtigt Preis-, Saison- und Kalendereffekte.",
+          "Exporte und Einzelhandelsumsätze im September entwickelten sich schwächer als zunächst angenommen. Im Jahresvergleich lag die reale Wirtschaftsleistung dagegen um 1,2 Prozent höher.",
+          "Quartals- und Jahreswachstum beziehen sich auf verschiedene Zeiträume. Die Zahlen bedeuten nicht, dass sich Haushaltseinkommen oder alle Branchen im selben Umfang verändert haben."
+        ]
+      }
+    },
+    "hochschulen-wintersemester-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_413_21.html",
+      "sourceName": "Destatis",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Almanya’da üniversite öğrencisi sayısı hafif geriledi",
+        "description": "2026/2027 kış döneminde Almanya’daki yükseköğretim kurumlarında yaklaşık 2,86 milyon öğrenci kayıtlı.",
+        "category": "Gündem ve siyaset",
+        "heading": "Üniversiteler ve uygulamalı bilimler okullarında farklı eğilim",
+        "paragraphs": [
+          "Destatis’in 27 Kasım tarihli geçici sonuçlarına göre toplam öğrenci sayısı önceki kış dönemine göre yüzde 0,2 düştü. Üniversitelerde azalma görülürken uygulamalı bilimler yüksekokullarında öğrenci sayısı arttı.",
+          "2026 eğitim yılında ilk kez yükseköğrenime başlayanların sayısı yüzde 2,1 geriledi. Kuzey Ren-Vestfalya ve Schleswig-Holstein’da lise eğitiminin dokuz yıllık Gymnasium sistemine dönüşü de bu karşılaştırmayı etkiledi.",
+          "Bilgisayar bilimi alanındaki yeni kayıtlar yüzde 4 azaldı. Rakamlar öncü nitelikte; tek tek üniversitelerde başvuru koşulları ve kontenjanlar farklılık gösterebilir."
+        ]
+      },
+      "en": {
+        "title": "Student enrolment in Germany edges lower",
+        "description": "Around 2.86 million students are enrolled at German higher education institutions in the 2026/2027 winter semester.",
+        "category": "Current affairs and politics",
+        "heading": "Different trends at universities and universities of applied sciences",
+        "paragraphs": [
+          "Preliminary figures released by Destatis on 27 November show a 0.2 percent fall in total enrolment from the previous winter semester. Traditional universities recorded a decline while universities of applied sciences gained students.",
+          "First-time enrolments fell by 2.1 percent in academic year 2026. The transition back to nine-year Gymnasium secondary schooling in North Rhine-Westphalia and Schleswig-Holstein also affected the comparison.",
+          "New computer science enrolments fell by 4 percent. These are preliminary figures; admission requirements and available places differ between institutions."
+        ]
+      },
+      "de": {
+        "title": "Studierendenzahl in Deutschland geht leicht zurück",
+        "description": "Im Wintersemester 2026/2027 sind rund 2,86 Millionen Studierende an deutschen Hochschulen eingeschrieben.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Unterschiedliche Entwicklung an Universitäten und Fachhochschulen",
+        "paragraphs": [
+          "Vorläufige Zahlen von Destatis vom 27. November zeigen gegenüber dem vorherigen Wintersemester einen Rückgang um 0,2 Prozent. An Universitäten sank die Studierendenzahl, an Fachhochschulen stieg sie.",
+          "Die Zahl der Studienanfänger ging im Studienjahr 2026 um 2,1 Prozent zurück. Auch die Rückkehr zum neunjährigen Gymnasium in Nordrhein-Westfalen und Schleswig-Holstein beeinflusste den Vergleich.",
+          "In der Informatik gab es 4 Prozent weniger Neueinschreibungen. Die Zahlen sind vorläufig; Zulassungsbedingungen und Studienplätze unterscheiden sich je nach Hochschule."
+        ]
+      }
+    },
+    "dhb-frauen-frankreich-em-test-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-28",
+      "source": "https://www.dhb.de/news/dhb-frauen-mit-remis-bei-em-generalprobe",
+      "sourceName": "Deutscher Handballbund",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-04",
+      "city": "Neu-Ulm",
+      "state": "Bayern",
+      "tr": {
+        "title": "Almanya kadın hentbol takımı Fransa ile 34:34 berabere",
+        "description": "Alman millî takımı Avrupa Şampiyonası öncesindeki son hazırlık karşılaşmasında Fransa ile 34:34 berabere kaldı.",
+        "category": "Spor Arenası",
+        "heading": "Şampiyona öncesinde güçlü rakip karşısında direnç",
+        "paragraphs": [
+          "28 Kasım’da Neu-Ulm’da oynanan maçta Almanya devreye 15:16 geride girdi. İkinci yarıda Fransa farkı açsa da Alman ekibi yeniden oyuna ortak oldu.",
+          "Nina Engel ve Emily Vogel beşer golle Almanya’nın en skorer oyuncuları oldu. Teknik direktör Markus Gaugisch karşılaşma boyunca farklı kadro düzenleri denedi.",
+          "Takım iki gün önce Stuttgart’taki hazırlık maçında Fransa’yı 32:27 yenmişti. Bu iki sonuç, Avrupa Şampiyonası öncesindeki hazırlığın farklı yönlerini gösteriyor; turnuvadaki sonuçları garanti etmiyor."
+        ]
+      },
+      "en": {
+        "title": "Germany’s women draw 34:34 with France in handball",
+        "description": "Germany drew 34:34 with France in its final friendly before the European Handball Championship.",
+        "category": "Sports Arena",
+        "heading": "Resilience against strong opposition before the tournament",
+        "paragraphs": [
+          "Germany trailed 15:16 at half-time in Neu-Ulm on 28 November. France extended its advantage after the break, but the German side fought its way back.",
+          "Nina Engel and Emily Vogel led Germany’s scoring with five goals each. Head coach Markus Gaugisch experimented with different lineups throughout the match.",
+          "Germany had beaten France 32:27 in Stuttgart two days earlier. The two results offer different insights into the team’s preparations, without guaranteeing its tournament performance."
+        ]
+      },
+      "de": {
+        "title": "Deutschlands Handballerinnen spielen 34:34 gegen Frankreich",
+        "description": "Im letzten Test vor der Handball-Europameisterschaft trennte sich Deutschland 34:34 von Frankreich.",
+        "category": "Sportarena",
+        "heading": "Widerstandskraft gegen einen starken Gegner vor der EM",
+        "paragraphs": [
+          "Am 28. November in Neu-Ulm lag Deutschland zur Pause 15:16 zurück. Frankreich baute nach der Pause den Vorsprung aus, doch die deutsche Mannschaft kämpfte sich wieder heran.",
+          "Nina Engel und Emily Vogel waren mit je fünf Toren die erfolgreichsten deutschen Werferinnen. Bundestrainer Markus Gaugisch wechselte die Aufstellung im Spielverlauf mehrfach.",
+          "Zwei Tage zuvor hatte Deutschland Frankreich in Stuttgart mit 32:27 besiegt. Beide Tests liefern unterschiedliche Erkenntnisse zur Vorbereitung, garantieren aber keinen Turniererfolg."
+        ]
+      }
+    },
+    "zugspitze-wintersaison-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.br.de/nachrichten/bayern/wintersport-auf-der-zugspitze-die-saison-ist-gestartet,VcAz5Pe",
+      "sourceName": "BR24",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-15",
+      "city": "Garmisch-Partenkirchen",
+      "state": "Bayern",
+      "tr": {
+        "title": "Zugspitze’de kayak sezonu başladı",
+        "description": "Bavyera’nın Zugspitze kayak alanında 27 Kasım itibarıyla ilk liftler çalışmaya başladı.",
+        "category": "Yerel haberler",
+        "heading": "Kış sporları için yeni sezon",
+        "paragraphs": [
+          "BR24’ün haberine göre Zugspitze’de kış sporları sezonu cuma günü açıldı. Almanya’nın en yüksek dağındaki doğal kar, sezonun başlangıcına elverişli bir ortam sundu.",
+          "Kayak merkezindeki günlük bilet maliyetleri de ziyaretçilerin gündeminde. Sezon açılması, bütün pistlerin aynı anda kullanılabileceği anlamına gelmiyor.",
+          "Günübirlik gezi planlayanların açık liftleri, hava şartlarını ve güncel bilet fiyatlarını yola çıkmadan önce işletmeciden kontrol etmesi yerinde olur."
+        ]
+      },
+      "en": {
+        "title": "Ski season opens on the Zugspitze",
+        "description": "The first lifts at Bavaria’s Zugspitze ski area started operating on 27 November.",
+        "category": "Local news",
+        "heading": "A new winter sports season",
+        "paragraphs": [
+          "BR24 reported that the winter sports season on the Zugspitze opened on Friday. Natural snow on Germany’s highest mountain provided favourable conditions for the start.",
+          "The cost of day passes is also on visitors’ minds. Opening the season does not mean that every ski run is available at once.",
+          "Anyone planning a day trip should check operating lifts, weather conditions and current ticket prices with the operator before travelling."
+        ]
+      },
+      "de": {
+        "title": "Skisaison auf der Zugspitze ist eröffnet",
+        "description": "Seit dem 27. November laufen die ersten Lifte im bayerischen Skigebiet Zugspitze.",
+        "category": "Regionalnachrichten",
+        "heading": "Eine neue Wintersportsaison",
+        "paragraphs": [
+          "Laut BR24 begann die Wintersportsaison auf der Zugspitze am Freitag. Naturschnee auf Deutschlands höchstem Berg sorgte für günstige Bedingungen zum Auftakt.",
+          "Auch die Kosten der Tageskarten beschäftigen die Besucher. Der Saisonstart bedeutet nicht, dass sämtliche Pisten gleichzeitig geöffnet sind.",
+          "Wer einen Tagesausflug plant, sollte sich vor der Anreise beim Betreiber über offene Lifte, Wetter und aktuelle Ticketpreise informieren."
+        ]
+      }
+    },
+    "zukunftspreis-karlsruhe-photonik-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-18",
+      "source": "https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html",
+      "sourceName": "Tagesschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "city": "Karlsruhe",
+      "state": "Baden-Württemberg",
+      "tr": {
+        "title": "Karlsruheli araştırmacılara Alman Gelecek Ödülü",
+        "description": "Işıkla veri aktarımına yönelik mikroçip teknolojisi geliştiren Karlsruheli ekip 2026 Alman Gelecek Ödülü’nü kazandı.",
+        "category": "İyi Haberler",
+        "heading": "Daha verimli veri aktarımı için fotonik",
+        "paragraphs": [
+          "Cumhurbaşkanı Frank-Walter Steinmeier, 18 Kasım’da Christian Koos, Matthias Lauermann ve Philipp Dietrich’e ödülü verdi. Çalışma, optik çiplerin birbirlerine bağlanması ve test edilmesini kolaylaştıran yöntemlere odaklanıyor.",
+          "Elektrik sinyalleri yerine ışığı kullanan veri aktarımı, yoğun veri alışverişi yapılan sistemlerde daha yüksek hız ve daha düşük enerji tüketimi potansiyeli taşıyor.",
+          "250.000 avroluk ödül teknoloji ve yenilik alanında veriliyor. Ekibin çalışması gelecekteki veri merkezleri için umut verici olsa da sonuçların uygulamadaki etkisi sistemlerin nasıl kurulacağına bağlı."
+        ]
+      },
+      "en": {
+        "title": "German Future Prize goes to Karlsruhe researchers",
+        "description": "A Karlsruhe team developing microchip technology for transmitting data with light has won the 2026 German Future Prize.",
+        "category": "Good news",
+        "heading": "Photonics for more efficient data transmission",
+        "paragraphs": [
+          "Federal President Frank-Walter Steinmeier presented the prize to Christian Koos, Matthias Lauermann and Philipp Dietrich on 18 November. Their work focuses on methods that simplify connecting and testing optical chips.",
+          "Transmitting data with light instead of electrical signals offers potential for higher speeds and lower power consumption in systems that exchange large amounts of data.",
+          "The €250,000 prize recognises technology and innovation. The work holds promise for future data centres, although its practical impact will depend on how systems are implemented."
+        ]
+      },
+      "de": {
+        "title": "Deutscher Zukunftspreis geht an Forscher aus Karlsruhe",
+        "description": "Ein Karlsruher Team gewinnt den Deutschen Zukunftspreis 2026 für Mikrochip-Technologie zur Datenübertragung mit Licht.",
+        "category": "Gute Nachrichten",
+        "heading": "Photonik für effizientere Datenübertragung",
+        "paragraphs": [
+          "Bundespräsident Frank-Walter Steinmeier verlieh den Preis am 18. November an Christian Koos, Matthias Lauermann und Philipp Dietrich. Ihre Arbeit konzentriert sich auf Verfahren, die das Verbinden und Prüfen optischer Chips vereinfachen.",
+          "Datenübertragung mit Licht statt elektrischer Signale bietet in Systemen mit großem Datenaustausch das Potenzial für höhere Geschwindigkeit und geringeren Energiebedarf.",
+          "Der mit 250.000 Euro dotierte Preis zeichnet Technik und Innovation aus. Die Arbeit ist vielversprechend für künftige Rechenzentren; ihre praktische Wirkung hängt jedoch vom konkreten Systemaufbau ab."
+        ]
+      }
+    },
+    "cyber-monday-2026-preisvergleich": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-18",
+      "source": "https://www.zdfheute.de/ratgeber/black-friday-deals-ki-kuenstliche-intelligenz-preisvergleich-100.html",
+      "sourceName": "ZDFheute",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-04",
+      "tr": {
+        "title": "Cyber Monday öncesi: Gerçek indirim nasıl anlaşılır?",
+        "description": "30 Kasım’daki Cyber Monday öncesinde tüketiciler fiyat karşılaştırması ve sahte mağazalara karşı dikkatli olmalı.",
+        "category": "Tüketici ve fırsatlar",
+        "heading": "İndirime değil toplam maliyete bakın",
+        "paragraphs": [
+          "ZDFheute, 18 Kasım tarihli haberinde Avrupa Tüketici Merkezi’nden bir uzmanın çevrim içi alışveriş konusundaki değerlendirmelerine yer verdi. Yapay zekâ araçları fiyat aramayı kolaylaştırabilir, fakat sahte mağazalar oluşturmak için de kullanılabiliyor.",
+          "İndirim yüzdesi tek başına ürünün iyi fiyatla satıldığını göstermez. Aynı ürünün farklı mağazalardaki toplam bedelini ve kargo koşullarını karşılaştırmak daha sağlıklı bir yöntem.",
+          "Tanımadığınız mağazalarda peşin havale yerine güvenli ödeme seçeneklerini değerlendirin. Satıcının kimliği, iade adresi ve gerçek iletişim bilgileri kontrol edilmeden aceleyle sipariş verilmemeli."
+        ]
+      },
+      "en": {
+        "title": "Before Cyber Monday: how to spot a genuine discount",
+        "description": "Ahead of Cyber Monday on 30 November, shoppers should compare prices and watch out for fake stores.",
+        "category": "Consumer news and offers",
+        "heading": "Look at the total cost, not just the discount",
+        "paragraphs": [
+          "In a report dated 18 November, ZDFheute featured online-shopping advice from an expert at the European Consumer Centre. AI tools can simplify price searches, but they can also help scammers create fake stores.",
+          "A discount percentage alone does not show whether an item is good value. Comparing total prices and delivery conditions for the same product across different retailers is more useful.",
+          "Consider secure payment options instead of advance bank transfers at unfamiliar shops. Avoid rushing into an order before checking the seller’s identity, return address and genuine contact details."
+        ]
+      },
+      "de": {
+        "title": "Vor dem Cyber Monday: So erkennen Sie echte Rabatte",
+        "description": "Vor dem Cyber Monday am 30. November sollten Verbraucher Preise vergleichen und sich vor betrügerischen Shops schützen.",
+        "category": "Verbraucher und Angebote",
+        "heading": "Auf die Gesamtkosten statt nur auf Rabatte achten",
+        "paragraphs": [
+          "ZDFheute berichtete am 18. November über Empfehlungen einer Expertin des Europäischen Verbraucherzentrums zum Online-Einkauf. KI-Tools können die Preissuche erleichtern, aber auch Betrügern beim Erstellen falscher Shops helfen.",
+          "Ein Rabattprozentsatz allein sagt nichts darüber aus, ob ein Produkt günstig ist. Sinnvoller ist es, Gesamtpreise und Lieferbedingungen desselben Produkts bei verschiedenen Händlern zu vergleichen.",
+          "Bei unbekannten Shops sollten sichere Zahlungsarten statt Vorkasse erwogen werden. Vor einer überstürzten Bestellung sollten Identität des Händlers, Rücksendeadresse und echte Kontaktdaten geprüft werden."
+        ]
+      }
+    },
+    "digitaler-fuehrerschein-ende-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.bundesregierung.de/breg-de/leichte-sprache/digitaler-fuehrerschein-2426958",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "official_announced_target",
+      "reviewBy": "2026-12-20",
+      "tr": {
+        "title": "Dijital ehliyet için yıl sonu hedefi",
+        "description": "Federal hükümet, sürücü belgesinin 2026 sonuna doğru telefonda da kullanılabilmesini öngörüyor.",
+        "category": "Bilim ve teknoloji",
+        "heading": "Fiziksel ehliyet geçerliliğini koruyacak",
+        "paragraphs": [
+          "Federal hükümetin 26 Kasım açıklamasına göre dijital ehliyet, mevcut kart veya kâğıt belgeye alternatif bir kullanım imkânı olacak. Uygulamanın yıl sonuna doğru hazır olması hedefleniyor.",
+          "Dijital sürücü belgesini kullanmak zorunlu olmayacak. Geleneksel ehliyet geçerliliğini koruyacak ve isteyen sürücüler her iki biçimi de kullanabilecek.",
+          "İlk aşamada dijital belge yalnızca Almanya’da geçerli olacak. Bu nedenle yurt dışına araçla seyahat edenlerin fiziksel ehliyetlerini yanlarında bulundurmaları önemli."
+        ]
+      },
+      "en": {
+        "title": "Digital driving licence targeted for year-end",
+        "description": "The federal government expects driving licences to become usable on smartphones towards the end of 2026.",
+        "category": "Science and technology",
+        "heading": "Physical driving licences remain valid",
+        "paragraphs": [
+          "According to a federal government announcement on 26 November, the digital licence will offer an alternative to the existing card or paper document. Availability is targeted for around the end of the year.",
+          "Using the digital licence will not be compulsory. Conventional licences will remain valid, and drivers who wish to do so can use both forms.",
+          "Initially, the digital document will be valid only in Germany. Drivers travelling abroad should therefore continue to carry their physical licences."
+        ]
+      },
+      "de": {
+        "title": "Digitaler Führerschein zum Jahresende vorgesehen",
+        "description": "Die Bundesregierung rechnet damit, dass der Führerschein gegen Ende 2026 auch auf dem Smartphone genutzt werden kann.",
+        "category": "Wissenschaft und Technik",
+        "heading": "Der herkömmliche Führerschein bleibt gültig",
+        "paragraphs": [
+          "Nach einer Mitteilung der Bundesregierung vom 26. November soll der digitale Führerschein eine alternative Nutzung zum Karten- oder Papierdokument ermöglichen. Als Ziel für die Verfügbarkeit gilt etwa das Jahresende.",
+          "Die Nutzung des digitalen Führerscheins ist freiwillig. Herkömmliche Führerscheine bleiben gültig; wer möchte, kann beide Formen nutzen.",
+          "Zunächst gilt das digitale Dokument nur in Deutschland. Bei Autofahrten ins Ausland sollte deshalb der physische Führerschein weiterhin mitgeführt werden."
+        ]
+      }
+    },
+    "wegefarth-batteriespeicher-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.medienservice.sachsen.de/medien/news/1101397",
+      "sourceName": "Landesdirektion Sachsen",
+      "legalStatus": "official_project_approval",
+      "reviewBy": "2026-12-31",
+      "city": "Wegefarth",
+      "state": "Sachsen",
+      "tr": {
+        "title": "Saksonya’da büyük batarya depolama tesisi onaylandı",
+        "description": "Saksonya yönetimi Wegefarth’ta 700 megavat gücünde ve 2.800 megavatsaat kapasiteli batarya tesisi için planlama onayı verdi.",
+        "category": "Yerel haberler",
+        "heading": "Elektrik şebekesi için yeni depolama kapasitesi",
+        "paragraphs": [
+          "26 Kasım’da yapılan açıklamaya göre Oberschöna belediyesi sınırlarında kurulması planlanan tesisin inşaatına hukuki zemin sağlandı. Proje fazla elektrik üretildiği saatlerde enerjiyi depolamayı ve ihtiyaç anında şebekeye geri vermeyi amaçlıyor.",
+          "Tesis iki aşamada kurulacak: ilkinde 500, ikincisinde 200 megavat güç öngörülüyor. Depolama kapasitesi ile anlık güç birbirinden farklı ölçüler.",
+          "Planlama kararının 30 Kasım’dan itibaren iki hafta boyunca yayımlanması öngörülüyor. Onay, tesisin hâlihazırda faaliyete geçtiği anlamına gelmiyor; uygulama ve olası hukuki süreçler sonraki aşamalarda önem taşıyor."
+        ]
+      },
+      "en": {
+        "title": "Large battery storage facility approved in Saxony",
+        "description": "Saxony authorities have granted planning approval for a 700-megawatt battery facility with 2,800 megawatt-hours of storage in Wegefarth.",
+        "category": "Local news",
+        "heading": "New storage capacity for the electricity grid",
+        "paragraphs": [
+          "According to the announcement on 26 November, the project in the municipality of Oberschöna now has planning permission. It aims to store electricity when supply is plentiful and feed it back to the grid when needed.",
+          "The facility is planned in two stages: 500 megawatts of power in the first and 200 in the second. Energy storage capacity and instantaneous power are different measurements.",
+          "The planning decision is scheduled for public disclosure for two weeks from 30 November. Approval does not mean the facility is already operating; implementation and possible legal proceedings remain relevant."
+        ]
+      },
+      "de": {
+        "title": "Großer Batteriespeicher in Sachsen genehmigt",
+        "description": "Die Landesdirektion Sachsen hat die Planung eines Batteriespeichers mit 700 Megawatt Leistung und 2.800 Megawattstunden Kapazität in Wegefarth genehmigt.",
+        "category": "Regionalnachrichten",
+        "heading": "Neue Speicherkapazität für das Stromnetz",
+        "paragraphs": [
+          "Laut Mitteilung vom 26. November besteht für das Projekt in der Gemeinde Oberschöna nun Baurecht. Die Anlage soll bei großem Stromangebot Energie aufnehmen und bei Bedarf ins Netz zurückspeisen.",
+          "Die Anlage ist in zwei Bauabschnitten geplant: zunächst 500, anschließend 200 Megawatt Leistung. Speicherkapazität und momentane Leistung sind unterschiedliche Messgrößen.",
+          "Der Planfeststellungsbeschluss soll ab dem 30. November zwei Wochen öffentlich zugänglich sein. Die Genehmigung bedeutet nicht, dass der Speicher bereits in Betrieb ist; Umsetzung und mögliche Rechtsverfahren bleiben relevant."
+        ]
+      }
+    },
+    "thueringen-einwanderungsgeschichte-2025": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://statistik.thueringen.de/presse/pr_kurzinh.asp",
+      "sourceName": "Thüringer Landesamt für Statistik",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-31",
+      "city": "Erfurt",
+      "state": "Thüringen",
+      "tr": {
+        "title": "Thüringen’de nüfusun yüzde 10,3’ü göç geçmişine sahip",
+        "description": "2025 Mikrozensus’un geçici sonuçlarına göre Thüringen’de yaklaşık 212.000 kişi göç geçmişine sahip.",
+        "category": "Yerel haberler",
+        "heading": "Eyaletin nüfus yapısına dair yeni veriler",
+        "paragraphs": [
+          "Thüringen İstatistik Dairesi, 26 Kasım 2026 tarihli 292 numaralı basın açıklamasında göç geçmişi bulunan nüfusun eyaletteki toplam nüfusun yüzde 10,3’ünü oluşturduğunu bildirdi.",
+          "Bu gösterge, yalnızca yabancı pasaport sahiplerinin sayısını ifade etmez. Göç geçmişi ile vatandaşlık farklı istatistiksel ölçütlerdir.",
+          "Öncü nitelikteki sonuçlar, nüfus yapısı ve yerel kamu hizmetlerinin planlanması açısından önemli bir bilgi sunuyor. Bunlar bireysel oturum hakkı ya da vatandaşlık başvuruları hakkında sonuç vermez."
+        ]
+      },
+      "en": {
+        "title": "10.3 percent of Thuringia’s residents have an immigration history",
+        "description": "Preliminary results from the 2025 microcensus put the number of Thuringia residents with an immigration history at around 212,000.",
+        "category": "Local news",
+        "heading": "New information on the state’s population",
+        "paragraphs": [
+          "In press release 292, dated 26 November 2026, Thuringia’s statistical office reported that residents with an immigration history accounted for 10.3 percent of the total population.",
+          "This indicator does not simply count people who hold foreign passports. Immigration history and citizenship are distinct statistical measures.",
+          "The preliminary figures provide useful context for understanding the population and planning local public services. They do not determine individual residence rights or citizenship applications."
+        ]
+      },
+      "de": {
+        "title": "10,3 Prozent der Thüringer Bevölkerung haben eine Einwanderungsgeschichte",
+        "description": "Nach vorläufigen Ergebnissen des Mikrozensus 2025 hatten rund 212.000 Menschen in Thüringen eine Einwanderungsgeschichte.",
+        "category": "Regionalnachrichten",
+        "heading": "Neue Daten zur Bevölkerungsstruktur des Landes",
+        "paragraphs": [
+          "Das Thüringer Landesamt für Statistik meldete in Pressemitteilung 292 vom 26. November 2026, dass Personen mit Einwanderungsgeschichte 10,3 Prozent der Gesamtbevölkerung ausmachten.",
+          "Diese Kennzahl erfasst nicht einfach die Zahl der Menschen mit ausländischem Pass. Einwanderungsgeschichte und Staatsangehörigkeit sind unterschiedliche statistische Merkmale.",
+          "Die vorläufigen Zahlen liefern wichtige Informationen zur Bevölkerungsstruktur und zur Planung öffentlicher Angebote vor Ort. Sie sagen nichts über individuelle Aufenthaltsrechte oder Einbürgerungsanträge aus."
+        ]
+      }
+    },
+    "fahrschulreform-bundesrat-november-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-20",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-startet-reform-fahrschulausbildung-2431088",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "bundesrat_approved_promulgation_unverified",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Ehliyet eğitiminde reformun ilk bölümü Bundesrat’tan geçti",
+        "description": "Federal hükümet, Bundesrat’ın 20 Kasım’da ehliyet eğitimini daha uygun maliyetli ve dijital hale getirmeyi amaçlayan reformun ilk bölümüne onay verdiğini açıkladı.",
+        "category": "Tüketici ve fırsatlar",
+        "heading": "Dijital eğitim ve bürokrasinin azaltılması hedefleniyor",
+        "paragraphs": [
+          "Bundestag’ın 5 Kasım’da kabul ettiği ilk düzenleme, sürücü eğitmenleri ve karayolu trafik mevzuatındaki değişiklikleri kapsıyor. Federal hükümet sürücü belgesi edinmenin ortalama yaklaşık 3.400 avroluk maliyetini düşürmeyi amaçlıyor.",
+          "Planlanan değişikliklerle teori eğitiminin dijitalleşmesi ve sürücü kurslarının idari yükünün azaltılması hedefleniyor. Güvenlik ve eğitim kalitesinin korunacağı belirtiliyor.",
+          "Reformun ikinci bölümünü oluşturan yönetmelik henüz ayrı bir süreçte. Onay, bütün kurslarda fiyatların hemen düşeceği veya tüm yeni eğitim biçimlerinin hemen başlayacağı anlamına gelmiyor."
+        ]
+      },
+      "en": {
+        "title": "Bundesrat approves first part of driving school reform",
+        "description": "The federal government announced that on 20 November the Bundesrat approved the first part of a reform aimed at making driving tuition more affordable and digital.",
+        "category": "Consumer news and offers",
+        "heading": "Digital teaching and less bureaucracy",
+        "paragraphs": [
+          "The first measure, passed by the Bundestag on 5 November, covers amendments to driving instructor and road traffic legislation. The government aims to reduce the average cost of obtaining a licence, currently around €3,400.",
+          "The proposed changes aim to digitalise theory tuition and reduce administrative burdens on driving schools, while maintaining safety and teaching quality.",
+          "The regulation making up the second part of the reform is still subject to a separate process. Approval does not mean that prices at all driving schools will fall immediately or that every new teaching option will start at once."
+        ]
+      },
+      "de": {
+        "title": "Bundesrat stimmt erstem Teil der Fahrschulreform zu",
+        "description": "Die Bundesregierung meldete die Zustimmung des Bundesrats am 20. November zum ersten Teil der Reform für eine bezahlbarere und digitalere Fahrausbildung.",
+        "category": "Verbraucher und Angebote",
+        "heading": "Digitaler Unterricht und weniger Bürokratie",
+        "paragraphs": [
+          "Die erste Regelung, die der Bundestag am 5. November beschlossen hatte, umfasst Änderungen im Fahrlehrer- und Straßenverkehrsrecht. Die Bundesregierung möchte die durchschnittlichen Kosten für den Führerscheinerwerb von rund 3.400 Euro senken.",
+          "Die geplanten Änderungen sollen Theorieunterricht digitalisieren und den Verwaltungsaufwand der Fahrschulen verringern. Sicherheit und Ausbildungsqualität sollen erhalten bleiben.",
+          "Die Verordnung als zweiter Reformbaustein durchläuft noch ein separates Verfahren. Die Zustimmung bedeutet nicht, dass alle Fahrschulpreise sofort sinken oder sämtliche neuen Unterrichtsformen unmittelbar beginnen."
+        ]
+      }
+    },
+    "drei-kameradinnen-kinostart-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-04",
+      "source": "https://www.zdfheute.de/video/kulturzeit/filmtipp-drei-kameradinnen-100.html",
+      "sourceName": "ZDF / Kulturzeit",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-10",
+      "tr": {
+        "title": "Drei Kameradinnen sinemalarda: Dostluk ve dışlanma üzerine bir film",
+        "description": "Üç arkadaşın hayatını anlatan Drei Kameradinnen, 5 Kasım’da Almanya’da gösterime girdi.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Bir arkadaşlığın zorlu sınavı",
+        "paragraphs": [
+          "Kulturzeit’in 4 Kasım tarihli film önerisinde ele aldığı yapım, dışlanmayla karşı karşıya kalan üç genç kadının hikâyesini anlatıyor.",
+          "Bir kundaklama saldırısının ardından karakterlerin gündelik hayatı ve arkadaşlık ilişkileri değişiyor. Film, bireysel deneyimlerden yola çıkarak toplumsal aidiyet meselesini gündeme getiriyor.",
+          "Almanya’da güncel gösterim saatleri sinemalara göre farklılık gösterebilir. Filmi izlemek isteyenler yerel sinema programlarında özgün adını arayabilir."
+        ]
+      },
+      "en": {
+        "title": "Drei Kameradinnen in cinemas: a film about friendship and exclusion",
+        "description": "Drei Kameradinnen, which follows the lives of three friends, opened in German cinemas on 5 November.",
+        "category": "German entertainment and culture",
+        "heading": "Friendship put to the test",
+        "paragraphs": [
+          "Featured in Kulturzeit’s film recommendation on 4 November, the production tells the story of three young women facing exclusion.",
+          "An arson attack changes the characters’ everyday lives and their friendship. The film addresses social belonging through their individual experiences.",
+          "Current screening times differ between cinemas in Germany. Those interested can search local cinema programmes using the original title."
+        ]
+      },
+      "de": {
+        "title": "Drei Kameradinnen im Kino: Ein Film über Freundschaft und Ausgrenzung",
+        "description": "Drei Kameradinnen erzählt vom Leben dreier Freundinnen und startete am 5. November in den deutschen Kinos.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Eine Freundschaft auf die Probe gestellt",
+        "paragraphs": [
+          "Der Film, den Kulturzeit am 4. November vorstellte, erzählt von drei jungen Frauen, die Ausgrenzung erfahren.",
+          "Ein Brandanschlag verändert den Alltag und die Freundschaft der Figuren. Anhand persönlicher Erlebnisse greift der Film die Frage gesellschaftlicher Zugehörigkeit auf.",
+          "Aktuelle Vorführzeiten unterscheiden sich je nach Kino in Deutschland. Interessierte können im örtlichen Kinoprogramm nach dem Originaltitel suchen."
+        ]
+      }
     }
   },
   "revisions": {

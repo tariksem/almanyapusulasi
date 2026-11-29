@@ -452,6 +452,138 @@
       "source": "https://polizei.brandenburg.de/pressemeldung/falscher-polizist/5716639",
       "city": "Perleberg",
       "region": "Brandenburg"
+    },
+    "bip-drittes-quartal-2026": {
+      "state": "published",
+      "category": "Ekonomi ve cüzdan",
+      "topic": "money",
+      "sourceDate": "2026-11-25",
+      "reviewBy": "2026-12-20",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_statistics",
+      "priority": 15,
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_409_811.html"
+    },
+    "hochschulen-wintersemester-2026": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_statistics",
+      "priority": 10,
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_413_21.html"
+    },
+    "dhb-frauen-frankreich-em-test-2026": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-11-28",
+      "reviewBy": "2026-12-04",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 14,
+      "source": "https://www.dhb.de/news/dhb-frauen-mit-remis-bei-em-generalprobe",
+      "city": "Neu-Ulm",
+      "region": "Bayern"
+    },
+    "zugspitze-wintersaison-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.br.de/nachrichten/bayern/wintersport-auf-der-zugspitze-die-saison-ist-gestartet,VcAz5Pe",
+      "city": "Garmisch-Partenkirchen",
+      "region": "Bayern"
+    },
+    "zukunftspreis-karlsruhe-photonik-2026": {
+      "state": "published",
+      "category": "İyi Haberler",
+      "topic": "good",
+      "sourceDate": "2026-11-18",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 12,
+      "source": "https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html",
+      "city": "Karlsruhe",
+      "region": "Baden-Württemberg"
+    },
+    "cyber-monday-2026-preisvergleich": {
+      "state": "published",
+      "category": "Tüketici ve fırsatlar",
+      "topic": "consumer",
+      "sourceDate": "2026-11-18",
+      "reviewBy": "2026-12-04",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 12,
+      "source": "https://www.zdfheute.de/ratgeber/black-friday-deals-ki-kuenstliche-intelligenz-preisvergleich-100.html",
+      "expiresOn": "2026-12-04"
+    },
+    "digitaler-fuehrerschein-ende-2026": {
+      "state": "published",
+      "category": "Bilim ve teknoloji",
+      "topic": "tech",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-20",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_announced_target",
+      "priority": 13,
+      "source": "https://www.bundesregierung.de/breg-de/leichte-sprache/digitaler-fuehrerschein-2426958"
+    },
+    "wegefarth-batteriespeicher-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_project_approval",
+      "priority": 12,
+      "source": "https://www.medienservice.sachsen.de/medien/news/1101397",
+      "city": "Wegefarth",
+      "region": "Sachsen"
+    },
+    "thueringen-einwanderungsgeschichte-2025": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_statistics",
+      "priority": 11,
+      "source": "https://statistik.thueringen.de/presse/pr_kurzinh.asp",
+      "city": "Erfurt",
+      "region": "Thüringen"
+    },
+    "fahrschulreform-bundesrat-november-2026": {
+      "state": "published",
+      "category": "Tüketici ve fırsatlar",
+      "topic": "consumer",
+      "sourceDate": "2026-11-20",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "bundesrat_approved_promulgation_unverified",
+      "priority": 13,
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-startet-reform-fahrschulausbildung-2431088"
+    },
+    "drei-kameradinnen-kinostart-2026": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-11-04",
+      "reviewBy": "2026-12-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 9,
+      "source": "https://www.zdfheute.de/video/kulturzeit/filmtipp-drei-kameradinnen-100.html"
     }
   }
 }
