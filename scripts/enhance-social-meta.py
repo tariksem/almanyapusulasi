@@ -67,6 +67,25 @@ def enhance(path):
         lang = 'en' if url.startswith(BASE + '/en/') else 'de' if url.startswith(BASE + '/de/') else 'tr'
         alt = {'tr': alt, 'en': 'Almanya Pusulası — Guides to Germany and free decision tools', 'de': 'Almanya Pusulası — Ratgeber für Deutschland und kostenlose Entscheidungshilfen'}[lang]
     changed = False
+    article_types = {'Article', 'NewsArticle', 'BlogPosting', 'TechArticle'}
+    def has_article(obj):
+        if isinstance(obj, list):
+            return any(has_article(n) for n in obj)
+        if not isinstance(obj, dict):
+            return False
+        types = obj.get('@type', [])
+        if isinstance(types, str):
+            types = [types]
+        return bool(article_types.intersection(types)) or has_article(obj.get('@graph', []))
+    is_article = False
+    for block in re.findall(r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', text, re.I | re.S):
+        try:
+            is_article |= has_article(json.loads(block))
+        except (ValueError, TypeError):
+            continue
+    if is_article:
+        text, did = upsert(text, 'property', 'og:type', 'article', replace=True)
+        changed |= did
     preserve_values = [
         ('property', 'og:type', 'website'),
         ('property', 'og:site_name', 'Almanya Pusulası'),
