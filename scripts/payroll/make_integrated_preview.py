@@ -1,6 +1,7 @@
 """Generate isolated preview, or transform an explicitly supplied deployment directory."""
 from pathlib import Path
-import re, shutil, subprocess, sys, hashlib
+import re, shutil, subprocess, sys, hashlib, json
+from html import escape
 base=Path(__file__).resolve().parents[2]
 here=Path(__file__).resolve().parent
 subprocess.run([sys.executable,'make_preview.py'],cwd=here,check=True)
@@ -48,6 +49,26 @@ for lang,t in copy.items():
     html=re.sub(r'(<div class="v42-calc-extras">.*?</h2>)<p>.*?</p>',lambda m:m[1]+'<p>'+interpretation+'</p>',html,count=1,flags=re.S)
 
     html=html.replace('<div class="v42-calc-extras">',f'<div class="v42-calc-extras"><p class="note">{verified}</p>',1)
+    # Explicit editorial corrections on the inherited translated body, not global catalogs.
+    edits={
+      'tr':{'Aylık brüt ücret 6.450 € üzerindeyse':'Aylık brüt ücret 2.000 € veya altındaysa ya da 6.450 € üzerindeyse','2026 için kullanılan %2,90 varsayılan değeriyle':'2026 için açıklanan ortalama %2,90 ek prim varsayımıyla','uygun çocukların 25 yaş şartı aranır':'ikinci ila beşinci çocuk için 25 yaşından küçük olma şartı aranır'},
+      'en':{'Free Turkish Tool · 2026':'Free Tool · 2026','Germany net salary calculation 2026':'Germany Net Salary Calculator 2026','Net pay above €6,450 monthly gross':'Net pay at or below €2,000 or above €6,450 monthly gross','with the default value of 2.90% used for 2026':'using the announced average supplementary rate of 2.90% for 2026','Eligible children for additional child discounts must be 25 years of age.':'Additional reductions apply for the second to fifth eligible child under 25.','12.348 €':'€12,348','5.812,50 €':'€5,812.50','8.450 €':'€8,450','%14,6':'14.6%','What expenses can you control after salary?':'Which expenses should you review after payday?','Related Turkish tools and guides':'Related tools and guides','Add this free Turkish tool':'Embed this free tool','tax return</h3>':'Tax return</h3>','electricity cost</h3>':'Electricity costs</h3>','bank account</h3>':'Bank account</h3>'},
+      'de':{'Kostenloses Türkisch-Tool · 2026':'Kostenloser Rechner · 2026','Nettogehaltsberechnung Deutschland 2026':'Brutto-Netto-Rechner Deutschland 2026','Über 6.450 € Monatsbrutto':'Bei höchstens 2.000 € oder über 6.450 € Monatsbrutto','Standardwert %2,90 für 2026':'bekanntgegebenen durchschnittlichen Zusatzbeitrag von 2,90 % für 2026','Grundsteuerfreier Jahresbetrag':'Jährlicher Grundfreibetrag','Monatliche Prämienobergrenze':'Monatliche Beitragsbemessungsgrenze','Allgemeiner gesetzlicher Krankenversicherungstarif':'Allgemeiner Beitragssatz der gesetzlichen Krankenversicherung','%14,6':'14,6 %','%0,6 Kinderlosigkeitszulage entfällt':'entfällt der Kinderlosenzuschlag von 0,6 Prozentpunkten','Für zusätzliche Kinderermäßigungen müssen berechtigte Kinder ein Alter von 25 haben.':'Für das zweite bis fünfte berücksichtigungsfähige Kind unter 25 Jahren gelten zusätzliche Abschläge.','Welche Ausgaben können Sie nach dem Gehalt kontrollieren?':'Welche Ausgaben sollten Sie nach dem Gehaltseingang prüfen?','Verwandte türkische Tools und Anleitungen':'Weitere Rechner und Ratgeber','Teile mein Ergebnis':'Ergebnis teilen','Kopieren Sie den Link zum Tool':'Link zum Rechner kopieren','Fügen Sie dieses kostenlose Türkisch-Tool Ihrer eigenen Website hinzu':'Diesen kostenlosen Rechner auf Ihrer Website einbinden','Es ist kein Ersatz für eine offizielle Lohn- oder Steuerberatung.':'Es ersetzt weder eine Lohnabrechnung noch eine Steuerberatung.'}
+    }[lang]
+    for old,new in edits.items(): html=html.replace(old,new)
+    labels={'tr':('Almanya Net Maaş Hesaplama 2026 | Almanya Pusulası','2026 brüt maaş, vergi sınıfı ve sigortaya göre tahmini net maaş ve kira sonrası bakiye. Standart bordro kapsamı.'),
+    'en':('Germany Net Salary Calculator 2026 | Almanya Pusulası','Estimate 2026 net pay from gross salary, tax class and insurance, including balance after rent. Standard payroll only.'),
+    'de':('Brutto-Netto-Rechner Deutschland 2026 | Almanya Pusulası','Nettoentgelt 2026 nach Brutto, Steuerklasse und Versicherung schätzen, einschließlich Betrag nach Miete. Nur reguläre Abrechnung.')}[lang]
+    html=re.sub(r'<title>.*?</title>',lambda _:f'<title>{escape(labels[0])}</title>',html,count=1)
+    for attr,value in [('name="description"',labels[1]),('property="og:title"',labels[0]),('property="og:description"',labels[1]),('name="twitter:title"',labels[0]),('name="twitter:description"',labels[1])]:
+        html=re.sub(r'(<meta '+attr+r' content=")[^"]*(")',lambda m:m[1]+escape(value,quote=True)+m[2],html,count=1)
+    def schema(m):
+        data=json.loads(m[1])
+        if data.get('@type')=='WebApplication':
+            data.update(name=labels[0].split(' | ')[0],description=labels[1],applicationCategory='FinanceApplication',operatingSystem='Web',dateModified='2026-11-29')
+        return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False,separators=(',',':'))+'</script>'
+    html=re.sub(r'<script type="application/ld\+json">(.*?)</script>',schema,html,flags=re.S)
+    html=html.replace('>BMAS 2026</a>', '>BMAS 2026</a> · <a href="https://www.bundesgesundheitsministerium.de/beitraege">BMG GKV</a> · <a href="https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung">BMG Pflegeversicherung</a>')
     # Only candidate pages; no actual publish path or indexing change.
     dest=out/('' if lang=='tr' else lang)/slug/'index.html'
     dest.parent.mkdir(parents=True,exist_ok=True)
