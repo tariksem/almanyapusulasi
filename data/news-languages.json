@@ -302,38 +302,59 @@
       "legalStatus": "bundestag_approved",
       "reviewBy": "2026-12-10",
       "tr": {
-        "title": "Elektrik vergisi 2027’de düşebilir: Meclis adımı tamamlandı",
-        "description": "Bundestag, elektrik vergisinin 2,05 cent/kWh yerine 0,1 cent/kWh olması için değişikliği kabul etti; uygulama 2027 için planlanıyor.",
+        "title": "2027 elektrik vergisi indirimi Meclisten geçti: Faturada ne kadar fark yaratabilir?",
+        "description": "Bundestag, 2027 için elektrik vergisini 2,05 sent/kWh yerine 0,1 sent/kWh düzeyine indirmeyi kabul etti. Yasa süreci ve tedarikçi faturası ayrıca kontrol edilmeli.",
         "category": "Ekonomi ve cüzdan",
-        "heading": "Faturalara etkisi",
+        "heading": "İndirim hesabı ve elektrik faturasında kontrol edilecekler",
         "paragraphs": [
-          "Federal hükümetin 27 Kasım açıklamasına göre Bundestag, 2027 yılı boyunca hanelerin de düşük elektrik vergisinden yararlanabilmesi için bütçeye eşlik eden yasa değişikliğini kabul etti. Verginin 1 Ocak itibarıyla kilovatsaat başına 2,05 centten 0,1 cente düşmesi öngörülüyor.",
-          "Vergi farkı kilovatsaat başına 1,95 cent. Yıllık tüketimi 3.000 kWh olan bir hane için bu, vergi öncesi hesapta 58,50 avro fark anlamına geliyor. Gerçek fatura, tedarikçinin fiyat yapısına ve diğer maliyetlere bağlı.",
-          "Düzenleme 31 Aralık 2027’ye kadar planlanıyor. Akaryakıt için ayrı bir geçici fiyat tavanı da gündemde, ancak bunun kabine kararı ve uygulama adımları henüz tamamlanmış değil."
+          "27 Kasım’da Meclis, 2027 bütçesine eşlik eden düzenlemede elektrik vergisinin 1 Ocak 2027’den itibaren düşürülmesini kabul etti. Federal hükümetin açıkladığı hedef, özel hanelerin ve daha önce indirimden yararlanmayan işletmelerin de düşük orana erişmesidir. 29 Kasım itibarıyla burada doğrulanan aşama Bundestag kararıdır; yürürlükteki oran henüz değişmiş kabul edilmemelidir.",
+          "Öngörülen vergi farkı kilovatsaat başına 1,95 senttir. Yıllık tüketimi 3.000 kWh olan bir hane için 3.000 × 0,0195 avro hesabıyla KDV öncesi 58,50 avro eder. Yüzde 19 KDV de hesaba katıldığında yaklaşık 69,62 avro tutarında teorik yıllık fark oluşur.",
+          "Meclis bütçe komisyonunun açıklamasına göre kabul edilen düzenleme, tedarikçilerin indirimi en geç tüketim hesaplaşmasında müşteriye yansıtmasını ve 2026 ile 2027’yi kapsayan faturalarda farklı vergi oranlarını ayırmasını öngörüyor. Bu nedenle indirimin ne zaman faturaya yansıdığı ile aylık avans tutarının ne zaman değiştiği aynı olmayabilir.",
+          "Örnek hesap yalnızca elektrik vergisindeki değişikliği gösterir. Elektrik faturasının tamamı enerji fiyatı, şebeke bedelleri, temel ücret ve diğer kalemlerden oluşur. Tedarikçinin farklı nedenlerle fiyat değiştirmesi sonucu gerçek tasarruf örnek tutardan farklı olabilir.",
+          "İndirimin ilk aşamada 31 Aralık 2027’ye kadar sürmesi planlanıyor; sonraki yıl için kalıcı kabul etmeyin. Akaryakıta ilişkin üç aylık fiyat tavanı ise ayrı bir tedbirdir ve 27 Kasım açıklamasında kabine kararının henüz alınmadığı belirtiliyordu.",
+          "Şimdilik son yıllık faturanızı ve mevcut tüketiminizi kaydedin. Yasa kesinleştiğinde yeni hesaplaşma belgesinde vergi değişiminin gösterilip gösterilmediğini inceleyin. Tedarikçi karşılaştırırken yalnızca indirim haberine değil, yıllık toplam maliyete ve sözleşme koşullarına bakın."
         ]
       },
       "en": {
-        "title": "Electricity tax cut for 2027 clears the Bundestag",
-        "description": "Parliament approved an amendment to cut electricity tax from 2.05 to 0.1 cents/kWh, with implementation planned for 2027.",
+        "title": "Parliament approves the 2027 electricity tax cut: What might it mean for your bill?",
+        "description": "The Bundestag backed a reduction in electricity tax from 2.05 cents/kWh to 0.1 cents/kWh for 2027. Check the legislative process and your supplier’s bill separately.",
         "category": "Economy and money",
-        "heading": "What it could mean for bills",
+        "heading": "Calculating the reduction and checking your electricity bill",
         "paragraphs": [
-          "According to the federal government’s announcement of 27 November, the Bundestag approved an amendment to the budget-related legislation that would extend the lower electricity tax to households for 2027. Starting on 1 January, the tax is intended to fall from 2.05 to 0.1 cents per kilowatt-hour.",
-          "The difference is 1.95 cents per kilowatt-hour. For a household using 3,000 kWh a year, that amounts to €58.50 before VAT effects. The actual bill depends on the supplier’s pricing and other costs.",
-          "The measure is planned through 31 December 2027. A separate temporary fuel price ceiling is also envisaged, but its cabinet decision and implementation steps have not yet been completed."
+          "On 27 November Parliament agreed to reduce electricity tax from 1 January 2027 in the budget accompanying bill. The federal government’s stated aim is to extend the lower rate to private households and businesses that have not previously benefited. As of 29 November the verified step is Bundestag approval; the current rate should not yet be treated as changed.",
+          "The planned difference in tax is 1.95 cents per kilowatt-hour. For a household using 3,000 kWh a year, 3,000 × €0.0195 comes to €58.50 before VAT. Including 19 percent VAT, the theoretical annual difference is approximately €69.62.",
+          "According to the parliamentary budget committee, the adopted measure envisages requiring suppliers to pass on the reduction by the time of the consumption settlement at the latest and distinguish the tax rates on bills covering both 2026 and 2027. The timing of the credit on the bill and a change to monthly advance payments may therefore differ.",
+          "The calculation isolates the change in electricity tax. A complete bill includes the energy price, network charges, fixed fees and other components. Actual savings may differ if a supplier changes prices for other reasons.",
+          "The reduction is initially planned to last until 31 December 2027. Do not assume it is permanent beyond that year. The proposed three-month fuel price cap is a separate measure; the government’s 27 November announcement said that a cabinet decision on it was still forthcoming.",
+          "For now, keep your latest annual statement and record your consumption. Once the law is final, inspect the new settlement for the tax change. When comparing suppliers, consider annual total cost and contract terms rather than the tax headline alone."
         ]
       },
       "de": {
-        "title": "Stromsteuersenkung 2027 nimmt Hürde im Bundestag",
-        "description": "Der Bundestag beschloss die Änderung für eine Stromsteuer von 0,1 statt 2,05 Cent/kWh; die Umsetzung ist für 2027 vorgesehen.",
+        "title": "Bundestag stimmt Stromsteuersenkung für 2027 zu: Was könnte das auf der Rechnung ausmachen?",
+        "description": "Der Bundestag befürwortet für 2027 die Senkung der Stromsteuer von 2,05 Cent/kWh auf 0,1 Cent/kWh. Gesetzgebungsverfahren und Stromabrechnung sollten getrennt geprüft werden.",
         "category": "Wirtschaft und Geld",
-        "heading": "Was das für die Rechnung bedeuten könnte",
+        "heading": "So berechnen Sie die Entlastung und prüfen Ihre Stromrechnung",
         "paragraphs": [
-          "Laut Mitteilung der Bundesregierung vom 27. November hat der Bundestag die Änderung des Haushaltsbegleitgesetzes beschlossen, nach der auch Haushalte 2027 von der niedrigeren Stromsteuer profitieren sollen. Ab 1. Januar soll sie von 2,05 auf 0,1 Cent je Kilowattstunde sinken.",
-          "Der Unterschied beträgt 1,95 Cent je Kilowattstunde. Bei einem Jahresverbrauch von 3.000 kWh entspricht dies 58,50 Euro vor Mehrwertsteuereffekten. Die tatsächliche Stromrechnung hängt von der Preisgestaltung des Versorgers und weiteren Kosten ab.",
-          "Die Maßnahme ist bis 31. Dezember 2027 vorgesehen. Ein separater befristeter Spritpreisdeckel ist ebenfalls geplant, dessen Kabinettsbeschluss und Umsetzungsschritte aber noch ausstehen."
+          "Am 27. November stimmte das Parlament im Haushaltsbegleitgesetz der geplanten Stromsteuersenkung ab dem 1. Januar 2027 zu. Nach dem erklärten Ziel der Bundesregierung sollen auch private Haushalte und bisher nicht begünstigte Betriebe vom niedrigeren Satz profitieren. Stand 29. November ist hier der Bundestagsbeschluss bestätigt; der aktuell geltende Satz sollte noch nicht als geändert betrachtet werden.",
+          "Die vorgesehene Steuerdifferenz beträgt 1,95 Cent pro Kilowattstunde. Für einen Haushalt mit 3.000 kWh Jahresverbrauch ergeben 3.000 × 0,0195 Euro insgesamt 58,50 Euro vor Umsatzsteuer. Einschließlich 19 Prozent Umsatzsteuer beträgt die rechnerische jährliche Differenz rund 69,62 Euro.",
+          "Nach Angaben des Haushaltsausschusses sieht die beschlossene Regelung vor, dass Lieferanten die Entlastung spätestens bei der Verbrauchsabrechnung weitergeben und bei Rechnungen über 2026 und 2027 die unterschiedlichen Steuersätze ausweisen. Eine Gutschrift auf der Rechnung und eine Anpassung der monatlichen Abschläge können daher zu unterschiedlichen Zeitpunkten erfolgen.",
+          "Die Beispielrechnung betrachtet nur die Änderung der Stromsteuer. Zur vollständigen Rechnung gehören Energiepreis, Netzentgelte, Grundpreis und weitere Bestandteile. Ändert ein Anbieter aus anderen Gründen seine Preise, kann die tatsächliche Ersparnis vom Beispiel abweichen.",
+          "Die Senkung ist zunächst bis zum 31. Dezember 2027 vorgesehen. Gehen Sie nicht davon aus, dass sie darüber hinaus dauerhaft gilt. Der geplante dreimonatige Spritpreisdeckel ist eine eigenständige Maßnahme; laut Regierungsmitteilung vom 27. November stand ein Kabinettsbeschluss dazu noch aus.",
+          "Bewahren Sie zunächst die letzte Jahresrechnung auf und notieren Sie Ihren Verbrauch. Prüfen Sie nach Abschluss des Gesetzgebungsverfahrens auf der neuen Abrechnung die ausgewiesene Steueränderung. Vergleichen Sie Stromanbieter anhand der gesamten Jahreskosten und der Vertragsbedingungen statt nur anhand der Meldung zur Steuer."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "Deutscher Bundestag · Haushaltsausschuss",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238142",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "Deutscher Bundestag · Haushaltsbegleitgesetz 2027",
+          "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung?id=1048",
+          "date": "2026-11-27"
+        }
+      ]
     },
     "arbeitsmarkt-november-2026": {
       "format": "report",
@@ -713,38 +734,51 @@
       "legalStatus": "bundestag_approved",
       "reviewBy": "2026-12-15",
       "tr": {
-        "title": "Federal Meclis 2027 bütçesini kabul etti",
-        "description": "2027 için 555,94 milyar avroluk harcama öngören bütçe Federal Mecliste 316 kabul ve 260 ret oyuyla kabul edildi.",
+        "title": "Bundestag 2027 bütçesini kabul etti: 555,94 milyar avro nasıl okunmalı?",
+        "description": "Federal Meclis 2027 bütçesini 316 kabul, 260 ret oyuyla onayladı. Yatırım ve borçlanma planları netleşirken kişisel vergi ve yardım hakları için ayrı düzenlemeler önemli.",
         "category": "Gündem ve siyaset",
-        "heading": "2027 bütçesinin anlamı",
+        "heading": "Bütçe rakamları ve haneler açısından anlamı",
         "paragraphs": [
-          "Federal Meclis, 27 Kasım Cuma günü 2027 yılı bütçesine ilişkin son görüşmelerini tamamladı. Bütçe komisyonunda değişikliklere uğrayan metin, 555,94 milyar avroluk harcama öngörüyor.",
-          "Oylamada 316 milletvekili kabul, 260 milletvekili ret oyu verdi; çekimser oy kullanılmadı. Bu karar, hükümetin gelecek yılki harcama çerçevesini belirleyen önemli bir yasama aşaması.",
-          "Bütçenin toplamı, bireysel sosyal yardım veya vergi tutarının kendiliğinden değiştiği anlamına gelmiyor. Haneleri ilgilendiren değişikliklerde ilgili yasanın içeriği ve yürürlük tarihi ayrıca incelenmeli."
+          "27 Kasım’da yapılan son oylamada Bundestag, 2027 federal bütçesinin komisyon değişikliklerini içeren metnini kabul etti. 576 oy kullanıldı; çekimser oy yoktu. Bu, bütçe yasasının meclis aşamasının tamamlanmasıdır; yürürlük ve yayımlama ayrıca takip edilmelidir.",
+          "2027 için planlanan toplam harcama 555,94 milyar avro, 2026 bütçe hedefinden 31,40 milyar avro daha yüksek. Yatırımlara 61,85 milyar avro ayrılması öngörülürken yeni net borçlanma 122,97 milyar avro olarak planlanıyor. Bunlar gerçekleşmiş ödemeler değil, bütçede öngörülen tutarlardır.",
+          "Federal bütçe ile geleceğe yönelik mali planı birbirinden ayırmak gerekir. Bütçe bir yılın harcama çerçevesini belirlerken çok yıllı mali plan sonraki dönemlere ilişkin öngörüleri gösterir. Ekonomik koşullar değiştiğinde bu rakamlar da değişebilir.",
+          "Meclis aynı gün bütçeye eşlik eden ayrı yasa tasarısını da kabul etti. Örneğin 2027 için elektrik vergisini düşürme düzenlemesi bu ikinci metinde yer alıyor. Bütçedeki bir kalem ile doğrudan sizi bağlayan hak veya yükümlülük aynı şey değildir.",
+          "Kira, sosyal yardım, emeklilik veya vergi durumunuz için yalnızca toplam bütçe rakamına dayanarak hesap yapmayın. Sizi ilgilendiren düzenlemenin kabul edilmiş metnini ve yürürlük tarihini kontrol edin. Bir yardım alıyorsanız kişisel karar yazınız (Bescheid) ve yetkili kurumun duyurusu bütçe manşetinden daha belirleyicidir."
         ]
       },
       "en": {
-        "title": "Bundestag approves the 2027 federal budget",
-        "description": "Parliament approved planned federal expenditure of €555.94 billion for 2027 by 316 votes to 260.",
+        "title": "Bundestag approves the 2027 budget: What the €555.94 billion figure means",
+        "description": "Parliament approved the 2027 budget by 316 votes to 260. Investment and borrowing plans are clearer, but individual tax and benefit rights depend on separate rules.",
         "category": "Current affairs and politics",
-        "heading": "What the budget means",
+        "heading": "Understanding the budget and its implications for households",
         "paragraphs": [
-          "On Friday, 27 November, the Bundestag concluded its final debate on the 2027 federal budget. The text, amended by the budget committee, provides for expenditure of €555.94 billion.",
-          "In the recorded vote, 316 members supported the bill and 260 opposed it; there were no abstentions. The vote marks a major legislative step in setting the government’s spending framework for next year.",
-          "The overall budget does not automatically change individual benefits or tax bills. Measures affecting households must be assessed against the specific legislation and its effective date."
+          "On 27 November the Bundestag passed the 2027 federal budget as amended by the budget committee. There were 576 votes, with no abstentions. This completes the parliamentary vote; promulgation and entry into force still need to be tracked separately.",
+          "Planned total expenditure for 2027 is €555.94 billion, €31.40 billion higher than the 2026 budget target. The plan allocates €61.85 billion to investment and envisages €122.97 billion in net new borrowing. These are budgeted amounts, not expenditure already incurred.",
+          "Distinguish the federal budget from the longer-term financial plan. The budget sets the framework for spending in one year, while the multi-year financial plan records projections for later periods. Those projections can change with economic conditions.",
+          "On the same day Parliament passed a separate budget accompanying bill. For example, the planned reduction in electricity tax for 2027 forms part of that second bill. A budget line is not the same as a right or obligation that applies directly to an individual.",
+          "For rent, social benefits, pensions or taxes, do not base personal calculations on the total budget figure alone. Check the adopted text of the relevant measure and its effective date. If you receive benefits, your individual administrative decision (Bescheid) and guidance from the responsible authority are more relevant than the budget headline."
         ]
       },
       "de": {
-        "title": "Bundestag beschließt Bundeshaushalt 2027",
-        "description": "Der Bundestag stimmte mit 316 zu 260 Stimmen für geplante Ausgaben von 555,94 Milliarden Euro im Jahr 2027.",
+        "title": "Bundestag beschließt Haushalt 2027: Was die 555,94 Milliarden Euro bedeuten",
+        "description": "Der Bundestag stimmte dem Haushalt 2027 mit 316 Ja- und 260 Nein-Stimmen zu. Investitions- und Kreditpläne sind konkreter; individuelle Steuer- und Leistungsansprüche richten sich nach gesonderten Regeln.",
         "category": "Politik und Zeitgeschehen",
-        "heading": "Was der Haushalt bedeutet",
+        "heading": "Den Bundeshaushalt einordnen: Was bedeutet er für private Haushalte?",
         "paragraphs": [
-          "Am Freitag, 27. November, beendete der Bundestag seine Schlussberatung zum Bundeshaushalt 2027. Die im Haushaltsausschuss geänderte Fassung sieht Ausgaben von 555,94 Milliarden Euro vor.",
-          "Bei der namentlichen Abstimmung votierten 316 Abgeordnete dafür, 260 dagegen; Enthaltungen gab es nicht. Der Beschluss ist ein wichtiger legislativer Schritt für den Ausgabenrahmen der Regierung im kommenden Jahr.",
-          "Aus dem Gesamtvolumen ergeben sich nicht automatisch Änderungen einzelner Sozialleistungen oder Steuern. Für Haushalte sind die jeweiligen gesetzlichen Regelungen und ihre Inkrafttretensdaten maßgeblich."
+          "Am 27. November verabschiedete der Bundestag den Bundeshaushalt 2027 in der vom Haushaltsausschuss geänderten Fassung. Es wurden 576 Stimmen abgegeben, ohne Enthaltungen. Die parlamentarische Abstimmung ist damit abgeschlossen; Verkündung und Inkrafttreten sind gesondert zu verfolgen.",
+          "Die geplanten Gesamtausgaben 2027 betragen 555,94 Milliarden Euro und liegen damit 31,40 Milliarden Euro über dem Soll für 2026. Für Investitionen sind 61,85 Milliarden Euro vorgesehen, die Nettokreditaufnahme soll 122,97 Milliarden Euro betragen. Es handelt sich um Haushaltsansätze, nicht um bereits getätigte Ausgaben.",
+          "Vom Bundeshaushalt ist der längerfristige Finanzplan zu unterscheiden. Der Haushalt steckt den Rahmen für die Ausgaben eines Jahres ab, der mehrjährige Finanzplan enthält Projektionen für spätere Zeiträume. Diese können sich mit der Wirtschaftslage verändern.",
+          "Am selben Tag verabschiedete das Parlament auch das gesonderte Haushaltsbegleitgesetz. Darin findet sich zum Beispiel die geplante Senkung der Stromsteuer für 2027. Ein Haushaltstitel ist nicht dasselbe wie ein unmittelbar geltender individueller Anspruch oder eine Verpflichtung.",
+          "Für Miete, Sozialleistungen, Rente oder Steuern sollten Sie persönliche Berechnungen nicht allein auf die Haushaltssumme stützen. Prüfen Sie den beschlossenen Text der einschlägigen Maßnahme und den Zeitpunkt ihres Inkrafttretens. Wenn Sie Leistungen beziehen, sind Ihr persönlicher Bescheid und die Informationen der zuständigen Stelle wichtiger als die Schlagzeile zum Haushalt."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "Deutscher Bundestag · Haushaltsgesetz 2027 / Finanzplan",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-zweite-lesung-1232354",
+          "date": "2026-11-27"
+        }
+      ]
     },
     "integrationsbericht-2026-bildung-arbeit": {
       "format": "report",
@@ -841,38 +875,57 @@
       "city": "Düsseldorf",
       "state": "Nordrhein-Westfalen",
       "tr": {
-        "title": "Agit Kabayel Düsseldorf’ta dünya şampiyonluğunu korudu",
-        "description": "Bochumlu ağır sıklet boksör Agit Kabayel, Nelson Hysa karşısında ikinci rauntta teknik nakavtla WBC unvanını korudu.",
+        "title": "Agit Kabayel Düsseldorf’ta WBC kemerini ilk kez savundu",
+        "description": "Bochumlu ağır sıklet dünya şampiyonu Agit Kabayel, Nelson Hysa’nın köşesinin ikinci rauntta havlu atmasıyla Düsseldorf’ta unvanını korudu.",
         "category": "Spor Arenası",
-        "heading": "Kısa süren şampiyonluk mücadelesi",
+        "heading": "İkinci rauntta gelen galibiyet ve şampiyonluk yolculuğu",
         "paragraphs": [
-          "28 Kasım gecesi Düsseldorf’ta yaklaşık 53.000 seyircinin izlediği karşılaşma beklenenden kısa sürdü. İkinci rauntta Hysa’nın köşesi havlu atınca mücadele sona erdi.",
-          "WDR’nin maç sonu haberine göre Kabayel bu sonuçla profesyonel kariyerindeki 28. maçını da kazanmış oldu. Dünya şampiyonluğu unvanını Almanya’da savunması, Alman boksu açısından önemli bir gelişme.",
-          "Kabayel’in önündeki yeni şampiyonluk karşılaşmasının rakibi ve tarihi henüz kesinleşmedi. Maçın ardından gelecek yılın ilkbaharı olası dönem olarak gündeme geldi."
+          "28 Kasım’da Düsseldorf’ta düzenlenen WBC ağır sıklet unvan maçında Agit Kabayel ile Arnavutluklu Nelson Hysa karşı karşıya geldi. WDR’nin maç haberine göre stadyumdaki on binlerce seyirci, iki raunttan uzun sürmeyen bir mücadeleye tanıklık etti.",
+          "Kabayel ilk rauntta rakibine baskı kurdu. İkinci rauntta Hysa’nın köşesi havlu attı ve karşılaşma sona erdi. Boks kurallarında köşenin pes etmesi, sporcunun yerde sayılmasını gerektirmeden maçın durdurulmasına yol açabilir. Hysa’nın omzuyla ilgili bir sorun yaşadığı bildirildi ancak kesin bir teşhis doğrulanmadı.",
+          "Bu sonuç Bochumlu boksörün profesyonel kariyerinde çıktığı 28 maçın tamamını kazanmış olması anlamına geliyor. WBC, haziranda Oleksandr Usyk’in kemeri bırakmasının ardından Kabayel’i dünya şampiyonu ilan etmişti. Düsseldorf karşılaşması bu unvanın ilk savunmasıydı.",
+          "WBC kemeri ağır sıklette önemli bir dünya şampiyonluğu unvanıdır; boksun diğer büyük organizasyonlarının da ayrı kemerleri bulunur. Bu nedenle bir sonraki mücadelede kemerlerin birleştirilmesi gibi olasılıklarla ilgili haberleri kesinleşmiş maç olarak değerlendirmemek gerekir.",
+          "Kabayel büyük rakiplerle karşılaşmak istediğini belirtti. Bir sonraki maçın rakibi, tarihi ve yeri henüz kesinleşmiş değil. Boksseverler için en güvenilir takip noktaları WBC’nin resmî etkinlik duyuruları ve maç sonrası spor haberleridir."
         ]
       },
       "en": {
-        "title": "Agit Kabayel retains world heavyweight title in Düsseldorf",
-        "description": "Bochum boxer Agit Kabayel retained the WBC heavyweight championship against Nelson Hysa with a second-round technical knockout.",
+        "title": "Agit Kabayel makes his first successful WBC title defence in Düsseldorf",
+        "description": "Bochum heavyweight world champion Agit Kabayel retained his title in Düsseldorf when Nelson Hysa’s corner threw in the towel in the second round.",
         "category": "Sports Arena",
-        "heading": "A short title defence",
+        "heading": "The second-round victory and the road to the world title",
         "paragraphs": [
-          "The fight on the evening of 28 November in Düsseldorf, watched by nearly 53,000 spectators, ended much sooner than expected. Hysa’s corner threw in the towel during round two.",
-          "According to WDR’s post-fight report, Kabayel has now won all 28 of his professional bouts. Defending his world title on German soil was a notable moment for German boxing.",
-          "The opponent and date for Kabayel’s next title fight have not yet been confirmed. The spring of next year was discussed as a possible time frame after the fight."
+          "On 28 November Agit Kabayel met Albania’s Nelson Hysa in Düsseldorf for the WBC heavyweight championship. According to WDR’s fight report, tens of thousands of spectators in the stadium witnessed a contest that did not last beyond the second round.",
+          "Kabayel applied pressure in the first round. In the second, Hysa’s corner threw in the towel and the bout ended. In boxing, a corner’s surrender can stop a fight without the fighter being counted out on the canvas. Hysa was reported to have experienced a shoulder problem, but a definitive diagnosis was not verified.",
+          "The result means the Bochum boxer has won all 28 of his professional bouts. The WBC had recognised Kabayel as world champion in June after Oleksandr Usyk relinquished the title. The Düsseldorf contest was his first defence of that belt.",
+          "The WBC belt is a major heavyweight world championship; other leading boxing organisations award separate titles. Reports about possible unification fights should therefore not be treated as confirmed bouts.",
+          "Kabayel indicated that he wanted to face major opponents. His next opponent, date and venue have not yet been confirmed. For boxing fans, the WBC’s official event announcements and post-fight sports reporting are the most reliable places to follow developments."
         ]
       },
       "de": {
-        "title": "Agit Kabayel verteidigt WM-Titel in Düsseldorf",
-        "description": "Der Bochumer Schwergewichtler Agit Kabayel verteidigte seinen WBC-Titel gegen Nelson Hysa durch technischen K.o. in Runde zwei.",
+        "title": "Agit Kabayel verteidigt in Düsseldorf erstmals erfolgreich seinen WBC-Titel",
+        "description": "Der Bochumer Schwergewichts-Weltmeister Agit Kabayel behielt in Düsseldorf seinen Titel, nachdem Nelson Hysas Ecke in Runde zwei das Handtuch geworfen hatte.",
         "category": "Sportarena",
-        "heading": "Eine kurze Titelverteidigung",
+        "heading": "Der Sieg in Runde zwei und der Weg zum WM-Titel",
         "paragraphs": [
-          "Am Abend des 28. November endete der Kampf in Düsseldorf vor knapp 53.000 Zuschauern deutlich früher als erwartet. In der zweiten Runde warf Hysas Ecke das Handtuch.",
-          "Laut WDR-Nachbericht hat Kabayel damit alle 28 Profikämpfe gewonnen. Die erfolgreiche Verteidigung des Weltmeistertitels auf deutschem Boden ist ein bedeutender Moment für den deutschen Boxsport.",
-          "Gegner und Datum seines nächsten Titelkampfs stehen noch nicht fest. Nach dem Kampf war das Frühjahr des kommenden Jahres als möglicher Zeitraum im Gespräch."
+          "Am 28. November traf Agit Kabayel in Düsseldorf auf den Albaner Nelson Hysa im Kampf um die WBC-Weltmeisterschaft im Schwergewicht. Laut Kampfbericht des WDR erlebten Zehntausende Zuschauer im Stadion einen Kampf, der nicht über die zweite Runde hinausging.",
+          "Kabayel setzte seinen Gegner in der ersten Runde unter Druck. In Runde zwei warf Hysas Ecke das Handtuch, der Kampf wurde beendet. Im Boxsport kann die Aufgabe der Ecke einen Kampf beenden, ohne dass ein Boxer am Boden ausgezählt werden muss. Über Schulterprobleme bei Hysa wurde berichtet; eine eindeutige Diagnose war nicht bestätigt.",
+          "Damit hat der Bochumer alle 28 seiner Profikämpfe gewonnen. Der WBC hatte Kabayel im Juni nach der Niederlegung des Titels durch Oleksandr Usyk zum Weltmeister erklärt. Der Düsseldorfer Kampf war die erste Verteidigung dieses Gürtels.",
+          "Der WBC-Gürtel ist ein bedeutender WM-Titel im Schwergewicht; auch andere große Boxverbände vergeben eigene Titel. Meldungen über mögliche Titelvereinigungen sind deshalb nicht als bestätigte Kämpfe zu verstehen.",
+          "Kabayel signalisierte, künftig gegen große Gegner antreten zu wollen. Gegner, Termin und Austragungsort des nächsten Kampfes stehen noch nicht fest. Boxfans können die offiziellen Veranstaltungsankündigungen des WBC und die Sportberichterstattung nach Kämpfen verfolgen."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "Sportschau / WDR · Kampfbericht",
+          "url": "https://www.sportschau.de/regional/wdr/wdr-handtuch-fliegt-frueh-kabayel-verteidigt-wm-titel-im-schwergewicht-100.html",
+          "date": "2026-11-29"
+        },
+        {
+          "name": "World Boxing Council · Event",
+          "url": "https://wbcboxing.com/en/events/agit-kabayel-vs-nelson-hysa/",
+          "date": "2026-11-29",
+          "dateType": "checked"
+        }
+      ]
     },
     "hessischer-kulturpreis-2026": {
       "format": "report",
@@ -4525,36 +4578,42 @@
       "city": "Weimar",
       "state": "Thüringen",
       "tr": {
-        "title": "Weimar’da TeleVisionale ödülleri: Babylon Berlin en iyi dizi seçildi",
-        "description": "27 Kasım’da tamamlanan festivalde Landkrimi Acht en iyi televizyon filmi oldu; Olivia iki farklı ödül kazandı.",
+        "title": "TeleVisionale 2026: Babylon Berlin, Landkrimi Acht ve Olivia Weimar’da ödül kazandı",
+        "description": "Weimar’daki festivalin kapanışında Babylon Berlin’in beşinci sezonu en iyi Alman dizisi seçildi. Landkrimi Acht televizyon filmi ödülünü, Olivia ise seyirci ve öğrenci ödüllerini aldı.",
         "category": "Alman magazini ve kültür",
-        "heading": "Televizyon ve dizi dünyasının buluşması",
+        "heading": "Festivalin kazananları ve Alman televizyon dünyası için önemi",
         "paragraphs": [
-          "Weimar’da 23–27 Kasım tarihleri arasında düzenlenen TeleVisionale, yılın Almanca yapımları arasından seçilen filmleri ve dizileri izleyicilerle buluşturdu. Festivalin kapanışında en iyi televizyon filmi ödülü Landkrimi Acht’a, en iyi Alman dizisi ödülü Babylon Berlin’in beşinci sezonuna verildi.",
-          "ZDF’nin Olivia Jones’un hayatını anlatan Olivia filmi, 3sat seyirci ödülünün yanı sıra öğrencilerin verdiği televizyon filmi ödülünü de aldı. Danke für nichts ise MDM ilk film ödülüne layık görüldü.",
-          "Düzenleyicilere göre film ve seyirci ödülleri için 10 televizyon filmi, dizi ödülü için 5 yapım yarıştı. Festival Almanca televizyon ve dijital yayın sektöründe farklı anlatı biçimlerine alan açıyor."
+          "23–27 Kasım’da Weimar’da düzenlenen TeleVisionale Film ve Dizi Festivali, Almanca televizyon filmleri ve dizileri bir araya getirdi. 27 Kasım’da Alman Ulusal Tiyatrosu’nda yapılan ödül töreninde Landkrimi Acht (ORF/ZDF) Alman Sahne Sanatları Akademisinin televizyon filmi ödülünü kazandı.",
+          "Babylon Berlin’in beşinci sezonu Alman Dizi Ödülü’nün sahibi oldu. Öğrenci jürisi ise Hundertdreizehn’i seçti. Olivia (ZDF) hem televizyon filmi öğrenci jürisinin hem de 3sat seyircilerinin ödülünü kazandı. Bu sonuçlar aynı festivalde profesyonel jüri, genç sinemacılar ve izleyicilerin farklı bakış açılarını yansıtıyor.",
+          "Oyunculuk dalında Damen filmindeki Salka Weber ve Şafak Şengül birlikte özel ödüle layık görüldü. Naked dizisindeki başrol oyuncuları Svenja Jung ile Noah Saavedra da özel oyunculuk ödülü aldı. İlk yönetmenlik çalışmaları arasında ödül Stella Marie Markert’in Danke für nichts filmine gitti.",
+          "Festivalde televizyon filmi ve seyirci ödülleri için 10, dizi ödülü için 5 yapım yarıştı. Film ve dizileri ayrı kategorilerde değerlendirmek uzun soluklu anlatılarla televizyon için hazırlanmış tekil filmlerin farklı niteliklerini öne çıkarıyor.",
+          "Bu yılki gösterimler sona erdi. Ödül alan yapımları izlemek isteyenler, yayıncıların resmî programlarını ve medya kütüphanelerini kontrol edebilir. Festivaldeki gösterim, her eserin bugün ücretsiz veya süresiz olarak çevrim içi erişilebilir olduğu anlamına gelmez."
         ]
       },
       "en": {
-        "title": "TeleVisionale in Weimar: Babylon Berlin named best series",
-        "description": "At the festival concluding on 27 November, Landkrimi Acht won best television film and Olivia took two awards.",
+        "title": "TeleVisionale 2026: Babylon Berlin, Landkrimi Acht and Olivia win in Weimar",
+        "description": "At the close of the Weimar festival, season five of Babylon Berlin was named best German series. Landkrimi Acht won the television film award, and Olivia won audience and student prizes.",
         "category": "German entertainment and culture",
-        "heading": "A meeting place for television and series",
+        "heading": "The winners and what the festival means for German television",
         "paragraphs": [
-          "Held in Weimar from 23 to 27 November, TeleVisionale introduced audiences to selected German-language films and series from the past year. The closing ceremony named Landkrimi Acht best television film and the fifth season of Babylon Berlin best German series.",
-          "ZDF’s Olivia, depicting Olivia Jones’s life, received both the 3sat audience award and the student television film award. Danke für nichts won the MDM debut award.",
-          "According to the organisers, 10 television films competed for the film and audience prizes, and 5 productions competed for the series award. The festival highlights different forms of storytelling in German-language television and streaming."
+          "The TeleVisionale film and series festival ran in Weimar from 23 to 27 November, bringing together German-language television films and series. At the awards ceremony at the German National Theatre on 27 November, Landkrimi Acht (ORF/ZDF) received the television film award of the German Academy of Performing Arts.",
+          "The fifth season of Babylon Berlin won the German Series Award. The student jury chose Hundertdreizehn. Olivia (ZDF) received both the student television film award and the 3sat audience award. These results reflect the perspectives of professional jurors, young filmmakers and viewers at the same festival.",
+          "In acting, Salka Weber and Şafak Şengül received a joint special award for Damen. The leads of Naked, Svenja Jung and Noah Saavedra, also received a special acting award. Among debut directing works, Stella Marie Markert won for Danke für nichts.",
+          "There were 10 productions competing for the television film and audience awards and 5 for the series award. Separate categories highlight the different qualities of long-form storytelling and stand-alone films made for television.",
+          "This year’s screenings have concluded. Viewers who want to watch the winning productions can check broadcasters’ official schedules and media libraries. A festival screening does not mean every work is currently available to stream free of charge or indefinitely."
         ]
       },
       "de": {
-        "title": "TeleVisionale in Weimar: Babylon Berlin als beste Serie ausgezeichnet",
-        "description": "Beim Festivalabschluss am 27. November gewann Landkrimi Acht den Fernsehfilmpreis; Olivia erhielt zwei Auszeichnungen.",
+        "title": "TeleVisionale 2026: Babylon Berlin, Landkrimi Acht und Olivia in Weimar ausgezeichnet",
+        "description": "Zum Abschluss des Weimarer Festivals wurde die fünfte Staffel von Babylon Berlin zur besten deutschen Serie gewählt. Landkrimi Acht gewann den Fernsehfilmpreis, Olivia den Publikums- und Studierendenpreis.",
         "category": "Kultur und Unterhaltung",
-        "heading": "Treffpunkt für Fernsehen und Serien",
+        "heading": "Die Preisträger und die Bedeutung des Festivals fürs Fernsehen",
         "paragraphs": [
-          "Die TeleVisionale in Weimar präsentierte vom 23. bis 27. November ausgewählte deutschsprachige Filme und Serien des vergangenen Jahres. Zum Abschluss wurde Landkrimi Acht als bester Fernsehfilm ausgezeichnet, die fünfte Staffel von Babylon Berlin als beste deutsche Serie.",
-          "Der ZDF-Film Olivia über das Leben von Olivia Jones erhielt sowohl den 3sat-Publikumspreis als auch den Fernsehfilmpreis der Studierenden. Danke für nichts gewann den MDM-Debütpreis.",
-          "Nach Angaben der Veranstalter waren 10 Fernsehfilme für den Film- und den Publikumspreis nominiert; um den Serienpreis konkurrierten 5 Produktionen. Das Festival zeigt unterschiedliche Erzählformen des deutschsprachigen Fernsehens und Streamings."
+          "Das Film- und Serienfestival TeleVisionale brachte vom 23. bis 27. November deutschsprachige Fernsehfilme und Serien in Weimar zusammen. Bei der Preisverleihung im Deutschen Nationaltheater am 27. November erhielt Landkrimi Acht (ORF/ZDF) den Fernsehfilmpreis der Deutschen Akademie der Darstellenden Künste.",
+          "Die fünfte Staffel von Babylon Berlin gewann den Deutschen Serienpreis, während die Studierendenjury Hundertdreizehn auswählte. Olivia (ZDF) erhielt sowohl den Fernsehfilmpreis der Studierenden als auch den Publikumspreis von 3sat. Die Ergebnisse zeigen die unterschiedlichen Perspektiven professioneller Jurys, junger Filmschaffender und des Publikums auf demselben Festival.",
+          "Für die schauspielerische Leistung in Damen wurden Salka Weber und Şafak Şengül gemeinsam mit einem Sonderpreis gewürdigt. Auch Svenja Jung und Noah Saavedra, die Hauptdarsteller in Naked, erhielten einen Sonderpreis. Bei den Regiedebüts setzte sich Stella Marie Markert mit Danke für nichts durch.",
+          "Um die Fernsehfilm- und Publikumspreise konkurrierten 10 Produktionen, um den Serienpreis 5. Getrennte Kategorien würdigen die unterschiedlichen Qualitäten längerer Erzählformen und eigenständiger Fernsehfilme.",
+          "Die Vorführungen in diesem Jahr sind beendet. Wer die ausgezeichneten Produktionen sehen möchte, kann in den offiziellen Programmen und Mediatheken der Sender nachsehen. Eine Festivalvorführung bedeutet nicht, dass jedes Werk heute kostenlos oder unbegrenzt gestreamt werden kann."
         ]
       },
       "additionalSources": [
@@ -4624,36 +4683,45 @@
       "legalStatus": "reported_event",
       "reviewBy": "2027-01-15",
       "tr": {
-        "title": "Enerji piyasası raporu: Elektrik fiyatlarında ilkbahar düşüşü kalıcı olmadı",
-        "description": "25 Kasım tarihli raporda 1 Nisan 2026 hane elektrik fiyatı ortalama 37,96 sent/kWh olarak verildi; yeni müşteri fiyatları daha sonra yeniden yükseldi.",
+        "title": "Enerji raporu: İlkbaharda ucuzlayan elektrik yeni müşteriler için yeniden pahalanıyor",
+        "description": "25 Kasım tarihli piyasa raporuna göre 1 Nisan 2026’da hanelerin ortalama elektrik fiyatı 37,96 sent/kWh idi. Sonraki artışlar tarife karşılaştırmasını önemli kılıyor.",
         "category": "Tüketici ve fırsatlar",
-        "heading": "Fiyat karşılaştırmasında nelere bakmalı?",
+        "heading": "Piyasa ortalaması ile kendi tarifenizi nasıl karşılaştırırsınız?",
         "paragraphs": [
-          "Federal Ağ Ajansı ve Federal Kartel Dairesinin ortak raporu, 2025 enerji piyasası verilerini ve 2026’daki önemli gelişmeleri inceliyor. 1 Nisan’da hanelerin elektrik için ortalama birim fiyatı önceki yıla göre yaklaşık yüzde 5 daha düşüktü; doğal gazda fiyat 12,16 sent/kWh ile hemen hemen değişmedi.",
-          "Rapora göre ilkbahardaki düşüş devam etmedi. Nisan’dan sonra yeni müşteri tarifelerinde artış görüldü. 2025’te yaklaşık 6,7 milyon elektrik müşterisi ve 2,1 milyon doğal gaz müşterisi tedarikçi değiştirdi.",
-          "Yayımlanan rakamlar ülke çapındaki belirli tarihli ortalamalar; herkes için geçerli güncel tarife değil. Teklifleri karşılaştırırken tüketim, temel ücret, fiyat garantisi, sözleşme süresi ve toplam yıllık maliyet birlikte değerlendirilmelidir."
+          "Federal Ağ Ajansı ile Federal Kartel Dairesinin 25 Kasım’da yayımladığı ortak rapor, ağırlıklı olarak 2025 verilerini ve 2026’daki gelişmeleri inceliyor. 1 Nisan 2026’da haneler için ortalama elektrik birim fiyatı geçen yıla kıyasla yaklaşık yüzde 5 daha düşükken gaz fiyatı 12,16 sent/kWh ile hemen hemen değişmemişti.",
+          "Ancak düzenleyici kurumlar, ilkbahardaki tüketici fiyat düşüşünün devam etmediğini ve sonrasında yeni müşteri fiyatlarının yükseldiğini belirtiyor. Bu, mevcut sözleşmenizin fiyatının mutlaka aynı yönde değiştiği anlamına gelmez; rapor belirli bir tarihteki piyasa koşullarını anlatır.",
+          "2025’te elektrik üretimi 489,4 TWh’ye ulaştı. Güneş enerjisindeki güçlü artışa rağmen toptan elektrik fiyatları 2021 öncesine göre yüksek seyrini korudu. Üretim miktarı, toptan alım fiyatı ve tüketicinin nihai faturası birbirinden farklı göstergelerdir.",
+          "Rapora göre 2025’te yaklaşık 6,7 milyon elektrik ve 2,1 milyon gaz müşterisi tedarikçi değiştirdi. Bu sayı, değiştirmenin herkese tasarruf sağlayacağını kanıtlamaz. Özellikle uzun süreli fiyat garantiniz varsa mevcut ve yeni teklifleri aynı dönem için karşılaştırın.",
+          "Kendi yıllık maliyetinizi hesaplayın: birim fiyatı yıllık kWh tüketiminizle çarpıp yıllık sabit ücreti ekleyin. Örneğin 3.000 kWh tüketimde 1 sent/kWh fiyat farkı yıllık 30 avroya karşılık gelir; sabit ücret, bonus ve fiyat garantisinin kapsamı sonucu değiştirebilir.",
+          "Son faturanızı, posta kodunuzu ve sözleşme bitiş tarihini hazır tutun. İlk yıl bonuslu fiyatı sonraki yılın fiyatıyla karıştırmayın ve fesih koşullarını kontrol edin. Raporun ulusal ortalamalarından ziyade kendi bölgenizdeki yazılı teklifleri esas alın."
         ]
       },
       "en": {
-        "title": "Energy market report: Spring fall in electricity prices did not last",
-        "description": "The 25 November report gives the average household electricity price on 1 April 2026 as 37.96 cents/kWh; new-customer tariffs subsequently rose again.",
+        "title": "Energy report: Electricity became cheaper in spring, but new-customer prices are rising again",
+        "description": "The market report of 25 November puts average household electricity prices at 37.96 cents/kWh on 1 April 2026. Subsequent increases make tariff comparisons important.",
         "category": "Consumer news and offers",
-        "heading": "What matters when comparing prices?",
+        "heading": "Comparing your own tariff with market averages",
         "paragraphs": [
-          "The joint report by the Federal Network Agency and Federal Cartel Office examines 2025 energy market figures and important developments in 2026. On 1 April, the average household unit price of electricity was about 5 percent lower than a year earlier; gas prices were almost unchanged at 12.16 cents/kWh.",
-          "The report says the spring decline did not continue. New-customer tariffs rose after April. In 2025 about 6.7 million electricity customers and 2.1 million gas customers switched supplier.",
-          "The published numbers are nationwide averages for a specific date, not current tariffs for everyone. When comparing offers, consider usage, base charges, price guarantees, contract duration and total annual cost together."
+          "The joint report from the Federal Network Agency and Federal Cartel Office, published on 25 November, focuses on 2025 data and developments in 2026. On 1 April 2026 the average household electricity unit price was about 5 percent lower than a year before, while gas was almost unchanged at 12.16 cents/kWh.",
+          "The regulators report, however, that the spring decline in consumer prices did not persist and that new-customer prices subsequently rose. This does not mean your existing contract necessarily changed in the same direction; the report describes market conditions at particular points in time.",
+          "Electricity generation reached 489.4 TWh in 2025. Despite strong growth in solar generation, wholesale electricity prices remained high compared with the period before 2021. Generation volumes, wholesale purchasing prices and final household bills are different indicators.",
+          "According to the report, approximately 6.7 million electricity customers and 2.1 million gas customers switched suppliers in 2025. These figures do not establish that switching saves money for everyone. Especially if you have a long-term price guarantee, compare your current and new offers over the same period.",
+          "Calculate your annual cost: multiply the unit price by annual consumption in kWh and add the annual fixed fee. For example, at 3,000 kWh a difference of 1 cent/kWh is €30 per year; fixed fees, bonuses and the scope of the price guarantee may change the result.",
+          "Have your latest statement, postcode and contract end date ready. Do not confuse first-year introductory bonuses with prices in subsequent years, and check cancellation terms. Rely on written offers for your area rather than the report’s national averages."
         ]
       },
       "de": {
-        "title": "Energiemonitoring: Rückgang der Strompreise im Frühjahr hielt nicht an",
-        "description": "Der Bericht vom 25. November nennt für den 1. April 2026 einen durchschnittlichen Haushaltsstrompreis von 37,96 Cent/kWh; danach stiegen die Neukundenpreise wieder.",
+        "title": "Energiereport: Strom war im Frühjahr günstiger, doch Neukundenpreise steigen wieder",
+        "description": "Der Marktbericht vom 25. November nennt für Haushalte am 1. April 2026 im Schnitt 37,96 Cent/kWh Strom. Die anschließenden Preissteigerungen machen Tarifvergleiche wichtig.",
         "category": "Verbraucher und Angebote",
-        "heading": "Was zählt beim Preisvergleich?",
+        "heading": "Den eigenen Tarif mit dem Markt vergleichen",
         "paragraphs": [
-          "Der gemeinsame Bericht von Bundesnetzagentur und Bundeskartellamt untersucht die Energiemarktdaten für 2025 und wichtige Entwicklungen 2026. Am 1. April lag der durchschnittliche Haushaltsstrompreis rund 5 Prozent niedriger als im Vorjahr; Gas kostete mit 12,16 Cent/kWh fast unverändert viel.",
-          "Laut Bericht setzte sich der Rückgang im Frühjahr nicht fort. Nach April stiegen die Neukundenpreise. Im Jahr 2025 wechselten etwa 6,7 Millionen Strom- und 2,1 Millionen Gaskunden ihren Anbieter.",
-          "Die Zahlen sind bundesweite Durchschnittswerte zu einem bestimmten Stichtag und keine aktuell allgemein gültigen Tarife. Beim Vergleich sollten Verbrauch, Grundpreis, Preisgarantie, Vertragsdauer und jährliche Gesamtkosten berücksichtigt werden."
+          "Der gemeinsame Bericht von Bundesnetzagentur und Bundeskartellamt vom 25. November untersucht vor allem Daten aus 2025 sowie Entwicklungen im Jahr 2026. Zum 1. April 2026 war der durchschnittliche Strompreis für Haushalte etwa 5 Prozent niedriger als im Vorjahr; der Gaspreis lag mit 12,16 Cent/kWh nahezu unverändert.",
+          "Die Behörden berichten allerdings, dass sich der leichte Rückgang der Verbraucherpreise im Frühjahr nicht fortsetzte und die Neukundenpreise anschließend stiegen. Daraus folgt nicht, dass sich Ihr bestehender Vertrag zwangsläufig genauso entwickelt hat; der Bericht beschreibt die Marktlage zu bestimmten Zeitpunkten.",
+          "Im Jahr 2025 erreichte die Stromerzeugung 489,4 TWh. Trotz deutlicher Zuwächse beim Solarstrom blieben die Stromgroßhandelspreise im Vergleich zur Zeit vor 2021 auf hohem Niveau. Erzeugungsmenge, Großhandelspreis und die endgültige Haushaltsrechnung sind unterschiedliche Kennzahlen.",
+          "Laut Bericht wechselten 2025 rund 6,7 Millionen Stromkunden und 2,1 Millionen Gaskunden den Anbieter. Das beweist nicht, dass ein Wechsel für jeden eine Ersparnis bringt. Gerade bei einer längerfristigen Preisgarantie sollten Sie bestehenden Tarif und neues Angebot über denselben Zeitraum vergleichen.",
+          "Berechnen Sie Ihre Jahreskosten: Multiplizieren Sie den Arbeitspreis mit dem jährlichen Verbrauch in kWh und addieren Sie den jährlichen Grundpreis. Bei 3.000 kWh entspricht eine Differenz von 1 Cent/kWh beispielsweise 30 Euro pro Jahr; Grundpreis, Bonus und Umfang der Preisgarantie können das Ergebnis verändern.",
+          "Halten Sie Ihre letzte Abrechnung, Postleitzahl und das Vertragsende bereit. Verwechseln Sie einen Bonus im ersten Jahr nicht mit dem Preis in Folgejahren und prüfen Sie die Kündigungsbedingungen. Maßgeblich sind schriftliche Angebote für Ihren Wohnort statt der bundesweiten Durchschnittswerte."
         ]
       },
       "additionalSources": [

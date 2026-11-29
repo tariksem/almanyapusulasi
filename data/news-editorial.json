@@ -205,7 +205,8 @@
       "verifiedOn": "2026-11-29",
       "legalStatus": "bundestag_approved",
       "priority": 18,
-      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/stromsteuer-spritpreisdeckel-2461514"
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/stromsteuer-spritpreisdeckel-2461514",
+      "editorialV4EnrichedOn": "2026-11-29"
     },
     "arbeitsmarkt-november-2026": {
       "state": "published",
@@ -319,7 +320,8 @@
       "verifiedOn": "2026-11-29",
       "legalStatus": "bundestag_approved",
       "priority": 20,
-      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350"
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350",
+      "editorialV4EnrichedOn": "2026-11-29"
     },
     "integrationsbericht-2026-bildung-arbeit": {
       "state": "published",
@@ -354,7 +356,8 @@
       "priority": 19,
       "source": "https://www.sportschau.de/regional/wdr/wdr-kabayel-siegt-aber-der-bundeskanzler-ruft-nicht-an-102.html",
       "city": "Düsseldorf",
-      "region": "Nordrhein-Westfalen"
+      "region": "Nordrhein-Westfalen",
+      "editorialV4EnrichedOn": "2026-11-29"
     },
     "hessischer-kulturpreis-2026": {
       "state": "published",
@@ -1400,7 +1403,8 @@
       "priority": 17,
       "source": "https://televisionale.de/pressemitteilung/televisionale-2026-landkrimi-acht-babylon-berlin-ausgezeichnet",
       "city": "Weimar",
-      "region": "Thüringen"
+      "region": "Thüringen",
+      "editorialV4EnrichedOn": "2026-11-29"
     },
     "einwanderung-erwerbstaetigkeit-destatis-2026": {
       "state": "published",
@@ -1422,7 +1426,8 @@
       "verifiedOn": "2026-11-29",
       "legalStatus": "reported_event",
       "priority": 18,
-      "source": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html?r=1"
+      "source": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html?r=1",
+      "editorialV4EnrichedOn": "2026-11-29"
     },
     "finanzbildungsstrategie-bund-november-2026": {
       "state": "published",
