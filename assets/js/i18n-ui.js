@@ -179,5 +179,8 @@ function enhanceLifeNavigation(){
  }
 }
 function start(){localShell();enhanceLifeNavigation();createPicker();}
-if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
+// The asynchronous locale loader can finish before DOMContentLoaded. Wait for
+// the shared shell to finish replacing the header and footer exactly once.
+if(window.__apShellReady===true)start();
+else document.addEventListener("ap:shell-ready",start,{once:true});
 })();

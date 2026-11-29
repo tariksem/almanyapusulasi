@@ -312,6 +312,9 @@ jobs:
       - name: Verify deployed commit and live news language isolation
         run: node scripts/verify-news-release.mjs live
 
+      - name: Verify live payroll language shell, sharing and HTTPS framing
+        run: AP_BROWSER_CHANNEL=chrome node scripts/payroll/browser-live-shell.cjs
+
       - name: Verify social card production URLs
         run: |
           python - <<'PY'
