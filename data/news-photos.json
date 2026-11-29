@@ -662,6 +662,58 @@
         "de": "Kieler Hafen, Stadtaufnahme vom August 2026; nicht das Werksgelände"
       },
       "licenseVerifiedOn": "2026-11-29"
+    },
+    "luebeck-berufsausbildung-foerderung-2026": {
+      "file": "Lübeck Burgtor Innenseite.jpg",
+      "author": "Anaconda74",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck_Burgtor_Innenseite.jpg",
+      "alt": "Lübeck’teki tarihi Burgtor, temsili şehir fotoğrafı",
+      "altI18n": {
+        "en": "Historic Burgtor in Lübeck, illustrative city photo",
+        "de": "Historisches Burgtor in Lübeck, Symbolfoto der Stadt"
+      },
+      "image": "/assets/news/photos/luebeck-berufsausbildung-foerderung-2026.jpg"
+    },
+    "halle-advent-kostenloser-nahverkehr-2026": {
+      "file": "Mansfelder Brücke (Tram) in Halle (Saale) im Mai 2019.jpg",
+      "author": "Cmuelle8",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Mansfelder_Br%C3%BCcke_(Tram)_in_Halle_(Saale)_im_Mai_2019.jpg",
+      "alt": "Halle’de Mansfelder Köprüsü tramvay hattı, 2019 arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Tram line on Mansfelder Bridge in Halle, archive photo from 2019",
+        "de": "Straßenbahnstrecke auf der Mansfelder Brücke in Halle, Archivfoto von 2019"
+      },
+      "image": "/assets/news/photos/halle-advent-kostenloser-nahverkehr-2026.jpg"
+    },
+    "himmelpfort-weihnachtspost-2026": {
+      "file": "Weihnachtshaus Himmelpfort 2021-09-03 02.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Weihnachtshaus_Himmelpfort_2021-09-03_02.jpg",
+      "alt": "Himmelpfort Noel evi, 2021 arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Christmas house in Himmelpfort, archive photo from 2021",
+        "de": "Weihnachtshaus in Himmelpfort, Archivfoto von 2021"
+      },
+      "image": "/assets/news/photos/himmelpfort-weihnachtspost-2026.jpg"
+    },
+    "brandenburg-tafeln-ehrenamt-2026": {
+      "file": "Wittener Tafel.jpg",
+      "author": "Reclus",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Wittener_Tafel.jpg",
+      "alt": "Witten kentindeki Tafel gıda yardımı merkezi, temsili fotoğraf; Brandenburg’daki merkez değil",
+      "altI18n": {
+        "en": "Tafel food bank in Witten, illustrative photo; not the Brandenburg facilities",
+        "de": "Wittener Tafel, Symbolfoto; nicht die Einrichtungen in Brandenburg"
+      },
+      "image": "/assets/news/photos/brandenburg-tafeln-ehrenamt-2026.jpg"
     }
   }
 }

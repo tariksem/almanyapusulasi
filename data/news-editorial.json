@@ -624,6 +624,60 @@
       "source": "https://www.tagesschau.de/inland/regional/schleswigholstein/batteriehersteller-univercell-eroeffnet-standort-in-kiel-moorsee%2Cregionkielnews-3208.html",
       "city": "Kiel",
       "region": "Schleswig-Holstein"
+    },
+    "luebeck-berufsausbildung-foerderung-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-24",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_announced_target",
+      "priority": 13,
+      "source": "https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/mp/261124_mp_kabinett?nn=549a8fa0-66c0-4da0-9f19-70e4be245eac",
+      "city": "Lübeck",
+      "region": "Schleswig-Holstein"
+    },
+    "halle-advent-kostenloser-nahverkehr-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-19",
+      "reviewBy": "2026-12-20",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "announced_event",
+      "priority": 13,
+      "source": "https://halle.de/verwaltung-stadtrat/presseportal/nachrichten/nachricht/weihnachtsmarkt-in-halle-strassenbahnen-und-nachtbusse-werden-angepasst",
+      "city": "Halle (Saale)",
+      "region": "Sachsen-Anhalt",
+      "expiresOn": "2026-12-20"
+    },
+    "himmelpfort-weihnachtspost-2026": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-23",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 12,
+      "source": "https://brandenburg.de/cms/detail.php/brandenburg_06.c.919627.de",
+      "city": "Fürstenberg/Havel",
+      "region": "Brandenburg",
+      "expiresOn": "2026-12-23"
+    },
+    "brandenburg-tafeln-ehrenamt-2026": {
+      "state": "published",
+      "category": "İyi Haberler",
+      "topic": "good",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "announced_event",
+      "priority": 11,
+      "source": "https://brandenburg.de/sixcms/detail.php?id=244824",
+      "city": "Großräschen",
+      "region": "Brandenburg"
     }
   }
 }
