@@ -945,6 +945,162 @@
         "de": "Kohlmeise, Symbolfoto aus Nordrhein-Westfalen von 2025"
       },
       "licenseVerifiedOn": "2026-11-29"
+    },
+    "berlin-mitarbeitendenwohnen-leitfaden-2026": {
+      "file": "Sonnenblumenhaus Berlin-Hellersdorf.jpg",
+      "author": "Singlespeedfahrer",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Sonnenblumenhaus_Berlin-Hellersdorf.jpg",
+      "alt": "Berlin Hellersdorf’daki konutlar, temsili fotoğraf",
+      "altI18n": {
+        "en": "Housing in Berlin Hellersdorf, illustrative photo",
+        "de": "Wohnhäuser in Berlin-Hellersdorf, Symbolfoto"
+      },
+      "image": "/assets/news/photos/berlin-mitarbeitendenwohnen-leitfaden-2026.jpg"
+    },
+    "hamburg-lurup-spielplatz-kempelbarg-2026": {
+      "file": "Playground at Planten un Blomen Hamburg 2024-12-29 01.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Playground_at_Planten_un_Blomen_Hamburg_2024-12-29_01.jpg",
+      "alt": "Hamburg Planten un Blomen parkındaki çocuk oyun alanı, temsili fotoğraf; Kempelbarg değil",
+      "altI18n": {
+        "en": "Playground at Planten un Blomen in Hamburg, illustrative photo; not Kempelbarg",
+        "de": "Spielplatz in Planten un Blomen in Hamburg, Symbolfoto; nicht Kempelbarg"
+      },
+      "image": "/assets/news/photos/hamburg-lurup-spielplatz-kempelbarg-2026.jpg"
+    },
+    "plaidt-vulkanpark-infozentrum-2026": {
+      "file": "Boote am Laacher See.jpg",
+      "author": "Immanuel Giel",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Boote_am_Laacher_See.jpg",
+      "alt": "Eifel’deki volkanik Laacher See gölü, temsili fotoğraf; Rauschermühle merkezi değil",
+      "altI18n": {
+        "en": "Volcanic Laacher See lake in the Eifel, illustrative photo; not the Rauschermühle visitor centre",
+        "de": "Vulkanischer Laacher See in der Eifel, Symbolfoto; nicht das Infozentrum Rauschermühle"
+      },
+      "image": "/assets/news/photos/plaidt-vulkanpark-infozentrum-2026.jpg"
+    },
+    "landshut-bayernheim-101-wohnungen-2026": {
+      "file": "Altstadt 29 Landshut-2.jpg",
+      "author": "Helmlechner",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Altstadt_29_Landshut-2.jpg",
+      "alt": "Landshut tarihi kent merkezindeki yapı, temsili fotoğraf; yeni konut projesi değil",
+      "altI18n": {
+        "en": "Building in Landshut’s historic centre, illustrative photo; not the new housing project",
+        "de": "Gebäude in der Landshuter Altstadt, Symbolfoto; nicht das Neubauprojekt"
+      },
+      "image": "/assets/news/photos/landshut-bayernheim-101-wohnungen-2026.jpg"
+    },
+    "baden-wuerttemberg-stadtradeln-2026": {
+      "file": "Innerste Radweg (Mai 2023).jpg",
+      "author": "Romzig",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Innerste_Radweg_(Mai_2023).jpg",
+      "alt": "Harz bölgesindeki bisiklet yolu, temsili fotoğraf",
+      "altI18n": {
+        "en": "Cycle path in the Harz region, illustrative photo",
+        "de": "Radweg im Harz, Symbolfoto"
+      },
+      "image": "/assets/news/photos/baden-wuerttemberg-stadtradeln-2026.jpg"
+    },
+    "frankfurt-ronshausen-kita-preis-2026": {
+      "file": "Frankfurt am Main city center from other side of the Main at night 2020-03-22 10.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_city_center_from_other_side_of_the_Main_at_night_2020-03-22_10.jpg",
+      "alt": "Frankfurt am Main şehir manzarası, temsili arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Frankfurt am Main cityscape, illustrative archive photo",
+        "de": "Stadtansicht von Frankfurt am Main, Symbolfoto aus dem Archiv"
+      },
+      "image": "/assets/news/photos/frankfurt-ronshausen-kita-preis-2026.jpg"
+    },
+    "koeln-gaudi-casa-batllo-ausstellung-2026": {
+      "file": "Casa Batlló, Barcelona, Spain.jpg",
+      "author": "Julian Lupyan",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Casa_Batll%C3%B3,_Barcelona,_Spain.jpg",
+      "alt": "Barselona’daki Casa Batlló binası, 2023 fotoğrafı; sergi görseli değil",
+      "altI18n": {
+        "en": "Casa Batlló in Barcelona, 2023 photo; not an exhibition image",
+        "de": "Casa Batlló in Barcelona, Foto von 2023; kein Ausstellungsbild"
+      },
+      "image": "/assets/news/photos/koeln-gaudi-casa-batllo-ausstellung-2026.jpg"
+    },
+    "schwerin-rotwild-artenschutz-2026": {
+      "file": "Impressive red deer (Unsplash).jpg",
+      "author": "Ernesto Velázquez ernestovdp",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Impressive_red_deer_(Unsplash).jpg",
+      "alt": "Hollanda’da kızıl geyik, temsili fotoğraf",
+      "altI18n": {
+        "en": "Red deer in the Netherlands, illustrative photo",
+        "de": "Rothirsch in den Niederlanden, Symbolfoto"
+      },
+      "image": "/assets/news/photos/schwerin-rotwild-artenschutz-2026.jpg"
+    },
+    "erfurt-die-schotte-juergen-fuchs-2026": {
+      "file": "Rehearsing for the violin concert (Unsplash).jpg",
+      "author": "chuttersnap chuttersnap",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Rehearsing_for_the_violin_concert_(Unsplash).jpg",
+      "alt": "Sahne ve seyirci salonu, temsili fotoğraf; Erfurt yapımından değil",
+      "altI18n": {
+        "en": "Stage and auditorium, illustrative photo; not the Erfurt production",
+        "de": "Bühne und Zuschauerraum, Symbolfoto; nicht von der Erfurter Inszenierung"
+      },
+      "image": "/assets/news/photos/erfurt-die-schotte-juergen-fuchs-2026.jpg"
+    },
+    "cottbus-lausitz-spezialtransport-2026": {
+      "file": "Ambulance à Pforzheim (BW).JPG",
+      "author": "Paralacre",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Ambulance_%C3%A0_Pforzheim_(BW).JPG",
+      "alt": "Pforzheim’da ambulans, temsili fotoğraf; Cottbus’un yeni aracı değil",
+      "altI18n": {
+        "en": "Ambulance in Pforzheim, illustrative photo; not the new Cottbus vehicle",
+        "de": "Rettungswagen in Pforzheim, Symbolfoto; nicht das neue Cottbuser Fahrzeug"
+      },
+      "image": "/assets/news/photos/cottbus-lausitz-spezialtransport-2026.jpg"
+    },
+    "saarbruecken-zukunftsrat-bildung-2026": {
+      "file": "20170120Schlossplatz Saarbrücken.jpg",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:20170120Schlossplatz_Saarbr%C3%BCcken.jpg",
+      "alt": "Saarbrücken Schlossplatz ve eski belediye binası, arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Saarbrücken Schlossplatz and old town hall, archive photo",
+        "de": "Schlossplatz und Altes Rathaus in Saarbrücken, Archivfoto"
+      },
+      "image": "/assets/news/photos/saarbruecken-zukunftsrat-bildung-2026.jpg"
+    },
+    "bremerhaven-schifffahrtsmuseum-sanierung-2026": {
+      "file": "Neues Logo Deutsches Schifffahrtsmuseum, Seestadtfest 2018 in Bremerhaven.jpg",
+      "author": "XenonX3",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Neues_Logo_Deutsches_Schifffahrtsmuseum,_Seestadtfest_2018_in_Bremerhaven.jpg",
+      "alt": "Bremerhaven Alman Denizcilik Müzesi cephesi, 2018 fotoğrafı",
+      "altI18n": {
+        "en": "German Maritime Museum facade in Bremerhaven, 2018 photo",
+        "de": "Fassade des Deutschen Schifffahrtsmuseums Bremerhaven, Foto von 2018"
+      },
+      "image": "/assets/news/photos/bremerhaven-schifffahrtsmuseum-sanierung-2026.jpg"
     }
   }
 }
