@@ -292,6 +292,436 @@
         "note": "Der Bundesrat hat der Verordnung am 20. November 2026 zugestimmt. Die neuen Grenzen sollen ab 1. Januar 2027 gelten. Die Verkündung im Bundesgesetzblatt ist gesondert zu prüfen; 2026 gelten weiterhin die bisherigen Grenzen.",
         "sourceTitle": "Bundesregierung · Sozialversicherungsrechengrößen 2027"
       }
+    },
+    "stromsteuer-2027-bundestag-november": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/stromsteuer-spritpreisdeckel-2461514",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "bundestag_approved",
+      "reviewBy": "2026-12-10",
+      "tr": {
+        "title": "Elektrik vergisi 2027’de düşebilir: Meclis adımı tamamlandı",
+        "description": "Bundestag, elektrik vergisinin 2,05 cent/kWh yerine 0,1 cent/kWh olması için değişikliği kabul etti; uygulama 2027 için planlanıyor.",
+        "category": "Ekonomi ve cüzdan",
+        "heading": "Faturalara etkisi",
+        "paragraphs": [
+          "Federal hükümetin 27 Kasım açıklamasına göre Bundestag, 2027 yılı boyunca hanelerin de düşük elektrik vergisinden yararlanabilmesi için bütçeye eşlik eden yasa değişikliğini kabul etti. Verginin 1 Ocak itibarıyla kilovatsaat başına 2,05 centten 0,1 cente düşmesi öngörülüyor.",
+          "Vergi farkı kilovatsaat başına 1,95 cent. Yıllık tüketimi 3.000 kWh olan bir hane için bu, vergi öncesi hesapta 58,50 avro fark anlamına geliyor. Gerçek fatura, tedarikçinin fiyat yapısına ve diğer maliyetlere bağlı.",
+          "Düzenleme 31 Aralık 2027’ye kadar planlanıyor. Akaryakıt için ayrı bir geçici fiyat tavanı da gündemde, ancak bunun kabine kararı ve uygulama adımları henüz tamamlanmış değil."
+        ]
+      },
+      "en": {
+        "title": "Electricity tax cut for 2027 clears the Bundestag",
+        "description": "Parliament approved an amendment to cut electricity tax from 2.05 to 0.1 cents/kWh, with implementation planned for 2027.",
+        "category": "Economy and money",
+        "heading": "What it could mean for bills",
+        "paragraphs": [
+          "According to the federal government’s announcement of 27 November, the Bundestag approved an amendment to the budget-related legislation that would extend the lower electricity tax to households for 2027. Starting on 1 January, the tax is intended to fall from 2.05 to 0.1 cents per kilowatt-hour.",
+          "The difference is 1.95 cents per kilowatt-hour. For a household using 3,000 kWh a year, that amounts to €58.50 before VAT effects. The actual bill depends on the supplier’s pricing and other costs.",
+          "The measure is planned through 31 December 2027. A separate temporary fuel price ceiling is also envisaged, but its cabinet decision and implementation steps have not yet been completed."
+        ]
+      },
+      "de": {
+        "title": "Stromsteuersenkung 2027 nimmt Hürde im Bundestag",
+        "description": "Der Bundestag beschloss die Änderung für eine Stromsteuer von 0,1 statt 2,05 Cent/kWh; die Umsetzung ist für 2027 vorgesehen.",
+        "category": "Wirtschaft und Geld",
+        "heading": "Was das für die Rechnung bedeuten könnte",
+        "paragraphs": [
+          "Laut Mitteilung der Bundesregierung vom 27. November hat der Bundestag die Änderung des Haushaltsbegleitgesetzes beschlossen, nach der auch Haushalte 2027 von der niedrigeren Stromsteuer profitieren sollen. Ab 1. Januar soll sie von 2,05 auf 0,1 Cent je Kilowattstunde sinken.",
+          "Der Unterschied beträgt 1,95 Cent je Kilowattstunde. Bei einem Jahresverbrauch von 3.000 kWh entspricht dies 58,50 Euro vor Mehrwertsteuereffekten. Die tatsächliche Stromrechnung hängt von der Preisgestaltung des Versorgers und weiteren Kosten ab.",
+          "Die Maßnahme ist bis 31. Dezember 2027 vorgesehen. Ein separater befristeter Spritpreisdeckel ist ebenfalls geplant, dessen Kabinettsbeschluss und Umsetzungsschritte aber noch ausstehen."
+        ]
+      }
+    },
+    "arbeitsmarkt-november-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026",
+      "sourceName": "Bundesagentur für Arbeit",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-15",
+      "tr": {
+        "title": "Kasımda işsiz sayısı düştü, iş piyasasındaki zayıflık sürüyor",
+        "description": "Almanya’da işsiz sayısı kasımda 19.000 azalarak 2.936.000 oldu; mevsim etkisinden arındırılmış sayı ise 9.000 arttı.",
+        "category": "Ekonomi ve cüzdan",
+        "heading": "Rakamlar neden farklı yönlere işaret ediyor?",
+        "paragraphs": [
+          "Federal İş Ajansının 27 Kasım raporuna göre işsizlik oranı bir önceki aya göre 0,1 puan gerileyerek %6,2’ye indi. İşsiz sayısı geçen yılın aynı döneminden 51.000 daha fazla.",
+          "Sonbahardaki mevsimsel hareketlilik aylık düşüşü açıklarken, mevsimsellik giderildiğinde işsiz sayısı 9.000 arttı. Ajansa bildirilen boş iş sayısı 646.000; personel talebi hâlâ zayıf değerlendiriliyor.",
+          "İş arayanlar açısından ulusal ortalama, mesleğe ve bölgeye göre değişen fırsatları tek başına yansıtmıyor. Yerel iş ilanları ve mesleki eğitim seçenekleri ayrıca değerlendirilebilir."
+        ]
+      },
+      "en": {
+        "title": "Unemployment falls in November but the job market remains weak",
+        "description": "Germany’s registered unemployment fell by 19,000 to 2,936,000 in November, while the seasonally adjusted figure rose by 9,000.",
+        "category": "Economy and money",
+        "heading": "Why the numbers point in different directions",
+        "paragraphs": [
+          "The Federal Employment Agency’s 27 November report puts the unemployment rate at 6.2%, down 0.1 percentage points from the previous month. Registered unemployment was 51,000 higher than a year earlier.",
+          "Seasonal autumn activity explains the month-on-month decline, whereas unemployment rose by 9,000 after seasonal adjustment. Employers had registered 646,000 vacancies; the agency continues to describe demand for staff as weak.",
+          "For jobseekers, national averages cannot capture the opportunities available in each profession or region. Local vacancies and vocational training options can provide a more specific picture."
+        ]
+      },
+      "de": {
+        "title": "Arbeitslosenzahl sinkt im November, Arbeitsmarkt bleibt schwach",
+        "description": "Im November sank die Arbeitslosenzahl um 19.000 auf 2.936.000; saisonbereinigt stieg sie dagegen um 9.000.",
+        "category": "Wirtschaft und Geld",
+        "heading": "Warum die Zahlen in unterschiedliche Richtungen zeigen",
+        "paragraphs": [
+          "Die Bundesagentur für Arbeit meldete am 27. November eine Arbeitslosenquote von 6,2 Prozent, 0,1 Prozentpunkte weniger als im Vormonat. Gegenüber dem Vorjahresmonat waren 51.000 Menschen mehr arbeitslos gemeldet.",
+          "Die auslaufende Herbstbelebung erklärt den monatlichen Rückgang, während die Arbeitslosenzahl saisonbereinigt um 9.000 stieg. Der BA waren 646.000 offene Stellen gemeldet; die Nachfrage nach Arbeitskräften bleibt aus ihrer Sicht schwach.",
+          "Für Arbeitssuchende spiegeln Bundesdurchschnitte die Möglichkeiten einzelner Berufe und Regionen nur begrenzt wider. Lokale Stellenangebote und Weiterbildungsmöglichkeiten bieten ein genaueres Bild."
+        ]
+      }
+    },
+    "produkthaftung-digital-dezember-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/neuregelungen-dezember-2026-2462734",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "effective_date_announced",
+      "reviewBy": "2026-12-20",
+      "tr": {
+        "title": "Yazılım ve yapay zekâ ürün sorumluluğu kapsamına giriyor",
+        "description": "Federal hükümet, 9 Aralık 2026’dan itibaren dijital ürünlerin de ürün sorumluluğu kurallarına dahil edileceğini duyurdu.",
+        "category": "Bilim ve teknoloji",
+        "heading": "Dijital ürünlerde yeni koruma çerçevesi",
+        "paragraphs": [
+          "Teknoloji ürünlerine ilişkin sorumluluk kuralları aralık ayında genişliyor. Federal hükümetin 26 Kasım açıklamasına göre yeni sistem, yazılım ve yapay zekâ dahil dijital ürünleri de kapsayacak.",
+          "Kusurlu bir ürünün zarar vermesi durumunda üreticinin sorumluluğu söz konusu olabilecek; belirli koşullarda ithalatçılar ve tedarik zincirindeki diğer işletmeler de muhatap alınabilecek.",
+          "Bu, her yazılım hatasının otomatik olarak tazminat hakkı doğuracağı anlamına gelmez. Somut zarar, kusurlu ürün ve uygulanabilir hukuki koşullar ayrı ayrı önem taşır."
+        ]
+      },
+      "en": {
+        "title": "Product liability rules to cover software and AI",
+        "description": "The federal government announced that digital products will fall within the updated product liability rules from 9 December 2026.",
+        "category": "Science and technology",
+        "heading": "A new framework for digital products",
+        "paragraphs": [
+          "Product liability rules for technology are set to expand in December. Under the federal government’s announcement on 26 November, the updated system will cover digital products, including software and artificial intelligence.",
+          "Manufacturers may be liable when a defective product causes harm; importers and other businesses in the supply chain may also be liable in certain circumstances.",
+          "This does not mean every software error automatically entitles someone to compensation. The harm, product defect and applicable legal conditions must be assessed in each case."
+        ]
+      },
+      "de": {
+        "title": "Produkthaftung erfasst künftig Software und KI",
+        "description": "Ab dem 9. Dezember 2026 sollen nach Angaben der Bundesregierung auch digitale Produkte unter die modernisierten Produkthaftungsregeln fallen.",
+        "category": "Wissenschaft und Technik",
+        "heading": "Ein neuer Rahmen für digitale Produkte",
+        "paragraphs": [
+          "Die Produkthaftungsregeln für Technologie werden im Dezember erweitert. Laut Mitteilung der Bundesregierung vom 26. November erfasst das modernisierte System auch digitale Produkte einschließlich Software und künstlicher Intelligenz.",
+          "Verursacht ein fehlerhaftes Produkt einen Schaden, können Hersteller haften; unter bestimmten Voraussetzungen kommen auch Importeure und weitere Unternehmen der Lieferkette als Haftende in Betracht.",
+          "Nicht jeder Softwarefehler begründet automatisch einen Entschädigungsanspruch. Ein konkreter Schaden, der Produktfehler und die anwendbaren rechtlichen Voraussetzungen sind im Einzelfall zu prüfen."
+        ]
+      }
+    },
+    "paderborn-schalke-8-1-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-28",
+      "source": "https://www.sportschau.de/regional/wdr/wdr-schalke-desastroes-acht-gegentore-in-paderborn-100.html",
+      "sourceName": "Sportschau / WDR",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-06",
+      "city": "Paderborn",
+      "state": "Nordrhein-Westfalen",
+      "tr": {
+        "title": "Paderborn’dan Schalke’ye 8:1’lik tarihi galibiyet",
+        "description": "SC Paderborn, Bundesliga karşılaşmasında Schalke 04’ü 8:1 yendi. Stefano Marino üç gol attı.",
+        "category": "Spor Arenası",
+        "heading": "Maç ve yaklaşan derbi",
+        "paragraphs": [
+          "28 Kasım’da Paderborn’da oynanan karşılaşma ev sahibi takımın olağanüstü skoruyla sonuçlandı. Paderborn ilk devreyi 3:0 önde bitirdi ve ikinci yarıda beş gol daha kaydetti.",
+          "Stefano Marino üç golle galibiyetin öne çıkan oyuncusu oldu. Schalke’nin tek golü Adil Aouchiche’den geldi. WDR’nin maç raporuna göre Schalke 11 maç sonunda yedi puanla baraj sırasındaydı.",
+          "Sonraki hafta Paderborn deplasmanda Bayern Münih ile karşılaşacak; Schalke ise Borussia Dortmund derbisine hazırlanıyor."
+        ]
+      },
+      "en": {
+        "title": "Paderborn crush Schalke 8–1 in a historic win",
+        "description": "SC Paderborn defeated Schalke 04 by 8:1 in the Bundesliga. Stefano Marino scored three goals.",
+        "category": "Sports Arena",
+        "heading": "The match and the upcoming derby",
+        "paragraphs": [
+          "The 28 November match in Paderborn ended with an extraordinary scoreline for the hosts. Paderborn led 3:0 at half-time and scored five more goals after the break.",
+          "Stefano Marino stood out with a hat-trick, while Adil Aouchiche scored Schalke’s only goal. According to WDR’s match report, Schalke had seven points from 11 games and occupied the relegation play-off position.",
+          "Next week Paderborn travel to Bayern Munich, while Schalke prepare for their derby against Borussia Dortmund."
+        ]
+      },
+      "de": {
+        "title": "Paderborn feiert historisches 8:1 gegen Schalke",
+        "description": "Der SC Paderborn besiegte Schalke 04 in der Bundesliga mit 8:1. Stefano Marino erzielte drei Treffer.",
+        "category": "Sportarena",
+        "heading": "Das Spiel und das bevorstehende Derby",
+        "paragraphs": [
+          "Die Partie am 28. November in Paderborn endete mit einem außergewöhnlichen Ergebnis für die Gastgeber. Zur Halbzeit stand es 3:0, nach der Pause legte Paderborn fünf weitere Treffer nach.",
+          "Stefano Marino ragte mit drei Toren heraus, für Schalke traf nur Adil Aouchiche. Laut WDR-Spielbericht stand Schalke mit sieben Punkten aus 11 Spielen auf dem Relegationsplatz.",
+          "Nächste Woche tritt Paderborn beim FC Bayern München an; Schalke bereitet sich auf das Derby gegen Borussia Dortmund vor."
+        ]
+      }
+    },
+    "berlin-rotes-rathaus-weihnachtsmarkt-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.berlin.de/sen/web/service/maerkte-feste/weihnachtsmaerkte/index.php/detail/11",
+      "sourceName": "Berlin.de",
+      "legalStatus": "announced_event",
+      "reviewBy": "2026-12-24",
+      "city": "Berlin",
+      "state": "Berlin",
+      "tr": {
+        "title": "Berlin’de Rotes Rathaus Noel pazarı ocak ayına kadar açık",
+        "description": "Berlin-Mitte’deki Noel pazarı 23 Kasım’da başladı ve 3 Ocak 2027’ye kadar devam edecek.",
+        "category": "Yerel haberler",
+        "heading": "Aileler için ziyaret bilgileri",
+        "paragraphs": [
+          "Berlin’in resmî pazar takviminde yer alan Berliner Weihnachtszeit, Rotes Rathaus önünde kış etkinliklerini bir araya getiriyor. Çocuklara yönelik masal ormanı ve küçük tren de programda bulunuyor.",
+          "Pazar hafta içi 12.00–22.00, cumartesi ve pazar günleri 11.00–22.00 saatleri arasında açık. 3 Ocak’ta 12.00–20.00 saatleri geçerli olacak. 24 ve 31 Aralık’ta kapalı.",
+          "Ziyareti planlamadan önce organizatörün programında olası değişiklikleri kontrol etmek, özellikle çocuklu aileler için yararlı."
+        ]
+      },
+      "en": {
+        "title": "Berlin’s Rotes Rathaus Christmas market runs into January",
+        "description": "The Berlin-Mitte Christmas market opened on 23 November and runs until 3 January 2027.",
+        "category": "Local news",
+        "heading": "Planning a family visit",
+        "paragraphs": [
+          "Listed in Berlin’s official market calendar, Berliner Weihnachtszeit brings winter attractions to the area outside the Rotes Rathaus. The programme includes a fairy-tale forest and a small train for children.",
+          "Opening hours are 12:00–22:00 on weekdays and 11:00–22:00 on Saturdays and Sundays. On 3 January, hours are 12:00–20:00. The market is closed on 24 and 31 December.",
+          "Check the organiser’s programme for possible changes before your visit, particularly when travelling with children."
+        ]
+      },
+      "de": {
+        "title": "Berliner Weihnachtsmarkt am Roten Rathaus läuft bis Januar",
+        "description": "Die Berliner Weihnachtszeit in Mitte begann am 23. November und dauert bis 3. Januar 2027.",
+        "category": "Regionalnachrichten",
+        "heading": "Informationen für den Familienbesuch",
+        "paragraphs": [
+          "Die Berliner Weihnachtszeit vor dem Roten Rathaus ist im offiziellen Marktkalender Berlins aufgeführt und verbindet verschiedene Winterattraktionen. Zum Programm gehören ein Märchenwald und eine kleine Eisenbahn für Kinder.",
+          "Geöffnet ist werktags von 12 bis 22 Uhr und samstags und sonntags von 11 bis 22 Uhr. Am 3. Januar gelten Öffnungszeiten von 12 bis 20 Uhr. Am 24. und 31. Dezember bleibt der Markt geschlossen.",
+          "Vor dem Besuch lohnt sich ein Blick in das Veranstalterprogramm auf mögliche Änderungen, insbesondere für Familien mit Kindern."
+        ]
+      }
+    },
+    "frankfurt-weihnachtsmarkt-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-12",
+      "source": "https://frankfurt.de/de-de/aktuelle-meldung/meldungen/frankfurter-weihnachtsmarkt-eroeffnet-am-23november/",
+      "sourceName": "Stadt Frankfurt am Main",
+      "legalStatus": "announced_event",
+      "reviewBy": "2026-12-22",
+      "city": "Frankfurt am Main",
+      "state": "Hessen",
+      "tr": {
+        "title": "Frankfurt’ta Noel pazarı: Çocuklara özel alan büyütüldü",
+        "description": "23 Kasım–22 Aralık tarihleri arasında yaklaşık 250 stantla Frankfurt merkezinde Noel pazarı ziyaretçilerini ağırlıyor.",
+        "category": "Yerel haberler",
+        "heading": "Römerberg’den Main kıyısına",
+        "paragraphs": [
+          "Frankfurt belediyesinin açıkladığı programa göre Noel pazarı, Römerberg ve Paulsplatz üzerinden Main kıyısına kadar uzanıyor. El sanatları ve bölgenin geleneksel lezzetleri öne çıkıyor.",
+          "Eiserner Steg’in doğusundaki çocuk pazarı bu yıl genişletiliyor. Tarih Müzesi cephesinde ise her gün saat 17.00’de bir advent takvimi projeksiyonu planlanıyor.",
+          "Belediye pazarın pazartesiden cumartesiye 10.00–21.00, pazar günleri 11.00–21.00 saatleri arasında açık olacağını duyurdu."
+        ]
+      },
+      "en": {
+        "title": "Frankfurt Christmas market expands its children’s area",
+        "description": "Around 250 stalls welcome visitors to Frankfurt’s city centre from 23 November to 22 December.",
+        "category": "Local news",
+        "heading": "From Römerberg to the River Main",
+        "paragraphs": [
+          "According to the city’s programme, Frankfurt’s Christmas market extends via Römerberg and Paulsplatz to the banks of the Main. Traditional crafts and local culinary specialities are central to the event.",
+          "The children’s market east of Eiserner Steg is being expanded this year. An Advent calendar projection is also scheduled for 17:00 each day on the Historical Museum façade.",
+          "The city announced opening hours of 10:00–21:00 from Monday to Saturday and 11:00–21:00 on Sundays."
+        ]
+      },
+      "de": {
+        "title": "Frankfurter Weihnachtsmarkt erweitert Kinderbereich",
+        "description": "Rund 250 Stände erwarten Gäste in der Frankfurter Innenstadt vom 23. November bis 22. Dezember.",
+        "category": "Regionalnachrichten",
+        "heading": "Vom Römerberg bis zum Mainufer",
+        "paragraphs": [
+          "Laut dem Programm der Stadt erstreckt sich der Weihnachtsmarkt über Römerberg und Paulsplatz bis zum Mainufer. Handwerkskunst und regionale Spezialitäten stehen im Mittelpunkt.",
+          "Der Kinderweihnachtsmarkt östlich des Eisernen Stegs wird in diesem Jahr ausgebaut. An der Fassade des Historischen Museums ist zudem täglich um 17 Uhr eine Adventskalenderprojektion vorgesehen.",
+          "Die Stadt gab die Öffnungszeiten montags bis samstags von 10 bis 21 Uhr und sonntags von 11 bis 21 Uhr bekannt."
+        ]
+      }
+    },
+    "stuttgart-weihnachtsmarkt-verkehr-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-23",
+      "source": "https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/verkehrshinweise-zum-stuttgarter-weihnachtsmarkt",
+      "sourceName": "Landeshauptstadt Stuttgart",
+      "legalStatus": "announced_event",
+      "reviewBy": "2026-12-23",
+      "city": "Stuttgart",
+      "state": "Baden-Württemberg",
+      "tr": {
+        "title": "Stuttgart Noel pazarı nedeniyle merkezde ulaşım değişiklikleri",
+        "description": "25 Kasım–23 Aralık boyunca Stuttgart merkezinde bazı yollar kapalı veya kısıtlı olacak; belediye toplu taşımayı öneriyor.",
+        "category": "Yerel haberler",
+        "heading": "Şehir merkezine ulaşım",
+        "paragraphs": [
+          "Stuttgart belediyesi 23 Kasım’da, Noel pazarı boyunca trafik düzenlemeleri uygulanacağını açıkladı. Pazar süresince Richard-von-Weizsäcker-Planie’de araç trafiği kısıtlanıyor.",
+          "Marktstraße ve Eberhardstraße’ye araçla giriş her gün 11.00’den gece yarısına kadar kapalı. Özellikle hafta sonları yoğunluğa göre ek kısıtlamalar mümkün.",
+          "Belediye, araçla gelenlerin park yönlendirmelerini takip etmelerini, mümkünse toplu taşımaya geçmelerini öneriyor. Degerloch’taki Albstraße Park+Ride tesisi örnek seçenek olarak gösteriliyor."
+        ]
+      },
+      "en": {
+        "title": "Stuttgart changes city-centre traffic for Christmas market",
+        "description": "Some streets are restricted or closed between 25 November and 23 December; the city recommends public transport.",
+        "category": "Local news",
+        "heading": "Getting into the city centre",
+        "paragraphs": [
+          "On 23 November, Stuttgart announced traffic measures for the Christmas market period. Vehicle access on Richard-von-Weizsäcker-Planie is restricted during the event.",
+          "Access to Marktstraße and Eberhardstraße is closed every day from 11:00 until midnight. Additional restrictions are possible depending on crowds, particularly at weekends.",
+          "The city advises drivers to follow parking guidance and, where possible, switch to public transport. The Albstraße Park+Ride facility in Degerloch is one example."
+        ]
+      },
+      "de": {
+        "title": "Verkehrsänderungen zum Stuttgarter Weihnachtsmarkt",
+        "description": "Vom 25. November bis 23. Dezember gelten Sperrungen und Einschränkungen in der Innenstadt; die Stadt empfiehlt den ÖPNV.",
+        "category": "Regionalnachrichten",
+        "heading": "Anreise in die Innenstadt",
+        "paragraphs": [
+          "Stuttgart kündigte am 23. November Verkehrsmaßnahmen für die Dauer des Weihnachtsmarktes an. Die Richard-von-Weizsäcker-Planie ist während der Veranstaltung nur eingeschränkt befahrbar.",
+          "Die Zufahrt zu Marktstraße und Eberhardstraße ist täglich von 11 Uhr bis Mitternacht gesperrt. Besonders an Wochenenden sind abhängig vom Besucherandrang weitere Sperrungen möglich.",
+          "Autofahrern empfiehlt die Stadt, das Parkleitsystem zu beachten und möglichst auf öffentliche Verkehrsmittel umzusteigen. Als Beispiel nennt sie die Park+Ride-Anlage Albstraße in Degerloch."
+        ]
+      }
+    },
+    "koeln-adventsverkehr-weihnachtsmarkt-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-17",
+      "source": "https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28790/index.html",
+      "sourceName": "Stadt Köln",
+      "legalStatus": "announced_event",
+      "reviewBy": "2026-12-23",
+      "city": "Köln",
+      "state": "Nordrhein-Westfalen",
+      "tr": {
+        "title": "Köln Noel pazarlarına toplu taşımayla ulaşım tavsiyesi",
+        "description": "Köln Belediyesi, advent dönemi boyunca pazarlara ulaşım için KVB hatlarını ve bazı kiralık araç kısıtlamalarını açıkladı.",
+        "category": "Yerel haberler",
+        "heading": "Hangi durakta inilmeli?",
+        "paragraphs": [
+          "Köln’deki en büyük Noel pazarlarına toplu taşıma ile erişilebiliyor. Belediye, Dom önündeki pazar için Dom/Hauptbahnhof; Alter Markt için Rathaus veya Heumarkt; Neumarkt pazarı için Neumarkt duraklarını işaret ediyor.",
+          "Yoğun ziyaretçi trafiği nedeniyle Roncalliplatz, Alter Markt, Heumarkt, Neumarkt ve Rudolfplatz çevresinde paylaşımlı bisiklet ve e-scooter kiralama veya iade noktaları sınırlandırılıyor. Heumarkt için kısıtlama 10 Ocak 2027’ye kadar sürecek.",
+          "Belediyenin güncel ulaşım duyurularını kontrol etmek, özellikle hafta sonları şehir merkezi ziyaretini kolaylaştırabilir."
+        ]
+      },
+      "en": {
+        "title": "Cologne recommends public transport for Christmas markets",
+        "description": "The city has published KVB routes and shared-mobility restrictions for the Advent season.",
+        "category": "Local news",
+        "heading": "Which stop should visitors use?",
+        "paragraphs": [
+          "Cologne’s main Christmas markets are accessible by public transport. The city points visitors to Dom/Hauptbahnhof for the cathedral market, Rathaus or Heumarkt for Alter Markt, and Neumarkt for that square’s market.",
+          "Because of heavy visitor traffic, shared bicycle and e-scooter rentals and returns are restricted around Roncalliplatz, Alter Markt, Heumarkt, Neumarkt and Rudolfplatz. The restriction at Heumarkt runs until 10 January 2027.",
+          "Checking current city transport notices can make trips to the centre easier, especially on weekends."
+        ]
+      },
+      "de": {
+        "title": "Köln empfiehlt ÖPNV zu Weihnachtsmärkten",
+        "description": "Die Stadt veröffentlichte KVB-Verbindungen und Einschränkungen für Leihfahrzeuge in der Adventszeit.",
+        "category": "Regionalnachrichten",
+        "heading": "Welche Haltestelle passt?",
+        "paragraphs": [
+          "Die großen Kölner Weihnachtsmärkte sind gut mit öffentlichen Verkehrsmitteln erreichbar. Die Stadt empfiehlt Dom/Hauptbahnhof für den Dommarkt, Rathaus oder Heumarkt für den Alter Markt und Neumarkt für den dortigen Markt.",
+          "Wegen des Besucherandrangs sind Ausleihe und Rückgabe von Leihfahrrädern und E-Scootern rund um Roncalliplatz, Alter Markt, Heumarkt, Neumarkt und Rudolfplatz eingeschränkt. Am Heumarkt gilt dies bis 10. Januar 2027.",
+          "Ein Blick auf aktuelle städtische Verkehrshinweise erleichtert den Innenstadtbesuch, insbesondere an Wochenenden."
+        ]
+      }
+    },
+    "abfallvermeidung-reparaturkultur-november-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/europaeische-woche-der-abfallvermeidung-2462620",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "official_report",
+      "reviewBy": "2026-12-20",
+      "tr": {
+        "title": "Almanya’da 1.000’e yakın etkinlikle onarım ve yeniden kullanım öne çıktı",
+        "description": "21–29 Kasım Avrupa Atık Önleme Haftası, Almanya’da yaklaşık 1.000 etkinlikle daha az atık üretmeye dikkat çekiyor.",
+        "category": "İyi Haberler",
+        "heading": "Onarım kültürü neden önemli?",
+        "paragraphs": [
+          "Federal hükümetin 26 Kasım açıklamasına göre ülke genelindeki etkinlikler onarım atölyeleri, kıyafet takasları ve gıda israfını önleme çalışmaları gibi farklı alanlara yayılıyor. Belediyeler, dernekler ve eğitim kurumları programa katılıyor.",
+          "Etkinlik haftası 29 Kasım’da sona erse de tamir etmek, eşyayı ödünç almak veya ikinci el ürün kullanmak yıl boyunca uygulanabilecek seçenekler. Bu yaklaşım hem yeni ürün ihtiyacını hem de oluşan atık miktarını azaltmayı amaçlıyor.",
+          "Hükümetin döngüsel ekonomi programı kapsamında 2027 sonuna kadar 12 tedbirin ilerletilmesi hedefleniyor; bunlar arasında yeni projelerin desteklenmesi ve kamu alımlarında geri dönüştürülmüş ürünlerin daha çok kullanılması bulunuyor."
+        ]
+      },
+      "en": {
+        "title": "Around 1,000 German initiatives put repair and reuse in focus",
+        "description": "From 21–29 November, the European Week for Waste Reduction features around 1,000 activities across Germany.",
+        "category": "Good news",
+        "heading": "Why a repair culture matters",
+        "paragraphs": [
+          "According to the federal government’s 26 November announcement, activities range from repair workshops and clothing swaps to initiatives that prevent food waste. Municipalities, associations and educational institutions are taking part.",
+          "Although the week ends on 29 November, repairing possessions, borrowing goods and buying second-hand remain options throughout the year. These practices aim to reduce both demand for new products and the waste generated.",
+          "Under its circular economy programme, the government intends to advance 12 measures by the end of 2027, including support for projects and greater consideration of recycled products in public procurement."
+        ]
+      },
+      "de": {
+        "title": "Rund 1.000 Aktionen in Deutschland fördern Reparatur und Wiederverwendung",
+        "description": "Die Europäische Woche der Abfallvermeidung bietet vom 21. bis 29. November bundesweit rund 1.000 Mitmachangebote.",
+        "category": "Gute Nachrichten",
+        "heading": "Warum eine Reparaturkultur wichtig ist",
+        "paragraphs": [
+          "Laut Mitteilung der Bundesregierung vom 26. November reichen die Angebote von Reparaturwerkstätten und Kleidertausch bis zur Vermeidung von Lebensmittelverschwendung. Kommunen, Vereine und Bildungseinrichtungen beteiligen sich.",
+          "Auch wenn die Aktionswoche am 29. November endet, bleiben Reparieren, Ausleihen und Secondhand-Käufe ganzjährig möglich. So sollen sowohl der Bedarf an Neuware als auch die Abfallmenge sinken.",
+          "Im Rahmen ihres Kreislaufwirtschaftsprogramms will die Bundesregierung bis Ende 2027 zwölf Maßnahmen voranbringen, darunter die Förderung neuer Projekte und eine stärkere Berücksichtigung von Recyclingprodukten in der öffentlichen Beschaffung."
+        ]
+      }
+    },
+    "bundestag-haushalt-2027-november": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350",
+      "sourceName": "Deutscher Bundestag",
+      "legalStatus": "bundestag_approved",
+      "reviewBy": "2026-12-15",
+      "tr": {
+        "title": "Federal Meclis 2027 bütçesini kabul etti",
+        "description": "2027 için 555,94 milyar avroluk harcama öngören bütçe Federal Mecliste 316 kabul ve 260 ret oyuyla kabul edildi.",
+        "category": "Gündem ve siyaset",
+        "heading": "2027 bütçesinin anlamı",
+        "paragraphs": [
+          "Federal Meclis, 27 Kasım Cuma günü 2027 yılı bütçesine ilişkin son görüşmelerini tamamladı. Bütçe komisyonunda değişikliklere uğrayan metin, 555,94 milyar avroluk harcama öngörüyor.",
+          "Oylamada 316 milletvekili kabul, 260 milletvekili ret oyu verdi; çekimser oy kullanılmadı. Bu karar, hükümetin gelecek yılki harcama çerçevesini belirleyen önemli bir yasama aşaması.",
+          "Bütçenin toplamı, bireysel sosyal yardım veya vergi tutarının kendiliğinden değiştiği anlamına gelmiyor. Haneleri ilgilendiren değişikliklerde ilgili yasanın içeriği ve yürürlük tarihi ayrıca incelenmeli."
+        ]
+      },
+      "en": {
+        "title": "Bundestag approves the 2027 federal budget",
+        "description": "Parliament approved planned federal expenditure of €555.94 billion for 2027 by 316 votes to 260.",
+        "category": "Current affairs and politics",
+        "heading": "What the budget means",
+        "paragraphs": [
+          "On Friday, 27 November, the Bundestag concluded its final debate on the 2027 federal budget. The text, amended by the budget committee, provides for expenditure of €555.94 billion.",
+          "In the recorded vote, 316 members supported the bill and 260 opposed it; there were no abstentions. The vote marks a major legislative step in setting the government’s spending framework for next year.",
+          "The overall budget does not automatically change individual benefits or tax bills. Measures affecting households must be assessed against the specific legislation and its effective date."
+        ]
+      },
+      "de": {
+        "title": "Bundestag beschließt Bundeshaushalt 2027",
+        "description": "Der Bundestag stimmte mit 316 zu 260 Stimmen für geplante Ausgaben von 555,94 Milliarden Euro im Jahr 2027.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Was der Haushalt bedeutet",
+        "paragraphs": [
+          "Am Freitag, 27. November, beendete der Bundestag seine Schlussberatung zum Bundeshaushalt 2027. Die im Haushaltsausschuss geänderte Fassung sieht Ausgaben von 555,94 Milliarden Euro vor.",
+          "Bei der namentlichen Abstimmung votierten 316 Abgeordnete dafür, 260 dagegen; Enthaltungen gab es nicht. Der Beschluss ist ein wichtiger legislativer Schritt für den Ausgabenrahmen der Regierung im kommenden Jahr.",
+          "Aus dem Gesamtvolumen ergeben sich nicht automatisch Änderungen einzelner Sozialleistungen oder Steuern. Für Haushalte sind die jeweiligen gesetzlichen Regelungen und ihre Inkrafttretensdaten maßgeblich."
+        ]
+      }
     }
   },
   "revisions": {

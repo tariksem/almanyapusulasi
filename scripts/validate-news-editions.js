@@ -16,8 +16,9 @@ assert.equal(metaDescription(`<meta name="description" content="Kasım'da karar 
   "Kasım'da karar açıklandı");
 assert.equal(metaDescription(`<meta content='Quoted "text" inside description' name='description'>`),
   'Quoted "text" inside description');
-assert.equal(Object.keys(data.items).length,5,'Expected the five reviewed news editions');
-const officialDomains=new Set(['www.bundesregierung.de','www.bundestag.de','www.bmas.de','www.bundesgesundheitsministerium.de']);
+for(const id of ['arbeitsrechtspaket-2026-befristung','rentenbericht-2026-beitrag-2027','elterngeld-reform-2027-entwurf','deutschlandticket-2027-preis','sozialversicherung-grenzen-2027'])assert.ok(data.items[id],id+' previously reviewed edition missing');
+const officialDomains=new Set(['www.bundesregierung.de','www.bundestag.de','www.bmas.de','www.bundesgesundheitsministerium.de','www.arbeitsagentur.de','www.berlin.de','frankfurt.de','www.stuttgart.de','www.stadt-koeln.de']);
+const reportDomains=new Set(['www.sportschau.de']);
 for(const [slug,story] of Object.entries(data.items)){
   assert.match(slug,/^[a-z0-9-]+$/);
   const status=editorial[slug];
@@ -30,7 +31,13 @@ for(const [slug,story] of Object.entries(data.items)){
   assert.ok(status.verifiedOn>=story.sourceDate,slug+' verification precedes official source date');
   assert.equal(status.legalStatus,story.legalStatus);
   assert.ok(status.reviewBy>=data.verifiedOn,slug+' review date expired');
-  assert.ok(officialDomains.has(new URL(story.source).hostname),slug+' lacks official primary source');
+  const hostname=new URL(story.source).hostname;
+  assert.ok(officialDomains.has(hostname)||(story.format==='report'&&story.legalStatus==='reported_event'&&reportDomains.has(hostname)),slug+' lacks approved primary or reporting source');
+  if(story.format==='report'){
+    assert.match(story.sourceDate,/^2026-11-(0[1-9]|1[0-9]|2[0-9])$/);
+    assert.ok(story.sourceName&&story.reviewBy>=story.sourceDate);
+    if(story.city)assert.ok(story.state&&status.city===story.city&&status.region===story.state);
+  }
   for(const field of ['title','description','category']){
     const tr=story.tr[field];
     assert.ok(tr&&story.en[field]&&story.de[field],slug+' missing '+field);
@@ -64,9 +71,19 @@ for(const [slug,story] of Object.entries(data.items)){
     assert.equal(article.datePublished,story.published);
     assert.equal(article.dateModified,status.verifiedOn,path+' article modification date must match its editorial verification');
     assert.equal((html.match(/<h1\b/g)||[]).length,1,path+' h1');
-    assert.equal((html.match(/<h2\b/g)||[]).length,5,path+' sections');
-    assert.equal((html.match(/<li>/g)||[]).length,3,path+' action steps');
-    assert.ok(html.includes(story[lang].status),path+' legal-status banner');
+    if(story.format==='report'){
+      const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      const v=story[lang];assert.ok(v.heading&&v.paragraphs.length>=3,slug+' incomplete editorial report');
+      assert.equal(v.paragraphs.length,story.tr.paragraphs.length,slug+' paragraph parity');
+      assert.equal((html.match(/<h2\b/g)||[]).length,2,path+' report sections');
+      for(const paragraph of [v.description,v.heading,...v.paragraphs])assert.ok(html.includes(esc(paragraph)),path+' missing authored content');
+      assert.ok(html.includes(story.sourceDate),path+' source date missing');
+      if(story.city)assert.equal(article.contentLocation.name,story.city+', '+story.state);
+    }else{
+      assert.equal((html.match(/<h2\b/g)||[]).length,5,path+' sections');
+      assert.equal((html.match(/<li>/g)||[]).length,3,path+' action steps');
+      assert.ok(html.includes(story[lang].status),path+' legal-status banner');
+    }
   }
 }
 for(const [slug,patches] of Object.entries(data.revisions||{})){
@@ -85,4 +102,4 @@ for(const [slug,patches] of Object.entries(data.revisions||{})){
     }
   }
 }
-console.log('Verified five official-source news editions in TR/EN/DE: 15 full pages, 15 translated headlines/summaries/categories, legal-status labels, dates and action steps.');
+console.log('Verified '+Object.keys(data.items).length+' source-reviewed news editions in TR/EN/DE, with complete metadata and article content.');
