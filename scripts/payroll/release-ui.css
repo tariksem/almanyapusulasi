@@ -4,5 +4,8 @@
 #result dd{margin:0;text-align:right;font-weight:600;white-space:nowrap}
 #result dd[data-metric="netCents"],#result dd[data-metric="afterRentCents"]{font-weight:700;color:#102A43}
 #shareResult:disabled{opacity:.5;cursor:not-allowed}
-.payroll-embed .site-header,.payroll-embed .footer,.payroll-embed .site-context-bar,.payroll-embed .hub-return-rail,.payroll-embed .share-row,.payroll-embed .share-status,.payroll-embed .v42-calc-extras{display:none!important}
+.payroll-embed .site-header,.payroll-embed .footer,.payroll-embed .site-context-bar,.payroll-embed .hub-return-rail,.payroll-embed .payroll-share-row,.payroll-embed .ap-share,.payroll-embed .share-status,.payroll-embed .v42-calc-extras{display:none!important}
 .payroll-embed .article-wrap{padding:8px}
+
+.payroll-share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;border-top:1px solid #E2E8F0;padding-top:16px}
+.payroll-share-row .btn{min-height:44px}
