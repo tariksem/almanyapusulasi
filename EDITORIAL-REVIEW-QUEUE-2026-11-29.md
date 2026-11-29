@@ -88,7 +88,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/de/kindergeld-basvuru/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kindergeld-turkiyedeki-cocuk-2026/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kindergeld/ | hayır | incelenmedi |
-| 1 | https://almanyapusulasi.de/de/kinderkrankengeld-2026/ | hayır | incelenmedi |
+| 1 | https://almanyapusulasi.de/de/kinderkrankengeld-2026/ | hayır | incelendi (PR #163; değiştirilen kapsam) |
 | 1 | https://almanyapusulasi.de/de/kinderzuschlag-uygunluk-kontrolu-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kinderzuschlag/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | evet | incelenmedi |
@@ -104,7 +104,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/de/minijob-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/motorradversicherung-karsilastirma-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/pflegezusatzversicherung-2026/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/de/private-krankenversicherung-pkv-2026/ | evet | incelenmedi |
+| 1 | https://almanyapusulasi.de/de/private-krankenversicherung-pkv-2026/ | evet | incelendi (PR #162; değiştirilen kapsam) |
 | 1 | https://almanyapusulasi.de/de/private-unfallversicherung-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/rechtsschutzversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/risikolebensversicherung-2026/ | evet | incelenmedi |
@@ -189,7 +189,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/en/kindergeld-basvuru/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kindergeld-turkiyedeki-cocuk-2026/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kindergeld/ | hayır | incelenmedi |
-| 1 | https://almanyapusulasi.de/en/kinderkrankengeld-2026/ | hayır | incelenmedi |
+| 1 | https://almanyapusulasi.de/en/kinderkrankengeld-2026/ | hayır | incelendi (PR #163; değiştirilen kapsam) |
 | 1 | https://almanyapusulasi.de/en/kinderzuschlag-uygunluk-kontrolu-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kinderzuschlag/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | evet | incelenmedi |
@@ -205,7 +205,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/en/minijob-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/motorradversicherung-karsilastirma-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/pflegezusatzversicherung-2026/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/en/private-krankenversicherung-pkv-2026/ | evet | incelenmedi |
+| 1 | https://almanyapusulasi.de/en/private-krankenversicherung-pkv-2026/ | evet | incelendi (PR #162; değiştirilen kapsam) |
 | 1 | https://almanyapusulasi.de/en/private-unfallversicherung-2026/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/rechtsschutzversicherung/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/risikolebensversicherung-2026/ | evet | incelenmedi |
@@ -776,6 +776,8 @@ Bu tablo ilk envanteri saklar. [Güncel P4 taraması](EDITORIAL-VERIFICATION-BAT
 PR #160 yayını sonrası aynı yöntemle 1.116 URL yeniden kontrol edildi. Görünür doğrulama tarihi olmayan aday sayısı 514’e düştü. Bunların 426’sı rehber veya araç adayı. Sonraki iki öncelikli rota ve kaynak kayıtları [Blue Card doğrulama partisinde](EDITORIAL-VERIFICATION-BATCH-03-2026-11-29.md).
 
 PR #161 yayını sonrası 1.116 canlı URL yeniden kontrol edildi. Tam doğrulama tarihi 603 URL’de, ay ve yıl biçimindeki tarih 2 URL’de görüldü. Kalan 511 adayın 147’sinde yalnız güncelleme veya durum tarihi vardı ve 364’ünde tarih işareti bulunmadı. 423 URL rehber veya araç adayı ve 163 URL önceki kuyruğun yüksek risk grubunda. Sonraki kaynak incelemesi [PKV teklif rehberinde](EDITORIAL-VERIFICATION-BATCH-04-2026-11-29.md).
+
+PR #162 yayını ve 1.116 canlı URL üzerinde yeni, bağımsız görünür tarih taraması doğrulandı. Sonuç ve yöntem farkı ile Kinderkrankengeld incelemesi [P4 parti 05 kaydında](EDITORIAL-VERIFICATION-BATCH-05-2026-11-29.md). Bu yeni tarama eski envanterin bire bir devamı olarak sayılmamalıdır.
 | Risk | URL | Durum |
 |---|---|---|
 | Yüksek | https://almanyapusulasi.de/almanya-adres-kaydi-anmeldung/ | incelenmedi |
@@ -827,7 +829,7 @@ PR #161 yayını sonrası 1.116 canlı URL yeniden kontrol edildi. Tam doğrulam
 | Yüksek | https://almanyapusulasi.de/de/kfz-versicherung-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kfz-versicherung-wechseln-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kindergeld-18-yas/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/de/kinderkrankengeld-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/de/kinderkrankengeld-2026/ | incelendi (PR #163; değiştirilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/de/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kirchensteuer-kilise-vergisi-cikma/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
@@ -841,7 +843,7 @@ PR #161 yayını sonrası 1.116 canlı URL yeniden kontrol edildi. Tam doğrulam
 | Yüksek | https://almanyapusulasi.de/de/netto-brutto-hesaplayici-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/pendlerpauschale-2026-hesaplama/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/pflegezusatzversicherung-2026/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/de/private-krankenversicherung-pkv-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/de/private-krankenversicherung-pkv-2026/ | incelendi (PR #162; değiştirilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/de/private-unfallversicherung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/rechtsschutzversicherung/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/de/risikolebensversicherung-2026/ | incelenmedi |
@@ -906,7 +908,7 @@ PR #161 yayını sonrası 1.116 canlı URL yeniden kontrol edildi. Tam doğrulam
 | Yüksek | https://almanyapusulasi.de/en/kfz-versicherung-karsilastirma-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kfz-versicherung-wechseln-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kindergeld-18-yas/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/en/kinderkrankengeld-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/en/kinderkrankengeld-2026/ | incelendi (PR #163; değiştirilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/en/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kirchensteuer-kilise-vergisi-cikma/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
@@ -922,7 +924,7 @@ PR #161 yayını sonrası 1.116 canlı URL yeniden kontrol edildi. Tam doğrulam
 | Yüksek | https://almanyapusulasi.de/en/netto-brutto-hesaplayici-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/pendlerpauschale-2026-hesaplama/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/pflegezusatzversicherung-2026/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/en/private-krankenversicherung-pkv-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/en/private-krankenversicherung-pkv-2026/ | incelendi (PR #162; değiştirilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/en/private-unfallversicherung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/rechtsschutzversicherung/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/risikolebensversicherung-2026/ | incelenmedi |
@@ -965,7 +967,7 @@ PR #161 yayını sonrası 1.116 canlı URL yeniden kontrol edildi. Tam doğrulam
 | Yüksek | https://almanyapusulasi.de/kfz-versicherung-wechseln-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kfz-versicherung/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kindergeld-18-yas/ | incelendi (TR; belirtilen kapsam) |
-| Yüksek | https://almanyapusulasi.de/kinderkrankengeld-2026/ | incelendi (TR; belirtilen kapsam) |
+| Yüksek | https://almanyapusulasi.de/kinderkrankengeld-2026/ | incelendi (PR #163; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/kira-sozlesmesi-mietvertrag-nelere-dikkat/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kirchensteuer-kilise-vergisi-cikma/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/kleinunternehmer-ciro-kontrolu/ | incelenmedi |
@@ -981,7 +983,7 @@ PR #161 yayını sonrası 1.116 canlı URL yeniden kontrol edildi. Tam doğrulam
 | Yüksek | https://almanyapusulasi.de/netto-brutto-hesaplayici-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/pendlerpauschale-2026-hesaplama/ | incelendi (TR; belirtilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/pflegezusatzversicherung-2026/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/private-krankenversicherung-pkv-2026/ | incelenmedi |
+| Yüksek | https://almanyapusulasi.de/private-krankenversicherung-pkv-2026/ | incelendi (PR #162; değiştirilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/private-unfallversicherung-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/rechtsschutzversicherung/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/risikolebensversicherung-2026/ | incelenmedi |
