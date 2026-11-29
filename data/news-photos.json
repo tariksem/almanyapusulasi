@@ -770,6 +770,97 @@
         "de": "Brezeln auf einem Kölner Weihnachtsmarkt, Symbolfoto von 2015; nicht das Ditsch-Werk"
       },
       "licenseVerifiedOn": "2026-11-29"
+    },
+    "biathlon-single-mixed-kontiolahti-2026": {
+      "file": "Biathlon stadium.JPG",
+      "author": "Александр Вайнер",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Biathlon_stadium.JPG",
+      "alt": "Biatlon stadyumu, temsili fotoğraf; Kontiolahti yarışından değil",
+      "altI18n": {
+        "en": "Biathlon stadium, illustrative photograph; not from the Kontiolahti race",
+        "de": "Biathlonstadion, Symbolfoto; nicht vom Rennen in Kontiolahti"
+      },
+      "image": "/assets/news/photos/biathlon-single-mixed-kontiolahti-2026.jpg"
+    },
+    "freiburg-twente-conference-league-2026": {
+      "file": "Europa-Park Stadion 17.05.2025.jpg",
+      "author": "Kaupson",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Europa-Park_Stadion_17.05.2025.jpg",
+      "alt": "Freiburg’daki Europa-Park Stadion, Mayıs 2025 arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Europa-Park Stadium in Freiburg, archive photo from May 2025",
+        "de": "Europa-Park Stadion in Freiburg, Archivfoto vom Mai 2025"
+      },
+      "image": "/assets/news/photos/freiburg-twente-conference-league-2026.jpg"
+    },
+    "rtl-jahresrueckblick-helene-fischer-2026": {
+      "file": "Tv studio – Panorama (Sergej Majboroda via Poly Haven).jpg",
+      "author": "Sergej Majboroda",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Tv_studio_%E2%80%93_Panorama_(Sergej_Majboroda_via_Poly_Haven).jpg",
+      "alt": "Televizyon stüdyosu, temsili fotoğraf; RTL stüdyosu değil",
+      "altI18n": {
+        "en": "Television studio, illustrative photo; not RTL’s studio",
+        "de": "Fernsehstudio, Symbolfoto; nicht das RTL-Studio"
+      },
+      "image": "/assets/news/photos/rtl-jahresrueckblick-helene-fischer-2026.jpg"
+    },
+    "weyhe-geothermie-lahausen-2026": {
+      "file": "20131013Geothermie Bruehl3.jpg",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:20131013Geothermie_Bruehl3.jpg",
+      "alt": "Brühl’de jeotermal enerji tesisi, temsili fotoğraf; Weyhe projesi değil",
+      "altI18n": {
+        "en": "Geothermal facility in Brühl, illustrative photo; not the Weyhe project",
+        "de": "Geothermieanlage in Brühl, Symbolfoto; nicht das Projekt in Weyhe"
+      },
+      "image": "/assets/news/photos/weyhe-geothermie-lahausen-2026.jpg"
+    },
+    "uplengen-seniorendisco-2026": {
+      "file": "TASCAM X-9 Professional Digital DJ Mixer - viewed from rear (2016-12-09 20.00.59 @pxhere 1264937).jpg",
+      "author": "Karsten Wachtmann",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:TASCAM_X-9_Professional_Digital_DJ_Mixer_-_viewed_from_rear_(2016-12-09_20.00.59_@pxhere_1264937).jpg",
+      "alt": "DJ ses mikseri, temsili fotoğraf; Uplengen’deki etkinlikten değil",
+      "altI18n": {
+        "en": "DJ mixing equipment, illustrative photo; not from the Uplengen event",
+        "de": "DJ-Mischpult, Symbolfoto; nicht von der Veranstaltung in Uplengen"
+      },
+      "image": "/assets/news/photos/uplengen-seniorendisco-2026.jpg"
+    },
+    "hamburg-adventskranz-geschichte-2026": {
+      "file": "Advent wreath with violet and rose candles 1.jpg",
+      "author": "PHILIP János",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Advent_wreath_with_violet_and_rose_candles_1.jpg",
+      "alt": "Bir mumu yanan dört mumlu Advent çelengi, temsili fotoğraf",
+      "altI18n": {
+        "en": "Four-candle Advent wreath with one lit candle, illustrative photo",
+        "de": "Vierflammiger Adventskranz mit einer brennenden Kerze, Symbolfoto"
+      },
+      "image": "/assets/news/photos/hamburg-adventskranz-geschichte-2026.jpg"
+    },
+    "schwerin-fritz-reuter-buehne-100-jahre-2026": {
+      "file": "2012.02.26.121656 Mecklenburgisches Staatstheater Schwerin.jpg",
+      "author": "Hermann Luyken",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:2012.02.26.121656_Mecklenburgisches_Staatstheater_Schwerin.jpg",
+      "alt": "Schwerin’deki Mecklenburg Devlet Tiyatrosu, 2012 arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Mecklenburg State Theatre in Schwerin, archive photo from 2012",
+        "de": "Mecklenburgisches Staatstheater Schwerin, Archivfoto von 2012"
+      },
+      "image": "/assets/news/photos/schwerin-fritz-reuter-buehne-100-jahre-2026.jpg"
     }
   }
 }

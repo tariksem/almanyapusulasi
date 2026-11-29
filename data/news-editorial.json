@@ -731,6 +731,95 @@
       "source": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/wittenberg/investition-ausbau-jobs,ditsch-104.html",
       "city": "Oranienbaum-Wörlitz",
       "region": "Sachsen-Anhalt"
+    },
+    "biathlon-single-mixed-kontiolahti-2026": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-11-28",
+      "reviewBy": "2026-12-07",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 14,
+      "source": "https://www.sportschau.de/wintersport/biathlon/furioser-strelow-fuehrt-single-mixed-staffel-auf-platz-zwei,biathlon-single-mixed-staffel-100.html"
+    },
+    "freiburg-twente-conference-league-2026": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-10",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.sportschau.de/regional/swr/swr-traumtor-und-spaetes-drama-sc-freiburg-jubelt-gegen-twente-enschede-100.html",
+      "city": "Freiburg im Breisgau",
+      "region": "Baden-Württemberg"
+    },
+    "rtl-jahresrueckblick-helene-fischer-2026": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-11-25",
+      "reviewBy": "2026-12-04",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 11,
+      "source": "https://www.bunte.de/entertainment/erste-gaeste-bekannt-helene-fischer-kommt-zum-rtl-jahresrueckblick_c0d35eda-d342-46b5-a10a-efc9f86b8f81.html",
+      "expiresOn": "2026-12-04"
+    },
+    "weyhe-geothermie-lahausen-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-25",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_project_approval",
+      "priority": 12,
+      "source": "https://www.stk.niedersachsen.de/startseite/presseinformationen/klimafreundliche-warmeversorgung-fur-schule-kita-und-krippe-niedersachsen-fordert-geothermie-projekt-in-weyhe-mit-rund-784-000-euro-255580.html",
+      "city": "Weyhe",
+      "region": "Niedersachsen"
+    },
+    "uplengen-seniorendisco-2026": {
+      "state": "published",
+      "category": "İyi Haberler",
+      "topic": "good",
+      "sourceDate": "2026-11-28",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 11,
+      "source": "https://www.ndr.de/kultur/musik/partytime-in-ostfriesland-80-jaehriger-dj-rockt-die-seniorendisco,seniorendisco-100.html",
+      "city": "Uplengen",
+      "region": "Niedersachsen"
+    },
+    "hamburg-adventskranz-geschichte-2026": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "sourceDate": "2026-11-29",
+      "reviewBy": "2026-12-24",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 10,
+      "source": "https://www.ndr.de/geschichte/chronologie/adventskranz-wurde-in-hamburg-erfunden-und-hatte-24-kerzen,adventskranz1289.html",
+      "city": "Hamburg",
+      "region": "Hamburg",
+      "expiresOn": "2026-12-24"
+    },
+    "schwerin-fritz-reuter-buehne-100-jahre-2026": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-11-29",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 12,
+      "source": "https://www.ndr.de/geschichte/schauplaetze/100-jahre-fritz-reuter-buehne-stratenmusik-macht-anfang,fritzreuterbuehne130.html",
+      "city": "Schwerin",
+      "region": "Mecklenburg-Vorpommern"
     }
   }
 }

@@ -2304,6 +2304,310 @@
           "dateType": "checked"
         }
       ]
+    },
+    "biathlon-single-mixed-kontiolahti-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-28",
+      "source": "https://www.sportschau.de/wintersport/biathlon/furioser-strelow-fuehrt-single-mixed-staffel-auf-platz-zwei,biathlon-single-mixed-staffel-100.html",
+      "sourceName": "Sportschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-07",
+      "tr": {
+        "title": "Alman biatlon ikilisi Finlandiya’da ikinci oldu",
+        "description": "Marlene Fichtner ve Justus Strelow, Kontiolahti Dünya Kupası’nda tekli karma bayrak yarışında podyuma çıktı.",
+        "category": "Spor Arenası",
+        "heading": "Strelow son turda iki rakibini geçti",
+        "paragraphs": [
+          "28 Kasım’da Finlandiya’da düzenlenen yarışta İsveçli Ella Halvarsson ve Sebastian Samuelsson birinci oldu. Alman ikili finişe yalnızca 2,9 saniye geride ulaştı; Fransa üçüncü sırayı aldı.",
+          "Justus Strelow son turda önce Norveçli Sturla Holm Laegreid’i, ardından Fransız Eric Perrot’yu geçerek ikinciliği elde etti. Fichtner ile birlikte atışlarda toplam beş yedek mermi kullandılar.",
+          "Fichtner kariyerindeki ilk Dünya Kupası podyumunu yaşarken Strelow iki gün önceki bireysel yarışta da ikinci olmuştu. Sonuç, ikili için yeni sezonun olumlu başlangıcı oldu."
+        ]
+      },
+      "en": {
+        "title": "German biathlon pair takes second place in Finland",
+        "description": "Marlene Fichtner and Justus Strelow reached the podium in the single mixed relay at the Kontiolahti World Cup.",
+        "category": "Sports Arena",
+        "heading": "Strelow passes two rivals on the final lap",
+        "paragraphs": [
+          "Sweden’s Ella Halvarsson and Sebastian Samuelsson won the race in Finland on 28 November. The German pair finished just 2.9 seconds behind, with France third.",
+          "On the final lap, Justus Strelow overtook Norway’s Sturla Holm Laegreid and then France’s Eric Perrot to secure second place. Together with Fichtner, he used five spare rounds at the shooting range.",
+          "It was Fichtner’s first World Cup podium, while Strelow had also finished second in the individual race two days earlier. It marked a positive start to the season for the duo."
+        ]
+      },
+      "de": {
+        "title": "Deutsches Biathlon-Duo wird in Finnland Zweiter",
+        "description": "Marlene Fichtner und Justus Strelow erreichten beim Weltcup in Kontiolahti in der Single-Mixed-Staffel das Podium.",
+        "category": "Sportarena",
+        "heading": "Strelow überholt zwei Konkurrenten in der Schlussrunde",
+        "paragraphs": [
+          "Beim Rennen am 28. November in Finnland siegten die Schweden Ella Halvarsson und Sebastian Samuelsson. Das deutsche Duo kam nur 2,9 Sekunden später ins Ziel; Frankreich wurde Dritter.",
+          "Justus Strelow überholte in der Schlussrunde zunächst den Norweger Sturla Holm Laegreid und anschließend den Franzosen Eric Perrot. Gemeinsam mit Fichtner benötigte er am Schießstand fünf Nachlader.",
+          "Für Fichtner war es das erste Weltcup-Podium ihrer Karriere, Strelow hatte bereits zwei Tage zuvor im Einzel Platz zwei erreicht. Damit gelang dem Duo ein positiver Saisonstart."
+        ]
+      }
+    },
+    "freiburg-twente-conference-league-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.sportschau.de/regional/swr/swr-traumtor-und-spaetes-drama-sc-freiburg-jubelt-gegen-twente-enschede-100.html",
+      "sourceName": "SWR / Sportschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-10",
+      "city": "Freiburg im Breisgau",
+      "state": "Baden-Württemberg",
+      "tr": {
+        "title": "Freiburg Avrupa’da Twente’yi son dakikalarda yendi",
+        "description": "SC Freiburg, Konferans Ligi’nin dördüncü maç gününde Hollanda temsilcisi Twente karşısında 2:1 kazandı.",
+        "category": "Spor Arenası",
+        "heading": "Niklas Beste uzatmalarda galibiyeti getirdi",
+        "paragraphs": [
+          "26 Kasım’da Freiburg’da oynanan karşılaşmada Cyriaque Irié 11. dakikada ev sahibini öne geçirdi. Twente 62. dakikada Younes Taha’nın serbest vuruş golüyle eşitliği sağladı.",
+          "Son dakikalarda Freiburg lehine verilen penaltıda Matthias Ginter’in vuruşu direkten döndü. Devam eden pozisyonda Niklas Beste 90+3. dakikada galibiyet golünü attı.",
+          "Freiburg bu sonuçla turnuvada dokuz puana ulaştı ve doğrudan son 16 turuna kalma şansını güçlendirdi. 10 Aralık’ta Panathinaikos ile karşılaşması planlanıyor."
+        ]
+      },
+      "en": {
+        "title": "Freiburg beats Twente with a late European winner",
+        "description": "SC Freiburg defeated Dutch side Twente 2:1 on matchday four of the Conference League.",
+        "category": "Sports Arena",
+        "heading": "Niklas Beste seals victory in added time",
+        "paragraphs": [
+          "Cyriaque Irié put Freiburg ahead in the 11th minute of the match on 26 November. Twente equalised in the 62nd minute through a free kick from Younes Taha.",
+          "In the closing stages, Freiburg was awarded a penalty, but Matthias Ginter struck the post. In the ensuing play, Niklas Beste scored the winner in the 90th plus third minute.",
+          "The result took Freiburg to nine points in the competition and strengthened its prospects of qualifying directly for the round of 16. Its next match against Panathinaikos is scheduled for 10 December."
+        ]
+      },
+      "de": {
+        "title": "Freiburg gewinnt spät gegen Twente im Europapokal",
+        "description": "Der SC Freiburg setzte sich am vierten Spieltag der Conference League mit 2:1 gegen Twente Enschede aus den Niederlanden durch.",
+        "category": "Sportarena",
+        "heading": "Niklas Beste entscheidet das Spiel in der Nachspielzeit",
+        "paragraphs": [
+          "Cyriaque Irié brachte Freiburg am 26. November in der elften Minute in Führung. Twente glich in der 62. Minute durch einen Freistoß von Younes Taha aus.",
+          "In der Schlussphase erhielt Freiburg einen Elfmeter, doch Matthias Ginter traf den Pfosten. Im weiteren Spielverlauf erzielte Niklas Beste in der 90.+3. Minute den Siegtreffer.",
+          "Freiburg erhöhte sein Punktekonto im Wettbewerb damit auf neun und verbesserte die Chancen auf die direkte Qualifikation fürs Achtelfinale. Am 10. Dezember soll der SC gegen Panathinaikos antreten."
+        ]
+      }
+    },
+    "rtl-jahresrueckblick-helene-fischer-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-25",
+      "source": "https://www.bunte.de/entertainment/erste-gaeste-bekannt-helene-fischer-kommt-zum-rtl-jahresrueckblick_c0d35eda-d342-46b5-a10a-efc9f86b8f81.html",
+      "sourceName": "BUNTE / teleschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-04",
+      "tr": {
+        "title": "Helene Fischer RTL’nin yıl sonu yayınına katılacak",
+        "description": "3 Aralık’ta RTL’de yayınlanması planlanan 2026 değerlendirme programının ilk konukları açıklandı.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Müzik, spor ve yılın gündemi",
+        "paragraphs": [
+          "BUNTE’nin 25 Kasım tarihli haberine göre 20. sanat yılı kapsamında stadyum turnesine çıkan Helene Fischer, RTL’nin yıl sonu programında kariyerinin yeni dönemini anlatacak.",
+          "Futbolcu Lukas Podolski de aktif oyunculuk kariyerinin sonu üzerine konuşmak üzere duyurulan konuklar arasında. Laura Wontorra, Tim Mälzer ve Paul Ronzheimer programa eşlik edecek.",
+          "Steffen Hallaschka’nın sunacağı “2026! Menschen, Bilder, Emotionen” programının 3 Aralık Perşembe günü saat 20.15’te canlı yayınlanması öngörülüyor. Konuk listesi ve yayın akışı değişebilir."
+        ]
+      },
+      "en": {
+        "title": "Helene Fischer to appear on RTL’s year-in-review show",
+        "description": "The first guests have been announced for RTL’s 2026 year-in-review programme scheduled for 3 December.",
+        "category": "German entertainment and culture",
+        "heading": "Music, sport and the year’s events",
+        "paragraphs": [
+          "According to BUNTE’s report of 25 November, Helene Fischer, who marked 20 years in her career with a stadium tour, will discuss her next career chapter on the show.",
+          "Footballer Lukas Podolski is also among the announced guests and is expected to discuss the end of his playing career. Laura Wontorra, Tim Mälzer and Paul Ronzheimer will join the programme.",
+          "Hosted by Steffen Hallaschka, “2026! Menschen, Bilder, Emotionen” is scheduled to air live on Thursday, 3 December, at 20:15. The guest list and schedule may change."
+        ]
+      },
+      "de": {
+        "title": "Helene Fischer zu Gast beim RTL-Jahresrückblick",
+        "description": "Die ersten Gäste für den am 3. Dezember geplanten RTL-Jahresrückblick 2026 stehen fest.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Musik, Sport und Ereignisse des Jahres",
+        "paragraphs": [
+          "Wie BUNTE am 25. November berichtete, wird Helene Fischer, die ihr 20-jähriges Karrierejubiläum mit einer Stadiontour feierte, in der Sendung über ihre weitere Karriere sprechen.",
+          "Fußballer Lukas Podolski gehört ebenfalls zu den angekündigten Gästen und soll über das Ende seiner aktiven Laufbahn sprechen. Laura Wontorra, Tim Mälzer und Paul Ronzheimer begleiten die Sendung.",
+          "„2026! Menschen, Bilder, Emotionen“ mit Moderator Steffen Hallaschka soll am Donnerstag, 3. Dezember, um 20.15 Uhr live laufen. Änderungen bei Gästen und Sendeablauf sind möglich."
+        ]
+      }
+    },
+    "weyhe-geothermie-lahausen-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-25",
+      "source": "https://www.stk.niedersachsen.de/startseite/presseinformationen/klimafreundliche-warmeversorgung-fur-schule-kita-und-krippe-niedersachsen-fordert-geothermie-projekt-in-weyhe-mit-rund-784-000-euro-255580.html",
+      "sourceName": "Niedersächsische Staatskanzlei",
+      "legalStatus": "official_project_approval",
+      "reviewBy": "2026-12-31",
+      "city": "Weyhe",
+      "state": "Niedersachsen",
+      "tr": {
+        "title": "Weyhe’de okulların ısınması için jeotermal enerji projesi",
+        "description": "Aşağı Saksonya eyaleti, Weyhe belediyesindeki eğitim ve spor tesislerinin yeni ısıtma sistemi için yaklaşık 784 bin avro destek sağlıyor.",
+        "category": "Yerel haberler",
+        "heading": "Lahausen’de düşük sıcaklıklı ısı ağı planlanıyor",
+        "paragraphs": [
+          "Eyalet hükümeti 25 Kasım’da Lahausen’deki ilkokul, kreş, küçük çocuk bakım merkezi ve spor salonunda yer altı ısısından yararlanılacağını açıkladı. Finansman kararı ilgili belediyeye teslim edildi.",
+          "Projede her biri yaklaşık 160 metre derinliğinde 44 yer sondası ve yaklaşık 1.200 metre uzunluğunda bir boru ağı öngörülüyor. Binaların enerji verimliliğini artıran çalışmalarla ısı ihtiyacının yaklaşık yüzde 30 azaltılması hedefleniyor.",
+          "Eyalet hesaplamasına göre tesislerin karbondioksit emisyonlarının yaklaşık yüzde 81 düşürülmesi mümkün. Bu oran tamamlanmış projenin ölçümü değil, planlama öngörüsü."
+        ]
+      },
+      "en": {
+        "title": "Geothermal heating project for schools in Weyhe",
+        "description": "Lower Saxony is providing around €784,000 for new heating infrastructure serving educational and sports facilities in Weyhe.",
+        "category": "Local news",
+        "heading": "Low-temperature heat network planned in Lahausen",
+        "paragraphs": [
+          "On 25 November, the state government announced plans to use ground-source heat at the primary school, kindergarten, nursery and sports hall in Lahausen. The funding decision was presented to the municipality.",
+          "The proposal includes around 44 geothermal probes, each approximately 160 metres deep, and approximately 1,200 metres of piping. Energy-efficiency improvements to the buildings are intended to reduce heating demand by around 30 percent.",
+          "State calculations indicate that the facilities’ carbon dioxide emissions could fall by approximately 81 percent. This is a planning projection rather than a measurement of the completed project."
+        ]
+      },
+      "de": {
+        "title": "Geothermieprojekt für Schulen in Weyhe",
+        "description": "Niedersachsen fördert neue Wärmeversorgung für Bildungs- und Sporteinrichtungen in Weyhe mit rund 784.000 Euro.",
+        "category": "Regionalnachrichten",
+        "heading": "Kaltes Nahwärmenetz für Lahausen geplant",
+        "paragraphs": [
+          "Die Landesregierung kündigte am 25. November an, Grundschule, Kita, Krippe und Sporthalle in Lahausen künftig mit oberflächennaher Erdwärme zu versorgen. Der Förderbescheid wurde der Gemeinde übergeben.",
+          "Geplant sind etwa 44 Erdsonden mit jeweils rund 160 Metern Tiefe und ein Leitungsnetz von etwa 1.200 Metern. Energetische Verbesserungen der Gebäude sollen die Heizlast um etwa 30 Prozent verringern.",
+          "Nach Berechnungen des Landes könnten die Kohlendioxidemissionen des Standorts um etwa 81 Prozent sinken. Das ist eine Prognose der Planung, keine Messung eines bereits abgeschlossenen Projekts."
+        ]
+      }
+    },
+    "uplengen-seniorendisco-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-28",
+      "source": "https://www.ndr.de/kultur/musik/partytime-in-ostfriesland-80-jaehriger-dj-rockt-die-seniorendisco,seniorendisco-100.html",
+      "sourceName": "NDR",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "city": "Uplengen",
+      "state": "Niedersachsen",
+      "tr": {
+        "title": "Doğu Frizya’da 80 yaşındaki DJ yalnızlığa karşı dans buluşmaları düzenliyor",
+        "description": "Uplengen’de iki yıldır düzenlenen ücretsiz dans buluşması, ileri yaştaki katılımcıları her ay bir araya getiriyor.",
+        "category": "İyi Haberler",
+        "heading": "Eski şarkılarla yeni arkadaşlıklar",
+        "paragraphs": [
+          "NDR’nin 28 Kasım tarihli haberinde 80 yaşındaki Friedrich Renken’in gönüllü olarak müzik çaldığı Upkamer buluşma merkezi tanıtıldı. Her ayın üçüncü cuma günü düzenlenen etkinliğe genellikle 50 ila 70 kişi katılıyor.",
+          "Renken, Fiedy adıyla biliniyor ve müzikleri CD’lerden çalıyor. Katılımcılar arasında yaklaşık 55 yaşından 90 yaşına yaklaşanlara kadar insanlar bulunuyor.",
+          "Merkezde dans dışında satranç, oyun, örgü buluşmaları ve koro gibi başka sosyal etkinlikler de var. Etkinlik, yerel gönüllülüğün insanları bir araya getirebileceğini gösteriyor."
+        ]
+      },
+      "en": {
+        "title": "An 80-year-old DJ brings older people together in East Frisia",
+        "description": "A free monthly dance gathering in Uplengen has brought older participants together for two years.",
+        "category": "Good news",
+        "heading": "Old songs, new friendships",
+        "paragraphs": [
+          "NDR’s report on 28 November featured the Upkamer community centre, where 80-year-old Friedrich Renken volunteers as a DJ. The event takes place on the third Friday of each month and typically attracts 50 to 70 people.",
+          "Renken, known as Fiedy, plays music from CDs. Participants range from around age 55 to almost 90.",
+          "Beyond dance, the centre offers social activities including chess, games, knitting gatherings and a choir. The event illustrates how local volunteering can help bring people together."
+        ]
+      },
+      "de": {
+        "title": "80-jähriger DJ bringt in Ostfriesland ältere Menschen zusammen",
+        "description": "Ein kostenloser Tanztreff in Uplengen bringt seit zwei Jahren monatlich ältere Teilnehmer zusammen.",
+        "category": "Gute Nachrichten",
+        "heading": "Alte Lieder, neue Freundschaften",
+        "paragraphs": [
+          "Der NDR stellte am 28. November das Begegnungszentrum Upkamer vor, in dem der 80-jährige Friedrich Renken ehrenamtlich Musik auflegt. Der Tanztreff findet am dritten Freitag des Monats statt und zieht meist 50 bis 70 Menschen an.",
+          "Renken, genannt Fiedy, spielt Musik von CDs. Die Teilnehmer sind etwa 55 bis knapp 90 Jahre alt.",
+          "Neben dem Tanzen bietet das Zentrum unter anderem Schach, Spiel- und Stricktreffs sowie einen Chor an. Die Veranstaltung zeigt, wie ehrenamtliches Engagement Menschen vor Ort zusammenbringen kann."
+        ]
+      }
+    },
+    "hamburg-adventskranz-geschichte-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-29",
+      "source": "https://www.ndr.de/geschichte/chronologie/adventskranz-wurde-in-hamburg-erfunden-und-hatte-24-kerzen,adventskranz1289.html",
+      "sourceName": "NDR",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-24",
+      "city": "Hamburg",
+      "state": "Hamburg",
+      "tr": {
+        "title": "Advent çelenginin Hamburg’daki kökeni: İlkinde 24 mum vardı",
+        "description": "Almanya’da bugün dört mumla tanınan Noel öncesi Advent çelengi, 1839 yılında Hamburg’da farklı bir biçimde ortaya çıktı.",
+        "category": "Kahve Molası",
+        "heading": "Çocukların Noel’e kalan günleri sayması için",
+        "paragraphs": [
+          "NDR’nin 29 Kasım’da güncellediği tarihçe, ilahiyatçı Johann Hinrich Wichern’in Hamburg’daki Rauhes Haus’ta çocuklara Noel’e kaç gün kaldığını göstermek için bir araba tekerleğini mumlarla donattığını aktarıyor.",
+          "1839’daki çelenkte hafta içi günleri için 20 küçük kırmızı, Advent pazarları için dört büyük beyaz mum bulunuyordu. Günümüzün dört mumlu biçimi daha sonra yaygınlaştı.",
+          "Hamburg’daki vakıf geleneksel, her gün için mum bulunan çelengi yaşatıyor. 2026 yılında ilk Advent pazarı ile Noel arifesi arasındaki dönem için 26 mum kullanılıyor."
+        ]
+      },
+      "en": {
+        "title": "Hamburg’s Advent wreath originally had 24 candles",
+        "description": "The Advent wreath now associated with four candles emerged in a different form in Hamburg in 1839.",
+        "category": "Coffee Break",
+        "heading": "Helping children count down to Christmas",
+        "paragraphs": [
+          "In its historical article updated on 29 November, NDR recounts how theologian Johann Hinrich Wichern decorated a wagon wheel with candles at Hamburg’s Rauhes Haus to show children how many days remained until Christmas.",
+          "The wreath of 1839 included 20 small red candles for weekdays and four large white candles for Advent Sundays. The familiar four-candle version became widespread later.",
+          "The Hamburg foundation preserves the traditional wreath with a candle for each day. In 2026, it has 26 candles for the period from the first Advent Sunday to Christmas Eve."
+        ]
+      },
+      "de": {
+        "title": "Der Hamburger Adventskranz hatte ursprünglich 24 Kerzen",
+        "description": "Der heute meist vierflammige Adventskranz entstand 1839 in Hamburg in einer anderen Form.",
+        "category": "Kaffeepause",
+        "heading": "Kinder sollten die Tage bis Weihnachten zählen können",
+        "paragraphs": [
+          "In seinem am 29. November aktualisierten historischen Beitrag beschreibt der NDR, wie der Theologe Johann Hinrich Wichern im Hamburger Rauhen Haus ein Wagenrad mit Kerzen bestückte, um Kindern die verbleibenden Tage bis Weihnachten zu zeigen.",
+          "Am Kranz von 1839 befanden sich 20 kleine rote Kerzen für Werktage und vier große weiße Kerzen für die Adventssonntage. Die heute verbreitete Variante mit vier Kerzen setzte sich erst später durch.",
+          "Die Hamburger Stiftung pflegt den ursprünglichen Brauch mit einer Kerze für jeden Tag. Im Jahr 2026 trägt der Kranz für die Zeit vom ersten Adventssonntag bis Heiligabend 26 Kerzen."
+        ]
+      }
+    },
+    "schwerin-fritz-reuter-buehne-100-jahre-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-29",
+      "source": "https://www.ndr.de/geschichte/schauplaetze/100-jahre-fritz-reuter-buehne-stratenmusik-macht-anfang,fritzreuterbuehne130.html",
+      "sourceName": "NDR",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "city": "Schwerin",
+      "state": "Mecklenburg-Vorpommern",
+      "tr": {
+        "title": "Schwerin’de Fritz-Reuter-Bühne 100 yaşında",
+        "description": "Aşağı Almanca tiyatro geleneğini yaşatan Schwerin’deki profesyonel topluluğun ilk sezonu 29 Kasım 1926’da açılmıştı.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Bir asırlık sahne ve dil kültürü",
+        "paragraphs": [
+          "NDR, 29 Kasım’daki yüzüncü yıl yazısında Mecklenburg Devlet Tiyatrosu bünyesinde ilk oynanan eserin Paul Schurek’in Stratenmusik adlı komedisi olduğunu aktardı. Bu tiyatro, Hamburg’daki Ohnsorg-Theater ile birlikte ülkedeki iki profesyonel Aşağı Almanca topluluktan biri.",
+          "Topluluk ekonomik krizler, Nazi dönemi, Doğu Almanya’daki siyasi şartlar ve birleşme sonrası tiyatro sektöründeki değişimlerle karşılaştı. 1946’da yazar Fritz Reuter’in adını aldı.",
+          "Günümüzde klasik ve çağdaş Aşağı Almanca oyunların yanı sıra çocuklara yönelik yapımlar da sahneleniyor. Topluluğun bölgedeki turneleri, dilin yeni kuşaklarla buluşmasına katkıda bulunuyor."
+        ]
+      },
+      "en": {
+        "title": "Schwerin’s Fritz-Reuter-Bühne turns 100",
+        "description": "The first season of Schwerin’s professional Low German theatre ensemble opened on 29 November 1926.",
+        "category": "German entertainment and culture",
+        "heading": "A century of theatre and linguistic culture",
+        "paragraphs": [
+          "In its centenary article on 29 November, NDR recalled that the first production at the Mecklenburg State Theatre was Paul Schurek’s comedy Stratenmusik. The company is one of Germany’s two professional Low German ensembles, alongside Hamburg’s Ohnsorg-Theater.",
+          "The company faced economic crises, the Nazi era, political conditions in East Germany and changes to the theatre sector after reunification. It was named after author Fritz Reuter in 1946.",
+          "Today it stages both classic and contemporary Low German plays as well as productions for children. Its tours through the region help bring the language to new generations."
+        ]
+      },
+      "de": {
+        "title": "Schweriner Fritz-Reuter-Bühne wird 100 Jahre alt",
+        "description": "Die erste Spielzeit des professionellen niederdeutschen Ensembles in Schwerin begann am 29. November 1926.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Ein Jahrhundert Theater und Sprachkultur",
+        "paragraphs": [
+          "Der NDR erinnerte am 29. November zum Jubiläum daran, dass am Mecklenburgischen Staatstheater zuerst die Komödie Stratenmusik von Paul Schurek gespielt wurde. Die Bühne ist neben dem Hamburger Ohnsorg-Theater eines der zwei professionellen niederdeutschen Ensembles Deutschlands.",
+          "Das Ensemble erlebte Wirtschaftskrisen, die NS-Zeit, politische Bedingungen in der DDR und Veränderungen der Theaterlandschaft nach der Wiedervereinigung. Seit 1946 trägt es den Namen des Schriftstellers Fritz Reuter.",
+          "Heute stehen klassische und zeitgenössische niederdeutsche Stücke sowie Inszenierungen für Kinder auf dem Programm. Mit Gastspielen in der Region bringt das Ensemble die Sprache auch jüngeren Generationen nahe."
+        ]
+      }
     }
   },
   "revisions": {
