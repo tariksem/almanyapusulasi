@@ -32339,7 +32339,7 @@
     },
     "6e7b1206739a938d51fbd7d0": {
       "tr": "Eş ve çocukların ücretsiz GKV Familienversicherung şartlarını kontrol edin.",
-      "en": "Check the terms of the free GKV Familienversicherung for spouses and children.",
+      "en": "Check whether your spouse and children qualify for contribution-free family cover under statutory health insurance.",
       "de": "Informieren Sie sich über die Konditionen der kostenlosen GKV-Familienversicherung für Ehepartner und Kinder."
     },
     "b8a6051923e6a6494006784e": {
@@ -33710,7 +33710,7 @@
     "6e8c1dc0dd9789ccf671d6be": {
       "tr": "Make it in Germany",
       "en": "Make it in Germany",
-      "de": "Machen Sie es in Deutschland"
+      "de": "Make it in Germany"
     },
     "64819f64d5dbeab3930db45e": {
       "tr": "Blue Card düşük eşik",
@@ -34050,12 +34050,12 @@
     "3b01cdf480b251256ccd0644": {
       "tr": "Make it in Germany — EU Blue Card",
       "en": "Make it in Germany — EU Blue Card",
-      "de": "Machen Sie es in Deutschland – Blaue Karte EU"
+      "de": "Make it in Germany – Blaue Karte EU"
     },
     "ba28d7e3c5c3e1ef2c8582b4": {
       "tr": "Make it in Germany — Opportunity Card",
       "en": "Make it in Germany — Opportunity Card",
-      "de": "Machen Sie es in Deutschland – Opportunity Card"
+      "de": "Make it in Germany – Chancenkarte"
     },
     "5a3728a5b71494ee152761e0": {
       "tr": "BMAS — Sozialversicherungsrechengrößen 2026",
@@ -39675,7 +39675,7 @@
     "2f4a279ddd74b5c7ef7f96db": {
       "tr": "Make it in Germany — Engineers",
       "en": "Make it in Germany — Engineers",
-      "de": "Machen Sie es in Deutschland – Ingenieure"
+      "de": "Make it in Germany – Ingenieurberufe"
     },
     "fa97a5c1301165e0c7ca29d5": {
       "tr": "StepStone — Ingenieur/in maaş göstergesi",
@@ -39729,8 +39729,8 @@
     },
     "7fe25bff31b7caa08600e4cb": {
       "tr": "Önce Arbeitsvertrag, tarif sözleşmesi ve işyeri kurallarını kontrol edin. Yan faaliyet ana işinizi aksatmamalı, işverenle rekabet oluşturmamalı ve çalışma/koruma kurallarını ihlal etmemelidir. Sözleşme bildirim veya onay öngörüyorsa buna uyun.",
-      "en": "First check the Arbeitsvertrag, recipe agreement and workplace rules. The side activity must not disrupt your main business, must not create competition with the employer, and must not violate employment/protection rules. If the contract provides for notification or approval, comply with it.",
-      "de": "Überprüfen Sie zunächst den Arbeitsvertrag, die Rezeptvereinbarung und die Arbeitsplatzordnung. Die Nebentätigkeit darf Ihr Hauptgeschäft nicht stören, darf keine Konkurrenz zum Arbeitgeber schaffen und darf nicht gegen Beschäftigungs-/Schutzvorschriften verstoßen. Wenn der Vertrag eine Benachrichtigung oder Genehmigung vorsieht, halten Sie sich daran."
+      "en": "First check your employment contract, any collective agreement and the rules at your workplace. Your side activity must not interfere with your main job, compete with your employer or breach employment or worker protection rules. Follow any notice or approval requirements in your contract.",
+      "de": "Prüfen Sie zuerst Ihren Arbeitsvertrag, einen gegebenenfalls geltenden Tarifvertrag und die betrieblichen Regeln. Die Nebentätigkeit darf Ihre Hauptbeschäftigung nicht beeinträchtigen, Ihrem Arbeitgeber keine Konkurrenz machen und keine Arbeits- oder Schutzvorschriften verletzen. Beachten Sie vertragliche Melde- oder Genehmigungspflichten."
     },
     "720c70215f47586733ea58e2": {
       "tr": "Gewerbeanmeldung gerekir mi?",
@@ -39819,7 +39819,7 @@
     },
     "9203ac34c2287241a88e51b3": {
       "tr": "Çalışma hukuku, vergi ve oturum sonucu kişisel duruma göre değişebilir. Özellikle oturum kısıtı veya rekabet konusu varsa bireysel kontrol yapın.",
-      "en": "Labor law, tax and residence results may vary depending on personal situation. Make individual checks, especially if there is a session restriction or competition issue.",
+      "en": "The implications for employment law, tax and your residence status depend on your circumstances. Check your case individually, especially if your permit restricts side work or there may be a conflict with your employer.",
       "de": "Arbeitsrechtliche, steuerliche und aufenthaltsrechtliche Ergebnisse können je nach persönlicher Situation variieren. Führen Sie individuelle Kontrollen durch, insbesondere wenn eine Sitzungseinschränkung oder ein Wettbewerbsproblem vorliegt."
     },
     "560bb7eee8b17a4e7e7d8ad7": {
@@ -39870,7 +39870,7 @@
     "a83bda9bae454303897f5852": {
       "tr": "Son doğrulama: 6 Eylül 2026 · Make it in Germany + uni-assist",
       "en": "Last verification: September 6, 2026 · Make it in Germany + uni-assist",
-      "de": "Letzte Verifizierung: 6 September 2026 · Machen Sie es in Deutschland + uni-assist"
+      "de": "Zuletzt geprüft: 6. September 2026 · Make it in Germany und uni-assist"
     },
     "c4a29c4d448ecbd0ce3361db": {
       "tr": "Almanya'da üniversite için önce diploma/üniversiteye giriş yeterliliğinizin programa uygunluğunu, başvurunun doğrudan üniversiteye mi yoksa uni-assist/VPD üzerinden mi yapıldığını ve vize için finansman şartını kontrol edin. Türkiye'den başvurularda YKS/ÖSYM yerleştirme belgesi kritik olabilir.",
@@ -39974,18 +39974,18 @@
     },
     "cb97b8846c5d535ff6c4ce06": {
       "tr": "Öğrenci oturumuyla yılda",
-      "en": "per year with student session",
-      "de": "pro Jahr mit Studentensitzung"
+      "en": "With a student residence permit, you can work up to",
+      "de": "Mit einer Aufenthaltserlaubnis zum Studium können Sie pro Jahr bis zu"
     },
     "6f8b03b8c917b823d0e11d32": {
       "tr": "140 tam gün veya 280 yarım gün",
       "en": "140 full days or 280 half days",
-      "de": "140 ganzer Tag oder 280 halber Tag"
+      "de": "140 volle Tage oder 280 halbe Tage"
     },
     "3abbd7f5143745aa1fd01b32": {
       "tr": "çalışma ya da haftada 20 saate kadar çalışma imkânı bulunur. Bazı öğrenci yan işleri için ayrıca farklı kurallar uygulanabilir.",
-      "en": "It is possible to work up to 20 hours per week. Different rules may also apply for some student side hustles.",
-      "de": "Es ist möglich, bis zu 20 Stunden pro Woche zu arbeiten bzw. zu arbeiten. Für einige studentische Nebenbeschäftigungen können auch abweichende Regeln gelten."
+      "en": "per year or up to 20 hours per week. Separate rules may apply to some student jobs.",
+      "de": "arbeiten oder bis zu 20 Stunden pro Woche. Für bestimmte studentische Nebenbeschäftigungen können andere Regeln gelten."
     },
     "ddf4960f496fd0da9a605dc1": {
       "tr": "Başvuru sırası",
@@ -40045,7 +40045,7 @@
     "f1f90581d5fa3197e8c6f43b": {
       "tr": "Make it in Germany — Visa for studying",
       "en": "Make it in Germany — Visa for studying",
-      "de": "Machen Sie es in Deutschland – Visum für das Studium"
+      "de": "Make it in Germany – Visum zum Studium"
     },
     "55d1e4b913a9ebacf6e8b40d": {
       "tr": "uni-assist — Turkey document requirements",
@@ -40085,7 +40085,7 @@
     "e02a6aeb3277953d4d8ffde5": {
       "tr": "Almanya'da vergi beyannamesi hazırlama sırası, gerekli belgeler, zorunlu ve gönüllü beyan ayrımı ile ELSTER adımları.",
       "en": "Order of preparing a tax return in Germany, required documents, distinction between mandatory and voluntary declaration and ELSTER steps.",
-      "de": "Reihenfolge der Erstellung einer Steuererklärung in Deutschland, erforderliche Unterlagen, Unterscheidung zwischen Pflicht- und Selbstanzeige und ELSTER-Schritte."
+      "de": "Steuererklärung in Deutschland: Vorbereitung, benötigte Unterlagen, Pflichtabgabe oder freiwillige Abgabe und die Schritte in ELSTER."
     },
     "15a383cf25cfafd2d2fe72e2": {
       "tr": "Almanya'da Vergi Beyannamesi 2026",
@@ -42710,7 +42710,7 @@
     "cfeadb77dbfa241ea297c1d2": {
       "tr": "4. Oturum / statü",
       "en": "4. Residency/status",
-      "de": "4. Sitzung/Status"
+      "de": "4. Aufenthaltstitel / Aufenthaltsstatus"
     },
     "f0808e6bc1699f549c8dc176": {
       "tr": "AB dışından yeni gelenlerde müşteri tanıma sürecine göre oturum belgesi veya statüye ilişkin ek belge istenebilir.",
@@ -44109,8 +44109,8 @@
     },
     "789909e3a09672fe45aac63e": {
       "tr": "Blue Card ile süresiz oturum",
-      "en": "Indefinite session with Blue Card",
-      "de": "Unbefristete Sitzung mit Blue Card"
+      "en": "Settlement permit for EU Blue Card holders",
+      "de": "Niederlassungserlaubnis mit Blauer Karte EU"
     },
     "73734d5c8f7e46404ae6c0c2": {
       "tr": "Blue Card ve aile birleşimi",
@@ -45194,8 +45194,8 @@
     },
     "5965218d7878351df7a01704": {
       "tr": "süresiz oturum sayfasına",
-      "en": "indefinite session page",
-      "de": "Seite für unbestimmte Sitzungen"
+      "en": "settlement permit guide",
+      "de": "Ratgeber zur Niederlassungserlaubnis"
     },
     "a968bf4000706a62e658715f": {
       "tr": "En sık yapılan yanlışlar",
@@ -51934,7 +51934,7 @@
     },
     "1a53dc41a7f8f0e8a42b3243": {
       "tr": "Krankenkasse değiştirme 2026",
-      "en": "Krankenkasse replacement 2026",
+      "en": "Switching statutory health insurers in 2026",
       "de": "Krankenkassenersatz 2026"
     },
     "8ddcce1d604b04aea9d2a154": {
@@ -52964,7 +52964,7 @@
     },
     "78b58e6e2fd03b048521c01d": {
       "tr": "Familien-Tarif:",
-      "en": "Family-Recipe:",
+      "en": "Family policy:",
       "de": "Familientarif:"
     },
     "54be31738cdbb4b55e70e6fe": {
@@ -52994,12 +52994,12 @@
     },
     "c3253ad815dc6c2dbf8d1a4f": {
       "tr": "Single mı Familien-Tarif mi?",
-      "en": "Single or Familien-Recipe?",
+      "en": "Individual or family cover?",
       "de": "Single- oder Familientarif?"
     },
     "4a3900ab865caccb8bfbbb04": {
       "tr": "Tek yaşayan bir yetişkin için Single-Tarif yeterli olabilir. Çiftler ve çocuklu ailelerde Familien-Tarif avantajlı olabilir; ancak yetişkin çocukların eğitim durumu, partnerin poliçeye dahil edilme şekli ve iki ayrı poliçenin çakışması gibi ayrıntıları kontrol edin.",
-      "en": "For an adult living alone, Single-Recipe may be sufficient. Familien-Tarif may be advantageous for couples and families with children; However, check details such as adult children's educational attainment, how the partner is included in the policy, and whether two separate policies overlap.",
+      "en": "An individual policy may be enough for an adult living alone. Family cover may suit couples and families with children. Check the terms for adult children in education, how your partner is included and whether two policies would overlap.",
       "de": "Für einen alleinlebenden Erwachsenen kann ein Single-Tarif ausreichen. Für Paare und Familien mit Kindern kann ein Familientarif vorteilhaft sein; prüfen Sie jedoch Details wie den Ausbildungsstatus erwachsener Kinder, die Art der Einbeziehung des Partners in den Vertrag sowie mögliche Überschneidungen bei zwei separaten Policen."
     },
     "de30329ec051881469f966a1": {
@@ -53554,7 +53554,7 @@
     },
     "38c1f6279b7cdd43ad397784": {
       "tr": "Aile tarifinde kimlerin kapsandığı",
-      "en": "Who is included in the family recipe",
+      "en": "Who the family policy covers",
       "de": "Wer ist im Familienrezept enthalten?"
     },
     "efac52c1d1aa88fdf735f44a": {
@@ -53684,8 +53684,8 @@
     },
     "b30329186cb005abc116c00c": {
       "tr": "Yangın ve Leitungswasser standart kapsamın temel riskleri arasındadır; ayrıntılı tanımları tarifeden kontrol edin.",
-      "en": "Fire and Leitungswasser are among the main risks of standard coverage; Check the detailed descriptions from the recipe.",
-      "de": "Feuer und Leitungswasser gehören zu den Hauptrisiken der Standardversicherung; Schauen Sie sich die detaillierten Beschreibungen im Rezept an."
+      "en": "Fire and damage from water escaping from pipes are among the main risks covered by a standard policy. Check the policy terms for precise definitions.",
+      "de": "Feuer und Leitungswasserschäden zählen zu den Hauptrisiken einer Standardpolice. Prüfen Sie die genauen Definitionen in den Tarifbedingungen."
     },
     "80715aab11fe22523df4ef82": {
       "tr": "Hırsızlık ve vandalizm",
@@ -60510,7 +60510,7 @@
     "4452ae1ab3b6b531bf9be345": {
       "tr": "Verbraucherzentrale, başvuru öncesinde zaten başlamış, önerilmiş veya bilinen tedavilerin çoğu tarifede sorun yaratabileceğini vurguluyor. \"Şimdi poliçe alayım, gelecek ay implantı sigorta ödesin\" yaklaşımı genellikle çalışmaz. Sağlık soruları ve Zahnstatus doğru beyan edilmelidir.",
       "en": "Verbraucherzentrale emphasizes that treatments that have already been started, recommended or known before the application can cause problems in many recipes. The \"I'll buy a policy now, let the insurance pay for the implant next month\" approach usually doesn't work. Health questions and Zahnstatus must be declared correctly.",
-      "de": "Die Verbraucherzentrale betont, dass bereits vor der Anwendung begonnene, empfohlene oder bekannte Behandlungen bei vielen Rezepten zu Problemen führen können. Der Ansatz „Ich schließe jetzt eine Police ab und lasse die Versicherung das Implantat nächsten Monat bezahlen“ funktioniert normalerweise nicht. Gesundheitsfragen und Zahnstatus müssen korrekt angegeben werden."
+      "de": "Die Verbraucherzentrale weist darauf hin, dass in vielen Tarifen Behandlungen problematisch sind, die vor dem Antrag bereits begonnen, empfohlen oder bekannt waren. Eine heute abgeschlossene Police übernimmt deshalb in der Regel kein schon geplantes Implantat im nächsten Monat. Beantworten Sie die Gesundheitsfragen wahrheitsgemäß und geben Sie Ihren Zahnstatus korrekt an."
     },
     "06652488f7b8a58c247badda": {
       "tr": "Krankenhaus-Zusatz ne zaman anlamlı olabilir?",
@@ -61875,7 +61875,7 @@
     "83cd6a830c0df35c251fe38a": {
       "tr": "Make it in Germany — Professional drivers",
       "en": "Make it in Germany — Professional drivers",
-      "de": "Machen Sie es in Deutschland – Berufskraftfahrer"
+      "de": "Make it in Germany – Berufskraftfahrer"
     },
     "162e39465a9c03bde91a61d2": {
       "tr": "Lohnsteuerhilfeverein 2026: 1 Eylül yeni kurallar",
@@ -65794,7 +65794,7 @@
     },
     "1f64ae1b78f469775e2cf79d": {
       "tr": "Oturum ve çalışma yolu",
-      "en": "Session and work path",
+      "en": "Residence and work pathways",
       "de": "Sitzungs- und Arbeitspfad"
     },
     "398a40bc33e6bc6c61711ad1": {
@@ -66069,8 +66069,8 @@
     },
     "78ebf76155b55f5555ea391f": {
       "tr": "PKV tarif ve tekliflerini kapsam, sağlık değerlendirmesi, Selbstbehalt ve uzun vadeli maliyet üzerinden inceleme rehberi.",
-      "en": "Guide to review PKV recipes and offers based on scope, health assessment, Selbstbehalt and long-term cost.",
-      "de": "Leitfaden zur Überprüfung von PKV-Rezepten und -Angeboten anhand von Umfang, Gesundheitsbewertung, Selbstbehalt und langfristigen Kosten."
+      "en": "Compare private health insurance plans and quotes by benefits, health assessment, deductible and long-term cost.",
+      "de": "PKV-Tarife und Angebote nach Leistungsumfang, Gesundheitsprüfung, Selbstbehalt und langfristigen Kosten vergleichen."
     },
     "9c34088e793832b27ba6edd5": {
       "tr": "2026'da çalışanlar için PKV gelir sınırı nedir?",
@@ -66104,8 +66104,8 @@
     },
     "5d68e709acab36727103eb84": {
       "tr": "PKV 2026: Tarif ve Teklif Karşılaştırma Rehberi",
-      "en": "PKV 2026: Recipe and Offer Comparison Guide",
-      "de": "PKV 2026: Leitfaden zum Rezept- und Angebotsvergleich"
+      "en": "Private Health Insurance 2026: How to Compare Plans and Quotes",
+      "de": "PKV 2026: Ratgeber zum Tarif- und Angebotsvergleich"
     },
     "14fe2ae5bb7419f5ee577680": {
       "tr": "PKV tekliflerini 2026'da doğru karşılaştırın: Gesundheitsprüfung, Selbstbehalt, kapsam, Alterungsrückstellungen ve uzun vadeli toplam maliyet kontrolü.",
@@ -66224,8 +66224,8 @@
     },
     "a9983236af6f3cfcac701e66": {
       "tr": "Tarif kapsamı",
-      "en": "Recipe scope",
-      "de": "Rezeptumfang"
+      "en": "Benefits covered by the plan",
+      "de": "Leistungen des Tarifs"
     },
     "4b9e1fa971381952d7ad7ce7": {
       "tr": "Arztwahl, Krankenhaus, Psychotherapie, Hilfsmittel, Heilmittel, Zahn ve yurtdışı kapsamları tarifeler arasında ciddi farklılık gösterebilir.",
@@ -66240,7 +66240,7 @@
     "9868ea54a5d1bbedb155b49d": {
       "tr": "PKV tariflerinde yaş ilerledikçe artması beklenen sağlık harcamalarını dengelemek için Alterungsrückstellungen oluşturulur. Ancak bu mekanizma primlerin hiç artmayacağı anlamına gelmez. Verbraucherzentrale, sağlık giderleri ve aktüeryal varsayımlar değiştiğinde prim artışlarının yine de gerçekleşebildiğini vurguluyor.",
       "en": "In PKV recipes, Alterungsrückstellungen is created to offset health expenses that are expected to increase with age. However, this mechanism does not mean that premiums will not increase at all. Verbraucherzentrale emphasizes that premium increases can still occur when healthcare costs and actuarial assumptions change.",
-      "de": "In PKV-Rezepten werden Altersrückstellungen geschaffen, um Gesundheitsausgaben auszugleichen, die mit zunehmendem Alter voraussichtlich steigen werden. Dieser Mechanismus bedeutet jedoch nicht, dass die Prämien überhaupt nicht steigen. Die Verbraucherzentrale betont, dass es dennoch zu Prämienerhöhungen kommen kann, wenn sich Gesundheitskosten und versicherungsmathematische Annahmen ändern."
+      "de": "PKV-Tarife bilden Alterungsrückstellungen, um die mit dem Alter voraussichtlich steigenden Gesundheitsausgaben abzufedern. Die Verbraucherzentrale weist darauf hin, dass Beiträge dennoch steigen können, wenn sich Gesundheitskosten und versicherungsmathematische Annahmen ändern."
     },
     "37a9eb0f417921e377f48861": {
       "tr": "Şirket değiştirirken Alterungsrückstellungen'ın tamamı her zaman taşınamaz. Özellikle uzun süredir aynı şirkette olan kişiler için sırf yeni şirketin başlangıç primi düşük diye geçiş yapmak uzun vadede dezavantaj yaratabilir.",
@@ -66399,8 +66399,8 @@
     },
     "3b4f6e7e99bfcb4858ae2af7": {
       "tr": "Verbraucherzentrale — PKV şirket/tarif değişimi",
-      "en": "Verbraucherzentrale — PKV company/recipe change",
-      "de": "Verbraucherzentrale – PKV-Firmen-/Rezeptwechsel"
+      "en": "Verbraucherzentrale — switching private health insurers or plans",
+      "de": "Verbraucherzentrale – Wechsel des PKV-Anbieters oder Tarifs"
     },
     "b46b6bd0991862bf2152e505": {
       "tr": "GKV ve PKV temel karşılaştırması →",
@@ -71239,8 +71239,8 @@
     },
     "a471b368068fc0451ba02efb": {
       "tr": "Hayır. Bu, özellikle 2026 öğrenci vizesi için kullanılan tutardır. Kalış amacına göre gereken aylık miktar değişir. Örneğin 2026'da üniversite yeri arama veya bazı iş/eğitim arama amaçlarında Make it in Germany",
-      "en": "No. This is the amount used specifically for the 2026 student visa. The required monthly amount varies depending on the purpose of stay. For example, when looking for a university place or some job/education purposes in 2026, Make it in Germany",
-      "de": "Nein. Dies ist der Betrag, der speziell für das Studentenvisum 2026 verwendet wird. Der erforderliche monatliche Betrag variiert je nach Aufenthaltszweck. Zum Beispiel bei der Suche nach einem Studienplatz oder einem Arbeits-/Ausbildungszweck auf 2026 Machen Sie es in Deutschland"
+      "en": "No. This amount applies specifically to the student visa in 2026. How much you need per month depends on the purpose of your stay. In 2026, for a search for a university place or certain job or training searches, Make it in Germany lists a requirement of",
+      "de": "Nein. Dieser Betrag gilt insbesondere für das Visum zum Studium im Jahr 2026. Der erforderliche Monatsbetrag hängt vom Aufenthaltszweck ab. Für die Studienplatzsuche oder bestimmte Aufenthalte zur Arbeits- oder Ausbildungssuche nennt Make it in Germany für 2026"
     },
     "4aef1f1925ce20d91fd8a15e": {
       "tr": "1.091 € aylık",
@@ -71249,8 +71249,8 @@
     },
     "b47801a3d6c7f91c82e32eb5": {
       "tr": "finansman seviyesini gösterir. Mesleki eğitimde ise okul veya işletme eğitimi ve alınan Ausbildungsvergütung'a göre başka kurallar uygulanır. Bu nedenle önce vize türünüzü belirleyin, sonra ilgili resmî sayfadaki güncel finansman tutarını kontrol edin.",
-      "en": "Indicates the level of financing. For vocational training, other rules apply depending on the school or business training and the Ausbildungsvergütung received. Therefore, first determine your visa type, then check the current financing amount on the relevant official page.",
-      "de": "Gibt die Höhe der Finanzierung an. Für die Berufsausbildung gelten je nach schulischer oder kaufmännischer Ausbildung und der erhaltenen Ausbildungsvergütung andere Regelungen. Bestimmen Sie daher zunächst Ihren Visumtyp und überprüfen Sie dann den aktuellen Finanzierungsbetrag auf der entsprechenden offiziellen Seite."
+      "en": "to cover living costs. Vocational training follows different rules depending on whether it is school-based or company-based and what training remuneration you receive. Identify your visa type first, then check the current funding requirement on the relevant official page.",
+      "de": "als Finanzierungsbetrag. Bei der Berufsausbildung gelten andere Regeln, je nachdem, ob sie schulisch oder betrieblich ist und welche Ausbildungsvergütung Sie erhalten. Klären Sie zuerst Ihre Visumkategorie und prüfen Sie dann den aktuellen Betrag auf der zuständigen offiziellen Seite."
     },
     "380dd64237026b4ffd783811": {
       "tr": "Sperrkonto nasıl çalışır?",
@@ -71350,12 +71350,12 @@
     "e0b8a4e147f606ce411ca591": {
       "tr": "Make it in Germany — öğrenci vizesi 2026",
       "en": "Make it in Germany — student visa 2026",
-      "de": "Machen Sie es in Deutschland – Studentenvisum 2026"
+      "de": "Make it in Germany – Visum zum Studium 2026"
     },
     "25f6db47c753041b7d694bd9": {
       "tr": "Make it in Germany — 2026 yaşam gideri kanıtı tablosu",
       "en": "Make it in Germany — 2026 living expenses proof table",
-      "de": "Machen Sie es in Deutschland – 2026 Tabelle zum Nachweis der Lebenshaltungskosten"
+      "de": "Make it in Germany – Übersicht zum Nachweis des Lebensunterhalts 2026"
     },
     "d94970f0383fac8d0653e0b4": {
       "tr": "Para yatırmadan önce kendi vize kategoriniz için ilgili Alman dış temsilciliğinin veya Consular Services Portal'ın istediği güncel tutarı kontrol edin.",
@@ -71994,8 +71994,8 @@
     },
     "17e473745c616e0972f9e2e2": {
       "tr": "Çalışanlar için başlıca zorunlu beyan durumları.",
-      "en": "The main mandatory declaration situations for employees.",
-      "de": "Die wichtigsten Meldepflichtsituationen für Arbeitnehmer."
+      "en": "The main reasons employees may have to file a tax return.",
+      "de": "Die wichtigsten Fälle, in denen Beschäftigte eine Steuererklärung abgeben müssen."
     },
     "d089bac891b05adff187b194": {
       "tr": "Kimler Vermeli?",
@@ -77150,7 +77150,7 @@
     "9ae219b7aa6dddef02dfed3d": {
       "tr": "Belgeler, hazırlık ve zorunlu–gönüllü beyan ayrımı.",
       "en": "Documents, preparation and mandatory-voluntary declaration distinction.",
-      "de": "Dokumente, Vorbereitung und Unterscheidung zwischen Pflicht- und Selbstanzeige."
+      "de": "Unterlagen, Vorbereitung und der Unterschied zwischen Pflichtabgabe und freiwilliger Abgabe."
     },
     "0fc9e00b91d15cd587de22df": {
       "tr": "Vergi İçerikleri",

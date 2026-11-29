@@ -18,6 +18,14 @@ Beş katalog rotasında Türkçe kaynak metin, EN/DE başlıklar ve gövde metni
 
 PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tutuldu. Diğer rotalar, ortak arayüz ifadeleri, beyan metinleri ve önceki doğrulama tarihleri mevcut durumlarıyla kayıtta yer alıyor. Tablodaki kaynaklar düzeltilen terim ve cümlelerin kontrolünü destekler. Her sayfadaki bütün hukuki ve sayısal iddiaların yeniden doğrulanması P4 kapsamındadır.
 
+### P3 hedefli terim taraması
+
+182 katalog rotasında kullanılan 9.412 benzersiz girdi, Türkçe kaynakla karşılaştırılarak seçili yanlış çeviri kalıpları açısından tarandı. Oturum ve çalışma hakkı, sigorta tarifleri, vergi beyanı ve resmî kurum adları üzerinde 44 eşleşme bağlam içinde incelendi. 21 rotaya yansıyan 36 girdide toplam 49 EN/DE terim veya cümle düzeltmesi hazırlandı. Bu çalışma sayfanın tamamının incelendiğini göstermez. Aşağıdaki kuyruk satırları sayfa düzeyindeki kapsamı gösterir.
+
+- Oturum ve çalışma: “session” ve “Sitzung” yerine uygun oturum terimi, “recipe agreement” yerine “collective agreement / Tarifvertrag”. [§ 18c AufenthG](https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html), [Make it in Germany — Study and Work](https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany/work), [BMAS — Arbeitsrecht](https://www.bmas.de/SharedDocs/Downloads/DE/Publikationen/a711-arbeitsrecht.pdf?__blob=publicationFile&v=1).
+- Sigortalar: “recipe / Rezept” yerine poliçe veya tarife, sağlık sigortası değişiminde “switching statutory health insurers”. [BMG — Wechsel zwischen Krankenkassen](https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/wahl-und-wechsel-der-krankenkasse), [BMG — Private Krankenversicherung](https://www.bundesgesundheitsministerium.de/private-krankenversicherung), [BaFin — Versicherungen](https://www.bafin.de/SharedDocs/Downloads/DE/Broschuere/dl_b_versicherungen_leichte_sprache.pdf?__blob=publicationFile&v=6).
+- Vergi ve resmî kaynaklar: “Selbstanzeige” yerine “freiwillige Abgabe”. “Make it in Germany” kurum adı olarak korundu. [§ 46 EStG](https://www.gesetze-im-internet.de/estg/__46.html), [Make it in Germany](https://www.make-it-in-germany.com/).
+
 | Öncelik | URL | Katalog | Durum |
 |---|---|---|---|
 | 1 | https://almanyapusulasi.de/de/aile-birlesimi/ | hayır | incelenmedi |
