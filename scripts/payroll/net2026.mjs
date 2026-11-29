@@ -31,7 +31,8 @@ export function calculateNet2026(o){
  const gross=o.grossCents,rvBase=Math.min(gross,LIMITS.rvAvCents),kvBase=Math.min(gross,LIMITS.kvPvCents);
  const rv=contribution(rvBase,9300),av=contribution(rvBase,1300);
  const kv=contribution(kvBase,7300)+contribution(kvBase,5*o.extraRateHundredths);
- const pv=contribution(kvBase,(o.saxonEmployment?2300:1800)+(o.childlessSurcharge?600:0)-250*o.pvDiscountCount);
+ // GKV-Spitzenverband 31 March 2025, section 3.3: permitted two-step rounding.
+ const pv=contribution(kvBase,o.saxonEmployment?2300:1800)+contribution(kvBase,o.childlessSurcharge?600:0)-contribution(kvBase,250*o.pvDiscountCount);
  const tax=wageTax2026(o),social=rv+av+kv+pv;
  return {...tax,rvCents:rv,avCents:av,kvCents:kv,pvCents:pv,socialCents:social,netCents:gross-social-tax.wageTaxCents-tax.soliCents-tax.churchCents};
 }
