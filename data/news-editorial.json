@@ -584,6 +584,46 @@
       "legalStatus": "reported_event",
       "priority": 9,
       "source": "https://www.zdfheute.de/video/kulturzeit/filmtipp-drei-kameradinnen-100.html"
+    },
+    "magdeburg-stadtradeln-2026-ergebnisse": {
+      "state": "published",
+      "category": "İyi Haberler",
+      "topic": "good",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.magdeburg.de/B%C3%BCrger-Stadt/Aktuelles-Presse/Pressemeldungen/Erfolgreiche-Radlerinnen-und-Radler-des-Stadtradelns-2026-geehrt.php?FID=698.56317.1&ModID=255",
+      "city": "Magdeburg",
+      "region": "Sachsen-Anhalt"
+    },
+    "erfurt-life-ticker-fotojournalismus-2026": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "sourceDate": "2026-11-28",
+      "reviewBy": "2027-01-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.mdr.de/nachrichten/thueringen/mitte-thueringen/erfurt/life-ticker-ausstellung-foto-kunst%2Clifeticker-kultur-news-100.html",
+      "city": "Erfurt",
+      "region": "Thüringen",
+      "expiresOn": "2027-02-21"
+    },
+    "kiel-univercell-batteriefabrik-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-09",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.tagesschau.de/inland/regional/schleswigholstein/batteriehersteller-univercell-eroeffnet-standort-in-kiel-moorsee%2Cregionkielnews-3208.html",
+      "city": "Kiel",
+      "region": "Schleswig-Holstein"
     }
   }
 }

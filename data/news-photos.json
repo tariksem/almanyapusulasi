@@ -620,6 +620,48 @@
         "de": "Kinosaal, Symbolfoto; keine Filmszene"
       },
       "image": "/assets/news/photos/drei-kameradinnen-kinostart-2026.jpg"
+    },
+    "magdeburg-stadtradeln-2026-ergebnisse": {
+      "file": "Magdeburg Am Dom.JPG",
+      "author": "Greifen",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Magdeburg_Am_Dom.JPG",
+      "image": "/assets/news/photos/magdeburg-stadtradeln-2026-ergebnisse.jpg",
+      "alt": "Magdeburg kent merkezindeki Am Dom sokağı, arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Am Dom street in central Magdeburg, archival photograph",
+        "de": "Straße Am Dom in der Magdeburger Innenstadt, Archivfoto"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "erfurt-life-ticker-fotojournalismus-2026": {
+      "file": "Erfurt 2026-10-16 03 Ausstellungen im Haus „Zum Roten Ochsen“ (Kunsthalle Erfurt) am Fischmarkt.jpg",
+      "author": "Ousw",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Erfurt_2026-10-16_03_Ausstellungen_im_Haus_%E2%80%9EZum_Roten_Ochsen%E2%80%9C_(Kunsthalle_Erfurt)_am_Fischmarkt.jpg",
+      "image": "/assets/news/photos/erfurt-life-ticker-fotojournalismus-2026.jpg",
+      "alt": "Erfurt Kunsthalle’nin Fischmarkt’taki tarihi binası, Ekim 2026 arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Historic Kunsthalle Erfurt building on Fischmarkt, archival photograph from October 2026",
+        "de": "Historisches Gebäude der Kunsthalle Erfurt am Fischmarkt, Archivfoto vom Oktober 2026"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "kiel-univercell-batteriefabrik-2026": {
+      "file": "Harbour in Kiel 2026-08 DE-SH.jpg",
+      "author": "Kaap bij Sneeuw",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Harbour_in_Kiel_2026-08_DE-SH.jpg",
+      "image": "/assets/news/photos/kiel-univercell-batteriefabrik-2026.jpg",
+      "alt": "Kiel limanı, Ağustos 2026 şehir fotoğrafı; fabrika tesisi değil",
+      "altI18n": {
+        "en": "Kiel harbour, city photograph from August 2026; not the factory site",
+        "de": "Kieler Hafen, Stadtaufnahme vom August 2026; nicht das Werksgelände"
+      },
+      "licenseVerifiedOn": "2026-11-29"
     }
   }
 }
