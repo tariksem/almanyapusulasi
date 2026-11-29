@@ -199,6 +199,8 @@ jobs:
         run: |
           python scripts/normalize-hreflang.py dist --apply
           python scripts/normalize-hreflang.py dist
+          python scripts/test-validate-release-quality.py
+          python scripts/validate-release-quality.py dist
 
       - name: Verify and stamp production news bundle
         run: node scripts/verify-news-release.mjs bundle
