@@ -24,7 +24,7 @@ function curatedRoutes(){
 }
 function bulkRoutes(){
  if(!fs.existsSync(BULK_CATALOG))return [];
- const catalog=JSON.parse(fs.readFileSync(BULK_CATALOG,'utf8'));
+ const catalog=require('./load-bulk-translation-catalog.js')();
  return Object.keys(catalog.pages||{}).map(route=>{
   if(!/^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(route))throw Error('Invalid bulk translation route: '+route);
   return route;

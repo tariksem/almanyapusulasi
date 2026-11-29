@@ -48,7 +48,7 @@ for(const file of files.filter(f=>f==='index.html'||f.endsWith('/index.html'))){
 }
 pages.sort((a,b)=>a.url.localeCompare(b.url));
 function classify(p){
-  if(p.path.startsWith('/haberler/'))return 'news';
+  if(/^\/(?:en\/|de\/)?haberler\//.test(p.path))return 'news';
   if(memberships.has(p.url))return memberships.get(p.url);
   if(/hesaplayici|araci|motoru|kontrolu|planlayici|kontrol-paneli/.test(p.path))return 'tools';
   if(/karsilastirma|versicherung|strom|internet-tarife|girokonto|kredit/.test(p.path))return 'commercial';
@@ -99,14 +99,13 @@ if(activeNews.length){
   const hasFeature=featurePattern.test(archive);
   const archiveCards=activeNews.slice(hasFeature?1:0).map(n=>'<a class="news-card" href="'+new URL(n.url).pathname+'">'+photoCard(n)+'<div class="news-card-body"><div class="news-meta"><span class="news-tag">'+escape(n.category)+'</span><time datetime="'+n.date.slice(0,10)+'">'+formatNewsDate(n)+'</time></div><h3>'+escape(n.title)+'</h3><p>'+escape(n.description)+'</p><span class="news-read">Haberi oku →</span></div></a>').join('');
   if(!archivePattern.test(archive))throw new Error('News archive list markup not found');
-  const archiveSection='<section class="section news-archive" id="arsiv"><div class="container"><div class="section-header"><span class="section-label">Haber arşivi</span><h2>Geçmiş duyurular ve yeniden doğrulama bekleyen haberler</h2><p>Süresi dolmuş haberler tarihsel kayıt olarak korunur. Kontrol bekleyenler güncel haber olarak önerilmez.</p></div><div class="news-grid">'+archiveNews.map(n=>{const e=editorialState(n);const label=e.state==='review'?'Güncellik kontrolü bekliyor':'Arşiv · Süresi doldu';return '<a class="news-card" href="'+new URL(n.url).pathname+'">'+photoCard(n)+'<div class="news-card-body"><div class="news-meta"><span class="news-tag">'+escape(label)+'</span><time datetime="'+n.date.slice(0,10)+'">'+formatNewsDate(n)+'</time></div><h3>'+escape(n.title)+'</h3><p>'+escape(n.description)+'</p><span class="news-read">Arşiv kaydını oku →</span></div></a>'}).join('')+'</div></div></section>';
   let refreshed=hasFeature?archive.replace(featurePattern,(_,a,b)=>a+featuredBody+b):archive;
-  refreshed=refreshed.replace(archivePattern,(_,a,b)=>a+archiveCards+b).replace(/<section class="section news-archive" id="arsiv">[\s\S]*?<\/section>/,'').replace('<section class="section"><div class="container"><div class="section-header"><span class="section-label">Haberden karara</span>',archiveSection+'<section class="section"><div class="container"><div class="section-header"><span class="section-label">Haberden karara</span>');
-  if(!refreshed.includes('id="arsiv"'))throw new Error('Archive insertion failed');
+  refreshed=refreshed.replace(archivePattern,(_,a,b)=>a+archiveCards+b).replace(/<section class="section news-archive" id="arsiv">[\s\S]*?<\/section>/,'');
+  if(refreshed.includes('id="arsiv"'))throw new Error('Public archive must not be rendered');
   if(!refreshed.includes('href="'+new URL(featured.url).pathname+'"'))throw new Error('News archive latest article missing');
   fs.writeFileSync('haberler/index.html',refreshed);
   const items=activeNews.map(n=>'<item><title>'+escape(n.title)+'</title><link>'+escape(n.url)+'</link><guid isPermaLink="true">'+escape(n.url)+'</guid><pubDate>'+new Date(n.date).toUTCString()+'</pubDate><category>'+escape(n.category)+'</category><description>'+escape(n.description)+'</description></item>').join('\n');
-  fs.writeFileSync('rss.xml','<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Almanya Pusulası — Haberler</title><link>'+SITE+'/haberler/</link><description>Almanya’daki Türkleri ilgilendiren seçilmiş gelişmeler.</description><language>tr</language><lastBuildDate>'+new Date(activeNews[0].date).toUTCString()+'</lastBuildDate>\n'+items+'\n</channel></rss>\n');
+  fs.writeFileSync('rss.xml','<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Almanya Pusulası — Haberler</title><link>'+SITE+'/haberler/</link><description>Almanya’dan seçilmiş ve doğrulanmış güncel haberler.</description><language>tr</language><lastBuildDate>'+new Date(activeNews[0].date).toUTCString()+'</lastBuildDate>\n'+items+'\n</channel></rss>\n');
 }
 fs.writeFileSync('scripts/redirect-map.json',JSON.stringify(Object.fromEntries(redirects),null,2)+'\n');
 console.log('Generated '+pages.length+' unique sitemap URLs, '+activeNews.length+' active news, '+archiveNews.length+' archive/review items.');

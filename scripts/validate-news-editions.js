@@ -17,7 +17,7 @@ assert.equal(metaDescription(`<meta name="description" content="Kasım'da karar 
 assert.equal(metaDescription(`<meta content='Quoted "text" inside description' name='description'>`),
   'Quoted "text" inside description');
 for(const id of ['arbeitsrechtspaket-2026-befristung','rentenbericht-2026-beitrag-2027','elterngeld-reform-2027-entwurf','deutschlandticket-2027-preis','sozialversicherung-grenzen-2027'])assert.ok(data.items[id],id+' previously reviewed edition missing');
-const officialDomains=new Set(['www.bundesregierung.de','www.bundestag.de','www.bmas.de','www.bundesgesundheitsministerium.de','www.arbeitsagentur.de','www.berlin.de','frankfurt.de','www.stuttgart.de','www.stadt-koeln.de']);
+const officialDomains=new Set(['www.bundesregierung.de','www.bundestag.de','www.bmas.de','www.bundesgesundheitsministerium.de','www.arbeitsagentur.de','www.berlin.de','frankfurt.de','www.stuttgart.de','www.stadt-koeln.de','digitalfunk.hessen.de','www.mvg.de']);
 const reportDomains=new Set(['www.sportschau.de']);
 for(const [slug,story] of Object.entries(data.items)){
   assert.match(slug,/^[a-z0-9-]+$/);
@@ -34,7 +34,8 @@ for(const [slug,story] of Object.entries(data.items)){
   const hostname=new URL(story.source).hostname;
   assert.ok(officialDomains.has(hostname)||(story.format==='report'&&story.legalStatus==='reported_event'&&reportDomains.has(hostname)),slug+' lacks approved primary or reporting source');
   if(story.format==='report'){
-    assert.match(story.sourceDate,/^2026-11-(0[1-9]|1[0-9]|2[0-9])$/);
+    assert.match(story.sourceDate,/^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(story.sourceDate<=story.published,slug+' source date is after publication');
     assert.ok(story.sourceName&&story.reviewBy>=story.sourceDate);
     if(story.city)assert.ok(story.state&&status.city===story.city&&status.region===story.state);
   }

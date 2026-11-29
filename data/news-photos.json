@@ -294,6 +294,76 @@
         "de": "Reichstagsgebäude in Berlin, Archivfoto"
       },
       "licenseVerifiedOn": "2026-11-29"
+    },
+    "integrationsbericht-2026-bildung-arbeit": {
+      "file": "Meeting at the Cafe (Unsplash).jpg",
+      "author": "rawpixel.com",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Meeting_at_the_Cafe_(Unsplash).jpg",
+      "image": "/assets/news/photos/integrationsbericht-2026-bildung-arbeit.jpg",
+      "alt": "Masada konuşan insanlar, temsili fotoğraf",
+      "altI18n": {
+        "en": "People talking at a table, illustrative photograph",
+        "de": "Menschen im Gespräch am Tisch, Symbolfoto"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "verbraucherkredite-bnpl-november-2026": {
+      "file": "Budżet domowy.jpg",
+      "author": "AlexanderStein / Pixabay",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Bud%C5%BCet_domowy.jpg",
+      "image": "/assets/news/photos/verbraucherkredite-bnpl-november-2026.jpg",
+      "alt": "Hesap makinesi üzerindeki küçük ev modeli, temsili fotoğraf",
+      "altI18n": {
+        "en": "Small model house on a calculator, illustrative photograph",
+        "de": "Kleines Hausmodell auf einem Taschenrechner, Symbolfoto"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "agit-kabayel-wbc-duesseldorf-2026": {
+      "file": "Boxing ring1.jpg",
+      "author": "Kyakwera",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Boxing_ring1.jpg",
+      "image": "/assets/news/photos/agit-kabayel-wbc-duesseldorf-2026.jpg",
+      "alt": "Boks ringi, karşılaşmadan olmayan temsili fotoğraf",
+      "altI18n": {
+        "en": "Boxing ring, illustrative photograph not from the bout",
+        "de": "Boxring, Symbolfoto, nicht vom Kampf"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "hessischer-kulturpreis-2026": {
+      "file": "Books in Library.jpg",
+      "author": "MBERABAHIZI",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Books_in_Library.jpg",
+      "image": "/assets/news/photos/hessischer-kulturpreis-2026.jpg",
+      "alt": "Kütüphanede kitap rafları, kültür haberi için temsili fotoğraf",
+      "altI18n": {
+        "en": "Library bookshelves, illustrative photograph for cultural reporting",
+        "de": "Bücherregale in einer Bibliothek, Symbolfoto zur Kulturnachricht"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "muenchen-christkindltram-2026": {
+      "file": "Muefraunh19tram2110102026vr.jpg",
+      "author": "Fentriss",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Muefraunh19tram2110102026vr.jpg",
+      "image": "/assets/news/photos/muenchen-christkindltram-2026.jpg",
+      "alt": "Münih’te tramvay, Ekim 2026 arşiv fotoğrafı (Noel seferi değil)",
+      "altI18n": {
+        "en": "Tram in Munich, archival photograph from October 2026 (not the Christmas service)",
+        "de": "Tram in München, Archivfoto vom Oktober 2026 (nicht die Christkindltram)"
+      },
+      "licenseVerifiedOn": "2026-11-29"
     }
   }
 }

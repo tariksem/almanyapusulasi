@@ -18,6 +18,9 @@ for(const lang of ['tr','en','de']){
   assert.ok(fs.existsSync(href.slice(1)+'index.html'),lang+': broken link '+href);
  }
  for(const href of featured)assert.ok(portal.includes(href),lang+': homepage mismatch');
+ const search=home.match(/<script type="application\/json" id="ap-news-search">([\s\S]*?)<\/script>/);
+ assert.ok(search,lang+': missing news search payload');
+ assert.deepEqual(JSON.parse(search[1]).map(x=>x.url),portal,lang+': news search index differs from portal');
  const ids=portal.map(h=>h.split('/').filter(Boolean).at(-1));
  const selected=featured.map(h=>h.split('/').filter(Boolean).at(-1));
  if(baseline)assert.deepEqual({ids,selected},baseline);else baseline={ids,selected};

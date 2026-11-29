@@ -21,7 +21,7 @@ for(const route of turkishOnlyRoutes){
 const expected=sourcePaths({translationsOnly:true}).filter(path=>path!=='/'&&!curated.has(routeFromPath(path))).map(routeFromPath).sort();
 const actual=Object.keys(pages).sort();
 assert.deepEqual(actual,expected,'Bulk catalog must exactly cover the source inventory left after curated translations');
-assert.equal(actual.length,185,'The verified backlog changed; review inventory instead of silently changing the denominator');
+assert.equal(actual.length,185-require('./news-retirements.js').routes.length,'The verified backlog changed; review inventory instead of silently changing the denominator');
 assert.equal(publishedRouteSet.size,curatedRoutes().length+actual.length,
   'Every curated and bulk route must be unique and publish exactly once');
 

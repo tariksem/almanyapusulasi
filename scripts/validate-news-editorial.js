@@ -29,4 +29,17 @@ for(const [slug,e] of Object.entries(data.items)){
   for(const [name,html] of [['hub',hub],['home',home],['RSS',rss]])assert.ok(!html.includes(href),slug+': excluded story in '+name);
  }
 }
+const {routes:retiredRoutes}=require('./news-retirements.js');
+const sitemaps=fs.readdirSync('.').filter(f=>/^sitemap-.*\.xml$/.test(f)).map(f=>fs.readFileSync(f,'utf8'));
+for(const route of retiredRoutes){
+ const id=route.split('/').at(-1);
+ assert.ok(!data.items[id],route+' still has public editorial entry');
+ for(const prefix of ['','en/','de/']){
+   assert.ok(!fs.existsSync(prefix+route+'/index.html'),prefix+route+' retired article still on disk');
+   for(const input of ['rss.xml',prefix+'index.html',prefix+'haberler/index.html']){
+     assert.ok(!fs.readFileSync(input,'utf8').includes('/'+prefix+route+'/'),route+' retired link remains in '+input);
+   }
+   assert.ok(!sitemaps.some(s=>s.includes('https://almanyapusulasi.de/'+prefix+route+'/')),route+' retired URL still indexed');
+ }
+}
 console.log('News editorial QA: '+active+' live, '+archived+' archived, '+review+' under review as of '+asOf);

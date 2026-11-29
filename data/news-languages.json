@@ -722,6 +722,222 @@
           "Aus dem Gesamtvolumen ergeben sich nicht automatisch Änderungen einzelner Sozialleistungen oder Steuern. Für Haushalte sind die jeweiligen gesetzlichen Regelungen und ihre Inkrafttretensdaten maßgeblich."
         ]
       }
+    },
+    "integrationsbericht-2026-bildung-arbeit": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-11",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/integrationsbericht-kabinett-2459076",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "official_report",
+      "reviewBy": "2026-12-20",
+      "tr": {
+        "title": "Entegrasyon raporu: Eğitimde ilerleme, iş hayatında eşitsizlikler sürüyor",
+        "description": "11 Kasım’da sunulan rapor, göçmenlerin çocuklarının eğitim ve istihdamda ilerleme kaydettiğini; bazı grupların hâlâ engellerle karşılaştığını gösteriyor.",
+        "category": "Göç ve vatandaşlık",
+        "heading": "Raporun iki yönü",
+        "paragraphs": [
+          "Federal hükümetin 15. entegrasyon raporu, eğitimden iş hayatına, barınmadan toplumsal katılıma kadar 14 alanı inceliyor. Göç edenlerin çocuklarının ebeveynlerine göre daha yüksek eğitim düzeylerine ulaştığı belirtiliyor.",
+          "Ancak özellikle göç etmiş kadınlar için eğitim, mesleki fırsatlar ve toplumsal yaşama katılımda eşitsizlikler devam ediyor. Rapor, iş yerindeki sosyal temasların ve mesleki dil kurslarının önemini vurguluyor.",
+          "2025 yılında Almanya’da 21,8 milyon göç geçmişine sahip kişi yaşıyordu. Bu nüfusun sağlık, bakım, ulaşım ve konaklama gibi sektörlerde iş gücünün korunmasına katkısı da raporda yer alıyor."
+        ]
+      },
+      "en": {
+        "title": "Integration report: progress in education, barriers remain at work",
+        "description": "The report presented on 11 November identifies progress among immigrants’ children in education and employment, while some groups still face barriers.",
+        "category": "Migration and citizenship",
+        "heading": "Two sides of the report",
+        "paragraphs": [
+          "Germany’s 15th federal integration report examines 14 fields, ranging from education and employment to housing and participation. It finds that immigrants’ children achieve higher qualifications than their parents.",
+          "Barriers in education, career opportunities and participation remain, particularly for women who immigrated themselves. The report underlines the role of social contact in workplaces and vocational language courses.",
+          "In 2025, Germany had 21.8 million residents with an immigration history. The report also describes their contribution to maintaining the workforce in sectors such as health, care, transport and hospitality."
+        ]
+      },
+      "de": {
+        "title": "Integrationsbericht: Fortschritte bei Bildung, Hürden im Beruf bleiben",
+        "description": "Der am 11. November vorgelegte Bericht zeigt Fortschritte bei Bildung und Beruf der Nachkommen Eingewanderter, aber auch fortbestehende Hürden für einige Gruppen.",
+        "category": "Migration und Einbürgerung",
+        "heading": "Zwei Seiten des Berichts",
+        "paragraphs": [
+          "Der 15. Integrationsbericht des Bundes betrachtet 14 Themenfelder von Bildung und Arbeit bis zu Wohnen und Teilhabe. Nachkommen Eingewanderter erreichen demnach höhere Bildungsabschlüsse als ihre Eltern.",
+          "Insbesondere für selbst eingewanderte Frauen bestehen weiterhin Hürden bei Bildung, Berufschancen und gesellschaftlicher Teilhabe. Der Bericht betont die Rolle von Kontakten am Arbeitsplatz und Berufssprachkursen.",
+          "2025 lebten 21,8 Millionen Menschen mit Einwanderungsgeschichte in Deutschland. Der Bericht beschreibt auch ihren Beitrag zur Fachkräftesicherung unter anderem in Gesundheit, Pflege, Verkehr und Gastgewerbe."
+        ]
+      }
+    },
+    "verbraucherkredite-bnpl-november-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-20",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/schutz-kreditvertraege-2382528",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "in_force",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Sonra öde alışverişlerinde tüketici hakları genişledi",
+        "description": "20 Kasım’dan itibaren 200 avroya kadar küçük krediler, faizsiz krediler ve şimdi al sonra öde modelleri yeni koruma kurallarına dahil.",
+        "category": "Tüketici ve fırsatlar",
+        "heading": "Alışveriş yaparken ne değişti?",
+        "paragraphs": [
+          "Almanya’da tüketici kredisi kuralları Avrupa Birliği direktifi doğrultusunda genişletildi. 20 Kasım’da yürürlüğe giren düzenleme ile daha önce kapsam dışında kalabilen küçük tutarlı veya çok kısa vadeli krediler de kapsama alındı.",
+          "Sözleşme öncesinde tüketiciye verilen bilgilerin kapsamı genişletildi. Genel tüketici kredisi sözleşmelerinde yazılı imza yerine metin biçimi yeterli olabilecek. Otomatik kişisel veri işleme ile yapılan kredi değerliliği kontrolünde tüketicinin insan tarafından inceleme isteme hakkı bulunuyor.",
+          "Yeni kurallar bir krediyi masrafsız veya risksiz hale getirmiyor. Taksitleri kabul etmeden önce toplam geri ödeme tutarına, vade tarihine ve gecikme halinde uygulanabilecek koşullara bakmak önemli."
+        ]
+      },
+      "en": {
+        "title": "Consumer rights expand for buy-now-pay-later purchases",
+        "description": "Since 20 November, new protections cover small loans of up to €200, interest-free credit and buy-now-pay-later arrangements.",
+        "category": "Consumer news and offers",
+        "heading": "What changes when shopping?",
+        "paragraphs": [
+          "Germany expanded consumer credit rules in line with an EU directive. The provisions that took effect on 20 November cover small and very short-term loans that could previously fall outside the regime.",
+          "Pre-contract information requirements have been expanded. For general consumer credit agreements, text form may suffice instead of a handwritten signature. Consumers also have the right to request a human review when creditworthiness is assessed through automated processing of personal data.",
+          "The new rules do not make borrowing cost-free or risk-free. Before accepting instalments, check the total repayment amount, due dates and possible conditions for late payments."
+        ]
+      },
+      "de": {
+        "title": "Mehr Verbraucherschutz bei „Jetzt kaufen, später bezahlen“",
+        "description": "Seit dem 20. November erfassen neue Schutzregeln Kleinkredite bis 200 Euro, zinsfreie Kredite und Buy-now-pay-later-Modelle.",
+        "category": "Verbraucher und Angebote",
+        "heading": "Was sich beim Einkauf ändert",
+        "paragraphs": [
+          "Deutschland hat das Verbraucherkreditrecht entsprechend einer EU-Richtlinie erweitert. Die seit 20. November geltenden Regeln beziehen kleine und sehr kurzfristige Kredite ein, die zuvor außerhalb des Anwendungsbereichs liegen konnten.",
+          "Die vorvertraglichen Informationspflichten wurden erweitert. Für allgemeine Verbraucherdarlehen kann statt einer handschriftlichen Unterschrift die Textform genügen. Bei automatisierter Verarbeitung personenbezogener Daten zur Bonitätsprüfung besteht ein Recht auf menschliche Überprüfung.",
+          "Die neuen Vorschriften machen Kredite nicht automatisch kostenlos oder risikofrei. Vor der Zustimmung zu Ratenzahlungen sollten Gesamtrückzahlung, Fälligkeiten und mögliche Bedingungen bei Zahlungsverzug geprüft werden."
+        ]
+      }
+    },
+    "agit-kabayel-wbc-duesseldorf-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-29",
+      "source": "https://www.sportschau.de/regional/wdr/wdr-kabayel-siegt-aber-der-bundeskanzler-ruft-nicht-an-102.html",
+      "sourceName": "Sportschau / WDR",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-13",
+      "city": "Düsseldorf",
+      "state": "Nordrhein-Westfalen",
+      "tr": {
+        "title": "Agit Kabayel Düsseldorf’ta dünya şampiyonluğunu korudu",
+        "description": "Bochumlu ağır sıklet boksör Agit Kabayel, Nelson Hysa karşısında ikinci rauntta teknik nakavtla WBC unvanını korudu.",
+        "category": "Spor Arenası",
+        "heading": "Kısa süren şampiyonluk mücadelesi",
+        "paragraphs": [
+          "28 Kasım gecesi Düsseldorf’ta yaklaşık 53.000 seyircinin izlediği karşılaşma beklenenden kısa sürdü. İkinci rauntta Hysa’nın köşesi havlu atınca mücadele sona erdi.",
+          "WDR’nin maç sonu haberine göre Kabayel bu sonuçla profesyonel kariyerindeki 28. maçını da kazanmış oldu. Dünya şampiyonluğu unvanını Almanya’da savunması, Alman boksu açısından önemli bir gelişme.",
+          "Kabayel’in önündeki yeni şampiyonluk karşılaşmasının rakibi ve tarihi henüz kesinleşmedi. Maçın ardından gelecek yılın ilkbaharı olası dönem olarak gündeme geldi."
+        ]
+      },
+      "en": {
+        "title": "Agit Kabayel retains world heavyweight title in Düsseldorf",
+        "description": "Bochum boxer Agit Kabayel retained the WBC heavyweight championship against Nelson Hysa with a second-round technical knockout.",
+        "category": "Sports Arena",
+        "heading": "A short title defence",
+        "paragraphs": [
+          "The fight on the evening of 28 November in Düsseldorf, watched by nearly 53,000 spectators, ended much sooner than expected. Hysa’s corner threw in the towel during round two.",
+          "According to WDR’s post-fight report, Kabayel has now won all 28 of his professional bouts. Defending his world title on German soil was a notable moment for German boxing.",
+          "The opponent and date for Kabayel’s next title fight have not yet been confirmed. The spring of next year was discussed as a possible time frame after the fight."
+        ]
+      },
+      "de": {
+        "title": "Agit Kabayel verteidigt WM-Titel in Düsseldorf",
+        "description": "Der Bochumer Schwergewichtler Agit Kabayel verteidigte seinen WBC-Titel gegen Nelson Hysa durch technischen K.o. in Runde zwei.",
+        "category": "Sportarena",
+        "heading": "Eine kurze Titelverteidigung",
+        "paragraphs": [
+          "Am Abend des 28. November endete der Kampf in Düsseldorf vor knapp 53.000 Zuschauern deutlich früher als erwartet. In der zweiten Runde warf Hysas Ecke das Handtuch.",
+          "Laut WDR-Nachbericht hat Kabayel damit alle 28 Profikämpfe gewonnen. Die erfolgreiche Verteidigung des Weltmeistertitels auf deutschem Boden ist ein bedeutender Moment für den deutschen Boxsport.",
+          "Gegner und Datum seines nächsten Titelkampfs stehen noch nicht fest. Nach dem Kampf war das Frühjahr des kommenden Jahres als möglicher Zeitraum im Gespräch."
+        ]
+      }
+    },
+    "hessischer-kulturpreis-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-22",
+      "source": "https://digitalfunk.hessen.de/presse/drei-kultureinrichtungen-erhalten-hessischen-kulturpreis",
+      "sourceName": "Hessisches Ministerium für Wissenschaft und Forschung, Kunst und Kultur",
+      "legalStatus": "official_report",
+      "reviewBy": "2026-12-20",
+      "city": "Marburg",
+      "state": "Hessen",
+      "tr": {
+        "title": "Hessen Kültür Ödülü üç farklı kültür girişimine verildi",
+        "description": "22 Kasım’da Hessen Kültür Ödülü, Frankenau’daki edebiyat festivali, Darmstadt’taki müzik kursları ve Marburg’daki kültür merkezine verildi.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Üç farklı kültür alanı",
+        "paragraphs": [
+          "Hessen Kültür Bakanlığı, 2026 ödülünün üç ayrı kültür projesine verildiğini duyurdu. Ödüller Kültür Müsteşarı Christoph Degen tarafından Marburg’daki KFZ kültür merkezinde takdim edildi.",
+          "Ödül sahipleri Grimm Kardeşler’in yurdunda düzenlenen edebiyat festivali Literarischer Frühling, Darmstadt Uluslararası Yeni Müzik Yaz Kursları ve Marburg Kültür ve Boş Zaman Merkezi KFZ oldu.",
+          "Bu seçim, Hessen’de edebiyatın, çağdaş müziğin ve bağımsız kültür mekânlarının farklı şehirlerdeki çalışmalarına dikkat çekiyor."
+        ]
+      },
+      "en": {
+        "title": "Hesse honours three cultural initiatives with its 2026 cultural award",
+        "description": "On 22 November, the Hessian Culture Prize went to a literature festival in Frankenau, music courses in Darmstadt and a cultural centre in Marburg.",
+        "category": "German entertainment and culture",
+        "heading": "Three different areas of culture",
+        "paragraphs": [
+          "Hesse’s culture ministry announced that its 2026 award was being shared among three cultural projects. State Secretary Christoph Degen presented the awards at Marburg’s KFZ cultural centre.",
+          "The recipients were the Literarischer Frühling literature festival in the Brothers Grimm region, the Darmstadt International Summer Courses for New Music and the KFZ Culture and Leisure Centre in Marburg.",
+          "The selection highlights the work of literary, contemporary music and independent cultural institutions in different cities across Hesse."
+        ]
+      },
+      "de": {
+        "title": "Hessischer Kulturpreis geht an drei Kulturinitiativen",
+        "description": "Am 22. November ging der Hessische Kulturpreis an ein Literaturfestival in Frankenau, Musikkurse in Darmstadt und ein Kulturzentrum in Marburg.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Drei verschiedene Kulturbereiche",
+        "paragraphs": [
+          "Das hessische Kulturministerium teilte mit, dass die Auszeichnung 2026 an drei Kulturprojekte geht. Kulturstaatssekretär Christoph Degen überreichte die Preise im Marburger KFZ.",
+          "Ausgezeichnet wurden das Festival Literarischer Frühling in der Heimat der Brüder Grimm, die Internationalen Ferienkurse für Neue Musik in Darmstadt und das Kultur- und Freizeitzentrum KFZ in Marburg.",
+          "Die Auswahl lenkt den Blick auf Literatur, zeitgenössische Musik und unabhängige Kulturorte in unterschiedlichen Städten Hessens."
+        ]
+      }
+    },
+    "muenchen-christkindltram-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-18",
+      "source": "https://www.mvg.de/mvg/presse/pressemeldungen/2026-11-18-christkindltram?lang=it",
+      "sourceName": "Münchner Verkehrsgesellschaft (MVG)",
+      "legalStatus": "announced_event",
+      "reviewBy": "2026-12-20",
+      "city": "München",
+      "state": "Bayern",
+      "tr": {
+        "title": "Münih’te Noel tramvayı yeniden yollarda",
+        "description": "27 Kasım–20 Aralık tarihleri arasında cuma, cumartesi ve pazar günleri Münih merkezinde yaklaşık 30 dakikalık Noel tramvayı turları düzenleniyor.",
+        "category": "Kahve Molası",
+        "heading": "Kısa bir şehir gezisi",
+        "paragraphs": [
+          "Münih Ulaşım Şirketi MVG, Christkindltram seferlerinin 27 Kasım’da başlayacağını duyurdu. Tramvay, Sendlinger-Tor-Platz’daki Brunnenschleife özel durağından hareket ediyor ve aynı noktaya dönüyor.",
+          "Yolculuk yaklaşık 30 dakika sürüyor; seferler 45 dakikada bir planlanıyor. Cuma günleri ilk kalkış 15.30, hafta sonları 11.00; son kalkış 19.15.",
+          "15 yaş ve üzeri yolcular için ücret 5 avro, 6–14 yaş için 3 avro; daha küçük çocuklar ücretsiz. Biletleri önceden internetten almak mümkün; yerinde sınırlı sayıda bilet bulunuyor."
+        ]
+      },
+      "en": {
+        "title": "Munich’s Christmas tram is back on the rails",
+        "description": "From 27 November to 20 December, Munich offers approximately 30-minute Christmas tram tours on Fridays, Saturdays and Sundays.",
+        "category": "Coffee Break",
+        "heading": "A short tour of the city",
+        "paragraphs": [
+          "Munich transport operator MVG announced that Christkindltram services would begin on 27 November. The tram departs from the special Brunnenschleife stop at Sendlinger-Tor-Platz and returns to the same point.",
+          "The journey lasts around 30 minutes and services are scheduled 45 minutes apart. The first departure is at 15:30 on Fridays and 11:00 on weekends, with the last departure at 19:15.",
+          "The fare is €5 for passengers aged 15 and above, €3 for children aged 6–14, and free for younger children. Tickets are available online in advance, with a limited allocation on site."
+        ]
+      },
+      "de": {
+        "title": "Münchens Christkindltram ist wieder unterwegs",
+        "description": "Vom 27. November bis 20. Dezember finden freitags bis sonntags rund 30-minütige Fahrten mit der Christkindltram durch München statt.",
+        "category": "Kaffeepause",
+        "heading": "Eine kleine Stadtrundfahrt",
+        "paragraphs": [
+          "Die Münchner Verkehrsgesellschaft MVG kündigte den Start der Christkindltram zum 27. November an. Die Tram fährt an der Sonderhaltestelle Brunnenschleife am Sendlinger-Tor-Platz ab und kehrt dorthin zurück.",
+          "Die Runde dauert etwa 30 Minuten; die Abfahrten sind im 45-Minuten-Takt geplant. Freitags beginnt der Betrieb um 15:30 Uhr, am Wochenende um 11 Uhr. Die letzte Abfahrt ist um 19:15 Uhr.",
+          "Ab 15 Jahren kostet die Fahrt 5 Euro, für Kinder von 6 bis 14 Jahren 3 Euro; jüngere Kinder fahren kostenlos mit. Tickets gibt es im Online-Vorverkauf und in begrenzter Zahl vor Ort."
+        ]
+      }
     }
   },
   "revisions": {

@@ -28,7 +28,7 @@ const published=translationScope.filter(p=>enSet.has(p)&&deSet.has(p));
 assert.ok(fs.existsSync('i18n-bulk-verification.json'),'Bulk translations may not count as complete before QA');
 const bulkReport=JSON.parse(fs.readFileSync('i18n-bulk-verification.json','utf8'));
 assert.equal(bulkReport.status,'automated-structural-functional-language-qa-passed');
-assert.equal(bulkReport.routes,185);
+assert.equal(bulkReport.routes,185-require('./news-retirements.js').routes.length);
 assert.ok(Array.isArray(bulkReport.verifiedPaths),'Bulk verification must supply an array of verifiedPaths');
 for(const p of bulkReport.verifiedPaths){
  assert.equal(typeof p,'string','Verified route must be a string');

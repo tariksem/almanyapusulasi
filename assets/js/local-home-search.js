@@ -13,18 +13,20 @@ function init(){
  })).filter(x=>x.title&&x.url&&!x.url.startsWith("#"));
  const extras=[["Blue Card","/"+lang+"/blue-card/"],["Chancenkarte","/"+lang+"/chancenkarte-firsat-karti/"],[lang==="de"?"Blaue Karte prüfen":"Check EU Blue Card","/"+lang+"/blue-card-uygunluk-kontrolu-2026/"],[lang==="de"?"Chancenkarte Punkte":"Opportunity Card points","/"+lang+"/chancenkarte-puan-hesaplayici-2026/"]];
  for(const [title,url] of extras)if(!entries.some(x=>x.url===url))entries.unshift({url,title,tr:false});
+ const news=document.getElementById("ap-news-search");
+ if(news)for(const item of JSON.parse(news.textContent)){entries.push({...item,tr:false});}
  const unique=[...new Map(entries.map(x=>[x.url,x])).values()];
  function render(){
   const query=fold(input.value).trim();
   panel.replaceChildren();
   if(!query){panel.classList.remove("visible");return;}
   const words=query.split(/\s+/).filter(Boolean);
-  const found=unique.filter(e=>words.every(w=>fold(e.title).includes(w))).slice(0,9);
+  const found=unique.filter(e=>words.every(w=>fold(e.title+" "+(e.tags||"")).includes(w))).slice(0,9);
   if(!found.length){const p=document.createElement("p");p.className="ap-search-none";p.textContent=labels.none;panel.append(p);}
   for(const item of found){
     const a=document.createElement("a");a.href=item.url;a.className="result";
     const name=document.createElement("strong");name.textContent=item.title;
-    const note=document.createElement("small");note.textContent=item.tr?labels.tr:labels.type;
+    const note=document.createElement("small");note.textContent=item.tr?labels.tr:(item.type||labels.type);
     a.append(name,note);panel.append(a);
   }
   panel.classList.add("visible");

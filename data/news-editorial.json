@@ -19,12 +19,6 @@
       "verifiedOn": "2026-11-12",
       "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw39-de-versicherung-aufsicht-1216898"
     },
-    "ruhr-tren-kapanmasi-ekim-2026": {
-      "state": "archived",
-      "category": "Ulaşım",
-      "expiresOn": "2026-10-30",
-      "note": "Planlanan hat kesintisi sona erdi; haber yalnız tarihsel bilgi."
-    },
     "afd-saksonya-anhalt-secim-2026": {
       "state": "published",
       "category": "Toplum & Haklar",
@@ -111,12 +105,6 @@
       "verifiedOn": "2026-11-12",
       "legalStatus": "government_bill_not_enacted",
       "source": "https://www.bmbfsfj.bund.de/bmbfsfj/ministerium/gesetze/gesetz-zur-verbesserung-der-startchancen-von-kindern-und-zur-qualitaetsentwicklung-in-der-kindertagesbetreuung-startchancen-und-qualitaetsentwicklungsgesetz-scqeg--291866"
-    },
-    "eylul-2026-yeni-kurallar": {
-      "state": "archived",
-      "category": "Günlük Yaşam",
-      "expiresOn": "2026-09-30",
-      "note": "Eylül ayı özetinin tarihsel arşivi."
     },
     "arbeitsrechtspaket-2026-befristung": {
       "state": "published",
@@ -296,6 +284,68 @@
       "legalStatus": "bundestag_approved",
       "priority": 20,
       "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-dritte-lesung-1232350"
+    },
+    "integrationsbericht-2026-bildung-arbeit": {
+      "state": "published",
+      "category": "Göç ve vatandaşlık",
+      "topic": "migration",
+      "sourceDate": "2026-11-11",
+      "reviewBy": "2026-12-20",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_report",
+      "priority": 15,
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/integrationsbericht-kabinett-2459076"
+    },
+    "verbraucherkredite-bnpl-november-2026": {
+      "state": "published",
+      "category": "Tüketici ve fırsatlar",
+      "topic": "consumer",
+      "sourceDate": "2026-11-20",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "in_force",
+      "priority": 14,
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/schutz-kreditvertraege-2382528"
+    },
+    "agit-kabayel-wbc-duesseldorf-2026": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-11-29",
+      "reviewBy": "2026-12-13",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 19,
+      "source": "https://www.sportschau.de/regional/wdr/wdr-kabayel-siegt-aber-der-bundeskanzler-ruft-nicht-an-102.html",
+      "city": "Düsseldorf",
+      "region": "Nordrhein-Westfalen"
+    },
+    "hessischer-kulturpreis-2026": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-11-22",
+      "reviewBy": "2026-12-20",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "official_report",
+      "priority": 13,
+      "source": "https://digitalfunk.hessen.de/presse/drei-kultureinrichtungen-erhalten-hessischen-kulturpreis",
+      "city": "Marburg",
+      "region": "Hessen"
+    },
+    "muenchen-christkindltram-2026": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "sourceDate": "2026-11-18",
+      "reviewBy": "2026-12-20",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "announced_event",
+      "priority": 13,
+      "source": "https://www.mvg.de/mvg/presse/pressemeldungen/2026-11-18-christkindltram?lang=it",
+      "city": "München",
+      "region": "Bayern",
+      "expiresOn": "2026-12-20"
     }
   }
 }
