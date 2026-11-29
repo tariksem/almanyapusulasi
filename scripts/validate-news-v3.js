@@ -12,7 +12,7 @@ for(const lang of ['tr','en','de']){
  const portal=links(hub),featured=links(home);
  assert.equal(new Set(portal).size,portal.length);
  assert.equal(new Set(featured).size,featured.length);
- assert.equal(featured.length,Math.min(5,portal.length));
+ assert.ok(featured.length>0&&featured.length<=3,lang+": up to three service news cards");
  const slideLinks=[...hub.matchAll(/<a class="news-slide" data-slide-index="(\d+)" href="([^"]+)"( hidden)?>/g)];
  const imageCount=portal.filter(h=>hub.includes('src="/assets/news/photos/'+h.split('/').filter(Boolean).at(-1)+'.jpg"')).length;
  assert.equal(slideLinks.length,Math.min(10,imageCount),lang+': headline slider count');
@@ -35,8 +35,8 @@ for(const lang of ['tr','en','de']){
  for(const href of featured)assert.ok(portal.includes(href),lang+': homepage mismatch');
  const topics=new Map([...hub.matchAll(/<a class="news-card" href="([^"]+)" data-topic="([^"]+)" data-region="([^"]*)"/g)].map(m=>[m[1],{topic:m[2],region:m[3]}]));
  assert.equal(topics.size,portal.length,lang+': card topic or region missing');
- if(new Set([...topics.values()].map(x=>x.topic)).size>=featured.length)
-   assert.equal(new Set(featured.map(h=>topics.get(h).topic)).size,featured.length,lang+': featured stories must use different topics');
+ const editorial=JSON.parse(fs.readFileSync('data/news-editorial.json','utf8')).items;
+ for(const href of featured){const e=editorial[href.split('/').filter(Boolean).at(-1)];assert.ok(['money','migration','consumer'].includes(e.topic)||(e.topic==='general'&&e.priority>=15&&e.legalStatus),lang+': non-service story');}
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const localizedTitle=href=>{
   const article=fs.readFileSync(href.slice(1)+'index.html','utf8');

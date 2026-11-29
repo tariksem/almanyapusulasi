@@ -24,7 +24,7 @@ check((home.response.headers.get('cache-control')||'').includes('no-transform'),
 check((home.response.headers.get('content-security-policy')||'').includes("object-src 'none'; base-uri 'self'"),'CSP object/base protections not enforced');
 check(!home.body.includes('static.cloudflareinsights.com/beacon.min.js'),'Cloudflare analytics beacon still auto-injected without consent');
 for(const header of ['strict-transport-security','content-security-policy','content-security-policy-report-only','x-content-type-options','referrer-policy','permissions-policy'])check(home.response.headers.has(header),'Missing header '+header);
-check(home.body.includes('home-hubs-disclosure'),'Mobile topic disclosure missing');
+check(home.body.includes('id="topics"'),'Homepage topic grid missing');
 check(home.response.headers.get('strict-transport-security')==='max-age=2592000','30-day HSTS not deployed');
 const [allowedEmbed,deniedEmbed]=await Promise.all([
  get(SITE+'/almanya-emeklilik-hesaplayici-2026/?embed=1'),

@@ -29,9 +29,8 @@ for(const id of Object.keys(editorial)){
 const base=[...editions.values()].map(v=>v.tr);
 const active=select(base,editorial,today,base.length).sort((a,b)=>editions.get(b.id).tr.date.localeCompare(editions.get(a.id).tr.date)||b.priority-a.priority||a.id.localeCompare(b.id));
 // The main portal highlights everyday decisions; the news archive retains all topics.
-const homePriority=new Set(['money','migration','consumer','local','general']);
-const homeLead=select(base.filter(n=>homePriority.has(editorial[n.id].topic)),editorial,today,5);
-const lead=[...homeLead,...select(base.filter(n=>!homeLead.some(x=>x.id===n.id)),editorial,today,5-homeLead.length)];
+const homePriority=new Set(['money','migration','consumer']);
+const lead=select(base.filter(n=>{const e=editorial[n.id];return homePriority.has(e.topic)||(e.topic==='general'&&e.priority>=15&&e.legalStatus);}),editorial,today,3);
 const featured=select(base.filter(n=>photos[n.id]?.image),editorial,today,10);
 const featuredIds=new Set(featured.map(n=>n.id));
 const spotlight=active.filter(n=>!featuredIds.has(n.id)&&photos[n.id]?.image).slice(0,4);
@@ -51,10 +50,12 @@ function slider(l){
  return '<section class="news-featured" aria-labelledby="news-featured-title" data-slider-pause="'+esc(copy.pause)+'" data-slider-play="'+esc(copy.play)+'" data-slider-label="'+esc(copy.slide)+'"><div class="container"><div class="news-featured-heading"><h2 id="news-featured-title">'+copy.title+'</h2><div class="news-featured-tools"><p class="news-slider-count" role="status" aria-live="polite" hidden>'+copy.slide+' 1 / '+featured.length+'</p><button class="news-slider-pause" type="button" aria-label="'+esc(copy.pause)+'" hidden>Ⅱ</button></div></div><div class="news-featured-layout'+(spotlight.length?'':' news-featured-solo')+'"><div class="news-slider"><div class="news-slider-stage">'+slides+'<button type="button" class="news-slider-arrow news-slider-prev" aria-label="'+esc(copy.prev)+'" hidden>‹</button><button type="button" class="news-slider-arrow news-slider-next" aria-label="'+esc(copy.next)+'" hidden>›</button></div><div class="news-slider-controls" hidden>'+controls+'</div></div>'+(spotlight.length?'<aside class="news-spotlight" aria-labelledby="news-spotlight-title"><h2 id="news-spotlight-title">'+copy.spotlight+'</h2><div class="news-spotlight-list">'+highlights+'</div></aside>':'')+'</div></div></section>';
 }
 
-function card(l,id){
+function card(l,id,home=false){
  const n=editions.get(id)[l],p=photos[id],label=labels[l];
+ const date=home?(editorial[id].sourceDate||n.date):n.date;
+ const dateLabel=home?({tr:'Kaynak tarihi: ',en:'Source date: ',de:'Quellendatum: '})[l]:'';
  const photo=p&&p.image?'<div class="news-card-photo"><img src="'+esc(p.image)+'" alt="'+esc(p.altI18n?.[l]||(l==='tr'?p.alt:label[5]))+'" loading="lazy" decoding="async" width="1200" height="675"></div>':'';
- return '<a class="news-card" href="'+path(l,id)+'" data-topic="'+(editorial[id].topic||topic(editorial[id].category||n.category))+'" data-region="'+esc(editorial[id].region||'')+'">'+photo+'<div class="news-card-body"><div class="news-meta"><span class="news-tag">'+esc(n.category)+'</span><time datetime="'+esc(n.date)+'">'+esc(new Intl.DateTimeFormat(l,{dateStyle:'long',timeZone:'UTC'}).format(new Date(n.date+'T12:00:00Z')))+'</time></div><h3>'+esc(n.title)+'</h3><p>'+esc(n.description)+'</p>'+(editorial[id].city?'<p class="news-location">'+esc(editorial[id].city+', '+editorial[id].region)+'</p>':'')+'<span class="news-read">'+label[3]+' →</span></div></a>';
+ return '<a class="news-card" href="'+path(l,id)+'" data-topic="'+(editorial[id].topic||topic(editorial[id].category||n.category))+'" data-region="'+esc(editorial[id].region||'')+'">'+photo+'<div class="news-card-body"><div class="news-meta"><span class="news-tag">'+esc(n.category)+'</span><time datetime="'+esc(date)+'">'+esc(dateLabel)+esc(new Intl.DateTimeFormat(l,{dateStyle:'long',timeZone:'UTC'}).format(new Date(date+'T12:00:00Z')))+'</time></div><h3>'+esc(n.title)+'</h3><p>'+esc(n.description)+'</p>'+(editorial[id].city?'<p class="news-location">'+esc(editorial[id].city+', '+editorial[id].region)+'</p>':'')+'<span class="news-read">'+label[3]+' →</span></div></a>';
 }
 for(const l of langs){
  const relatedTitles={tr:'İlgili haberler',en:'Related news',de:'Verwandte Nachrichten'};
@@ -72,20 +73,21 @@ for(const l of langs){
  const label=labels[l],home=(prefix(l)||'')+'/index.html',homeFile=home.slice(1);
  const file=path(l).slice(1)+'index.html';
  const original=fs.readFileSync(homeFile,'utf8');
- const pattern=/(<section[^>]*class="section news-home"[^>]*>[\s\S]*?<div class="news-grid">)[\s\S]*?(<\/div><\/div><\/section>)/;
+ const pattern=/(<!-- AP_HOME_NEWS_START -->)[\s\S]*?(<!-- AP_HOME_NEWS_END -->)/;
  if(!pattern.test(original))throw Error('Missing home news block: '+l);
- let homeHtml=original.replace(pattern,(_,a,b)=>a+lead.map(n=>card(l,n.id)).join('')+b);
+ let homeHtml=original.replace(pattern,(_,a,b)=>a+lead.map(n=>card(l,n.id,true)).join('')+b);
+ const creditsLabel={tr:'Görsel kaynakları ve lisansları',en:'Image sources and licenses',de:'Bildquellen und Lizenzen'}[l];
+ const panorama={tr:'Köln panoraması (kırpılmıştır)',en:'Cologne panorama (cropped)',de:'Köln-Panorama (zugeschnitten)'}[l];
+ const credit=(name,author,page,license,licenseUrl)=>'<li><a href="'+esc(page)+'" rel="noopener noreferrer">'+esc(name)+'</a> · '+esc(author)+' · <a href="'+esc(licenseUrl)+'" rel="noopener noreferrer">'+esc(license)+'</a></li>';
+ const photoCredits=lead.filter(n=>photos[n.id]?.image).map(n=>{const p=photos[n.id];return credit(editions.get(n.id)[l].title,p.author,p.page,p.license,p.licenseUrl);}).join('');
+ const heroCredit=credit(panorama,'Juri Kowski','https://commons.wikimedia.org/wiki/File:Rheinpanorama_mit_Hohenzollernbr%C3%BCcke,_K%C3%B6lner_Dom,_Gro%C3%9F_St._Martin_und_Deutzer_Br%C3%BCcke.jpg','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/');
+ const creditPattern=/(<!-- AP_HOME_CREDITS_START -->)[\s\S]*?(<!-- AP_HOME_CREDITS_END -->)/;
+ if(!creditPattern.test(homeHtml))throw Error('Missing image credit block: '+l);
+ homeHtml=homeHtml.replace(creditPattern,(_,a,b)=>a+'<details class="home-image-credits"><summary>'+creditsLabel+'</summary><ul>'+heroCredit+photoCredits+'</ul></details>'+b);
  const newsSearch=active.map(({id})=>{const n=editions.get(id)[l];return {title:n.title,url:path(l,id),type:label[0],tags:[n.description,n.category,editorial[id].city,editorial[id].region].filter(Boolean).join(' ')};});
  const searchPayload='<script type="application/json" id="ap-news-search">'+JSON.stringify(newsSearch).replace(/</g,'\\u003c')+'</script>';
  homeHtml=homeHtml.replace(/<script type="application\/json" id="ap-news-search">[\s\S]*?<\/script>/g,'');
- // Insert before the existing inline homepage search to keep script order and UI unchanged.
- if(l==='tr'){
-  if(!homeHtml.includes('const records=['))throw Error('Turkish homepage search marker missing');
-  const recordMarker="const normalize=v=>";
-  if(!homeHtml.includes('records.push(...JSON.parse(document.getElementById("ap-news-search").textContent));'))
-    homeHtml=homeHtml.replace(recordMarker,'records.push(...JSON.parse(document.getElementById("ap-news-search").textContent));\n'+recordMarker);
-  homeHtml=homeHtml.replace('<script>\n(function(){\nconst records=[',searchPayload+'<script>\n(function(){\nconst records=[');
- }else homeHtml=homeHtml.replace('</body>',searchPayload+'</body>');
+ homeHtml=homeHtml.replace('</body>',searchPayload+'</body>');
  if(!homeHtml.includes(searchPayload))throw Error('Failed to install localized news search index: '+l);
  fs.writeFileSync(homeFile,homeHtml);
  const existing=fs.existsSync(file)?fs.readFileSync(file,'utf8'):fs.readFileSync('haberler/index.html','utf8');
