@@ -8,6 +8,7 @@ const photoCard=(n)=>{const slug=new URL(n.url).pathname.split('/').filter(Boole
 const today=(process.env.NEWS_AS_OF||new Date().toISOString().slice(0,10));
 const editorialState=n=>{const slug=new URL(n.url).pathname.split('/').filter(Boolean).at(-1);const item=editorial[slug];if(!item)throw new Error('Missing editorial record: '+slug);return {...item,state:item.state==='published'&&item.expiresOn&&item.expiresOn<today?'archived':item.state};};
 
+require("./apply-news-detail-v4.js");
 const files=cp.execSync('git ls-files',{encoding:'utf8'}).trim().split(/\r?\n/);
 // Generated and reviewed translations are produced before discovery; include them in sitemap.
 const generatedLocales=require('./i18n-registry.js').localizedFiles();
