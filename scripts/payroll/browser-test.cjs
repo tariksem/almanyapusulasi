@@ -1,6 +1,6 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
-(async()=>{const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox'],headless:true});try{
+(async()=>{const browser=await chromium.launch({...(process.env.AP_BROWSER_CHANNEL?{channel:process.env.AP_BROWSER_CHANNEL}:{executablePath:'/usr/bin/chromium'}),args:['--no-sandbox'],headless:true});try{
 for(const lang of ['tr','en','de']){
  const page=await browser.newPage({viewport:{width:390,height:844}});const errors=[];page.on('pageerror',e=>errors.push(String(e)));
  await page.goto('http://127.0.0.1:8765/preview-'+lang+'.html');
