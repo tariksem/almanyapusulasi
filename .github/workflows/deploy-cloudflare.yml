@@ -141,6 +141,7 @@ jobs:
       - name: Enrich Open Graph and Twitter metadata
         run: |
           python scripts/enhance-social-meta.py
+          python scripts/ensure-main-landmarks.py
           node scripts/validate-news-photos.js
 
       - name: Prepare clean production directory
