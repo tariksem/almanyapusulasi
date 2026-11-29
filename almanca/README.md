@@ -4,10 +4,10 @@
 
 ## Yeni sayfalar
 - TR: `/almanca/`, `/almanca/a1/`, `/almanca/a1/unite-01-selamlasma-ve-tanisma/`, `/almanca/a1/unite-02-alfabe-sesler-ve-heceleme/`
-- EN: aynı yapı `/almanca/en/` altında.
-- DE: aynı yapı `/almanca/de/` altında.
+- EN: aynı yapı `/en/almanca/` altında.
+- DE: aynı yapı `/de/almanca/` altında.
 
-Tüm sayfalar üç dilde statik olarak oluşturulur, karşılıklı hreflang bağlantıları bulunur. İlk akademi girişinde tarayıcı dili destekleniyorsa kullanılır; kullanıcı seçimleri önceliklidir. Dil değişiminde mevcut ünite ve adım korunur. Genel navigasyon ve sitemap entegrasyonu PR 7'ye bırakılmıştır.
+Tüm sayfalar üç dilde statik olarak oluşturulur, karşılıklı hreflang bağlantıları bulunur. İlk akademi girişinde tarayıcı dili destekleniyorsa kullanılır; kullanıcı seçimleri önceliklidir. Dil değişiminde mevcut ünite ve adım korunur. Ortak site başlığı, altbilgisi, yerel dil ve izin yönetimi kullanılır; ana navigasyona akademi bağlantısı ve sitemap entegrasyonu PR 7'ye bırakılmıştır.
 
 ## Kaynak ve içerik
 `content.mjs`: üç dilli eğitim anlatımı, seviye/ünite şablonu, yeni 5'er soruluk mini test ve A1-U03-COMM gösterim etiketi. Almanca örnekler özgün dilde kalır.

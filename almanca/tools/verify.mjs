@@ -21,7 +21,7 @@ assert.equal(genreOverrides['A1-U03-COMM'],'Telefongespräch');
 assert.equal(quality.scenarios.find(x=>x.id==='A1-U03-COMM').genre,'telefon görüşmesi');
 for(const [k,v] of Object.entries(ui))for(const l of languages)assert.ok(v[l],k+' '+l);
 execFileSync(process.execPath,[path.join(academy,'tools/build.mjs'),'--check'],{stdio:'inherit'});
-const prefix=l=>'/almanca/'+(l==='tr'?'':l+'/');
+const prefix=l=>(l==='tr'?'/':'/'+l+'/')+'almanca/';
 const pilot=catalogA1.filter(x=>x.available);
 let pages=0,links=0,audioRefs=0,sourceQuestions=0;
 function existsRoute(url){
@@ -34,6 +34,8 @@ for(const l of languages){
   const url=origin+prefix(l)+route;
   const file=path.join(root,prefix(l).slice(1)+route,'index.html');
   const html=fs.readFileSync(file,'utf8');pages++;
+  assert.ok(html.includes('/assets/js/analytics-consent.js'));
+  assert.ok(html.includes('<header class="site-header"></header>'));
   assert.ok(html.includes('<html lang="'+l+'">'));
   assert.equal((html.match(/<h1[ >]/g)||[]).length,1);
   assert.ok(html.includes('rel="canonical" href="'+url+'"'));

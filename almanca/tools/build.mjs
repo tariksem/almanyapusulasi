@@ -15,7 +15,7 @@ const stepOrder=['D01','D02','D03','COMM','D04','TEST'];
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const t=(v,l)=>typeof v==='string'?v:v[l];
 const T=(k,l)=>escape(t(ui[k],l));
-const localePrefix=l=>'/almanca/'+(l==='tr'?'':l+'/');
+const localePrefix=l=>(l==='tr'?'/':'/'+l+'/')+'almanca/';
 const href=(l,route='')=>localePrefix(l)+route;
 const unitRoute=u=>'a1/'+u.slug+'/';
 const icons={
@@ -53,21 +53,24 @@ function shell(l,route,title,description,body,attrs=''){
 ${alternates}
 <link rel="alternate" hreflang="x-default" href="${origin+href('tr',route)}">
 <link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/style.css">
 <link rel="stylesheet" href="/assets/fonts/news-v4/fonts.css">
 <link rel="stylesheet" href="/almanca/academy.css">
+<script defer src="/assets/js/analytics-consent.js"></script>
 <script type="module" src="/almanca/academy.mjs"></script>
 </head>
-<body data-locale="${l}" data-route="${route}" ${attrs}>
+<body data-academy="v18" data-locale="${l}" data-route="${route}" ${attrs}>
 <a class="skip-link" href="#main">${escape(t(loc('İçeriğe geç','Skip to content','Zum Inhalt'),l))}</a>
-<header class="academy-header">
-  <div class="wrap header-inner">
-    <a href="${mainSite}" class="brand" aria-label="Almanya Pusulası — ${T('home',l)}"><img src="/assets/brand/almanya-pusulasi-logo-64.png" alt="" width="44" height="44"><span class="brand-wordmark">Almanya Pusulası</span></a>
+<header class="site-header"></header>
+<div class="academy-header">
+  <div class="wrap academy-nav-inner">
     <a class="academy-nav-title" href="${href(l)}">${T('academy',l)}</a>
-    <nav class="language-toggle" aria-label="${escape(t(loc('Dil','Language','Sprache'),l))}">${switches}</nav>
+    <nav class="language-toggle ap-lang-picker" aria-label="${escape(t(loc('Dil','Language','Sprache'),l))}">${switches}</nav>
   </div>
-</header>
+</div>
 <main id="main" class="academy-main" tabindex="-1">${body}</main>
-<footer class="academy-footer"><div class="wrap footer-inner"><div><strong>Almanya Pusulası · ${T('academy',l)}</strong><p>${T('privacy',l)}</p><p>${T('unofficial',l)}</p></div><div class="footer-links"><a href="${mainSite}">${T('home',l)}</a><a href="/gunluk-almanca/">${T('legacyDaily',l)}</a><a href="/contact/">${T('report',l)}</a></div></div></footer>
+<footer class="academy-footer"><div class="wrap academy-footer-inner"><div><strong>Almanya Pusulası · ${T('academy',l)}</strong><p>${T('privacy',l)}</p><p>${T('unofficial',l)}</p></div><div class="academy-footer-links"><a href="${mainSite}">${T('home',l)}</a><a href="/gunluk-almanca/">${T('legacyDaily',l)}</a><a href="/contact/">${T('report',l)}</a></div></div></footer>
+<footer class="footer"></footer>
 <p class="storage-warning" id="storage-warning" role="status" hidden>${T('noStorage',l)}</p>
 </body>
 </html>
@@ -85,8 +88,8 @@ function home(l){
  }).join('');
  const steps=[['book','vocabulary'],['pen','grammar'],['book','reading'],['audio','listening'],['pen','speaking'],['check','test']];
  return shell(l,'',t(ui.academy,l),t(ui.lead,l),`
- <section class="academy-hero"><div class="wrap hero-grid">
-  <div><span class="eyebrow hero-eyebrow">${T('pilot',l)}</span><h1>${T('learn',l)}</h1><p class="hero-lead">${T('lead',l)}</p><div class="hero-actions"><a class="button button-gold" data-resume-link href="${href(l,unitRoute(catalogA1[0]))}">${T('start',l)} ${icon('arrow')}</a><a class="button button-on-dark" href="#levels">${T('levels',l)}</a></div></div>
+ <section class="academy-hero"><div class="wrap academy-hero-grid">
+  <div><span class="eyebrow hero-eyebrow">${T('pilot',l)}</span><h1>${T('learn',l)}</h1><p class="hero-lead">${T('lead',l)}</p><div class="academy-hero-actions"><a class="button button-gold" data-resume-link href="${href(l,unitRoute(catalogA1[0]))}">${T('start',l)} ${icon('arrow')}</a><a class="button button-on-dark" href="#levels">${T('levels',l)}</a></div></div>
   <div class="hero-summary"><div class="summary-top">${icon('book')}<span>${T('planned',l)}</span></div><div class="hero-stats"><div><strong>54</strong><span>${T('units',l)}</span></div><div><strong>216</strong><span>${T('lessons',l)}</span></div><div><strong>270</strong><span>${T('audio',l)}</span></div></div><div class="pilot-notice">${icon('info')}<p>${T('pilotNotice',l)}</p></div></div>
  </div></section>
  <div class="wrap content-stack">
@@ -181,8 +184,8 @@ function unitPage(l,u){
 }
 let files=0;
 function write(l,route,html){
- const rel=href(l,route).slice('/almanca/'.length)+'index.html';
- const file=path.join(academy,rel);
+ const rel=href(l,route).slice(1)+'index.html';
+ const file=path.join(repo,rel);
  if(checkOnly){if(fs.readFileSync(file,'utf8')!==html)throw Error('Generated file is stale: '+rel);}
  else{fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,html);}
  files++;

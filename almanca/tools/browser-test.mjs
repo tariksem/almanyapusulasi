@@ -35,7 +35,7 @@ const origin='http://127.0.0.1:'+server.address().port;
 const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_BIN?{executablePath:process.env.CHROMIUM_BIN}:{channel:'chrome'}),args:['--no-sandbox','--disable-dev-shm-usage']});
 const pilot=catalogA1.filter(u=>u.available);
 const steps=['D01','D02','D03','COMM','D04','TEST'];
-const langRoot=l=>'/almanca/'+(l==='tr'?'':l+'/');
+const langRoot=l=>(l==='tr'?'/':'/'+l+'/')+'almanca/';
 const unitPath=(l,u)=>langRoot(l)+'a1/'+u.slug+'/';
 const source=JSON.parse(fs.readFileSync(path.join(root,'almanca-akademisi-demo/dinleme-v15-kaynak.json'),'utf8'));
 const quality=JSON.parse(fs.readFileSync(path.join(root,'almanca-akademisi-demo/dinleme-v17-kalite.json'),'utf8'));
@@ -51,7 +51,7 @@ async function go(page,p){
  assert.equal(response.status(),200,p);
  await page.waitForFunction(()=>document.body.classList.contains('js-enabled'));
  await page.evaluate(()=>document.fonts.ready);
- await page.waitForFunction(()=>{ const img=document.querySelector('.brand img');return img?.complete&&img.naturalWidth>0; });
+ await page.waitForFunction(()=>{ const img=document.querySelector('.site-header .site-brand-logo');return window.__apShellReady===true&&img?.complete&&img.naturalWidth>0&&document.documentElement.lang===document.body.dataset.locale; });
 }
 async function noOverflow(page,p){
  const metrics=await page.evaluate(()=>({
@@ -101,7 +101,8 @@ async function validateAudio(page){
 try{
  // Auto-select browser language for first visit; a user's explicit selection wins.
  const auto=await browser.newContext({locale:'de-DE',viewport:{width:390,height:844}});
- const autoPage=await auto.newPage();watch(autoPage);await autoPage.goto(origin+'/almanca/');await autoPage.waitForURL('**/almanca/de/');
+ await auto.addInitScript(()=>localStorage.setItem('ap_cookie_consent','rejected'));
+ const autoPage=await auto.newPage();watch(autoPage);await autoPage.goto(origin+'/almanca/');await autoPage.waitForURL('**/de/almanca/');
  await autoPage.locator('[data-language="tr"]').click();await autoPage.waitForURL('**/almanca/');
  assert.equal(await autoPage.locator('html').getAttribute('lang'),'tr');await auto.close();
 
@@ -109,6 +110,7 @@ try{
  for(const locale of languages){
   for(const width of [320,390,1366]){
    const context=await browser.newContext({locale:locale==='tr'?'tr-TR':locale==='en'?'en-GB':'de-DE',viewport:{width,height:width===1366?900:844},deviceScaleFactor:1});
+   await context.addInitScript(()=>localStorage.setItem('ap_cookie_consent','rejected'));
    const page=await context.newPage();watch(page);
    for(const route of [langRoot(locale),langRoot(locale)+'a1/',...pilot.map(u=>unitPath(locale,u))]){
     await go(page,route);visited++;
@@ -131,6 +133,7 @@ try{
  // Progress, old storage preservation, exact content plus playback across two units.
  const ctx=await browser.newContext({locale:'tr-TR',viewport:{width:390,height:844}});
  await ctx.addInitScript(()=>{
+  localStorage.setItem('ap_cookie_consent','rejected');
   const set=(k,v)=>{if(localStorage.getItem(k)===null)localStorage.setItem(k,v);};
   set('AP-V16-A1-U01-COMM-response','Mina ist neu im Kurs.');
   set('AP-V16-A1-U01-COMM-objective',JSON.stringify({correct:2,answered:3,total:4,at:'2026-10-01T00:00:00.000Z'}));
@@ -149,10 +152,10 @@ try{
  await page.locator('[data-step=COMM] [data-finish]').click();
  assert.match(await page.locator('[data-step=COMM] [data-finish-message]').textContent(),/kontrol/);
  assert.equal(await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-objective')),old);
- await page.locator('[data-language=en]').click();await page.waitForURL('**/en/a1/'+pilot[0].slug+'/#comm');
+ await page.locator('[data-language=en]').click();await page.waitForURL('**/en/almanca/a1/'+pilot[0].slug+'/#comm');
  assert.equal(await page.locator('[data-step]:visible').getAttribute('data-step'),'COMM');
  assert.equal(await page.locator('#comm-response').inputValue(),'Mina ist neu im Kurs.');
- await page.locator('[data-language=de]').click();await page.waitForURL('**/de/a1/'+pilot[0].slug+'/#comm');
+ await page.locator('[data-language=de]').click();await page.waitForURL('**/de/almanca/a1/'+pilot[0].slug+'/#comm');
  assert.match(await page.locator('[data-step=COMM] .practice-box p').first().textContent(),/Erklären Sie/);
  await page.locator('[data-language=tr]').click();await page.waitForURL('**/a1/'+pilot[0].slug+'/#comm');
  await validateAudio(page);

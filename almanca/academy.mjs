@@ -8,7 +8,7 @@ const labels=key=>ui[key][locale];
 const prefix='AP-V18-';
 const available=catalogA1.filter(u=>u.available);
 const unitById=new Map(available.map(u=>[u.id,u]));
-const localeRoot=l=>'/almanca/'+(l==='tr'?'':l+'/');
+const localeRoot=l=>(l==='tr'?'/':'/'+l+'/')+'almanca/';
 const unitUrl=(id,l=locale)=>localeRoot(l)+'a1/'+unitById.get(id).slug+'/';
 const memory=new Map();
 let storageAvailable=true;
@@ -107,12 +107,14 @@ function showLegacySummary(){
 const langKey=prefix+'language';
 const explicit=get(langKey);
 if(page==='home'&&locale==='tr'&&!explicit&&location.pathname===localeRoot('tr')){
- const inferred=(navigator.languages||[navigator.language]).map(x=>x.toLowerCase().split('-')[0]).find(x=>languages.includes(x));
+ const siteLanguage=get('ap_preferred_language');
+ const inferred=languages.includes(siteLanguage)?siteLanguage:(navigator.languages||[navigator.language]).map(x=>x.toLowerCase().split('-')[0]).find(x=>languages.includes(x));
  if(inferred&&inferred!=='tr')location.replace(localeRoot(inferred)+location.hash);
 }
 for(const link of document.querySelectorAll('[data-language]')){
  link.addEventListener('click',()=>{
   set(langKey,link.dataset.language);
+  set('ap_preferred_language',link.dataset.language);
   if(page==='unit'&&location.hash)link.href=new URL(link.href,location.href).pathname+location.hash;
  });
 }
