@@ -1,0 +1,32 @@
+name: Payroll integration candidate
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/payroll/**'
+      - '.github/workflows/payroll-integration-qa.yml'
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright@1.57.0
+      - name: Generate localized source pages (local runner only)
+        run: node scripts/generate-bulk-i18n.js
+      - name: Build and test candidate pages, never deploy
+        env:
+          AP_BROWSER_CHANNEL: chrome
+        run: |
+          python scripts/payroll/make_integrated_preview.py
+          ln -s "$(realpath assets)" scripts/payroll/integrated-preview/assets
+          python -m http.server 8765 --directory scripts/payroll/integrated-preview >/tmp/payroll-candidate.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in {1..10}; do curl -fsS http://127.0.0.1:8765/brutto-netto-hesaplayici-2026/ >/dev/null && break; sleep 1; done
+          node scripts/payroll/browser-integrated.cjs
