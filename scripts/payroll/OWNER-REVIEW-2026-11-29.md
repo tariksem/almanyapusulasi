@@ -1,0 +1,291 @@
+# Owner review — 2026 payroll calculator
+
+Draft, not published. This document contains the generated main-page text for human editorial review, excluding common header/footer. Approval must not be inferred from automated tests.
+
+
+## TR
+
+- Ücretsiz Türkçe Araç · 2026
+- Almanya net maaş hesaplama 2026
+- Aylık brüt ücret, vergi sınıfı ve sigorta bilgileriyle tahmini net ücreti hesaplayın.
+- Yayın öncesi taslak — 2026 BMF ücret vergisi yöntemi.
+- Sonuçlar tahmindir; resmî bordro değildir. Tek düzenli iş, tam ay ve genel yasal sigorta için kullanın. Özel durumlar kapsam dışıdır. Net hesaplama: I–V vergi sınıfları; VI yalnız ücret vergisi. Minijob, Midijob, özel sigorta, birden çok iş, emekli/öğrenci özel statüleri, ikramiye ve kişisel muafiyetler kapsam dışıdır. Aylık brüt ücret 2.000 € veya altındaysa ya da 6.450 € üzerindeyse net hesaplama bu sürümde desteklenmez. Gerçek bordro farklı olabilir.
+- BMAS 2026
+- ·
+- BMG GKV
+- ·
+- BMG Pflegeversicherung
+- BMF 2026
+- .
+- Bilgilerinizi girin
+- Aylık tahmini net maaşınızı hesaplamak için alanları düzenleyin.
+- Aylık brüt maaş (€)
+- Vergi sınıfı
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- IV için Finanzamt faktörü
+- Çocuk vergi muafiyeti (ELStAM)
+- Sağlık sigortası ek prim oranı (%)
+- Çocuksuzluk ek primi uygulanıyor
+- Bakım sigortası indirim sayısı (2. ila 5. uygun çocuk)
+- 0
+- 1
+- 2
+- 3
+- 4
+- Saksonya’da çalışma
+- Kilise vergisi oranı
+- 0%
+- 8%
+- 9%
+- Aylık toplam kira (€), isteğe bağlı
+- Genel yasal sigorta, tam ay ve standart bordro koşullarına sahibim. Net maaş için tek düzenli iş gerekir.
+- Sadece ücret vergisini hesapla
+- Hesapla
+- Tahmini maaş sonucunuz
+- Girdiğiniz değerlere göre hesaplanan yaklaşık sonuç.
+- Sonucumu paylaş
+- Aracın bağlantısını kopyala
+- Son doğrulama: 29.11.2026 — ücret vergisi ve test edilen net maaş senaryoları.
+- Net hesaplama: I–V vergi sınıfları; VI yalnız ücret vergisi. Minijob, Midijob, özel sigorta, birden çok iş, emekli/öğrenci özel statüleri, ikramiye ve kişisel muafiyetler kapsam dışıdır. Aylık brüt ücret 2.000 € veya altındaysa ya da 6.450 € üzerindeyse net hesaplama bu sürümde desteklenmez. Gerçek bordro farklı olabilir.
+- Sağlık sigortanızın ek prim oranını bilmiyorsanız 2026 için açıklanan ortalama %2,90 ek prim varsayımıyla yaklaşık hesap yapılır.
+- Sonuç nasıl yorumlanır?
+- Sonuçta ücret vergisi ve ayrı sosyal sigorta kesintilerini, kapsam uygunsa tahmini net maaşı ve kira girildiğinde kalan bakiyeyi görürsünüz.
+- 2026'da kullanılan temel resmi sınırlar
+- Vergiden muaf temel yıllık tutar:
+- 12.348 €
+- .
+- Sağlık ve bakım sigortası aylık prim tavanı:
+- 5.812,50 €
+- .
+- Emeklilik ve işsizlik sigortası aylık prim tavanı:
+- 8.450 €
+- .
+- Genel yasal sağlık sigortası oranı:
+- %14,6
+- ; çalışanın payına sağlık kasasının ek priminin yarısı eklenir.
+- Bakım sigortası: 23 yaşından küçük çocuksuz çalışanlara
+- %0,6 çocuksuzluk ek primi uygulanmaz
+- ; ek çocuk indirimleri için ikinci ila beşinci çocuk için 25 yaşından küçük olma şartı aranır.
+- Maaştan sonra hangi giderleri kontrol edebilirsiniz?
+- Vergi beyannamesi
+- Vergi yazılımı veya profesyonel destek seçeneklerini karşılaştırın.
+- Elektrik maliyeti
+- Tarifeleri yıllık toplam maliyetle değerlendirin.
+- Banka hesabı
+- Aylık ücret, kart ve kullanım şartlarını karşılaştırın.
+- Türkiye'ye para gönderme
+- Ücret yerine toplam gerçek maliyeti karşılaştırın.
+- Özel sorumluluk sigortası
+- Teminat ve yıllık maliyeti birlikte değerlendirin.
+- İnternet
+- Hız ve toplam sözleşme maliyetini karşılaştırın.
+- İlgili Türkçe araç ve rehberler
+- Blue Card (AB Mavi Kart) uygunluk kontrolü
+- Çocuk parası (Kindergeld) 2026
+- Çocuk ek ödemesi (Kinderzuschlag)
+- Almanya emekli maaşı hesaplama
+- Vergi beyan yöntemi seçim aracı
+- Resmî kaynaklar
+- Federal Maliye Bakanlığı — 2026 gelir vergisi tarifesi
+- Federal Çalışma Bakanlığı — 2026 sosyal sigorta sınırları
+- Federal Sağlık Bakanlığı — sağlık sigortası primleri
+- Not:
+- Sonuç yaklaşık tahmindir; resmi maaş bordrosu veya vergi danışmanlığı yerine geçmez.
+- Bu ücretsiz Türkçe aracı kendi sitenize ekleyin →
+
+
+## EN
+
+- Free Tool · 2026
+- Germany Net Salary Calculator 2026
+- Estimate monthly net pay using gross pay, tax class and insurance details.
+- Pre-release draft — 2026 BMF wage tax method.
+- Estimates only, not an official payslip. Use for one regular job, a full month and general statutory insurance. Special cases are excluded. Net pay: tax classes I–V; VI wage tax only. Minijobs, midijobs, private insurance, multiple jobs, special pensioner/student status, bonuses and individual allowances are excluded. Net pay at or below €2,000 or above €6,450 monthly gross is not supported in this version. Actual payroll may differ.
+- BMAS 2026
+- ·
+- BMG GKV
+- ·
+- BMG Pflegeversicherung
+- BMF 2026
+- .
+- Enter your information
+- Edit the fields to calculate your estimated net monthly salary.
+- Monthly gross pay (€)
+- Tax class
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- Official tax office factor for IV
+- Child tax allowance (ELStAM)
+- Health insurance supplementary rate (%)
+- Childless care surcharge applies
+- Care insurance discount count (2nd–5th eligible child)
+- 0
+- 1
+- 2
+- 3
+- 4
+- Employment in Saxony
+- Church tax rate
+- 0%
+- 8%
+- 9%
+- Monthly total rent (€), optional
+- General statutory insurance, full month and standard payroll conditions apply. Net pay requires one regular job.
+- Calculate wage tax only
+- Calculate
+- Your estimated salary result
+- Approximate result calculated based on the values you entered.
+- Share my result
+- Copy the link to the tool
+- Last verification: 29 November 2026 — wage tax and tested net pay scenarios.
+- Net pay: tax classes I–V; VI wage tax only. Minijobs, midijobs, private insurance, multiple jobs, special pensioner/student status, bonuses and individual allowances are excluded. Net pay at or below €2,000 or above €6,450 monthly gross is not supported in this version. Actual payroll may differ.
+- If you do not know the additional premium rate of your health insurance, an approximate calculation is made using the announced average supplementary rate of 2.90% for 2026.
+- How to interpret the result?
+- The result shows wage tax and separate social insurance deductions, estimated net pay if eligible, and the balance after rent if entered.
+- Basic official limits used in 2026
+- Basic tax-free annual amount:
+- €12,348
+- .
+- Health and long-term care insurance monthly premium ceiling:
+- €5,812.50
+- .
+- Pension and unemployment insurance monthly premium ceiling:
+- €8,450
+- .
+- General statutory health insurance rate:
+- 14.6%
+- ; Half of the additional premium of the health insurance is added to the employee's share.
+- Long-term care insurance: for childless employees under 23 years of age
+- 0.6% childlessness surcharge does not apply
+- ; Additional reductions apply for the second to fifth eligible child under 25.
+- Which expenses should you review after payday?
+- Tax return
+- Compare tax software or professional support options.
+- Electricity costs
+- Evaluate tariffs with total annual cost.
+- Bank account
+- Compare monthly fees, cards and terms of use.
+- Sending money to Türkiye
+- Compare the total actual cost rather than the fee.
+- Private liability insurance
+- Consider the coverage and annual cost together.
+- Internet
+- Compare speed and total contract cost.
+- Related tools and guides
+- EU Blue Card eligibility check
+- Child benefit (Kindergeld) 2026
+- Child supplement (Kinderzuschlag)
+- Germany pension calculation
+- Tax filing method selection tool
+- Official sources
+- Federal Ministry of Finance — 2026 income tax tariff
+- Federal Ministry of Labor — Social security limits for 2026
+- Federal Ministry of Health — health insurance premiums
+- Note:
+- The result is an approximation; It is not a substitute for official payroll or tax advice.
+- Embed this free tool to your own site →
+
+
+## DE
+
+- Kostenloser Rechner · 2026
+- Brutto-Netto-Rechner Deutschland 2026
+- Schätzen Sie das monatliche Nettoentgelt anhand von Bruttoentgelt, Steuerklasse und Versicherungsdaten.
+- Entwurf vor Veröffentlichung — BMF-Lohnsteuerverfahren 2026.
+- Nur Schätzwerte, keine amtliche Lohnabrechnung. Für eine reguläre Beschäftigung, einen vollen Monat und die allgemeine gesetzliche Versicherung. Sonderfälle sind ausgeschlossen. Netto: Steuerklassen I–V; VI nur Lohnsteuer. Minijobs, Midijobs, private Versicherung, Mehrfachbeschäftigung, Sonderstatus bei Studium/Rente, Einmalzahlungen und individuelle Freibeträge sind ausgeschlossen. Bei höchstens 2.000 € oder über 6.450 € Monatsbrutto wird in dieser Version kein Netto berechnet. Die Abrechnung kann abweichen.
+- BMAS 2026
+- ·
+- BMG GKV
+- ·
+- BMG Pflegeversicherung
+- BMF 2026
+- .
+- Geben Sie Ihre Daten ein
+- Bearbeiten Sie die Felder, um Ihr geschätztes monatliches Nettogehalt zu berechnen.
+- Monatliches Bruttoentgelt (€)
+- Steuerklasse
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- Vom Finanzamt festgelegter Faktor für IV
+- Kinderfreibeträge (ELStAM)
+- Zusatzbeitrag der Krankenkasse (%)
+- Kinderlosenzuschlag fällt an
+- Pflegeversicherungsabschläge (2. bis 5. berücksichtigungsfähiges Kind)
+- 0
+- 1
+- 2
+- 3
+- 4
+- Beschäftigung in Sachsen
+- Kirchensteuersatz
+- 0%
+- 8%
+- 9%
+- Monatliche Warmmiete (€), optional
+- Allgemeine gesetzliche Versicherung, voller Monat und reguläre Abrechnung. Für die Nettoberechnung nur eine reguläre Beschäftigung.
+- Nur Lohnsteuer berechnen
+- Berechnen
+- Ihr geschätztes Gehaltsergebnis
+- Ungefähres Ergebnis, berechnet auf Grundlage der von Ihnen eingegebenen Werte.
+- Ergebnis teilen
+- Link zum Rechner kopieren
+- Zuletzt geprüft: 29.11.2026 — Lohnsteuer und getestete Nettoentgelt-Szenarien.
+- Netto: Steuerklassen I–V; VI nur Lohnsteuer. Minijobs, Midijobs, private Versicherung, Mehrfachbeschäftigung, Sonderstatus bei Studium/Rente, Einmalzahlungen und individuelle Freibeträge sind ausgeschlossen. Bei höchstens 2.000 € oder über 6.450 € Monatsbrutto wird in dieser Version kein Netto berechnet. Die Abrechnung kann abweichen.
+- Wenn Sie den Zusatzbeitragssatz Ihrer Krankenversicherung nicht kennen, erfolgt eine Näherungsberechnung mit dem bekanntgegebenen durchschnittlichen Zusatzbeitrag von 2,90 % für 2026.
+- Wie ist das Ergebnis zu interpretieren?
+- Das Ergebnis zeigt Lohnsteuer und einzelne Sozialabgaben, bei passendem Geltungsbereich das geschätzte Netto sowie gegebenenfalls den Betrag nach Miete.
+- Grundlegende offizielle Grenzwerte, die in 2026 verwendet werden
+- Jährlicher Grundfreibetrag:
+- 12.348 €
+- .
+- Monatliche Beitragsbemessungsgrenze für Kranken- und Pflegeversicherung:
+- 5.812,50 €
+- .
+- Monatliche Beitragsbemessungsgrenze für Renten- und Arbeitslosenversicherung:
+- 8.450 €
+- .
+- Allgemeiner Beitragssatz der gesetzlichen Krankenversicherung:
+- 14,6 %
+- ; Auf den Arbeitnehmeranteil kommt die Hälfte des Zusatzbeitrags der Krankenversicherung hinzu.
+- Pflegeversicherung: für Arbeitnehmer ohne Kinder unter 23
+- entfällt der Kinderlosenzuschlag von 0,6 Prozentpunkten
+- ; Für das zweite bis fünfte berücksichtigungsfähige Kind unter 25 Jahren gelten zusätzliche Abschläge.
+- Welche Ausgaben sollten Sie nach dem Gehaltseingang prüfen?
+- Steuererklärung
+- Vergleichen Sie Steuersoftware oder professionelle Supportoptionen.
+- Stromkosten
+- Bewerten Sie die Tarife anhand der jährlichen Gesamtkosten.
+- Bankkonto
+- Vergleichen Sie monatliche Gebühren, Karten und Nutzungsbedingungen.
+- Geld in die Türkei senden
+- Vergleichen Sie die tatsächlichen Gesamtkosten und nicht die Gebühr.
+- Private Haftpflichtversicherung
+- Berücksichtigen Sie die Deckungssumme und die jährlichen Kosten zusammen.
+- Internet
+- Vergleichen Sie Geschwindigkeit und Gesamtvertragskosten.
+- Weitere Rechner und Ratgeber
+- Eignungscheck für die Blaue Karte EU
+- Kindergeld 2026
+- Kinderzuschlag
+- Rentenberechnung Deutschland
+- Tool zur Auswahl der Steuererklärungsmethode
+- Offizielle Quellen
+- Bundesministerium der Finanzen – 2026 Einkommensteuertarif
+- Bundesministerium für Arbeit – 2026 Sozialversicherungsgrenzen
+- Bundesministerium für Gesundheit – Krankenkassenprämien
+- Hinweis:
+- Das Ergebnis ist eine Näherung; Es ersetzt weder eine Lohnabrechnung noch eine Steuerberatung.
+- Diesen kostenlosen Rechner auf Ihrer Website einbinden →
