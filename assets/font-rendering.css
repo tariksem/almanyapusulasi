@@ -1,21 +1,14 @@
-/* Approved V4 optical edge treatment. Preserve existing fonts, colors and layout.
-   Keep filters off media, interactive controls, focus outlines and large layout containers. */
+/* Use native glyph antialiasing. CSS blur and glow create extra compositing
+   layers and reduce small text legibility (especially on mobile displays).
+   Typography, color, layout, focus indicators and media remain untouched. */
 body {
   text-rendering: auto;
   -webkit-font-smoothing: auto;
   -moz-osx-font-smoothing: auto;
 }
-@supports (filter: blur(.35px)) and selector(:has(*)) {
-  :where(:where(h1,h2,h3,h4,h5,h6,p,li,dt,dd,figcaption,caption,th,td,legend,blockquote):not(:has(h1,h2,h3,h4,h5,h6,p,li,dt,dd,figcaption,caption,th,td,legend,blockquote,img,svg,picture,video,canvas,iframe,input,button,select,textarea,a:focus-visible))) {
-    filter: blur(.35px);
+@media (hover: hover) and (pointer: fine) {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
-  /* Standalone text in common navigation, metadata and labels. The shadow is
-     restricted to glyphs rather than blurring borders or button hit targets. */
-  :where(:where(a,button,label,summary,output,small,span):not(:where(h1,h2,h3,h4,h5,h6,p,li,dt,dd,figcaption,caption,th,td,legend,blockquote) *):not(:has(img,svg,picture,video,canvas,iframe,input,button,select,textarea))) {
-    text-shadow: 0 0 .35px currentColor;
-  }
-}
-@media (forced-colors: active), print {
-  :where(h1,h2,h3,h4,h5,h6,p,li,dt,dd,figcaption,caption,th,td,legend,blockquote) { filter: none; }
-  :where(a,button,label,summary,output,small,span) { text-shadow: none; }
 }
