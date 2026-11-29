@@ -162,24 +162,24 @@
         "description": "Child sickness benefit 2026 in Germany: 15 days per child per parent, 30 for single parents, total maximums 35/70, hospital accompaniment.",
         "badge": "Family and Children",
         "heading": "Kinderkrankengeld 2026: Entitlement and Number of Days",
-        "meta": "Turkish source last updated September 2026 · 6-minute guide",
-        "intro": "In 2026, parents with qualifying statutory health insurance may claim Kinderkrankengeld for <strong>15 working days per child and parent</strong>. Single parents can claim <strong>30 days per child</strong>. For several children, the usual total maximum is <strong>35 working days per parent</strong> or <strong>70 days for single parents</strong>.",
+        "meta": "Last verified: 29 November 2026 — 2026 day limits, home-care eligibility, inpatient accompaniment and required evidence · 6-minute guide",
+        "intro": "In 2026, eligible parents with statutory health insurance may claim Kinderkrankengeld (child sickness benefit) for <strong>15 working days per statutorily insured child and parent</strong>. Single parents can claim <strong>30 working days per child</strong>. For several children, the annual limits are <strong>35 working days per parent</strong> and <strong>70 working days for single parents</strong>. These limits apply to the home-care entitlement.",
         "sections": [
           [
             "Who can receive Kinderkrankengeld?",
-            "In general, both the working parent and child must be covered by statutory health insurance, the child must need care and no other suitable person in the household must be able to provide it. The child's age and certain special circumstances also matter."
+            "For care at home, both the parent and child must have statutory health insurance, and the parent must be entitled to sickness benefit (Krankengeld). The child must be under 12, or have a disability and require assistance, in which case there is no age limit. A doctor must certify the need for care and the resulting need for the parent to take time off work. No other household member may be able to provide the care."
           ],
           [
             "How many working days in 2026?",
-            "<ul><li>One child: 15 working days for each eligible parent.</li><li>Single parent: 30 working days for each eligible child.</li><li>Multiple children: generally 35 working days total per eligible parent.</li><li>Single parents with multiple children: generally 70 working days total.</li></ul>"
+            "<ul><li>One child: 15 working days for each eligible parent.</li><li>Single parent: 30 working days per child.</li><li>Several children: no more than 35 working days in total per eligible parent per year.</li><li>Single parents with several children: no more than 70 working days in total per year.</li></ul>"
           ],
           [
             "Accompanying a child in hospital",
-            "When a child needs an accompanying parent for medical reasons during inpatient treatment, a separate and potentially broader entitlement to Kinderkrankengeld may apply. Ask the statutory health insurer for an individual assessment."
+            "Under section 45(1a) SGB V, an eligible parent who is admitted with their statutorily insured child for medically necessary inpatient accompaniment has a separate entitlement to Kinderkrankengeld. The child must be under 12, or have a disability and require assistance. Only one parent can claim this benefit, for as long as the accompaniment is medically necessary; the usual annual limits do not apply.</p><p><strong>Required evidence:</strong> Ask the hospital for a certificate of inpatient co-admission (Bescheinigung über die stationäre Mitaufnahme) confirming the duration of the medically necessary accompaniment. For children under nine, medical necessity is presumed; from the ninth birthday, the certificate must also state the medical reasons. Submit it to your health insurer.</p><p><strong>Annual allowance:</strong> These inpatient accompaniment days do not count towards the usual 15/30 days per child or the 35/70 annual maximums. For example, an eligible parent who has used five working days for home care of one child still has ten of the usual 15 working days left after eight days of medically necessary inpatient accompaniment. Confirm your individual situation with your health insurer."
           ],
           [
             "How do you apply?",
-            "Apply through your Krankenkasse. Arrange the required medical certification of the child's illness and need for care, and inform the employer without unnecessary delay."
+            "Apply to your own statutory health insurer. For home care, use the certificate issued by the doctor; for medically necessary inpatient accompaniment, use the certificate issued by the hospital. Inform your employer promptly and check your insurer’s application procedure."
           ],
           [
             "Related guides",
@@ -187,7 +187,7 @@
           ],
           [
             "Official sources",
-            "<ul><li><a href='https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/faq-kinderkrankengeld' target='_blank' rel='noopener'>Federal Ministry of Health — Kinderkrankengeld</a></li><li><a href='https://www.bundesgesundheitsministerium.de/krankengeld' target='_blank' rel='noopener'>Federal Ministry of Health — Sickness benefit</a></li></ul>"
+            "<ul><li><a href='https://www.gesetze-im-internet.de/sgb_5/__45.html' target='_blank' rel='noopener'>Section 45 SGB V — Child sickness benefit</a></li><li><a href='https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99134014080002/herausgeber/LeiKa-584384/region/00' target='_blank' rel='noopener'>Federal administration portal — Application and required evidence</a></li><li><a href='https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/faq-kinderkrankengeld' target='_blank' rel='noopener'>Federal Ministry of Health — Kinderkrankengeld</a></li><li><a href='https://www.bundesgesundheitsministerium.de/krankengeld' target='_blank' rel='noopener'>Federal Ministry of Health — Sickness benefit</a></li></ul>"
           ]
         ]
       },
@@ -196,24 +196,24 @@
         "description": "Kinderkrankengeld 2026: 15 Tage je Elternteil und Kind, 30 Tage Alleinerziehende, Höchstgrenzen 35/70 Tage und Klinikbegleitung.",
         "badge": "Familie und Kinder",
         "heading": "Kinderkrankengeld 2026: Wer bekommt wie viele Tage?",
-        "meta": "Türkischer Ausgangstext September 2026 · Lesezeit etwa 6 Minuten",
-        "intro": "Im Jahr 2026 können entsprechend gesetzlich krankenversicherte Eltern grundsätzlich <strong>15 Arbeitstage Kinderkrankengeld pro Kind und Elternteil</strong> beanspruchen. Bei Alleinerziehenden sind es <strong>30 Tage je Kind</strong>. Bei mehreren Kindern gilt regelmäßig eine Gesamtobergrenze von <strong>35 Tagen pro Elternteil</strong> beziehungsweise <strong>70 Tagen bei Alleinerziehenden</strong>.",
+        "meta": "Zuletzt geprüft: 29. November 2026 — Tagesgrenzen 2026, Voraussetzungen für häusliche Betreuung, stationäre Mitaufnahme und Nachweise · Lesezeit etwa 6 Minuten",
+        "intro": "Im Jahr 2026 können anspruchsberechtigte gesetzlich krankenversicherte Eltern <strong>15 Arbeitstage Kinderkrankengeld je gesetzlich versichertem Kind und Elternteil</strong> beanspruchen. Alleinerziehende haben Anspruch auf <strong>30 Arbeitstage je Kind</strong>. Bei mehreren Kindern gilt eine jährliche Höchstgrenze von <strong>35 Arbeitstagen je Elternteil</strong> beziehungsweise <strong>70 Arbeitstagen für Alleinerziehende</strong>. Diese Grenzen gelten für die häusliche Betreuung.",
         "sections": [
           [
             "Wer hat Anspruch auf Kinderkrankengeld?",
-            "Im Regelfall müssen das berufstätige Elternteil und das Kind gesetzlich krankenversichert sein, das Kind muss Betreuung benötigen und keine andere geeignete Person im Haushalt kann die Betreuung übernehmen. Das Alter des Kindes und besondere Konstellationen sind zusätzlich zu beachten."
+            "Für die häusliche Betreuung müssen der Elternteil und das Kind gesetzlich krankenversichert sein; der Elternteil muss Anspruch auf Krankengeld haben. Das Kind muss unter 12 Jahre alt oder behindert und auf Hilfe angewiesen sein; im zweiten Fall gibt es keine Altersgrenze. Durch ein ärztliches Zeugnis muss nachgewiesen werden, dass Betreuung erforderlich ist und der Elternteil deshalb der Arbeit fernbleiben muss. Keine andere im Haushalt lebende Person darf die Betreuung übernehmen können."
           ],
           [
             "Wie viele Kinderkrankentage gibt es 2026?",
-            "<ul><li>Ein Kind: 15 Arbeitstage je anspruchsberechtigtem Elternteil.</li><li>Alleinerziehende: 30 Arbeitstage je Kind.</li><li>Mehrere Kinder: insgesamt in der Regel höchstens 35 Tage pro Elternteil.</li><li>Alleinerziehende mit mehreren Kindern: insgesamt höchstens 70 Arbeitstage.</li></ul>"
+            "<ul><li>Ein Kind: 15 Arbeitstage je anspruchsberechtigtem Elternteil.</li><li>Alleinerziehende: 30 Arbeitstage je Kind.</li><li>Mehrere Kinder: insgesamt höchstens 35 Arbeitstage je Elternteil und Kalenderjahr.</li><li>Alleinerziehende mit mehreren Kindern: insgesamt höchstens 70 Arbeitstage je Kalenderjahr.</li></ul>"
           ],
           [
             "Begleitung eines Kindes im Krankenhaus",
-            "Bei medizinisch notwendiger Mitaufnahme oder Begleitung während eines stationären Krankenhausaufenthalts kann ein besonderer und weitergehender Kinderkrankengeldanspruch bestehen. Lassen Sie dies durch die zuständige Krankenkasse prüfen."
+            "Nach § 45 Abs. 1a SGB V hat ein anspruchsberechtigter Elternteil, der bei der stationären Behandlung seines gesetzlich versicherten Kindes aus medizinischen Gründen als Begleitperson mitaufgenommen wird, einen gesonderten Anspruch auf Kinderkrankengeld. Das Kind muss unter 12 Jahre alt oder behindert und auf Hilfe angewiesen sein. Der Anspruch besteht nur für einen Elternteil und für die Dauer der medizinisch notwendigen Mitaufnahme; die üblichen jährlichen Höchstgrenzen gelten hier nicht.</p><p><strong>Nachweis:</strong> Lassen Sie sich vom Krankenhaus die Dauer der medizinisch notwendigen Mitaufnahme bescheinigen. Bei Kindern unter neun Jahren wird die medizinische Notwendigkeit vorausgesetzt; ab dem neunten Geburtstag muss die Bescheinigung auch die medizinischen Gründe enthalten. Reichen Sie die Bescheinigung bei Ihrer Krankenkasse ein.</p><p><strong>Jahreskontingent:</strong> Diese Tage werden weder auf die regulären 15/30 Arbeitstage je Kind noch auf die jährlichen Höchstgrenzen von 35/70 Arbeitstagen angerechnet. Beispiel: Hat ein anspruchsberechtigter Elternteil für ein Kind bereits fünf Arbeitstage für häusliche Betreuung genutzt, bleiben nach acht Tagen medizinisch notwendiger stationärer Mitaufnahme weiterhin zehn der regulären 15 Arbeitstage übrig. Klären Sie Ihren Einzelfall mit der Krankenkasse."
           ],
           [
             "Wie wird Kinderkrankengeld beantragt?",
-            "Der Antrag erfolgt bei der Krankenkasse. Besorgen Sie rechtzeitig die ärztliche Bescheinigung über Erkrankung und Betreuungsbedarf und benachrichtigen Sie den Arbeitgeber."
+            "Beantragen Sie das Kinderkrankengeld bei Ihrer eigenen Krankenkasse. Für die häusliche Betreuung benötigen Sie das ärztliche Zeugnis, für die medizinisch notwendige stationäre Mitaufnahme die Bescheinigung des Krankenhauses. Informieren Sie Ihren Arbeitgeber unverzüglich und erkundigen Sie sich bei Ihrer Krankenkasse nach dem Antragsverfahren."
           ],
           [
             "Verwandte Ratgeber",
@@ -221,7 +221,7 @@
           ],
           [
             "Amtliche Quellen",
-            "<ul><li><a href='https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/faq-kinderkrankengeld' target='_blank' rel='noopener'>BMG — Kinderkrankengeld</a></li><li><a href='https://www.bundesgesundheitsministerium.de/krankengeld' target='_blank' rel='noopener'>BMG — Krankengeld</a></li></ul>"
+            "<ul><li><a href='https://www.gesetze-im-internet.de/sgb_5/__45.html' target='_blank' rel='noopener'>§ 45 SGB V — Kinderkrankengeld</a></li><li><a href='https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99134014080002/herausgeber/LeiKa-584384/region/00' target='_blank' rel='noopener'>Bundesportal — Antrag und erforderliche Nachweise</a></li><li><a href='https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/faq-kinderkrankengeld' target='_blank' rel='noopener'>BMG — Kinderkrankengeld</a></li><li><a href='https://www.bundesgesundheitsministerium.de/krankengeld' target='_blank' rel='noopener'>BMG — Krankengeld</a></li></ul>"
           ]
         ]
       }
