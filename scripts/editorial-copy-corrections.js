@@ -7,7 +7,15 @@ module.exports={
 ['Stromtarif Karşılaştırma 2026 | Dinamik Tarife ve Smart Meter','Elektrik Tarifesi Rehberi 2026 | Dinamik Tarife ve Akıllı Sayaç','Electricity Tariff Guide 2026 | Dynamic Tariffs and Smart Meters','Stromtarif-Ratgeber 2026 | Dynamische Tarife und Smart Meter'],
 ['Almanya Stromtarif karşılaştırma 2026: sabit mi dinamik tarife mi?','Almanya elektrik tarifesi rehberi 2026: sabit mi dinamik tarife mi?','Germany electricity tariff guide 2026: fixed or dynamic tariff?','Stromtarif-Ratgeber Deutschland 2026: Festpreis oder dynamischer Tarif?']
 ],
+'brutto-netto-hesaplayici-2026':[
+['AB Mavi Kart uygunluk kontrolü','Blue Card (AB Mavi Kart) uygunluk kontrolü','EU Blue Card eligibility check','Eignungscheck für die Blaue Karte EU']
+],
+'embed-araclar':[
+['AB Mavi Kart Uygunluk Kontrolü','Blue Card Uygunluk Kontrolü','EU Blue Card eligibility check','Eignungscheck für die Blaue Karte EU'],
+["“Almanya Pusulası, Almanya'da yaşayan ve Almanya'ya gelmeyi planlayan Türkçe konuşanlar için ücretsiz karar ve hesaplama araçları sunuyor. Emekli maaşı, Fırsat Kartı, AB Mavi Kart ve net maaş araçları kaynak bağlantısı korunarak sitelere ücretsiz eklenebiliyor.”","“Almanya Pusulası, Almanya'da yaşayan ve Almanya'ya gelmeyi planlayan Türkçe konuşanlar için ücretsiz karar ve hesaplama araçları sunuyor. Emekli maaşı, Fırsat Kartı, Blue Card ve net maaş araçları kaynak bağlantısı korunarak sitelere ücretsiz eklenebiliyor.”","“Almanya Pusulası offers free decision and calculation tools for Turkish-speaking people living in or planning to move to Germany. Pension, Opportunity Card, EU Blue Card and net salary tools can be embedded free of charge with attribution.”","„Almanya Pusulası bietet kostenlose Entscheidungs- und Rechentools für türkischsprachige Menschen, die in Deutschland leben oder dorthin ziehen möchten. Renten-, Chancenkarte-, Blue-Card- und Nettogehaltsrechner können mit Quellenlink kostenlos eingebunden werden.“"]
+],
 'site-haritasi':[
+['Ücretsiz Girokonto 2026',null,null,null],
 ["Almanya Pusulası'nın Google ve ziyaretçiler için en önemli rehber, araç, veri merkezi ve konu sayfaları: göç, aile, maaş, banka, sigorta ve yaşam.","Almanya Pusulası rehberleri ve ücretsiz araçları: göç, aile, maaş, banka, sigorta ve günlük yaşam.","Almanya Pusulası guides and free tools: immigration, family, salary, banking, insurance and daily life.","Almanya Pusulası Ratgeber und kostenlose Werkzeuge: Zuwanderung, Familie, Gehalt, Banken, Versicherungen und Alltag."],
 ['Bu sayfa ziyaretçilerin ve arama motorlarının Almanya Pusulası içindeki temel içerikleri hızlı bulması için hazırlanmıştır. Öncelikli araçlar ve veri kaynakları doğrudan statik HTML bağlantılarıyla sunulur.','Bu sayfadan ihtiyacınız olan rehberi, hesaplayıcıyı veya resmî veri kaynağını bulabilirsiniz.','Find the guide, calculator or official data source you need on this page.','Hier finden Sie den benötigten Ratgeber, Rechner oder die amtliche Datenquelle.'],
 ['Öncelikli 2026 kaynakları ve flagship araçlar','2026 kaynakları ve ücretsiz araçlar','2026 resources and free tools','2026-Quellen und kostenlose Werkzeuge'],

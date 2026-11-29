@@ -36,12 +36,13 @@ module.exports=function loadBulkCatalog(){
   for(const [route,rows] of Object.entries(require('./editorial-copy-corrections.js'))){
     const page=catalog.pages[route];
     for(const [old,tr,en,de] of rows){
-      const id=segmentId(tr);
       if(old!==null){
         const oldId=segmentId(old);
         if(!page.segments.includes(oldId))throw Error('Unexpected editorial source: '+route+' '+old);
         page.segments=page.segments.filter(key=>key!==oldId);
       }
+      if(tr===null)continue;
+      const id=segmentId(tr);
       if(!page.segments.includes(id))page.segments.push(id);
       if(!catalog.strings[id])catalog.strings[id]={tr,en,de};
     }
