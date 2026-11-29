@@ -26,5 +26,12 @@ module.exports=function loadBulkCatalog(){
   const curated=JSON.parse(fs.readFileSync('data/news-languages.json','utf8')).items;
   catalog.promotedNewsRoutes=Object.keys(catalog.pages).filter(route=>route.startsWith('haberler/')&&curated[route.slice(9)]&&curated[route.slice(9)].format!=='catalog');
   for(const route of catalog.promotedNewsRoutes)delete catalog.pages[route];
+  const {segmentId}=require('./bulk-i18n-lib.js');
+  const kfz=catalog.pages['kfz-versicherung-30-kasim'];
+  for(const [tr,en,de] of require('./editorial-kfz-translations.js')){
+    const id=segmentId(tr);
+    if(!catalog.strings[id])catalog.strings[id]={tr,en,de};
+    if(!kfz.segments.includes(id))kfz.segments.push(id);
+  }
   return catalog;
 };
