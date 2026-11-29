@@ -47,5 +47,21 @@ module.exports=function loadBulkCatalog(){
       if(!catalog.strings[id])catalog.strings[id]={tr,en,de};
     }
   }
+  // Language-only corrections of existing segments; no source facts or review dates change.
+  const germanCopy = {
+    "Minijob 2026: Almanya'da 603 Euro sınırı nasıl çalışıyor?": "Minijob 2026: Wie funktioniert die 603-Euro-Grenze in Deutschland?",
+    "2026'da Minijob gelir sınırı aylık ortalama": "Die durchschnittliche monatliche Verdienstgrenze für Minijobs beträgt 2026",
+    "603 Euro sınırı ne anlama geliyor?": "Was bedeutet die 603-Euro-Grenze?",
+    "Minijob değerlendirmesinde temel ölçüt düzenli aylık kazançtır. Yasal formül asgari ücret ile haftalık yaklaşık 10 saatlik çalışma varsayımını esas aldığı için 2026'da sınır 603 €'ya çıkmıştır. Bu rakam eski 538 € veya 556 € sınırlarıyla karıştırılmamalıdır.": "Maßgeblich für die Einstufung als Minijob ist der regelmäßige monatliche Verdienst. Da die gesetzliche Formel auf dem Mindestlohn und einer Arbeitszeit von etwa 10 Stunden pro Woche basiert, stieg die Grenze 2026 auf 603 €. Dieser Betrag darf nicht mit den früheren Grenzen von 538 € oder 556 € verwechselt werden.",
+    "Pendlerpauschale 2026: 38 Cent ile Hesaplama": "Pendlerpauschale 2026: Berechnung mit 38 Cent",
+    "Kfz sigortasında 30 Kasım herkes için son gün mü?": "Ist der 30. November bei der Kfz-Versicherung für alle der letzte Tag?",
+    "Almanya'da Kfz sigortasında 30 Kasım herkes için son gün mü? Sigorta yılı, bir aylık Kündigungsfrist, prim artışı ve Sonderkündigung kurallarını kontrol edin.": "Ist der 30. November bei der Kfz-Versicherung in Deutschland für alle der letzte Tag? Prüfen Sie das Versicherungsjahr, die einmonatige Kündigungsfrist, Beitragserhöhungen und die Regeln zur Sonderkündigung.",
+    "Kfz Sigortası 30 Kasım Son Gün mü? | Fesih 2026": "Kfz-Versicherung: Ist der 30. November der letzte Tag? | Kündigung 2026"
+  };
+  for (const [tr,de] of Object.entries(germanCopy)) {
+    const id=segmentId(tr);
+    if (!catalog.strings[id]) throw Error('Missing editorial translation: '+tr);
+    catalog.strings[id].de=de;
+  }
   return catalog;
 };
