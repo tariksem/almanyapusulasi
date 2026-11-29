@@ -10,6 +10,7 @@ for(const [slug,e] of Object.entries(data.items)){
   assert.ok(allowed.has(e.state),'Invalid state: '+slug);
   for(const field of ['reviewBy','expiresOn'])if(e[field])assert.match(e[field],/^\d{4}-\d{2}-\d{2}$/);
   if(e.state==='published'&&e.expiresOn&&e.expiresOn<asOf)archived++;
+  else if(e.state==='published'&&e.reviewBy&&e.reviewBy<asOf)review++;
   else if(e.state==='published')active++;
   else if(e.state==='review')review++;
   else archived++;

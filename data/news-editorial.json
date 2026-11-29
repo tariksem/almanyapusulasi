@@ -36,9 +36,9 @@
     "vergi-kindergeld-2027": {
       "state": "published",
       "category": "Vergi & Aile",
-      "reviewBy": "2026-11-25",
-      "note": "2027 rakamları yalnız hükümet taslağında; kesin yürürlükteki oranlar değildir.",
-      "verifiedOn": "2026-11-12",
+      "reviewBy": "2026-12-09",
+      "note": "BMF taslağı ve Bundestag DIP dosyası yeniden kontrol edildi; kesin yasalaşma veya yürürlük doğrulanamadı. 2027 tutarları yalnızca taslak rakamlardır.",
+      "verifiedOn": "2026-11-29",
       "legalStatus": "government_bill_not_enacted",
       "source": "https://dip.bundestag.de/vorgang/einkommensteuerreformgesetz-2027/338787"
     },
@@ -63,12 +63,12 @@
     "strom-netzentgelte-2027": {
       "state": "published",
       "category": "Enerji",
-      "reviewBy": "2026-11-23",
-      "note": "12 Kasım 2026: Bundestag 2027–2029 için yılda 5,525 milyar € şebeke desteği tasarısını kabul etti. Bundesrat ve yürürlük süreci henüz tamamlanmadı.",
-      "verifiedOn": "2026-11-19",
-      "legalStatus": "bundestag_approved_bundesrat_pending",
-      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-uebertragungsnetzkosten-1232592",
-      "sourceDate": "2026-11-12"
+      "reviewBy": "2026-12-13",
+      "note": "Bundestag 12 Kasım’da kabul etti; Bundesrat 20 Kasım’da arabuluculuk komitesine başvurmama kararı aldı. Bundesgesetzblatt yayımı ayrıca doğrulanmalıdır.",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "bundestag_approved_bundesrat_no_mediation_publication_unconfirmed",
+      "source": "https://dserver.bundestag.de/brd/2026/0656-26B.pdf",
+      "sourceDate": "2026-11-20"
     },
     "ganztag-hakki-2026": {
       "state": "published",
@@ -398,6 +398,60 @@
       "source": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-dvb-bahn-verkehrsbetriebe%2Cneue-strassenbahn-100.html",
       "city": "Dresden",
       "region": "Sachsen"
+    },
+    "saarland-advent-cretsiz-toplu-tasima-2026": {
+      "state": "published",
+      "category": "İyi Haberler",
+      "topic": "good",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-19",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 15,
+      "source": "https://www.sr.de/sr/home/nachrichten/regionalnachrichten/regionalnachrichten348182.html",
+      "city": "Saarbrücken",
+      "region": "Saarland",
+      "expiresOn": "2026-12-19"
+    },
+    "rostock-warnowbruecke-beschluss-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-26",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://rathaus.rostock.de/meldungen/416851",
+      "city": "Rostock",
+      "region": "Mecklenburg-Vorpommern"
+    },
+    "hannover-nevin-aladag-sprengel-2026": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2027-01-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "announced_event",
+      "priority": 13,
+      "source": "https://www.sprengel-museum.de/kalender",
+      "city": "Hannover",
+      "region": "Niedersachsen",
+      "expiresOn": "2027-02-21"
+    },
+    "perleberg-sahte-polis-telefon-2026": {
+      "state": "published",
+      "category": "Asayiş ve güvenlik",
+      "topic": "crime",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-13",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://polizei.brandenburg.de/pressemeldung/falscher-polizist/5716639",
+      "city": "Perleberg",
+      "region": "Brandenburg"
     }
   }
 }

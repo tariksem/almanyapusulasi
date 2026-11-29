@@ -1114,44 +1114,259 @@
           "Vor dem Einsatz der neuen Fahrzeuge müssen die Vorbereitungen abgeschlossen sein. Die Anlieferung bedeutet nicht, dass alle neuen Fahrzeuge am selben Tag Fahrgäste befördern."
         ]
       }
+    },
+    "saarland-advent-cretsiz-toplu-tasima-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.sr.de/sr/home/nachrichten/regionalnachrichten/regionalnachrichten348182.html",
+      "sourceName": "Saarländischer Rundfunk (SR)",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-19",
+      "city": "Saarbrücken",
+      "state": "Saarland",
+      "tr": {
+        "title": "Saarland’da Advent cumartesileri toplu taşıma ücretsiz",
+        "description": "28 Kasım ile 5, 12 ve 19 Aralık günlerinde saarVV tarifesindeki otobüs ve bölgesel trenlerde ücret alınmıyor.",
+        "category": "İyi Haberler",
+        "heading": "Biletsiz yolculuk",
+        "paragraphs": [
+          "SR’nin 27 Kasım tarihli haberine göre eyalet yönetimi, Noel öncesi alışveriş döneminde toplu ulaşımı desteklemek için Advent cumartesilerinde ücretsiz seyahat uygulamasını başlattı.",
+          "KVS ulaşım şirketinin açıklamasına göre uygulama saarVV tarife alanındaki otobüsleri, Saarbahn’ı ve 2. sınıf bölgesel trenleri kapsıyor. Önceden bilet almak veya kayıt yaptırmak gerekmiyor.",
+          "Uygulama yalnızca belirtilen dört cumartesi günü, seferler sona erene kadar geçerli. Diğer günler ve kapsam dışı yolculuklar için normal tarife koşulları geçerli."
+        ]
+      },
+      "en": {
+        "title": "Free public transport on Advent Saturdays in Saarland",
+        "description": "Buses and regional trains within the saarVV fare area are free on 28 November and on 5, 12 and 19 December.",
+        "category": "Good news",
+        "heading": "Travel without a ticket",
+        "paragraphs": [
+          "According to SR’s report on 27 November, the state government introduced free travel on Advent Saturdays to encourage public transport during the pre-Christmas shopping season.",
+          "The KVS transport operator says the offer covers buses, Saarbahn and second-class regional trains within the saarVV fare area. No advance ticket or registration is necessary.",
+          "The offer applies only on the four specified Saturdays until the end of services. Normal fare conditions apply on other days and to journeys outside the offer."
+        ]
+      },
+      "de": {
+        "title": "Kostenloser Nahverkehr an Adventssamstagen im Saarland",
+        "description": "Am 28. November sowie am 5., 12. und 19. Dezember sind Busse und Nahverkehrszüge im saarVV-Tarifgebiet kostenlos.",
+        "category": "Gute Nachrichten",
+        "heading": "Fahren ohne Fahrschein",
+        "paragraphs": [
+          "Wie der SR am 27. November berichtete, hat die Landesregierung die kostenlose Fahrt an den Adventssamstagen eingeführt, um öffentliche Verkehrsmittel in der vorweihnachtlichen Einkaufszeit zu fördern.",
+          "Nach Angaben des Verkehrsunternehmens KVS umfasst das Angebot Busse, Saarbahn und Nahverkehrszüge in der zweiten Klasse im saarVV-Tarifgebiet. Ein vorheriger Ticketkauf oder eine Registrierung sind nicht erforderlich.",
+          "Die Aktion gilt nur an den vier genannten Samstagen jeweils bis Betriebsschluss. An anderen Tagen und für Fahrten außerhalb des Angebots gelten die normalen Tarifbedingungen."
+        ]
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.kvs.de/de/news-gratis-zum-weihnachtsshopping-70",
+          "name": "KVS GmbH – Gratis zum Weihnachtsshopping",
+          "date": "2026-11-29",
+          "dateType": "checked"
+        }
+      ]
+    },
+    "rostock-warnowbruecke-beschluss-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://rathaus.rostock.de/meldungen/416851",
+      "sourceName": "Hanse- und Universitätsstadt Rostock",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-29",
+      "city": "Rostock",
+      "state": "Mecklenburg-Vorpommern",
+      "tr": {
+        "title": "Rostock’ta Warnow köprüsü projesi devam edecek",
+        "description": "Rostock belediye meclisi, nehrin iki yakasını yaya ve bisiklet trafiğiyle bağlamayı amaçlayan köprü projesinin sürdürülmesine karar verdi.",
+        "category": "Yerel haberler",
+        "heading": "İhale süreci devam ediyor",
+        "paragraphs": [
+          "Rostock Belediyesi 26 Kasım’da, meclisin Warnow köprüsü projesi ve mevcut ihale sürecinin devam etmesini kabul ettiğini açıkladı. Karar, artan maliyetlerin değerlendirilmesinin ardından alındı.",
+          "Belediyeye göre federal düzeyde daha önce onaylanan 35,7 milyon avroluk destek korunabilecek. Ayrıca federal hükümet ve eyaletten talep edilen diğer destekler henüz değerlendirme aşamasında.",
+          "Proje, yayalar ve bisikletliler için yeni bir bağlantı oluşturmayı amaçlıyor. Meclis kararı köprünün açıldığı anlamına gelmiyor; uygulama aşamalarının ve finansmanın takip edilmesi gerekiyor."
+        ]
+      },
+      "en": {
+        "title": "Rostock to proceed with Warnow bridge project",
+        "description": "Rostock city council has decided to continue the bridge project intended to connect both banks of the river for pedestrians and cyclists.",
+        "category": "Local news",
+        "heading": "Procurement process continues",
+        "paragraphs": [
+          "Rostock announced on 26 November that its council had approved continuation of the Warnow bridge project and ongoing procurement process. The decision followed consideration of rising costs.",
+          "According to the city, €35.7 million in previously approved federal funding can be safeguarded. Additional funding sought from federal and state authorities is still being assessed.",
+          "The project aims to create a new link for people walking and cycling. The council decision does not mean the bridge has opened; implementation stages and funding still need to be followed."
+        ]
+      },
+      "de": {
+        "title": "Rostock führt Projekt Warnowbrücke fort",
+        "description": "Die Rostocker Bürgerschaft hat die Fortführung des Brückenprojekts beschlossen, das beide Ufer der Warnow für Fußgänger und Radfahrer verbinden soll.",
+        "category": "Regionalnachrichten",
+        "heading": "Vergabeverfahren läuft weiter",
+        "paragraphs": [
+          "Die Stadt Rostock teilte am 26. November mit, dass die Bürgerschaft die Fortsetzung des Projekts Warnowbrücke und des laufenden Vergabeverfahrens beschlossen hat. Der Entscheidung ging eine Abwägung der gestiegenen Kosten voraus.",
+          "Nach Angaben der Stadt können die bereits bewilligten Bundesmittel in Höhe von 35,7 Millionen Euro gesichert werden. Weitere beantragte Mittel von Bund und Land befinden sich noch in der Prüfung.",
+          "Das Vorhaben soll eine neue Verbindung für den Fuß- und Radverkehr schaffen. Der Beschluss bedeutet nicht, dass die Brücke bereits eröffnet wurde; Umsetzung und Finanzierung sind weiter zu beobachten."
+        ]
+      },
+      "additionalSources": [
+        {
+          "url": "https://rathaus.rostock.de/sixcms/media.php/rostock_01.a.4984.de/datei/Bekanntmachung%20PFB%20Rostock_3.pdf",
+          "name": "Landesamt für Straßenbau und Verkehr – Planfeststellungsbeschluss",
+          "date": "2026-10-30"
+        }
+      ]
+    },
+    "hannover-nevin-aladag-sprengel-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.sprengel-museum.de/kalender",
+      "sourceName": "Sprengel Museum Hannover",
+      "legalStatus": "announced_event",
+      "reviewBy": "2027-01-15",
+      "city": "Hannover",
+      "state": "Niedersachsen",
+      "tr": {
+        "title": "Hannover’da Nevin Aladağ’ın ses ve mekân sergisi",
+        "description": "Sprengel Müzesi, 2026 Kurt Schwitters Ödülü kapsamında Nevin Aladağ’ın kişisel sergisini 28 Kasım’dan 21 Şubat’a kadar ziyaretçilere sunuyor.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Sanat ve müziğin buluşması",
+        "paragraphs": [
+          "Müzenin programına göre açılış ve ödül töreni 27 Kasım’da gerçekleştirilecek şekilde planlandı. Aşağı Saksonya Sparkassen Vakfı’nın sanat ödülü 30.000 avro tutarında ve kişisel sergiyi de kapsıyor.",
+          "Aladağ’ın çalışmaları nesnelerin kültürel anlamlarına ve geçmişlerine odaklanıyor. Sergi, mekâna özgü yaklaşımını sanatçının aile geçmişiyle birleştiriyor.",
+          "Müze, belirli günlerde müzisyenlerin enstalasyonu canlı olarak çalacağı etkinlikler de programlıyor. Serginin 21 Şubat 2027’ye kadar açık kalması planlanıyor."
+        ]
+      },
+      "en": {
+        "title": "Nevin Aladağ explores sound and space in Hanover",
+        "description": "The Sprengel Museum presents Nevin Aladağ’s solo exhibition from 28 November to 21 February as part of the 2026 Kurt Schwitters Prize.",
+        "category": "German entertainment and culture",
+        "heading": "Art meets music",
+        "paragraphs": [
+          "The museum programme scheduled the opening and award ceremony for 27 November. The Lower Saxony Sparkassen Foundation’s art prize comes with €30,000 and includes a solo exhibition.",
+          "Aladağ’s work focuses on objects’ cultural meanings and histories. The exhibition combines her site-specific approach with her family history.",
+          "The museum is also scheduling events on selected days when musicians will play the installation live. The exhibition is scheduled to remain open until 21 February 2027."
+        ]
+      },
+      "de": {
+        "title": "Nevin Aladağ erkundet Klang und Raum in Hannover",
+        "description": "Das Sprengel Museum zeigt im Rahmen des Kurt Schwitters Preises 2026 vom 28. November bis 21. Februar eine Einzelausstellung von Nevin Aladağ.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Kunst trifft Musik",
+        "paragraphs": [
+          "Das Museumsprogramm sah die Eröffnung und Preisverleihung am 27. November vor. Der Kunstpreis der Niedersächsischen Sparkassenstiftung ist mit 30.000 Euro dotiert und umfasst eine Einzelausstellung.",
+          "Aladağ beschäftigt sich mit kulturellen Bedeutungen und der Geschichte von Gegenständen. Die Ausstellung verbindet ihre ortsspezifische Arbeitsweise mit ihrer Familiengeschichte.",
+          "Das Museum plant außerdem Termine, an denen Musikerinnen und Musiker die Installation live bespielen. Die Ausstellung soll bis zum 21. Februar 2027 zu sehen sein."
+        ]
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.sprengel-museum.de/aladag",
+          "name": "Sprengel Museum – Nevin Aladağ",
+          "date": "2025-02-06"
+        }
+      ]
+    },
+    "perleberg-sahte-polis-telefon-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://polizei.brandenburg.de/pressemeldung/falscher-polizist/5716639",
+      "sourceName": "Polizei Brandenburg",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-13",
+      "city": "Perleberg",
+      "state": "Brandenburg",
+      "tr": {
+        "title": "Perleberg’de sahte polis araması: Yaşlı vatandaş dolandırıcılığı fark etti",
+        "description": "Brandenburg polisi, 86 yaşındaki bir kişinin sahte polis tarafından arandığını, ancak görüşmeyi sonlandırdığını bildirdi.",
+        "category": "Asayiş ve güvenlik",
+        "heading": "Telefon dolandırıcılığına karşı dikkat",
+        "paragraphs": [
+          "Polis, 27 Kasım’da Prignitz bölgesindeki olayla ilgili açıklama yaptı. Kendini polis olarak tanıtan bir kişi, civarda hırsızlıklar olduğunu ve iki şüphelinin yakalandığını ileri sürerek güven kazanmaya çalıştı.",
+          "86 yaşındaki vatandaş, bilinen dolandırıcılık yöntemini fark edip telefonu kapattı. Kriminal polis olay hakkında soruşturma başlattı.",
+          "Brandenburg polisinin benzer vakalara ilişkin tavsiyesi, şüpheli görüşmeyi sonlandırmak ve polisin bilinen numarasını kendiniz arayarak bilgiyi doğrulamaktır. Tanımadığınız kişilere para veya değerli eşya teslim etmeyin."
+        ]
+      },
+      "en": {
+        "title": "Fake police call in Perleberg: Older resident spots the scam",
+        "description": "Brandenburg police reported that an 86-year-old resident was called by a police impersonator but ended the conversation.",
+        "category": "Crime and safety",
+        "heading": "Be alert to telephone fraud",
+        "paragraphs": [
+          "Police issued a statement on 27 November about the incident in the Prignitz district. A caller who claimed to be a police officer tried to gain trust by alleging that burglaries had occurred nearby and that two suspects had been arrested.",
+          "The 86-year-old resident recognised the familiar scam and hung up. Criminal investigators have opened an investigation.",
+          "Brandenburg police advise people in similar cases to end suspicious conversations and independently call a known police number to verify the information. Do not hand money or valuables to strangers."
+        ]
+      },
+      "de": {
+        "title": "Falscher Polizeianruf in Perleberg: Senior erkennt Betrugsversuch",
+        "description": "Brandenburgs Polizei meldete, dass ein 86-Jähriger von einem falschen Polizisten angerufen wurde, das Gespräch jedoch beendete.",
+        "category": "Polizei und Sicherheit",
+        "heading": "Aufmerksam bei Telefonbetrug",
+        "paragraphs": [
+          "Die Polizei veröffentlichte am 27. November eine Meldung zu dem Vorfall in der Prignitz. Ein Anrufer gab sich als Polizist aus und versuchte Vertrauen zu gewinnen, indem er von Einbrüchen in der Umgebung und der Festnahme zweier Verdächtiger berichtete.",
+          "Der 86-Jährige erkannte die bekannte Masche und legte auf. Die Kriminalpolizei hat Ermittlungen aufgenommen.",
+          "Brandenburgs Polizei rät bei ähnlichen Fällen, verdächtige Gespräche zu beenden und selbst eine bekannte Polizeinummer zur Überprüfung anzurufen. Geben Sie Unbekannten weder Geld noch Wertgegenstände."
+        ]
+      },
+      "additionalSources": [
+        {
+          "url": "https://polizei.brandenburg.de/pressemeldung/betrugswelle-gestartet/5698756",
+          "name": "Polizei Brandenburg – Betrugswelle gestartet",
+          "date": "2026-02-25"
+        }
+      ]
     }
   },
   "revisions": {
     "strom-netzentgelte-2027": [
       {
-        "tr": "Almanya 2027 elektrik faturaları: Bundestag 12 Kasım'da 2027–2029 için yıllık 5,525 milyar € şebeke desteğini kabul etti; Bundesrat incelemesi bekleniyor.",
-        "en": "Germany's 2027 electricity bills: On 12 November the Bundestag approved €5.525 billion in annual grid support for 2027–2029; Bundesrat review is pending.",
-        "de": "Stromrechnungen 2027: Der Bundestag stimmte am 12. November jährlich 5,525 Milliarden Euro Netzentgelt-Zuschuss für 2027–2029 zu; der Bundesrat muss sich noch damit befassen."
+        "tr": "Almanya 2027 elektrik faturaları: Bundestag 12 Kasım'da 2027–2029 için yıllık 5,525 milyar € şebeke desteğini kabul etti; Bundesrat 20 Kasım'da arabuluculuk başvurusu yapmadı.",
+        "en": "Germany's 2027 electricity bills: The Bundestag approved €5.525 billion in annual grid support for 2027–2029 on 12 November; the Bundesrat decided against mediation on 20 November.",
+        "de": "Stromrechnungen 2027: Der Bundestag billigte am 12. November jährlich 5,525 Milliarden Euro Zuschuss für 2027–2029; am 20. November sah der Bundesrat von einer Vermittlung ab."
       },
       {
-        "tr": "2027–2029 elektrik şebeke desteği: Bundestag kabul etti",
-        "en": "Electricity grid subsidy 2027–2029: Bundestag approves bill",
-        "de": "Netzentgelt-Zuschuss 2027–2029: Bundestag stimmt zu"
+        "tr": "2027–2029 elektrik şebeke desteği: Bundesrat arabuluculuk başvurusu yapmadı",
+        "en": "Electricity grid subsidy 2027–2029: Bundesrat opts against mediation",
+        "de": "Netzentgelt-Zuschuss 2027–2029: Bundesrat verzichtet auf Vermittlung"
       },
       {
-        "tr": "19 Kasım 2026 itibarıyla:",
-        "en": "As of 19 November 2026:",
-        "de": "Stand 19. November 2026:"
+        "tr": "29 Kasım 2026 itibarıyla:",
+        "en": "As of 29 November 2026:",
+        "de": "Stand 29. November 2026:"
       },
       {
-        "tr": "Bundestag, 12 Kasım 2026'da 2027–2029 döneminin her yılı için 5,525 milyar € şebeke desteği öngören tasarıyı kabul etti. Bundesrat incelemesi ve yürürlük aşamaları tamamlanmadan düzenleme kesin yürürlükte kabul edilmemelidir.",
-        "en": "On 12 November 2026 the Bundestag approved the bill providing €5.525 billion in annual electricity grid support for 2027–2029. The Bundesrat stage and entry into force still need to be completed.",
-        "de": "Am 12. November 2026 nahm der Bundestag den Entwurf für jährlich 5,525 Milliarden Euro Netzentgelt-Zuschuss 2027–2029 an. Das Bundesratsverfahren und das Inkrafttreten stehen noch aus."
+        "tr": "Bundestag, 12 Kasım 2026'da 2027–2029 döneminin her yılı için 5,525 milyar € şebeke desteği öngören düzenlemeyi kabul etti. Bundesrat 20 Kasım 2026'da arabuluculuk komitesine başvurmamaya karar verdi. Resmî Gazete'deki yayımı ayrıca doğrulanmalıdır.",
+        "en": "On 12 November 2026 the Bundestag passed the measure providing €5.525 billion annually in grid support for 2027–2029. On 20 November 2026 the Bundesrat decided not to seek mediation. Publication in the Federal Law Gazette remains to be verified.",
+        "de": "Der Bundestag verabschiedete am 12. November 2026 die Regelung über jährlich 5,525 Milliarden Euro Netzentgelt-Zuschuss für 2027–2029. Am 20. November 2026 beschloss der Bundesrat, den Vermittlungsausschuss nicht anzurufen. Die Verkündung im Bundesgesetzblatt muss noch geprüft werden."
       },
       {
-        "tr": "Bundestag kararı 12 Kasım 2026 tarihlidir. Bundesrat aşaması ve Bundesgesetzblatt yayımı ayrıca izlenecektir; bu tutarı hanelerin faturasında kesin indirim gibi göstermiyoruz.",
-        "en": "The Bundestag decision is dated 12 November 2026. The Bundesrat process and publication in the Federal Law Gazette must be checked; household savings are not guaranteed.",
-        "de": "Der Bundestagsbeschluss stammt vom 12. November 2026. Bundesratsverfahren und Verkündung müssen noch geprüft werden; konkrete Ersparnisse für Haushalte sind nicht garantiert."
+        "tr": "Bundestag kararı 12 Kasım 2026, Bundesrat kararı 20 Kasım 2026 tarihlidir. Bundesgesetzblatt yayımı ayrıca izlenecektir; bu tutar hanelerin faturasında kesin indirim anlamına gelmez.",
+        "en": "The Bundestag decision is dated 12 November 2026 and the Bundesrat decision 20 November 2026. Publication in the Federal Law Gazette must be checked; household savings are not guaranteed.",
+        "de": "Der Bundestagsbeschluss stammt vom 12. November 2026, der Bundesratsbeschluss vom 20. November 2026. Die Verkündung im Bundesgesetzblatt ist gesondert zu prüfen; konkrete Ersparnisse für Haushalte sind nicht garantiert."
       },
       {
-        "tr": "İlk yayın: 6 Eylül 2026 · Resmî durum kontrolü: 19 Kasım 2026",
-        "en": "First published: 6 September 2026 · Official status checked: 19 November 2026",
-        "de": "Erstveröffentlichung: 6. September 2026 · Amtlicher Stand geprüft: 19. November 2026"
+        "tr": "İlk yayın: 6 Eylül 2026 · Resmî durum kontrolü: 29 Kasım 2026",
+        "en": "First published: 6 September 2026 · Official status checked: 29 November 2026",
+        "de": "Erstveröffentlichung: 6. September 2026 · Amtlicher Stand geprüft: 29. November 2026"
       },
       {
         "tr": "Bundestag — 12 Kasım genel kurul kararı",
         "en": "Bundestag — Plenary decision of 12 November",
         "de": "Bundestag — Plenarbeschluss vom 12. November"
+      },
+      {
+        "tr": "2027–2029 Elektrik Şebeke Desteği: 29 Kasım Yasama Durumu",
+        "en": "2027–2029 Electricity Grid Subsidy: Legislative Status on 29 November",
+        "de": "Netzentgelt-Zuschuss 2027–2029: Gesetzgebungsstand am 29. November"
+      },
+      {
+        "tr": "Bundesrat — 20 Kasım 2026 kararı",
+        "en": "Bundesrat — Decision of 20 November 2026",
+        "de": "Bundesrat — Beschluss vom 20. November 2026"
       }
     ],
     "elster-vergi-bescheidleri-2027": [
@@ -1180,6 +1395,37 @@
         "en": "Bundestag — Annual Tax Act 2026 approved on 12 November",
         "de": "Bundestag — Jahressteuergesetz 2026 am 12. November beschlossen"
       }
+    ],
+    "vergi-kindergeld-2027": [
+      {
+        "tr": "2027 gelir vergisi reformu taslağındaki Kindergeld 267 €, Grundfreibetrag 12.564 € ve diğer tutarlar kesinleşmiş olarak doğrulanmadı; 29 Kasım 2026 resmî kontrolü.",
+        "en": "The proposed 2027 income tax reform figures (child benefit €267, basic allowance €12,564 and other figures) are not confirmed as enacted; official check 29 November 2026.",
+        "de": "Die vorgeschlagenen Werte der Einkommensteuerreform 2027 (Kindergeld 267 €, Grundfreibetrag 12.564 € und weitere Beträge) sind nicht als geltendes Recht bestätigt; amtliche Prüfung am 29. November 2026."
+      },
+      {
+        "tr": "2027 Vergi ve Kindergeld Taslağı: 29 Kasım Yasama Durumu",
+        "en": "2027 Tax and Child Benefit Proposal: Legislative Status on 29 November",
+        "de": "Steuer- und Kindergeldentwurf 2027: Gesetzgebungsstand am 29. November"
+      },
+      {
+        "tr": "İlk yayın: 6 Eylül 2026 · Resmî durum kontrolü: 29 Kasım 2026 · BMF / Bundestag DIP",
+        "en": "First published: 6 September 2026 · Official status checked: 29 November 2026 · BMF / Bundestag DIP",
+        "de": "Erstveröffentlichung: 6. September 2026 · Amtlicher Stand geprüft: 29. November 2026 · BMF / Bundestag DIP"
+      },
+      {
+        "tr": "29 Kasım 2026 yasama durumu:",
+        "en": "Legislative status on 29 November 2026:",
+        "de": "Gesetzgebungsstand am 29. November 2026:"
+      },
+      {
+        "tr": "İncelenen resmî kayıtlarda yasanın kesinleştiği veya yürürlüğe girdiği doğrulanamadı.",
+        "en": "The official records reviewed did not verify enactment or entry into force.",
+        "de": "Aus den geprüften amtlichen Unterlagen ließ sich weder der endgültige Gesetzesbeschluss noch das Inkrafttreten bestätigen."
+      }
     ]
+  },
+  "revisionVerifiedOn": {
+    "strom-netzentgelte-2027": "2026-11-29",
+    "vergi-kindergeld-2027": "2026-11-29"
   }
 }

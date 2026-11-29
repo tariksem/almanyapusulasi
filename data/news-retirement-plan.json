@@ -13,9 +13,11 @@
       "expiresOn": "2026-09-30"
     }
   ],
-  "reviewRequired": [
+  "reviewRequired": [],
+  "removedOn": "2026-11-29",
+  "reviewedOn": "2026-11-29",
+  "refreshed": [
     "vergi-kindergeld-2027",
     "strom-netzentgelte-2027"
-  ],
-  "removedOn": "2026-11-29"
+  ]
 }

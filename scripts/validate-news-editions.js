@@ -17,8 +17,8 @@ assert.equal(metaDescription(`<meta name="description" content="Kasım'da karar 
 assert.equal(metaDescription(`<meta content='Quoted "text" inside description' name='description'>`),
   'Quoted "text" inside description');
 for(const id of ['arbeitsrechtspaket-2026-befristung','rentenbericht-2026-beitrag-2027','elterngeld-reform-2027-entwurf','deutschlandticket-2027-preis','sozialversicherung-grenzen-2027'])assert.ok(data.items[id],id+' previously reviewed edition missing');
-const officialDomains=new Set(['www.bundesregierung.de','www.bundestag.de','www.bmas.de','www.bundesgesundheitsministerium.de','www.arbeitsagentur.de','www.berlin.de','frankfurt.de','www.stuttgart.de','www.stadt-koeln.de','digitalfunk.hessen.de','www.mvg.de','www.hamburg.de','www.mainz.de']);
-const reportDomains=new Set(['www.sportschau.de','www.butenunbinnen.de','www.mdr.de']);
+const officialDomains=new Set(['www.bundesregierung.de','www.bundestag.de','www.bmas.de','www.bundesgesundheitsministerium.de','www.arbeitsagentur.de','www.berlin.de','frankfurt.de','www.stuttgart.de','www.stadt-koeln.de','digitalfunk.hessen.de','www.mvg.de','www.hamburg.de','www.mainz.de','rathaus.rostock.de','www.sprengel-museum.de','polizei.brandenburg.de']);
+const reportDomains=new Set(['www.sportschau.de','www.butenunbinnen.de','www.mdr.de','www.sr.de']);
 for(const [slug,story] of Object.entries(data.items)){
   assert.match(slug,/^[a-z0-9-]+$/);
   const status=editorial[slug];
@@ -79,6 +79,7 @@ for(const [slug,story] of Object.entries(data.items)){
       assert.equal((html.match(/<h2\b/g)||[]).length,2,path+' report sections');
       for(const paragraph of [v.description,v.heading,...v.paragraphs])assert.ok(html.includes(esc(paragraph)),path+' missing authored content');
       assert.ok(html.includes(story.sourceDate),path+' source date missing');
+      for(const extra of story.additionalSources||[]){assert.ok(/^https:\/\//.test(extra.url)&&/^\d{4}-\d{2}-\d{2}$/.test(extra.date));assert.ok(html.includes(esc(extra.url))&&html.includes(extra.date),path+' supplementary source missing');}
       if(story.city)assert.equal(article.contentLocation.name,story.city+', '+story.state);
     }else{
       assert.equal((html.match(/<h2\b/g)||[]).length,5,path+' sections');
@@ -89,7 +90,7 @@ for(const [slug,story] of Object.entries(data.items)){
 }
 for(const [slug,patches] of Object.entries(data.revisions||{})){
   const original=fs.readFileSync('haberler/'+slug+'/index.html','utf8');
-  assert.equal(editorial[slug].verifiedOn,data.verifiedOn,slug+' correction not verified');
+  assert.equal(editorial[slug].verifiedOn,data.revisionVerifiedOn?.[slug]||data.verifiedOn,slug+' correction not verified');
   assert.equal(editorial[slug].state,'published',slug+' corrected source not published');
   for(const item of patches){
     const translated=translationEntry(item.tr,{});
