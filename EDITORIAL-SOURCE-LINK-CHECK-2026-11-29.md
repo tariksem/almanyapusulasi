@@ -1,6 +1,6 @@
 # Resmî kaynak bağlantıları — 2026-11-29
 
-HTTP GET, curl -L, 12 saniye zaman aşımı; 310 farklı URL, alan adı filtresi ile 1111 indeks URL’nin statik HTML bağlantıları. 403/502/503/000 ölü link kanıtı değildir; 200 içerik doğruluğu kanıtı değildir. Ayrıca Verbraucherzentrale bağlantıları tamamlayıcı olarak dahil edilmiştir.
+HTTP GET, curl -L, 12 saniye zaman aşımı; 414 farklı URL, federal kurumlar, yerel/eyalet kurumları, kamu hizmeti kuruluşları, Türkiye ve diğer ülkelerin resmî hizmet alan adları ve Verbraucherzentrale dahil seçilmiş alan adları üzerinden 1111 indeks URL’nin statik HTML bağlantıları. 403/502/503/000 ölü link kanıtı değildir; 200 içerik doğruluğu kanıtı değildir. Dinamik JavaScript ve JSON içindeki URL’ler bu statik taramanın kapsamı dışındadır.
 
 ## HTTP 200 dışı ve yönlendirme
 | URL | Sonuç, hedef | Hata | Referans sayfalar |
@@ -33,6 +33,33 @@ HTTP GET, curl -L, 12 saniye zaman aşımı; 310 farklı URL, alan adı filtresi
 | https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/kredite-und-darlehen-auch-beim-geldleihen-laesst-sich-sparen-10409 | 403 → https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/kredite-und-darlehen-auch-beim-geldleihen-laesst-sich-sparen-10409 → 0 |  | https://almanyapusulasi.de/de/kredit-karsilastirma-2026/; https://almanyapusulasi.de/en/kredit-karsilastirma-2026/; https://almanyapusulasi.de/kredit-karsilastirma-2026/ |
 | https://www.bafin.de/ | 200 → https://www.bafin.de/DE/home_node.html → 1 |  | https://almanyapusulasi.de/de/sigorta-secim-rehberi/; https://almanyapusulasi.de/en/sigorta-secim-rehberi/; https://almanyapusulasi.de/sigorta-secim-rehberi/ |
 | https://www.make-it-in-germany.com/pdf-financial-security-living-expenses | 200 → https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Lebensunterhaltssicherung_Uebersicht_EN.pdf → 1 |  | https://almanyapusulasi.de/de/sperrkonto/; https://almanyapusulasi.de/en/sperrkonto/; https://almanyapusulasi.de/sperrkonto/ |
+| https://www.anerkennung-in-deutschland.de/ | 200 → https://www.anerkennung-in-deutschland.de/html/de/index.php → 2 |  | https://almanyapusulasi.de/almanyada-doktor-hekim-kariyeri/; https://almanyapusulasi.de/almanyada-erzieher-pedagoji-kariyeri/; https://almanyapusulasi.de/almanyada-muhendis-kariyeri/; https://almanyapusulasi.de/almanyada-pflegefachkraft-hemsire-kariyeri/; https://almanyapusulasi.de/de/almanyada-doktor-hekim-kariyeri/; https://almanyapusulasi.de/de/almanyada-erzieher-pedagoji-kariyeri/; https://almanyapusulasi.de/de/almanyada-muhendis-kariyeri/; https://almanyapusulasi.de/de/almanyada-pflegefachkraft-hemsire-kariyeri/; https://almanyapusulasi.de/diploma-denkligi-anabin-zab/; https://almanyapusulasi.de/en/almanyada-doktor-hekim-kariyeri/; https://almanyapusulasi.de/en/almanyada-erzieher-pedagoji-kariyeri/; https://almanyapusulasi.de/en/almanyada-muhendis-kariyeri/; https://almanyapusulasi.de/en/almanyada-pflegefachkraft-hemsire-kariyeri/ |
+| https://www.polizei-beratung.de/infos-fuer-betroffene/hasskriminalitaet/ | 503 → https://www.polizei-beratung.de/infos-fuer-betroffene/hasskriminalitaet/ → 0 |  | https://almanyapusulasi.de/almanyada-irkcilik-ayrimcilik-nedir/; https://almanyapusulasi.de/almanyada-irkcilik/; https://almanyapusulasi.de/de/almanyada-irkcilik-ayrimcilik-nedir/; https://almanyapusulasi.de/de/almanyada-irkcilik/; https://almanyapusulasi.de/de/internette-irkci-hakaret-tehdit/; https://almanyapusulasi.de/de/irkci-saldiriya-ugradim-ne-yapmaliyim/; https://almanyapusulasi.de/de/irkcilik-olayini-belgeleme/; https://almanyapusulasi.de/de/okulda-irkcilik-cocuklar/; https://almanyapusulasi.de/en/almanyada-irkcilik-ayrimcilik-nedir/; https://almanyapusulasi.de/en/almanyada-irkcilik/; https://almanyapusulasi.de/en/internette-irkci-hakaret-tehdit/; https://almanyapusulasi.de/en/irkci-saldiriya-ugradim-ne-yapmaliyim/; https://almanyapusulasi.de/en/irkcilik-olayini-belgeleme/; https://almanyapusulasi.de/en/okulda-irkcilik-cocuklar/; https://almanyapusulasi.de/internette-irkci-hakaret-tehdit/; https://almanyapusulasi.de/irkci-saldiriya-ugradim-ne-yapmaliyim/; https://almanyapusulasi.de/irkcilik-olayini-belgeleme/; https://almanyapusulasi.de/okulda-irkcilik-cocuklar/ |
+| https://www.antidiskriminierungsstelle.de/ | 000 → https://www.antidiskriminierungsstelle.de/ → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/almanyada-irkcilik/; https://almanyapusulasi.de/de/almanyada-irkcilik/; https://almanyapusulasi.de/de/ev-kiralarken-irkcilik-ayrimcilik/; https://almanyapusulasi.de/de/irkci-saldiriya-ugradim-ne-yapmaliyim/; https://almanyapusulasi.de/de/irkcilik-ayrimcilik-yardim-destek/; https://almanyapusulasi.de/de/isyerinde-irkcilik-ayrimcilik/; https://almanyapusulasi.de/de/kamu-kurumunda-irkcilik-ayrimcilik/; https://almanyapusulasi.de/de/okulda-irkcilik-cocuklar/; https://almanyapusulasi.de/en/almanyada-irkcilik/; https://almanyapusulasi.de/en/ev-kiralarken-irkcilik-ayrimcilik/; https://almanyapusulasi.de/en/irkci-saldiriya-ugradim-ne-yapmaliyim/; https://almanyapusulasi.de/en/irkcilik-ayrimcilik-yardim-destek/; https://almanyapusulasi.de/en/isyerinde-irkcilik-ayrimcilik/; https://almanyapusulasi.de/en/kamu-kurumunda-irkcilik-ayrimcilik/; https://almanyapusulasi.de/en/okulda-irkcilik-cocuklar/; https://almanyapusulasi.de/ev-kiralarken-irkcilik-ayrimcilik/; https://almanyapusulasi.de/irkci-saldiriya-ugradim-ne-yapmaliyim/; https://almanyapusulasi.de/irkcilik-ayrimcilik-yardim-destek/; https://almanyapusulasi.de/isyerinde-irkcilik-ayrimcilik/; https://almanyapusulasi.de/kamu-kurumunda-irkcilik-ayrimcilik/; https://almanyapusulasi.de/okulda-irkcilik-cocuklar/ |
+| https://www.hilfe-info.de/ | 200 → https://www.hilfe-info.de/Webs/hilfeinfo/DE/Home/home_node.html → 1 |  | https://almanyapusulasi.de/almanyada-irkcilik/; https://almanyapusulasi.de/de/almanyada-irkcilik/; https://almanyapusulasi.de/de/irkci-saldiriya-ugradim-ne-yapmaliyim/; https://almanyapusulasi.de/en/almanyada-irkcilik/; https://almanyapusulasi.de/en/irkci-saldiriya-ugradim-ne-yapmaliyim/; https://almanyapusulasi.de/irkci-saldiriya-ugradim-ne-yapmaliyim/ |
+| https://www.ada.nrw/ | 000 → https://www.ada.nrw/ → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/almanyada-irkcilik/; https://almanyapusulasi.de/de/almanyada-irkcilik/; https://almanyapusulasi.de/de/kamu-kurumunda-irkcilik-ayrimcilik/; https://almanyapusulasi.de/de/okulda-irkcilik-cocuklar/; https://almanyapusulasi.de/en/almanyada-irkcilik/; https://almanyapusulasi.de/en/kamu-kurumunda-irkcilik-ayrimcilik/; https://almanyapusulasi.de/en/okulda-irkcilik-cocuklar/; https://almanyapusulasi.de/kamu-kurumunda-irkcilik-ayrimcilik/; https://almanyapusulasi.de/okulda-irkcilik-cocuklar/ |
+| https://www.uni-assist.de/en/how-to-apply/plan-your-application/deadlines-processing-time/ | 404 → https://www.uni-assist.de/en/how-to-apply/plan-your-application/deadlines-processing-time/ → 0 |  | https://almanyapusulasi.de/almanyada-universite-okumak/; https://almanyapusulasi.de/de/almanyada-universite-okumak/; https://almanyapusulasi.de/en/almanyada-universite-okumak/ |
+| https://www.116117.de/ | 200 → https://www.116117.de/de/index.php → 1 |  | https://almanyapusulasi.de/almanyada-yasam/; https://almanyapusulasi.de/almanyada-yasam/doktor-ve-acil/; https://almanyapusulasi.de/de/almanyada-yasam/; https://almanyapusulasi.de/de/almanyada-yasam/doktor-ve-acil/; https://almanyapusulasi.de/en/almanyada-yasam/; https://almanyapusulasi.de/en/almanyada-yasam/doktor-ve-acil/ |
+| https://www.nvi.gov.tr/cok-vatandaslik | 500 → https://www.nvi.gov.tr/cok-vatandaslik → 0 |  | https://almanyapusulasi.de/cifte-vatandaslik-turkiye-almanya/; https://almanyapusulasi.de/de/cifte-vatandaslik-turkiye-almanya/; https://almanyapusulasi.de/en/cifte-vatandaslik-turkiye-almanya/ |
+| https://www.faq.elster.de/elsterweb/infoseite/privatpersonen | 503 → https://www.faq.elster.de/elsterweb/infoseite/privatpersonen → 0 |  | https://almanyapusulasi.de/de/elster-vergi-beyannamesi/; https://almanyapusulasi.de/elster-vergi-beyannamesi/; https://almanyapusulasi.de/en/elster-vergi-beyannamesi/ |
+| https://bi.mainz.de/si0056.php?__ksinr=4961&smcbs=2 | 000 → https://bi.mainz.de/si0056.php?__ksinr=4961&smcbs=2 → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/haberler/mainz-mobilite-2035-ilke-karari-2026/; https://almanyapusulasi.de/en/haberler/mainz-mobilite-2035-ilke-karari-2026/; https://almanyapusulasi.de/haberler/mainz-mobilite-2035-ilke-karari-2026/ |
+| https://mwtek.rlp.de/presse/detail/ebling-rund-155-millionen-euro-fuer-vulkanpark-rauschermuehle-modernes-infozentrum-und-digitale-app-entstehen | 000 → https://mwtek.rlp.de/presse/detail/ebling-rund-155-millionen-euro-fuer-vulkanpark-rauschermuehle-modernes-infozentrum-und-digitale-app-entstehen → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/haberler/plaidt-vulkanpark-infozentrum-2026/; https://almanyapusulasi.de/en/haberler/plaidt-vulkanpark-infozentrum-2026/; https://almanyapusulasi.de/haberler/plaidt-vulkanpark-infozentrum-2026/ |
+| https://rathaus.rostock.de/meldungen/416851 | 000 → https://rathaus.rostock.de/meldungen/416851 → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/haberler/rostock-warnowbruecke-beschluss-2026/; https://almanyapusulasi.de/en/haberler/rostock-warnowbruecke-beschluss-2026/; https://almanyapusulasi.de/haberler/rostock-warnowbruecke-beschluss-2026/ |
+| https://rathaus.rostock.de/sixcms/media.php/rostock_01.a.4984.de/datei/Bekanntmachung%20PFB%20Rostock_3.pdf | 000 → https://rathaus.rostock.de/sixcms/media.php/rostock_01.a.4984.de/datei/Bekanntmachung%20PFB%20Rostock_3.pdf → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/haberler/rostock-warnowbruecke-beschluss-2026/; https://almanyapusulasi.de/en/haberler/rostock-warnowbruecke-beschluss-2026/; https://almanyapusulasi.de/haberler/rostock-warnowbruecke-beschluss-2026/ |
+| https://www.saarbruecken.de/rathaus/presse_und_online/artikeldetail/article-6b0974566b8c8 | 000 → https://www.saarbruecken.de/rathaus/presse_und_online/artikeldetail/article-6b0974566b8c8 → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/haberler/saarbruecken-eglence-vergisi-tasari-2026/; https://almanyapusulasi.de/en/haberler/saarbruecken-eglence-vergisi-tasari-2026/; https://almanyapusulasi.de/haberler/saarbruecken-eglence-vergisi-tasari-2026/ |
+| https://stellenmarkt.saarbruecken.de/rathaus/presse_und_online/artikeldetail/article-6b0066edf21ee | 000 → https://stellenmarkt.saarbruecken.de/rathaus/presse_und_online/artikeldetail/article-6b0066edf21ee → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/haberler/saarbruecken-zukunftsrat-bildung-2026/; https://almanyapusulasi.de/en/haberler/saarbruecken-zukunftsrat-bildung-2026/; https://almanyapusulasi.de/haberler/saarbruecken-zukunftsrat-bildung-2026/ |
+| https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/oberbuergermeister-nopper-begruesst-mehr-als-400-neue-deutsche-staatsbuerger-im-rathaus | 000 → https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/oberbuergermeister-nopper-begruesst-mehr-als-400-neue-deutsche-staatsbuerger-im-rathaus → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/haberler/stuttgart-vatandaslik-kasim-2026/; https://almanyapusulasi.de/en/haberler/stuttgart-vatandaslik-kasim-2026/; https://almanyapusulasi.de/haberler/stuttgart-vatandaslik-kasim-2026/ |
+| https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/verkehrshinweise-zum-stuttgarter-weihnachtsmarkt | 000 → https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/verkehrshinweise-zum-stuttgarter-weihnachtsmarkt → 0 | curl: (28) Connection timed out after 5001 milliseconds | https://almanyapusulasi.de/de/haberler/stuttgart-weihnachtsmarkt-verkehr-2026/; https://almanyapusulasi.de/en/haberler/stuttgart-weihnachtsmarkt-verkehr-2026/; https://almanyapusulasi.de/haberler/stuttgart-weihnachtsmarkt-verkehr-2026/ |
+| https://statistik.thueringen.de/presse/pr_kurzinh.asp | 000 → https://statistik.thueringen.de/presse/pr_kurzinh.asp → 0 | curl: (28) Connection timed out after 5001 milliseconds | https://almanyapusulasi.de/de/haberler/thueringen-einwanderungsgeschichte-2025/; https://almanyapusulasi.de/en/haberler/thueringen-einwanderungsgeschichte-2025/; https://almanyapusulasi.de/haberler/thueringen-einwanderungsgeschichte-2025/ |
+| https://www.medienservice.sachsen.de/medien/news/1101397 | 000 → https://www.medienservice.sachsen.de/medien/news/1101397 → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/haberler/wegefarth-batteriespeicher-2026/; https://almanyapusulasi.de/en/haberler/wegefarth-batteriespeicher-2026/; https://almanyapusulasi.de/haberler/wegefarth-batteriespeicher-2026/ |
+| https://www.stk.niedersachsen.de/startseite/presseinformationen/klimafreundliche-warmeversorgung-fur-schule-kita-und-krippe-niedersachsen-fordert-geothermie-projekt-in-weyhe-mit-rund-784-000-euro-255580.html | 000 → https://www.stk.niedersachsen.de/startseite/presseinformationen/klimafreundliche-warmeversorgung-fur-schule-kita-und-krippe-niedersachsen-fordert-geothermie-projekt-in-weyhe-mit-rund-784-000-euro-255580.html → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/haberler/weyhe-geothermie-lahausen-2026/; https://almanyapusulasi.de/en/haberler/weyhe-geothermie-lahausen-2026/; https://almanyapusulasi.de/haberler/weyhe-geothermie-lahausen-2026/ |
+| https://www.bibb.de/de/pressemitteilung_231455.php | 000 → https://www.bibb.de/de/pressemitteilung_231455.php → 0 | curl: (28) Connection timed out after 5001 milliseconds | https://almanyapusulasi.de/de/haberler/yabanci-ciraklar-mesleki-egitim-2026/; https://almanyapusulasi.de/en/haberler/yabanci-ciraklar-mesleki-egitim-2026/; https://almanyapusulasi.de/haberler/yabanci-ciraklar-mesleki-egitim-2026/ |
+| https://www.breitbandmessung.de/ | 000 → https://www.breitbandmessung.de/ → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/internet-yavas-bundesnetzagentur-hiz-olcumu/; https://almanyapusulasi.de/en/internet-yavas-bundesnetzagentur-hiz-olcumu/; https://almanyapusulasi.de/internet-yavas-bundesnetzagentur-hiz-olcumu/ |
+| https://www.polizei-beratung.de/aktuelles/detailansicht/hass-im-netz-richtig-handeln-gegen-hater/ | 503 → https://www.polizei-beratung.de/aktuelles/detailansicht/hass-im-netz-richtig-handeln-gegen-hater/ → 0 |  | https://almanyapusulasi.de/de/internette-irkci-hakaret-tehdit/; https://almanyapusulasi.de/en/internette-irkci-hakaret-tehdit/; https://almanyapusulasi.de/internette-irkci-hakaret-tehdit/ |
+| https://bmp.asfinag.at/en/vignette-and-section-tolls/vignette/ | 200 → https://help.asfinag.at/beweismittel-login/ → 1 |  | https://almanyapusulasi.de/de/turkiye-yolu-maliyet/; https://almanyapusulasi.de/en/turkiye-yolu-maliyet/; https://almanyapusulasi.de/turkiye-yolu-maliyet/ |
+| https://evinjeta.dars.si/en | 000 → https://evinjeta.dars.si/en → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/turkiye-yolu-maliyet/; https://almanyapusulasi.de/en/turkiye-yolu-maliyet/; https://almanyapusulasi.de/turkiye-yolu-maliyet/ |
+| https://putevi-srbije.rs/index.php/en/kategorizacija-vozila-cenovnik-putarine-2 | 000 → https://putevi-srbije.rs/index.php/en/kategorizacija-vozila-cenovnik-putarine-2 → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/turkiye-yolu-maliyet/; https://almanyapusulasi.de/en/turkiye-yolu-maliyet/; https://almanyapusulasi.de/turkiye-yolu-maliyet/ |
+| https://www.einbuergerung.de/ablauf.php | 000 → https://www.einbuergerung.de/ablauf.php → 0 | curl: (28) Connection timed out after 5002 milliseconds | https://almanyapusulasi.de/de/vatandaslik-basvuru-sureci-adim-adim/; https://almanyapusulasi.de/de/vatandaslik-basvurusu-belgeler/; https://almanyapusulasi.de/de/vatandaslik-dil-sarti-b1/; https://almanyapusulasi.de/en/vatandaslik-basvuru-sureci-adim-adim/; https://almanyapusulasi.de/en/vatandaslik-basvurusu-belgeler/; https://almanyapusulasi.de/en/vatandaslik-dil-sarti-b1/; https://almanyapusulasi.de/vatandaslik-basvuru-sureci-adim-adim/; https://almanyapusulasi.de/vatandaslik-basvurusu-belgeler/; https://almanyapusulasi.de/vatandaslik-dil-sarti-b1/ |
 
 ## Tüm kontrol sonuçları
 | URL | HTTP | Referans sayısı |
@@ -347,3 +374,111 @@ HTTP GET, curl -L, 12 saniye zaman aşımı; 310 farklı URL, alan adı filtresi
 | https://www.make-it-in-germany.com/en/visa-recognition/family-reunification/spouses-joining-non-eu-citizens | 200 | 2 |
 | https://www.make-it-in-germany.com/en/study-vocational-training/training-in-germany/requirements | 200 | 1 |
 | https://www.make-it-in-germany.com/en/visa-residence/living-permanently/settlement-permit | 200 | 1 |
+| https://tuerkei.diplo.de/tr-de/service/1514566-1514566 | 200 | 3 |
+| https://www.einbuergerung.de/fragebogen.php | 200 | 1 |
+| https://www.elster.de/eportal/helpGlobal?themaGlobal=help_elevermaessigung_2026 | 200 | 6 |
+| https://www.anerkennung-in-deutschland.de/ | 200 | 13 |
+| https://www.anerkennung-in-deutschland.de/html/de/2718.php | 200 | 3 |
+| https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Mietrecht.pdf?__blob=publicationFile&v=9 | 200 | 12 |
+| https://www.polizei-beratung.de/infos-fuer-betroffene/hasskriminalitaet/ | 503 | 18 |
+| https://www.antidiskriminierungsstelle.de/ | 000 | 21 |
+| https://www.hilfe-info.de/ | 200 | 6 |
+| https://www.ada.nrw/ | 000 | 9 |
+| https://www.anerkennung-in-deutschland.de/en/interest/finder/result?arrangement=Nein&location=6448&nationality=Drittstaat&profession=575&qualification=Drittstaaten&success=Ja&whereabouts=Ausland&zipSearch=1 | 200 | 3 |
+| https://www.uni-assist.de/en/tools/info-country-by-country/details-country/country/tr/ | 200 | 3 |
+| https://www.uni-assist.de/en/how-to-apply/plan-your-application/deadlines-processing-time/ | 404 | 3 |
+| https://www.elster.de/eportal/start | 200 | 12 |
+| https://www.elster.de/elsterweb/helpGlobal?themaGlobal=help_est_ufa_10_2025 | 200 | 6 |
+| https://www.116117.de/ | 200 | 6 |
+| https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php | 200 | 3 |
+| https://www.studierendenwerke.de/themen/beratungsangebote/soziale-beratung/sozialberatungstellen | 200 | 3 |
+| https://www.studierendenwerke.de/ | 200 | 3 |
+| https://www.rundfunkbeitrag.de/presse-und-aktuelles/presse/neues-sommersemester-was-studierende-und-auszubildende-jetzt-zum-rundfunkbeitrag-wissen-sollten | 200 | 3 |
+| https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/formulare/befreiung-oder-ermaessigung-beantragen | 200 | 3 |
+| https://www.rundfunkbeitrag.de/ | 200 | 6 |
+| https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/bireysel/yolcu-beraberi-tasitlar | 200 | 9 |
+| https://ypti.ticaret.gov.tr | 200 | 9 |
+| https://service.berlin.de/dienstleistung/326233/ | 200 | 3 |
+| https://willkommenszentrum.berlin.de/aufenthalt/blaue-karte-eu | 200 | 3 |
+| https://www.nvi.gov.tr/cok-vatandaslik | 500 | 3 |
+| https://www.einbuergerung.de/service.php | 200 | 2 |
+| https://zab.kmk.org/de/zeugnisbewertung | 200 | 2 |
+| https://zab.kmk.org/de/reglementierte-berufe | 200 | 1 |
+| https://www.anerkennung-in-deutschland.de/html/de/index.php | 200 | 1 |
+| https://www.faq.elster.de/elsterweb/infoseite/privatpersonen | 503 | 3 |
+| https://www.elster.de/elsterweb/infoseite/belegabruf_%28privatpersonen%29?locale=de_DE | 200 | 3 |
+| https://www.elster.de/elsterweb/infoseite/rechtliches | 200 | 3 |
+| https://finanzamt.brandenburg.de/fa/de/steuern/steuerinformationen/grunderwerbsteuer/ | 200 | 6 |
+| https://www.service.bremen.de/dienstleistungen/grunderwerbsteuer-9673 | 200 | 3 |
+| https://www.revosax.sachsen.de/vorschrift/19800 | 200 | 3 |
+| https://wahlergebnisse.sachsen-anhalt.de/wahlen/lt26/erg_land.html | 200 | 3 |
+| https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/baden-wuerttemberg-radelt-bundesweit-auf-platz-eins | 200 | 3 |
+| https://www.lfu.bayern.de/pressemitteilungen/c/2510497/60-26-fast-9000-gaerten-voller-leben | 200 | 3 |
+| https://www.dlr.de/de/aktuelles/nachrichten/2026/laborstudie-mit-merkur-analogmaterial-bereitet-messungen-von-bepicolombo-vor | 200 | 3 |
+| https://www.berlin.de/sen/asgiva/presse/pressemitteilungen/2026/pressemitteilung.1744352.php | 200 | 3 |
+| https://www.berlin.de/sen/stadt/presse/pressemeldungen/pressemitteilung.1744951.php | 200 | 3 |
+| https://www.berlin.de/ba-mitte/aktuelles/pressemitteilungen/2026/pressemitteilung.1743483.php | 200 | 3 |
+| https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1742930.php | 200 | 3 |
+| https://www.berlin.de/sen/web/service/maerkte-feste/weihnachtsmaerkte/index.php/detail/11 | 200 | 3 |
+| https://www.datenschutzkonferenz-online.de/media/pm/DSK_PM_112DSK_Scoring_Bonitaet_KIS.pdf | 200 | 3 |
+| https://mil.brandenburg.de/mil/de/presse/detail/~27-11-2026-verkehrsfreigabe-bruecke-potsdamer-str-in-brandenburg | 200 | 3 |
+| https://brandenburg.de/sixcms/detail.php?id=244824 | 200 | 3 |
+| https://www.brandenburg.de/sixcms/detail.php/detail.php?gsid=brandenburg_06.c.918999.de | 200 | 3 |
+| https://www.dlr.de/de/aktuelles/nachrichten/2026/euclid-legt-den-grundstein-fuer-umfangreichste-3d-karte-des-universums | 200 | 3 |
+| https://digitalfunk.hessen.de/presse/zwei-einrichtungen-ueberzeugen-beim-kita-preis | 200 | 3 |
+| https://frankfurt.de/de-de/aktuelle-meldung/meldungen/frankfurter-weihnachtsmarkt-eroeffnet-am-23november/ | 200 | 3 |
+| https://halle.de/verwaltung-stadtrat/presseportal/nachrichten/nachricht/weihnachtsmarkt-in-halle-strassenbahnen-und-nachtbusse-werden-angepasst | 200 | 3 |
+| https://www.hamburg.de/politik-und-verwaltung/behoerden/bwfg/aktuelles/pressemeldungen/desy-innovation-factory-im-innovationspark-altona-der-science-city-eroeffnet-1241766 | 200 | 3 |
+| https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/aktuelles/pressemeldungen/hamburg-rotterdam-und-antwerpen-verstaerken-zusammenarbeit-im-kampf-gegen-internationale-drogenkriminalitaet-1242580 | 200 | 3 |
+| https://www.hamburg.de/politik-und-verwaltung/bezirke/altona/aktuelles/pressemitteilungen/zweiter-ideenworkshop-spielplatz-kempelbarg-1242960 | 200 | 3 |
+| https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/pressemeldungen/schulwahl-fuer-2027-28-hamburger-schulen-starten-informations-und-anmelderunde-1241562 | 200 | 3 |
+| https://digitalfunk.hessen.de/presse/drei-kultureinrichtungen-erhalten-hessischen-kulturpreis | 200 | 3 |
+| https://brandenburg.de/cms/detail.php/brandenburg_06.c.919627.de | 200 | 3 |
+| https://mleuv.brandenburg.de/mleuv/de/aktuelles/presseinformationen/detail/~23-11-2026-warnung_fakeshops | 200 | 3 |
+| https://lbm.rlp.de/service/presse-aktuelles/detail/b-49-sanierung-zwischen-koblenz-moselweiss-und-koblenz-lay-mit-anbau-eines-neuen-rad-und-gehweges-fertiggestellt | 200 | 3 |
+| https://www.stadt-koeln.de/politik-und-verwaltung/presse/mitteilungen/28790/index.html | 200 | 3 |
+| https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/aemter-und-stadtbezirke-14 | 200 | 3 |
+| https://mobilitaet.bayern.de/med/pressemitteilungen/pressearchiv/2026/141b/index.php | 200 | 3 |
+| https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2026/mp/261124_mp_kabinett?nn=549a8fa0-66c0-4da0-9f19-70e4be245eac | 200 | 3 |
+| https://www.magdeburg.de/B%C3%BCrger-Stadt/Aktuelles-Presse/Pressemeldungen/Erfolgreiche-Radlerinnen-und-Radler-des-Stadtradelns-2026-geehrt.php?FID=698.56317.1&ModID=255 | 200 | 3 |
+| https://www.mainz.de/pressemeldungen/Mainz/2026/fruehere-schliessung-der-oeffentlichen-buecherei-anna-seghers-am-26.november-sowie-und-17.dezember-2026 | 200 | 3 |
+| https://bi.mainz.de/si0056.php?__ksinr=4961&smcbs=2 | 000 | 3 |
+| https://www.mainz.de/pressemeldungen/Mainz/2026/november/pm-unimedizin-stadtrat | 200 | 3 |
+| https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/aktuelles/pressemeldungen/elektronische-wohnsitzanmeldung-1234656 | 200 | 3 |
+| https://polizei.brandenburg.de/pressemeldung/falscher-polizist/5716639 | 200 | 3 |
+| https://polizei.brandenburg.de/pressemeldung/betrugswelle-gestartet/5698756 | 200 | 3 |
+| https://mwtek.rlp.de/presse/detail/ebling-rund-155-millionen-euro-fuer-vulkanpark-rauschermuehle-modernes-infozentrum-und-digitale-app-entstehen | 000 | 3 |
+| https://rathaus.rostock.de/meldungen/416851 | 000 | 3 |
+| https://rathaus.rostock.de/sixcms/media.php/rostock_01.a.4984.de/datei/Bekanntmachung%20PFB%20Rostock_3.pdf | 000 | 3 |
+| https://www.saarbruecken.de/rathaus/presse_und_online/artikeldetail/article-6b0974566b8c8 | 000 | 3 |
+| https://stellenmarkt.saarbruecken.de/rathaus/presse_und_online/artikeldetail/article-6b0066edf21ee | 000 | 3 |
+| https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/oberbuergermeister-nopper-begruesst-mehr-als-400-neue-deutsche-staatsbuerger-im-rathaus | 000 | 3 |
+| https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/verkehrshinweise-zum-stuttgarter-weihnachtsmarkt | 000 | 3 |
+| https://statistik.thueringen.de/presse/pr_kurzinh.asp | 000 | 3 |
+| https://www.medienservice.sachsen.de/medien/news/1101397 | 000 | 3 |
+| https://www.stk.niedersachsen.de/startseite/presseinformationen/klimafreundliche-warmeversorgung-fur-schule-kita-und-krippe-niedersachsen-fordert-geothermie-projekt-in-weyhe-mit-rund-784-000-euro-255580.html | 000 | 3 |
+| https://www.bibb.de/de/pressemitteilung_231455.php | 000 | 3 |
+| https://www.breitbandmessung.de/ | 000 | 3 |
+| https://www.polizei-beratung.de/aktuelles/detailansicht/hass-im-netz-richtig-handeln-gegen-hater/ | 503 | 3 |
+| https://www.ada.nrw/tr/ | 200 | 3 |
+| https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen | 200 | 3 |
+| https://www.rundfunkbeitrag.de/zahlung | 200 | 3 |
+| https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/nationale-visa/visa-schule-studium-sprachkurs/sperrkonto | 200 | 3 |
+| https://ticaret.gov.tr/data/5d4831d913b8762b40ceade8/Yabanc%C4%B1%20Plakal%C4%B1%20Kara%20Ta%C5%9F%C4%B1tlar%C4%B1%20i%C3%A7in%20Yolcu%20Rehberi_07062023.pdf | 200 | 3 |
+| https://ticaret.gov.tr/data/5d4831d913b8762b40ceade8/sss-emeklilik.20.05.2025.pdf | 200 | 3 |
+| https://bmp.asfinag.at/en/vignette-and-section-tolls/vignette/ | 200 | 3 |
+| https://www.oesterreich.gv.at/en/themen/mobilitaet/kfz/10/Vignette-und-Maut/Vignette-fuer-Fahrzeuge-bis-3%2C5-t | 200 | 3 |
+| https://evinjeta.dars.si/en | 000 | 3 |
+| https://nemzetiutdij.hu/en/e-vignette/tolls/e-vignette-rates | 200 | 3 |
+| https://web.bgtoll.bg/Evignette/ValidityPeriod?vignetteVehicleTypeID=1 | 200 | 3 |
+| https://putevi-srbije.rs/index.php/en/kategorizacija-vozila-cenovnik-putarine-2 | 000 | 3 |
+| https://www.hac.hr/en/toll | 200 | 3 |
+| https://www.einbuergerung.de/ablauf.php | 000 | 9 |
+| https://zab.kmk.org/en/regulated-professions | 200 | 2 |
+| https://zab.kmk.org/en/statement-comparability | 200 | 1 |
+| https://www.anerkennung-in-deutschland.de/html/en/index.php | 200 | 1 |
+| https://www.anerkennung-in-deutschland.de/html/en/faq.php | 200 | 1 |
+
+## Değişiklik önerisi (henüz uygulanmadı)
+- 404: https://familienportal.de/familienportal/familienleistungen/kinderbetreuung yerine https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung
+- Wohngeld kaynak PDF mevcut GET sonucunda 200; HTML alternatif: https://www.bmwsb.bund.de/DE/wohnen/wohngeld/wohngeldrechner/wohngeldrechner-2025_artikel.html
