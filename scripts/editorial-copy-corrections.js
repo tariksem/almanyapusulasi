@@ -1,0 +1,27 @@
+// Reviewed display copy; the route, source JSON and affiliate declarations remain unchanged.
+module.exports={
+'stromtarif-karsilastirma-2026':[
+[null,'Maliyet formülü son doğrulama: 29.11.2026 — Bundesnetzagentur','Cost formula verified: 29.11.2026 — Bundesnetzagentur','Kostenformel geprüft: 29.11.2026 — Bundesnetzagentur'],
+['Arbeitspreis + Grundpreis + ek maliyetler − gerçekten hak edeceğiniz bonuslar','(kWh başına fiyat × yıllık tüketim) + yıllık sabit ücret + ek maliyetler − gerçekten hak edeceğiniz bonuslar','(price per kWh × annual consumption) + annual fixed charge + additional costs − bonuses you actually qualify for','(Preis je kWh × Jahresverbrauch) + Jahresgrundpreis + Zusatzkosten − tatsächlich zustehende Boni'],
+['Almanya Stromtarif Karşılaştırma 2026','Almanya Elektrik Tarifesi Rehberi 2026','Germany Electricity Tariff Guide 2026','Stromtarif-Ratgeber Deutschland 2026'],
+['Stromtarif Karşılaştırma 2026 | Dinamik Tarife ve Smart Meter','Elektrik Tarifesi Rehberi 2026 | Dinamik Tarife ve Akıllı Sayaç','Electricity Tariff Guide 2026 | Dynamic Tariffs and Smart Meters','Stromtarif-Ratgeber 2026 | Dynamische Tarife und Smart Meter'],
+['Almanya Stromtarif karşılaştırma 2026: sabit mi dinamik tarife mi?','Almanya elektrik tarifesi rehberi 2026: sabit mi dinamik tarife mi?','Germany electricity tariff guide 2026: fixed or dynamic tariff?','Stromtarif-Ratgeber Deutschland 2026: Festpreis oder dynamischer Tarif?']
+],
+'site-haritasi':[
+["Almanya Pusulası'nın Google ve ziyaretçiler için en önemli rehber, araç, veri merkezi ve konu sayfaları: göç, aile, maaş, banka, sigorta ve yaşam.","Almanya Pusulası rehberleri ve ücretsiz araçları: göç, aile, maaş, banka, sigorta ve günlük yaşam.","Almanya Pusulası guides and free tools: immigration, family, salary, banking, insurance and daily life.","Almanya Pusulası Ratgeber und kostenlose Werkzeuge: Zuwanderung, Familie, Gehalt, Banken, Versicherungen und Alltag."],
+['Bu sayfa ziyaretçilerin ve arama motorlarının Almanya Pusulası içindeki temel içerikleri hızlı bulması için hazırlanmıştır. Öncelikli araçlar ve veri kaynakları doğrudan statik HTML bağlantılarıyla sunulur.','Bu sayfadan ihtiyacınız olan rehberi, hesaplayıcıyı veya resmî veri kaynağını bulabilirsiniz.','Find the guide, calculator or official data source you need on this page.','Hier finden Sie den benötigten Ratgeber, Rechner oder die amtliche Datenquelle.'],
+['Öncelikli 2026 kaynakları ve flagship araçlar','2026 kaynakları ve ücretsiz araçlar','2026 resources and free tools','2026-Quellen und kostenlose Werkzeuge'],
+['Blokaj ön kontrolü','Eksik şartları kontrol edin','Check missing requirements','Fehlende Voraussetzungen prüfen'],
+['Wohngeld 2026/2027','Wohngeld 2026','Wohngeld 2026','Wohngeld 2026'],
+['Flagship ücretsiz araçlar','Ücretsiz hesaplayıcılar ve kontroller','Free calculators and checks','Kostenlose Rechner und Prüfungen'],
+['Almanya hazırlık & blokaj motoru','Almanya’ya taşınma hazırlık kontrolü','Germany relocation readiness check','Vorbereitungscheck für den Umzug nach Deutschland'],
+['Stromtarif karşılaştırma 2026','Elektrik tarifesi rehberi 2026','Electricity tariff guide 2026','Stromtarif-Ratgeber 2026']
+],
+'araclar':[
+['Almanya Hazırlık & Blokaj Motoru','Almanya’ya Taşınma Hazırlık Kontrolü','Germany Relocation Readiness Check','Vorbereitungscheck für den Umzug nach Deutschland'],
+['Hazırlık skorunuzu, kritik blokajlarınızı ve sıradaki aksiyonları görün.','Hazırlık durumunuzu, eksik şartları ve sonraki adımları görün.','See your readiness, missing requirements and next steps.','Prüfen Sie Ihren Vorbereitungsstand, fehlende Voraussetzungen und nächste Schritte.']
+],
+'almanya-2026-resmi-esikler':[
+['Kinderzuschlag blokaj ön kontrolü','Kinderzuschlag uygunluk ön kontrolü','Preliminary Kinderzuschlag eligibility check','Kinderzuschlag: Anspruch vorab prüfen']
+]
+};
