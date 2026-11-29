@@ -13,6 +13,13 @@ const files=cp.execSync('git ls-files',{encoding:'utf8'}).trim().split(/\r?\n/);
 const generatedLocales=require('./i18n-registry.js').localizedFiles();
 for(const file of generatedLocales){if(!fs.existsSync(file))throw new Error('Missing generated translated page: '+file);if(!files.includes(file))files.push(file);}
 
+// Apply the shared rendering stylesheet to standalone pages without style.css.
+ // Both production builds run this after locale generation, including noindex demos.
+for(const file of files.filter(f=>f.endsWith('.html'))){
+  const html=fs.readFileSync(file,'utf8');
+  if(!/<\/head>/i.test(html)||html.includes('/assets/style.css')||html.includes('/assets/font-rendering.css'))continue;
+  fs.writeFileSync(file,html.replace(/<\/head>/i,'<link rel="stylesheet" href="/assets/font-rendering.css">\n</head>'));
+}
 const changed=new Set(cp.execSync('git diff --name-only HEAD',{encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim().split(/\r?\n/));
 const escape=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const redirects=new Map(fs.readFileSync('_redirects','utf8').split(/\r?\n/).map(l=>l.trim().split(/\s+/)).filter(a=>a.length===3&&a[0].startsWith('/')&&/^30[18]$/.test(a[2])).map(a=>[a[0],a[1]]));
