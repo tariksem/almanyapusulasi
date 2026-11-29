@@ -216,7 +216,8 @@
       "verifiedOn": "2026-11-29",
       "legalStatus": "official_statistics",
       "priority": 12,
-      "source": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026"
+      "source": "https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026",
+      "editorialV4EnrichedOn": "2026-11-29"
     },
     "produkthaftung-digital-dezember-2026": {
       "state": "published",
@@ -1157,7 +1158,8 @@
       "priority": 12,
       "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/pressemeldungen/schulwahl-fuer-2027-28-hamburger-schulen-starten-informations-und-anmelderunde-1241562",
       "city": "Hamburg",
-      "region": "Hamburg"
+      "region": "Hamburg",
+      "editorialV4EnrichedOn": "2026-11-29"
     },
     "mainz-bibliothek-aralik-calisma-saatleri-2026": {
       "state": "published",
@@ -1219,7 +1221,8 @@
       "verifiedOn": "2026-11-29",
       "legalStatus": "official_statistics",
       "priority": 12,
-      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html"
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html",
+      "editorialV4EnrichedOn": "2026-11-29"
     },
     "energiearmut-deutschland-2025-november-2026": {
       "state": "published",
