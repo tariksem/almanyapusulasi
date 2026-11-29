@@ -4,7 +4,13 @@ const CATALOGS=['data/priority-guide-translations.json','data/i18n-migration-tra
 const BULK_CATALOG='data/i18n-bulk-translations.json';
 // The first everyday German edition uses Turkish instructions and appears
 // on the Turkish homepage.
-const turkishOnlyRoutes=Object.freeze(['gunluk-almanca']);
+const turkishOnlyRoutes=Object.freeze([
+ 'gunluk-almanca',
+ 'gunluk-almanca/telefon',
+ 'gunluk-almanca/randevu',
+ 'gunluk-almanca/pazar',
+ 'gunluk-almanca/yol-tarifi'
+]);
 function curatedRoutes(){
  const result=new Set(BASE);
  for(const path of CATALOGS){

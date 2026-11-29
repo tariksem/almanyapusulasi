@@ -32,6 +32,10 @@ module.exports={
 ['AB Mavi Kart Uygunluk Kontrolü','Blue Card Uygunluk Kontrolü','EU Blue Card eligibility check','Eignungscheck für die Blaue Karte EU'],
 ["“Almanya Pusulası, Almanya'da yaşayan ve Almanya'ya gelmeyi planlayan Türkçe konuşanlar için ücretsiz karar ve hesaplama araçları sunuyor. Emekli maaşı, Fırsat Kartı, AB Mavi Kart ve net maaş araçları kaynak bağlantısı korunarak sitelere ücretsiz eklenebiliyor.”","“Almanya Pusulası, Almanya'da yaşayan ve Almanya'ya gelmeyi planlayan Türkçe konuşanlar için ücretsiz karar ve hesaplama araçları sunuyor. Emekli maaşı, Fırsat Kartı, Blue Card ve net maaş araçları kaynak bağlantısı korunarak sitelere ücretsiz eklenebiliyor.”","“Almanya Pusulası offers free decision and calculation tools for Turkish-speaking people living in or planning to move to Germany. Pension, Opportunity Card, EU Blue Card and net salary tools can be embedded free of charge with attribution.”","„Almanya Pusulası bietet kostenlose Entscheidungs- und Rechentools für türkischsprachige Menschen, die in Deutschland leben oder dorthin ziehen möchten. Renten-, Chancenkarte-, Blue-Card- und Nettogehaltsrechner können mit Quellenlink kostenlos eingebunden werden.“"]
 ],
+'nebenkosten-yan-giderler-hesabi':[
+[null,'Bu konuda Almanca nasıl sorulur?','How do you ask about this in German?','Wie fragt man danach auf Deutsch?'],
+[null,'Isınma giderini sorma · A2 dinleme','Asking about heating costs · A2 listening','Nach Heizkosten fragen · Hörübung A2']
+],
 'site-haritasi':[
 ['Ücretsiz Girokonto 2026',null,null,null],
 ["Almanya Pusulası'nın Google ve ziyaretçiler için en önemli rehber, araç, veri merkezi ve konu sayfaları: göç, aile, maaş, banka, sigorta ve yaşam.","Almanya Pusulası rehberleri ve ücretsiz araçları: göç, aile, maaş, banka, sigorta ve günlük yaşam.","Almanya Pusulası guides and free tools: immigration, family, salary, banking, insurance and daily life.","Almanya Pusulası Ratgeber und kostenlose Werkzeuge: Zuwanderung, Familie, Gehalt, Banken, Versicherungen und Alltag."],
@@ -41,7 +45,13 @@ module.exports={
 ['Wohngeld 2026/2027','Wohngeld 2026','Wohngeld 2026','Wohngeld 2026'],
 ['Flagship ücretsiz araçlar','Ücretsiz hesaplayıcılar ve kontroller','Free calculators and checks','Kostenlose Rechner und Prüfungen'],
 ['Almanya hazırlık & blokaj motoru','Almanya’ya taşınma hazırlık kontrolü','Germany relocation readiness check','Vorbereitungscheck für den Umzug nach Deutschland'],
-['Stromtarif karşılaştırma 2026','Elektrik tarifesi rehberi 2026','Electricity tariff guide 2026','Stromtarif-Ratgeber 2026']
+['Stromtarif karşılaştırma 2026','Elektrik tarifesi rehberi 2026','Electricity tariff guide 2026','Stromtarif-Ratgeber 2026'],
+[null,'Günlük Almanca','Everyday German (in Turkish)','Alltagsdeutsch (auf Türkisch)'],
+[null,'Almanya’da Günlük Almanca · Ders dizini','Everyday German in Germany · Course overview','Alltagsdeutsch in Deutschland · Kursübersicht'],
+[null,'Telefonda numara doğrulama','Confirming a phone number','Telefonnummer am Telefon bestätigen'],
+[null,'Randevu alma','Making an appointment','Einen Termin vereinbaren'],
+[null,'Pazarda ödeme','Paying at the market','Auf dem Markt bezahlen'],
+[null,'İstasyona yol tarifi','Directions to the station','Wegbeschreibung zum Bahnhof']
 ],
 'araclar':[
 ['Almanya Hazırlık & Blokaj Motoru','Almanya’ya Taşınma Hazırlık Kontrolü','Germany Relocation Readiness Check','Vorbereitungscheck für den Umzug nach Deutschland'],

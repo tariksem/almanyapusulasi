@@ -34,7 +34,8 @@ function secure(response,url){
   // Suppress Cloudflare's zone-wide Web Analytics auto-injection. It bypasses
   // our first-party consent gate; Cloudflare documents no-transform for opt-out.
   // Only HTML: preserve normal caching/compression for CSS, JS, images and fonts.
-  if((out.headers.get('Content-Type')||'').toLowerCase().includes('text/html')){
+  const isHtml=(out.headers.get('Content-Type')||'').toLowerCase().includes('text/html');
+  if(isHtml){
     out.headers.set('Cache-Control','public, max-age=0, no-transform');
   }
 
@@ -61,7 +62,7 @@ function secure(response,url){
     "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdnjs.cloudflare.com",
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: blob: https:",
-    ...(url.pathname==='/gunluk-almanca/'?["media-src 'self' blob:"]:[]),
+    ...(isHtml&&url.pathname.startsWith('/gunluk-almanca/')?["media-src 'self' blob:"]:[]),
     "font-src 'self' data:",
     "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://raw.githubusercontent.com https://oet.bamf.de https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://tessdata.projectnaptha.com",
     "frame-src 'self' blob: https://*.check24.net https://*.partner-versicherung.de",

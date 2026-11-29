@@ -1,15 +1,20 @@
 import { lessons, reviewAnswer } from './lessons.mjs';
+import { createLessonPlayer } from './lesson-audio.mjs';
+import { lastLesson, rememberLesson } from './lesson-progress.mjs';
 
 const element = (id) => document.getElementById(id);
-const audio = element('lesson-audio');
-const audioStatus = element('audio-status');
 const audioRetry = element('audio-retry');
-const audioDownload = element('audio-download');
+const player = createLessonPlayer();
 const form = element('reply-form');
 const reply = element('reply');
 const menu = element('lesson-menu');
 const menuSummary = menu.querySelector('summary');
-const lessonLinks = Array.from(menu.querySelectorAll('a[href^="#"]'));
+const lessonLinks = new Map([...menu.querySelectorAll('li[id] a')].map(link => [link.parentElement.id, link]));
+const directory = element('course-directory');
+const content = element('lesson-content');
+const loadStatus = element('course-load');
+const loadError = element('course-error');
+const resume = element('resume-lesson');
 const lessonTitle = element('lesson-title');
 const next = element('next-lesson');
 const feedback = element('reply-feedback');
@@ -25,9 +30,8 @@ const feedbackMessages = {
 };
 
 let activeLesson;
-let recordings;
-let audioRequest;
-let audioObjectUrl;
+let recordingsRequest;
+let selection = 0;
 
 function savedDraft(id) {
   if (drafts.has(id)) return drafts.get(id);
@@ -44,10 +48,9 @@ function clearFeedback() {
   element('feedback-tips').replaceChildren();
 }
 
-function showLesson(lesson, focusTitle) {
+function showLesson(lesson, recording, focusTitle) {
   if (activeLesson !== lesson) {
     activeLesson = lesson;
-    const recording = recordings[lesson.id];
     element('lesson-meta').textContent = lesson.sourceId.slice(0, 2) + ' · ' + Math.round(recording.seconds) + ' sn';
     lessonTitle.textContent = lesson.title;
     element('lesson-task').textContent = lesson.task;
@@ -59,128 +62,111 @@ function showLesson(lesson, focusTitle) {
     reply.value = savedDraft(lesson.id);
     clearFeedback();
 
-    prepareAudio(recording.audio);
-    for (const link of lessonLinks) {
-      if (link.hash === '#' + lesson.id) link.setAttribute('aria-current', 'location');
+    player.load(recording.audio);
+    for (const [id, link] of lessonLinks) {
+      if (id === lesson.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
 
     const nextLesson = lessons[lessons.indexOf(lesson) + 1];
     next.hidden = !nextLesson;
-    if (nextLesson) next.href = '#' + nextLesson.id;
+    if (nextLesson) next.href = lessonLinks.get(nextLesson.id).href;
   } else if (!audioRetry.hidden && focusTitle) {
-    prepareAudio(recordings[lesson.id].audio);
+    player.load(recording.audio);
   }
 
-  if (focusTitle) {
-    if (mobile.matches) menu.open = false;
-    lessonTitle.focus();
+  rememberLesson(lesson.id);
+  content.hidden = false;
+  if (mobile.matches) menu.open = false;
+  if (focusTitle) lessonTitle.focus();
+}
+
+function updateResume() {
+  const link = lessonLinks.get(lastLesson());
+  resume.hidden = !link;
+  if (link) {
+    resume.href = link.href;
+    resume.textContent = 'Kaldığın yerden devam et · ' + link.textContent;
   }
 }
 
-async function startCourse() {
+function showDirectory() {
+  if (activeLesson) {
+    lessonLinks.get(activeLesson.id).removeAttribute('aria-current');
+    player.clear();
+    activeLesson = undefined;
+  }
+  content.hidden = true;
+  loadStatus.hidden = true;
+  loadError.hidden = true;
+  directory.hidden = false;
+  menu.open = !mobile.matches || Boolean(location.hash);
+  updateResume();
+}
+
+async function loadRecordings() {
+  const response = await fetch(new URL('listening.json', import.meta.url));
+  if (!response.ok) throw new Error('Listening data unavailable');
+  const recordings = await response.json();
+  if (lessons.some(({ id }) => !recordings[id]?.audio || !recordings[id]?.transcript)) {
+    throw new Error('Listening data incomplete');
+  }
+  return recordings;
+}
+
+async function openFromAddress(focusTitle = false) {
+  const currentSelection = ++selection;
+  const id = location.hash.slice(1);
+  const lesson = lessonById.get(id);
+  if (!lesson) {
+    showDirectory();
+    return;
+  }
+  const link = lessonLinks.get(id);
+  if (!link.hash) {
+    location.replace(link.href);
+    return;
+  }
+
+  directory.hidden = true;
+  loadError.hidden = true;
+  loadStatus.hidden = Boolean(activeLesson);
   try {
-    const response = await fetch(new URL('listening.json', import.meta.url));
-    if (!response.ok) throw new Error('Listening data unavailable');
-    recordings = await response.json();
-    if (lessons.some(({ id }) => !recordings[id]?.audio || !recordings[id]?.transcript)) {
-      throw new Error('Listening data incomplete');
-    }
-    if (mobile.matches) menu.open = false;
-    showLesson(lessonById.get(location.hash.slice(1)) || lessons[0], false);
-    element('lesson-content').hidden = false;
+    recordingsRequest ??= loadRecordings().catch(error => {
+      recordingsRequest = undefined;
+      throw error;
+    });
+    const recordings = await recordingsRequest;
+    if (currentSelection !== selection) return;
+    showLesson(lesson, recordings[id], focusTitle);
   } catch (error) {
-    element('course-error').textContent = 'Ders yüklenemedi. Sayfayı yenileyerek tekrar dene.';
-    element('course-error').hidden = false;
+    if (currentSelection !== selection) return;
+    showDirectory();
+    loadError.textContent = 'Ders yüklenemedi. Tekrar seçerek yeniden dene.';
+    loadError.hidden = false;
     console.error(error);
   } finally {
-    element('course-load').hidden = true;
+    if (currentSelection === selection) loadStatus.hidden = true;
   }
 }
 
-function selectLesson(event) {
-  const lesson = lessonById.get(event.currentTarget.hash.slice(1));
-  if (!lesson || !activeLesson) return;
-  event.preventDefault();
-  if (location.hash !== '#' + lesson.id) history.pushState(null, '', '#' + lesson.id);
-  showLesson(lesson, true);
+for (const link of lessonLinks.values()) {
+  link.addEventListener('click', event => {
+    if (link.hash && link.hash === location.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      event.preventDefault();
+      openFromAddress(true);
+    }
+  });
 }
-
-for (const link of lessonLinks) link.addEventListener('click', selectLesson);
-next.addEventListener('click', selectLesson);
-window.addEventListener('hashchange', () => {
-  if (!activeLesson) return;
-  const lesson = lessonById.get(location.hash.slice(1));
-  if (lesson || !location.hash) showLesson(lesson || lessons[0], true);
+window.addEventListener('hashchange', () => openFromAddress(true));
+window.addEventListener('pageshow', event => {
+  if (!event.persisted) return;
+  if (activeLesson) rememberLesson(activeLesson.id);
+  else updateResume();
 });
 element('choose-lesson').addEventListener('click', () => {
   menu.open = true;
   menuSummary.focus();
-});
-
-function setPlaybackSpeed() {
-  audio.playbackRate = Number(element('audio-speed').value);
-}
-
-function setAudioStatus(message = '', failed = false) {
-  audioStatus.textContent = message;
-  audioRetry.hidden = !failed;
-}
-
-function showAudioError() {
-  setAudioStatus('Ses açılamadı. Yeniden deneyebilir veya MP3’ü indirebilirsin.', true);
-}
-
-async function prepareAudio(path, retry = false) {
-  audioRequest?.abort();
-  const request = new AbortController();
-  audioRequest = request;
-
-  audio.hidden = true;
-  if (audio.hasAttribute('src')) {
-    audio.removeAttribute('src');
-    audio.load();
-  }
-  if (audioObjectUrl) {
-    URL.revokeObjectURL(audioObjectUrl);
-    audioObjectUrl = undefined;
-  }
-
-  const source = new URL(path, location.href);
-  source.searchParams.set('v', 'audio3');
-  audioDownload.href = source.href;
-  setAudioStatus('Ses hazırlanıyor…');
-
-  try {
-    const response = await fetch(source, { signal: request.signal, cache: retry ? 'reload' : 'default' });
-    if (!response.ok || response.status === 206) throw new Error('Complete recording unavailable');
-    const recording = await response.blob();
-    if (request.signal.aborted) return;
-    if (!recording.size || !/^audio\/mpeg(?:;|$)/i.test(recording.type)) {
-      throw new Error('Unexpected recording format');
-    }
-
-    audioObjectUrl = URL.createObjectURL(recording);
-    audio.src = audioObjectUrl;
-    audio.hidden = false;
-    setAudioStatus();
-    if (retry) await audio.play();
-  } catch (error) {
-    if (request.signal.aborted) return;
-    if (error.name === 'NotAllowedError' && !audio.hidden) {
-      setAudioStatus('Ses hazır. Oynat düğmesine bas.');
-    } else {
-      showAudioError();
-    }
-  }
-}
-
-element('audio-speed').addEventListener('change', setPlaybackSpeed);
-audioRetry.addEventListener('click', () => prepareAudio(recordings[activeLesson.id].audio, true));
-audio.addEventListener('loadedmetadata', setPlaybackSpeed);
-audio.addEventListener('playing', () => setAudioStatus());
-audio.addEventListener('error', () => {
-  if (!audio.hidden && audio.error) showAudioError();
 });
 
 reply.addEventListener('input', () => {
@@ -208,4 +194,4 @@ form.addEventListener('submit', (event) => {
   element('feedback-tips').replaceChildren(...tips);
 });
 
-startCourse();
+openFromAddress();

@@ -8,6 +8,9 @@ const read = (file) => fs.readFileSync(new URL(file, root), 'utf8');
 const source = JSON.parse(read('almanca-akademisi-demo/dinleme-v17-kalite.json'));
 const academyLessons = new Map(source.scenarios.map((lesson) => [lesson.id, lesson]));
 const page = read('gunluk-almanca/index.html');
+const coursePath = '/gunluk-almanca/';
+const siteMap = read('site-haritasi/index.html');
+const xmlMap = read('sitemap-tools.xml');
 const listeningFile = new URL('gunluk-almanca/listening.json', root);
 const expected = {};
 const revisedApartmentAudio = {
@@ -35,7 +38,17 @@ for (const lesson of lessons) {
   if (revised) {
     assert.equal(createHash('sha256').update(fs.readFileSync(audioFile)).digest('hex'), revised.sha256);
   }
-  assert.ok(page.includes('href="#' + lesson.id + '">' + lesson.title + '</a>'), lesson.id + ' is listed');
+  const dedicated = lesson.sourceId.startsWith('A1-');
+  const lessonPath = dedicated ? coursePath + lesson.id + '/' : '#' + lesson.id;
+  assert.ok(page.includes('<li id="' + lesson.id + '"><a href="' + lessonPath + '">' + lesson.title + '</a>'), lesson.id + ' has a directory link and a legacy anchor');
+  if (dedicated) {
+    const lessonPage = read(lessonPath.slice(1) + 'index.html');
+    const canonical = 'https://almanyapusulasi.de' + lessonPath;
+    assert.ok(lessonPage.includes('rel="canonical" href="' + canonical + '"'), lesson.id + ' has a canonical URL');
+    assert.ok(lessonPage.includes('src="' + audio + '?v=audio3"'), lesson.id + ' uses its original audio');
+    assert.ok(siteMap.includes('href="' + lessonPath + '"'), lesson.id + ' is in the HTML sitemap');
+    assert.ok(xmlMap.includes('<loc>' + canonical + '</loc>'), lesson.id + ' is in the XML sitemap');
+  }
   expected[lesson.id] = { audio, seconds: revised?.seconds || recording.audio_duration_seconds, transcript: recording.transcript };
   assert.equal(reviewAnswer(lesson, lesson.example).status, 'ready', lesson.id + ' sample answer');
   assert.equal(reviewAnswer(lesson, '  ?  ').status, 'empty', lesson.id + ' blank reply');
@@ -132,5 +145,5 @@ const url = 'https://almanyapusulasi.de/gunluk-almanca/';
 assert.ok(page.includes('rel="canonical" href="' + url + '"'), 'Canonical URL');
 assert.ok(!page.includes('noindex'), 'The first release is indexable');
 assert.ok(read('index.html').includes('href="/gunluk-almanca/"'), 'Homepage entry');
-assert.ok(read('sitemap-tools.xml').includes('<loc>' + url + '</loc>'), 'Public sitemap entry');
+assert.ok(xmlMap.includes('<loc>' + url + '</loc>'), 'Public sitemap entry');
 console.log('Günlük Almanca QA başarılı. 12 ders, 12 ses kaydı ve ' + Object.values(cases).flat().length + ' farklı yanıt doğrulandı.');

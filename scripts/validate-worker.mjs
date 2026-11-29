@@ -66,6 +66,10 @@ const jsAsset=await worker.fetch(new Request('https://almanyapusulasi.de/assets/
 assert.equal(jsAsset.headers.get('Cache-Control'),'public, max-age=604800','Non-HTML caching must remain unchanged');
 const missing=await worker.fetch(new Request('https://almanyapusulasi.de/missing/'),{ASSETS:{fetch:async()=>new Response('Not found',{status:404})}});
 assert.equal(missing.status,404);
+for(const path of ['/gunluk-almanca/','/gunluk-almanca/randevu/','/araclar/']){
+  const r=await worker.fetch(new Request('https://almanyapusulasi.de'+path),env);
+  assert.equal(r.headers.get('Content-Security-Policy-Report-Only').includes("media-src 'self' blob:"),path.startsWith('/gunluk-almanca/'));
+}
 const audioBytes=Uint8Array.of(0x49,0x44,0x33,0x04,0x00,0x01);
 const audioEnv={ASSETS:{fetch:async request=>new Response(
   request.method==='HEAD'?null:audioBytes,
