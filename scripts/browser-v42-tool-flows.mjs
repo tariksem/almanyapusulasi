@@ -30,13 +30,15 @@ try{
         const response=await page.goto(SITE+test.path,{waitUntil:'domcontentloaded',timeout:30000});
         if(response?.status()!==200)throw Error('HTTP '+response?.status());
         await page.locator('.site-header .ap-secondary-nav').waitFor({timeout:12000});
-        const result=page.locator(test.result);
+        const newPayroll=test.path==='/brutto-netto-hesaplayici-2026/'&&await page.locator('#payroll').count()>0;
+        const result=page.locator(newPayroll?'#result':test.result);
         await result.waitFor({state:'attached',timeout:12000});
         const before=(await result.innerText()).trim();
         const input=page.locator(test.field);
         await input.selectOption?.(test.value).catch(()=>{}) ;
-        if(await input.evaluate(el=>el.tagName!=='SELECT')) await input.fill(test.value);
-        await page.locator(test.action).click();
+        if(await input.evaluate(el=>el.tagName!=='SELECT')) await input.fill(newPayroll?'6200':test.value);
+        if(newPayroll)await page.locator('#scope').check();
+        await page.locator(newPayroll?'#payroll button[type=submit]':test.action).click();
         const after=(await result.innerText()).trim();
         if(!after||after===before)throw Error('Result unchanged after modifying '+test.field);
         const dimensions=await page.evaluate(()=>({
