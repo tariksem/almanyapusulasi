@@ -97,7 +97,8 @@ for(const route of actual){
       for(const number of new Set(sourceDigits))assert.ok(targetDigits.filter(item=>item===number).length>=sourceDigits.filter(item=>item===number).length,route+' '+lang+' numeric token lost: '+entry.tr);
       if(sourceLikelyTurkish(entry.tr)){
         const sourceScore=suspiciousTurkish(entry.tr);
-        if(entry.tr.length>15)assert.notEqual(entry[lang].toLocaleLowerCase('tr'),entry.tr.toLocaleLowerCase('tr'),route+' '+lang+' retained Turkish source as a fake translation: '+entry.tr);
+        const canonicalBrandCopyright=entry.tr==='© 2026 Almanya Pusulası';
+        if(entry.tr.length>15&&!canonicalBrandCopyright)assert.notEqual(entry[lang].toLocaleLowerCase('tr'),entry.tr.toLocaleLowerCase('tr'),route+' '+lang+' retained Turkish source as a fake translation: '+entry.tr);
         if(sourceScore)assert.ok(suspiciousTurkish(entry[lang])<=Math.floor(sourceScore/3),route+' '+lang+' retains too much Turkish: '+entry[lang]);
       }
     }

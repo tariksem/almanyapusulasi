@@ -31524,7 +31524,7 @@
     },
     "d321b847bf52b604a1edb6e8": {
       "tr": "Vergi",
-      "en": "tax",
+      "en": "Tax",
       "de": "Steuer"
     },
     "db531424b9e71f017876f8b6": {
@@ -31644,8 +31644,8 @@
     },
     "65b77018af2b523e80cbb638": {
       "tr": "© 2026 Almanya Pusulası",
-      "en": "© 2026 Germany Compass",
-      "de": "© 2026 Deutschland Kompass"
+      "en": "© 2026 Almanya Pusulası",
+      "de": "© 2026 Almanya Pusulası"
     },
     "937016147c7944368e0aa538": {
       "tr": "Karar araçları ve resmî kaynaklı Türkçe Almanya rehberi",
@@ -31894,8 +31894,8 @@
     },
     "ba3cd23bc60b5fda4a2e859d": {
       "tr": "Almanya Pusulası logosu",
-      "en": "Germany Compass logo",
-      "de": "Deutschland-Kompass-Logo"
+      "en": "Almanya Pusulası logo",
+      "de": "Logo von Almanya Pusulası"
     },
     "514d9155ec0a70f3f15047fe": {
       "tr": "Finans",
@@ -33045,7 +33045,7 @@
     "a17ac74cff25195c8fcc084d": {
       "tr": "İlgili rehberler",
       "en": "Related guides",
-      "de": "Verwandte Leitfäden"
+      "de": "Weiterführende Ratgeber"
     },
     "7575e3d26df41be48d2dfe61": {
       "tr": "Almanya emeklilik merkezi",
@@ -36324,8 +36324,8 @@
     },
     "e1807cb2766e912988557c1d": {
       "tr": "Almanya Vergi Sınıfları 2026: Steuerklasse I–VI",
-      "en": "Germany Tax Classes 2026: Steuerklasse I–VI",
-      "de": "Deutschland Steuerklassen 2026: Steuerklasse I–VI"
+      "en": "German Tax Classes 2026: Steuerklasse I–VI",
+      "de": "Steuerklassen in Deutschland 2026: I–VI"
     },
     "d56434ba78f8f73c0f8dac0c": {
       "tr": "Vergi sınıfları ve eşler için seçenekler.",
@@ -36344,18 +36344,18 @@
     },
     "e5dc0b98662963739a59da51": {
       "tr": "Almanya'da Steuerklasse I, II, III, IV, V ve VI; eşler için IV/IV, III/V ve Faktor seçenekleri ile beyanname nüansları.",
-      "en": "Steuerklasse I, II, III, IV, V and VI in Germany; Declaration nuances with IV/IV, III/V and Factor options for spouses.",
-      "de": "Steuerklasse I, II, III, IV, V und VI in Deutschland; Nuancen der Erklärung mit den Optionen IV/IV, III/V und Faktor für Ehepartner."
+      "en": "Tax classes I to VI in Germany, including IV/IV, III/V and the factor method for spouses, plus mandatory-assessment rules.",
+      "de": "Steuerklassen I bis VI in Deutschland, IV/IV, III/V und Faktorverfahren für Ehegatten sowie Regeln zur Pflichtveranlagung."
     },
     "64140726c247acd360037032": {
       "tr": "Almanya Vergi Sınıfları 2026",
-      "en": "Germany Tax Classes 2026",
-      "de": "Steuerklassen für Deutschland 2026"
+      "en": "German Tax Classes 2026",
+      "de": "Steuerklassen in Deutschland 2026"
     },
     "ac7401fb077a8b58ec1fa5c7": {
       "tr": "Steuerklasse I–VI ve eşler için seçenekler.",
-      "en": "Steuerklasse I–VI and options for spouses.",
-      "de": "Steuerklasse I–VI und Optionen für Ehegatten."
+      "en": "Tax classes I–VI and the options available to spouses.",
+      "de": "Steuerklassen I–VI und Wahlmöglichkeiten für Ehegatten."
     },
     "66b382ae26b8ee0879b1ce97": {
       "tr": "Vergi Rehberi",
@@ -36369,8 +36369,8 @@
     },
     "c4b1916cdda529d97fe52a9e": {
       "tr": "Vergi sınıfı, işverenin maaştan keseceği Lohnsteuer'i hesaplamasında kullanılan özelliklerden biridir. Nihai yıllık vergi oranı değildir. Yıl sonundaki gelir vergisi; toplam gelir, giderler ve aile durumu üzerinden belirlenir.",
-      "en": "Tax class is one of the features used to calculate the Lohnsteuer that the employer will deduct from the salary. It is not the final annual tax rate. Income tax at the end of the year; It is determined by total income, expenses and family situation.",
-      "de": "Die Steuerklasse ist eines der Merkmale zur Berechnung der Lohnsteuer, die der Arbeitgeber vom Gehalt abzieht. Es handelt sich nicht um den endgültigen jährlichen Steuersatz. Einkommensteuer am Jahresende; Sie richtet sich nach den Gesamteinnahmen, -ausgaben und der familiären Situation."
+      "en": "The tax class is one of the characteristics an employer uses to calculate wage-tax withholding. It is not the final annual tax rate. Annual income tax is based on total income, deductible expenses and family circumstances.",
+      "de": "Die Steuerklasse ist eines der Merkmale, nach denen der Arbeitgeber die einzubehaltende Lohnsteuer berechnet. Sie ist nicht der endgültige jährliche Steuersatz. Die Einkommensteuer richtet sich nach dem Gesamteinkommen, den abzugsfähigen Aufwendungen und den familiären Verhältnissen."
     },
     "649d7d29e2a3e3d31848cee7": {
       "tr": "Altı vergi sınıfı",
@@ -36379,28 +36379,28 @@
     },
     "de5da82641200702e20e1335": {
       "tr": "Genel olarak bekâr, boşanmış veya II–IV şartlarını taşımayan çalışanlar.",
-      "en": "Generally, employees who are single, divorced or do not meet II–IV conditions.",
-      "de": "Im Allgemeinen handelt es sich um Arbeitnehmer, die alleinstehend oder geschieden sind oder die Bedingungen II–IV nicht erfüllen."
+      "en": "Generally employees who are single or divorced, or who do not meet the requirements for classes II to IV.",
+      "de": "Grundsätzlich ledige oder geschiedene Arbeitnehmer sowie Arbeitnehmer, die die Voraussetzungen der Steuerklassen II bis IV nicht erfüllen."
     },
     "9e288f0ec6ae62e3a2b808cf": {
       "tr": "Entlastungsbetrag für Alleinerziehende şartlarını taşıyan tek ebeveynler.",
-      "en": "Single parents who meet the Entlastungsbetrag für Alleinerziehende conditions.",
-      "de": "Alleinerziehende Eltern, die die Voraussetzungen für den Entlastungsbetrag für Alleinerziehende erfüllen."
+      "en": "Single parents who qualify for the single-parent tax allowance (Entlastungsbetrag für Alleinerziehende).",
+      "de": "Alleinerziehende, bei denen der Entlastungsbetrag für Alleinerziehende zu berücksichtigen ist."
     },
     "75f5a784666bcf96c58e7620": {
       "tr": "Kanundaki şartları taşıyan evli/partner çalışanlar; eşin V'i seçtiği kombinasyon dahil.",
-      "en": "Married/partner employees who meet the conditions in the law; Including the combination where partner chooses V.",
-      "de": "Verheiratete/Partner-Mitarbeiter, die die gesetzlichen Bedingungen erfüllen; Einschließlich der Kombination, bei der der Partner V wählt."
+      "en": "Married employees or registered partners who meet the statutory requirements, including the combination in which the other spouse or partner is placed in class V.",
+      "de": "Verheiratete Arbeitnehmer oder eingetragene Lebenspartner, die die gesetzlichen Voraussetzungen erfüllen; dazu gehört die Kombination, in der der andere Ehegatte oder Lebenspartner in Steuerklasse V eingereiht wird."
     },
     "1df7d07cdaeafcdcc298d855": {
       "tr": "Sınırsız vergi mükellefi olan, sürekli ayrı yaşamayan eşler/partnerler için genel sınıf.",
-      "en": "General class for spouses/partners who are unlimited taxpayers and are not permanently separated.",
-      "de": "Allgemeine Klasse für Ehegatten/Lebenspartner, die unbeschränkt steuerpflichtig sind und nicht dauerhaft getrennt leben."
+      "en": "The general class for spouses or registered partners who are subject to unlimited income tax and are not permanently separated.",
+      "de": "Die allgemeine Steuerklasse für unbeschränkt steuerpflichtige Ehegatten oder Lebenspartner, die nicht dauernd getrennt leben."
     },
     "d4fca8f52da983c25bee8cd0": {
       "tr": "Eşin III olduğu kombinasyonun diğer tarafı.",
-      "en": "The other side of the combination where partner is III.",
-      "de": "Die andere Seite der Kombination, bei der Partner III ist."
+      "en": "The class assigned to the other spouse or partner when one is placed in class III.",
+      "de": "Die Steuerklasse des anderen Ehegatten oder Lebenspartners, wenn einer in Steuerklasse III eingereiht ist."
     },
     "73f4714676a61f5db97b6593": {
       "tr": "Aynı anda birden fazla işverenden alınan ikinci ve sonraki ücretler.",
@@ -36409,8 +36409,8 @@
     },
     "fa5f3498ae9c2109fb372e16": {
       "tr": "Evlilikte varsayılan: IV/IV",
-      "en": "Default in marriage: IV/IV",
-      "de": "Ehebruch: IV/IV"
+      "en": "The default after marriage: IV/IV",
+      "de": "Regelfall nach der Eheschließung: IV/IV"
     },
     "5c66094cd182f53139125b8b": {
       "tr": "Evlilikten sonra eşlere genel olarak otomatik IV/IV atanır. 2026'da şartlara göre III/V veya IV/IV mit Faktor talep edilebilir. Faktor yöntemi, splitting etkisini yıl içindeki kesintilere eşlerin gelirleriyle daha orantılı yansıtmayı amaçlar.",
@@ -36419,18 +36419,18 @@
     },
     "086a62b960b409af215506af": {
       "tr": "Bu konu için ayrı olarak hazırladığımız",
-      "en": "We have prepared separately for this topic",
-      "de": "Auf dieses Thema haben wir uns gesondert vorbereitet"
+      "en": "See our separate",
+      "de": "Vergleichen Sie dazu in unserem gesonderten"
     },
     "6eec53213411a6cdb5b79810": {
       "tr": "evli çiftlerde vergi sınıfı seçimi rehberinde",
-      "en": "Tax class selection guide for married couples",
-      "de": "Leitfaden zur Auswahl der Steuerklasse für verheiratete Paare"
+      "en": "guide to choosing tax classes for married couples",
+      "de": "Ratgeber zur Steuerklassenwahl für Ehepaare"
     },
     "5c71d4e60d9eb9bb7199d8a4": {
       "tr": "IV/IV, III/V ve Faktorverfahren seçeneklerini karşılaştırabilirsiniz.",
-      "en": "You can compare IV/IV, III/V and Faktorverfahren options.",
-      "de": "Sie können die Optionen IV/IV, III/V und Faktorverfahren vergleichen."
+      "en": "for a comparison of IV/IV, III/V and the factor method.",
+      "de": "die Optionen IV/IV, III/V und Faktorverfahren."
     },
     "0ae8ffbd10f930cebe0363bd": {
       "tr": "Hangi kombinasyon daha iyi?",
@@ -36439,13 +36439,13 @@
     },
     "8fb0463187159dbc371fb21a": {
       "tr": "Tek bir “en iyi” kombinasyon yoktur. Sınıf seçimi çoğunlukla toplam nihai vergiden çok yıl içindeki net maaş dağılımını ve olası yıl sonu farkını etkiler. Elterngeld, Krankengeld ve Arbeitslosengeld gibi net ücrete bağlı hesaplar da zamanlama nedeniyle etkilenebilir; değişiklikten önce kişisel hesaplama gerekir.",
-      "en": "There is no single “best” combination. The choice of class often affects the net salary distribution in the year and the possible end-of-year difference rather than the total final tax. Net fee-related accounts such as Elterngeld, Krankengeld and Arbeitslosengeld may also be affected due to timing; Personal calculation required before change.",
-      "de": "Es gibt keine einzelne „beste“ Kombination. Die Wahl der Klasse wirkt sich häufig eher auf die Nettogehaltsverteilung im Jahr und die mögliche Differenz zum Jahresende als auf die endgültige Gesamtsteuer aus. Auch Nettogebührenkonten wie Elterngeld, Krankengeld und Arbeitslosengeld können fristbedingt betroffen sein; Persönliche Berechnung vor Änderung erforderlich."
+      "en": "There is no single best combination. The choice mainly affects how net pay is distributed during the year and any difference at year-end, rather than the final total tax. Benefits calculated from net pay, such as parental allowance, sickness benefit and unemployment benefit, can also be affected by timing; obtain an individual calculation before changing classes.",
+      "de": "Es gibt nicht die eine beste Kombination. Die Wahl beeinflusst vor allem die Verteilung des Nettolohns im Jahresverlauf und eine mögliche Differenz am Jahresende, nicht die endgültige Gesamtsteuer. Auch vom Netto abhängige Leistungen wie Elterngeld, Krankengeld und Arbeitslosengeld können durch den Zeitpunkt beeinflusst werden; vor einem Wechsel ist eine individuelle Berechnung sinnvoll."
     },
     "c5199cacdfce89c71c8f784f": {
       "tr": "Beyanname zorunluluğu",
-      "en": "Declaration obligation",
-      "de": "Deklarationspflicht"
+      "en": "When a tax return is mandatory",
+      "de": "Pflichtveranlagung"
     },
     "59da4596dbd5491e9f104a54": {
       "tr": "Birlikte değerlendirilen eşlerin ikisi de ücret alıyorsa ve III/V ya da IV/IV mit Faktor uygulanıyorsa §46 EStG kapsamında zorunlu beyan gündeme gelebilir. Ayrıntı için",
@@ -36464,8 +36464,8 @@
     },
     "4e8f2f2330bd26e857f592f9": {
       "tr": "Sınıf değişikliği",
-      "en": "class change",
-      "de": "Klassenwechsel"
+      "en": "Changing tax class",
+      "de": "Steuerklassenwechsel"
     },
     "95c51dda096bfc799fe04182": {
       "tr": "Değişiklik ELSTER üzerinden veya Finanzamt'a başvuruyla yapılabilir ve genel olarak başvuruyu izleyen ayın başından itibaren etkili olur. Değişikliğin aynı takvim yılı içinde dikkate alınması için genel son başvuru tarihi 30 Kasım'dır. Eşlerden biri III veya V'ten IV'e geçiş isteyebilir; bu durumda her iki eş IV'e alınabilir.",
@@ -36474,8 +36474,8 @@
     },
     "8aed4dab948046e7e1e762a2": {
       "tr": "Evli çiftler için Steuerklasse seçimi",
-      "en": "Steuerklasse selection for married couples",
-      "de": "Steuerklasse-Auswahl für Ehepaare"
+      "en": "Choosing tax classes as a married couple",
+      "de": "Steuerklassenwahl für Ehepaare"
     },
     "004534d908241ec25b414614": {
       "tr": "Steuer-ID nedir?",
