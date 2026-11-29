@@ -770,6 +770,8 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 4 | https://almanyapusulasi.de/en/haberler/zukunftspreis-karlsruhe-photonik-2026/ | hayır | incelenmedi |
 
 ## 480 tarih adayı
+
+Bu tablo ilk envanteri saklar. [Güncel P4 taraması](EDITORIAL-VERIFICATION-BATCH-02-2026-11-29.md) 1.116 canlı URL’de görünür doğrulama tarihi bulunamayan 517 aday belirledi. Önceki 480 adayın 430’u bu kümeye yeniden girdi. Üç vergi rotasındaki kaynak karşılaştırması ve doğrulama kapsamı aynı kayıtta yer alıyor.
 | Risk | URL | Durum |
 |---|---|---|
 | Yüksek | https://almanyapusulasi.de/almanya-adres-kaydi-anmeldung/ | incelenmedi |
