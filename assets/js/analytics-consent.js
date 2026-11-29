@@ -195,7 +195,6 @@
       credit.innerHTML='<div class="container">Banner fotoğrafı: <a href="https://commons.wikimedia.org/wiki/File:Rheinpanorama_mit_Hohenzollernbr%C3%BCcke,_K%C3%B6lner_Dom,_Gro%C3%9F_St._Martin_und_Deutzer_Br%C3%BCcke.jpg" target="_blank" rel="noopener noreferrer">Juri Kowski / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a> · Banner için kırpılmış ve lacivert geçiş uygulanmıştır.</div>';
       footer.appendChild(credit);
     }
-    footer.querySelector(".privacy-settings-link").onclick=()=>showConsent(true);
   }
 
   function renderReturnRail(){
@@ -278,6 +277,7 @@
     document.addEventListener("click",event=>{
       const a=event.target.closest&&event.target.closest("a");
       const b=event.target.closest&&event.target.closest("button");
+      if(b&&b.classList.contains("privacy-settings-link")){showConsent(true);return;}
       if(a){
         const href=a.getAttribute("href")||"";
         const toolPaths=SECTIONS.find(s=>s.key==="tools").paths;

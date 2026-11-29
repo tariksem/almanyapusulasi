@@ -30,11 +30,15 @@ try{
     {name:'desktop-home',path:'/',size:{width:1360,height:800}},
     {name:'mobile-home',path:'/',size:{width:390,height:844},mobile:true},
     {name:'mobile-nebenkosten',path:'/nebenkosten-abrechnung-kontrolu/',size:{width:390,height:844},mobile:true},
-    {name:'desktop-insurance',path:'/sigorta-secim-araci/',size:{width:1360,height:800}}
+    {name:'desktop-insurance',path:'/sigorta-secim-araci/',size:{width:1360,height:800}},
+    {name:'english-home',path:'/en/',size:{width:1360,height:800},locale:'en-GB'},
+    {name:'german-home',path:'/de/',size:{width:390,height:844},mobile:true,locale:'de-DE'},
+    {name:'english-payroll',path:'/en/brutto-netto-hesaplayici-2026/',size:{width:390,height:844},mobile:true,locale:'en-GB'},
+    {name:'german-payroll',path:'/de/brutto-netto-hesaplayici-2026/',size:{width:1360,height:800},locale:'de-DE'}
   ]){
     const context=await browser.newContext({
       viewport:scenario.size,isMobile:!!scenario.mobile,hasTouch:!!scenario.mobile,
-      locale:'tr-TR',serviceWorkers:'block'
+      locale:scenario.locale||'tr-TR',serviceWorkers:'block'
     });
     const page=await context.newPage();
     const traffic=[];
@@ -88,6 +92,8 @@ try{
       assert.equal(await page.locator('script[src*="googletagmanager.com/gtag/js"]').count(),0);
 
       // From privacy settings, user can change mind and opt in.
+      await page.locator('.ap-lang-picker').waitFor({state:'visible'});
+      assert.equal(await page.locator('.privacy-settings-link').count(),1,'Missing or duplicated privacy settings control');
       await page.locator('.privacy-settings-link').click();
       await page.locator('.cookie-banner .cookie-accept').waitFor();
       page.__apPhase='after-opt-in';

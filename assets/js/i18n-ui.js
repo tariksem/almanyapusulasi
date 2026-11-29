@@ -107,6 +107,12 @@ function localShell(){
   ];
   const renderColumn=items=>'<div><strong class="footer-title">'+items[0][0]+'</strong>'+items.slice(1).map(([label,href])=>'<a href="'+href+'"'+(href.startsWith("/")&&!href.startsWith("/"+lang+"/")?attr({untranslated:true}):"")+'>'+label+'</a>').join("")+'</div>';
   footer.innerHTML='<div class="container footer-grid"><div class="footer-brand"><a href="'+home+'" class="footer-brand-name">Almanya Pusulası</a><p>'+d.intro+'</p></div>'+columns.map(renderColumn).join("")+'</div><div class="container footer-bottom"><span>© 2026 Almanya Pusulası</span><span>'+d.intro+'</span></div>';
+  const settings=document.createElement("button");
+  settings.type="button";
+  settings.className="privacy-settings-link";
+  settings.textContent=tr("Privacy settings","Datenschutzeinstellungen");
+  const legal=footer.querySelector(".footer-grid > div:last-child");
+  if(legal){legal.classList.add("footer-legal");legal.appendChild(settings);}
   if(path==="/en/"||path==="/de/"){
    const credit=document.createElement("div");credit.className="ap-photo-credit";
    credit.innerHTML='<div class="container">'+d.credit+': <a href="https://commons.wikimedia.org/wiki/File:Rheinpanorama_mit_Hohenzollernbr%C3%BCcke,_K%C3%B6lner_Dom,_Gro%C3%9F_St._Martin_und_Deutzer_Br%C3%BCcke.jpg" target="_blank" rel="noopener noreferrer">Juri Kowski / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></div>';
