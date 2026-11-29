@@ -29,7 +29,7 @@ for(const lang of ['tr','en','de']){
  assert.deepEqual(errors,[]);
  await page.goto('http://127.0.0.1:8765/'+(lang==='tr'?'':lang+'/')+'brutto-netto-hesaplayici-2026/?embed=1');
  await page.locator('html.payroll-embed').waitFor();
- assert.equal(await page.locator('.share-row').isVisible(),false);
+ assert.equal(await page.locator('.payroll-share-row').isVisible(),false);
  await page.locator('#scope').check();await page.locator('#pvz').check();await page.locator('#payroll button[type=submit]').click();
  assert((await page.locator('[data-metric=netCents]').textContent()).replace(/\D/g,'').includes('260550'));
  assert.deepEqual(errors,[]);
