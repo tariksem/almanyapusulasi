@@ -820,6 +820,85 @@
       "source": "https://www.ndr.de/geschichte/schauplaetze/100-jahre-fritz-reuter-buehne-stratenmusik-macht-anfang,fritzreuterbuehne130.html",
       "city": "Schwerin",
       "region": "Mecklenburg-Vorpommern"
+    },
+    "berlin-mitte-gonulluluk-uygulamasi-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-25",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.berlin.de/ba-mitte/aktuelles/pressemitteilungen/2026/pressemitteilung.1743483.php",
+      "city": "Berlin",
+      "region": "Berlin"
+    },
+    "koblenz-b49-bisiklet-yolu-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-04",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://lbm.rlp.de/service/presse-aktuelles/detail/b-49-sanierung-zwischen-koblenz-moselweiss-und-koblenz-lay-mit-anbau-eines-neuen-rad-und-gehweges-fertiggestellt",
+      "city": "Koblenz",
+      "region": "Rheinland-Pfalz",
+      "expiresOn": "2026-12-04"
+    },
+    "alba-berlin-kadin-basketbol-hannover-2026": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-11-28",
+      "reviewBy": "2026-12-13",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.sportschau.de/regional/rbb/rbb-albas-basketballerinnen-feiern-souveraenen-heimsieg-gegen-hannover-102.html",
+      "city": "Berlin",
+      "region": "Berlin",
+      "expiresOn": "2026-12-13"
+    },
+    "altenberg-kreher-skeleton-dunya-kupasi-2026": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-11-28",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 15,
+      "source": "https://www.sportschau.de/wintersport/skeleton/debuetsiegerin-kreher-fuehrt-deutschen-vierfach-erfolg-in-altenberg-an,skeleton-frauen-altenberg-102.html",
+      "city": "Altenberg",
+      "region": "Sachsen"
+    },
+    "stuttgart-vatandaslik-kasim-2026": {
+      "state": "published",
+      "category": "Göç ve vatandaşlık",
+      "topic": "migration",
+      "sourceDate": "2026-11-23",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 14,
+      "source": "https://www.stuttgart.de/service/aktuelle-meldungen/2026/november/oberbuergermeister-nopper-begruesst-mehr-als-400-neue-deutsche-staatsbuerger-im-rathaus",
+      "city": "Stuttgart",
+      "region": "Baden-Württemberg"
+    },
+    "bayern-kus-dostu-bahceler-2026": {
+      "state": "published",
+      "category": "İyi Haberler",
+      "topic": "good",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 12,
+      "source": "https://www.lfu.bayern.de/pressemitteilungen/c/2510497/60-26-fast-9000-gaerten-voller-leben",
+      "region": "Bayern"
     }
   }
 }
