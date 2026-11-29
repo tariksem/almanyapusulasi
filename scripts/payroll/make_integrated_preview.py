@@ -30,9 +30,9 @@ for lang,t in copy.items():
     assert n==1,src
     html,n=re.subn(r'<div class="info-box"><strong>.*?</div></div><div class="v42-calculator-shell">',lambda _:'<div class="info-box"><strong>'+t[0]+'</strong> '+t[4]+' <a href="https://www.bmf-steuerrechner.de/bl/bl2026/eingabeformbl2026.xhtml">BMF 2026</a>.</div></div><div class="v42-calculator-shell">',html,count=1,flags=re.S)
     assert n==1,src
-    html=html.replace('id="out"','id="result"')
+    html=html.replace('id="out"','id="result" data-ap-share-observed="1"')
     # Preserve explicit sharing and clipboard controls; no analytics payloads.
-    html=html.replace('onclick="shareResult()"','id="shareResult" disabled').replace('onclick="copyToolLink()"','id="copyToolLink"')
+    html=html.replace('class="share-row"','class="payroll-share-row"').replace('onclick="shareResult()"','id="shareResult" data-ap-share-observed="1" disabled').replace('onclick="copyToolLink()"','id="copyToolLink"')
     html,n=re.subn(r'<script(?:\s[^>]*)?>(?:(?!</script>).)*?function calc\(\)(?:(?!</script>).)*?</script>',lambda _:f'<script type="module" src="{asset_path}/release-ui.mjs"></script>',html,count=1,flags=re.S)
     assert n==1 and 'function calc()' not in html,src
     html=html.replace('</head>',f'<link rel="stylesheet" href="{asset_path}/release-ui.css"></head>',1)
