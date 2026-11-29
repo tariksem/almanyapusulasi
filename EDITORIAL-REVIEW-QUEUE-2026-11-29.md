@@ -772,6 +772,8 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 ## 480 tarih adayı
 
 Bu tablo ilk envanteri saklar. [Güncel P4 taraması](EDITORIAL-VERIFICATION-BATCH-02-2026-11-29.md) 1.116 canlı URL’de görünür doğrulama tarihi bulunamayan 517 aday belirledi. Önceki 480 adayın 430’u bu kümeye yeniden girdi. Üç vergi rotasındaki kaynak karşılaştırması ve doğrulama kapsamı aynı kayıtta yer alıyor.
+
+PR #160 yayını sonrası aynı yöntemle 1.116 URL yeniden kontrol edildi. Görünür doğrulama tarihi olmayan aday sayısı 514’e düştü. Bunların 426’sı rehber veya araç adayı. Sonraki iki öncelikli rota ve kaynak kayıtları [Blue Card doğrulama partisinde](EDITORIAL-VERIFICATION-BATCH-03-2026-11-29.md).
 | Risk | URL | Durum |
 |---|---|---|
 | Yüksek | https://almanyapusulasi.de/almanya-adres-kaydi-anmeldung/ | incelenmedi |
