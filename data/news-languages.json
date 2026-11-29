@@ -2106,6 +2106,204 @@
           "Die seit 2007 vergebene Auszeichnung umfasst eine Dankesurkunde des Ministerpräsidenten und Gutscheine. Die Ehrung macht zugleich auf den Einsatz zahlreicher Freiwilliger in der Lebensmittelhilfe aufmerksam."
         ]
       }
+    },
+    "brandenburg-havel-b1-kopru-aralik-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://mil.brandenburg.de/mil/de/presse/detail/~27-11-2026-verkehrsfreigabe-bruecke-potsdamer-str-in-brandenburg",
+      "sourceName": "Ministerium für Infrastruktur und Landesplanung Brandenburg",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-03",
+      "city": "Brandenburg an der Havel",
+      "state": "Brandenburg",
+      "tr": {
+        "title": "Brandenburg’da B1 üzerindeki yeni köprü 3 Aralık’ta açılacak",
+        "description": "Brandenburg an der Havel’de demiryolu üzerindeki yeni köprü erken tamamlanıyor; trafiğe açılış 3 Aralık için planlandı.",
+        "category": "Yerel haberler",
+        "heading": "Uzun süren yol çalışmaları sona yaklaşıyor",
+        "paragraphs": [
+          "Brandenburg Altyapı Bakanlığının 27 Kasım tarihli duyurusuna göre Potsdamer Straße üzerindeki yeni köprü ve yenilenen B1 kesimi 3 Aralık’ta trafiğe açılacak. Açılış henüz gerçekleşmedi.",
+          "rbb24’ün haberine göre çalışma sözleşmedeki bitiş tarihinden yaklaşık beş ay önce tamamlanıyor. Açılışla birlikte dört şerit yeniden kullanılabilecek.",
+          "Potsdam ile Brandenburg an der Havel arasındaki önemli güzergâhta üç yıldır inşaat nedeniyle gecikmeler yaşanıyordu. Sürücüler, açılışa kadar geçici trafik düzenini dikkate almalı."
+        ]
+      },
+      "en": {
+        "title": "New B1 bridge in Brandenburg an der Havel set to open on 3 December",
+        "description": "The new railway overpass in Brandenburg an der Havel is nearing completion ahead of schedule; opening to traffic is planned for 3 December.",
+        "category": "Local news",
+        "heading": "Long-running roadworks nearing completion",
+        "paragraphs": [
+          "Brandenburg’s infrastructure ministry announced on 27 November that the new bridge on Potsdamer Straße and the renewed B1 section are scheduled to open to traffic on 3 December. The opening has not yet taken place.",
+          "According to rbb24, work is finishing around five months before the contracted end date. All four lanes will be available again once the road opens.",
+          "Construction has caused delays on the important route between Potsdam and Brandenburg an der Havel for three years. Drivers should continue to observe temporary traffic arrangements until the opening."
+        ]
+      },
+      "de": {
+        "title": "Neue B1-Brücke in Brandenburg an der Havel soll am 3. Dezember öffnen",
+        "description": "Die neue Brücke über die Bahn in Brandenburg an der Havel wird früher fertig; die Verkehrsfreigabe ist für den 3. Dezember geplant.",
+        "category": "Regionalnachrichten",
+        "heading": "Ende der langen Straßenbauarbeiten in Sicht",
+        "paragraphs": [
+          "Das Brandenburger Infrastrukturministerium kündigte am 27. November die Verkehrsfreigabe der neuen Brücke an der Potsdamer Straße und des erneuerten B1-Abschnitts für den 3. Dezember an. Die Freigabe ist noch nicht erfolgt.",
+          "Laut rbb24 endet die Bauzeit rund fünf Monate vor dem vertraglichen Termin. Mit der Freigabe stehen wieder vier Fahrstreifen zur Verfügung.",
+          "Seit drei Jahren kam es auf der wichtigen Verbindung zwischen Potsdam und Brandenburg an der Havel durch die Baustelle zu Verzögerungen. Bis zur Freigabe sollten Autofahrer die vorübergehende Verkehrsführung beachten."
+        ]
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/11/bruecke-potsdamer-strasse-b1-brandenburg-an-der-havel-schnell.html",
+          "name": "rbb24",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    "hannover-hildesheim-s4-2027-kesinti": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-25",
+      "source": "https://www.sbahn-hannover.de/de/neuigkeiten/s4-entfaellt-vom-18-bis-25-november-zwischen-hannover-hbf-und-hildesheim-aufgrund-von-kurzfristigen-brueckenbauarbeiten",
+      "sourceName": "S-Bahn Hannover",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-29",
+      "city": "Hannover",
+      "state": "Niedersachsen",
+      "tr": {
+        "title": "Hannover–Hildesheim S4 hattında kesinti 2027 boyunca sürecek",
+        "description": "S4’ün Hannover ve Hildesheim merkez istasyonları arasındaki güney bölümünde seferler 2027 tarife yılı sonuna kadar iptal edildi.",
+        "category": "Yerel haberler",
+        "heading": "Alternatif güzergâhlar",
+        "paragraphs": [
+          "S-Bahn Hannover, 25 Kasım’da Vechelde yakınlarındaki demiryolu köprüsünde tespit edilen hasar nedeniyle kısıtlamaların süreceğini bildirdi. Aralık ayındaki tarife değişikliğinden önce planlanan yeniden başlama da iptal edildi.",
+          "Uzun mesafe ve yük trenlerinin başka güzergâhlara yönlendirilmesi nedeniyle bu kesimde S4 için yeterli kapasite bulunmuyor. Karar hattın güney bölümünü kapsıyor.",
+          "NDR’nin 26 Kasım tarihli haberine göre RE10 yeni tarifede Hannover Messe/Laatzen ve Barnten istasyonlarına da uğrayacak. Emmerke’den Hannover’e RB77 ve RE2 ile Nordstemmen üzerinden bağlantı bulunuyor. Yolculuk öncesi güncel seferleri kontrol etmek gerekiyor."
+        ]
+      },
+      "en": {
+        "title": "Hannover–Hildesheim S4 disruption to continue throughout 2027",
+        "description": "Services on the southern S4 section between Hannover and Hildesheim central stations are cancelled until the end of the 2027 timetable year.",
+        "category": "Local news",
+        "heading": "Alternative routes",
+        "paragraphs": [
+          "S-Bahn Hannover reported on 25 November that restrictions would continue after damage was identified on a railway bridge near Vechelde. The planned resumption before the December timetable change has also been cancelled.",
+          "Diversions of long-distance and freight trains mean there is insufficient capacity for the S4 on this section. The decision concerns the southern section of the line.",
+          "According to NDR’s report of 26 November, RE10 will additionally stop at Hannover Messe/Laatzen and Barnten under the new timetable. From Emmerke to Hannover there is a connection via Nordstemmen using RB77 and RE2. Check current services before travelling."
+        ]
+      },
+      "de": {
+        "title": "S4 Hannover–Hildesheim fällt auch im Fahrplanjahr 2027 aus",
+        "description": "Auf dem südlichen Abschnitt der S4 zwischen Hannover Hauptbahnhof und Hildesheim Hauptbahnhof entfallen die Fahrten bis zum Ende des Fahrplanjahres 2027.",
+        "category": "Regionalnachrichten",
+        "heading": "Alternative Verbindungen",
+        "paragraphs": [
+          "Die S-Bahn Hannover teilte am 25. November mit, dass die Einschränkungen nach festgestellten Schäden an einer Eisenbahnbrücke bei Vechelde fortbestehen. Auch die geplante Wiederaufnahme vor dem Fahrplanwechsel im Dezember entfällt.",
+          "Durch die Umleitung von Fern- und Güterzügen fehlt auf diesem Abschnitt die Kapazität für die S4. Die Entscheidung betrifft den südlichen Teil der Linie.",
+          "Laut NDR vom 26. November hält der RE10 im neuen Fahrplan zusätzlich in Hannover Messe/Laatzen und Barnten. Von Emmerke nach Hannover besteht eine Verbindung mit RB77 und RE2 über Nordstemmen. Vor der Fahrt sollte die aktuelle Verbindung geprüft werden."
+        ]
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/verlaengert-s-bahn-hannover-hildesheim-faellt-weiter-aus,sbahn-218.html",
+          "name": "NDR",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    "saarbruecken-eglence-vergisi-tasari-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.saarbruecken.de/rathaus/presse_und_online/artikeldetail/article-6b0974566b8c8",
+      "sourceName": "Landeshauptstadt Saarbrücken",
+      "legalStatus": "proposal",
+      "reviewBy": "2026-12-01",
+      "city": "Saarbrücken",
+      "state": "Saarland",
+      "tr": {
+        "title": "Saarbrücken sinema ve dans etkinliklerinin vergisini kaldırmayı planlıyor",
+        "description": "Belediyenin yeni vergi taslağı, kültür işletmelerini rahatlatmayı ve kumar makinelerine uygulanan oranı artırmayı öngörüyor.",
+        "category": "Yerel haberler",
+        "heading": "Belediye meclisinin kararı bekleniyor",
+        "paragraphs": [
+          "Saarbrücken Belediyesi 27 Kasım’da eğlence vergisini yeniden düzenlemek istediğini açıkladı. Taslağa göre ticari dans etkinlikleri ve olağan ticari film gösterimleri 1 Ocak 2027’den itibaren bu vergiden muaf olacak.",
+          "Kazanç imkânı sunan oyun makinelerinin vergisinin ise makine gelirinin yüzde 18’inden yüzde 25’ine yükseltilmesi öneriliyor. Belediye, 2025 gelirlerine dayanarak yılda yaklaşık 1,25 milyon avro ek gelir hesaplıyor.",
+          "Amaç etkinlik işletmelerinin mali yükünü ve idari işlemleri azaltırken belediye bütçesine katkı sağlamak. Düzenleme henüz yürürlüğe girmedi; belediye meclisinin kararı gerekiyor."
+        ]
+      },
+      "en": {
+        "title": "Saarbrücken plans to abolish entertainment tax on cinemas and dance events",
+        "description": "The city’s draft tax reform aims to ease pressure on cultural businesses while increasing the rate on gambling machines.",
+        "category": "Local news",
+        "heading": "City council decision pending",
+        "paragraphs": [
+          "Saarbrücken announced on 27 November that it wants to revise its entertainment tax. Under the draft, commercial dance events and regular commercial film screenings would be exempt from the tax from 1 January 2027.",
+          "The tax on gaming machines offering cash prizes would rise from 18 to 25 percent of the machine’s gross gaming proceeds. Based on 2025 receipts, the city estimates around €1.25 million in additional annual income.",
+          "The aim is to reduce costs and administrative work for event businesses while contributing to the municipal budget. The changes are not yet in force; a city council decision is required."
+        ]
+      },
+      "de": {
+        "title": "Saarbrücken plant Abschaffung der Vergnügungssteuer für Kinos und Tanzveranstaltungen",
+        "description": "Der neue Satzungsentwurf soll Kulturbetriebe entlasten und den Steuersatz für Geldspielgeräte erhöhen.",
+        "category": "Regionalnachrichten",
+        "heading": "Entscheidung des Stadtrats steht aus",
+        "paragraphs": [
+          "Die Stadt Saarbrücken kündigte am 27. November an, ihre Vergnügungssteuer neu regeln zu wollen. Gewerbliche Tanzveranstaltungen und reguläre gewerbliche Filmvorführungen sollen dem Entwurf zufolge ab 1. Januar 2027 von dieser Steuer befreit werden.",
+          "Für Geldspielgeräte mit Gewinnmöglichkeit soll der Satz von 18 auf 25 Prozent des Einspielergebnisses steigen. Auf Grundlage der Einnahmen von 2025 rechnet die Stadt jährlich mit rund 1,25 Millionen Euro zusätzlichen Einnahmen.",
+          "Ziel ist es, Veranstaltungsgeschäfte finanziell und administrativ zu entlasten und zugleich den kommunalen Haushalt zu unterstützen. Die Änderung gilt noch nicht; der Stadtrat muss entscheiden."
+        ]
+      }
+    },
+    "oranienbaum-ditsch-fabrika-istihdam-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-28",
+      "source": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/wittenberg/investition-ausbau-jobs,ditsch-104.html",
+      "sourceName": "MDR Sachsen-Anhalt",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-29",
+      "city": "Oranienbaum-Wörlitz",
+      "state": "Sachsen-Anhalt",
+      "tr": {
+        "title": "Oranienbaum’da pretzel üreticisi Ditsch tesisini büyütüyor",
+        "description": "Wittenberg ilçesindeki fabrikada yeni üretim ve depolama kapasitesi kuruluyor; şirket 35 çalışan aradığını açıkladı.",
+        "category": "Yerel haberler",
+        "heading": "Otomasyonla birlikte yeni iş olanakları",
+        "paragraphs": [
+          "MDR’nin 28 Kasım’da yayımladığı ve 29 Kasım’da güncellediği habere göre Ditsch, Oranienbaum’daki fabrikasını modernleştirmek için yeni üretim hattı, dondurulmuş ürün depoları ve otomatik paketleme sistemleri kuruyor.",
+          "Fabrika yönetiminin MDR’ye aktardığına göre otomasyon sayesinde mevcut çalışanlar üretimin başka aşamalarında görevlendirilebiliyor. Şirketin ticari yönetimi, 35 yeni çalışan aradıklarını bildirdi.",
+          "Şirket mesleki eğitim ve kendi akademisi üzerinden de çalışan yetiştiriyor. Açık pozisyonların duyurulması işe alımların tamamlandığı anlamına gelmiyor; başvurular için şirketin güncel ilanları takip edilmeli."
+        ]
+      },
+      "en": {
+        "title": "Pretzel maker Ditsch expands its Oranienbaum plant",
+        "description": "The factory in the Wittenberg district is adding production and storage capacity; the company says it is looking for 35 employees.",
+        "category": "Local news",
+        "heading": "New job opportunities alongside automation",
+        "paragraphs": [
+          "According to an MDR report published on 28 November and updated on 29 November, Ditsch is modernising its Oranienbaum plant with a new production line, frozen goods storage and automated packaging systems.",
+          "Plant management told MDR that automation allows existing employees to be reassigned to other production stages. The company’s commercial management said it was seeking 35 new employees.",
+          "The company also trains staff through vocational training and its own academy. Announcing vacancies does not mean recruitment has been completed; applicants should check the company’s current job listings."
+        ]
+      },
+      "de": {
+        "title": "Brezelhersteller Ditsch baut Werk in Oranienbaum aus",
+        "description": "Das Werk im Landkreis Wittenberg erhält zusätzliche Produktions- und Lagerkapazitäten; das Unternehmen sucht nach eigenen Angaben 35 Beschäftigte.",
+        "category": "Regionalnachrichten",
+        "heading": "Neue Arbeitsmöglichkeiten neben Automatisierung",
+        "paragraphs": [
+          "Nach einem MDR-Bericht vom 28. November, aktualisiert am 29. November, modernisiert Ditsch sein Werk in Oranienbaum mit einer neuen Produktionslinie, Tiefkühllagern und automatisierten Verpackungsanlagen.",
+          "Die Werkleitung erklärte dem MDR, dass Beschäftigte durch die Automatisierung in anderen Produktionsschritten eingesetzt werden können. Die kaufmännische Leitung teilte mit, dass 35 neue Beschäftigte gesucht würden.",
+          "Das Unternehmen qualifiziert Personal auch durch Berufsausbildung und eine eigene Akademie. Die Bekanntgabe offener Stellen bedeutet nicht, dass die Einstellungen abgeschlossen sind; Interessierte sollten die aktuellen Stellenangebote des Unternehmens prüfen."
+        ]
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.ditsch.de/de/karriere/ausbildung/lebensmitteltechnik/index.php/",
+          "name": "Ditsch – Ausbildung Lebensmitteltechnik",
+          "date": "2026-11-29",
+          "dateType": "checked"
+        }
+      ]
     }
   },
   "revisions": {

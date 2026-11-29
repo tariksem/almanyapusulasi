@@ -714,6 +714,62 @@
         "de": "Wittener Tafel, Symbolfoto; nicht die Einrichtungen in Brandenburg"
       },
       "image": "/assets/news/photos/brandenburg-tafeln-ehrenamt-2026.jpg"
+    },
+    "brandenburg-havel-b1-kopru-aralik-2026": {
+      "file": "Brandenburg-Havel-06-Rudolf-Knobloch-1972.jpg",
+      "author": "Rudolf Knobloch; scan: Kryp",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Brandenburg-Havel-06-Rudolf-Knobloch-1972.jpg",
+      "image": "/assets/news/photos/brandenburg-havel-b1-kopru-aralik-2026.jpg",
+      "alt": "Brandenburg an der Havel’de Johanniskirche, 1972 şehir arşiv fotoğrafı; yeni köprü değil",
+      "altI18n": {
+        "en": "Johanniskirche in Brandenburg an der Havel, archival city photograph from 1972; not the new bridge",
+        "de": "Johanniskirche in Brandenburg an der Havel, Stadtarchivaufnahme von 1972; nicht die neue Brücke"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "hannover-hildesheim-s4-2027-kesinti": {
+      "file": "Hannover 20260815 Hauptbahnhof 02.jpg",
+      "author": "NutzerAusBerlin",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Hannover_20260815_Hauptbahnhof_02.jpg",
+      "image": "/assets/news/photos/hannover-hildesheim-s4-2027-kesinti.jpg",
+      "alt": "Hannover merkez tren istasyonu, Ağustos 2026 arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Hannover central station, archival photograph from August 2026",
+        "de": "Hauptbahnhof Hannover, Archivfoto vom August 2026"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "saarbruecken-eglence-vergisi-tasari-2026": {
+      "file": "20110307Kongresshalle Saarbruecken.jpg",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:20110307Kongresshalle_Saarbruecken.jpg",
+      "image": "/assets/news/photos/saarbruecken-eglence-vergisi-tasari-2026.jpg",
+      "alt": "Saarbrücken Congresshalle binası, eski arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Saarbrücken Congresshalle building, archival photograph",
+        "de": "Congresshalle in Saarbrücken, Archivfoto"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "oranienbaum-ditsch-fabrika-istihdam-2026": {
+      "file": "Pretzels - Cologne Christmas markets - DSC09715.jpg",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Pretzels_-_Cologne_Christmas_markets_-_DSC09715.jpg",
+      "image": "/assets/news/photos/oranienbaum-ditsch-fabrika-istihdam-2026.jpg",
+      "alt": "Köln Noel pazarındaki pretzeller, 2015 temsili fotoğraf; Ditsch üretim tesisi değil",
+      "altI18n": {
+        "en": "Pretzels at a Cologne Christmas market, illustrative photo from 2015; not the Ditsch factory",
+        "de": "Brezeln auf einem Kölner Weihnachtsmarkt, Symbolfoto von 2015; nicht das Ditsch-Werk"
+      },
+      "licenseVerifiedOn": "2026-11-29"
     }
   }
 }

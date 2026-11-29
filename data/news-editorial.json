@@ -678,6 +678,59 @@
       "source": "https://brandenburg.de/sixcms/detail.php?id=244824",
       "city": "Großräschen",
       "region": "Brandenburg"
+    },
+    "brandenburg-havel-b1-kopru-aralik-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-03",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 14,
+      "source": "https://mil.brandenburg.de/mil/de/presse/detail/~27-11-2026-verkehrsfreigabe-bruecke-potsdamer-str-in-brandenburg",
+      "city": "Brandenburg an der Havel",
+      "region": "Brandenburg",
+      "expiresOn": "2026-12-03"
+    },
+    "hannover-hildesheim-s4-2027-kesinti": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-25",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 15,
+      "source": "https://www.sbahn-hannover.de/de/neuigkeiten/s4-entfaellt-vom-18-bis-25-november-zwischen-hannover-hbf-und-hildesheim-aufgrund-von-kurzfristigen-brueckenbauarbeiten",
+      "city": "Hannover",
+      "region": "Niedersachsen"
+    },
+    "saarbruecken-eglence-vergisi-tasari-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-01",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "proposal",
+      "priority": 13,
+      "source": "https://www.saarbruecken.de/rathaus/presse_und_online/artikeldetail/article-6b0974566b8c8",
+      "city": "Saarbrücken",
+      "region": "Saarland"
+    },
+    "oranienbaum-ditsch-fabrika-istihdam-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-28",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.mdr.de/nachrichten/sachsen-anhalt/dessau/wittenberg/investition-ausbau-jobs,ditsch-104.html",
+      "city": "Oranienbaum-Wörlitz",
+      "region": "Sachsen-Anhalt"
     }
   }
 }
