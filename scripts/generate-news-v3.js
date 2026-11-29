@@ -27,7 +27,7 @@ for(const id of Object.keys(editorial)){
  else if(editorial[id].state==='published')throw Error('Missing localized article: '+id);
 }
 const base=[...editions.values()].map(v=>v.tr);
-const active=select(base,editorial,today,base.length).sort((a,b)=>b.date.localeCompare(a.date)||b.priority-a.priority||a.id.localeCompare(b.id));
+const active=select(base,editorial,today,base.length).sort((a,b)=>editions.get(b.id).tr.date.localeCompare(editions.get(a.id).tr.date)||b.priority-a.priority||a.id.localeCompare(b.id));
 const lead=select(base,editorial,today,5);
 function card(l,id){
  const n=editions.get(id)[l],p=photos[id],label=labels[l];

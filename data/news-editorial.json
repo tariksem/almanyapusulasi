@@ -138,7 +138,7 @@
     },
     "arbeitsrechtspaket-2026-befristung": {
       "state": "published",
-      "category": "İş & Gelir",
+      "category": "Ekonomi ve cüzdan",
       "sourceDate": "2026-11-18",
       "reviewBy": "2026-12-03",
       "verifiedOn": "2026-11-19",
@@ -150,7 +150,7 @@
     },
     "rentenbericht-2026-beitrag-2027": {
       "state": "published",
-      "category": "Emeklilik",
+      "category": "Ekonomi ve cüzdan",
       "sourceDate": "2026-11-18",
       "reviewBy": "2027-01-15",
       "verifiedOn": "2026-11-19",
@@ -162,7 +162,7 @@
     },
     "elterngeld-reform-2027-entwurf": {
       "state": "published",
-      "category": "Aile & Çocuk",
+      "category": "Gündem ve siyaset",
       "sourceDate": "2026-11-13",
       "reviewBy": "2026-12-15",
       "verifiedOn": "2026-11-19",
@@ -174,7 +174,7 @@
     },
     "deutschlandticket-2027-preis": {
       "state": "published",
-      "category": "Ulaşım",
+      "category": "Tüketici ve fırsatlar",
       "sourceDate": "2026-11-05",
       "reviewBy": "2026-12-10",
       "verifiedOn": "2026-11-19",
@@ -186,7 +186,7 @@
     },
     "sozialversicherung-grenzen-2027": {
       "state": "published",
-      "category": "Sağlık & Gelir",
+      "category": "Ekonomi ve cüzdan",
       "sourceDate": "2026-11-20",
       "reviewBy": "2026-12-01",
       "verifiedOn": "2026-11-21",

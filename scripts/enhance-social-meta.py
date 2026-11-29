@@ -1,10 +1,13 @@
 from pathlib import Path
 import html
+import json
+from PIL import Image
 import re
 
 ROOT = Path('.')
 BASE = 'https://almanyapusulasi.de'
 SOCIAL_IMAGE = BASE + '/assets/brand/social-preview.png'
+NEWS_PHOTOS = json.loads((ROOT / 'data/news-photos.json').read_text(encoding='utf-8'))['items']
 
 TITLE_RE = re.compile(r'<title>(.*?)</title>', re.I | re.S)
 DESC_RE = re.compile(r'<meta\s+name=["\']description["\']\s+content=["\'](.*?)["\']\s*/?>', re.I | re.S)
@@ -47,6 +50,21 @@ def enhance(path):
     desc = html.unescape(re.sub(r'\s+', ' ', desc_m.group(1))).strip() if desc_m else title
     url = page_url(path, text)
 
+    # Article photographs are editorial assets, not generic brand previews.
+    # Resolve the canonical locale and verified image manifest before enriching.
+    image, width, height, mime = SOCIAL_IMAGE, '1200', '630', 'image/png'
+    alt = 'Almanya Pusulası — Türkçe Almanya rehberleri ve ücretsiz karar araçları'
+    news_match = re.fullmatch(re.escape(BASE) + r'/(?:(en|de)/)?haberler/([a-z0-9-]+)/', url)
+    if news_match and news_match.group(2) in NEWS_PHOTOS:
+        lang = news_match.group(1) or 'tr'
+        photo = NEWS_PHOTOS[news_match.group(2)]
+        image = BASE + photo['image']
+        alt = photo['alt'] if lang == 'tr' else photo['altI18n'][lang]
+        with Image.open(ROOT / photo['image'].lstrip('/')) as im:
+            width, height = map(str, im.size)
+            mime = Image.MIME[im.format]
+    else:
+        lang = 'tr'
     changed = False
     preserve_values = [
         ('property', 'og:type', 'website'),
@@ -62,18 +80,23 @@ def enhance(path):
         text, did = upsert(text, attr, key, value, replace=False)
         changed = changed or did
 
-    # Social-card geometry is intentionally normalized sitewide. Existing custom
-    # titles/descriptions remain intact, but old square-logo previews are replaced.
+    # Non-news pages retain uniform V4.1 previews; news uses its licensed image.
     normalized_values = [
-        ('property', 'og:image', SOCIAL_IMAGE),
-        ('property', 'og:image:secure_url', SOCIAL_IMAGE),
-        ('property', 'og:image:width', '1200'),
-        ('property', 'og:image:height', '630'),
-        ('property', 'og:image:type', 'image/png'),
-        ('property', 'og:image:alt', 'Almanya Pusulası — Türkçe Almanya rehberleri ve ücretsiz karar araçları'),
+        ('property', 'og:image', image),
+        ('property', 'og:image:secure_url', image),
+        ('property', 'og:image:width', width),
+        ('property', 'og:image:height', height),
+        ('property', 'og:image:type', mime),
+        ('property', 'og:image:alt', alt),
         ('name', 'twitter:card', 'summary_large_image'),
-        ('name', 'twitter:image', SOCIAL_IMAGE),
+        ('name', 'twitter:image', image),
     ]
+    if news_match and news_match.group(2) in NEWS_PHOTOS:
+        normalized_values.extend([
+            ('property', 'og:type', 'article'),
+            ('property', 'og:locale', {'tr': 'tr_TR', 'en': 'en_GB', 'de': 'de_DE'}[lang]),
+            ('name', 'twitter:image:alt', alt),
+        ])
     for attr, key, value in normalized_values:
         text, did = upsert(text, attr, key, value, replace=True)
         changed = changed or did

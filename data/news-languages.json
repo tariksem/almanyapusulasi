@@ -12,7 +12,7 @@
       "tr": {
         "title": "Süreli iş sözleşmesi 4 yıla mı çıkıyor? Henüz değil",
         "description": "Hükümet 18 Kasım'da tasarıyı onayladı. Gerekçesiz süreli iş sözleşmelerinde 2 yıllık sınırın 4 yıla çıkarılması öneriliyor; henüz yasa değil.",
-        "category": "İş & Gelir",
+        "category": "Ekonomi ve cüzdan",
         "status": "Hükümet tasarısı · Henüz yürürlükte değil",
         "lead": "İş sözleşmeniz belirli bir tarihte bitiyorsa bu haber sizi ilgilendiriyor. Hükümet bir değişiklik istiyor ama bugünden itibaren yeni kural uygulanmıyor.",
         "what": "Bugün gerekçe gösterilmeden yapılan belirli süreli iş sözleşmelerinde genel sınır 2 yıl ve en fazla 3 uzatma. 18 Kasım'da kabul edilen hükümet tasarısı, sınırı 4 yıla ve uzatma sayısını 6'ya çıkarmayı öneriyor. Teklif, 31 Aralık 2030'a kadar yapılacak işe alımlarla sınırlı olacak şekilde planlandı.",
@@ -29,7 +29,7 @@
       "en": {
         "title": "Fixed-term jobs: Can contracts last 4 years? Not yet",
         "description": "Germany's cabinet approved a proposal on 18 November to extend certain fixed-term contracts from 2 to 4 years. The rule is not in force.",
-        "category": "Work & Income",
+        "category": "Economy and money",
         "status": "Government bill · Not in force",
         "lead": "If your employment contract has an end date, this proposal may matter to you. The government wants a change, but nothing changes automatically today.",
         "what": "Under the general current rule, a fixed-term contract without an objective reason can usually last up to two years, with up to three extensions. The cabinet's proposal would allow up to four years and six extensions for relevant hires through 31 December 2030.",
@@ -46,7 +46,7 @@
       "de": {
         "title": "Befristete Jobs: 4 Jahre statt 2? Noch nicht",
         "description": "Das Kabinett hat am 18. November einen Gesetzentwurf beschlossen: Sachgrundlose Befristungen sollen statt 2 bis zu 4 Jahre möglich sein. Noch kein geltendes Recht.",
-        "category": "Arbeit & Einkommen",
+        "category": "Wirtschaft und Geld",
         "status": "Gesetzentwurf der Regierung · Noch nicht in Kraft",
         "lead": "Wenn Ihr Arbeitsvertrag ein Enddatum hat, könnte diese Änderung Sie betreffen. Bislang hat sich das geltende Recht aber nicht geändert.",
         "what": "Derzeit ist eine sachgrundlose Befristung im Regelfall bis zu zwei Jahren mit höchstens drei Verlängerungen möglich. Der Regierungsentwurf sieht bis zu vier Jahre und sechs Verlängerungen vor. Die geplante Regelung soll Einstellungen bis zum 31. Dezember 2030 betreffen.",
@@ -70,7 +70,7 @@
       "tr": {
         "title": "Emeklilik primi 2027: %18,6 oranı korunuyor",
         "description": "18 Kasım 2026 emeklilik raporuna göre 2027 prim oranı %18,6. Rapordaki 2040 emekli maaşı artışları kesin vaat değil, model hesabı.",
-        "category": "Emeklilik",
+        "category": "Ekonomi ve cüzdan",
         "status": "Resmî rapor · Model hesapları",
         "lead": "2027'de emeklilik sigortası primi için açıklanan oran %18,6. Bu bilgi, hükümetin 18 Kasım'da kabul ettiği yıllık emeklilik raporunda yer alıyor.",
         "what": "Rapora göre 2027'de toplam yasal emeklilik sigortası prim oranı %18,6 seviyesinde kalıyor. Rapor ayrıca 2040'a kadar emekli aylıklarında toplam yaklaşık %46,2 artış hesaplıyor. Ancak bu, herkese garanti edilen maaş zammı değildir.",
@@ -87,7 +87,7 @@
       "en": {
         "title": "German pension contributions: 18.6% in 2027",
         "description": "The pension report of 18 November 2026 keeps the 2027 contribution rate at 18.6%. Its projections for 2040 are model calculations, not guarantees.",
-        "category": "Pensions",
+        "category": "Economy and money",
         "status": "Official report · Model calculations",
         "lead": "Germany's annual pension report indicates that the statutory pension insurance contribution rate will remain 18.6% in 2027.",
         "what": "The government report states that the contribution rate remains at 18.6% in 2027. It also models a total increase of around 46.2% in pensions by 2040. This is a projection based on assumptions, not a guaranteed personal increase.",
@@ -104,7 +104,7 @@
       "de": {
         "title": "Rentenbeitrag 2027 bleibt bei 18,6 Prozent",
         "description": "Der Rentenversicherungsbericht vom 18. November 2026 nennt für 2027 einen Beitragssatz von 18,6 Prozent. Modellrechnungen bis 2040 sind keine Rentengarantie.",
-        "category": "Rente",
+        "category": "Wirtschaft und Geld",
         "status": "Offizieller Bericht · Modellrechnungen",
         "lead": "Der gesetzliche Rentenversicherungsbeitrag soll 2027 unverändert bei 18,6 Prozent liegen. Das geht aus dem Rentenversicherungsbericht 2026 hervor.",
         "what": "Der Bericht nennt für 2027 einen Beitragssatz von 18,6 Prozent. Bis 2040 ergibt die Modellrechnung einen Rentenanstieg von insgesamt rund 46,2 Prozent. Das ist keine Garantie für die persönliche Rente.",
@@ -128,7 +128,7 @@
       "tr": {
         "title": "Elterngeld 2027: 330–1.900 € planı, ama henüz yasa değil",
         "description": "Hükümet 13 Kasım'da Elterngeld reformunu tasarı olarak kabul etti. Asgari 330 €, azami 1.900 € ve yeni ebeveyn paylaşımı planlanıyor.",
-        "category": "Aile & Çocuk",
+        "category": "Gündem ve siyaset",
         "status": "Hükümet tasarısı · Henüz yürürlükte değil",
         "lead": "Bebek bekleyen aileler için önemli bir plan var. Elterngeld tutarları ve anne-babanın izin aylarını paylaşma şekli değişebilir. Ancak yeni rakamlar bugün geçerli değil.",
         "what": "Hükümet tasarısı Basiselterngeld için asgari tutarı 300 €'dan 330 €'ya, azami tutarı 1.800 €'dan 1.900 €'ya çıkarmayı öneriyor. Toplam 14 ay korunacak; 4 ay anneye, 4 ay babaya ayrılması ve 6 ayın paylaşılması planlanıyor. Tek ebeveynli aileler için 14 ay hakkı korunacak.",
@@ -145,7 +145,7 @@
       "en": {
         "title": "Parental allowance 2027: €330–€1,900 proposal, not law yet",
         "description": "A government proposal announced on 13 November would set parental allowance between €330 and €1,900 and change how parents share the months. It is not law yet.",
-        "category": "Family & Children",
+        "category": "Current affairs and politics",
         "status": "Government bill · Not in force",
         "lead": "Families planning a baby may see changes to Elterngeld, Germany's parental allowance. Proposed new payment limits do not apply yet.",
         "what": "The proposed minimum Basiselterngeld would rise from €300 to €330 and the maximum from €1,800 to €1,900. The total 14 months would remain, with four months reserved for each parent and six months to share. Single parents would retain up to 14 months.",
@@ -162,7 +162,7 @@
       "de": {
         "title": "Elterngeld 2027: 330 bis 1.900 Euro geplant – noch kein Gesetz",
         "description": "Die Bundesregierung hat am 13. November einen Elterngeld-Entwurf beschlossen: Geplant sind 330 bis 1.900 Euro und eine neue Aufteilung der Monate. Noch kein geltendes Gesetz.",
-        "category": "Familie & Kinder",
+        "category": "Politik und Zeitgeschehen",
         "status": "Gesetzentwurf der Regierung · Noch nicht in Kraft",
         "lead": "Für Familien mit Kinderwunsch gibt es einen neuen Elterngeld-Entwurf. Die geplanten höheren Beträge gelten aber noch nicht.",
         "what": "Der Mindestbetrag beim Basiselterngeld soll von 300 auf 330 Euro und der Höchstbetrag von 1.800 auf 1.900 Euro steigen. Insgesamt bleiben bis zu 14 Monate. Vier Monate sollen jeweils einem Elternteil vorbehalten sein; sechs Monate sollen aufgeteilt werden können. Alleinerziehende behalten bis zu 14 Monate.",
@@ -186,7 +186,7 @@
       "tr": {
         "title": "Deutschlandticket 2027: Aylık 66,80 € olacak",
         "description": "1 Ocak 2027'de Deutschlandticket fiyatı 63 € yerine 66,80 € olacak. Aboneliğinizde otomatik artış veya onay gerekip gerekmediğini kontrol edin.",
-        "category": "Ulaşım",
+        "category": "Tüketici ve fırsatlar",
         "status": "Açıklanan yeni tarife · 1 Ocak 2027",
         "lead": "Otobüs ve bölgesel trenlerde kullanılan Deutschlandticket'ın aylık ücreti 1 Ocak 2027'de 63 €'dan 66,80 €'ya çıkacak.",
         "what": "Yeni aylık fiyat 66,80 €. Birçok abonelikte ücret kendiliğinden güncellenecek. Bazı ulaşım şirketleri ise aboneden fiyat değişikliğini onaylamasını isteyecek ve bunun için size ulaşacak.",
@@ -203,7 +203,7 @@
       "en": {
         "title": "Deutschlandticket will cost €66.80 per month in 2027",
         "description": "The Deutschlandticket price rises from €63 to €66.80 on 1 January 2027. Check whether your transport provider requires you to approve the new price.",
-        "category": "Transport",
+        "category": "Consumer news and offers",
         "status": "Announced tariff · From 1 January 2027",
         "lead": "The monthly Germany-wide local transport pass will cost €66.80 instead of €63 from 1 January 2027.",
         "what": "The new monthly fare is €66.80. Many subscriptions will update automatically, but some providers need the subscriber to approve the change and will contact customers.",
@@ -220,7 +220,7 @@
       "de": {
         "title": "Deutschlandticket kostet 2027 monatlich 66,80 Euro",
         "description": "Zum 1. Januar 2027 steigt der Deutschlandticket-Preis von 63 auf 66,80 Euro. Prüfen Sie, ob Ihr Anbieter eine Zustimmung zur Preisanpassung benötigt.",
-        "category": "Verkehr",
+        "category": "Verbraucher und Angebote",
         "status": "Angekündigter Tarif · Ab 1. Januar 2027",
         "lead": "Ab dem 1. Januar 2027 steigt der monatliche Preis des Deutschlandtickets von 63 auf 66,80 Euro.",
         "what": "Der neue Monatspreis beträgt 66,80 Euro. Viele laufende Abos werden automatisch angepasst. Einige Verkehrsunternehmen benötigen dafür jedoch die Zustimmung der Abonnentinnen und Abonnenten und melden sich direkt.",
@@ -244,7 +244,7 @@
       "tr": {
         "title": "2027 sosyal sigorta sınırları: Yüksek maaşlılar dikkat",
         "description": "Bundesrat 20 Kasım 2026'da 2027 sosyal sigorta sınırlarını onayladı: sağlık sigortası prim tavanı aylık 6.375 €, zorunlu sigorta gelir sınırı 7.012,50 €.",
-        "category": "Sağlık & Gelir",
+        "category": "Ekonomi ve cüzdan",
         "status": "Bundesrat onayı: 20 Kasım 2026 · Planlanan yürürlük: 1 Ocak 2027",
         "lead": "2027'de yüksek maaşı olanların sigorta hesabı değişebilir. Ancak bunun herkesin maaşından aynı miktarda daha fazla prim kesileceği anlamına gelmediğini bilmek önemli.",
         "what": "Bundesrat tarafından onaylanan 2027 değerleri: Sağlık ve bakım sigortasında prime esas aylık kazanç tavanı 6.375 € (2026: 5.812,50 €). GKV zorunlu sigorta için yıllık gelir sınırı 84.150 € (aylık 7.012,50 €). Genel emeklilik sigortası prim tavanı aylık 8.850 €.",
@@ -261,7 +261,7 @@
       "en": {
         "title": "German social insurance ceilings: What changes in 2027?",
         "description": "The Bundesrat approved the 2027 social insurance thresholds on 20 November 2026: €6,375 monthly health contribution ceiling and €7,012.50 insurance threshold.",
-        "category": "Health & Income",
+        "category": "Economy and money",
         "status": "Bundesrat approved: 20 November 2026 · Scheduled from 1 January 2027",
         "lead": "High earners may see a change in how their social insurance contributions are calculated in 2027. It does not mean everyone will pay the same additional amount.",
         "what": "The approved 2027 monthly ceiling for health and long-term care contributions is €6,375 (2026: €5,812.50). The annual threshold for compulsory statutory health insurance is €84,150 (€7,012.50 monthly). The general pension contribution ceiling is €8,850 monthly.",
@@ -278,7 +278,7 @@
       "de": {
         "title": "Sozialversicherungsgrenzen 2027: Was gilt für Gutverdiener?",
         "description": "Der Bundesrat hat am 20. November 2026 die Sozialversicherungsrechengrößen 2027 gebilligt: GKV-Beitragsbemessungsgrenze 6.375 Euro und Versicherungspflichtgrenze 7.012,50 Euro monatlich.",
-        "category": "Gesundheit & Einkommen",
+        "category": "Wirtschaft und Geld",
         "status": "Bundesrat-Zustimmung: 20. November 2026 · Vorgesehen ab 1. Januar 2027",
         "lead": "Für höhere Gehälter könnten sich 2027 die Beitragsgrenzen ändern. Das bedeutet nicht, dass alle Versicherten denselben Mehrbeitrag zahlen.",
         "what": "Die gebilligte monatliche Beitragsbemessungsgrenze für Kranken- und Pflegeversicherung liegt 2027 bei 6.375 Euro (2026: 5.812,50 Euro). Die Versicherungspflichtgrenze der GKV liegt bei 84.150 Euro jährlich bzw. 7.012,50 Euro monatlich. In der allgemeinen Rentenversicherung liegt die Grenze bei 8.850 Euro monatlich.",

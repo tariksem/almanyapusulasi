@@ -135,7 +135,9 @@ jobs:
         run: python scripts/render-social-queue.py
 
       - name: Enrich Open Graph and Twitter metadata
-        run: python scripts/enhance-social-meta.py
+        run: |
+          python scripts/enhance-social-meta.py
+          node scripts/validate-news-photos.js
 
       - name: Prepare clean production directory
         run: |
