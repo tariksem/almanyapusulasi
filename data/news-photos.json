@@ -364,6 +364,62 @@
         "de": "Tram in München, Archivfoto vom Oktober 2026 (nicht die Christkindltram)"
       },
       "licenseVerifiedOn": "2026-11-29"
+    },
+    "hamburg-desy-innovation-factory-2026": {
+      "file": "DESY main entrance 2014.jpg",
+      "author": "Uvainio",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:DESY_main_entrance_2014.jpg",
+      "image": "/assets/news/photos/hamburg-desy-innovation-factory-2026.jpg",
+      "alt": "Hamburg DESY araştırma kampüsünün ana girişi, arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Main entrance to the DESY research campus in Hamburg, archival photograph",
+        "de": "Haupteingang des DESY-Forschungscampus in Hamburg, Archivfoto"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "mainz-unimedizin-standortsuche-2026": {
+      "file": "\"IMG 1059\" University Medical Center of Johannes Gutenberg University Mainz.jpg",
+      "author": "Kuroczynski",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:%22IMG_1059%22_University_Medical_Center_of_Johannes_Gutenberg_University_Mainz.jpg",
+      "image": "/assets/news/photos/mainz-unimedizin-standortsuche-2026.jpg",
+      "alt": "Mainz Üniversite Hastanesi’nin mevcut yerleşkesindeki park, 2013 arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Park on the existing Mainz University Medical Center campus, archival photograph from 2013",
+        "de": "Park auf dem bisherigen Gelände der Universitätsmedizin Mainz, Archivfoto von 2013"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "bremen-winterhilfe-wohnungslose-2026": {
+      "file": "Tiefer Bremen 2026-02-01 01.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiefer_Bremen_2026-02-01_01.jpg",
+      "image": "/assets/news/photos/bremen-winterhilfe-wohnungslose-2026.jpg",
+      "alt": "Bremen’de Tiefer caddesi, Şubat 2026 arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Tiefer street in Bremen, archival photograph from February 2026",
+        "de": "Straße Tiefer in Bremen, Archivfoto vom Februar 2026"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "dresden-neue-strassenbahn-november-2026": {
+      "file": "Straßenbahnwagen 2625 Dresden.jpg",
+      "author": "Ubahnverleih",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenbahnwagen_2625_Dresden.jpg",
+      "image": "/assets/news/photos/dresden-neue-strassenbahn-november-2026.jpg",
+      "alt": "Dresden’de eski tip bir tramvay, 2015 arşiv fotoğrafı; yeni araç değil",
+      "altI18n": {
+        "en": "An older tram in Dresden, archival photograph from 2015; not the new vehicle",
+        "de": "Ältere Straßenbahn in Dresden, Archivfoto von 2015; nicht das neue Fahrzeug"
+      },
+      "licenseVerifiedOn": "2026-11-29"
     }
   }
 }

@@ -17,8 +17,8 @@ assert.equal(metaDescription(`<meta name="description" content="Kasım'da karar 
 assert.equal(metaDescription(`<meta content='Quoted "text" inside description' name='description'>`),
   'Quoted "text" inside description');
 for(const id of ['arbeitsrechtspaket-2026-befristung','rentenbericht-2026-beitrag-2027','elterngeld-reform-2027-entwurf','deutschlandticket-2027-preis','sozialversicherung-grenzen-2027'])assert.ok(data.items[id],id+' previously reviewed edition missing');
-const officialDomains=new Set(['www.bundesregierung.de','www.bundestag.de','www.bmas.de','www.bundesgesundheitsministerium.de','www.arbeitsagentur.de','www.berlin.de','frankfurt.de','www.stuttgart.de','www.stadt-koeln.de','digitalfunk.hessen.de','www.mvg.de']);
-const reportDomains=new Set(['www.sportschau.de']);
+const officialDomains=new Set(['www.bundesregierung.de','www.bundestag.de','www.bmas.de','www.bundesgesundheitsministerium.de','www.arbeitsagentur.de','www.berlin.de','frankfurt.de','www.stuttgart.de','www.stadt-koeln.de','digitalfunk.hessen.de','www.mvg.de','www.hamburg.de','www.mainz.de']);
+const reportDomains=new Set(['www.sportschau.de','www.butenunbinnen.de','www.mdr.de']);
 for(const [slug,story] of Object.entries(data.items)){
   assert.match(slug,/^[a-z0-9-]+$/);
   const status=editorial[slug];

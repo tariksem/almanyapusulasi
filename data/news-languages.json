@@ -938,6 +938,182 @@
           "Ab 15 Jahren kostet die Fahrt 5 Euro, für Kinder von 6 bis 14 Jahren 3 Euro; jüngere Kinder fahren kostenlos mit. Tickets gibt es im Online-Vorverkauf und in begrenzter Zahl vor Ort."
         ]
       }
+    },
+    "hamburg-desy-innovation-factory-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-24",
+      "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bwfg/aktuelles/pressemeldungen/desy-innovation-factory-im-innovationspark-altona-der-science-city-eroeffnet-1241766",
+      "sourceName": "Hamburg Behörde für Wissenschaft, Forschung und Gleichstellung",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-29",
+      "city": "Hamburg",
+      "state": "Hamburg",
+      "tr": {
+        "title": "Hamburg’da araştırmadan üretime uzanan yeni merkez açıldı",
+        "description": "DESY Innovation Factory, Altona’da teknoloji şirketlerine ve araştırma ekiplerine çalışma, deney ve atölye alanları sunuyor.",
+        "category": "Yerel haberler",
+        "heading": "Laboratuvardan uygulamaya",
+        "paragraphs": [
+          "Hamburg’un bilim idaresi, 24 Kasım günü Altona inovasyon parkında DESY Innovation Factory’nin açılışını duyurdu. Yeni binada 3028 metrekare kullanılabilir alan bulunuyor.",
+          "Merkez, özellikle kuantum teknolojisi, fotonik, yaşam bilimleri ve yeni malzemeler üzerinde çalışan, büyüme aşamasındaki şirketlerle araştırma altyapısını buluşturmayı amaçlıyor.",
+          "DESY kampüsünde ikinci bir bina daha inşa ediliyor. Şehir yönetimi, 2027 ile 2028 arasındaki yıl dönümünde erken ürün geliştirme ve yeni girişimler için ek alanların devreye girmesini öngörüyor."
+        ]
+      },
+      "en": {
+        "title": "New Hamburg centre connects research with industry",
+        "description": "The DESY Innovation Factory in Altona offers technology companies and research teams space for work, experiments and workshops.",
+        "category": "Local news",
+        "heading": "From laboratory to application",
+        "paragraphs": [
+          "Hamburg’s science authority announced the opening of the DESY Innovation Factory in Altona’s innovation park on 24 November. The new building has 3028 square metres of usable floor space.",
+          "The centre aims to bring research infrastructure together with growing companies, particularly those working on quantum technology, photonics, life sciences and new materials.",
+          "A second building is under construction on the DESY campus. The city expects additional space for early product development and start-ups to become available around the turn of 2027 to 2028."
+        ]
+      },
+      "de": {
+        "title": "Neues Hamburger Zentrum verbindet Forschung und Industrie",
+        "description": "Die DESY Innovation Factory in Altona bietet Technologieunternehmen und Forschungsteams Raum zum Arbeiten, Experimentieren und Entwickeln.",
+        "category": "Regionalnachrichten",
+        "heading": "Vom Labor zur Anwendung",
+        "paragraphs": [
+          "Hamburgs Wissenschaftsbehörde meldete am 24. November die Eröffnung der DESY Innovation Factory im Innovationspark Altona. Das neue Gebäude verfügt über 3028 Quadratmeter Nutzfläche.",
+          "Das Zentrum soll Forschungsinfrastruktur und wachsende Unternehmen zusammenbringen, insbesondere in Quantentechnologie, Photonik, Lebenswissenschaften und neuen Materialien.",
+          "Auf dem DESY-Campus entsteht ein zweites Gebäude. Die Stadt erwartet zum Jahreswechsel 2027 auf 2028 zusätzliche Räume für die frühe Produktentwicklung und Unternehmensgründungen."
+        ]
+      }
+    },
+    "mainz-unimedizin-standortsuche-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-25",
+      "source": "https://www.mainz.de/pressemeldungen/Mainz/2026/november/pm-unimedizin-stadtrat",
+      "sourceName": "Landeshauptstadt Mainz",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-29",
+      "city": "Mainz",
+      "state": "Rheinland-Pfalz",
+      "tr": {
+        "title": "Mainz’da yeni üniversite hastanesi için altı alan incelenecek",
+        "description": "Mainz belediye meclisi, yeni merkez hastane projesi kapsamında altı olası yerin değerlendirilmesini kararlaştırdı.",
+        "category": "Yerel haberler",
+        "heading": "Yer seçimi henüz yapılmadı",
+        "paragraphs": [
+          "Mainz Belediyesi, 25 Kasım’da meclisin yeni üniversite hastanesi için altı alanı fizibilite çalışmasına dahil ettiğini bildirdi. Bunların üçü Saarstraße, ikisi Essenheimer Landstraße çevresinde; diğeri Hechtsheim’daki ticaret bölgesinin batısında bulunuyor.",
+          "İnceleme 59 ölçütü kapsıyor. Ulaşım bağlantıları, şehir planlaması, hukuki koşullar, çevresel etkiler ve şehir iklimi değerlendirmeye alınacak. Helikopter erişimi de incelenecek.",
+          "Karar bir inşaat onayı veya nihai yer seçimi değil. Sonuçlar belediye meclisine sunulacak; araştırma sırasında uygun bulunmayan alanlar elenebilir."
+        ]
+      },
+      "en": {
+        "title": "Mainz to assess six sites for new university hospital",
+        "description": "Mainz city council has decided to evaluate six possible locations for a new central university hospital.",
+        "category": "Local news",
+        "heading": "No final site selected yet",
+        "paragraphs": [
+          "Mainz city authorities announced on 25 November that the council had included six sites in a feasibility study for a new university hospital. Three are around Saarstraße, two near Essenheimer Landstraße and the other west of the business district in Hechtsheim.",
+          "The evaluation covers 59 criteria. It will consider transport connections, urban planning, legal conditions, environmental impacts and the urban climate. Helicopter access will also be examined.",
+          "The decision is neither construction approval nor a final choice of site. Findings will be submitted to the council, and unsuitable sites may be dropped during the study."
+        ]
+      },
+      "de": {
+        "title": "Mainz prüft sechs Standorte für neues Universitätsklinikum",
+        "description": "Der Mainzer Stadtrat hat beschlossen, sechs mögliche Flächen für ein neues Zentralklinikum der Universitätsmedizin zu untersuchen.",
+        "category": "Regionalnachrichten",
+        "heading": "Standortentscheidung steht noch aus",
+        "paragraphs": [
+          "Die Stadt Mainz meldete am 25. November, dass der Stadtrat sechs Flächen in die Machbarkeitsstudie für das neue Universitätsklinikum aufgenommen hat. Drei liegen an der Saarstraße, zwei an der Essenheimer Landstraße und eine westlich des Gewerbegebiets Hechtsheim.",
+          "Die Bewertung umfasst 59 Kriterien. Berücksichtigt werden Verkehrsanbindung, Stadtplanung, rechtliche Bedingungen, Umweltauswirkungen und Stadtklima. Auch die Erreichbarkeit mit dem Hubschrauber wird geprüft.",
+          "Der Beschluss ist weder eine Baugenehmigung noch eine endgültige Standortwahl. Die Ergebnisse werden dem Stadtrat vorgelegt; ungeeignete Flächen können im Verfahren ausscheiden."
+        ]
+      }
+    },
+    "bremen-winterhilfe-wohnungslose-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.butenunbinnen.de/nachrichten/bremen-kalt-obdachlos-hilfe-100.html",
+      "sourceName": "Radio Bremen / buten un binnen",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-15",
+      "city": "Bremen",
+      "state": "Bremen",
+      "tr": {
+        "title": "Bremen’de evsizlere kış desteği gündeme alındı",
+        "description": "Bremen’deki kış zirvesinde, soğuk havalarda barınma ve gündüz desteğine olan ihtiyacın arttığı bildirildi.",
+        "category": "Yerel haberler",
+        "heading": "Barınma ve ısınma desteği",
+        "paragraphs": [
+          "Radio Bremen’in 27 Kasım tarihli haberine göre sosyal hizmetlerden sorumlu birimin düzenlediği toplantıda, açıkta geceleyen insanların kışın karşılaştığı sorunlar ele alındı. Kentte geceleri 600 acil barınma yeri bulunuyor.",
+          "Kasım ortasından beri Bürgerweide’de gündüzleri kullanılabilen bir ısınma otobüsü hizmet veriyor. Johanniter gönüllülerinin seyyar yardım aracı ise sıcak içecek ve yiyecek dağıtıyor.",
+          "Yardım kuruluşlarına uyku tulumu, sıcak giysi ve hijyen malzemesi bağışlamak mümkün. Açıkta kalan bir kişinin acil tıbbi tehlikede olduğu görülürse 112 aranmalı."
+        ]
+      },
+      "en": {
+        "title": "Bremen puts winter support for homeless people in focus",
+        "description": "Bremen’s winter summit highlighted growing demand for shelter and daytime assistance during cold weather.",
+        "category": "Local news",
+        "heading": "Shelter and warmth",
+        "paragraphs": [
+          "According to Radio Bremen’s report on 27 November, a meeting organised by the social services department addressed the difficulties faced by people sleeping outdoors in winter. The city has 600 emergency overnight shelter places.",
+          "Since mid-November, a warming bus at Bürgerweide has provided daytime support. A mobile service run by Johanniter volunteers distributes hot drinks and food.",
+          "People can donate sleeping bags, warm clothing and hygiene supplies to aid organisations. If someone outdoors appears to be in immediate medical danger, call 112."
+        ]
+      },
+      "de": {
+        "title": "Bremen rückt die Winterhilfe für Wohnungslose in den Fokus",
+        "description": "Beim Bremer Wintergipfel wurde ein wachsender Bedarf an Unterkünften und Unterstützung am Tag während der kalten Jahreszeit deutlich.",
+        "category": "Regionalnachrichten",
+        "heading": "Unterkunft und Wärme",
+        "paragraphs": [
+          "Wie Radio Bremen am 27. November berichtete, ging es bei einem Treffen des Sozialressorts um die Probleme von Menschen, die im Winter draußen übernachten. Die Stadt verfügt über 600 Notunterkunftsplätze für die Nacht.",
+          "Seit Mitte November steht auf der Bürgerweide tagsüber ein Wärmebus zur Verfügung. Ein mobiles Angebot von Johanniter-Ehrenamtlichen verteilt warme Getränke und Essen.",
+          "Hilfsorganisationen nehmen beispielsweise Schlafsäcke, warme Kleidung und Hygieneartikel als Spenden an. Bei einem akuten medizinischen Notfall im Freien sollte die 112 gerufen werden."
+        ]
+      }
+    },
+    "dresden-neue-strassenbahn-november-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-dvb-bahn-verkehrsbetriebe%2Cneue-strassenbahn-100.html",
+      "sourceName": "MDR Sachsen",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-29",
+      "city": "Dresden",
+      "state": "Sachsen",
+      "tr": {
+        "title": "Dresden’in tramvay filosuna yeni araçlar katılıyor",
+        "description": "Bautzen’de üretilen yedi ilave tramvaydan ilki 27 Kasım’da Dresden’e getirildi.",
+        "category": "Yerel haberler",
+        "heading": "Yeni araç hizmete hazırlanıyor",
+        "paragraphs": [
+          "MDR Sachsen’in haberine göre 43 metre uzunluğundaki NGT DX DD tipi tramvay gece ağır yük taşımasıyla Dresden’e ulaştı. Araç Gorbitz deposuna çekildi; burada günlük hizmet için hazırlanacak.",
+          "Dresden Ulaşım İşletmeleri bu modelin 33 aracını zaten kullanıyor. Yeni teslimat serisi yedi araçtan oluşuyor. Bu tip tramvaylar ağırlıklı olarak 2, 3 ve 9 numaralı hatlarda çalışıyor.",
+          "Yeni araçların hizmete girişinden önce hazırlıkların tamamlanması gerekiyor. Teslimat, yolcular için bütün yeni araçların aynı gün seferlere başlaması anlamına gelmiyor."
+        ]
+      },
+      "en": {
+        "title": "Dresden adds vehicles to its tram fleet",
+        "description": "The first of seven additional trams built in Bautzen arrived in Dresden on 27 November.",
+        "category": "Local news",
+        "heading": "New vehicle being prepared for service",
+        "paragraphs": [
+          "According to MDR Sachsen, the 43-metre-long NGT DX DD tram reached Dresden overnight on a heavy transport vehicle. It was towed to the Gorbitz depot, where it will be prepared for everyday service.",
+          "Dresden’s transport company already operates 33 vehicles of this model. The new delivery series consists of seven vehicles. Trams of this type mainly serve lines 2, 3 and 9.",
+          "Preparations must be completed before the new vehicles enter service. The delivery does not mean all new vehicles will carry passengers on the same day."
+        ]
+      },
+      "de": {
+        "title": "Dresden erweitert seine Straßenbahnflotte",
+        "description": "Die erste von sieben zusätzlichen Straßenbahnen aus Bautzen ist am 27. November in Dresden eingetroffen.",
+        "category": "Regionalnachrichten",
+        "heading": "Neues Fahrzeug wird auf den Einsatz vorbereitet",
+        "paragraphs": [
+          "Laut MDR Sachsen erreichte die 43 Meter lange Straßenbahn vom Typ NGT DX DD Dresden nachts per Schwertransport. Sie wurde zum Betriebshof Gorbitz geschleppt und wird dort für den Alltagsbetrieb vorbereitet.",
+          "Die Dresdner Verkehrsbetriebe setzen bereits 33 Fahrzeuge dieses Modells ein. Die neue Lieferreihe umfasst sieben Bahnen. Fahrzeuge dieses Typs fahren vor allem auf den Linien 2, 3 und 9.",
+          "Vor dem Einsatz der neuen Fahrzeuge müssen die Vorbereitungen abgeschlossen sein. Die Anlieferung bedeutet nicht, dass alle neuen Fahrzeuge am selben Tag Fahrgäste befördern."
+        ]
+      }
     }
   },
   "revisions": {

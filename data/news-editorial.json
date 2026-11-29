@@ -346,6 +346,58 @@
       "city": "München",
       "region": "Bayern",
       "expiresOn": "2026-12-20"
+    },
+    "hamburg-desy-innovation-factory-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-24",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bwfg/aktuelles/pressemeldungen/desy-innovation-factory-im-innovationspark-altona-der-science-city-eroeffnet-1241766",
+      "city": "Hamburg",
+      "region": "Hamburg"
+    },
+    "mainz-unimedizin-standortsuche-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-25",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.mainz.de/pressemeldungen/Mainz/2026/november/pm-unimedizin-stadtrat",
+      "city": "Mainz",
+      "region": "Rheinland-Pfalz"
+    },
+    "bremen-winterhilfe-wohnungslose-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 14,
+      "source": "https://www.butenunbinnen.de/nachrichten/bremen-kalt-obdachlos-hilfe-100.html",
+      "city": "Bremen",
+      "region": "Bremen"
+    },
+    "dresden-neue-strassenbahn-november-2026": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-27",
+      "reviewBy": "2026-12-29",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 13,
+      "source": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/news-dvb-bahn-verkehrsbetriebe%2Cneue-strassenbahn-100.html",
+      "city": "Dresden",
+      "region": "Sachsen"
     }
   }
 }
