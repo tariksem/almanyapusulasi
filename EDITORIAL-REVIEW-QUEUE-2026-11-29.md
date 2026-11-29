@@ -31,7 +31,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/de/aile-birlesimi/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/alman-emekli-maasi-turkiyede/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/almanya-2026-resmi-esikler/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/de/almanya-adres-kaydi-anmeldung/ | hayır | inceleniyor (P4; kaynak kontrolü tamam, yayın onayı ve EN/DE inceleme teyidi bekleniyor) |
+| 1 | https://almanyapusulasi.de/de/almanya-adres-kaydi-anmeldung/ | hayır | incelendi (PR #164; değiştirilen kapsam) |
 | 1 | https://almanyapusulasi.de/de/almanya-emeklilik-sistemi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/almanya-kiralik-ev-siteleri/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/de/almanya-saglik-sigortasi-gkv-pkv/ | hayır | incelenmedi |
@@ -132,7 +132,7 @@ PR #154’teki 40 katalog girdisi karşılaştırma yoluyla kapsam dışında tu
 | 1 | https://almanyapusulasi.de/en/aile-birlesimi/ | hayır | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/alman-emekli-maasi-turkiyede/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/almanya-2026-resmi-esikler/ | evet | incelenmedi |
-| 1 | https://almanyapusulasi.de/en/almanya-adres-kaydi-anmeldung/ | hayır | inceleniyor (P4; kaynak kontrolü tamam, yayın onayı ve EN/DE inceleme teyidi bekleniyor) |
+| 1 | https://almanyapusulasi.de/en/almanya-adres-kaydi-anmeldung/ | hayır | incelendi (PR #164; değiştirilen kapsam) |
 | 1 | https://almanyapusulasi.de/en/almanya-emeklilik-sistemi/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/almanya-kiralik-ev-siteleri/ | evet | incelenmedi |
 | 1 | https://almanyapusulasi.de/en/almanya-saglik-sigortasi-gkv-pkv/ | hayır | incelenmedi |
@@ -782,7 +782,7 @@ PR #162 yayını ve 1.116 canlı URL üzerinde yeni, bağımsız görünür tari
 PR #163 ardından aynı yeni yöntemle 1.116 canlı URL yeniden tarandı: 532 tam gün/ay/yıl, 1 ay/yıl, 162 yalnız güncelleme/durum ve 421 eşleşme yok. Toplam 583 aday, 193 önceki yüksek risk grubunda. Sonraki kaynak incelemesi [Anmeldung rehberi — P4 parti 06](EDITORIAL-VERIFICATION-BATCH-06-2026-11-29.md).
 | Risk | URL | Durum |
 |---|---|---|
-| Yüksek | https://almanyapusulasi.de/almanya-adres-kaydi-anmeldung/ | inceleniyor (P4; kaynak kontrolü tamam, yayın onayı ve EN/DE inceleme teyidi bekleniyor) |
+| Yüksek | https://almanyapusulasi.de/almanya-adres-kaydi-anmeldung/ | incelendi (PR #164; değiştirilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/almanya-emeklilik-hesaplayici-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/almanya-kiralik-ev-siteleri/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/almanya-vatandaslik-sartlari/ | incelenmedi |
@@ -873,7 +873,7 @@ PR #163 ardından aynı yeni yöntemle 1.116 canlı URL yeniden tarandı: 532 ta
 | Yüksek | https://almanyapusulasi.de/elterngeld-hesaplayici-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/emeklilik-vergi-ve-saglik-sigortasi/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/emeklilik/ | incelenmedi |
-| Yüksek | https://almanyapusulasi.de/en/almanya-adres-kaydi-anmeldung/ | inceleniyor (P4; kaynak kontrolü tamam, yayın onayı ve EN/DE inceleme teyidi bekleniyor) |
+| Yüksek | https://almanyapusulasi.de/en/almanya-adres-kaydi-anmeldung/ | incelendi (PR #164; değiştirilen kapsam) |
 | Yüksek | https://almanyapusulasi.de/en/almanya-emeklilik-hesaplayici-2026/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/almanya-kiralik-ev-siteleri/ | incelenmedi |
 | Yüksek | https://almanyapusulasi.de/en/almanya-vergi-siniflari/ | incelenmedi |

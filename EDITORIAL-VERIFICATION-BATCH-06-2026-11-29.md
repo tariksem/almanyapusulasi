@@ -34,4 +34,4 @@ Yerel belediyelerin belge listesi ve münferit durumları ayrı değerlendirilir
 
 - TR kaynak HTML ve tek Anmeldung EN/DE katalog kaydı değişti. Diğer JSON girdileri değişmedi; rota, canonical, tasarım, noindex, hesaplayıcı, resmî eşik veri seti ve affiliate ayarlarına dokunulmadı.
 - Üretim sırası ve priority guide, i18n registry, bulk i18n, brand lock testleri geçti. Üç dilde 19 bölüm, 14 içerik kontrolü, doğru canonical; 14 benzersiz resmî bağlantı her dilde mevcut ve HTTP 200. İlgisiz JSON girdileri aynı; git diff --check başarılı.
-- **İnceleniyor:** Kaynak ve teknik kontrol tamamlandı. Hukuki açıklamalar için site sahibi yayın onayı ve değişen EN/DE içeriklerinin insan incelemesi teyidi bekleniyor. PR ana dala birleştirilmeden önce bu koşul sağlanmalıdır.
+- **İncelendi:** Kaynak ve teknik kontrol tamamlandı. Site sahibi 29 Kasım 2026 tarihinde PR #164 kapsamındaki hukuki açıklamaları ve değişen EN/DE metinlerini onayladı, insan incelemesini teyit etti. İlk [Site Quality Audit](https://github.com/tariksem/almanyapusulasi/actions/runs/46309729001) başarılı. Bu kayıt yalnız belirtilen değişiklik kapsamına ilişkindir; inceleme kaydı site içeriğini değiştirmez.
