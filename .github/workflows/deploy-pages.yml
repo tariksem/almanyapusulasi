@@ -123,6 +123,25 @@ jobs:
       - name: Normalize legacy site headers before upload
         run: node scripts/normalize-site-headers.mjs .
 
+      - name: Integrate validated 2026 payroll calculator
+        run: |
+          node --test scripts/payroll/test-net.mjs
+          stage="$(mktemp -d)"
+          for lang in '' en/ de/; do
+            mkdir -p "$stage/${lang}brutto-netto-hesaplayici-2026"
+            cp "${lang}brutto-netto-hesaplayici-2026/index.html" "$stage/${lang}brutto-netto-hesaplayici-2026/"
+          done
+          python scripts/payroll/make_integrated_preview.py "$stage"
+          cp -a "$stage/." .
+          rm -rf "$stage"
+          rm -f scripts/payroll/preview-{tr,en,de}.html
+          npm install --no-save --package-lock=false playwright@1.57.0
+          python -m http.server 8765 --directory . >/tmp/payroll-release.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true; rm -rf node_modules' EXIT
+          for i in {1..10}; do curl -fsS http://127.0.0.1:8765/brutto-netto-hesaplayici-2026/ >/dev/null && break; sleep 1; done
+          AP_BROWSER_CHANNEL=chrome node scripts/payroll/browser-integrated.cjs
+
       - name: Upload static site
         uses: actions/upload-pages-artifact@v4
         with:
