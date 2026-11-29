@@ -50,6 +50,11 @@ for(const route of actual){
   const page=pages[route];
   const sourceFile=page.sourceFile||fileFromPath(page.path);
   const source=fs.readFileSync(sourceFile,'utf8');
+  if(route==='haberler'&&source.includes('class="ap-news-v3"')){
+    require('./validate-news-v3.js');
+    verified.push(page.path);
+    continue;
+  }
   const extracted=extractStaticSegments(source);
   const runtime=referencedRuntimeSegments(source);
   if(route==='haberler'||revisedNews.has(route)){
