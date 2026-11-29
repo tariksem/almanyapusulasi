@@ -17,6 +17,8 @@ $('payroll').addEventListener('submit',e=>{e.preventDefault();reset();try{
  const n=(id,m=1)=>Math.round(Number($(id).value)*m);
  const o={grossCents:n('gross',100),taxClass:n('taxClass'),factorThousandths:$('factor').value?n('factor',1000):null,childAllowanceTenths:n('child',10),extraRateHundredths:n('extra',100),childlessSurcharge:$('pvz').checked,pvDiscountCount:n('pva'),saxonEmployment:$('sax').checked,churchRate:n('church'),scopeConfirmed:$('scope').checked};
  if(!o.scopeConfirmed)throw Error('scope');
+ // Voluntary coverage and employer subsidy handling are not independently validated.
+ if(!$('taxOnly').checked && o.grossCents>645000)throw Error('scope');
  const r=$('taxOnly').checked?wageTax2026(o):calculateNet2026(o);
  if('netCents' in r&&$('rent').value!==''){const rent=n('rent',100);if(!Number.isSafeInteger(rent)||rent<0)throw Error('rent');r.afterRentCents=r.netCents-rent;}
  const dl=document.createElement('dl');for(const [i,k] of keys.entries()){if(!(k in r))continue;const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=t[i];dd.textContent=fmt.format(r[k]/100);dd.dataset.metric=k;dl.append(dt,dd);}
