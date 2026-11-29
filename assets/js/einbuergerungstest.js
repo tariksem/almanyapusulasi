@@ -295,7 +295,7 @@
     const host=el('citizenQuestionHost');if(!host)return;
     const s=loadStore();if(s.state&&STATES[s.state])el('citizenState').value=s.state;
     bindView();bind();
-    try{data=await fetchData();splitData();const saved=loadStore().strictExam;if(saved&&!saved.finished&&STATES[saved.state]){const questions=saved.keys.map(k=>data.find(q=>key(q)===k));if(questions.length===33&&questions.every(Boolean)){el('citizenState').value=saved.state;exam={...saved,strict:true,questions};mode='exam';setActiveTab('exam');startTimer();}}choosePool();el('citizenLoading').hidden=true;el('citizenAppBody').hidden=false;}catch(err){el('citizenLoading').innerHTML='<strong>Soru verileri şu anda yüklenemedi.</strong><p>Sayfayı yenileyin veya <a href="https://oet.bamf.de/ords/oetut/f?p=514:1:0" target="_blank" rel="noopener">BAMF resmî soru kataloğunu açın</a>.</p>';}
+    try{data=await fetchData();splitData();const saved=loadStore().strictExam;if(saved&&!saved.finished&&STATES[saved.state]){const questions=saved.keys.map(k=>data.find(q=>key(q)===k));if(questions.length===33&&questions.every(Boolean)){el('citizenState').value=saved.state;exam={...saved,strict:true,questions};mode='exam';setActiveTab('exam');startTimer();}}choosePool();el('citizenLoading').hidden=true;el('citizenAppBody').hidden=false;}catch(err){el('citizenLoading').innerHTML='<strong>Soru verileri şu anda yüklenemedi.</strong><p>Sayfayı yenileyin veya <a href="https://oet.bamf.de/ords/oetut/f?p=514%3A1" target="_blank" rel="noopener">BAMF resmî soru kataloğunu açın</a>.</p>';}
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
