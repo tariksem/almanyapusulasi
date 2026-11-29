@@ -61,3 +61,6 @@ body:has(.ap-news-v4-detail){background:#fff}
 .ap-news-v4-detail .nd-more-grid .nd-card{border:1px solid var(--nd-line);border-radius:10px;overflow:hidden;padding:12px}
 .ap-news-v4-detail .nd-more-grid .nd-card .nd-related{display:flex;flex-direction:column-reverse}
 .ap-news-v4-detail .nd-more-grid .nd-related img{aspect-ratio:16/9}
+/* The V4 template supplies its own breadcrumbs and editorial recommendations. */
+body:has(.ap-news-v4-detail) .site-context-bar,
+.ap-news-v4-detail .nd-body [data-ap-related="true"]{display:none}
