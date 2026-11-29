@@ -4741,6 +4741,48 @@
           "Das Prädikat beruht auf der Qualitätsbewertung eines Vereins; persönliche Vorlieben und Erlebnisse können unterschiedlich sein. Historische Altstadt, traditionelles Kunsthandwerk und Hofveranstaltungen ermöglichen es, Weihnachtsbräuche während des Advents in besonderer Umgebung zu erleben."
         ]
       }
+    },
+    "db-2027-aile-bileti-tarife": {
+      "format": "report",
+      "published": "2026-10-13",
+      "sourceDate": "2026-10-13",
+      "source": "https://www.deutschebahn.com/de/presse/Newsblog-12829716",
+      "sourceName": "Deutsche Bahn",
+      "legalStatus": "reported_offer",
+      "reviewBy": "2026-12-01",
+      "tr": {
+        "title": "DB Familienticket: 99,99 € gidiş-dönüş",
+        "description": "Aile bileti 26 Ekim 2026’dan beri satışta.",
+        "category": "Tüketici ve fırsatlar",
+        "heading": "Fiyat ve koşullar",
+        "paragraphs": [
+          "İlk seyahat günü 1 Kasım 2026. İkinci sınıfta gidiş-dönüş 99,99 €, tek yön 59,99 €; rezervasyon dahil.",
+          "En fazla beş kişi, en fazla iki 15 yaş ve üzeri yolcu ve en az bir çocuk. Akrabalık şartı yok. Kontenjan sınırlı; bölgesel bağlantılar ek ücrete tabi olabilir.",
+          "Rezervasyon sırasında Sparpreis seçenekleriyle karşılaştırın. Yeni tarife 13 Aralık 2026’da başlıyor; DB Navigator üzerinden güzergâhı kontrol edin."
+        ]
+      },
+      "en": {
+        "title": "DB family ticket: €99.99 return",
+        "description": "The family ticket has been on sale since 26 October 2026.",
+        "category": "Consumer and offers",
+        "heading": "Prices and conditions",
+        "paragraphs": [
+          "Travel began on 1 November 2026. Second-class return travel costs €99.99, or €59.99 one way, including seat reservations.",
+          "Up to five passengers may travel, with no more than two aged 15 or over and at least one child. Family relationships are not required. Availability is limited; regional connections may cost extra.",
+          "Compare the offer with Sparpreis fares when booking. The new timetable starts on 13 December 2026; check your route in DB Navigator."
+        ]
+      },
+      "de": {
+        "title": "DB-Familienticket: 99,99 € für Hin- und Rückfahrt",
+        "description": "Das Familienticket ist seit dem 26. Oktober 2026 erhältlich.",
+        "category": "Verbraucher und Angebote",
+        "heading": "Preise und Bedingungen",
+        "paragraphs": [
+          "Der erste Reisetag war der 1. November 2026. In der zweiten Klasse kostet die Hin- und Rückfahrt 99,99 €, die einfache Fahrt 59,99 €, einschließlich Sitzplatzreservierung.",
+          "Bis zu fünf Personen dürfen reisen, davon höchstens zwei ab 15 Jahren und mindestens ein Kind. Eine Verwandtschaft ist nicht erforderlich. Das Angebot ist kontingentiert; Nahverkehrsanschlüsse können zusätzlich kosten.",
+          "Vergleichen Sie bei der Buchung die Sparpreis-Angebote. Der neue Fahrplan beginnt am 13. Dezember 2026; prüfen Sie Ihre Verbindung im DB Navigator."
+        ]
+      }
     }
   },
   "revisions": {
