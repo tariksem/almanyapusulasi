@@ -18,6 +18,36 @@ for(const lang of ['tr','en','de']){
   assert.ok(fs.existsSync(href.slice(1)+'index.html'),lang+': broken link '+href);
  }
  for(const href of featured)assert.ok(portal.includes(href),lang+': homepage mismatch');
+ const topics=new Map([...hub.matchAll(/<a class="news-card" href="([^"]+)" data-topic="([^"]+)" data-region="([^"]*)"/g)].map(m=>[m[1],{topic:m[2],region:m[3]}]));
+ assert.equal(topics.size,portal.length,lang+': card topic or region missing');
+ if(new Set([...topics.values()].map(x=>x.topic)).size>=featured.length)
+   assert.equal(new Set(featured.map(h=>topics.get(h).topic)).size,featured.length,lang+': featured stories must use different topics');
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const localizedTitle=href=>{
+  const article=fs.readFileSync(href.slice(1)+'index.html','utf8');
+  for(const m of article.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
+   const schema=JSON.parse(m[1]);const news=(schema['@graph']||[schema]).find(x=>x['@type']==='NewsArticle');
+   if(news)return esc(news.headline);
+  }
+  assert.fail(lang+': missing NewsArticle headline '+href);
+ };
+ const titles=new Map(portal.map(h=>[h,localizedTitle(h)]));
+ for(const href of portal){
+   const article=fs.readFileSync(href.slice(1)+'index.html','utf8');
+   const blocks=[...article.matchAll(/<aside data-ap-related="true">([\s\S]*?)<\/aside>/g)];
+   const candidates=portal.filter(other=>other!==href&&topics.get(other).topic===topics.get(href).topic);
+   assert.equal(blocks.length,candidates.length?1:0,lang+': related news block mismatch '+href);
+   if(blocks.length){
+     const refs=[...blocks[0][1].matchAll(/<a href="([^"]+)">([\s\S]*?)<\/a>/g)];
+     assert.equal(refs.length,Math.min(3,candidates.length),lang+': related story count '+href);
+     assert.equal(new Set(refs.map(r=>r[1])).size,refs.length,lang+': duplicated related story '+href);
+     for(const r of refs){
+      assert.ok(candidates.includes(r[1]),lang+': stale, self, wrong locale or topic related link '+r[1]);
+      assert.equal(r[2],titles.get(r[1]),lang+': related story title differs '+r[1]);
+     }
+   }
+ }
+
  const search=home.match(/<script type="application\/json" id="ap-news-search">([\s\S]*?)<\/script>/);
  assert.ok(search,lang+': missing news search payload');
  assert.deepEqual(JSON.parse(search[1]).map(x=>x.url),portal,lang+': news search index differs from portal');

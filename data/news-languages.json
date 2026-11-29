@@ -5203,6 +5203,646 @@
           "Für Beschäftigte kritischer Infrastruktur hängt der Umfang der Überprüfung von Tätigkeit und Branche ab. Eine allgemeine neue Überprüfungspflicht für alle Bürger entsteht dadurch nicht."
         ]
       }
+    },
+    "cybersicherheit-bundestag-november-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-12",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-cybersicherheit-1231534",
+      "sourceName": "Deutscher Bundestag",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Federal Meclis siber güvenliği güçlendirmeyi amaçlayan tasarıyı kabul etti",
+        "description": "12 Kasım’daki oylamada siber saldırıların tespiti ve engellenmesi için yeni yetkiler öngören metin kabul edildi.",
+        "category": "Gündem ve siyaset",
+        "heading": "Tespit, müdahale ve denetim tartışmaları",
+        "paragraphs": [
+          "Tasarı Federal Bilgi Güvenliği Dairesi (BSI), Federal Kriminal Dairesi ve Federal Polisin görev alanlarındaki yetkilerini genişletmeyi amaçlıyor. Uzun süreli saldırı kampanyalarının daha erken belirlenmesi de hedefler arasında.",
+          "Federal Meclis’te CDU/CSU ve SPD metne destek verirken muhalefet grupları karşı oy kullandı. Eyaletlerin görüşünde şirketler üzerindeki bildirim yükleri ve hassas verilerin korunması gibi konular da ele alındı.",
+          "Bu haber meclisteki kabulü bildiriyor. Yeni yetkilerin ne zaman ve hangi koşullarda uygulanabileceği, yasama sürecinin tamamlanması ve yürürlük hükümlerine bağlı."
+        ]
+      },
+      "en": {
+        "title": "Bundestag approves bill aimed at strengthening cybersecurity",
+        "description": "On 12 November lawmakers approved legislation proposing new powers to detect and stop cyberattacks.",
+        "category": "Current affairs and politics",
+        "heading": "Debate over detection, intervention and oversight",
+        "paragraphs": [
+          "The bill aims to expand the powers of the Federal Office for Information Security (BSI), Federal Criminal Police Office and Federal Police within their respective remits. Earlier detection of long-running attack campaigns is also a goal.",
+          "In the Bundestag, CDU/CSU and SPD supported the bill while opposition groups voted against. The states’ submission also raised reporting burdens on companies and protection of sensitive data.",
+          "This report describes parliamentary approval. When and under what conditions the new powers may be used depends on completion of the legislative process and commencement provisions."
+        ]
+      },
+      "de": {
+        "title": "Bundestag stimmt Entwurf zur Stärkung der Cybersicherheit zu",
+        "description": "Am 12. November hat das Parlament eine Vorlage mit neuen Befugnissen zur Erkennung und Unterbindung von Cyberangriffen angenommen.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Debatte über Erkennung, Eingriffe und Kontrolle",
+        "paragraphs": [
+          "Der Entwurf soll die Befugnisse des Bundesamtes für Sicherheit in der Informationstechnik (BSI), des Bundeskriminalamtes und der Bundespolizei in ihren Zuständigkeitsbereichen erweitern. Auch langfristige Angriffskampagnen sollen früher erkannt werden.",
+          "CDU/CSU und SPD stimmten im Bundestag zu, die Oppositionsfraktionen dagegen. Die Stellungnahme der Länder thematisierte unter anderem Meldebelastungen für Unternehmen und den Schutz sensibler Daten.",
+          "Dieser Bericht beschreibt die parlamentarische Zustimmung. Wann und unter welchen Voraussetzungen die neuen Befugnisse genutzt werden können, hängt vom Abschluss des Gesetzgebungsverfahrens und den Inkrafttretensregelungen ab."
+        ]
+      }
+    },
+    "nachrichtendienstrecht-reform-bundestag-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-13",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530",
+      "sourceName": "Deutscher Bundestag",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Federal Meclis istihbarat hukuku reformunu kabul etti",
+        "description": "13 Kasım’da kabul edilen düzenleme, istihbarat kurumlarının görevleri ve bağımsız denetiminin yeniden yapılandırılmasını öngörüyor.",
+        "category": "Gündem ve siyaset",
+        "heading": "Yeni yetkiler ile anayasal sınırlar arasındaki denge",
+        "paragraphs": [
+          "Bundestag, Federal İstihbarat Servisi (BND) ve Federal Anayasayı Koruma Dairesinin bilgi toplama kapasitesini güçlendirmeyi amaçlayan tasarıyı değişikliklerle kabul etti. Federal Anayasa Mahkemesinin kararlarından kaynaklanan gereklilikler de reform kapsamına alındı.",
+          "İsimli oylamada 308 milletvekili kabul, 190 milletvekili ret oyu verdi; 71 milletvekili çekimser kaldı. Tasarı, operasyonel istihbarat görevlerinin bağımsız denetiminin bir araya getirilmesini de öngörüyor.",
+          "Meclisin kararı yeni yetkilerin hemen kullanılabildiği anlamına gelmez. Yürürlük ve uygulama koşulları için nihai yasa metni esas alınmalı."
+        ]
+      },
+      "en": {
+        "title": "Bundestag approves intelligence law reform",
+        "description": "Legislation approved on 13 November proposes changes to intelligence agencies’ duties and independent oversight.",
+        "category": "Current affairs and politics",
+        "heading": "Balancing new powers and constitutional limits",
+        "paragraphs": [
+          "The Bundestag approved an amended bill aimed at strengthening the information-gathering capacity of the Federal Intelligence Service (BND) and Federal Office for the Protection of the Constitution. The reform also addresses requirements arising from Federal Constitutional Court rulings.",
+          "In a recorded vote, 308 lawmakers backed the bill, 190 opposed it and 71 abstained. The proposal also envisages bringing independent oversight of operational intelligence tasks together.",
+          "The parliamentary decision does not mean the new powers can be used immediately. The final legal text determines commencement and conditions of application."
+        ]
+      },
+      "de": {
+        "title": "Bundestag beschließt Reform des Nachrichtendienstrechts",
+        "description": "Die am 13. November angenommene Vorlage sieht Veränderungen bei Aufgaben und unabhängiger Kontrolle der Nachrichtendienste vor.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Balance zwischen neuen Befugnissen und verfassungsrechtlichen Grenzen",
+        "paragraphs": [
+          "Der Bundestag nahm einen geänderten Entwurf zur Stärkung der Aufklärungsfähigkeiten des Bundesnachrichtendienstes (BND) und des Bundesamtes für Verfassungsschutz an. Die Reform greift auch Vorgaben aus Entscheidungen des Bundesverfassungsgerichts auf.",
+          "In der namentlichen Abstimmung stimmten 308 Abgeordnete zu, 190 dagegen und 71 enthielten sich. Der Entwurf sieht zudem eine Zusammenführung der unabhängigen Kontrolle operativer Nachrichtendienstaufgaben vor.",
+          "Der Parlamentsbeschluss bedeutet nicht, dass die neuen Befugnisse sofort eingesetzt werden können. Maßgeblich für Inkrafttreten und Anwendung ist der endgültige Gesetzestext."
+        ]
+      }
+    },
+    "finanzbildungsstrategie-bund-kabinett-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-18",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/finanzbildungsstrategie-beschlossen-2461576",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Almanya finansal okuryazarlık stratejisini kabul etti",
+        "description": "Federal kabinenin 18 Kasım’da kabul ettiği strateji, vatandaşların para yönetimi ve finans bilgisine erişimini güçlendirmeyi amaçlıyor.",
+        "category": "Ekonomi ve cüzdan",
+        "heading": "Bütçe planlamasından dijital finans güvenliğine",
+        "paragraphs": [
+          "Strateji 7 çalışma alanı ve hâlihazırda 39 önlem içeriyor. Emeklilik planlaması, aşırı borçlanmanın önlenmesi, bilinçli kredi kullanımı ve dijital finans hizmetleriyle güvenli işlem yapma bunlar arasında.",
+          "Mevcut dijital emeklilik bilgisi, borç danışmanlığına yönelik içerikler ve Bundesbank’ın okul ziyaretleri açıklamada örnek gösterildi. Planın amacı farklı yaş gruplarının finansal konularda daha bilinçli karar alabilmesi.",
+          "2027’den itibaren Federal Maliye Bakanlığı ile Bundesbank’ın yöneteceği bir koordinasyon grubu kurulması planlanıyor. Strateji bir yatırım tavsiyesi veya bireylere garanti edilmiş ödeme değil."
+        ]
+      },
+      "en": {
+        "title": "Germany adopts financial literacy strategy",
+        "description": "The federal cabinet’s strategy of 18 November aims to improve access to financial knowledge and everyday money-management skills.",
+        "category": "Economy and money",
+        "heading": "From household budgeting to digital financial security",
+        "paragraphs": [
+          "The strategy covers 7 areas of action and currently contains 39 measures. These include retirement planning, preventing excessive debt, responsible credit use and safe use of digital financial services.",
+          "The announcement cited existing digital pension information, debt guidance and Bundesbank visits to schools as examples. The aim is to help people of different ages make better-informed financial decisions.",
+          "From 2027 a coordination group led by the Federal Finance Ministry and Bundesbank is planned. The strategy is not investment advice or a guaranteed payment to individuals."
+        ]
+      },
+      "de": {
+        "title": "Deutschland beschließt Strategie für Finanzbildung",
+        "description": "Die am 18. November vom Bundeskabinett beschlossene Strategie soll Finanzwissen und Fähigkeiten im Umgang mit Geld stärken.",
+        "category": "Wirtschaft und Geld",
+        "heading": "Von der Haushaltsplanung bis zur digitalen Finanzsicherheit",
+        "paragraphs": [
+          "Die Strategie umfasst 7 Handlungsfelder und derzeit 39 Maßnahmen. Dazu zählen Altersvorsorge, Überschuldungsprävention, verantwortungsvoller Kreditgebrauch und sicherer Umgang mit digitalen Finanzdienstleistungen.",
+          "Als Beispiele nennt die Mitteilung die digitale Rentenübersicht, Materialien zur Schuldenprävention und Schulbesuche der Bundesbank. Menschen unterschiedlicher Altersgruppen sollen informiertere Finanzentscheidungen treffen können.",
+          "Ab 2027 ist eine Koordinierungsgruppe unter Leitung des Bundesfinanzministeriums und der Bundesbank geplant. Die Strategie ist weder eine Anlageempfehlung noch eine garantierte Auszahlung an Einzelpersonen."
+        ]
+      }
+    },
+    "gewalt-gegen-frauen-lagebild-orange-day-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-25",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/schutz-vor-gewalt-gegen-frauen-2415316",
+      "sourceName": "Bundesregierung",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Kadınlara yönelik şiddet: Yeni veriler ve destek yolları",
+        "description": "Federal hükümet, 25 Kasım Kadına Yönelik Şiddetin Ortadan Kaldırılması Günü’nde güncel resmi verileri ve destek seçeneklerini açıkladı.",
+        "category": "Asayiş ve güvenlik",
+        "heading": "Evde, kamusal alanda ve dijital ortamda şiddet",
+        "paragraphs": [
+          "Hükümetin aktardığı resmi kayıtlara göre 2025’te 142.800’den fazla kadın ve kız çocuğu partner şiddetinin mağduru oldu. Cinsel suçların kadın ve kız çocuğu mağdurlarının sayısı 54.675 olarak bildirildi. Dijital şiddette sayı yüzde 16 artarak 31.221’e ulaştı.",
+          "Kayıtlı suç verileri bildirilen vakaları gösterir; bildirilmemiş şiddetin tamamını ölçmez. Hükümet, danışmanlık merkezlerinin ve kadın sığınma evlerinin kapasitesini artırmayı hedefliyor.",
+          "Şiddete maruz kalan kadınlar, 116 016 numaralı federal yardım hattından ücretsiz danışmanlığa ulaşabilir. Acil tehlikede polisin acil hattı 110’dur."
+        ]
+      },
+      "en": {
+        "title": "Violence against women: New figures and routes to support",
+        "description": "On 25 November, the International Day for the Elimination of Violence against Women, the federal government published an overview of recent official figures and support options.",
+        "category": "Crime and safety",
+        "heading": "Violence at home, in public and online",
+        "paragraphs": [
+          "According to official records cited by the government, more than 142,800 women and girls were victims of intimate partner violence in 2025. The number of female victims of sexual offences was 54,675. Female victims of digital violence increased by 16 percent to 31,221.",
+          "Recorded crime figures cover reported cases and do not measure all unreported violence. The government aims to expand capacity at counselling centres and women’s shelters.",
+          "Women affected by violence can access free counselling through the federal helpline at 116 016. In immediate danger, the police emergency number is 110."
+        ]
+      },
+      "de": {
+        "title": "Gewalt gegen Frauen: Neue Zahlen und Wege zur Hilfe",
+        "description": "Zum Internationalen Tag zur Beseitigung von Gewalt gegen Frauen am 25. November veröffentlichte die Bundesregierung einen Überblick über aktuelle amtliche Zahlen und Hilfsangebote.",
+        "category": "Polizei und Sicherheit",
+        "heading": "Gewalt zu Hause, im öffentlichen und digitalen Raum",
+        "paragraphs": [
+          "Nach den von der Bundesregierung angeführten amtlichen Daten waren 2025 mehr als 142.800 Frauen und Mädchen von Partnerschaftsgewalt betroffen. 54.675 Frauen und Mädchen wurden Opfer von Sexualdelikten. Bei digitaler Gewalt stieg ihre Zahl um 16 Prozent auf 31.221.",
+          "Die registrierten Straftaten bilden gemeldete Fälle ab, nicht sämtliche ungemeldete Gewalt. Die Bundesregierung will die Kapazitäten von Beratungsstellen und Frauenhäusern ausbauen.",
+          "Von Gewalt betroffene Frauen erreichen kostenlose Beratung über das bundesweite Hilfetelefon 116 016. Bei akuter Gefahr ist der Polizeinotruf 110 zuständig."
+        ]
+      }
+    },
+    "winterberg-rodelweltcup-patz-storch-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-28",
+      "source": "https://www.sportschau.de/regional/mdr/patz-und-storch-rauschen-auf-platz-zwei%2Cwinterberg-rodeln-100.html",
+      "sourceName": "Sportschau / MDR",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-06",
+      "city": "Winterberg",
+      "state": "Nordrhein-Westfalen",
+      "tr": {
+        "title": "Winterberg’de kızak Dünya Kupası: Patz ve Storch ikinci",
+        "description": "Alman kadın çiftler takımı Pauline Patz ve Elisa-Maria Storch sezonun ilk yarışında podyuma çıktı.",
+        "category": "Spor Arenası",
+        "heading": "İkinci koşuda başarılı atak",
+        "paragraphs": [
+          "28 Kasım’daki Winterberg Dünya Kupası yarışında Patz ve Storch iki koşunun ardından Avusturyalı Egle ve Kipp çiftinin 0,361 saniye gerisinde ikinci oldu. İkinci koşuda Amerikalı Forgan ve Kirkby çiftini geçtiler.",
+          "Alman Melina Fabienne Fischer ve yeni partneri Magdalena Matschina altıncı sırayı aldı. Erkeklerde Tobias Wendl ve Tobias Arlt altıncı, Hannes Orlamünder ve Paul Gubitz yedinci oldu.",
+          "Erkek çiftlerde yarışın galibi Letonyalı Martins Bots ile Roberts Plume oldu. Winterberg’deki sonuçlar sezonun başlangıcına ait; genel Dünya Kupası sıralaması sonraki yarışlarla şekillenecek."
+        ]
+      },
+      "en": {
+        "title": "Winterberg luge World Cup: Patz and Storch take second",
+        "description": "German women’s doubles team Pauline Patz and Elisa-Maria Storch reached the podium in the first race of the season.",
+        "category": "Sports Arena",
+        "heading": "Strong second run",
+        "paragraphs": [
+          "At the Winterberg World Cup on 28 November, Patz and Storch finished second after two runs, 0.361 seconds behind Austria’s Egle and Kipp. They overtook Americans Forgan and Kirkby in the second run.",
+          "Germany’s Melina Fabienne Fischer and new partner Magdalena Matschina placed sixth. In the men’s doubles, Tobias Wendl and Tobias Arlt were sixth, Hannes Orlamünder and Paul Gubitz seventh.",
+          "Latvia’s Martins Bots and Roberts Plume won the men’s doubles. The Winterberg results are from the opening event; later races will shape the overall World Cup standings."
+        ]
+      },
+      "de": {
+        "title": "Rodel-Weltcup Winterberg: Patz und Storch werden Zweite",
+        "description": "Das deutsche Frauen-Doppel Pauline Patz und Elisa-Maria Storch fuhr beim Saisonauftakt auf das Podest.",
+        "category": "Sportarena",
+        "heading": "Starker zweiter Lauf",
+        "paragraphs": [
+          "Beim Winterberger Weltcup am 28. November wurden Patz und Storch nach zwei Läufen Zweite, 0,361 Sekunden hinter den Österreicherinnen Egle und Kipp. Im zweiten Durchgang überholten sie die Amerikanerinnen Forgan und Kirkby.",
+          "Melina Fabienne Fischer und ihre neue Partnerin Magdalena Matschina erreichten Rang sechs. Bei den Männern wurden Tobias Wendl und Tobias Arlt Sechste, Hannes Orlamünder und Paul Gubitz Siebte.",
+          "Den Männer-Doppelsitzer gewannen die Letten Martins Bots und Roberts Plume. Die Ergebnisse in Winterberg gehören zum Saisonauftakt; die Gesamtwertung entwickelt sich mit den weiteren Rennen."
+        ]
+      }
+    },
+    "ruka-nordische-kombination-david-mach-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-28",
+      "source": "https://www.sportschau.de/wintersport/nordische-kombination/david-mach-bejubelt-zweiten-podestplatz-der-karriere%2Cnordische-kombination-ruka-maenner-david-mach-100.html",
+      "sourceName": "Sportschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-06",
+      "tr": {
+        "title": "David Mach, Ruka’da İskandinav kombine yarışını üçüncü tamamladı",
+        "description": "Alman sporcu Finlandiya’daki Dünya Kupası yarışında kariyerinin ikinci podyum derecesini elde etti.",
+        "category": "Spor Arenası",
+        "heading": "Atlayıştan sonra kayaklı koşuda ilerledi",
+        "paragraphs": [
+          "28 Kasım’da Ruka’da düzenlenen yarışta 26 yaşındaki David Mach, kayakla atlama bölümünü beşinci sırada ve en iyi Alman sporcu olarak tamamladı. Ardından 10 kilometrelik kayaklı koşuya öndeki rakiplerini yakalama hedefiyle çıktı.",
+          "Sportschau’nun yarış raporuna göre Mach, takip grubunda kalmayı başardı ve son bölümde üçüncülüğe yükseldi. Bu sonuç kariyerindeki ikinci Dünya Kupası podyumu oldu.",
+          "Bir gün önceki sezon açılışında Vinzenz Geiger dördüncü olmuştu. Böylece Alman takımının farklı sporcuları Finlandiya’daki ilk yarışlarda üst sıralarda yer aldı."
+        ]
+      },
+      "en": {
+        "title": "David Mach finishes third in Nordic combined at Ruka",
+        "description": "The German athlete secured his second career World Cup podium at the Finnish venue.",
+        "category": "Sports Arena",
+        "heading": "Moving up in cross-country after the jump",
+        "paragraphs": [
+          "On 28 November in Ruka, 26-year-old David Mach finished the ski jumping section in fifth as the best German athlete. He then set out on the 10-kilometre cross-country course aiming to catch the leaders.",
+          "According to Sportschau’s race report, Mach stayed with the chasing group and moved into third in the final section. It was his second career World Cup podium.",
+          "A day earlier, Vinzenz Geiger had finished fourth in the season opener. Different German athletes therefore placed near the front in the opening competitions in Finland."
+        ]
+      },
+      "de": {
+        "title": "David Mach wird Dritter in der Nordischen Kombination in Ruka",
+        "description": "Der deutsche Athlet sicherte sich in Finnland seinen zweiten Weltcup-Podestplatz der Karriere.",
+        "category": "Sportarena",
+        "heading": "Nach dem Springen im Langlauf aufgeholt",
+        "paragraphs": [
+          "Am 28. November ging der 26-jährige David Mach nach dem Springen als Fünfter und bester Deutscher auf die 10 Kilometer lange Langlaufstrecke. Er wollte den Rückstand auf die Spitze verkürzen.",
+          "Nach dem Rennbericht der Sportschau hielt sich Mach in der Verfolgergruppe und verbesserte sich im Schlussabschnitt auf Rang drei. Es war sein zweiter Weltcup-Podestplatz.",
+          "Am Vortag war Vinzenz Geiger beim Saisonauftakt Vierter geworden. Damit belegten unterschiedliche deutsche Athleten bei den ersten Wettbewerben in Finnland vordere Plätze."
+        ]
+      }
+    },
+    "romy-kitzbuehel-film-tv-preise-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-28",
+      "source": "https://www.bunte.de/galerien/193ad91e-b6e1-4c46-b10a-f0ae4020c048.html",
+      "sourceName": "BUNTE",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Romy ödüllerinde Alman ekranının tanınmış isimlerine ödüller",
+        "description": "27 Kasım’da Avusturya’nın Kitzbühel kentinde düzenlenen törende sinema ve televizyon alanında seyirci ödülleri dağıtıldı.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Brückner, M’Barek ve Das Kanu des Manitu öne çıktı",
+        "paragraphs": [
+          "BUNTE’nin 28 Kasım tarihli haberine göre Maximilian Brückner televizyon ve dijital yayın kategorisinde, Elyas M’Barek sinema kategorisinde seyircilerin en beğendiği erkek oyuncu seçildi.",
+          "Michael Herbig, Christian Tramitz ve Rick Kavanian, Das Kanu des Manitu filmiyle başarı ödülüne layık görüldü. Heinz Marecek yaşam boyu başarı ödülü aldı.",
+          "Kitzbühel’deki Schloss Kaps’ta düzenlenen törenin sunucularından Giovanni Zarrella, Romy galasında ilk kez sunuculuk yaptı. Tören Almanca konuşulan ülkelerin ortak kültür ve medya dünyasını buluşturdu."
+        ]
+      },
+      "en": {
+        "title": "Familiar German screen stars honoured at the Romy awards",
+        "description": "Audience awards for film and television were presented on 27 November in Kitzbühel, Austria.",
+        "category": "German entertainment and culture",
+        "heading": "Brückner, M’Barek and Das Kanu des Manitu recognised",
+        "paragraphs": [
+          "According to BUNTE’s report on 28 November, Maximilian Brückner was named the audience’s favourite actor in television and streaming, while Elyas M’Barek won the film category.",
+          "Michael Herbig, Christian Tramitz and Rick Kavanian received a success award for Das Kanu des Manitu. Heinz Marecek received a lifetime achievement award.",
+          "Giovanni Zarrella, one of the presenters at Schloss Kaps in Kitzbühel, hosted the Romy gala for the first time. The ceremony brought together the German-speaking world’s cultural and media community."
+        ]
+      },
+      "de": {
+        "title": "Bekannte Stars des deutschen Films und Fernsehens bei der Romy ausgezeichnet",
+        "description": "Am 27. November wurden im österreichischen Kitzbühel Publikumspreise für Film und Fernsehen vergeben.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Brückner, M’Barek und Das Kanu des Manitu ausgezeichnet",
+        "paragraphs": [
+          "Laut BUNTE-Bericht vom 28. November wurde Maximilian Brückner vom Publikum als beliebtester Schauspieler in TV und Streaming gewählt, Elyas M’Barek gewann in der Filmkategorie.",
+          "Michael Herbig, Christian Tramitz und Rick Kavanian erhielten eine Erfolgsromy für Das Kanu des Manitu. Heinz Marecek wurde für sein Lebenswerk ausgezeichnet.",
+          "Giovanni Zarrella moderierte im Schloss Kaps in Kitzbühel erstmals die Romy-Gala. Die Verleihung brachte die Kultur- und Medienwelt des deutschsprachigen Raums zusammen."
+        ]
+      }
+    },
+    "computer-spielekonsolen-preise-oktober-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-24",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N083_61.html",
+      "sourceName": "Destatis",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Bilgisayar ve oyun konsolu fiyatları geçen yıla göre yükseldi",
+        "description": "Destatis’in 24 Kasım’da yayımladığı veriler, Noel alışverişi öncesinde elektronik ürünlerde farklı fiyat eğilimlerine işaret ediyor.",
+        "category": "Tüketici ve fırsatlar",
+        "heading": "Dizüstü ve masaüstü bilgisayarlardaki artış genel ortalamadan yüksek",
+        "paragraphs": [
+          "Ekim 2026’da dizüstü bilgisayar fiyatları geçen yılın aynı ayına göre yüzde 14,9, masaüstü bilgisayarlar yüzde 13,1 ve oyun konsolları yüzde 13,0 arttı. Televizyonlarda ise yüzde 9,2, kameralarda yüzde 2,5 düşüş ölçüldü.",
+          "Federal İstatistik Dairesi, yapay zekâ veri merkezlerinin artan depolama gereksinimini bilgisayar bileşenlerindeki fiyat baskısının nedenlerinden biri olarak gösteriyor. Sabit disk fiyatları yıllık yüzde 40,8 yükseldi.",
+          "Bu oranlar ürün gruplarının ortalama fiyat hareketlerini yansıtıyor. Belirli bir modelin gerçek alışveriş fiyatı, özellikleri, mağazası ve kampanyası nedeniyle farklı olabilir."
+        ]
+      },
+      "en": {
+        "title": "Computer and console prices rise compared with last year",
+        "description": "Figures released by Destatis on 24 November show differing price trends for electronics ahead of Christmas shopping.",
+        "category": "Consumer news and offers",
+        "heading": "Laptops and desktop computers rise faster than the overall index",
+        "paragraphs": [
+          "In October 2026, laptop prices were 14.9 percent higher than a year earlier, desktop computers 13.1 percent higher and games consoles 13.0 percent higher. Television prices fell by 9.2 percent and camera prices by 2.5 percent.",
+          "The Federal Statistical Office identifies growing storage requirements at AI data centres as one factor behind price pressure on computer components. Hard drive prices rose 40.8 percent year on year.",
+          "These rates reflect average movements across product groups. The actual shopping price of a specific model may differ by features, shop and promotion."
+        ]
+      },
+      "de": {
+        "title": "Computer und Spielekonsolen kosten mehr als vor einem Jahr",
+        "description": "Am 24. November veröffentlichte Destatis Zahlen zu unterschiedlichen Preisentwicklungen bei Elektrogeräten vor dem Weihnachtsgeschäft.",
+        "category": "Verbraucher und Angebote",
+        "heading": "Laptops und Desktop-PCs verteuern sich stärker als der Gesamtindex",
+        "paragraphs": [
+          "Im Oktober 2026 lagen die Laptoppreise 14,9 Prozent, Desktop-PC-Preise 13,1 Prozent und Spielekonsolenpreise 13,0 Prozent über dem Vorjahresmonat. Fernseher wurden dagegen um 9,2 Prozent, Kameras um 2,5 Prozent günstiger.",
+          "Das Statistische Bundesamt nennt den steigenden Speicherbedarf von KI-Rechenzentren als einen Grund für den Preisdruck bei Computerkomponenten. Festplatten verteuerten sich im Jahresvergleich um 40,8 Prozent.",
+          "Diese Raten zeigen durchschnittliche Entwicklungen von Produktgruppen. Der tatsächliche Kaufpreis eines bestimmten Modells kann je nach Ausstattung, Händler und Aktion abweichen."
+        ]
+      }
+    },
+    "hannover-berlin-bahn-bau-fahrplan-dezember-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-20",
+      "source": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Hannover-Berlin-Verbesserungen-beim-Verkehrskonzept-ab-Mitte-Dezember--14097488",
+      "sourceName": "Deutsche Bahn",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-20",
+      "tr": {
+        "title": "Hannover-Berlin demiryolu: Aralıkta bazı bağlantılar iyileşiyor",
+        "description": "13 Aralık’taki tarife değişikliğinde Stendal daha fazla IC bağlantısı kazanacak, Wolfsburg-Berlin yolculuğu kısalacak.",
+        "category": "Tüketici ve fırsatlar",
+        "heading": "İnşaat nedeniyle ana hat hâlâ dolambaçlı",
+        "paragraphs": [
+          "Deutsche Bahn’ın 20 Kasım açıklamasına göre Stendal’da günde 9 ek tren çifti duracak. Braunschweig’daki yeni aktarma düzeni Wolfsburg’dan Berlin’e yolculuğu 30 dakika kısaltarak yaklaşık 2,5 saate indirecek.",
+          "Hannover ile Berlin arasındaki uzun mesafe trenleri inşaat nedeniyle Braunschweig ve Magdeburg üzerinden gitmeye devam edecek. Bu yolculuk normal güzergâha kıyasla yaklaşık 80 dakika daha uzun sürecek.",
+          "Bazı bölgesel hatlarda tren işletmesine geri dönülürken başka bölümlerde ikame otobüsleri çalışacak. Yolcular, yolculuk tarihine göre güncel tarife ve aktarma bilgilerini kontrol etmeli."
+        ]
+      },
+      "en": {
+        "title": "Hannover–Berlin rail line: Some connections improve in December",
+        "description": "At the timetable change on 13 December, Stendal gains more IC services and the Wolfsburg–Berlin journey becomes shorter.",
+        "category": "Consumer news and offers",
+        "heading": "Main route still diverted due to construction",
+        "paragraphs": [
+          "According to Deutsche Bahn’s 20 November announcement, 9 additional daily train pairs will stop at Stendal. A new connection arrangement at Braunschweig will shorten journeys from Wolfsburg to Berlin by 30 minutes to around 2.5 hours.",
+          "Long-distance trains between Hannover and Berlin will continue to be diverted via Braunschweig and Magdeburg because of construction. This journey remains around 80 minutes longer than the normal route.",
+          "Rail services will resume on some regional sections while replacement buses will continue on others. Passengers should check the current timetable and connections for their travel date."
+        ]
+      },
+      "de": {
+        "title": "Bahnstrecke Hannover–Berlin: Einige Verbindungen werden im Dezember besser",
+        "description": "Zum Fahrplanwechsel am 13. Dezember erhält Stendal mehr IC-Verbindungen und die Reise Wolfsburg–Berlin wird kürzer.",
+        "category": "Verbraucher und Angebote",
+        "heading": "Hauptstrecke bleibt wegen Bauarbeiten umgeleitet",
+        "paragraphs": [
+          "Laut Mitteilung der Deutschen Bahn vom 20. November halten täglich 9 zusätzliche Zugpaare in Stendal. Durch bessere Anschlüsse in Braunschweig verkürzt sich die Fahrt von Wolfsburg nach Berlin um 30 Minuten auf rund 2,5 Stunden.",
+          "Fernzüge zwischen Hannover und Berlin werden wegen der Bauarbeiten weiterhin über Braunschweig und Magdeburg umgeleitet. Die Fahrt dauert weiterhin etwa 80 Minuten länger als auf dem regulären Weg.",
+          "Auf einigen Regionalabschnitten fahren wieder Züge, auf anderen weiterhin Ersatzbusse. Reisende sollten den aktuellen Fahrplan und die Anschlüsse für ihr Reisedatum prüfen."
+        ]
+      }
+    },
+    "erfurt-sophie-marceau-fotoausstellung-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.tagesschau.de/inland/regional/thueringen/ausflug-winter-weihnachten%2Cveranstaltungen-tipps-118.html",
+      "sourceName": "MDR / Tagesschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-31",
+      "city": "Erfurt",
+      "state": "Thüringen",
+      "tr": {
+        "title": "Erfurt’ta Sophie Marceau’nun sinema kariyerine fotoğrafla bakış",
+        "description": "Fransız oyuncuya adanan ücretsiz fotoğraf sergisi 27 Kasım’da açıldı ve 9 Nisan 2027’ye kadar sürecek.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Yaklaşık 60 büyük boy fotoğraf",
+        "paragraphs": [
+          "MDR Thüringen’in 27 Kasım tarihli kültür haberine göre Hessen-Thüringen Tasarruf Bankaları Birliği Erfurt’ta Sophie Marceau’ya yönelik bir fotoğraf sergisi düzenliyor. Sergi, oyuncunun hayatını fotoğraflar üzerinden ele alıyor.",
+          "Yaklaşık 60 büyük boy fotoğrafın bulunduğu serginin adı Sophie Marceau – Ein Leben in Bildern. Ziyaretçilerden giriş ücreti alınmıyor.",
+          "Sergi ilk Advent hafta sonu açılmış olsa da program 9 Nisan 2027’ye kadar devam ediyor. Ziyaret öncesinde organizatörün güncel açılış saatlerine bakılması yararlı."
+        ]
+      },
+      "en": {
+        "title": "Erfurt exhibition looks at Sophie Marceau’s life through photography",
+        "description": "A free photography exhibition devoted to the French actress opened on 27 November and runs until 9 April 2027.",
+        "category": "German entertainment and culture",
+        "heading": "Around 60 large-format photographs",
+        "paragraphs": [
+          "According to MDR Thüringen’s cultural report on 27 November, the Savings Banks Association of Hesse and Thuringia is staging a photography exhibition about Sophie Marceau in Erfurt. It explores the actress’s life through images.",
+          "The exhibition, Sophie Marceau – Ein Leben in Bildern, features around 60 large-format photographs. Admission is free.",
+          "Although the exhibition opened on the first Advent weekend, it continues until 9 April 2027. Visitors may wish to check current opening hours with the organiser before visiting."
+        ]
+      },
+      "de": {
+        "title": "Erfurter Fotoausstellung blickt auf Sophie Marceaus Leben",
+        "description": "Eine kostenlose Fotoausstellung über die französische Schauspielerin wurde am 27. November eröffnet und läuft bis 9. April 2027.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Rund 60 großformatige Fotografien",
+        "paragraphs": [
+          "Laut Kulturbericht von MDR Thüringen vom 27. November veranstaltet der Sparkassen- und Giroverband Hessen-Thüringen in Erfurt eine Fotoausstellung zu Sophie Marceau. Sie beleuchtet das Leben der Schauspielerin anhand von Bildern.",
+          "Die Ausstellung Sophie Marceau – Ein Leben in Bildern umfasst rund 60 großformatige Fotografien. Der Eintritt ist kostenlos.",
+          "Obwohl die Ausstellung am ersten Adventswochenende eröffnet wurde, läuft sie bis 9. April 2027. Vor einem Besuch empfiehlt sich eine Prüfung der aktuellen Öffnungszeiten beim Veranstalter."
+        ]
+      }
+    },
+    "annaberg-weihnachtsstollen-bergwerk-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-06",
+      "source": "https://www.tagesschau.de/video/video-1679086.html",
+      "sourceName": "Tagesschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-27",
+      "city": "Annaberg-Buchholz",
+      "state": "Sachsen",
+      "tr": {
+        "title": "Erzgebirge’de Noel geleneği: Stollen, maden ocağında olgunlaşıyor",
+        "description": "Annaberg-Buchholz’da Noel keki adını hatırlatan sıra dışı bir ortamda, eski maden tünelinde bekletiliyor.",
+        "category": "Kahve Molası",
+        "heading": "Hamur işi ile maden kültürünün buluşması",
+        "paragraphs": [
+          "Tagesschau’nun 6 Kasım tarihli video haberinde Annaberg-Buchholz’daki Noel keki geleneği anlatıldı. Erzgebirge’de bazı Stollen kekleri eski bir maden ocağının yer altındaki tünellerinde olgunlaştırılıyor.",
+          "Bölgede maden geçmişi ile Advent dönemi fırıncılık gelenekleri bu uygulamada bir araya geliyor. Stollen sözcüğü Almancada hem Noel kekini hem de maden tünelini ifade ediyor.",
+          "Bu sezonluk gelenek, Almanya’nın farklı bölgelerindeki Noel hazırlıklarının yalnızca pazarlarla sınırlı olmadığını gösteriyor. Haberin kaynağında uygulamayı gösteren video izlenebilir."
+        ]
+      },
+      "en": {
+        "title": "An Ore Mountains Christmas tradition: Stollen matures in a mine",
+        "description": "In Annaberg-Buchholz, Christmas cake is stored in an unusual setting that recalls its name: an old mine tunnel.",
+        "category": "Coffee Break",
+        "heading": "Baking meets mining heritage",
+        "paragraphs": [
+          "A Tagesschau video report dated 6 November explored the Christmas cake tradition in Annaberg-Buchholz. In the Ore Mountains, some Stollen cakes mature underground in the tunnels of a former mine.",
+          "The practice brings together the region’s mining history and Advent baking traditions. The German word Stollen means both Christmas cake and a mine tunnel.",
+          "This seasonal tradition shows how Christmas preparations across Germany’s regions extend beyond markets. The source report includes video footage of the practice."
+        ]
+      },
+      "de": {
+        "title": "Weihnachtstradition im Erzgebirge: Stollen reift im Bergwerk",
+        "description": "In Annaberg-Buchholz lagert das Weihnachtsgebäck an einem ungewöhnlichen Ort, der an seinen Namen erinnert: einem alten Bergwerksstollen.",
+        "category": "Kaffeepause",
+        "heading": "Backkunst trifft Bergbaugeschichte",
+        "paragraphs": [
+          "Ein Videobericht der Tagesschau vom 6. November stellt die Weihnachtsstollen-Tradition in Annaberg-Buchholz vor. Im Erzgebirge reifen manche Stollen unter Tage in den Gängen eines ehemaligen Bergwerks.",
+          "Dabei verbinden sich Bergbaugeschichte und adventliche Backtraditionen der Region. Das Wort Stollen bezeichnet sowohl das Weihnachtsgebäck als auch einen Gang im Bergwerk.",
+          "Diese saisonale Tradition zeigt, dass Weihnachtsvorbereitungen in Deutschlands Regionen mehr als Weihnachtsmärkte umfassen. Im Quellenbericht ist die Praxis im Video zu sehen."
+        ]
+      }
+    },
+    "deutsches-museum-datong-musikinstrumente-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.deutsches-museum.de/museumsinsel/ausstellung/sonderausstellungen/datong-chinesische-musikinstrumente-auf-grosser-reise",
+      "sourceName": "Deutsches Museum",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-31",
+      "city": "München",
+      "state": "Bayern",
+      "tr": {
+        "title": "Münih’te 100 yıllık Çin enstrümanlarının hikâyesi sergileniyor",
+        "description": "Deutsches Museum’un 26 Kasım’da açtığı Datong sergisi, 1926’da Münih’e bağışlanan 10 müzik aletini bir araya getiriyor.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Müzik aracılığıyla Şanghay ile Münih arasında bağlantı",
+        "paragraphs": [
+          "Müzenin açıklamasına göre Datong müzik topluluğundan Münih’e gelen 10 enstrüman, bağışın 100. yılı vesilesiyle özel bir sergide gösteriliyor. Okarina, flüt ve kanun benzeri telli çalgılar serginin konuları arasında.",
+          "Ziyaretçiler çalgıların yapılışını, işlevlerini ve kültürel anlamlarını öğrenebiliyor. Sergi müzik enstrümanları koleksiyonunun Blick ins Depot bölümünde yer alıyor ve Almanca ile İngilizce metinler sunuyor.",
+          "Serginin 31 Ağustos 2027’ye kadar açık kalması planlanıyor. Ziyaretçiler müzenin güncel giriş koşullarına ve açılış saatlerine kaynak bağlantısından ulaşabilir."
+        ]
+      },
+      "en": {
+        "title": "Munich exhibition tells the story of Chinese instruments donated 100 years ago",
+        "description": "The Datong exhibition opened on 26 November at the Deutsches Museum, bringing together 10 instruments donated to Munich in 1926.",
+        "category": "German entertainment and culture",
+        "heading": "A musical connection between Shanghai and Munich",
+        "paragraphs": [
+          "According to the museum, 10 instruments that came to Munich from the Datong music society are being exhibited to mark the 100th anniversary of the donation. Ocarinas, flutes and zither-like stringed instruments are among the subjects.",
+          "Visitors can learn about how the instruments are made, their functions and cultural significance. The display is in the instrument collection’s Blick ins Depot section, with German and English texts.",
+          "The exhibition is scheduled to run until 31 August 2027. Visitors can check current admission conditions and opening hours through the source link."
+        ]
+      },
+      "de": {
+        "title": "Münchner Ausstellung erzählt die Geschichte vor 100 Jahren geschenkter chinesischer Instrumente",
+        "description": "Die am 26. November eröffnete Datong-Ausstellung im Deutschen Museum versammelt 10 Instrumente, die 1926 nach München geschenkt wurden.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Musikalische Verbindung zwischen Shanghai und München",
+        "paragraphs": [
+          "Laut Museum werden zum 100. Jubiläum der Schenkung 10 Instrumente der Musikgesellschaft Datong in einer Sonderausstellung gezeigt. Okarinas, Flöten und zitherartige Saiteninstrumente gehören zu den Themen.",
+          "Besucher erfahren mehr über Bauweise, Funktionen und kulturelle Bedeutung der Instrumente. Die Schau ist im Bereich Blick ins Depot der Musikinstrumentensammlung untergebracht und bietet deutsche und englische Texte.",
+          "Die Ausstellung soll bis 31. August 2027 laufen. Aktuelle Eintrittsbedingungen und Öffnungszeiten können über die Quellenverknüpfung beim Museum geprüft werden."
+        ]
+      }
+    },
+    "max-planck-halle-hochzitierte-forschung-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-27",
+      "source": "https://www.mpi-halle.mpg.de/887665/2026-11-27-highly-cited-researchers",
+      "sourceName": "Max-Planck-Institut für Mikrostrukturphysik",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "city": "Halle (Saale)",
+      "state": "Sachsen-Anhalt",
+      "tr": {
+        "title": "Halle’den iki Max Planck araştırmacısı uluslararası atıf listesinde",
+        "description": "Mikroyapı Fiziği Enstitüsü direktörleri Xinliang Feng ile Stuart Parkin, 2026 Highly Cited Researchers listesinde yer aldı.",
+        "category": "Bilim ve teknoloji",
+        "heading": "Atıf verileriyle ölçülen bilimsel etki",
+        "paragraphs": [
+          "Enstitü, 27 Kasım tarihli duyurusunda iki direktörünün araştırma yayınlarının atıf performansı nedeniyle uluslararası listede yer aldığını açıkladı. Liste, belirli alanlarda sıklıkla atıf alan yayınların yazarlarını belirliyor.",
+          "Duyuruya göre Max Planck Topluluğu 65 liste kaydıyla araştırma kurumları arasında dünya genelinde sekizinci sırada ve ilk 10’daki tek Alman kuruluşu.",
+          "Atıf ölçütleri bilimsel etkiyi değerlendirme yöntemlerinden biri; tek başına araştırmanın bütün niteliklerini, toplumsal faydayı veya gelecekteki teknolojik sonuçları göstermez."
+        ]
+      },
+      "en": {
+        "title": "Two Max Planck researchers from Halle appear on international citation list",
+        "description": "Microstructure Physics Institute directors Xinliang Feng and Stuart Parkin were named Highly Cited Researchers for 2026.",
+        "category": "Science and technology",
+        "heading": "Scientific influence measured through citations",
+        "paragraphs": [
+          "In its announcement on 27 November, the institute said both directors appeared on the international list because of their publications’ citation performance. The list identifies authors of frequently cited publications in particular fields.",
+          "According to the announcement, the Max Planck Society ranks eighth globally among research institutions with 65 list entries and is the only German organisation in the top 10.",
+          "Citation measures are one way to assess scientific influence; alone, they do not capture every aspect of research quality, social benefit or future technological outcomes."
+        ]
+      },
+      "de": {
+        "title": "Zwei Max-Planck-Forscher aus Halle auf internationaler Zitationsliste",
+        "description": "Die Direktoren des Instituts für Mikrostrukturphysik Xinliang Feng und Stuart Parkin wurden als Highly Cited Researchers 2026 gelistet.",
+        "category": "Wissenschaft und Technik",
+        "heading": "Wissenschaftlicher Einfluss anhand von Zitierungen",
+        "paragraphs": [
+          "In seiner Mitteilung vom 27. November erklärte das Institut, beide Direktoren seien aufgrund der Zitationsleistung ihrer Veröffentlichungen auf der internationalen Liste vertreten. Diese erfasst Verfasser häufig zitierter Veröffentlichungen in einzelnen Fachgebieten.",
+          "Laut Mitteilung liegt die Max-Planck-Gesellschaft mit 65 Listeneinträgen weltweit auf Rang acht unter den Forschungseinrichtungen und ist die einzige deutsche Organisation unter den Top 10.",
+          "Zitationskennzahlen sind eine Möglichkeit, wissenschaftlichen Einfluss zu bewerten. Sie zeigen allein weder sämtliche Qualitätsaspekte der Forschung noch ihren gesellschaftlichen Nutzen oder künftige technologische Ergebnisse."
+        ]
+      }
+    },
+    "erc-synergy-grants-max-planck-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-17",
+      "source": "https://www.mpg.de/27095784/vier-synergy-grants-fuer-max-planck?c=150520",
+      "sourceName": "Max-Planck-Gesellschaft",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Max Planck bağlantılı dört araştırma ekibine yaklaşık 40 milyon avro AB desteği",
+        "description": "17 Kasım’da açıklanan ERC Synergy Grants desteği, farklı disiplinleri bir araya getiren araştırma projelerine verildi.",
+        "category": "Bilim ve teknoloji",
+        "heading": "Arkeolojiden hücre biyolojisine ortak araştırmalar",
+        "paragraphs": [
+          "Max Planck Topluluğuna göre dört uluslararası araştırma ekibinde beş Max Planck araştırmacısı yer alıyor. Projelerin toplamına Avrupa Araştırma Konseyi yaklaşık 40 milyon avro destek sağlayacak.",
+          "Çalışmalardan biri geçmişte gündelik işlerin toplumsal cinsiyetle nasıl ilişkilendirildiğini inceleyecek. Diğerleri proteinlerin elektrik alanlarına tepkisi, beynin iltihaplanma deneyimlerini kaydetmesi ve kas hücrelerinin moleküler işleyişi gibi konuları araştıracak.",
+          "Destek, araştırma sorularının henüz sonuçlandığı anlamına gelmiyor. Disiplinler arası ekipler bu kaynakla çalışmalarını yürütecek ve bulgularını bilimsel süreç içinde değerlendirecek."
+        ]
+      },
+      "en": {
+        "title": "Around 40 million euros in EU funding for four Max Planck-linked research teams",
+        "description": "ERC Synergy Grants announced on 17 November support research projects bringing different disciplines together.",
+        "category": "Science and technology",
+        "heading": "Collaborative research from archaeology to cell biology",
+        "paragraphs": [
+          "According to the Max Planck Society, five Max Planck researchers are involved in four international research teams. The European Research Council will provide around 40 million euros in total funding for the projects.",
+          "One project studies how everyday activities became associated with gender in the past. Others investigate how proteins respond to electric fields, how the brain records experiences of inflammation and how muscle cells function at the molecular level.",
+          "The funding does not mean the research questions have already been answered. Interdisciplinary teams will use the resources to conduct their studies and evaluate findings through the scientific process."
+        ]
+      },
+      "de": {
+        "title": "Rund 40 Millionen Euro EU-Förderung für vier Forschungsteams mit Max-Planck-Beteiligung",
+        "description": "Die am 17. November bekannt gegebenen ERC Synergy Grants unterstützen fachübergreifende Forschungsprojekte.",
+        "category": "Wissenschaft und Technik",
+        "heading": "Gemeinsame Forschung von der Archäologie bis zur Zellbiologie",
+        "paragraphs": [
+          "Nach Angaben der Max-Planck-Gesellschaft sind fünf Max-Planck-Forschende an vier internationalen Forschungsteams beteiligt. Der Europäische Forschungsrat fördert die Projekte insgesamt mit rund 40 Millionen Euro.",
+          "Ein Projekt untersucht, wie alltägliche Tätigkeiten in der Vergangenheit mit Geschlecht verknüpft wurden. Andere erforschen die Reaktion von Proteinen auf elektrische Felder, die Speicherung von Entzündungserfahrungen im Gehirn und die molekulare Arbeitsweise von Muskelzellen.",
+          "Die Förderung bedeutet nicht, dass die Forschungsfragen bereits beantwortet sind. Fachübergreifende Teams werden mit den Mitteln ihre Untersuchungen durchführen und die Ergebnisse im wissenschaftlichen Prozess bewerten."
+        ]
+      }
+    },
+    "bayern-fluss-frei-raum-umweltpreis-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.bund-naturschutz.de/pressemitteilungen/umweltpreis-der-bayerischen-landesstiftung-fuer-verbundprojekt-flussfreiraum",
+      "sourceName": "BUND Naturschutz in Bayern",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "tr": {
+        "title": "Bavyera’da akarsuları yeniden birbirine bağlayan projeye çevre ödülü",
+        "description": "23 Kasım’da Fluss.Frei.Raum ortaklığı Bavyera Eyalet Vakfı’nın çevre ödülünü aldı.",
+        "category": "İyi Haberler",
+        "heading": "Nehir ve derelerin iklim direnci için ortak çalışma",
+        "paragraphs": [
+          "BUND Naturschutz’un 26 Kasım duyurusuna göre ödül WWF Almanya, BUND Naturschutz Bayern, Bavyera Balıkçılık Birliği, Bavyera Kano Birliği ve Rhön-Grabfeld Peyzaj Bakım Birliği ortaklığına verildi.",
+          "Proje iklim değişikliğine daha dirençli akarsu ekosistemleri için artık gerekmeyen bariyerlerin kaldırılması ya da doğaya uyumlu biçimde dönüştürülmesini destekliyor. Böylece parçalanmış su yaşam alanlarının yeniden bağlanması hedefleniyor.",
+          "Bu çalışmalar, akarsuların korunması için çevre kuruluşlarının, balıkçılık ve su sporları temsilcilerinin birlikte hareket edebildiği bir örnek oluşturuyor."
+        ]
+      },
+      "en": {
+        "title": "Bavarian river restoration partnership receives environmental award",
+        "description": "On 23 November the Fluss.Frei.Raum partnership received the Bavarian State Foundation’s environmental prize.",
+        "category": "Good news",
+        "heading": "Cooperation for climate-resilient rivers and streams",
+        "paragraphs": [
+          "According to BUND Naturschutz’s announcement on 26 November, the award went to a partnership of WWF Germany, BUND Naturschutz Bavaria, the Bavarian Fisheries Association, Bavarian Canoe Association and Rhön-Grabfeld Landscape Conservation Association.",
+          "The project supports removing barriers that are no longer needed or redesigning them in a nature-friendly way, helping river ecosystems become more climate-resilient. The aim is to reconnect fragmented aquatic habitats.",
+          "The work illustrates how environmental organisations and representatives of fisheries and water sports can cooperate to protect rivers."
+        ]
+      },
+      "de": {
+        "title": "Bayerisches Projekt für besser vernetzte Fließgewässer erhält Umweltpreis",
+        "description": "Am 23. November erhielt das Verbundprojekt Fluss.Frei.Raum den Umweltpreis der Bayerischen Landesstiftung.",
+        "category": "Gute Nachrichten",
+        "heading": "Gemeinsam für klimaresiliente Bäche und Flüsse",
+        "paragraphs": [
+          "Laut Mitteilung des BUND Naturschutz vom 26. November ging die Auszeichnung an WWF Deutschland, BUND Naturschutz in Bayern, den Landesfischereiverband Bayern, den Bayerischen Kanu-Verband und den Landschaftspflegeverband Rhön-Grabfeld.",
+          "Das Projekt unterstützt den Rückbau nicht mehr benötigter Barrieren oder ihre naturnahe Umgestaltung, damit Fließgewässer klimaresilienter werden. Ziel ist die bessere Vernetzung zerschnittener Gewässerlebensräume.",
+          "Die Arbeit zeigt, wie Naturschutzorganisationen und Vertreter von Fischerei und Wassersport beim Schutz von Fließgewässern zusammenarbeiten können."
+        ]
+      }
     }
   },
   "revisions": {
