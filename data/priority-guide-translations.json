@@ -764,12 +764,12 @@
         "description": "German Anmeldung: register your address within two weeks of moving in; Wohnungsgeberbestätigung, Bürgeramt appointments, documents and Steuer-ID.",
         "badge": "Settling in · 2026",
         "heading": "Anmeldung in Germany: How to Register Your Address",
-        "meta": "Checked against the Federal Registration Act (BMG §§17,19) · 12 November 2026",
-        "intro": "When you move into a home in Germany, the usual rule is to register your address with the local registration authority (<em>Meldebehörde</em> or <em>Bürgeramt</em>) within <strong>two weeks of actually moving in</strong>. The <strong>Wohnungsgeberbestätigung</strong> is one of the key required documents.",
+        "meta": "Last verified: 29 November 2026 — registration/deregistration deadlines, housing confirmation, documents, online registration, temporary stays, children, tax ID and broadcasting contribution",
+        "intro": "When you move into a dwelling in Germany, the usual rule is to register your address with the local registration authority (<em>Meldebehörde</em> or <em>Bürgeramt</em>) within <strong>two weeks of actually moving in</strong>. A <strong>Wohnungsgeberbestätigung</strong> is the housing provider’s confirmation of your move-in. See section 11 for temporary-stay exceptions.",
         "sections": [
           [
             "1. Who needs Anmeldung?",
-            "People moving into a dwelling in Germany generally need address registration. This includes people arriving from abroad and residents changing apartments within Germany. If you move within Germany, registering the new address normally updates the old address without a separate <em>Abmeldung</em>, although specific exceptions exist."
+            "People moving into a dwelling in Germany generally need to register their address. This includes arrivals from abroad and moves within Germany. If you move within Germany, register your new address (Ummeldung). If you leave a dwelling without moving into another dwelling in Germany, section 17(2) BMG requires deregistration (Abmeldung) within two weeks of moving out; you can deregister no earlier than one week before leaving."
           ],
           [
             "2. When does the two-week period begin?",
@@ -777,47 +777,47 @@
           ],
           [
             "3. What is a Wohnungsgeberbestätigung?",
-            "Under §19 BMG, the housing provider (<em>Wohnungsgeber</em>) must confirm the actual move-in. The confirmation usually records the provider's name and address, property address, date of moving in and the residents. The provider may be the landlord, authorised property manager or another authorised person. <strong>A tenancy contract by itself is not always sufficient</strong> for Anmeldung."
+            "Under section 19 BMG, the housing provider or their authorised representative must confirm the move-in within the two-week registration deadline. The confirmation must include the provider’s name and address, the owner’s name if different, actual move-in date, dwelling address and names of the people required to register. If the confirmation is sent electronically to the authority, you can use the reference number provided to you. <strong>The tenancy agreement does not replace the confirmation.</strong> An electronic confirmation or an alternative verification method offered by the authority may be used instead."
           ],
           [
             "If the landlord does not provide the confirmation",
-            "Notify the competent Meldebehörde promptly if the required confirmation is not issued. Registering at an address where you do not genuinely live can have serious legal consequences."
+            "If the confirmation is refused or not provided in time, inform the registration authority without delay under section 19(2) BMG. It is prohibited to offer an address for registration when the person is not actually moving in and does not intend to do so."
           ],
           [
             "4. Documents typically required",
-            "<ul><li>Valid passport or identity document</li><li>Municipal registration form (<em>Meldeschein</em>), if required</li><li>Wohnungsgeberbestätigung</li><li>Documents for family members registering together</li><li>Marriage or birth records where needed</li><li>Power of attorney (<em>Vollmacht</em>) and supporting documents for authorised representatives</li></ul><p>Requirements vary by municipality and may include translations of foreign civil-status documents.</p>"
+            "<ul><li>Valid passport or identity document</li><li>Municipal registration form (<em>Meldeschein</em>), if required</li><li>Wohnungsgeberbestätigung or an accepted electronic reference</li><li>Documents for family members registering together</li><li>Marriage or birth records where needed</li><li>Power of attorney (<em>Vollmacht</em>) and supporting documents for authorised representatives</li></ul><p>Requirements vary by municipality and may include translations of foreign civil-status documents.</p>"
           ],
           [
             "5. How to book an appointment",
-            "Use the online booking service of your city's Bürgeramt or Meldebehörde. Appointments may fill quickly, so check for newly released dates. Book the earliest suitable appointment and keep confirmation of your booking."
+            "Use your municipality’s official appointment booking service. For moves within Germany, the free <a href='https://wohnsitzanmeldung.gov.de/'>online residence registration service</a> is another option where the municipality participates. You need a supported German identity card or eID card with the online ID function enabled, a user account and the AusweisApp. To register as a family, the members must have been registered together and linked in the population register. If you are moving to Germany from abroad for the first time, arrange registration with the local registration authority rather than assuming you can use this online service."
           ],
           [
             "What if there is no appointment within two weeks?",
-            "The legal deadline remains two weeks. Some municipalities may take evidence of timely appointment attempts into account, but this is not an automatic statutory exemption. Keep records of booking attempts and contact the office if necessary."
+            "The normal statutory deadline remains two weeks; a lack of appointments does not automatically extend it. Book the earliest appointment, retain evidence of your attempts and confirmation, and contact the registration authority before the deadline to ask how to proceed."
           ],
           [
             "6. What happens during Anmeldung?",
-            "<ol><li>The clerk verifies identification and the housing provider's confirmation.</li><li>Your address, actual move-in date and personal details are entered in the register.</li><li>Family and civil-status information may be updated where required.</li><li>You receive a <strong>Meldebestätigung</strong> as confirmation.</li></ol>"
+            "<ol><li>The clerk verifies identification and the housing provider's confirmation.</li><li>Your address, actual move-in date and personal details are entered in the register.</li><li>Family and civil-status information may be updated where required.</li><li>You receive a free written or electronic <strong>Meldebestätigung</strong> (official confirmation of registration).</li></ol>"
           ],
           [
             "7. Why keep the Meldebestätigung?",
-            "This certificate proves the address registration. It may be useful for bank accounts, residence permits, employers, school or Kita applications, vehicle matters and contracts. Keep it safely, including a secure digital copy."
+            "The Meldebestätigung under section 24(2) BMG proves your address registration. It is distinct from a Meldebescheinigung that can be requested separately under section 18 BMG. The confirmation may be useful for banking, residence permits, employers, schools, childcare, vehicle matters and contracts. Keep it securely, including a digital copy."
           ],
           [
             "8. Does a Steuer-ID arrive after Anmeldung?",
-            "People registering in Germany for the first time may subsequently receive their personal tax identification number (<em>Steueridentifikationsnummer</em>) by post. If you already received one, moving does not create a new Steuer-ID; the identifier generally remains unchanged for life."
+            "When you first register in Germany, you are automatically assigned a personal tax identification number (<em>Steuer-ID</em>) and notified by post. It remains valid for life, even if you move or marry. If you have not received the notification within three months of first registration, you can request it again from the <a href='https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html'>Federal Central Tax Office (BZSt)</a>."
           ],
           [
             "9. Anmeldung with children",
-            "Special rules under §17 BMG allocate responsibility for the registration of children younger than 16. Prepare children's passports and, where necessary, custody or representation documents. Notify school, Kita, Familienkasse and insurers when the address changes."
+            "Under section 17(3) BMG, for children under 16 the people whose household the child moves into or leaves are responsible for registration or deregistration. A baby born in Germany who lives in the home of its mother or parents does not need a separate Anmeldung. Under section 23(4), family members with the same previous and new address and move-in date may use one registration form. Prepare the children’s identity documents and any required custody evidence. Notify the relevant school, childcare, family-benefit office and health insurer."
           ],
           [
             "10. Can subtenants register an address?",
-            "If you genuinely live at the address and the housing provider confirms the move-in, Anmeldung may also be possible under a subletting agreement (<em>Untermiete</em>). The housing provider can sometimes be the main tenant. A genuine subtenancy must not be confused with a fabricated residence registration."
+            "The general registration requirement also applies if you genuinely move in as a subtenant. The main tenant who provides the dwelling may be the Wohnungsgeber; if they are not the owner, the owner’s name must also appear on the confirmation. Check the terms of your subletting arrangement separately from address registration."
           ],
           [
             "11. Hotels, temporary accommodation and short stays",
-            "Registration requirements may differ for short stays depending on your existing German registration and the length of accommodation. Hotel guest registration is not the same as normal address registration. Ask the local municipality about prolonged temporary accommodation."
+            "A temporary stay is different from moving to Germany to settle. Under section 27(2) BMG, someone already registered in Germany who uses another dwelling for a temporary stay of up to six months need not register there; if they remain beyond six months, they must register within two weeks. For people who normally live abroad and are not registered in Germany, the temporary-stay threshold is three months, with registration required within two weeks after it is exceeded. For someone taking up residence in Germany, the normal two-week rule applies. Under section 29 BMG, hotel stays for more than six months are subject to general registration; someone not yet registered in Germany must register within two weeks once a hotel stay exceeds three months. The separate hotel guest registration for foreign nationals is not a substitute. Special rules apply to certain groups; check your circumstances with the registration authority."
           ],
           [
             "12. Who else needs your new address?",
@@ -825,7 +825,7 @@
           ],
           [
             "13. Does the broadcasting contribution start automatically?",
-            "Registration data may be passed to the Beitragsservice, which may then contact you. If another member of the same household already pays the broadcasting contribution, you may need to provide their account number rather than paying a second time. <a href='/rundfunkbeitrag-nedir-nasil-odenir/' lang='tr' hreflang='tr'>Rundfunkbeitrag guide (Turkish)</a>."
+            "Registration data may be sent to the Beitragsservice, but waiting for a letter can cause delay. Update your existing account or register the dwelling if required. If someone already pays for that same dwelling, give their nine-digit Beitragsnummer; a second payment is not required. See the <a href='https://www.rundfunkbeitrag.de/meldedaten'>official guidance</a> and <a href='https://www.rundfunkbeitrag.de/presse-und-aktuelles/servicethemen/worauf-muessen-sie-bei-einem-umzug-achten'>moving guidance</a>. <a href='/rundfunkbeitrag-nedir-nasil-odenir/' lang='tr' hreflang='tr'>Rundfunkbeitrag guide (Turkish)</a>."
           ],
           [
             "14. Is Anmeldung the same as a residence permit?",
@@ -833,7 +833,7 @@
           ],
           [
             "15. Quick checklist",
-            "<ol><li>Record your actual move-in date.</li><li>Obtain the Wohnungsgeberbestätigung.</li><li>Check the local Bürgeramt's documents.</li><li>Book the earliest available appointment.</li><li>Gather the family's documents.</li><li>Keep your Meldebestätigung.</li><li>Watch for your tax identification number and administrative post.</li><li>Update banks, insurers, vehicle registration and contracts.</li></ol>"
+            "<ol><li>Record your actual move-in date.</li><li>Obtain the Wohnungsgeberbestätigung.</li><li>Check the local Bürgeramt's documents.</li><li>Book the earliest available appointment or register online if eligible.</li><li>Gather the family's documents.</li><li>Keep your Meldebestätigung.</li><li>Watch for your tax identification number and administrative post.</li><li>Update banks, insurers, vehicle registration and contracts.</li></ol>"
           ],
           [
             "Related guides",
@@ -841,7 +841,7 @@
           ],
           [
             "Official sources",
-            "<ul><li><a href='https://www.gesetze-im-internet.de/bmg/__17.html' target='_blank' rel='noopener'>Bundesmeldegesetz §17 — Registration</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__19.html' target='_blank' rel='noopener'>Bundesmeldegesetz §19 — Housing provider confirmation</a></li><li><a href='https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99115005104000' target='_blank' rel='noopener'>Federal service portal — Register residence</a></li></ul><p>Local administrative procedures may differ. Check your city's official Bürgeramt guidance before the appointment.</p>"
+            "<ul><li><a href='https://www.gesetze-im-internet.de/bmg/__17.html' target='_blank' rel='noopener'>Bundesmeldegesetz §17 — Registration</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__19.html' target='_blank' rel='noopener'>Bundesmeldegesetz §19 — Housing provider confirmation</a></li><li><a href='https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99115005104000' target='_blank' rel='noopener'>Federal service portal — Register residence</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__23.html' target='_blank' rel='noopener'>BMG section 23 — Documents and family registration</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__23a.html' target='_blank' rel='noopener'>BMG section 23a — Electronic registration</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__24.html' target='_blank' rel='noopener'>BMG section 24 — Confirmation of registration</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__18.html' target='_blank' rel='noopener'>BMG section 18 — Registration certificate</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__27.html' target='_blank' rel='noopener'>BMG section 27 — Temporary-stay exceptions</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__29.html' target='_blank' rel='noopener'>BMG section 29 — Accommodation and hotels</a></li><li><a href='https://wohnsitzanmeldung.gov.de/haeufig-gestellte-fragen' target='_blank' rel='noopener'>Electronic residence registration — FAQ</a></li><li><a href='https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html' target='_blank' rel='noopener'>BZSt — Tax identification number</a></li><li><a href='https://www.rundfunkbeitrag.de/meldedaten' target='_blank' rel='noopener'>Beitragsservice — Registration data and account number</a></li></ul><p>Local administrative procedures may differ. Check your city's official Bürgeramt guidance before the appointment.</p>"
           ]
         ]
       },
@@ -850,12 +850,12 @@
         "description": "Anmeldung in Deutschland: Zwei-Wochen-Frist ab Einzug, Wohnungsgeberbestätigung, Termin beim Bürgeramt, Meldebestätigung und Steuer-ID.",
         "badge": "Ankommen & Wohnen · 2026",
         "heading": "Anmeldung in Deutschland: So melden Sie Ihren Wohnsitz an",
-        "meta": "Anhand der §§17 und 19 Bundesmeldegesetz geprüft · 12. November 2026",
-        "intro": "Wer in Deutschland eine Wohnung bezieht, muss sich grundsätzlich innerhalb von <strong>zwei Wochen nach dem tatsächlichen Einzug</strong> bei der zuständigen Meldebehörde anmelden. Dafür wird regelmäßig die <strong>Wohnungsgeberbestätigung</strong> benötigt.",
+        "meta": "Zuletzt geprüft: 29. November 2026 — An- und Abmeldefristen, Wohnungsgeberbestätigung, Unterlagen, Online-Anmeldung, vorübergehende Aufenthalte, Kinder, Steuer-ID und Rundfunkbeitrag",
+        "intro": "Wer in Deutschland eine Wohnung bezieht, muss sich grundsätzlich innerhalb von <strong>zwei Wochen nach dem tatsächlichen Einzug</strong> bei der zuständigen Meldebehörde anmelden. Ein wichtiger Nachweis ist die <strong>Wohnungsgeberbestätigung</strong>, mit der der Wohnungsgeber den Einzug bestätigt. Ausnahmen bei vorübergehenden Aufenthalten finden Sie in Abschnitt 11.",
         "sections": [
           [
             "1. Wer muss sich anmelden?",
-            "Wer eine Wohnung bezieht, unterliegt grundsätzlich der Meldepflicht. Dies betrifft sowohl Zuzüge aus dem Ausland als auch Umzüge innerhalb Deutschlands. Bei einem innerdeutschen Umzug wird die bisherige Anschrift im Regelfall mit der Anmeldung beziehungsweise Ummeldung am neuen Wohnort aktualisiert; es bestehen Ausnahmen."
+            "Die Meldepflicht gilt grundsätzlich beim Bezug einer Wohnung, auch bei einem Zuzug aus dem Ausland. Bei einem Umzug innerhalb Deutschlands melden Sie die neue Anschrift an (Ummeldung). Ziehen Sie aus einer Wohnung aus, ohne eine neue Wohnung im Inland zu beziehen, müssen Sie sich gemäß § 17 Abs. 2 BMG spätestens zwei Wochen nach dem Auszug abmelden; frühestens ist dies eine Woche vor dem Auszug möglich."
           ],
           [
             "2. Wann beginnt die Zwei-Wochen-Frist?",
@@ -863,47 +863,47 @@
           ],
           [
             "3. Was ist die Wohnungsgeberbestätigung?",
-            "Nach §19 BMG hat der Wohnungsgeber den Einzug zu bestätigen. Das Dokument enthält üblicherweise Name und Anschrift des Wohnungsgebers, Anschrift der Wohnung, Einzugsdatum und Namen der einziehenden Personen. Die Bestätigung kann etwa durch Vermieter, Hausverwaltung oder andere Berechtigte ausgestellt werden. <strong>Ein Mietvertrag allein ersetzt die Wohnungsgeberbestätigung nicht in jedem Fall.</strong>"
+            "Nach § 19 BMG muss der Wohnungsgeber oder eine von ihm beauftragte Person den Einzug innerhalb der zweiwöchigen Anmeldefrist bestätigen. Die Bestätigung muss Name und Anschrift des Wohnungsgebers, bei abweichendem Eigentümer auch dessen Namen, das tatsächliche Einzugsdatum, die Wohnungsanschrift sowie die Namen der meldepflichtigen Personen enthalten. Bei elektronischer Bestätigung gegenüber der Behörde kann das mitgeteilte Zuordnungsmerkmal verwendet werden. <strong>Der Mietvertrag ersetzt die Bestätigung nicht.</strong> Eine elektronische Bestätigung oder ein von der Behörde angebotenes alternatives Nachweisverfahren ist möglich."
           ],
           [
             "Wenn die Bestätigung nicht ausgestellt wird",
-            "Teilen Sie der zuständigen Meldebehörde rechtzeitig mit, wenn die erforderliche Wohnungsgeberbestätigung nicht erteilt wird. Eine Anmeldung an einer Adresse ohne tatsächlichen Wohnsitz kann erhebliche rechtliche Folgen haben."
+            "Wird die Bestätigung verweigert oder nicht rechtzeitig ausgestellt, informieren Sie die Meldebehörde gemäß § 19 Abs. 2 BMG unverzüglich. Eine Anschrift zur Anmeldung anzubieten, obwohl ein Einzug weder stattfindet noch beabsichtigt ist, ist verboten."
           ],
           [
             "4. Welche Unterlagen werden meistens benötigt?",
-            "<ul><li>Gültiger Reisepass oder Personalausweis</li><li>Kommunales Meldeformular, soweit erforderlich</li><li>Wohnungsgeberbestätigung</li><li>Ausweise beziehungsweise Reisepässe mitziehender Familienmitglieder</li><li>Gegebenenfalls Geburts- und Heiratsurkunden</li><li>Bei Vertretung Vollmacht und weitere Nachweise</li></ul><p>Die konkrete Liste unterscheidet sich zwischen Kommunen; ausländische Personenstandsurkunden können zusätzliche Nachweise oder Übersetzungen erfordern.</p>"
+            "<ul><li>Gültiger Reisepass oder Personalausweis</li><li>Kommunales Meldeformular, soweit erforderlich</li><li>Wohnungsgeberbestätigung oder anerkanntes elektronisches Zuordnungsmerkmal</li><li>Ausweise beziehungsweise Reisepässe mitziehender Familienmitglieder</li><li>Gegebenenfalls Geburts- und Heiratsurkunden</li><li>Bei Vertretung Vollmacht und weitere Nachweise</li></ul><p>Die konkrete Liste unterscheidet sich zwischen Kommunen; ausländische Personenstandsurkunden können zusätzliche Nachweise oder Übersetzungen erfordern.</p>"
           ],
           [
             "5. Wie erhält man einen Termin?",
-            "Nutzen Sie das amtliche Online-Terminportal des Bürgeramts beziehungsweise der Meldebehörde. In größeren Städten können Termine schnell vergeben sein. Suchen Sie früh nach freien Terminen und bewahren Sie die Reservierungsbestätigung auf."
+            "Nutzen Sie das amtliche Terminportal. Bei Umzügen innerhalb Deutschlands kommt auch die kostenlose <a href='https://wohnsitzanmeldung.gov.de/'>elektronische Wohnsitzanmeldung</a> infrage, sofern Ihre Kommune teilnimmt. Sie benötigen einen geeigneten Personalausweis oder eine eID-Karte mit aktivierter Online-Ausweisfunktion, ein Nutzerkonto und die AusweisApp. Bei der Familienanmeldung müssen die Familienangehörigen zuvor gemeinsam gemeldet und im Melderegister miteinander verknüpft gewesen sein. Wenn Sie erstmals aus dem Ausland nach Deutschland ziehen, klären Sie die Anmeldung mit der örtlichen Meldebehörde, statt von der Verfügbarkeit des Online-Dienstes auszugehen."
           ],
           [
             "Wenn innerhalb von zwei Wochen kein Termin frei ist",
-            "Die gesetzliche Frist beträgt weiterhin zwei Wochen. Einzelne Behörden können dokumentierte rechtzeitige Terminbemühungen berücksichtigen; dies ist aber keine automatische gesetzliche Ausnahme. Buchen Sie den frühestmöglichen Termin und kontaktieren Sie bei Bedarf die Behörde."
+            "Die gesetzliche Regelfrist beträgt weiterhin zwei Wochen; fehlende Termine verlängern sie nicht automatisch. Buchen Sie den frühestmöglichen Termin, dokumentieren Sie Ihre Bemühungen und die Terminbestätigung und klären Sie noch vor Fristablauf mit der Meldebehörde das weitere Vorgehen."
           ],
           [
             "6. Was geschieht beim Anmeldungstermin?",
-            "<ol><li>Identitätsdokumente und Wohnungsgeberbestätigung werden geprüft.</li><li>Anschrift, Einzugsdatum und persönliche Daten werden im Melderegister erfasst.</li><li>Erforderliche Familien- oder Personenstandsdaten werden ergänzt.</li><li>Im Anschluss erhalten Sie eine <strong>Meldebestätigung</strong>.</li></ol>"
+            "<ol><li>Identitätsdokumente und Wohnungsgeberbestätigung werden geprüft.</li><li>Anschrift, Einzugsdatum und persönliche Daten werden im Melderegister erfasst.</li><li>Erforderliche Familien- oder Personenstandsdaten werden ergänzt.</li><li>Im Anschluss erhalten Sie kostenlos eine schriftliche oder elektronische <strong>Meldebestätigung</strong>.</li></ol>"
           ],
           [
             "7. Warum sollte man die Meldebestätigung aufbewahren?",
-            "Die Meldebestätigung weist die Registrierung der Wohnanschrift nach. Sie kann bei Banken, Aufenthaltsverfahren, Arbeitgebern, Schule/Kita, Fahrzeugangelegenheiten und Verträgen benötigt werden. Bewahren Sie auch eine gesicherte digitale Kopie auf."
+            "Die Meldebestätigung nach § 24 Abs. 2 BMG weist die Anmeldung nach. Sie ist vom später gesondert beantragbaren Dokument, der Meldebescheinigung nach § 18 BMG, zu unterscheiden. Die Bestätigung kann bei Banken, Aufenthaltsverfahren, Arbeitgebern, Schule/Kita, Fahrzeugangelegenheiten und Verträgen benötigt werden. Bewahren Sie auch eine gesicherte digitale Kopie auf."
           ],
           [
             "8. Kommt nach der Anmeldung die Steuer-ID?",
-            "Bei erstmaliger Anmeldung in Deutschland können die Daten an die Finanzverwaltung weitergeleitet werden, sodass die persönliche <em>Steueridentifikationsnummer</em> später per Post zugestellt wird. Bei einem späteren Umzug wird keine neue Steuer-ID vergeben."
+            "Bei der ersten Anmeldung in Deutschland wird Ihnen automatisch eine persönliche Steueridentifikationsnummer (Steuer-ID) zugeteilt und per Post mitgeteilt. Sie bleibt lebenslang gültig, auch bei Umzug oder Heirat. Wenn Sie innerhalb von drei Monaten nach der ersten Anmeldung keine Mitteilung erhalten haben, können Sie diese beim <a href='https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html'>Bundeszentralamt für Steuern (BZSt)</a> erneut anfordern."
           ],
           [
             "9. Anmeldung mit Kindern",
-            "Für Kinder unter 16 Jahren regelt §17 BMG die Zuständigkeit zur Anmeldung besonders. Bereiten Sie Ausweise und gegebenenfalls Sorgerechts- beziehungsweise Vertretungsnachweise vor. Nach dem Umzug können Adressänderungen bei Schule, Kita, Familienkasse und Krankenkasse erforderlich sein."
+            "Nach § 17 Abs. 3 BMG sind bei Kindern unter 16 Jahren diejenigen für die An- oder Abmeldung zuständig, in deren Wohnung das Kind einzieht oder aus deren Wohnung es auszieht. Ein in Deutschland geborenes Baby, das in die Wohnung seiner Mutter oder Eltern aufgenommen wird, muss nicht gesondert angemeldet werden. Nach § 23 Abs. 4 können Angehörige mit gleicher früherer und neuer Anschrift sowie gleichem Einzugsdatum einen gemeinsamen Meldeschein verwenden. Bereiten Sie Ausweise und gegebenenfalls Sorgerechtsnachweise vor. Informieren Sie Schule, Kita, Familienkasse und Krankenkasse über die geänderte Anschrift."
           ],
           [
             "10. Anmeldung bei Untermiete",
-            "Wenn Sie tatsächlich unter der Anschrift wohnen und der Wohnungsgeber den Einzug bestätigt, kann eine Anmeldung auch bei Untermiete möglich sein. In bestimmten Fällen ist der Hauptmieter Wohnungsgeber. Eine echte Untermiete ist von einer unzulässigen Scheinanmeldung zu unterscheiden."
+            "Auch bei einem tatsächlichen Einzug zur Untermiete gilt die allgemeine Meldepflicht. Der Hauptmieter, der die Wohnung zur Verfügung stellt, kann Wohnungsgeber sein; ist er nicht Eigentümer, ist auch der Name des Eigentümers in der Bestätigung anzugeben. Prüfen Sie die Bedingungen der Untermiete unabhängig von der Anmeldung."
           ],
           [
             "11. Hotel, vorübergehende Unterkunft und Kurzaufenthalt",
-            "Bei vorübergehenden Aufenthalten können abhängig von bestehender Anmeldung und Aufenthaltsdauer Sonderregeln gelten. Die Hotelmeldesystematik ersetzt nicht automatisch die Wohnsitzanmeldung. Fragen Sie bei längeren Zwischenaufenthalten die zuständige Meldebehörde."
+            "Ein vorübergehender Aufenthalt ist von einem Zuzug nach Deutschland zur Wohnsitznahme zu unterscheiden. Nach § 27 Abs. 2 BMG brauchen bereits im Inland gemeldete Personen eine weitere Wohnung bei einem vorübergehenden Aufenthalt von höchstens sechs Monaten nicht anzumelden; bleiben sie länger, ist die Anmeldung binnen zwei Wochen nach Ablauf der sechs Monate erforderlich. Wer gewöhnlich im Ausland wohnt und im Inland nicht gemeldet ist, muss sich bei einem vorübergehenden Aufenthalt nach Ablauf von drei Monaten binnen zwei Wochen anmelden. Bei einem Zuzug zur Wohnsitznahme gilt die reguläre Zwei-Wochen-Frist. Nach § 29 BMG unterliegt eine Hotelunterbringung für länger als sechs Monate der allgemeinen Meldepflicht. Wer im Inland nicht gemeldet ist, muss sich binnen zwei Wochen anmelden, sobald der Hotelaufenthalt drei Monate überschreitet. Die besondere Meldung ausländischer Hotelgäste ersetzt keine Wohnsitzanmeldung. Für bestimmte Gruppen gelten Sonderregeln; klären Sie Ihren Einzelfall mit der Meldebehörde."
           ],
           [
             "12. Wem sollte man die neue Anschrift mitteilen?",
@@ -911,7 +911,7 @@
           ],
           [
             "13. Beginnt der Rundfunkbeitrag automatisch?",
-            "Meldedaten können dem Beitragsservice übermittelt werden, sodass Sie Post erhalten. Wenn bereits eine Person im Haushalt den Rundfunkbeitrag zahlt, kann die bestehende Beitragsnummer angegeben werden, statt eine weitere Zahlung für dieselbe Wohnung einzurichten. <a href='/rundfunkbeitrag-nedir-nasil-odenir/' lang='tr' hreflang='tr'>Rundfunkbeitrag-Ratgeber (Türkisch)</a>."
+            "Meldedaten können dem Beitragsservice übermittelt werden. Warten Sie nicht unbedingt auf dessen Schreiben: Ändern Sie Ihre bisherigen Daten oder melden Sie die Wohnung an, wenn dies erforderlich ist. Zahlt bereits jemand für dieselbe Wohnung, geben Sie dessen neunstellige Beitragsnummer an; eine zweite Zahlung ist nicht nötig. Beachten Sie die <a href='https://www.rundfunkbeitrag.de/meldedaten'>amtlichen Hinweise</a> und die <a href='https://www.rundfunkbeitrag.de/presse-und-aktuelles/servicethemen/worauf-muessen-sie-bei-einem-umzug-achten'>Hinweise zum Umzug</a>. <a href='/rundfunkbeitrag-nedir-nasil-odenir/' lang='tr' hreflang='tr'>Rundfunkbeitrag-Ratgeber (Türkisch)</a>."
           ],
           [
             "14. Ist die Anmeldung ein Aufenthaltstitel?",
@@ -919,7 +919,7 @@
           ],
           [
             "15. Kompakte Checkliste",
-            "<ol><li>Tatsächliches Einzugsdatum notieren.</li><li>Wohnungsgeberbestätigung besorgen.</li><li>Unterlagenliste beim Bürgeramt prüfen.</li><li>Frühestmöglichen Termin buchen.</li><li>Dokumente für die Familie vorbereiten.</li><li>Meldebestätigung sicher aufbewahren.</li><li>Steuer-ID und behördliche Schreiben beachten.</li><li>Adressänderungen bei Banken, Versicherungen, Fahrzeug und Verträgen durchführen.</li></ol>"
+            "<ol><li>Tatsächliches Einzugsdatum notieren.</li><li>Wohnungsgeberbestätigung besorgen.</li><li>Unterlagenliste beim Bürgeramt prüfen.</li><li>Frühestmöglichen Termin buchen oder bei Eignung online anmelden.</li><li>Dokumente für die Familie vorbereiten.</li><li>Meldebestätigung sicher aufbewahren.</li><li>Steuer-ID und behördliche Schreiben beachten.</li><li>Adressänderungen bei Banken, Versicherungen, Fahrzeug und Verträgen durchführen.</li></ol>"
           ],
           [
             "Verwandte Ratgeber",
@@ -927,7 +927,7 @@
           ],
           [
             "Amtliche Quellen",
-            "<ul><li><a href='https://www.gesetze-im-internet.de/bmg/__17.html' target='_blank' rel='noopener'>Bundesmeldegesetz §17 — Meldepflicht</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__19.html' target='_blank' rel='noopener'>Bundesmeldegesetz §19 — Wohnungsgeber</a></li><li><a href='https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99115005104000' target='_blank' rel='noopener'>Bundesportal — Wohnsitz anmelden</a></li></ul><p>Kommunale Verfahren können abweichen. Prüfen Sie die Vorgaben Ihrer örtlichen Meldebehörde.</p>"
+            "<ul><li><a href='https://www.gesetze-im-internet.de/bmg/__17.html' target='_blank' rel='noopener'>Bundesmeldegesetz §17 — Meldepflicht</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__19.html' target='_blank' rel='noopener'>Bundesmeldegesetz §19 — Wohnungsgeber</a></li><li><a href='https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99115005104000' target='_blank' rel='noopener'>Bundesportal — Wohnsitz anmelden</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__23.html' target='_blank' rel='noopener'>§ 23 BMG — Unterlagen und Familienanmeldung</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__23a.html' target='_blank' rel='noopener'>§ 23a BMG — Elektronische Anmeldung</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__24.html' target='_blank' rel='noopener'>§ 24 BMG — Meldebestätigung</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__18.html' target='_blank' rel='noopener'>§ 18 BMG — Meldebescheinigung</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__27.html' target='_blank' rel='noopener'>§ 27 BMG — Ausnahmen</a></li><li><a href='https://www.gesetze-im-internet.de/bmg/__29.html' target='_blank' rel='noopener'>§ 29 BMG — Beherbergungsstätten</a></li><li><a href='https://wohnsitzanmeldung.gov.de/haeufig-gestellte-fragen' target='_blank' rel='noopener'>Elektronische Wohnsitzanmeldung — Häufige Fragen</a></li><li><a href='https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/erneute_mitteilung_der_ID-Nr.html' target='_blank' rel='noopener'>BZSt — Steuer-ID</a></li><li><a href='https://www.rundfunkbeitrag.de/meldedaten' target='_blank' rel='noopener'>Beitragsservice — Meldedaten und Beitragsnummer</a></li></ul><p>Kommunale Verfahren können abweichen. Prüfen Sie die Vorgaben Ihrer örtlichen Meldebehörde.</p>"
           ]
         ]
       }
