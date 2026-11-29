@@ -58,7 +58,7 @@ for(const route of actual){
   }
   const extracted=extractStaticSegments(source);
   const runtime=referencedRuntimeSegments(source);
-  if(route==='haberler'||route.startsWith('haberler/')||revisedNews.has(route)){
+  if(route==='haberler'||revisedNews.has(route)){
     // The archive is built from time-sensitive editorial data on each deployment.
     // Validate every CURRENT extracted segment against a verified translation below;
     // an older catalog inventory is not a stable source-of-truth for this route.

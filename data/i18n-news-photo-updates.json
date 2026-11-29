@@ -1,0 +1,25 @@
+{
+  "haberler/leiharbeit-mindestlohn-eylul-2026": {
+    "removed": [
+      "771cb3f95737578f61e30e13",
+      "0fa8f953ff49d50f005b951e"
+    ],
+    "added": [
+      "536ade6ade98558928d55a72",
+      "0438dd876c8f238673053dcf",
+      "324fddd90d61df7703818fda",
+      "5ff11ab00565916018dd7cfe",
+      "0c232a75717974ce02ccf011"
+    ]
+  },
+  "haberler/pflege-yabanci-calisan-sinir-disi-riski-2026": {
+    "removed": [],
+    "added": [
+      "f7686b4ce2872eb3806ab0f4",
+      "0438dd876c8f238673053dcf",
+      "b0c07a5aeebdc09cde89f62e",
+      "5ff11ab00565916018dd7cfe",
+      "0c232a75717974ce02ccf011"
+    ]
+  }
+}

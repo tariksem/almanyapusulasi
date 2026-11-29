@@ -41,6 +41,7 @@ for(const lang of ['tr','en','de']){
      const refs=[...blocks[0][1].matchAll(/<a href="([^"]+)">([\s\S]*?)<\/a>/g)];
      assert.equal(refs.length,Math.min(3,candidates.length),lang+': related story count '+href);
      assert.equal(new Set(refs.map(r=>r[1])).size,refs.length,lang+': duplicated related story '+href);
+     assert.deepEqual(refs.map(r=>r[1]),candidates.slice(0,3),lang+': related ordering or membership differs '+href);
      for(const r of refs){
       assert.ok(candidates.includes(r[1]),lang+': stale, self, wrong locale or topic related link '+r[1]);
       assert.equal(r[2],titles.get(r[1]),lang+': related story title differs '+r[1]);

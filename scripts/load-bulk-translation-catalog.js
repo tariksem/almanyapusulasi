@@ -6,6 +6,15 @@ module.exports=function loadBulkCatalog(){
   if(!catalog.pages[update.route])throw Error('Unknown citizenship translation route');
   Object.assign(catalog.strings,update.strings);
   catalog.pages[update.route].runtime=update.runtime;
+  // Explicit, source-verified photo substitutions in two existing news routes.
+  // Keep the rest of each frozen translation inventory unchanged.
+  const photoUpdates=JSON.parse(fs.readFileSync('data/i18n-news-photo-updates.json','utf8'));
+  for(const [route,{removed,added}] of Object.entries(photoUpdates)){
+    const page=catalog.pages[route];
+    if(!page||!route.startsWith('haberler/'))throw Error('Unknown photo update route '+route);
+    if(removed.some(id=>!page.segments.includes(id))||added.some(id=>page.segments.includes(id)))throw Error('Unexpected baseline for '+route);
+    page.segments=page.segments.filter(id=>!removed.includes(id)).concat(added);
+  }
   const {routes}=require('./news-retirements.js');
   for(const route of routes){
     if(!catalog.pages[route])throw Error('Retired route absent from frozen baseline: '+route);

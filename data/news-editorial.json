@@ -106,11 +106,11 @@
     "kita-kalite-reformu-2026": {
       "state": "published",
       "category": "Aile & Eğitim",
-      "reviewBy": "2026-11-30",
-      "note": "19.10 resmî yasa taslağı sayfası, 2.9 kabine kararı; ülke çapında yürürlükte zorunluluk değil.",
-      "verifiedOn": "2026-11-12",
-      "legalStatus": "government_bill_not_enacted",
-      "source": "https://www.bmbfsfj.bund.de/bmbfsfj/ministerium/gesetze/gesetz-zur-verbesserung-der-startchancen-von-kindern-und-zur-qualitaetsentwicklung-in-der-kindertagesbetreuung-startchancen-und-qualitaetsentwicklungsgesetz-scqeg--291866"
+      "reviewBy": "2026-12-15",
+      "note": "Bundestag 12 Kasım 2026 kabulü; Bundesrat 20 Kasım 2026 arabuluculuk komitesine başvurdu; henüz yürürlükte genel zorunluluk değil.",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "parliament_passed_not_enacted",
+      "source": "https://www.bundesregierung.de/breg-de/bundesregierung/bundespresseamt/startchancen-kinder-kita-qualitaetsgesetz-2451062"
     },
     "arbeitsrechtspaket-2026-befristung": {
       "state": "published",
@@ -1560,17 +1560,6 @@
       "priority": 12,
       "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-nachrichtendienste-1231530"
     },
-    "finanzbildungsstrategie-bund-kabinett-2026": {
-      "state": "published",
-      "category": "Ekonomi ve cüzdan",
-      "topic": "money",
-      "sourceDate": "2026-11-18",
-      "reviewBy": "2026-12-31",
-      "verifiedOn": "2026-11-29",
-      "legalStatus": "reported_event",
-      "priority": 12,
-      "source": "https://www.bundesregierung.de/breg-de/aktuelles/finanzbildungsstrategie-beschlossen-2461576"
-    },
     "gewalt-gegen-frauen-lagebild-orange-day-2026": {
       "state": "published",
       "category": "Asayiş ve güvenlik",
@@ -1712,6 +1701,51 @@
       "legalStatus": "reported_event",
       "priority": 10,
       "source": "https://www.bund-naturschutz.de/pressemitteilungen/umweltpreis-der-bayerischen-landesstiftung-fuer-verbundprojekt-flussfreiraum"
+    },
+    "brot-fuer-die-welt-advent-2026": {
+      "state": "published",
+      "category": "İyi Haberler",
+      "topic": "good",
+      "sourceDate": "2026-11-29",
+      "reviewBy": "2026-12-24",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 6,
+      "source": "https://www.deutschlandfunk.de/kirchliche-hilfswerke-beginnen-spendenaktionen-zur-weihnachtszeit-100.html",
+      "expiresOn": "2026-12-24"
+    },
+    "bepicolombo-merkur-analog-studie-2026": {
+      "state": "published",
+      "category": "Bilim ve teknoloji",
+      "topic": "tech",
+      "sourceDate": "2026-11-24",
+      "reviewBy": "2026-12-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 7,
+      "source": "https://www.dlr.de/de/aktuelles/nachrichten/2026/laborstudie-mit-merkur-analogmaterial-bereitet-messungen-von-bepicolombo-vor"
+    },
+    "moritzburg-aschenbroedel-ausstellung-2026": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-11-20",
+      "reviewBy": "2026-12-15",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 6,
+      "source": "https://www.tagesschau.de/inland/regional/sachsen/news-ausstellung-schloss-tanzkurse-kostueme%2Caschenbroedel-neuheiten-100.html"
+    },
+    "chemnitz-jutta-mueller-ausstellung-2026": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-11-28",
+      "reviewBy": "2026-12-20",
+      "verifiedOn": "2026-11-29",
+      "legalStatus": "reported_event",
+      "priority": 6,
+      "source": "https://www.tagesschau.de/inland/regional/sachsen/eiskunstlauf-ddr-katharina-witt-ausstellung%2Cjutta-mueller-kultur-news-100.html"
     }
   }
 }

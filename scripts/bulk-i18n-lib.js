@@ -117,7 +117,11 @@ function tokenizeHtml(html,handlers={}){
   return transformed.replace(/<!--APRAW:(\d+)-->/g,(_,index)=>rawBlocks[Number(index)]);
 }
 
+// Generated related-news cards are independently verified against the active
+// three-language portal in validate-news-v3; they are not static source copy.
+const stripGeneratedRelated=html=>html.replace(/<aside data-ap-related="true">[\s\S]*?<\/aside>/g,'');
 function extractStaticSegments(html){
+  html=stripGeneratedRelated(html);
   const segments=[];
   const collector=(value,kind)=>{const text=normalize(value);if(shouldTranslate(text))segments.push({id:segmentId(text),source:text,kind});};
   processJsonLd(html,{collector});
@@ -389,7 +393,7 @@ function translatedHtml(source,{lang,translations,routes}){
     if(!entry||!entry[lang])throw new Error('Missing '+lang+' translation for: '+text.slice(0,120));
     return entry[lang];
   };
-  let html=processJsonLd(source,{translate,lang});
+  let html=processJsonLd(stripGeneratedRelated(source),{translate,lang});
   html=html.replace(/<link\b[^>]*rel\s*=\s*["']alternate["'][^>]*hreflang\s*=\s*["'][^"']+["'][^>]*>\s*/gi,'');
   html=tokenizeHtml(html,{
     text(token){

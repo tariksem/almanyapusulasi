@@ -3920,7 +3920,7 @@
           "Der Bundestagsbeschluss allein bedeutet nicht, dass die neuen Befugnisse bereits gelten. Die bis zum 29. November geprüften amtlichen Quellen bestätigen kein vollständiges Inkrafttreten; Bundesgesetzblatt und weiteres Gesetzgebungsverfahren sind zu beobachten."
         ]
       },
-      "sources": [
+      "additionalSources": [
         {
           "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-finanzkriminalitaet-1231490",
           "name": "Deutscher Bundestag",
@@ -4013,7 +4013,7 @@
           "Kölns Tabellenposition sollte nach Abschluss der übrigen Begegnungen bewertet werden. Vor den für den 29. November angesetzten Partien lässt sich die endgültige Tabelle des Spieltags noch nicht bestimmen."
         ]
       },
-      "sources": [
+      "additionalSources": [
         {
           "url": "https://www.rbb24.de/sport/fussball/ergebnisse-und-tabellen-fussball/bundesliga-maenner.html",
           "name": "rbb24 – Bundesliga Ergebnisse",
@@ -4065,7 +4065,7 @@
           "Das Programm vernetzt Engagementpreise aus ganz Deutschland. Die drei ersten Plätze der Publikumswahl erhielten 10.000, 7.500 und 5.000 Euro; die Feier machte gesellschaftlichen Einsatz in verschiedenen Bereichen sichtbar."
         ]
       },
-      "sources": [
+      "additionalSources": [
         {
           "url": "https://www.deutscher-engagementpreis.de/presse",
           "name": "Deutscher Engagementpreis – Presse",
@@ -4500,7 +4500,7 @@
           "Nach Angaben der Veranstalter waren 10 Fernsehfilme für den Film- und den Publikumspreis nominiert; um den Serienpreis konkurrierten 5 Produktionen. Das Festival zeigt unterschiedliche Erzählformen des deutschsprachigen Fernsehens und Streamings."
         ]
       },
-      "sources": [
+      "additionalSources": [
         {
           "url": "https://presseportal.zdf.de/pressemitteilung/televisionale-2026-sechs-auszeichnungen-fuer-die-zdf-familie",
           "name": "ZDF-Presseportal",
@@ -4549,7 +4549,7 @@
           "Der Indikator bezieht sich auf Menschen im Erwerbsalter, die selbst eingewandert sind. Er entspricht nicht der Arbeitslosenquote und erlaubt für sich genommen keine Aussage über Arbeitsqualität, Arbeitszeiten oder gleiche Bezahlung."
         ]
       },
-      "sources": [
+      "additionalSources": [
         {
           "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html",
           "name": "Destatis – Migration und Integration",
@@ -4599,7 +4599,7 @@
           "Die Zahlen sind bundesweite Durchschnittswerte zu einem bestimmten Stichtag und keine aktuell allgemein gültigen Tarife. Beim Vergleich sollten Verbrauch, Grundpreis, Preisgarantie, Vertragsdauer und jährliche Gesamtkosten berücksichtigt werden."
         ]
       },
-      "sources": [
+      "additionalSources": [
         {
           "url": "https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Monitoringberichte/MonitoringberichtEnergie2026.pdf",
           "name": "Monitoringbericht Energie 2026",
@@ -4648,7 +4648,7 @@
           "Die Strategie ist ein politisches Programm. Sie garantiert weder neue finanzielle Hilfen noch Anlageerträge oder persönliche Gewinne. Entscheidend werden die Umsetzung und der Zugang zu Finanzwissen für unterschiedliche Alters- und Einkommensgruppen sein."
         ]
       },
-      "sources": [
+      "additionalSources": [
         {
           "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskabinett-ergebnisse-2461396",
           "name": "Bundeskabinett – Ergebnisse",
@@ -5288,48 +5288,6 @@
         ]
       }
     },
-    "finanzbildungsstrategie-bund-kabinett-2026": {
-      "format": "report",
-      "published": "2026-11-29",
-      "sourceDate": "2026-11-18",
-      "source": "https://www.bundesregierung.de/breg-de/aktuelles/finanzbildungsstrategie-beschlossen-2461576",
-      "sourceName": "Bundesregierung",
-      "legalStatus": "reported_event",
-      "reviewBy": "2026-12-31",
-      "tr": {
-        "title": "Almanya finansal okuryazarlık stratejisini kabul etti",
-        "description": "Federal kabinenin 18 Kasım’da kabul ettiği strateji, vatandaşların para yönetimi ve finans bilgisine erişimini güçlendirmeyi amaçlıyor.",
-        "category": "Ekonomi ve cüzdan",
-        "heading": "Bütçe planlamasından dijital finans güvenliğine",
-        "paragraphs": [
-          "Strateji 7 çalışma alanı ve hâlihazırda 39 önlem içeriyor. Emeklilik planlaması, aşırı borçlanmanın önlenmesi, bilinçli kredi kullanımı ve dijital finans hizmetleriyle güvenli işlem yapma bunlar arasında.",
-          "Mevcut dijital emeklilik bilgisi, borç danışmanlığına yönelik içerikler ve Bundesbank’ın okul ziyaretleri açıklamada örnek gösterildi. Planın amacı farklı yaş gruplarının finansal konularda daha bilinçli karar alabilmesi.",
-          "2027’den itibaren Federal Maliye Bakanlığı ile Bundesbank’ın yöneteceği bir koordinasyon grubu kurulması planlanıyor. Strateji bir yatırım tavsiyesi veya bireylere garanti edilmiş ödeme değil."
-        ]
-      },
-      "en": {
-        "title": "Germany adopts financial literacy strategy",
-        "description": "The federal cabinet’s strategy of 18 November aims to improve access to financial knowledge and everyday money-management skills.",
-        "category": "Economy and money",
-        "heading": "From household budgeting to digital financial security",
-        "paragraphs": [
-          "The strategy covers 7 areas of action and currently contains 39 measures. These include retirement planning, preventing excessive debt, responsible credit use and safe use of digital financial services.",
-          "The announcement cited existing digital pension information, debt guidance and Bundesbank visits to schools as examples. The aim is to help people of different ages make better-informed financial decisions.",
-          "From 2027 a coordination group led by the Federal Finance Ministry and Bundesbank is planned. The strategy is not investment advice or a guaranteed payment to individuals."
-        ]
-      },
-      "de": {
-        "title": "Deutschland beschließt Strategie für Finanzbildung",
-        "description": "Die am 18. November vom Bundeskabinett beschlossene Strategie soll Finanzwissen und Fähigkeiten im Umgang mit Geld stärken.",
-        "category": "Wirtschaft und Geld",
-        "heading": "Von der Haushaltsplanung bis zur digitalen Finanzsicherheit",
-        "paragraphs": [
-          "Die Strategie umfasst 7 Handlungsfelder und derzeit 39 Maßnahmen. Dazu zählen Altersvorsorge, Überschuldungsprävention, verantwortungsvoller Kreditgebrauch und sicherer Umgang mit digitalen Finanzdienstleistungen.",
-          "Als Beispiele nennt die Mitteilung die digitale Rentenübersicht, Materialien zur Schuldenprävention und Schulbesuche der Bundesbank. Menschen unterschiedlicher Altersgruppen sollen informiertere Finanzentscheidungen treffen können.",
-          "Ab 2027 ist eine Koordinierungsgruppe unter Leitung des Bundesfinanzministeriums und der Bundesbank geplant. Die Strategie ist weder eine Anlageempfehlung noch eine garantierte Auszahlung an Einzelpersonen."
-        ]
-      }
-    },
     "gewalt-gegen-frauen-lagebild-orange-day-2026": {
       "format": "report",
       "published": "2026-11-29",
@@ -5843,6 +5801,182 @@
           "Die Arbeit zeigt, wie Naturschutzorganisationen und Vertreter von Fischerei und Wassersport beim Schutz von Fließgewässern zusammenarbeiten können."
         ]
       }
+    },
+    "brot-fuer-die-welt-advent-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-29",
+      "source": "https://www.deutschlandfunk.de/kirchliche-hilfswerke-beginnen-spendenaktionen-zur-weihnachtszeit-100.html",
+      "sourceName": "Deutschlandfunk",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-24",
+      "tr": {
+        "title": "Advent bağış kampanyası su ve gıda güvenliğine odaklanıyor",
+        "description": "Brot für die Welt, 29 Kasım’da Berlin’de başlayan 68. ülke çapındaki yardım kampanyasında suya erişim, gıda güvenliği ve iklim adaletini öne çıkarıyor.",
+        "category": "İyi Haberler",
+        "heading": "Yerel ortaklarla sürdürülebilir çözümler",
+        "paragraphs": [
+          "Alman Protestan yardım kuruluşu Brot für die Welt, Advent döneminin ilk pazarında Berlin-Schöneberg’deki Apostel-Paulus Kilisesi’nde ülke çapında bağış kampanyasını açtı. Bu yılın teması küresel su ve iklim krizinin insanların geçim kaynakları üzerindeki etkileri.",
+          "Kuruluşun desteklediği projeler arasında Zimbabve’de MeDRA adlı yerel ortağın su ve sanitasyon çalışmaları bulunuyor. Kuruluşun açıklamasına göre kurak bir bölgede 4.000’den fazla kişiye ulaşan proje, kuyuların onarılmasını, güneş enerjili yeni kuyular ile ortak bahçelerin kurulmasını kapsıyor.",
+          "Bağışlar yardım kuruluşunun proje ortaklarının çalışmalarına destek sağlıyor. Kampanya, Noel öncesi dayanışmayı uzun vadeli su ve gıda güvenliği çalışmalarıyla birleştiriyor."
+        ]
+      },
+      "en": {
+        "title": "Advent fundraising campaign focuses on water and food security",
+        "description": "Brot für die Welt’s 68th nationwide campaign, launched in Berlin on 29 November, highlights access to water, food security and climate justice.",
+        "category": "Good news",
+        "heading": "Sustainable solutions with local partners",
+        "paragraphs": [
+          "The German Protestant aid organisation Brot für die Welt opened its nationwide fundraising campaign at the Apostel-Paulus Church in Berlin-Schöneberg on the first Sunday of Advent. This year’s theme addresses the impact of the global water and climate crisis on livelihoods.",
+          "Projects supported by the organisation include work by its local partner MeDRA to improve water and sanitation in Zimbabwe. According to Brot für die Welt, the project reaches more than 4,000 people in a dry region and involves repairing wells, installing new solar-powered wells and creating community gardens.",
+          "Donations support the work of the aid organisation’s project partners. The campaign connects pre-Christmas solidarity with longer-term efforts to improve water and food security."
+        ]
+      },
+      "de": {
+        "title": "Advents-Spendenaktion setzt auf Wasser- und Ernährungssicherheit",
+        "description": "Bei der 68. bundesweiten Aktion von Brot für die Welt, die am 29. November in Berlin startete, stehen Wasserzugang, Ernährungssicherung und Klimagerechtigkeit im Mittelpunkt.",
+        "category": "Gute Nachrichten",
+        "heading": "Nachhaltige Lösungen mit lokalen Partnern",
+        "paragraphs": [
+          "Das evangelische Hilfswerk Brot für die Welt hat am ersten Adventssonntag in der Apostel-Paulus-Kirche in Berlin-Schöneberg seine bundesweite Spendenaktion eröffnet. Das diesjährige Thema behandelt die Folgen der globalen Wasser- und Klimakrise für die Lebensgrundlagen der Menschen.",
+          "Zu den geförderten Projekten gehört die Arbeit der lokalen Partnerorganisation MeDRA für Wasser- und Sanitärversorgung in Simbabwe. Nach Angaben des Hilfswerks erreicht das Projekt in einer trockenen Region mehr als 4.000 Menschen; es umfasst die Sanierung von Brunnen, neue solarbetriebene Brunnen und Gemeinschaftsgärten.",
+          "Die Spenden unterstützen die Arbeit der Projektpartner des Hilfswerks. Die Aktion verbindet vorweihnachtliche Solidarität mit langfristigen Bemühungen um Wasser- und Ernährungssicherheit."
+        ]
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.brot-fuer-die-welt.de/pressemeldung/2026-kraft-zum-leben-schoepfen-eroeffnung-der-bundesweiten-68-aktion-von-brot-fuer-die-welt-in-berlin/",
+          "name": "Brot für die Welt – Pressemitteilung",
+          "date": "2026-11-29",
+          "dateType": "checked"
+        }
+      ]
+    },
+    "bepicolombo-merkur-analog-studie-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-24",
+      "source": "https://www.dlr.de/de/aktuelles/nachrichten/2026/laborstudie-mit-merkur-analogmaterial-bereitet-messungen-von-bepicolombo-vor",
+      "sourceName": "Deutsches Zentrum für Luft- und Raumfahrt",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-15",
+      "tr": {
+        "title": "Merkür’e hazırlık: Münster ve DLR laboratuvarda gezegen yüzeyini taklit etti",
+        "description": "DLR’nin 24 Kasım’da açıkladığı uluslararası araştırma, BepiColombo’nun 2027’de yapması beklenen ölçümlerin değerlendirilmesine hazırlanıyor.",
+        "category": "Bilim ve teknoloji",
+        "heading": "Bir gezegenin bileşimini uzaktan çözmek",
+        "paragraphs": [
+          "Alman Havacılık ve Uzay Merkezi (DLR) ile Münster Üniversitesi, Merkür yüzeyini taklit eden Mercury Y adlı ince bir malzeme geliştirdi. Daha sonra bileşimi açıklanmadan dünya çapındaki laboratuvarlara gönderildi. Araştırmacılar farklı spektroskopik ölçümlerle örneği inceleyerek yöntemlerini karşılaştırabildi.",
+          "Merkür’ün yüzeyi, düşük demir içeriği ve uçucu elementlerin görece yüksek oranı nedeniyle diğer kayalık gökcisimlerinden ayrılıyor. Gerçek yüzeyden Dünya’ya örnek getirilmediği için benzer malzemeler uzaktan gözlemlerin yorumlanmasında önem taşıyor.",
+          "Çalışma, Avrupa Uzay Ajansı ile Japonya’nın uzay ajansının ortak BepiColombo görevinde MERTIS, MIXS ve SIMBIO-SYS araçlarının verilerini birlikte yorumlama yollarını gösteriyor. Laboratuvar araştırması doğrudan Merkür’den alınmış yeni ölçümler değil, gelecekteki gözlemler için hazırlanmış bir prova."
+        ]
+      },
+      "en": {
+        "title": "Preparing for Mercury: Münster and DLR simulate its surface in the laboratory",
+        "description": "International research announced by DLR on 24 November prepares for the analysis of BepiColombo measurements expected in 2027.",
+        "category": "Science and technology",
+        "heading": "Understanding a planet’s composition from a distance",
+        "paragraphs": [
+          "The German Aerospace Center (DLR) and the University of Münster developed a fine material called Mercury Y that mimics Mercury’s surface. It was then sent to laboratories worldwide without disclosing its composition. Researchers could compare their methods by examining the sample with different spectroscopic measurements.",
+          "Mercury’s surface differs from other rocky bodies because of its low iron content and relatively high proportion of volatile elements. As no sample from the actual surface has been brought to Earth, analogue materials are important for interpreting remote observations.",
+          "The study demonstrates ways to interpret data from the MERTIS, MIXS and SIMBIO-SYS instruments together during BepiColombo, a joint mission of the European and Japanese space agencies. The laboratory research is a rehearsal for future observations, not new measurements taken directly on Mercury."
+        ]
+      },
+      "de": {
+        "title": "Vorbereitung auf Merkur: Münster und DLR simulieren die Oberfläche im Labor",
+        "description": "Die am 24. November vom DLR vorgestellte internationale Forschung bereitet die Auswertung der für 2027 erwarteten BepiColombo-Messungen vor.",
+        "category": "Wissenschaft und Technik",
+        "heading": "Die Zusammensetzung eines Planeten aus der Ferne bestimmen",
+        "paragraphs": [
+          "Das Deutsche Zentrum für Luft- und Raumfahrt (DLR) und die Universität Münster entwickelten ein feines Material namens Mercury Y, das die Oberfläche des Merkur nachbildet. Es wurde anschließend ohne Angaben zur Zusammensetzung an Labore weltweit verschickt. Die Forschenden konnten ihre Methoden durch unterschiedliche spektroskopische Messungen der Probe vergleichen.",
+          "Die Merkuroberfläche unterscheidet sich durch ihren geringen Eisengehalt und einen relativ hohen Anteil flüchtiger Elemente von anderen Gesteinskörpern. Da keine echte Oberflächenprobe zur Erde gebracht wurde, sind Analogmaterialien für die Interpretation von Fernerkundungsdaten wichtig.",
+          "Die Studie zeigt Möglichkeiten zur gemeinsamen Auswertung der Instrumentendaten von MERTIS, MIXS und SIMBIO-SYS bei BepiColombo, einer gemeinsamen Mission der europäischen und japanischen Raumfahrtagenturen. Die Laborforschung ist eine Vorbereitung auf künftige Beobachtungen, keine neue direkte Messung am Merkur."
+        ]
+      }
+    },
+    "moritzburg-aschenbroedel-ausstellung-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-20",
+      "source": "https://www.tagesschau.de/inland/regional/sachsen/news-ausstellung-schloss-tanzkurse-kostueme%2Caschenbroedel-neuheiten-100.html",
+      "sourceName": "MDR / Tagesschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-15",
+      "tr": {
+        "title": "Moritzburg’da Külkedisi sergisi dans dersleriyle genişledi",
+        "description": "1973 yapımı Drei Haselnüsse für Aschenbrödel filminin çekim yerlerinden Moritzburg Sarayı’ndaki kış sergisi 20 Kasım’da yeni etkinliklerle açıldı.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Sarayda masal filmi nostaljisi",
+        "paragraphs": [
+          "Moritzburg Sarayı, Alman-Çek ortak yapımı masal filminin dünyasını ziyaretçilere yeniden açtı. Bu yıl orijinal kostüm ve aksesuarların yanı sıra, özel olarak hazırlanmış film kostümleriyle dans dersleri de programda yer alıyor.",
+          "MDR’nin haberine göre çocuklar için ayrı dans etkinlikleri ve yeni kostümler hazırlandı. Ayrıca fındık gravürü, masal okumaları ve tiyatro gibi ailelere yönelik etkinlikler planlanıyor.",
+          "Serginin 28 Şubat 2027’ye kadar sürmesi öngörülüyor. Saray yönetimi 6 Şubat 2027’de filme uygun kostümle gelecek en az 150 ziyaretçiye yönelik bir etkinlik de düzenlemeyi planlıyor. Katılmak isteyenler programı organizatörden kontrol edebilir."
+        ]
+      },
+      "en": {
+        "title": "Moritzburg Cinderella exhibition adds dance lessons",
+        "description": "The winter exhibition at Moritzburg Castle, a filming location of the 1973 film Three Wishes for Cinderella, opened on 20 November with new activities.",
+        "category": "German entertainment and culture",
+        "heading": "Fairy-tale film nostalgia at the castle",
+        "paragraphs": [
+          "Moritzburg Castle has reopened the world of the German-Czech fairy-tale film to visitors. Alongside original costumes and props, this year’s programme includes dance classes in specially recreated film costumes.",
+          "According to MDR, separate dance activities and new costumes have been prepared for children. Hazelnut engraving, fairy-tale readings and theatre are also planned as activities for families.",
+          "The exhibition is scheduled to run until 28 February 2027. The castle management is also planning an event on 6 February 2027 seeking at least 150 visitors dressed in costumes faithful to the film. Those interested can check the programme with the organiser."
+        ]
+      },
+      "de": {
+        "title": "Aschenbrödel-Ausstellung in Moritzburg bietet neue Tanzkurse",
+        "description": "Die Winterausstellung auf Schloss Moritzburg, einem Drehort des Films Drei Haselnüsse für Aschenbrödel von 1973, eröffnete am 20. November mit neuen Angeboten.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Märchenfilm-Nostalgie im Schloss",
+        "paragraphs": [
+          "Schloss Moritzburg öffnet den Besuchern erneut die Welt des deutsch-tschechischen Märchenfilms. Neben Originalkostümen und Requisiten enthält das diesjährige Programm Tanzkurse in eigens nachgeschneiderten Filmkostümen.",
+          "Laut MDR wurden eigene Tanzangebote und neue Kostüme für Kinder vorbereitet. Auch Haselnussgravur, Märchenlesungen und Theater sind als Angebote für Familien geplant.",
+          "Die Ausstellung soll bis zum 28. Februar 2027 laufen. Die Schlossleitung plant außerdem am 6. Februar 2027 eine Veranstaltung mit mindestens 150 Besuchern in möglichst originalgetreuen Kostümen. Interessierte können das Programm beim Veranstalter prüfen."
+        ]
+      }
+    },
+    "chemnitz-jutta-mueller-ausstellung-2026": {
+      "format": "report",
+      "published": "2026-11-29",
+      "sourceDate": "2026-11-28",
+      "source": "https://www.tagesschau.de/inland/regional/sachsen/eiskunstlauf-ddr-katharina-witt-ausstellung%2Cjutta-mueller-kultur-news-100.html",
+      "sourceName": "MDR Kultur / Tagesschau",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-20",
+      "tr": {
+        "title": "Chemnitz’de Jutta Müller’in mirası yeni sergiyle açılıyor",
+        "description": "Schloßbergmuseum, 28 Kasım’dan itibaren artistik buz pateni antrenörü Jutta Müller’in özel arşivinden fotoğraf ve hatıraları sergiliyor.",
+        "category": "Alman magazini ve kültür",
+        "heading": "Spor tarihine kişisel eşyalarla bakış",
+        "paragraphs": [
+          "Chemnitz’deki müze, uluslararası başarılarıyla tanınan antrenörün yaşamını hem sportif hem kişisel yönleriyle anlatıyor. Sergide aile fotoğrafları, gazete kupürleri, patenler ve evindeki bir odanın yeniden oluşturulmuş hâli gibi materyaller yer alıyor.",
+          "Jutta Müller’in çalıştırdığı sporcular arasında Katarina Witt, Anett Pötzsch ve kendi kızı Gabriele Seyfert bulunuyordu. Arşiv, Müller’in 2023’teki ölümünün ardından müzeye bağışlandı ve şehrin spor tarihi açısından önemli bir koleksiyon oluşturdu.",
+          "MDR’nin bildirdiğine göre sergi 29 Mart 2027’ye kadar ziyaret edilebilecek. Organizasyon, yalnızca madalyaları değil, Chemnitz’in uluslararası spor tarihindeki yerini ve antrenörün şehirle bağını da görünür kılıyor."
+        ]
+      },
+      "en": {
+        "title": "Chemnitz opens a new exhibition on Jutta Müller’s legacy",
+        "description": "From 28 November, the Schloßbergmuseum is presenting photographs and memorabilia from the personal archive of figure skating coach Jutta Müller.",
+        "category": "German entertainment and culture",
+        "heading": "Sports history through personal objects",
+        "paragraphs": [
+          "The Chemnitz museum explores the sporting and personal life of the internationally successful coach. Displays include family photographs, newspaper clippings, skates and a reconstruction of a room in her home.",
+          "Jutta Müller coached athletes including Katarina Witt, Anett Pötzsch and her own daughter Gabriele Seyfert. The archive was donated to the museum after Müller’s death in 2023 and constitutes an important collection for the city’s sporting history.",
+          "According to MDR, the exhibition runs until 29 March 2027. It highlights not only medals but also Chemnitz’s place in international sporting history and the coach’s connection with the city."
+        ]
+      },
+      "de": {
+        "title": "Chemnitz zeigt den Nachlass von Jutta Müller in neuer Ausstellung",
+        "description": "Das Schloßbergmuseum präsentiert seit dem 28. November Fotos und Erinnerungsstücke aus dem persönlichen Archiv der Eiskunstlauftrainerin Jutta Müller.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Sportgeschichte anhand persönlicher Gegenstände",
+        "paragraphs": [
+          "Das Chemnitzer Museum beleuchtet das sportliche und persönliche Leben der international erfolgreichen Trainerin. Die Schau enthält Familienfotos, Zeitungsausschnitte, Schlittschuhe und die Nachbildung eines Zimmers ihrer Wohnung.",
+          "Zu Jutta Müllers Schützlingen gehörten Katarina Witt, Anett Pötzsch und ihre eigene Tochter Gabriele Seyfert. Der Nachlass ging nach Müllers Tod 2023 als Schenkung an das Museum und bildet eine bedeutende Sammlung für die Sportgeschichte der Stadt.",
+          "Laut MDR ist die Ausstellung bis 29. März 2027 zu sehen. Sie macht neben den Medaillen auch die Rolle von Chemnitz in der internationalen Sportgeschichte und die Verbundenheit der Trainerin mit der Stadt sichtbar."
+        ]
+      }
     }
   },
   "revisions": {
@@ -5946,10 +6080,58 @@
         "en": "The official records reviewed did not verify enactment or entry into force.",
         "de": "Aus den geprüften amtlichen Unterlagen ließ sich weder der endgültige Gesetzesbeschluss noch das Inkrafttreten bestätigen."
       }
+    ],
+    "kita-kalite-reformu-2026": [
+      {
+        "tr": "Kita kalite reformu: Bundestag 12 Kasım 2026'da kabul etti, Bundesrat 20 Kasım'da arabuluculuk komitesine başvurdu.",
+        "en": "Kita quality reform: The Bundestag passed the bill on 12 November 2026; the Bundesrat sought mediation on 20 November.",
+        "de": "Kita-Qualitätsreform: Der Bundestag beschloss das Gesetz am 12. November 2026, der Bundesrat rief am 20. November den Vermittlungsausschuss an."
+      },
+      {
+        "tr": "Kita kalite reformu arabuluculuk komitesinde",
+        "en": "Kita quality reform goes to mediation",
+        "de": "Kita-Qualitätsreform im Vermittlungsausschuss"
+      },
+      {
+        "tr": "Almanya'da Kita reformu 2026: Yasama sürecinde arabuluculuk",
+        "en": "Germany’s Kita reform 2026: Legislative mediation",
+        "de": "Kita-Reform in Deutschland 2026: Vermittlungsverfahren"
+      },
+      {
+        "tr": "İlk yayın: 2 Eylül 2026 · Resmî durum kontrolü: 29 Kasım 2026",
+        "en": "First published: 2 September 2026 · Official status checked: 29 November 2026",
+        "de": "Erstveröffentlichung: 2. September 2026 · Amtlicher Stand geprüft: 29. November 2026"
+      },
+      {
+        "tr": "29 Kasım 2026 durum notu:",
+        "en": "Status as of 29 November 2026:",
+        "de": "Stand 29. November 2026:"
+      },
+      {
+        "tr": "Bundestag, Startchancen- und Qualitätsentwicklungsgesetz (SCQEG) düzenlemesini 12 Kasım 2026'da kabul etti. Bundesrat 20 Kasım 2026'da arabuluculuk komitesine başvurdu. Yasama süreci devam ediyor; dört yaş değerlendirmesi ve yeni destekler henüz ülke çapında yürürlükte genel zorunluluk değildir.",
+        "en": "The Bundestag passed the Startchancen- und Qualitätsentwicklungsgesetz (SCQEG) on 12 November 2026. The Bundesrat sought mediation on 20 November 2026. Legislation remains in progress; assessment at age four and the new support measures are not yet nationwide obligations in force.",
+        "de": "Der Bundestag beschloss das Startchancen- und Qualitätsentwicklungsgesetz (SCQEG) am 12. November 2026. Der Bundesrat rief am 20. November 2026 den Vermittlungsausschuss an. Das Gesetzgebungsverfahren dauert an; die Erhebung mit vier Jahren und neue Förderungen sind noch keine bundesweit geltenden allgemeinen Pflichten."
+      },
+      {
+        "tr": "Aileler açısından neden önemli?",
+        "en": "Why does it matter for families?",
+        "de": "Warum ist das für Familien wichtig?"
+      },
+      {
+        "tr": "Reform, ailelerin konuştuğu dilden ve kökeninden bağımsız olarak çocukların okula daha iyi hazırlanması için ortak kalite standartları oluşturmayı hedefliyor. Dil desteğinin yanı sıra gelişimin diğer alanları da önem taşıyor.",
+        "en": "The reform aims to create common quality standards to better prepare children for school, regardless of family language or background. Other areas of development matter alongside language support.",
+        "de": "Die Reform soll gemeinsame Qualitätsstandards schaffen, um Kinder unabhängig von Familiensprache und Herkunft besser auf die Schule vorzubereiten. Neben der Sprachförderung sind auch andere Entwicklungsbereiche wichtig."
+      },
+      {
+        "tr": "Bundesregierung — Bundesrat kararı, 20 Kasım 2026",
+        "en": "Federal Government — Bundesrat decision, 20 November 2026",
+        "de": "Bundesregierung — Bundesratsbeschluss vom 20. November 2026"
+      }
     ]
   },
   "revisionVerifiedOn": {
     "strom-netzentgelte-2027": "2026-11-29",
-    "vergi-kindergeld-2027": "2026-11-29"
+    "vergi-kindergeld-2027": "2026-11-29",
+    "kita-kalite-reformu-2026": "2026-11-29"
   }
 }

@@ -1713,19 +1713,6 @@
       },
       "image": "/assets/news/photos/nachrichtendienstrecht-reform-bundestag-2026.jpg"
     },
-    "finanzbildungsstrategie-bund-kabinett-2026": {
-      "file": "KSTBB EFDL Europäischer Finanzführerschein Online-Prüfung 2015.jpg",
-      "author": "Triplec85",
-      "license": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "page": "https://commons.wikimedia.org/wiki/File:KSTBB_EFDL_Europ%C3%A4ischer_Finanzf%C3%BChrerschein_Online-Pr%C3%BCfung_2015.jpg",
-      "alt": "Tauberbischofsheim’da finansal eğitim sınavı, 2015 arşiv fotoğrafı",
-      "altI18n": {
-        "en": "Financial education exam in Tauberbischofsheim, archive photo from 2015",
-        "de": "Finanzbildungsprüfung in Tauberbischofsheim, Archivfoto von 2015"
-      },
-      "image": "/assets/news/photos/finanzbildungsstrategie-bund-kabinett-2026.jpg"
-    },
     "gewalt-gegen-frauen-lagebild-orange-day-2026": {
       "file": "Reichstag 2015 03.jpg",
       "author": "Perituss",
@@ -1881,6 +1868,62 @@
         "de": "Renaturierte Isar in Dingolfing, Symbolfoto; nicht der Standort des ausgezeichneten Projekts"
       },
       "image": "/assets/news/photos/bayern-fluss-frei-raum-umweltpreis-2026.jpg"
+    },
+    "brot-fuer-die-welt-advent-2026": {
+      "file": "Apostel-Paulus-Kirche (Berlin) Altarraum.jpg",
+      "author": "Bodo Kubrak",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Apostel-Paulus-Kirche_(Berlin)_Altarraum.jpg",
+      "image": "/assets/news/photos/brot-fuer-die-welt-advent-2026.jpg",
+      "alt": "Berlin Apostel-Paulus Kilisesi mihrap bölümü, 2013 arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Altar area of Berlin’s Apostel-Paulus Church, 2013 archive photograph",
+        "de": "Altarraum der Berliner Apostel-Paulus-Kirche, Archivfoto von 2013"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "bepicolombo-merkur-analog-studie-2026": {
+      "file": "MercuryGrayscale.jpg",
+      "author": "NeppyDaEnbyALT",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:MercuryGrayscale.jpg",
+      "image": "/assets/news/photos/bepicolombo-merkur-analog-studie-2026.jpg",
+      "alt": "MESSENGER gözlemine dayalı Merkür görüntüsü, BepiColombo ölçümü değildir",
+      "altI18n": {
+        "en": "Grayscale view of Mercury based on MESSENGER imagery, not a BepiColombo measurement",
+        "de": "Graustufenansicht von Merkur auf Basis eines MESSENGER-Bildes, keine BepiColombo-Messung"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "moritzburg-aschenbroedel-ausstellung-2026": {
+      "file": "Schloß Moritzburg 38.JPG",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Schlo%C3%9F_Moritzburg_38.JPG",
+      "image": "/assets/news/photos/moritzburg-aschenbroedel-ausstellung-2026.jpg",
+      "alt": "Saksonya’daki Moritzburg Sarayı, arşiv fotoğrafı",
+      "altI18n": {
+        "en": "Moritzburg Castle in Saxony, archive photograph",
+        "de": "Schloss Moritzburg in Sachsen, Archivfoto"
+      },
+      "licenseVerifiedOn": "2026-11-29"
+    },
+    "chemnitz-jutta-mueller-ausstellung-2026": {
+      "file": "White figure skates 1.jpg",
+      "author": "AnatGutman",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:White_figure_skates_1.jpg",
+      "image": "/assets/news/photos/chemnitz-jutta-mueller-ausstellung-2026.jpg",
+      "alt": "Beyaz artistik buz patenleri, Jutta Müller’e ait olmayan temsili fotoğraf",
+      "altI18n": {
+        "en": "White figure skates, illustrative photograph not of Jutta Müller’s own skates",
+        "de": "Weiße Eiskunstlaufschuhe, Symbolfoto, nicht Jutta Müllers eigene Schlittschuhe"
+      },
+      "licenseVerifiedOn": "2026-11-29"
     }
   }
 }
