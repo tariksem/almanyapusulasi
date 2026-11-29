@@ -49,6 +49,7 @@ module.exports=function loadBulkCatalog(){
   }
   // Language-only corrections of existing segments; no source facts or review dates change.
   const germanCopy = {
+    "Blue Card ile Seyahat: Schengen, Türkiye ve Oturum Kartı Rehberi": "Reisen mit der Blauen Karte EU: Schengen, Türkei und Wiedereinreise",
     "Minijob 2026: Almanya'da 603 Euro sınırı nasıl çalışıyor?": "Minijob 2026: Wie funktioniert die 603-Euro-Grenze in Deutschland?",
     "2026'da Minijob gelir sınırı aylık ortalama": "Die durchschnittliche monatliche Verdienstgrenze für Minijobs beträgt 2026",
     "603 Euro sınırı ne anlama geliyor?": "Was bedeutet die 603-Euro-Grenze?",
