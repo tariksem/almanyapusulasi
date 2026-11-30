@@ -53,7 +53,7 @@ const stepTotal=id=>unitById.get(id).steps.length;
 function progressCount(id){
  const unit=unitById.get(id);
  if(!unit)return 0;
- if(unit.reference){const ref=json(unit.storageKey);return Array.isArray(ref?.completed)?unit.steps.filter(x=>ref.completed.includes(x)).length:0;}
+ if(unit.reference){const ref=json(unit.storageKey)??json(unit.legacyStorageKey);return Array.isArray(ref?.completed)?unit.steps.filter(x=>ref.completed.includes(x)).length:0;}
  return readProgress(id).completed.length;
 }
 function completeUnits(level){return available.filter(u=>u.level===level.toLowerCase()&&progressCount(u.id)===stepTotal(u.id)).length;}

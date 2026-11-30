@@ -53,7 +53,12 @@ export function normalizeReference(input){
   for(const x of list(exercises,'exercises')){
    assert.match(x.id,safeId);exerciseIds.push(x.id);local(x.prompt,x.id+' prompt');local(x.feedback,x.id+' feedback');
    if(x.audio)assert.ok(audioIds.includes(x.audio),x.id+' unknown audio');
-   if(x.optionIds!==undefined){assert.equal(list(x.optionIds,'optionIds').length,list(x.options,'options').length,x.id+' optionIds length');unique(x.optionIds,x.id+' optionIds');x.optionIds.forEach(id=>assert.match(id,safeId));}
+   if(x.options&&!x.optionIds)x.optionIds=x.options.map((_,i)=>'opt-'+String(i+1).padStart(2,'0'));
+   if(x.optionIds!==undefined){assert.equal(list(x.optionIds,'optionIds').length,list(x.options,'options').length,x.id+' optionIds length');unique(x.optionIds,x.id+' optionIds');x.optionIds.forEach(id=>assert.match(id,safeId));
+    x.legacyOptionIds??=[...x.optionIds];list(x.legacyOptionIds,'legacyOptionIds');unique(x.legacyOptionIds,x.id+' legacyOptionIds');x.legacyOptionIds.forEach(id=>assert.match(id,safeId));
+   }
+   if(x.errorTag!==undefined)assert.match(x.errorTag,safeId);
+   if(x.feedbackOnCorrect!==undefined)assert.equal(typeof x.feedbackOnCorrect,'boolean');
   }
  }
  for(const lesson of lessons){

@@ -21,7 +21,7 @@ export function loadCatalog(file=catalogPath){
    assert.ok(source.startsWith(path.dirname(file)+path.sep),'JSON outside catalog directory');
    const data=normalizeReference(JSON.parse(fs.readFileSync(source,'utf8')));
    assert.equal(data.id,u.id);assert.equal(data.level.toLowerCase(),u.level);assert.equal(data.number,u.number);assert.deepEqual(data.title,u.title);
-   return {...u,available,data,steps:data.completionSteps,storageKey:'AP-REF-'+u.id+'-v1',lessonCount:data.lessons.length,audioCount:data.audio.length};
+   return {...u,available,data,steps:data.completionSteps,storageKey:'AP-REF-'+u.id+'-v2',legacyStorageKey:'AP-REF-'+u.id+'-v1',lessonCount:data.lessons.length,audioCount:data.audio.length};
   }
   assert.ok(u.legacy&&pilots[u.id],'Available unit lacks JSON or existing legacy overlay: '+u.id);
   return {...u,available,steps:u.legacy.steps.map(s=>s.id),storageKey:'AP-V18-'+u.id+'-progress',lessonCount:u.legacy.steps.filter(s=>s.type==='lesson').length,audioCount:u.legacy.steps.filter(s=>s.type!=='test').length};
@@ -38,5 +38,5 @@ export function loadCatalog(file=catalogPath){
  return {levels:summaries,units,available:units.filter(u=>u.available)};
 }
 export function runtimeCatalog(catalog){
- return catalog.available.map(u=>({id:u.id,level:u.level,slug:u.slug,steps:u.steps,storageKey:u.storageKey,reference:!!u.data,...(u.data?{aliases:u.data.aliases}:{})}));
+ return catalog.available.map(u=>({id:u.id,level:u.level,slug:u.slug,steps:u.steps,storageKey:u.storageKey,reference:!!u.data,...(u.data?{aliases:u.data.aliases,legacyStorageKey:u.legacyStorageKey}:{})}));
 }

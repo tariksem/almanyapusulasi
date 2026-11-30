@@ -1,22 +1,38 @@
 // Reference-unit interaction. State is local, isolated from V15/V16/V18.
+import {isOpen,answerText,validAnswer,isCorrect,freshState,migrateV1,dueDate,percent} from './assessment.mjs';
 const model=JSON.parse(document.getElementById('ref-model').textContent);
 const {labels,locale,steps,owners,audioOwners,completionSteps,stepKinds,aliases,legacyStorageKeys,completionMessages}=model;
-const key='AP-REF-'+model.id+'-v1';
-const fresh=()=>({version:1,answers:{},checks:{},mistakes:{},completed:[],reviews:{},draft:'',last:steps[0],completedAt:null});
-let state=fresh();
+const key='AP-REF-'+model.id+'-v2',oldKey='AP-REF-'+model.id+'-v1';
+let state=freshState(steps[0]),lastWritten=null,storageBlocked=false;
 const $=(s,p=document)=>p.querySelector(s);
 const $$=(s,p=document)=>[...p.querySelectorAll(s)];
-function storageWarning(){$('[data-ref-storage]').hidden=false}
+function storageWarning(message){const el=$('[data-ref-storage]');if(message)el.textContent=message;el.hidden=false}
+function save(){
+ if(storageBlocked)return;
+ try{
+  if(localStorage.getItem(key)!==lastWritten){storageBlocked=true;storageWarning(labels.storageConflict);return}
+  const payload=JSON.stringify(state);localStorage.setItem(key,payload);lastWritten=payload;
+ }catch{storageWarning()}
+}
 try{
- const saved=JSON.parse(localStorage.getItem(key)||'null');
- if(saved?.version===1&&Array.isArray(saved.completed))state={...fresh(),...saved};
+ lastWritten=localStorage.getItem(key);
+ if(lastWritten!==null){
+  const saved=JSON.parse(lastWritten);
+  if(saved?.version!==2||!Array.isArray(saved.completed))throw Error('Invalid v2 record');
+  state={...freshState(steps[0]),...saved};
+ }else{
+  const raw=localStorage.getItem(oldKey),old=JSON.parse(raw??'null');
+  if(raw!==null){
+   if(old?.version!==1||!Array.isArray(old.completed))throw Error('Invalid v1 record');
+   state=migrateV1(old,model,new Date().toISOString());save();
+  }
+ }
  if(legacyStorageKeys.some(key=>localStorage.getItem(key)))$('[data-ref-legacy]').hidden=false;
-}catch{storageWarning()}
-function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{storageWarning()}}
-function saveLast(id){try{localStorage.setItem('AP-V18-last',JSON.stringify({unit:model.id,step:id}));}catch{storageWarning()}}
+}catch{storageBlocked=true;storageWarning()}
+window.addEventListener('storage',e=>{if(e.key===key&&e.newValue!==lastWritten){storageBlocked=true;storageWarning(labels.storageConflict)}});
+function saveLast(id){if(storageBlocked)return;try{localStorage.setItem('AP-V18-last',JSON.stringify({unit:model.id,step:id}));}catch{storageWarning()}}
 const exam=model.exercises.filter(x=>stepKinds[owners[x.id]]==='test');
 const exercises=new Map(model.exercises.map(x=>[x.id,x]));
-const normalize=x=>String(x??'').normalize('NFC').toLocaleLowerCase('de').replace(/[,.!?;:„“"’']/g,'').trim().replace(/\s+/g,' ');
 const panels=$$('[data-ref-panel]');
 let active=steps[0];
 // Block position is UI-only; no new storage key or completion requirement.
@@ -79,71 +95,106 @@ for(const link of $$('[data-language]'))link.addEventListener('click',()=>{
 const siteHeader=$('.site-header');
 const updateHeader=()=>{if(siteHeader)document.documentElement.style.setProperty('--academy-shell-height',Math.ceil(siteHeader.getBoundingClientRect().height)+'px')};
 if(siteHeader){updateHeader();if(typeof ResizeObserver==='function')new ResizeObserver(updateHeader).observe(siteHeader);window.addEventListener('resize',updateHeader);document.addEventListener('ap:shell-ready',updateHeader)}
-const isOpen=x=>x.type==='role'||x.type==='free';
-function rawValue(field,x){
- if(x.type==='pairs')return $$('[data-pair]',field).map(v=>v.value===''?null:Number(v.value));
- if(x.options&&x.type!=='order'){const r=$('input:checked',field);return r?Number(r.value):null}
- if(x.type==='order')return (state.answers[x.id]?.value||[]);
+const reviewBoxes=$$('[data-review]');
+const reviewItems=day=>model.exercises.filter(q=>model.reviewOwners[q.id]===day);
+const testItem=q=>stepKinds[owners[q.id]]==='test';
+const stamp=()=>new Date().toISOString();
+const fmtDate=at=>new Intl.DateTimeFormat(locale,{dateStyle:'medium'}).format(new Date(at));
+const expected=q=>Array.isArray(q.answer)?q.answer.join(' / '):q.answer;
+const fieldFor=q=>document.getElementById(q.id);
+const stat=(n,d)=>n+' / '+d+' · '+percent(n,d)+'%';
+function snapshot(items){return Object.fromEntries(items.filter(q=>state.answers[q.id]).map(q=>[q.id,structuredClone(state.answers[q.id])]))}
+function rawValue(field,q){
+ if(q.type==='pairs')return $$('[data-pair]',field).map(v=>v.value===''?null:q.optionIds[Number(v.value)]);
+ if(q.options&&q.type!=='order'){const r=$('input:checked',field);return r?r.dataset.optionId:null}
+ if(q.type==='order')return state.answers[q.id]?.value||[];
  return $('[data-ex-input]',field)?.value||'';
 }
-function answerText(x,value){
- if(x.type==='order'||x.type==='pairs')return (value||[]).map(i=>x.options[i]).join(' ');
- if(x.options)return x.options[value]??'';
- return value||'';
+function feedback(field,q,a){
+ const el=$('[data-feedback]',field),examHidden=testItem(q)&&state.testEditing;
+ el.hidden=examHidden||!a?.checked;
+ el.textContent='';el.className='ref-feedback';
+ if(el.hidden)return;
+ if(isOpen(q)){el.textContent=q.feedback;el.classList.add('ref-self-feedback');return}
+ el.classList.add(a.correct?'ref-correct':'ref-wrong');
+ el.textContent=a.correct?(labels.correct+(testItem(q)||q.feedbackOnCorrect?' '+q.feedback+(testItem(q)?' '+labels.answer+': '+expected(q):''):'')):(labels.wrong+' '+q.feedback+' '+labels.answer+': '+expected(q));
 }
-function expected(x){return Array.isArray(x.answer)?x.answer.join(' / '):x.answer}
-function isCorrect(x,value){
- const raw=answerText(x,value);
- if(x.type==='pairs')return value.length===x.answer.length&&value.every((v,i)=>normalize(x.options[v])===normalize(x.answer[i]));
- if(x.type==='order'&&value.length!==x.options.length)return false;
- return (Array.isArray(x.answer)?x.answer:[x.answer]).some(a=>normalize(a)===normalize(raw));
+function renderOrder(field,q,locked=false){
+ const v=Array.isArray(state.answers[q.id]?.value)?state.answers[q.id].value:[];
+ $$('[data-token]',field).forEach(b=>b.disabled=locked||v.includes(b.dataset.optionId));
+ $('[data-reset-order]',field).disabled=locked;
+ $('[data-order-output]',field).textContent=answerText(q,v);
 }
-function feedback(field,x,a){
- const el=$('[data-feedback]',field);el.hidden=!a?.checked;
- if(!a?.checked)return;
- el.className='ref-feedback '+(a.correct?'ref-correct':'ref-wrong');
- el.textContent=a.correct?labels.correct:`${labels.wrong} ${x.feedback} ${labels.answer}: ${expected(x)}`;
+function hydrate(q){
+ const field=fieldFor(q),a=state.answers[q.id];
+ const day=model.reviewOwners[q.id],locked=testItem(q)?!state.testEditing:day?!!state.reviewSessions[day]?.submitted:false;
+ if(q.type==='order')renderOrder(field,q,locked);
+ else if(q.type==='pairs')$$('[data-pair]',field).forEach((v,i)=>{const pos=q.optionIds.indexOf(a?.value?.[i]);v.value=pos<0?'':String(pos);v.disabled=locked});
+ else if(q.options)$$('input[type=radio]',field).forEach(r=>{r.checked=a?.value===r.dataset.optionId;r.disabled=locked});
+ else {const input=$('[data-ex-input]',field);if(input){input.value=a?.value??'';input.disabled=locked;}}
+ if(isOpen(q)){$('[data-self]',field).checked=!!a?.checked;$('[data-self]',field).disabled=locked}
+ const check=$('[data-check-answer]',field);if(check)check.disabled=locked;
+ feedback(field,q,a);
 }
-function changed(field,x,value){
- const prev=state.answers[x.id]||{};
- state.answers[x.id]={...prev,value,checked:false,correct:false};
- // Completion is a historical achievement; redoing a task never deletes it.
- feedback(field,x,state.answers[x.id]);save();refresh();
+function scheduledDone(day,s=state.reviewSessions[day]){return !!state.reviews[day]?.scheduled||!!s?.attempts.some(x=>x.mode==='scheduled')}
+function reviewMode(day,s){const due=dueDate(state.completedAt,day);return scheduledDone(day,s)?'extra':due&&new Date()>=due?'scheduled':'early'}
+function reviewLabel(mode){return labels[mode==='extra'?'extraPractice':mode]}
+function startReview(day,s,mode){
+ const items=reviewItems(day),old=snapshot(items);
+ if(Object.keys(old).length&&!s.submitted)s.archivedDrafts.push({mode:s.mode??'legacy',at:stamp(),answers:old,first:s.first});
+ for(const q of items)delete state.answers[q.id];
+ s.mode=mode;s.startedAt=stamp();s.submitted=false;s.first={};
+ items.forEach(hydrate);save();
 }
-function renderOrder(field,x){
- const v=state.answers[x.id]?.value||[];
- $$('[data-token]',field).forEach(b=>b.disabled=v.includes(Number(b.dataset.token)));
- $('[data-order-output]',field).textContent=answerText(x,v);
+function ensureReview(day){
+ let s=state.reviewSessions[day];
+ if(!s){
+  s=state.reviewSessions[day]={mode:null,startedAt:null,submitted:false,first:{},attempts:[],archivedDrafts:[]};
+  const previous=state.reviews[day];
+  if(previous){s.attempts.push({mode:previous.scheduled?'legacy-scheduled':'legacy-early',at:previous.at,correct:previous.score,total:reviewItems(day).length,firstUnknown:true,answers:snapshot(reviewItems(day))});s.mode=previous.scheduled?'scheduled':'early';s.submitted=true;}
+  if(!previous||!previous.scheduled&&reviewMode(day,s)==='scheduled')startReview(day,s,reviewMode(day,s));
+  else reviewItems(day).forEach(hydrate);
+  save();
+  return s;
+ }
+ if(s.mode==='early'&&reviewMode(day,s)==='scheduled')startReview(day,s,'scheduled');
+ return s;
+}
+function changed(field,q,value){
+ const day=model.reviewOwners[q.id];
+ if(day){const s=ensureReview(day);if(s.submitted)return}
+ if(testItem(q)&&!state.testEditing)return;
+ state.answers[q.id]={...(state.answers[q.id]||{}),value,checked:false,correct:false};
+ if(isOpen(q))$('[data-self]',field).checked=false;
+ feedback(field,q,state.answers[q.id]);save();refresh();
+}
+function recordMistake(q,value,correct){
+ if(!correct){state.mistakes[q.id]={count:(state.mistakes[q.id]?.count||0)+1,value:answerText(q,value),corrected:false,at:stamp()}}
+ else if(state.mistakes[q.id])state.mistakes[q.id].corrected=true;
+}
+function checkAnswer(q,field){
+ const day=model.reviewOwners[q.id];
+ if(day){const s=ensureReview(day);if(s.submitted)return}
+ const value=rawValue(field,q);
+ if(!validAnswer(q,value)){const f=$('[data-feedback]',field);f.hidden=false;f.textContent=labels.missing;f.className='ref-feedback ref-wrong';return}
+ const correct=isCorrect(q,value);
+ state.answers[q.id]={value,checked:true,correct};
+ if(day){const s=state.reviewSessions[day];s.first[q.id]??={value:structuredClone(value),correct,at:stamp()}}
+ else if(!state.legacyUnknown[q.id])state.firstAttempts[q.id]??={value:structuredClone(value),correct,at:stamp()};
+ recordMistake(q,value,correct);feedback(field,q,state.answers[q.id]);save();refresh();
 }
 for(const field of $$('[data-ex]')){
- const x=exercises.get(field.dataset.ex),a=state.answers[x.id];
- if(x.type==='order'){
-  renderOrder(field,x);
-  $$('[data-token]',field).forEach(b=>b.addEventListener('click',()=>{changed(field,x,[...(state.answers[x.id]?.value||[]),Number(b.dataset.token)]);renderOrder(field,x)}));
-  $('[data-reset-order]',field).addEventListener('click',()=>{changed(field,x,[]);renderOrder(field,x)});
- }else if(x.type==='pairs'){
-  $$('[data-pair]',field).forEach((v,i)=>{v.value=a?.value?.[i]??'';v.addEventListener('change',()=>changed(field,x,rawValue(field,x)))})
- }else if(x.options){
-  $$('input[type=radio]',field).forEach(r=>{r.checked=a?.value===Number(r.value);r.addEventListener('change',()=>changed(field,x,Number(r.value)))});
- }else{
-  const input=$('[data-ex-input]',field);
-  if(input){input.value=a?.value||'';input.addEventListener('input',()=>{if(isOpen(x)){const c=$('[data-self]',field);c.checked=false;changed(field,x,input.value)}else changed(field,x,input.value)})}
- }
- if(isOpen(x)){
-  const c=$('[data-self]',field);c.checked=!!a?.checked;
-  c.addEventListener('change',()=>{state.answers[x.id]={value:rawValue(field,x),checked:c.checked,correct:c.checked};save();refresh()});
- }else{
-  feedback(field,x,a);
-  $('[data-check-answer]',field).addEventListener('click',()=>{
-   const value=rawValue(field,x);
-   if(value===null||value===''||Array.isArray(value)&&(value.length!==(x.type==='pairs'?x.answer.length:x.options.length)||value.some(v=>v===null))){const f=$('[data-feedback]',field);f.hidden=false;f.textContent=labels.missing;f.className='ref-feedback ref-wrong';return}
-   const correct=isCorrect(x,value);
-   state.answers[x.id]={value,checked:true,correct};
-   if(!correct){state.mistakes[x.id]={count:(state.mistakes[x.id]?.count||0)+1,value:answerText(x,value),corrected:false,at:new Date().toISOString()}}
-   else if(state.mistakes[x.id])state.mistakes[x.id].corrected=true;
-   feedback(field,x,state.answers[x.id]);save();refresh();
-  });
- }
+ const q=exercises.get(field.dataset.ex);
+ if(q.type==='order'){
+  $$('[data-token]',field).forEach(b=>b.addEventListener('click',()=>{changed(field,q,[...(state.answers[q.id]?.value||[]),b.dataset.optionId]);renderOrder(field,q)}));
+  $('[data-reset-order]',field).addEventListener('click',()=>{changed(field,q,[]);renderOrder(field,q)});
+ }else if(q.type==='pairs')$$('[data-pair]',field).forEach(v=>v.addEventListener('change',()=>changed(field,q,rawValue(field,q))));
+ else if(q.options)$$('input[type=radio]',field).forEach(r=>r.addEventListener('change',()=>changed(field,q,r.dataset.optionId)));
+ else {const input=$('[data-ex-input]',field);if(input)input.addEventListener('input',()=>changed(field,q,input.value))}
+ if(isOpen(q)){
+  const c=$('[data-self]',field);c.addEventListener('change',()=>{state.answers[q.id]={value:rawValue(field,q),checked:c.checked,correct:c.checked};feedback(field,q,state.answers[q.id]);save();refresh()});
+ }else if(!testItem(q))$('[data-check-answer]',field).addEventListener('click',()=>checkAnswer(q,field));
+ hydrate(q);
 }
 for(const c of $$('[data-ref-check]')){
  c.checked=!!state.checks[c.dataset.refCheck];
@@ -155,45 +206,93 @@ function checked(id){return $$('[data-ref-check]',document.getElementById(id)).e
 function sectionAnswers(id){return model.exercises.filter(x=>owners[x.id]===id)}
 function mark(id){
  if(!state.completed.includes(id))state.completed.push(id);
- if(completionSteps.every(x=>state.completed.includes(x))&&!state.completedAt)state.completedAt=new Date().toISOString();
+ if(completionSteps.every(x=>state.completed.includes(x))&&!state.completedAt)state.completedAt=stamp();
  save();refresh();
 }
 for(const button of $$('[data-finish]'))button.addEventListener('click',()=>{
  const id=button.dataset.finish,section=document.getElementById(id),msg=$('[data-finish-status]',section);
- let ok,missing;
- if(stepKinds[id]==='project'){ok=state.draft.trim().length>0&&checked(id);missing=completionMessages[id]}
- else if(stepKinds[id]==='test'){ok=exam.every(q=>state.answers[q.id]?.checked)&&exam.filter(q=>state.answers[q.id]?.correct).length>=model.testPass;missing=labels.needTest}
- else{ok=sectionAnswers(id).every(q=>state.answers[q.id]?.checked)&&checked(id);missing=completionMessages[id]}
- if(ok){mark(id);msg.textContent=labels.done}else msg.textContent=missing;
+ if(stepKinds[id]==='test'){
+  if(!state.testEditing)return;
+  if(!exam.every(q=>validAnswer(q,state.answers[q.id]?.value))){msg.textContent=labels.needTest;return}
+  for(const q of exam){const value=state.answers[q.id].value,correct=isCorrect(q,value);state.answers[q.id]={value,checked:true,correct};recordMistake(q,value,correct)}
+  const correct=exam.filter(q=>state.answers[q.id].correct).length;
+  state.testAttempts.push({at:stamp(),correct,total:exam.length,passThreshold:model.testPass,passed:correct>=model.testPass,answers:snapshot(exam)});
+  state.testEditing=false;exam.forEach(hydrate);mark(id);msg.textContent=labels.done;return;
+ }
+ const ok=stepKinds[id]==='project'?state.draft.trim().length>0&&checked(id):sectionAnswers(id).every(q=>state.answers[q.id]?.checked)&&checked(id);
+ if(ok){mark(id);msg.textContent=labels.done}else msg.textContent=completionMessages[id];
 });
-function dueDate(day){if(!state.completedAt)return null;const d=new Date(state.completedAt);d.setDate(d.getDate()+day);return d}
-for(const review of $$('[data-review]')){
+$('[data-test-retry]').addEventListener('click',()=>{
+ state.testEditing=true;for(const q of exam){const a=state.answers[q.id];if(a)state.answers[q.id]={...a,checked:false,correct:false};hydrate(q)}
+ save();refresh();const first=fieldFor(exam[0]);first.tabIndex=-1;first.focus({preventScroll:true});first.scrollIntoView({block:'start'});
+});
+function refreshOpenReviews(){for(const box of reviewBoxes)if(box.open)ensureReview(Number(box.dataset.review));refresh()}
+for(const review of reviewBoxes){
  const day=Number(review.dataset.review);
+ review.addEventListener('toggle',()=>{if(review.open){ensureReview(day);refresh()}});
+ // If a tab stays open past midnight, reset an early draft before interaction.
+ for(const ev of ['pointerdown','focusin','keydown'])review.addEventListener(ev,()=>{if(review.open){const s=state.reviewSessions[day];if(!s||s.mode==='early'&&reviewMode(day,s)==='scheduled'){ensureReview(day);refresh()}}},true);
+ $('[data-review-retry]',review).addEventListener('click',()=>{const s=ensureReview(day);if(s.submitted)startReview(day,s,reviewMode(day,s));refresh()});
  $('[data-review-finish]',review).addEventListener('click',()=>{
-  const items=$$('[data-ex]',review);const result=$('[data-review-status]',review);
-  if(!items.every(x=>state.answers[x.dataset.ex]?.checked)){result.textContent=model.reviewNeed;return}
-  const due=dueDate(day),now=new Date();
-  state.reviews[day]={at:now.toISOString(),scheduled:!!due&&now>=due,score:items.filter(x=>state.answers[x.dataset.ex]?.correct).length};
-  result.textContent=state.reviews[day].scheduled?labels.done:labels.reviewEarly;save();refresh();
+  const s=ensureReview(day),items=reviewItems(day),result=$('[data-review-status]',review);
+  if(s.submitted)return;
+  if(!items.every(q=>state.answers[q.id]?.checked)){result.textContent=model.reviewNeed;return}
+  const objective=items.filter(q=>!isOpen(q)),correct=objective.filter(q=>s.first[q.id]?.correct).length;
+  s.attempts.push({mode:s.mode,at:stamp(),correct,total:objective.length,first:structuredClone(s.first),answers:snapshot(items)});
+  s.submitted=true;items.forEach(hydrate);save();refresh();
  });
 }
+window.addEventListener('focus',refreshOpenReviews);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshOpenReviews()});
 function refresh(){
  const count=completionSteps.filter(x=>state.completed.includes(x)).length;
  $('[data-ref-progress-label]').textContent=count+' / '+completionSteps.length;$('.ref-progress progress').value=count;
  for(const link of $$('[data-ref-step]')){$('[data-ref-tick]',link).textContent=state.completed.includes(link.dataset.refStep)?'✓':'';link.dataset.complete=String(state.completed.includes(link.dataset.refStep))}
- $('[data-test-score]').textContent=exam.filter(x=>state.answers[x.id]?.correct).length+' / '+exam.length;
- for(const review of $$('[data-review]')){
-  const day=Number(review.dataset.review),date=dueDate(day),done=state.reviews[day]?.scheduled;
-  $('[data-review-date]',review).textContent=date?labels.due+': '+new Intl.DateTimeFormat(locale,{dateStyle:'medium'}).format(date)+(done?' · ✓':''):labels.reviewWait;
+ for(const section of panels.filter(p=>stepKinds[p.id]==='lesson')){
+  const qs=sectionAnswers(section.id).filter(q=>!isOpen(q)),first=qs.filter(q=>state.firstAttempts[q.id]),right=first.filter(q=>state.firstAttempts[q.id].correct).length,unknown=qs.filter(q=>state.legacyUnknown[q.id]).length;
+  const output=$('[data-lesson-result]',section);
+  const parts=[state.completed.includes(section.id)?labels.done:'',first.length?labels.first+': '+stat(right,first.length)+' ('+first.length+'/'+qs.length+' '+labels.coverage+')':unknown?labels.firstUnknown:labels.firstPending,first.length&&unknown?labels.firstUnknown:'',first.length&&percent(right,first.length)<75?labels.recommend:'',sectionAnswers(section.id).some(isOpen)?labels.notCounted:''];
+  output.textContent=parts.filter(Boolean).join(' · ');
+ }
+ const t=state.testAttempts[0],latest=state.testAttempts.at(-1),score=$('[data-test-score]');
+ score.hidden=!t;score.textContent=t?t.correct+' / '+t.total:'';
+ $('[data-test-first]').textContent=t?labels.first+': '+stat(t.correct,t.total):labels.firstPending;
+ $('[data-test-pass]').textContent=t?(t.passed?labels.passed:labels.notPassed+' '+labels.recommend):'';
+ $('[data-test-latest]').textContent=state.testAttempts.length>1?labels.correction+' '+(state.testAttempts.length-1)+': '+stat(latest.correct,latest.total)+' · '+fmtDate(latest.at):'';
+ $('[data-test-legacy]').textContent=state.migration?.legacyTestRecorded?labels.firstUnknown:'';
+ $('[data-test-retry]').hidden=state.testEditing;
+ const testPanel=panels.find(p=>stepKinds[p.id]==='test');$('[data-finish]',testPanel).disabled=!state.testEditing;
+ for(const review of reviewBoxes){
+  const day=Number(review.dataset.review),date=dueDate(state.completedAt,day),s=state.reviewSessions[day],done=scheduledDone(day,s);
+  $('[data-review-date]',review).textContent=date?labels.due+': '+fmtDate(date)+(done?' · ✓':''):labels.reviewWait;
+  $('[data-review-mode]',review).textContent=s?reviewLabel(s.mode)+' · '+(s.submitted?labels.done:labels.reviewFresh):'';
+  $('[data-review-finish]',review).disabled=!!s?.submitted;
+  $('[data-review-retry]',review).hidden=!s?.submitted;
+  $('[data-review-status]',review).textContent=s?.submitted?(s.mode==='early'?labels.reviewEarly:labels.done):'';
+  const history=$('[data-review-history]',review);history.replaceChildren();
+  const attempts=s?.attempts??[];
+  if(attempts.length){const h=document.createElement('strong');h.textContent=labels.reviewHistory;history.append(h);
+   for(const a of attempts){const p=document.createElement('p');const mode=a.mode.replace('legacy-','');p.textContent=reviewLabel(mode)+' · '+fmtDate(a.at)+' · '+(a.firstUnknown?labels.firstUnknown+' ('+a.correct+'/'+a.total+')':labels.first+': '+stat(a.correct,a.total))+(a.firstUnknown||percent(a.correct,a.total)>=75?'':' · '+labels.recommend);history.append(p)}
+  }
  }
  const list=$('[data-errors]');list.replaceChildren();
- for(const [id,m] of Object.entries(state.mistakes)){
-  const q=exercises.get(id);if(!q)continue;
+ const tags=new Set();
+ const mistakes=Object.entries(state.mistakes).sort((a,b)=>Number(!!a[1].corrected)-Number(!!b[1].corrected)||b[1].count-a[1].count);
+ for(const [id,m] of mistakes){
+  const q=exercises.get(id);if(!q||testItem(q)&&state.testEditing)continue;
+  const tag=q.errorTag??'general';tags.add(tag);
   const li=document.createElement('li'),h=document.createElement('strong'),p=document.createElement('p'),a=document.createElement('a');
-  h.textContent=q.prompt+' · '+m.count+'×';p.textContent=m.value+' → '+expected(q)+' · '+(m.corrected?labels.mastered:q.feedback);a.href='#'+id;a.textContent=labels.retry;
+  h.textContent=(model.errorTags[tag]??tag)+' · '+q.prompt+' · '+m.count+'×';p.textContent=m.value+' → '+expected(q)+' · '+(m.corrected?labels.mastered:q.feedback);a.href='#'+id;a.textContent=labels.retry;
   li.append(h,p,a);list.append(li);
  }
  $('[data-errors-empty]').hidden=list.children.length>0;
+ const priority=$('[data-review-priority]');if(priority){
+  const ul=$('[data-priority-list]',priority);ul.replaceChildren();
+  for(const tag of tags){const q=model.exercises.find(q=>model.reviewOwners[q.id]&&q.errorTag===tag&&!scheduledDone(model.reviewOwners[q.id]))??(tags.has(tag)?model.exercises.find(q=>model.reviewOwners[q.id]&&q.errorTag===tag):null);
+   const li=document.createElement('li');if(q){const a=document.createElement('a');a.href='#'+q.id;a.textContent=model.errorTags[tag]??tag;li.append(a)}else li.textContent=model.errorTags[tag]??tag;ul.append(li);
+  }
+  priority.hidden=!ul.children.length;
+ }
 }
 for(const box of $$('[data-ref-audio-panel]')){
  const audio=$('audio',box),error=$('[data-audio-error]',box),rate=$('[data-rate]',box);

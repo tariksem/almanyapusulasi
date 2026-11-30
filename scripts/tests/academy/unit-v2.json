@@ -44,19 +44,23 @@
             "de": "Synthetischer Test 1"
           },
           "options": [
-            "Ja",
-            "Nein"
+            "Nein",
+            "Ja, gern"
           ],
           "optionIds": [
-            "yes",
-            "no"
+            "no",
+            "yes"
           ],
-          "answer": "Ja",
+          "answer": "Ja, gern",
           "feedback": {
             "tr": "Test verisi: Ja.",
             "en": "Fixture data: Ja.",
             "de": "Testdaten: Ja."
-          }
+          },
+          "legacyOptionIds": [
+            "yes",
+            "no"
+          ]
         }
       ],
       "checklist": [
@@ -133,7 +137,11 @@
             "tr": "Test verisi: Ja.",
             "en": "Fixture data: Ja.",
             "de": "Testdaten: Ja."
-          }
+          },
+          "legacyOptionIds": [
+            "yes",
+            "no"
+          ]
         }
       ],
       "checklist": [
@@ -189,7 +197,11 @@
             "tr": "Test verisi: Ja.",
             "en": "Fixture data: Ja.",
             "de": "Testdaten: Ja."
-          }
+          },
+          "legacyOptionIds": [
+            "yes",
+            "no"
+          ]
         }
       ],
       "checklist": [
@@ -224,7 +236,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-2",
@@ -247,7 +263,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-3",
@@ -270,7 +290,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-4",
@@ -293,7 +317,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-5",
@@ -316,7 +344,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-6",
@@ -339,7 +371,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-7",
@@ -362,7 +398,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-8",
@@ -385,7 +425,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-9",
@@ -408,7 +452,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-10",
@@ -431,7 +479,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-11",
@@ -454,7 +506,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     },
     {
       "id": "check-12",
@@ -477,7 +533,11 @@
         "tr": "Test verisi: Ja.",
         "en": "Fixture data: Ja.",
         "de": "Testdaten: Ja."
-      }
+      },
+      "legacyOptionIds": [
+        "yes",
+        "no"
+      ]
     }
   ],
   "reviews": [
@@ -505,7 +565,11 @@
             "tr": "Test verisi: Ja.",
             "en": "Fixture data: Ja.",
             "de": "Testdaten: Ja."
-          }
+          },
+          "legacyOptionIds": [
+            "yes",
+            "no"
+          ]
         }
       ]
     }

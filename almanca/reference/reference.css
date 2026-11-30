@@ -52,3 +52,12 @@
  .ref-block-actions a{flex:1;justify-content:center;text-align:center}
  .ref-block-nav,.ref-first-win{padding:10px}
 }
+
+/* Assessment: completion and first attempts are independent, readable statuses. */
+.ref-assessment{padding:12px 14px;border:1px solid #c6d3e1;background:#f6f8fb;border-radius:9px;margin:12px 0;color:#102a43;overflow-wrap:anywhere}
+.ref-assessment:empty{display:none}
+.ref-assessment p{margin:5px 0}
+.ref-assessment p:empty{display:none}
+.ref-self-feedback{background:#edf4fa;color:#102a43}
+.ref-section [data-test-retry],.ref-review [data-review-retry]{margin:8px 0}
+.ref-section [data-test-result]{scroll-margin-top:calc(var(--academy-shell-height,120px) + 18px)}

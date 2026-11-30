@@ -9,6 +9,7 @@ import os from 'node:os';
 import {loadCatalog,unitRoute} from './catalog.mjs';
 import {normalizeReference} from '../reference/schema.mjs';
 import {renderReference} from '../reference/render.mjs';
+import {migrateV1,isCorrect,validAnswer,dueDate} from '../reference/assessment.mjs';
 import {languages,genreOverrides,pilots,ui} from '../content.mjs';
 const academy=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const root=path.dirname(academy);
@@ -66,6 +67,7 @@ for(const l of languages){
    const model=JSON.parse(html.match(/<script type="application\/json" id="ref-model">(.*?)<\/script>/s)[1]);
    assert.deepEqual(model.completionSteps,unit.steps);assert.equal(model.testPass,ref.testPass);
    assert.deepEqual(model.exercises.map(x=>x.id),exercises.map(x=>x.id));
+   for(const q of model.exercises.filter(q=>q.options)){assert.equal(q.optionIds.length,q.options.length);assert.ok(q.optionIds.every(id=>html.includes('data-option-id="'+id+'"')));}
    assert.deepEqual([...html.matchAll(/data-ex="([^"]+)"/g)].map(m=>m[1]),exercises.map(x=>x.id));
    assert.ok(html.includes('/impressum/')&&html.includes('/privacy/'));
    assert.ok(!html.includes('Mevcut dinleme soruları'));
@@ -121,13 +123,13 @@ try{
  }
  const blockless=structuredClone(d);
  for(const lesson of blockless.lessons)for(const field of ['blocks','firstWin','integrationTask','recall'])delete lesson[field];
- const baseline=JSON.parse(fs.readFileSync(path.join(root,'scripts/tests/academy/no-block-render-sha256.json'),'utf8'));
+ const baseline=JSON.parse(fs.readFileSync(path.join(root,'scripts/tests/academy/no-block-assessment-sha256.json'),'utf8'));
  for(const l of languages){
   const html=renderReference(blockless,l);
   assert.equal(crypto.createHash('sha256').update(html).digest('hex'),baseline[l],l+' blockless renderer changed');
   assert.ok(!html.includes('data-ref-block'));
  }
- console.log('PASS blockless synthetic fixture: exact pre-Package-3 HTML SHA-256 in TR/EN/DE.');
+ console.log('PASS blockless synthetic fixture: no block UI; exact Package 4 assessment HTML in TR/EN/DE (Package 3 baseline retained).');
  // A real v1-shaped document (same input fields as the original v1 JSON);
  // reader populates v2 metadata without modifying the v1 source.
  const v1=structuredClone(d);v1.schemaVersion=1;
@@ -139,19 +141,39 @@ try{
  console.log('PASS schema v1 reader: identical normalized rendering in TR/EN/DE; v2 fixture: 3 lessons, no project, 12 questions (9 pass), 4 required steps; fixture absent from production catalog.');
 }finally{fs.rmSync(temp,{recursive:true,force:true});}
 
-// Reference U01 immutable pre-Package-3 snapshot. The old question objects
-// include IDs, order, answers, options, translations and feedback.
+// Full pre-Package-4 snapshot: reverse only explicitly approved changes and
+// new assessment metadata, then compare entire content and old P3 baseline.
 const protectedData=JSON.parse(fs.readFileSync(path.join(root,'scripts/tests/academy/package3-regression.json'),'utf8'));
+const snapshot4=JSON.parse(fs.readFileSync(path.join(root,'scripts/tests/academy/package4-regression.json'),'utf8'));
 const ref=JSON.parse(fs.readFileSync(path.join(academy,'reference/a1-u01.json'),'utf8'));
-const oldIds=new Set(protectedData.exerciseIds);
-const oldExercises=ref.lessons.flatMap(l=>l.exercises).concat(ref.test,ref.reviews.flatMap(r=>r.exercises)).filter(q=>oldIds.has(q.id));
+const all=d=>d.lessons.flatMap(l=>l.exercises).concat(d.test,d.reviews.flatMap(r=>r.exercises));
 const hashObject=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+const actual=all(ref);
+assert.equal(actual.length,snapshot4.exerciseCount);
+assert.deepEqual(actual.map(q=>q.id),snapshot4.exerciseIds);
+const reconstructed=structuredClone(ref),allowed=snapshot4.allowed;
+const approved={'l03-e08':'Ich bin aus der Türkei.','l04-e08':'Ich verstehe das nicht.','l04-e09':'Bitte sprechen Sie langsamer.','test-11':'Ich kann ein bisschen Deutsch.'};
+for(const q of all(reconstructed)){
+ if(q.options){assert.equal(q.optionIds.length,q.options.length);assert.equal(new Set(q.optionIds).size,q.options.length);assert.deepEqual(q.legacyOptionIds,q.optionIds);}
+ assert.ok(q.errorTag);
+ delete q.optionIds;delete q.legacyOptionIds;delete q.errorTag;
+ if(approved[q.id]){assert.equal(q.answer.at(-1),approved[q.id]);assert.ok(isCorrect(q,approved[q.id]));q.answer.pop();}
+ if(q.id==='l05-e03'){assert.ok(q.feedback.tr.includes('Kairo')&&q.feedback.tr.includes('Cairo'));assert.ok(q.feedbackOnCorrect);delete q.feedbackOnCorrect;q.feedback=allowed[q.id].oldFeedback;assert.ok(isCorrect(q,'Kairo')&&isCorrect(q,'Cairo'));}
+}
+assert.equal(hashObject(reconstructed),snapshot4.sha256,'non-approved content changed');
+const oldExercises=all(reconstructed).filter(q=>protectedData.exerciseIds.includes(q.id));
 assert.deepEqual(oldExercises.map(q=>q.id),protectedData.exerciseIds);
 assert.equal(hashObject(oldExercises),protectedData.exercisesSha256);
 assert.equal(hashObject(ref.audio),protectedData.audioSha256);
 assert.deepEqual(ref.lessons.map(l=>l.id),protectedData.lessonIds);
 assert.equal(hashObject(ref.lessons.map(l=>l.goal)),protectedData.lessonGoalsSha256);
-assert.equal(hashObject(Object.fromEntries(Object.entries(ref).filter(([k])=>k!=='lessons'))),protectedData.protectedUnitSha256);
+assert.equal(hashObject(Object.fromEntries(Object.entries(reconstructed).filter(([k])=>k!=='lessons'))),protectedData.protectedUnitSha256);
 assert.equal(ref.lessons.reduce((n,l)=>n+l.exercises.length,0),57);
 assert.equal(ref.lessons.reduce((n,l)=>n+l.blocks.length,0),21);
-console.log('PASS Package 3: 87 old exercise objects/order, audio metadata, lesson ordering/goals and all other unit fields unchanged; 57 lesson exercises in 21 blocks.');
+const choice=synthetic.data.lessons[0].exercises[0];
+const migrated=migrateV1({version:1,answers:{'start-q':{value:0,checked:true,correct:true}},completed:['start']},{id:synthetic.id,steps:synthetic.steps,completionSteps:synthetic.steps,owners:{'start-q':'start'},stepKinds:{start:'lesson'},exercises:[choice]},'2026-10-01T12:00:00Z');
+assert.equal(migrated.answers['start-q'].value,'yes');assert.equal(choice.optionIds[1],'yes');assert.ok(isCorrect(choice,'yes'));assert.equal(migrated.legacyUnknown['start-q'],true);
+assert.ok(!validAnswer(choice,'missing'));assert.ok(!isCorrect({type:'short',answer:['Köln']},'Koln'));
+for(const day of [1,3,7])assert.equal(dueDate('2026-10-01T12:00:00',day).getDate(),1+day);
+console.log('PASS Package 4 content diff: all 90 IDs/order, full data SHA-256 after reversing only 4 approved answer appends, Kairo note, and assessment metadata; 87 P3 original questions and all audio metadata also unchanged.');
+console.log('PASS stable-option migration after fixture reorder/text edit, accented answer strictness, local calendar dates +1/+3/+7.');
