@@ -151,7 +151,7 @@ try{
     const unit=pilot.find(u=>route.endsWith(u.slug+'/'));
     if(unit)await assertUnit(page,unit);
     if(screenshotDir&&locale==='tr'&&[390,1366].includes(width)){
-     if(unit){await page.locator(unit.data?'[data-ref-step=+unit.steps[0]+]':'[data-step-link=+unit.steps[0]+]').click();await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));}
+     if(unit){await page.locator(unit.data?`[data-ref-step="${unit.steps[0]}"]`:`[data-step-link="${unit.steps[0]}"]`).click();await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));}
      await page.screenshot({path:path.join(screenshotDir,(unit?unit.id:route.endsWith('a1/')?'level':'home')+'-'+width+'.png'),fullPage:false});
     }
    }
