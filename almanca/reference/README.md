@@ -73,20 +73,51 @@ and ordered answers; order has scrambled tokens and expected sentence.
 Cloze/short/dictation/translate/error/form accept listed strings (case and
 punctuation ignored, diacritics preserved). Role/free have model and criteria
 and are self-assessed, not machine-graded.
-Optional `optionIds[]` must parallel options, be unique and stable; the
-renderer emits data-option-id on controls. Existing index-based answer storage
-and scoring intentionally remain unchanged; migration is a separate package.
+`optionIds[]` must parallel options, be unique and stable; the renderer emits
+data-option-id on controls. Always persist IDs in authored JSON (the reader
+supplies positional IDs only for backwards compatibility). `legacyOptionIds[]`
+is the frozen mapping from original v1 indices to stable IDs. Never reorder that
+mapping when editing or moving options. The current options and optionIds may
+move together. `errorTag` is an optional stable topic tag for the error notebook;
+`feedbackOnCorrect` optionally shows an item's explanation on a correct answer.
 
 ## Compatibility
 `schema.mjs` reads v1 without rewriting its file: infers lesson steps from IDs,
 optional project, test and auxiliary steps; supplies original v1 20-minute
 project/test defaults, rounds a 75% pass threshold upward (18 → 14), derives
 an hour range, and reconstructs the five original V18 aliases and read-only
-notice keys. V2 explicitly supplies this metadata. Schema version does not
-change the progress storage format: `AP-REF-<unitId>-v1` retains answers, checks,
-draft, mistakes, completion date and scheduled reviews. V16/V18/Daily German
-data stay intact. Block position follows the scroll/fragment and is not stored or required for completion. Scoring, redoing, local persistence and early-review behavior
-are not changed. New reference units use the same runtime.
+notice keys. V2 explicitly supplies this metadata. Schema version and local record version are independent. Package 4 uses
+`AP-REF-<unitId>-v2` while retaining the original v1 record untouched. The
+catalog reads v2 first, then v1 before migration. V16/V18/Daily German data
+stay intact. Block navigation position remains UI-only.
+
+### Assessment and local storage v2
+- `answers[qid]`: current value, checked, correct. Choices use an option ID;
+  pair/order answers use arrays of IDs; typed answers stay strings.
+- `firstAttempts[qid]`: first valid objective lesson check (value, correct, at),
+  never replaced. Coverage is shown; self-assessment is not scored.
+  `legacyUnknown` flags earlier v1 activity where first results cannot be inferred.
+- `testAttempts[]`: immutable submission snapshots including timestamp,
+  correct/total, threshold, pass and answers. First submission determines
+  the pass result permanently; later submissions are correction attempts.
+  A complete submission marks the test complete irrespective of pass; the
+  user's learning and progress are separate. `testEditing` masks feedback until
+  submission. Corrected answers do not change the initial score.
+- `reviewSessions[day]`: current mode, startedAt, submitted, first checks,
+  dated attempts and archived unsent drafts. The unit completion date anchors
+  local calendar days +1/+3/+7. A scheduled attempt starts with blank answers
+  even after early practice. After a scheduled submission, later attempts are
+  extra practice. Old v1 review metadata remains in `reviews`, readable as
+  legacy results with first score unknown. Reviews score first checks, not
+  corrections; error tags suggest review topics without moving question order.
+- `checks`, `mistakes`, `completed`, `draft`, `last`, `completedAt` carry over.
+  `migration` records source key, date and converted/unmapped indices. The
+  original v1 JSON is never deleted or edited. A conflicting tab or invalid
+  saved record triggers a warning instead of overwriting stored data.
+- All data stays on the device; no server, account, analytics or notifications
+  for assessment. Clearing browser storage or using another device does not
+  synchronize or restore it. Real first attempts cannot be recovered from v1,
+  which stored only latest checks; those historical results are not guessed.
 
 ## Audio
 Five original records are referenced, unchanged; original D01 and D02 are

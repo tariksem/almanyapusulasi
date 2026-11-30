@@ -1,0 +1,125 @@
+{
+  "sha256": "2aaab849a13c6f5b6cf3ed8b3d1fc36772221bb32acfe5c56311b5667071ae84",
+  "exerciseCount": 90,
+  "exerciseIds": [
+    "l01-e01",
+    "l01-e02",
+    "l01-e03",
+    "l01-e04",
+    "l01-e05",
+    "l01-e06",
+    "l01-e07",
+    "l01-e08",
+    "l01-e09",
+    "l02-e01",
+    "l02-e02",
+    "l02-e03",
+    "l02-e04",
+    "l02-e05",
+    "l02-e06",
+    "l02-e07",
+    "l02-e08",
+    "l02-e09",
+    "l03-e01",
+    "l03-e02",
+    "l03-e03",
+    "l03-e04",
+    "l03-e05",
+    "l03-e06",
+    "l03-e07",
+    "l03-e08",
+    "l03-e09",
+    "l03-e10",
+    "l03-e11",
+    "l03-e12",
+    "l04-e01",
+    "l04-e02",
+    "l04-e03",
+    "l04-e04",
+    "l04-e05",
+    "l04-e06",
+    "l04-e07",
+    "l04-e08",
+    "l04-e09",
+    "l05-e01",
+    "l05-e02",
+    "l05-e03",
+    "l05-e04",
+    "l05-e05",
+    "l05-e06",
+    "l05-e07",
+    "l05-e08",
+    "l05-e09",
+    "l06-e01",
+    "l06-e02",
+    "l06-e03",
+    "l06-e04",
+    "l06-e05",
+    "l06-e06",
+    "l06-e07",
+    "l06-e08",
+    "l06-e09",
+    "test-01",
+    "test-02",
+    "test-03",
+    "test-04",
+    "test-05",
+    "test-06",
+    "test-07",
+    "test-08",
+    "test-09",
+    "test-10",
+    "test-11",
+    "test-12",
+    "test-13",
+    "test-14",
+    "test-15",
+    "test-16",
+    "test-17",
+    "test-18",
+    "r1-01",
+    "r1-02",
+    "r1-03",
+    "r1-04",
+    "r1-05",
+    "r3-01",
+    "r3-02",
+    "r3-03",
+    "r3-04",
+    "r3-05",
+    "r7-01",
+    "r7-02",
+    "r7-03",
+    "r7-04",
+    "r7-05"
+  ],
+  "allowed": {
+    "l03-e08": {
+      "answerAdded": [
+        "Ich bin aus der Türkei."
+      ]
+    },
+    "l04-e08": {
+      "answerAdded": [
+        "Ich verstehe das nicht."
+      ]
+    },
+    "l04-e09": {
+      "answerAdded": [
+        "Bitte sprechen Sie langsamer."
+      ]
+    },
+    "l05-e03": {
+      "oldFeedback": {
+        "tr": "Sara’nın doğum yeri Kairo (Cairo da kabul edilir), Bonn ise şu anda yaşadığı şehirdir.",
+        "en": "Sara’s birthplace is Kairo (Cairo is also accepted), whereas Bonn is where she currently lives.",
+        "de": "Saras Geburtsort ist Kairo (Cairo wird ebenfalls akzeptiert), während Bonn ihr jetziger Wohnort ist."
+      }
+    },
+    "test-11": {
+      "answerAdded": [
+        "Ich kann ein bisschen Deutsch."
+      ]
+    }
+  }
+}

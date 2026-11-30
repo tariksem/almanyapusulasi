@@ -210,7 +210,18 @@
               "en": "Formal farewell",
               "de": "Formeller Abschied"
             }
-          ]
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "greeting"
         },
         {
           "type": "choice",
@@ -230,7 +241,18 @@
             "Guten Tag!",
             "Tschüss!"
           ],
-          "id": "l01-e02"
+          "id": "l01-e02",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "greeting"
         },
         {
           "type": "choice",
@@ -251,7 +273,18 @@
             "Guten Abend!"
           ],
           "audio": "old-d01",
-          "id": "l01-e03"
+          "id": "l01-e03",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "greeting"
         },
         {
           "type": "truefalse",
@@ -271,7 +304,16 @@
             "Falsch"
           ],
           "audio": "class",
-          "id": "l01-e04"
+          "id": "l01-e04",
+          "optionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "errorTag": "greeting"
         },
         {
           "type": "cloze",
@@ -288,7 +330,8 @@
             "en": "The formal question is Wie geht es Ihnen?; fill the gap with Ihnen, not Sie.",
             "de": "Die formelle Frage lautet Wie geht es Ihnen?; in die Lücke gehört Ihnen, nicht Sie."
           },
-          "id": "l01-e05"
+          "id": "l01-e05",
+          "errorTag": "formal"
         },
         {
           "type": "order",
@@ -309,7 +352,20 @@
             "Danke,",
             "Ihnen?"
           ],
-          "id": "l01-e06"
+          "id": "l01-e06",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "errorTag": "greeting"
         },
         {
           "type": "dialogue",
@@ -329,7 +385,18 @@
             "Tschüss!",
             "Guten Abend!"
           ],
-          "id": "l01-e07"
+          "id": "l01-e07",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "greeting"
         },
         {
           "type": "dictation",
@@ -347,7 +414,8 @@
             "de": "Merves erste Begrüßung in D01 lautet Guten Morgen; Bis morgen am Ende ist eine andere Wendung."
           },
           "audio": "old-d01",
-          "id": "l01-e08"
+          "id": "l01-e08",
+          "errorTag": "greeting"
         },
         {
           "type": "translate",
@@ -364,7 +432,8 @@
             "en": "The expected formal goodbye is Auf Wiedersehen; Guten Tag is a greeting, not a farewell.",
             "de": "Die erwartete formelle Abschiedsformel lautet Auf Wiedersehen; Guten Tag sagt man zur Begrüßung, nicht zum Abschied."
           },
-          "id": "l01-e09"
+          "id": "l01-e09",
+          "errorTag": "greeting"
         }
       ],
       "audio": [
@@ -734,7 +803,18 @@
             "Bonn"
           ],
           "audio": "old-d02",
-          "id": "l02-e01"
+          "id": "l02-e01",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "name"
         },
         {
           "type": "choice",
@@ -755,7 +835,18 @@
             "Münster"
           ],
           "audio": "old-d02",
-          "id": "l02-e02"
+          "id": "l02-e02",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "form"
         },
         {
           "type": "cloze",
@@ -772,7 +863,8 @@
             "en": "With ich (I), the correct form of sein is bin; say Ich bin Ada, not Ich ist Ada.",
             "de": "Bei ich lautet die passende Form von sein bin; es heißt Ich bin Ada, nicht Ich ist Ada."
           },
-          "id": "l02-e03"
+          "id": "l02-e03",
+          "errorTag": "verb-form"
         },
         {
           "type": "cloze",
@@ -789,7 +881,8 @@
             "en": "With formal Sie, ask Wie heißen Sie?; Wie heißt du? is informal.",
             "de": "Mit der formellen Anrede Sie fragt man Wie heißen Sie?; Wie heißt du? ist informell."
           },
-          "id": "l02-e04"
+          "id": "l02-e04",
+          "errorTag": "verb-form"
         },
         {
           "type": "choice",
@@ -810,7 +903,18 @@
             "Jonas"
           ],
           "audio": "friends",
-          "id": "l02-e05"
+          "id": "l02-e05",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "formal"
         },
         {
           "type": "order",
@@ -831,7 +935,20 @@
             "Herr",
             "ist"
           ],
-          "id": "l02-e06"
+          "id": "l02-e06",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "errorTag": "name"
         },
         {
           "type": "error",
@@ -848,7 +965,8 @@
             "en": "With ich, heißen becomes heiße; write Ich heiße Ada rather than Ich heißen Ada.",
             "de": "Bei ich wird heißen zu heiße; schreiben Sie Ich heiße Ada statt Ich heißen Ada."
           },
-          "id": "l02-e07"
+          "id": "l02-e07",
+          "errorTag": "verb-form"
         },
         {
           "type": "dialogue",
@@ -868,7 +986,18 @@
             "Ich wohne auch!",
             "Guten Abend!"
           ],
-          "id": "l02-e08"
+          "id": "l02-e08",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "name"
         },
         {
           "type": "role",
@@ -900,7 +1029,8 @@
             "en": "As in the model, introduce yourself with a formal greeting, your name using Ich heiße and Freut mich; do not omit the other two steps after giving your name.",
             "de": "Stellen Sie sich wie im Muster mit einer formellen Begrüßung, dem Namen nach Ich heiße und Freut mich vor; lassen Sie die beiden anderen Schritte nicht aus."
           },
-          "id": "l02-e09"
+          "id": "l02-e09",
+          "errorTag": "name"
         }
       ],
       "audio": [
@@ -1455,7 +1585,18 @@
             "Omar",
             "Nina",
             "Elena"
-          ]
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "origin-location"
         },
         {
           "type": "match",
@@ -1476,7 +1617,18 @@
             "Türkei"
           ],
           "audio": "old-d03",
-          "id": "l03-e02"
+          "id": "l03-e02",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "origin-location"
         },
         {
           "type": "short",
@@ -1494,7 +1646,8 @@
             "de": "Nina wohnt in Dortmund; Leipzig ist ihre Herkunftsstadt."
           },
           "audio": "old-d03",
-          "id": "l03-e03"
+          "id": "l03-e03",
+          "errorTag": "origin-location"
         },
         {
           "type": "cloze",
@@ -1511,7 +1664,8 @@
             "en": "With ich, kommen takes the form komme; do not write Ich kommt or Ich kommen.",
             "de": "Bei ich lautet die Form von kommen komme; schreiben Sie nicht Ich kommt oder Ich kommen."
           },
-          "id": "l03-e04"
+          "id": "l03-e04",
+          "errorTag": "verb-form"
         },
         {
           "type": "cloze",
@@ -1528,7 +1682,8 @@
             "en": "Use wohnen with formal Sie; Sie wohnt does not express the formal you in this context.",
             "de": "Zur formellen Anrede Sie gehört wohnen; Sie wohnt drückt hier nicht die formelle Anrede aus."
           },
-          "id": "l03-e05"
+          "id": "l03-e05",
+          "errorTag": "verb-form"
         },
         {
           "type": "choice",
@@ -1548,7 +1703,18 @@
             "Ich komme aus den USA.",
             "Ich komme in den USA."
           ],
-          "id": "l03-e06"
+          "id": "l03-e06",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "article"
         },
         {
           "type": "order",
@@ -1568,7 +1734,18 @@
             "Wo",
             "wohnen"
           ],
-          "id": "l03-e07"
+          "id": "l03-e07",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "origin-location"
         },
         {
           "type": "translate",
@@ -1578,14 +1755,16 @@
             "de": "Geben Sie die Türkei als Herkunftsland an."
           },
           "answer": [
-            "Ich komme aus der Türkei"
+            "Ich komme aus der Türkei",
+            "Ich bin aus der Türkei."
           ],
           "feedback": {
             "tr": "Ich komme aus der Türkei köken bildirir; ülke adı die Türkei olduğu için bu kalıpta der sözcüğünü atlamayın.",
             "en": "Ich komme aus der Türkei expresses origin; the country name is die Türkei, so do not omit der in this expression.",
             "de": "Ich komme aus der Türkei nennt die Herkunft; der Ländername lautet die Türkei, lassen Sie deshalb der in dieser Wendung nicht weg."
           },
-          "id": "l03-e08"
+          "id": "l03-e08",
+          "errorTag": "article"
         },
         {
           "type": "error",
@@ -1602,7 +1781,8 @@
             "en": "Ich wohne in Köln expresses living in Cologne; aus Köln marks origin, not residence.",
             "de": "Mit Ich wohne in Köln geben Sie den Wohnort an; aus Köln bezeichnet die Herkunft, nicht den Wohnort."
           },
-          "id": "l03-e09"
+          "id": "l03-e09",
+          "errorTag": "origin-location"
         },
         {
           "id": "l03-e10",
@@ -1622,7 +1802,18 @@
             "tr": "Deutschland tek başına kullanılır: aus Deutschland. Woher sorusu kökeni sorar; wohnen yerleşim yerini anlatır.",
             "en": "Deutschland is used without an article: aus Deutschland. Woher asks about origin; wohnen describes where someone lives.",
             "de": "Deutschland steht hier ohne Artikel: aus Deutschland. Woher fragt nach der Herkunft; wohnen bezeichnet den Wohnort."
-          }
+          },
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "article"
         },
         {
           "id": "l03-e11",
@@ -1642,7 +1833,18 @@
             "tr": "Nerede yaşadığınızı söylerken die Schweiz → in der Schweiz olur. aus der Schweiz nereden geldiğinizi anlatır.",
             "en": "When saying where you live, die Schweiz becomes in der Schweiz. aus der Schweiz describes where you come from.",
             "de": "Bei der Angabe des Wohnorts wird die Schweiz zu in der Schweiz. aus der Schweiz beschreibt die Herkunft."
-          }
+          },
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "article"
         },
         {
           "id": "l03-e12",
@@ -1662,7 +1864,18 @@
             "tr": "die USA çoğul bir addır; “ABD’de” derken in den USA kalıbını kullanın. aus den USA kökeni anlatır.",
             "en": "die USA is a plural name; say in den USA for “in the USA”. aus den USA describes origin.",
             "de": "die USA ist ein Pluralname. Für den Wohnort heißt es in den USA; aus den USA bezeichnet die Herkunft."
-          }
+          },
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "article"
         }
       ],
       "audio": [
@@ -2094,7 +2307,18 @@
             "Danke, gut."
           ],
           "audio": "phone",
-          "id": "l04-e01"
+          "id": "l04-e01",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "repair"
         },
         {
           "type": "short",
@@ -2112,7 +2336,8 @@
             "de": "Ayşe nennt mit Ich wohne in Berlin ihren Wohnort; die Türkei ist ihr Herkunftsland, nicht ihre Wohnstadt."
           },
           "audio": "phone",
-          "id": "l04-e02"
+          "id": "l04-e02",
+          "errorTag": "origin-location"
         },
         {
           "type": "truefalse",
@@ -2132,7 +2357,16 @@
             "Falsch"
           ],
           "audio": "old-comm",
-          "id": "l04-e03"
+          "id": "l04-e03",
+          "optionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "errorTag": "language"
         },
         {
           "type": "choice",
@@ -2169,7 +2403,18 @@
             }
           ],
           "audio": "old-comm",
-          "id": "l04-e04"
+          "id": "l04-e04",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "language"
         },
         {
           "type": "cloze",
@@ -2186,7 +2431,8 @@
             "en": "With ich, sprechen becomes spreche; write Ich spreche Türkisch rather than Ich sprechen Türkisch.",
             "de": "Bei ich wird sprechen zu spreche; schreiben Sie Ich spreche Türkisch statt Ich sprechen Türkisch."
           },
-          "id": "l04-e05"
+          "id": "l04-e05",
+          "errorTag": "verb-form"
         },
         {
           "type": "cloze",
@@ -2203,7 +2449,8 @@
             "en": "With informal du, sprechen becomes sprichst; do not write sprechst.",
             "de": "Bei der informellen Anrede du wird sprechen zu sprichst; schreiben Sie nicht sprechst."
           },
-          "id": "l04-e06"
+          "id": "l04-e06",
+          "errorTag": "verb-form"
         },
         {
           "type": "dictation",
@@ -2222,7 +2469,8 @@
             "de": "Ayşe bittet mit Noch einmal, bitte um Wiederholung; Langsamer, bitte ist eine andere Bitte."
           },
           "audio": "phone",
-          "id": "l04-e07"
+          "id": "l04-e07",
+          "errorTag": "repair"
         },
         {
           "type": "translate",
@@ -2232,14 +2480,16 @@
             "de": "Sagen Sie, dass Sie etwas nicht verstehen."
           },
           "answer": [
-            "Ich verstehe nicht"
+            "Ich verstehe nicht",
+            "Ich verstehe das nicht."
           ],
           "feedback": {
             "tr": "Ich verstehe nicht kalıbı anlamadığınızı söyler; nicht sözcüğünü atarsanız olumsuz anlam kaybolur.",
             "en": "Ich verstehe nicht says that you do not understand; omitting nicht removes the negation.",
             "de": "Ich verstehe nicht drückt aus, dass Sie etwas nicht verstehen; ohne nicht fehlt die Verneinung."
           },
-          "id": "l04-e08"
+          "id": "l04-e08",
+          "errorTag": "repair"
         },
         {
           "type": "translate",
@@ -2250,14 +2500,16 @@
           },
           "answer": [
             "Langsamer bitte",
-            "Langsamer, bitte"
+            "Langsamer, bitte",
+            "Bitte sprechen Sie langsamer."
           ],
           "feedback": {
             "tr": "„Langsamer, bitte“ konuşma hızının düşmesini ister; Noch einmal, bitte ise tekrar etme isteğidir.",
             "en": "“Langsamer, bitte” asks for slower speech; Noch einmal, bitte asks for repetition.",
             "de": "„Langsamer, bitte“ bittet um langsameres Sprechen; Noch einmal, bitte bittet um Wiederholung."
           },
-          "id": "l04-e09"
+          "id": "l04-e09",
+          "errorTag": "repair"
         }
       ],
       "audio": [
@@ -2603,7 +2855,8 @@
             "de": "In der Formularaufnahme sagt Sara Mein Vorname ist Sara; tragen Sie nicht den Nachnamen Ali in dieses Feld ein."
           },
           "audio": "form",
-          "id": "l05-e01"
+          "id": "l05-e01",
+          "errorTag": "form"
         },
         {
           "type": "form",
@@ -2621,7 +2874,8 @@
             "de": "Sara sagt Mein Nachname ist Ali; gefragt ist hier der Nachname, nicht der Vorname."
           },
           "audio": "form",
-          "id": "l05-e02"
+          "id": "l05-e02",
+          "errorTag": "form"
         },
         {
           "type": "form",
@@ -2635,12 +2889,14 @@
             "Cairo"
           ],
           "feedback": {
-            "tr": "Sara’nın doğum yeri Kairo (Cairo da kabul edilir), Bonn ise şu anda yaşadığı şehirdir.",
-            "en": "Sara’s birthplace is Kairo (Cairo is also accepted), whereas Bonn is where she currently lives.",
-            "de": "Saras Geburtsort ist Kairo (Cairo wird ebenfalls akzeptiert), während Bonn ihr jetziger Wohnort ist."
+            "tr": "Sara’nın doğum yeri Kairo (Cairo da kabul edilir), Bonn ise şu anda yaşadığı şehirdir. Almancada tercih edilen yazım Kairo’dur; Cairo da kabul edilir.",
+            "en": "Sara’s birthplace is Kairo (Cairo is also accepted), whereas Bonn is where she currently lives. The German spelling is Kairo; Cairo is also accepted.",
+            "de": "Saras Geburtsort ist Kairo (Cairo wird ebenfalls akzeptiert), während Bonn ihr jetziger Wohnort ist. Die deutsche Schreibweise ist Kairo; Cairo wird ebenfalls akzeptiert."
           },
           "audio": "form",
-          "id": "l05-e03"
+          "id": "l05-e03",
+          "errorTag": "form",
+          "feedbackOnCorrect": true
         },
         {
           "type": "form",
@@ -2658,7 +2914,8 @@
             "de": "Sara sagt Ich wohne in Bonn; verwechseln Sie ihren Geburtsort Kairo nicht mit ihrem Wohnort Bonn."
           },
           "audio": "form",
-          "id": "l05-e04"
+          "id": "l05-e04",
+          "errorTag": "form"
         },
         {
           "type": "form",
@@ -2676,7 +2933,8 @@
             "de": "Sara beantwortet die Frage nach der Staatsangehörigkeit mit ägyptisch; Arabisch ist ihre Muttersprache."
           },
           "audio": "form",
-          "id": "l05-e05"
+          "id": "l05-e05",
+          "errorTag": "form"
         },
         {
           "type": "form",
@@ -2694,7 +2952,8 @@
             "de": "Die Antwort auf die Frage nach der Muttersprache lautet Arabisch; dass Sara etwas Deutsch spricht, ändert ihre Muttersprache nicht."
           },
           "audio": "form",
-          "id": "l05-e06"
+          "id": "l05-e06",
+          "errorTag": "form"
         },
         {
           "type": "choice",
@@ -2715,7 +2974,18 @@
             "Sie ruft noch einmal an."
           ],
           "audio": "phone",
-          "id": "l05-e07"
+          "id": "l05-e07",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "email"
         },
         {
           "type": "choice",
@@ -2735,7 +3005,18 @@
             "Sehr geehrte Frau Keller,",
             "Tschüss Frau Keller!"
           ],
-          "id": "l05-e08"
+          "id": "l05-e08",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "email"
         },
         {
           "type": "free",
@@ -2767,7 +3048,8 @@
             "en": "As in the model, use a formal salutation, fictional name and introductory details, then close with Mit freundlichen Grüßen; do not use real personal data.",
             "de": "Schreiben Sie wie im Muster mit formeller Anrede, erfundenem Namen und Angaben zur Vorstellung und schließen Sie mit Mit freundlichen Grüßen; verwenden Sie keine echten persönlichen Daten."
           },
-          "id": "l05-e09"
+          "id": "l05-e09",
+          "errorTag": "email"
         }
       ],
       "audio": [
@@ -3140,7 +3422,18 @@
             "Spanien"
           ],
           "audio": "old-d04",
-          "id": "l06-e01"
+          "id": "l06-e01",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "origin-location"
         },
         {
           "type": "short",
@@ -3158,7 +3451,8 @@
             "de": "Samir wohnt jetzt in Düsseldorf; Marokko ist sein Herkunftsland."
           },
           "audio": "old-d04",
-          "id": "l06-e02"
+          "id": "l06-e02",
+          "errorTag": "origin-location"
         },
         {
           "type": "truefalse",
@@ -3178,7 +3472,16 @@
             "Richtig"
           ],
           "audio": "old-d04",
-          "id": "l06-e03"
+          "id": "l06-e03",
+          "optionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "errorTag": "origin-location"
         },
         {
           "type": "match",
@@ -3198,7 +3501,18 @@
             "Ich heiße Samir Haddad.",
             "Ich spreche Deutsch."
           ],
-          "id": "l06-e04"
+          "id": "l06-e04",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "formal"
         },
         {
           "type": "order",
@@ -3218,7 +3532,18 @@
             "spreche",
             "Ich"
           ],
-          "id": "l06-e05"
+          "id": "l06-e05",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "language"
         },
         {
           "type": "translate",
@@ -3235,7 +3560,8 @@
             "en": "Ich wohne in Bonn means I live in Bonn; aus Bonn instead indicates origin.",
             "de": "Ich wohne in Bonn gibt den Wohnort Bonn an; aus Bonn bezeichnet dagegen die Herkunft."
           },
-          "id": "l06-e06"
+          "id": "l06-e06",
+          "errorTag": "origin-location"
         },
         {
           "type": "error",
@@ -3252,7 +3578,8 @@
             "en": "Use Ich spreche Türkisch to say that you speak Turkish; Ich bin Türkisch does not express that meaning.",
             "de": "Wenn Sie sagen möchten, dass Sie Türkisch sprechen, verwenden Sie Ich spreche Türkisch; Ich bin Türkisch drückt das nicht aus."
           },
-          "id": "l06-e07"
+          "id": "l06-e07",
+          "errorTag": "language"
         },
         {
           "type": "choice",
@@ -3272,7 +3599,18 @@
             "Langsamer, bitte.",
             "Bis morgen."
           ],
-          "id": "l06-e08"
+          "id": "l06-e08",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "repair"
         },
         {
           "type": "role",
@@ -3304,7 +3642,8 @@
             "en": "Say the model’s greeting, name, city, request for repetition and farewell aloud as a whole; do not stop after the introduction.",
             "de": "Sprechen Sie Begrüßung, Name, Wohnort, Wiederholungsbitte und Abschied wie im Muster als Ganzes laut aus; hören Sie nicht nach der Vorstellung auf."
           },
-          "id": "l06-e09"
+          "id": "l06-e09",
+          "errorTag": "repair"
         }
       ],
       "audio": [
@@ -3643,7 +3982,18 @@
         "Guten Abend!",
         "Bis morgen!"
       ],
-      "id": "test-01"
+      "id": "test-01",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "greeting"
     },
     {
       "type": "choice",
@@ -3663,7 +4013,18 @@
         "Auf Wiedersehen!",
         "Hallo!"
       ],
-      "id": "test-02"
+      "id": "test-02",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "greeting"
     },
     {
       "type": "cloze",
@@ -3680,7 +4041,8 @@
         "en": "Wie geht es Ihnen? is the formal expression; do not substitute Sie for Ihnen.",
         "de": "Wie geht es Ihnen? ist die formelle Wendung; ersetzen Sie Ihnen nicht durch Sie."
       },
-      "id": "test-03"
+      "id": "test-03",
+      "errorTag": "formal"
     },
     {
       "type": "cloze",
@@ -3697,7 +4059,8 @@
         "en": "With ich, use heiße to state your name; write Ich heiße Nora, not Ich heißen Nora.",
         "de": "Bei ich lautet die Form heiße; schreiben Sie Ich heiße Nora, nicht Ich heißen Nora."
       },
-      "id": "test-04"
+      "id": "test-04",
+      "errorTag": "verb-form"
     },
     {
       "type": "cloze",
@@ -3714,7 +4077,8 @@
         "en": "With informal du, the form of sein is bist; Du bin Emre is incorrect.",
         "de": "Bei der informellen Anrede du heißt die Form von sein bist; Du bin Emre ist falsch."
       },
-      "id": "test-05"
+      "id": "test-05",
+      "errorTag": "verb-form"
     },
     {
       "type": "choice",
@@ -3734,7 +4098,18 @@
         "Wie heißen Sie?",
         "Wo wohnen Sie?"
       ],
-      "id": "test-06"
+      "id": "test-06",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "formal"
     },
     {
       "type": "cloze",
@@ -3751,7 +4126,8 @@
         "en": "With er (he), wohnen becomes wohnt; the -e in Ich wohne is not used here.",
         "de": "Bei er wird wohnen zu wohnt; die Endung -e aus Ich wohne passt hier nicht."
       },
-      "id": "test-07"
+      "id": "test-07",
+      "errorTag": "verb-form"
     },
     {
       "type": "choice",
@@ -3771,7 +4147,18 @@
         "Ich komme in der Schweiz.",
         "Ich komme aus der Schweiz."
       ],
-      "id": "test-08"
+      "id": "test-08",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "article"
     },
     {
       "type": "choice",
@@ -3791,7 +4178,18 @@
         "Wie heißen Sie?",
         "Woher kommen Sie?"
       ],
-      "id": "test-09"
+      "id": "test-09",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "origin-location"
     },
     {
       "type": "cloze",
@@ -3808,7 +4206,8 @@
         "en": "Here Sie means formal you and takes sprechen; spricht is the form for er/sie (he/she).",
         "de": "Hier ist Sie die formelle Anrede und wird mit sprechen verwendet; spricht gehört zu er/sie."
       },
-      "id": "test-10"
+      "id": "test-10",
+      "errorTag": "verb-form"
     },
     {
       "type": "translate",
@@ -3818,14 +4217,16 @@
         "de": "Formulieren Sie: etwas Deutsch sprechen."
       },
       "answer": [
-        "Ich spreche ein bisschen Deutsch"
+        "Ich spreche ein bisschen Deutsch",
+        "Ich kann ein bisschen Deutsch."
       ],
       "feedback": {
         "tr": "Ich spreche ein bisschen Deutsch, konuşulan Almancanın az olduğunu ifade eder; ein bisschen kısmını atlamayın.",
         "en": "Ich spreche ein bisschen Deutsch says that you speak a little German; do not omit ein bisschen.",
         "de": "Ich spreche ein bisschen Deutsch drückt aus, dass Sie etwas Deutsch sprechen; lassen Sie ein bisschen nicht weg."
       },
-      "id": "test-11"
+      "id": "test-11",
+      "errorTag": "language"
     },
     {
       "type": "choice",
@@ -3845,7 +4246,18 @@
         "Wie bitte?",
         "Danke, gut."
       ],
-      "id": "test-12"
+      "id": "test-12",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "repair"
     },
     {
       "type": "choice",
@@ -3865,7 +4277,18 @@
         "Geburtsort",
         "Muttersprache"
       ],
-      "id": "test-13"
+      "id": "test-13",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "form"
     },
     {
       "type": "form",
@@ -3882,7 +4305,8 @@
         "en": "For Elena Ruiz, enter Ruiz in the Nachname field; Elena is the given name.",
         "de": "Bei Elena Ruiz gehört Ruiz ins Feld Nachname; Elena ist der Vorname."
       },
-      "id": "test-14"
+      "id": "test-14",
+      "errorTag": "form"
     },
     {
       "type": "choice",
@@ -3902,7 +4326,18 @@
         "Mit freundlichen Grüßen",
         "Wie geht’s?"
       ],
-      "id": "test-15"
+      "id": "test-15",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "email"
     },
     {
       "type": "choice",
@@ -3923,7 +4358,18 @@
         "Polen"
       ],
       "audio": "reception",
-      "id": "test-16"
+      "id": "test-16",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "origin-location"
     },
     {
       "type": "short",
@@ -3941,7 +4387,8 @@
         "de": "Nora sagt Ich wohne jetzt in Köln; Zürich ist ihre Herkunftsstadt."
       },
       "audio": "friends",
-      "id": "test-17"
+      "id": "test-17",
+      "errorTag": "origin-location"
     },
     {
       "type": "order",
@@ -3961,7 +4408,18 @@
         "Ich",
         "Sara."
       ],
-      "id": "test-18"
+      "id": "test-18",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "errorTag": "name"
     }
   ],
   "reviews": [
@@ -3986,7 +4444,18 @@
             "Guten Tag!",
             "Bis morgen!"
           ],
-          "id": "r1-01"
+          "id": "r1-01",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "greeting"
         },
         {
           "type": "cloze",
@@ -4003,7 +4472,8 @@
             "en": "In Ich bin Emre, ich goes with bin; bist is used with informal du.",
             "de": "In Ich bin Emre gehört bin zu ich; bist verwendet man bei der informellen Anrede du."
           },
-          "id": "r1-02"
+          "id": "r1-02",
+          "errorTag": "verb-form"
         },
         {
           "type": "cloze",
@@ -4020,7 +4490,8 @@
             "en": "With du, the form of wohnen ends in -st: Du wohnst in Köln; wohne is used with ich.",
             "de": "Bei du endet die Form von wohnen auf -st: Du wohnst in Köln; wohne gehört zu ich."
           },
-          "id": "r1-03"
+          "id": "r1-03",
+          "errorTag": "verb-form"
         },
         {
           "type": "translate",
@@ -4038,7 +4509,8 @@
             "en": "“Noch einmal, bitte” requests repetition; Langsamer, bitte requests slower speech.",
             "de": "„Noch einmal, bitte“ bittet um Wiederholung; Langsamer, bitte bittet um langsameres Sprechen."
           },
-          "id": "r1-04"
+          "id": "r1-04",
+          "errorTag": "repair"
         },
         {
           "type": "choice",
@@ -4058,7 +4530,18 @@
             "Wohnort",
             "Nachname"
           ],
-          "id": "r1-05"
+          "id": "r1-05",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "form"
         }
       ]
     },
@@ -4080,7 +4563,8 @@
             "en": "With formal Sie, say Sie kommen aus Deutschland; do not use the ich form komme here.",
             "de": "Bei der formellen Anrede Sie heißt es Sie kommen aus Deutschland; verwenden Sie hier nicht die ich-Form komme."
           },
-          "id": "r3-01"
+          "id": "r3-01",
+          "errorTag": "verb-form"
         },
         {
           "type": "choice",
@@ -4100,7 +4584,18 @@
             "Ich komme aus der Türkei.",
             "Ich wohne aus der Türkei."
           ],
-          "id": "r3-02"
+          "id": "r3-02",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "article"
         },
         {
           "type": "cloze",
@@ -4117,7 +4612,8 @@
             "en": "With er, sprechen becomes spricht; do not use sprichst, the form for du.",
             "de": "Bei er wird sprechen zu spricht; verwenden Sie nicht sprichst, die Form bei du."
           },
-          "id": "r3-03"
+          "id": "r3-03",
+          "errorTag": "verb-form"
         },
         {
           "type": "choice",
@@ -4137,7 +4633,18 @@
             "Muttersprache",
             "Vorname"
           ],
-          "id": "r3-04"
+          "id": "r3-04",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "form"
         },
         {
           "type": "short",
@@ -4155,7 +4662,8 @@
             "de": "Leyla nennt mit Ich wohne in Münster ihren Wohnort; sie nennt auch ihre Herkunft, doch hier geht es um die Stadt."
           },
           "audio": "reception",
-          "id": "r3-05"
+          "id": "r3-05",
+          "errorTag": "origin-location"
         }
       ]
     },
@@ -4180,7 +4688,18 @@
             "Auf Wiederhören.",
             "Freut mich."
           ],
-          "id": "r7-01"
+          "id": "r7-01",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "greeting"
         },
         {
           "type": "order",
@@ -4200,7 +4719,18 @@
             "Wie",
             "heißen"
           ],
-          "id": "r7-02"
+          "id": "r7-02",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "formal"
         },
         {
           "type": "translate",
@@ -4217,7 +4747,8 @@
             "en": "Ich komme aus Polen expresses origin from Poland; this country name does not need an additional word such as der after aus.",
             "de": "Ich komme aus Polen gibt die Herkunft aus Polen an; nach aus ist bei diesem Ländernamen kein zusätzliches der nötig."
           },
-          "id": "r7-03"
+          "id": "r7-03",
+          "errorTag": "origin-location"
         },
         {
           "type": "error",
@@ -4234,7 +4765,8 @@
             "en": "Replace sprechen with spreche in Ich sprechen Deutsch; that is the form used with ich.",
             "de": "Ersetzen Sie in Ich sprechen Deutsch das Wort sprechen durch spreche; diese Form gehört zu ich."
           },
-          "id": "r7-04"
+          "id": "r7-04",
+          "errorTag": "verb-form"
         },
         {
           "type": "choice",
@@ -4255,7 +4787,18 @@
             "ägyptisch"
           ],
           "audio": "form",
-          "id": "r7-05"
+          "id": "r7-05",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "errorTag": "form"
         }
       ]
     }
