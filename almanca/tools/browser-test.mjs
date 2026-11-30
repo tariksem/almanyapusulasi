@@ -60,6 +60,7 @@ async function noOverflow(page,p){
   bodyFont:getComputedStyle(document.body).fontFamily,
   headingFont:getComputedStyle(document.querySelector('h1')).fontFamily,
   filters:[document.body,document.querySelector('main'),document.querySelector('h1')].map(el=>getComputedStyle(el).filter),
+  overflow:[...document.querySelectorAll('body *')].filter(el=>!el.closest('.ap-secondary-nav')&&el.getBoundingClientRect().right>document.documentElement.clientWidth+1&&el.getBoundingClientRect().width>0).slice(0,15).map(el=>({tag:el.tagName,className:String(el.className),right:Math.round(el.getBoundingClientRect().right)})),
  }));
  assert.ok(metrics.width<=metrics.viewport+1,JSON.stringify({p,metrics}));
  assert.match(metrics.bodyFont,/Source Sans 3/);
