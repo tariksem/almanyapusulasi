@@ -17,12 +17,13 @@ assert.equal(metaDescription(`<meta name="description" content="Kasım'da karar 
 assert.equal(metaDescription(`<meta content='Quoted "text" inside description' name='description'>`),
   'Quoted "text" inside description');
 for(const id of ['arbeitsrechtspaket-2026-befristung','rentenbericht-2026-beitrag-2027','elterngeld-reform-2027-entwurf','deutschlandticket-2027-preis','sozialversicherung-grenzen-2027'])assert.ok(data.items[id],id+' previously reviewed edition missing');
-const officialDomains=new Set(['www.bund-naturschutz.de','www.mpg.de','www.mpi-halle.mpg.de','www.deutsches-museum.de','www.deutschebahn.com','www.bibb.de','mleuv.brandenburg.de','televisionale.de','www.bundesnetzagentur.de','bafin.de','bundespolizei.de','www.datenschutzkonferenz-online.de','www.dlr.de','datencenter.dfb.de','www.deutscher-engagementpreis.de','mwtek.rlp.de','mobilitaet.bayern.de','www.baden-wuerttemberg.de','www.zoo-schwerin.de','www.brandenburg.de','stellenmarkt.saarbruecken.de','www.stk.niedersachsen.de','www.schleswig-holstein.de','halle.de','brandenburg.de','www.dhb.de','statistik.thueringen.de','www.medienservice.sachsen.de','www.destatis.de','www.bundesregierung.de','www.bundestag.de','www.bmas.de','www.bundesgesundheitsministerium.de','www.arbeitsagentur.de','www.berlin.de','frankfurt.de','www.stuttgart.de','www.stadt-koeln.de','digitalfunk.hessen.de','www.mvg.de','www.hamburg.de','www.mainz.de','bi.mainz.de','rathaus.rostock.de','www.sprengel-museum.de','polizei.brandenburg.de','www.magdeburg.de','mil.brandenburg.de','www.sbahn-hannover.de','www.saarbruecken.de','lbm.rlp.de','www.lfu.bayern.de']);
-const reportDomains=new Set(['www.deutschlandfunk.de','www.presseportal.de','www.bunte.de','www.ndr.de','www.zdfheute.de','www.tagesschau.de','www.br.de','www.sportschau.de','www.butenunbinnen.de','www.mdr.de','www.sr.de']);
+const {validateNewsSource}=require('./news-source-policy.js');
+const legacySourceFingerprints=new Set(JSON.parse(fs.readFileSync('data/news-source-baseline.json','utf8')).fingerprints);
 for(const [slug,story] of Object.entries(data.items)){
   assert.match(slug,/^[a-z0-9-]+$/);
   const status=editorial[slug];
   assert.ok(status,slug+' must have editorial record');
+  validateNewsSource(slug,story,status,legacySourceFingerprints);
   if(story.format==='catalog'){
     const catalog=require('./load-bulk-translation-catalog.js')();
     assert.ok(catalog.pages['haberler/'+slug],slug+' missing full legacy translation route');
@@ -50,8 +51,6 @@ for(const [slug,story] of Object.entries(data.items)){
   assert.ok(status.verifiedOn>=story.sourceDate,slug+' verification precedes official source date');
   assert.equal(status.legalStatus,story.legalStatus);
   assert.ok(status.reviewBy>=data.verifiedOn,slug+' review date expired');
-  const hostname=new URL(story.source).hostname;
-  assert.ok(officialDomains.has(hostname)||(hostname==='www.presseportal.de'&&story.source.startsWith('https://www.presseportal.de/blaulicht/pm/70139/')&&story.sourceName==='Bundespolizeiinspektion Kaiserslautern')||(story.format==='report'&&story.legalStatus==='reported_event'&&reportDomains.has(hostname)),slug+' lacks approved primary or reporting source');
   if(story.format==='report'){
     assert.match(story.sourceDate,/^\d{4}-\d{2}-\d{2}$/);
     assert.ok(story.sourceDate<=story.published,slug+' source date is after publication');

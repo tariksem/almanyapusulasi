@@ -38,7 +38,7 @@ jobs:
           node scripts/generate-home-parity.js
           node --check scripts/generate-news-v3.js
           node --check assets/js/news-v3.js
-          node --test tests/news-selection.test.cjs
+          node --test tests/news-selection.test.cjs tests/news-source-policy.test.cjs
           node scripts/generate-news-v3.js
           node scripts/generate-discovery.js
           node scripts/validate-news-editions.js
