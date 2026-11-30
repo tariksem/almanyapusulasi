@@ -259,6 +259,11 @@ try{
  await q.locator('input[value="1"]').check();await q.locator('[data-check-answer]').click();assert.match(await q.locator('[data-feedback]').textContent(),/Doğru/);
  const data=JSON.parse(await page.locator('#ref-model').textContent());
  const alternate={'l03-e08':'Ich bin aus der Türkei.','l04-e08':'Ich verstehe das nicht.','l04-e09':'Bitte sprechen Sie langsamer.','test-11':'Ich kann ein bisschen Deutsch.','l05-e03':'Cairo'};
+ const additional={'l04-e08':['Das verstehe ich nicht.'],'l04-e09':['Sprechen Sie bitte langsamer.','Können Sie bitte langsamer sprechen?'],'l06-e06':['Ich lebe in Bonn.'],'r1-04':['Bitte wiederholen Sie das.'],'r7-03':['Ich bin aus Polen.']};
+ const additionalAccepted=new Set();
+ async function solveAdditional(x){
+  for(const variant of additional[x.id]??[]){await solve(x,{override:variant});additionalAccepted.add(x.id+' '+variant)}
+ }
  async function fillQ(x,{wrong=false,override}={}){
   const f=page.locator('#'+x.id);
   if(x.type==='pairs'){for(let i=0;i<x.answer.length;i++)await f.locator('[data-pair="'+i+'"]').selectOption(String(x.options.indexOf(x.answer[i])));}
@@ -299,7 +304,7 @@ try{
    assert.match(await section.locator('[data-test-pass]').textContent(),/geçmedi/);
    await screen(section.locator('[data-test-result]'),'P4-test-first-correction-375');
   }else{
-   for(const x of items)await solve(x);
+   for(const x of items){await solve(x);await solveAdditional(x);}
    if(id==='l05'){const x=items.find(q=>q.id==='l05-e03');assert.match(await page.locator('#l05-e03 [data-feedback]').textContent(),/Kairo/);await solve(x,{override:'Kairo'});}
    if(id==='project')await section.locator('textarea').fill('Guten Tag! Ich heiße Sara. Ich komme aus Ägypten. Ich wohne in Bonn. Ich spreche Arabisch. Langsamer, bitte. Auf Wiedersehen!');
    for(const c of await section.locator('[data-ref-check]').all())await c.check();
@@ -323,7 +328,7 @@ try{
   await review.locator('summary').click();await page.waitForFunction(d=>document.querySelector('[data-review="'+d+'"] [data-review-mode]').textContent.includes('Erken pratik'),day);
   const items=data.exercises.filter(x=>data.reviewOwners[x.id]===day);
   if(day===1){await solve(items[0],{wrong:true});await solve(items[0]);}
-  for(const x of items)await solve(x);
+  for(const x of items){await solve(x);await solveAdditional(x);}
   await review.locator('[data-review-finish]').click();assert.match(await review.locator('[data-review-status]').textContent(),/Erken pratik/);
   assert.ok(!(await review.locator('[data-review-date]').textContent()).includes('✓'));
   await review.locator('summary').click();
@@ -344,6 +349,7 @@ try{
  }
  await page.reload();await page.waitForFunction(()=>document.body.classList.contains('js-enabled'));state=await v2save();
  assert.ok([1,3,7].every(day=>state.reviewSessions[day].attempts.some(a=>a.mode==='scheduled')));
+ assert.equal(additionalAccepted.size,6);console.log('PASS independent review: each of the 6 extra translations accepted by the real browser.');
  console.log('PASS P4: lesson first 8/9 immutable; first test 13/18 failed but complete, correction 18/18, answers hidden until submit; four approved variants + Kairo/Cairo accepted; 3 open task feedbacks visible; early vs scheduled 1/3/7 calendar-day sessions reset, scored and retained.');
  assert.equal(await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-objective')),saved);
  assert.equal(await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-response')),'Mina ist neu im Kurs.');
