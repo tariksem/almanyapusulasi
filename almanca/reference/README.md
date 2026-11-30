@@ -134,7 +134,7 @@ Run `node almanca/tools/build.mjs`, `node almanca/tools/verify.mjs`,
 `node almanca-akademisi-demo/qa-v17.mjs`,
 `node scripts/validate-academy-demo.mjs`, `node scripts/validate-brand-lock.js`.
 Playwright CI: `node almanca/tools/browser-test.mjs` (Chrome). Screenshots
-via ACADEMY_SCREENSHOTS. Main route stays noindex, no deployment in this PR.
+via ACADEMY_SCREENSHOTS. Main route stays noindex until a separate publication/indexing decision.
 
 ## Package 5 — D.3.2 learning-first presentation
 
@@ -178,6 +178,61 @@ three languages is tested at 375×560, 360×640, 375×667, 768×1024 and
 1280×720: first-win top ≤600 px (≤450 px on desktop), at least half the
 card visible, and the German phrase readable before scrolling. Keyboard
 disclosures, recall order, SVG decoding, completion announcements and legacy
-storage notices are also verified. Human usability test remains a distinct
-acceptance step: ask 3–5 learners on real phones “Do you immediately know
-what to do first?” before extending the curriculum.
+storage notices are also verified. The owner approved D.3.2 on 2026-11-30 and explicitly waived the real-learner
+pilot as a release/continuation gate. Physical-phone usability feedback is
+welcome later, but is not required to proceed. Chrome and automated regression
+checks remain mandatory.
+
+
+## Approved reference standard — D.3.2 / schema v2 (2026-11-30)
+
+**Status: APPROVED, locked as the teaching and visual reference for A1–B2.**
+Reference: A1-01 (`a1-u01.json`), Packages 1–5; approved production implementation
+in PR #176 at tested code revision `af937b8878616e5645f90cd8074f17b7d86c63ba`.
+The code and data define the standard, rather than any standalone prototype.
+Apply this standard to each subsequent unit (A1-02 through B2-15); do not
+repurpose the old A1-02 pilot as a completed reference unit. C1/C2 are outside
+this rollout. New unit content is developed in its own reviewable PR, with the
+catalog entry, generated TR/EN/DE pages and evidence; do not bulk replace or
+merge unreviewed units. Any later change to the shared reference template or
+assessment behavior requires an explicitly approved separate change.
+
+### Authoring and acceptance checklist for every subsequent unit
+
+- [ ] Follow the curriculum/audio mapping and the individual unit's CEFR topic,
+  learning goal and appropriate workload; no arbitrary fixed lesson count or
+  question count. Use schema v2 data, localized TR/EN/DE text and catalog only;
+  no unit-specific renderer, runtime, CSS, grading or local-storage logic.
+- [ ] For a fully authored lesson, use three to four small learning blocks (one
+  idea, at most six new focus items, usually 8–15 minutes each), a usable German
+  first-win sentence in the first two minutes, plain explanations with Turkish
+  comparisons, contextual examples, appropriate vocabulary and a whole practical
+  integration task. Keep vocabulary reference lists optional. Recall precedes
+  practice; lesson-end self-assessment uses a concrete checklist. Scale the
+  complexity to the CEFR level rather than duplicating A1 grammar or text.
+- [ ] Contextual varied exercises and listening questions; same-topic plausible
+  distractors, intact options, item-specific equivalent feedback in all three
+  locales, stable question and option IDs, reviewed accepted variants, separate
+  first-attempt scores/completion, test feedback only after submission, and
+  calendar-based review 1/3/7 days. Preserve all existing local records/keys.
+  Formal Sie except authentic informal dialogue; keep the AI-voice disclosure.
+- [ ] Use the approved D.3.2 layout: compact title/goal, learning-first card,
+  mobile/tablet native expandable route, bounded sticky desktop route, readable
+  progress, accessible details and completion labels, 44px touch targets,
+  canonical brand identity with softened learning surfaces. Artwork is optional;
+  use only original/reusable local assets with appropriate alt text or conceal
+  decorative art from assistive technology. No artwork generation quota.
+- [ ] Reuse existing curriculum audio paths exactly; preserve MP3 bytes, names,
+  locations, audio IDs and SHA-256 hashes. No edits to Daily German or C1/C2.
+  New recordings, only when separately authorized, use new filenames.
+- [ ] Run build, verify, browser-test, qa-v17, validate-academy-demo,
+  validate-brand-lock and Site Quality Audit; preserve noindex and all existing
+  unit routes. The Chrome fold test is a hard gate: at 375×560, 360×640,
+  375×667, 768×1024 and 1280×720 in every lesson and language, first-win top
+  <=600px (desktop <=450px), >=50% card visible, German phrase readable without
+  scrolling. Provide screenshots and regression evidence. The accepted A1-01
+  baseline measured a maximum of 334px on mobile and 355px on desktop with
+  100% visibility; do not relax the gate to accommodate later units.
+- [ ] Report content scope, mapping, instructional decisions, test results and
+  unresolved risks in the unit PR. No real-learner pilot is required by the
+  owner's 2026-11-30 approval; preserve automated checks and accessibility.
