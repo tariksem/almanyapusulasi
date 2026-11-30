@@ -1,0 +1,1269 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-04",
+  "title": {
+    "tr": "Ülkeler, diller ve milliyetler",
+    "en": "Countries, languages and nationalities",
+    "de": "Länder, Sprachen und Nationalitäten"
+  },
+  "goal": {
+    "tr": "Ülke, dil ve milliyet hakkında konuşun.",
+    "en": "Talk about countries, languages and nationalities.",
+    "de": "Sprechen Sie über Länder, Sprachen und Nationalitäten."
+  },
+  "shortGoal": {
+    "tr": "Köken ve dilleri belirtin.",
+    "en": "State origin and languages.",
+    "de": "Herkunft und Sprachen nennen."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Ülkeler ve diller",
+        "en": "Countries and languages",
+        "de": "Länder und Sprachen"
+      },
+      "goal": {
+        "tr": "Kökeninizi, ikamet ettiğiniz şehri ve bildiğiniz dilleri ifade edin.",
+        "en": "State your origin, residence and languages.",
+        "de": "Nennen Sie Herkunft, Wohnort und Sprachkenntnisse."
+      },
+      "minutes": 30,
+      "firstWin": "Ich komme aus der Türkei.",
+      "firstWinMeaning": {
+        "tr": "Türkiye’den geliyorum.",
+        "en": "I come from Turkey.",
+        "de": "Ich nenne mein Herkunftsland."
+      },
+      "recall": [
+        {
+          "tr": "Ünite 03: Wo wohnen Sie? sorusuna kurgusal bir şehirle cevap verin.",
+          "en": "Unit 03: answer Wo wohnen Sie? with a fictional city.",
+          "de": "Einheit 03: Antworten Sie auf Wo wohnen Sie? mit einer erfundenen Stadt."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "herkunft",
+          "title": {
+            "tr": "Ülke ve köken",
+            "en": "Country and origin",
+            "de": "Land und Herkunft"
+          },
+          "goal": {
+            "tr": "Ülkenizi söyleyin.",
+            "en": "State your country of origin.",
+            "de": "Nennen Sie Ihr Herkunftsland."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Türkei — Türkiye",
+              "en": "die Türkei — Turkey",
+              "de": "die Türkei"
+            },
+            {
+              "tr": "Deutschland — Almanya",
+              "en": "Deutschland — Germany",
+              "de": "Deutschland"
+            },
+            {
+              "tr": "Italien — İtalya",
+              "en": "Italien — Italy",
+              "de": "Italien"
+            },
+            {
+              "tr": "Spanien — İspanya",
+              "en": "Spanien — Spain",
+              "de": "Spanien"
+            },
+            {
+              "tr": "aus — -den/-dan",
+              "en": "aus — from",
+              "de": "aus"
+            },
+            {
+              "tr": "Woher? — Nereden?",
+              "en": "Woher? — Where from?",
+              "de": "Woher?"
+            }
+          ],
+          "example": "Ich komme aus der Türkei.",
+          "exampleMeaning": {
+            "tr": "Türkiye’den geliyorum.",
+            "en": "I come from Turkey.",
+            "de": "Ich nenne mein Herkunftsland."
+          },
+          "rule": {
+            "tr": "Çoğu ülke artikelsiz: aus Deutschland, aus Italien. Dişil ülke die Türkei, aus der Türkei olur.",
+            "en": "Most countries have no article: aus Deutschland, aus Italien. Feminine die Türkei becomes aus der Türkei.",
+            "de": "Die meisten Ländernamen stehen ohne Artikel: aus Deutschland, aus Italien. Die Türkei wird nach aus zu der Türkei."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ]
+        },
+        {
+          "id": "sprache",
+          "title": {
+            "tr": "Dil adları",
+            "en": "Names of languages",
+            "de": "Sprachnamen"
+          },
+          "goal": {
+            "tr": "Konuştuğunuz dilleri belirtin.",
+            "en": "Say which languages you speak.",
+            "de": "Nennen Sie die Sprachen, die Sie sprechen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Türkisch — Türkçe",
+              "en": "Türkisch — Turkish",
+              "de": "Türkisch"
+            },
+            {
+              "tr": "Deutsch — Almanca",
+              "en": "Deutsch — German",
+              "de": "Deutsch"
+            },
+            {
+              "tr": "Italienisch — İtalyanca",
+              "en": "Italienisch — Italian",
+              "de": "Italienisch"
+            },
+            {
+              "tr": "Spanisch — İspanyolca",
+              "en": "Spanisch — Spanish",
+              "de": "Spanisch"
+            },
+            {
+              "tr": "Englisch — İngilizce",
+              "en": "Englisch — English",
+              "de": "Englisch"
+            },
+            {
+              "tr": "etwas — biraz",
+              "en": "etwas — some",
+              "de": "etwas"
+            }
+          ],
+          "example": "Ich spreche Türkisch und etwas Deutsch.",
+          "exampleMeaning": {
+            "tr": "Türkçe ve biraz Almanca konuşuyorum.",
+            "en": "I speak Turkish and some German.",
+            "de": "Ich nenne meine beiden Sprachen."
+          },
+          "rule": {
+            "tr": "Dil adları Türkisch, Deutsch gibi büyük harfle yazılır ve burada artikel almaz.",
+            "en": "Language names are capitalized and take no article here.",
+            "de": "Sprachnamen wie Türkisch und Deutsch werden großgeschrieben und stehen hier ohne Artikel."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ]
+        },
+        {
+          "id": "hoeren",
+          "title": {
+            "tr": "Dinleyin ve ayırın",
+            "en": "Listen and distinguish",
+            "de": "Hören und unterscheiden"
+          },
+          "goal": {
+            "tr": "Köken, şehir ve dili ayırın.",
+            "en": "Distinguish origin, city and language.",
+            "de": "Unterscheiden Sie Herkunft, Wohnort und Sprache."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "wohnen — oturmak",
+              "en": "wohnen — to live",
+              "de": "wohnen"
+            },
+            {
+              "tr": "sprechen — konuşmak",
+              "en": "sprechen — to speak",
+              "de": "sprechen"
+            },
+            {
+              "tr": "der Sprachkurs / die Sprachkurse — dil kursu",
+              "en": "der Sprachkurs / die Sprachkurse — language course",
+              "de": "der Sprachkurs / die Sprachkurse"
+            }
+          ],
+          "example": "Sie kommt aus der Türkei und wohnt in Hamburg.",
+          "exampleMeaning": {
+            "tr": "Türkiye’den geliyor, Hamburg’da yaşıyor.",
+            "en": "She comes from Turkey and lives in Hamburg.",
+            "de": "Herkunft und Wohnort sind verschieden."
+          },
+          "rule": {
+            "tr": "aus ülke kökeni, in ikamet edilen yeri gösterir. D01’de ikisini ayrı not edin.",
+            "en": "aus marks origin; in marks residence. Note the two separately in D01.",
+            "de": "aus bezeichnet die Herkunft, in den Wohnort. Notieren Sie beide getrennt."
+          },
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Woher kommen Sie?",
+          "Ich komme aus …"
+        ],
+        [
+          "Wo wohnen Sie?",
+          "Ich wohne in …"
+        ],
+        [
+          "Welche Sprachen sprechen Sie?",
+          "Ich spreche …"
+        ]
+      ],
+      "explanation": {
+        "tr": "kommen aus köken, wohnen in ikamet, sprechen dil belirtir.",
+        "en": "kommen aus gives origin, wohnen in gives residence, sprechen gives language.",
+        "de": "kommen aus nennt die Herkunft, wohnen in den Wohnort, sprechen die Sprache."
+      },
+      "why": {
+        "tr": "Form ve tanışma sırasında bu bilgiler birbirinden farklıdır.",
+        "en": "These are different details on forms and in introductions.",
+        "de": "Bei Anmeldung und Vorstellung sind diese Angaben verschieden."
+      },
+      "pitfalls": {
+        "tr": "Ich komme aus Türkei ✗; aus der Türkei ✓. Köken ve ikamet aynı olmak zorunda değildir.",
+        "en": "Use aus der Türkei, not aus Türkei. Origin and residence need not match.",
+        "de": "Es heißt aus der Türkei, nicht aus Türkei. Herkunft und Wohnort müssen nicht identisch sein."
+      },
+      "culture": {
+        "tr": "Köken ve milliyet kişisel bilgilerdir. Alıştırmada kurgusal bilgiler kullanabilirsiniz.",
+        "en": "Origin and nationality are personal details. Use fictional information in practice.",
+        "de": "Herkunft und Staatsangehörigkeit sind persönliche Angaben. Nutzen Sie erfundene Angaben."
+      },
+      "pronunciation": {
+        "words": [
+          "Türkei",
+          "Deutsch",
+          "Türkisch"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "D01’de geçen Türkisch ve Deutsch kelimelerini ayırın; sch = ş.",
+          "en": "Distinguish Türkisch and Deutsch in D01; sch sounds like sh.",
+          "de": "Unterscheiden Sie Türkisch und Deutsch in D01; sch steht für [ʃ]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "die Türkei",
+          "tr": "Türkiye",
+          "en": "Turkey"
+        },
+        {
+          "de": "Deutschland",
+          "tr": "Almanya",
+          "en": "Germany"
+        },
+        {
+          "de": "Italien",
+          "tr": "İtalya",
+          "en": "Italy"
+        },
+        {
+          "de": "Spanien",
+          "tr": "İspanya",
+          "en": "Spain"
+        },
+        {
+          "de": "aus",
+          "tr": "-den/-dan",
+          "en": "from"
+        },
+        {
+          "de": "Woher?",
+          "tr": "Nereden?",
+          "en": "Where from?"
+        },
+        {
+          "de": "Türkisch",
+          "tr": "Türkçe",
+          "en": "Turkish"
+        },
+        {
+          "de": "Deutsch",
+          "tr": "Almanca",
+          "en": "German"
+        },
+        {
+          "de": "Italienisch",
+          "tr": "İtalyanca",
+          "en": "Italian"
+        },
+        {
+          "de": "Spanisch",
+          "tr": "İspanyolca",
+          "en": "Spanish"
+        },
+        {
+          "de": "Englisch",
+          "tr": "İngilizce",
+          "en": "English"
+        },
+        {
+          "de": "etwas",
+          "tr": "biraz",
+          "en": "some"
+        },
+        {
+          "de": "wohnen",
+          "tr": "oturmak",
+          "en": "to live"
+        },
+        {
+          "de": "sprechen",
+          "tr": "konuşmak",
+          "en": "to speak"
+        },
+        {
+          "de": "der Sprachkurs / die Sprachkurse",
+          "tr": "dil kursu",
+          "en": "language course"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Köken için aus kullandım.",
+          "en": "I used aus for origin.",
+          "de": "Ich habe aus für Herkunft verwendet."
+        },
+        {
+          "tr": "Köken, şehir ve dili ayırdım.",
+          "en": "I distinguished origin, city and language.",
+          "de": "Ich habe Herkunft, Wohnort und Sprache unterschieden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Birisi Türkiye’den geldiğini söylüyor. Hangisi doğru?",
+            "en": "Someone says they come from Turkey. Which sentence is correct?",
+            "de": "Jemand nennt die Türkei als Herkunft. Welcher Satz ist richtig?"
+          },
+          "options": [
+            "Ich komme aus Türkei.",
+            "Ich komme aus der Türkei.",
+            "Ich wohne aus der Türkei."
+          ],
+          "answer": "Ich komme aus der Türkei.",
+          "feedback": {
+            "tr": "Türkei dişil artikelli ülke adıdır; aus ile der Türkei olur.",
+            "en": "Turkey has a feminine article; after aus use der Türkei.",
+            "de": "Türkei hat einen femininen Artikel; nach aus steht der Türkei."
+          },
+          "errorTag": "origin",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "“Ich komme … Deutschland.” Eksik kelimeyi yazın.",
+            "en": "Complete “Ich komme … Deutschland.”",
+            "de": "Ergänzen Sie „Ich komme … Deutschland.“"
+          },
+          "answer": [
+            "aus"
+          ],
+          "feedback": {
+            "tr": "Köken bildiren kalıp kommen aus; Deutschland çoğunlukla artikelsiz kullanılır.",
+            "en": "Use kommen aus for origin; Deutschland usually has no article.",
+            "de": "Für Herkunft verwenden Sie kommen aus; Deutschland steht meistens ohne Artikel."
+          },
+          "errorTag": "origin"
+        },
+        {
+          "id": "l01-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "İtalya’dan gelen biri İtalyanca konuşuyor. Dil adı hangisi?",
+            "en": "Someone from Italy speaks Italian. Which word names the language?",
+            "de": "Welches deutsche Wort bezeichnet die Sprache Italiens?"
+          },
+          "options": [
+            "Italien",
+            "Italienisch",
+            "Spanisch"
+          ],
+          "answer": "Italienisch",
+          "feedback": {
+            "tr": "Italien ülke, Italienisch ise dildir.",
+            "en": "Italien is the country; Italienisch is the language.",
+            "de": "Italien ist das Land; Italienisch ist die Sprache."
+          },
+          "errorTag": "language",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "“Biraz Almanca” ifadesini Almanca yazın.",
+            "en": "Write “a little German” in German.",
+            "de": "Schreiben Sie eine Wendung für geringe Deutschkenntnisse."
+          },
+          "answer": [
+            "etwas Deutsch",
+            "ein bisschen Deutsch"
+          ],
+          "feedback": {
+            "tr": "etwas Deutsch ve ein bisschen Deutsch biraz Almanca anlamını taşır.",
+            "en": "Both etwas Deutsch and ein bisschen Deutsch mean a little German.",
+            "de": "Etwas Deutsch und ein bisschen Deutsch bezeichnen geringe Kenntnisse."
+          },
+          "errorTag": "language"
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "D01: Mina hangi şehirde oturuyor?",
+            "en": "D01: Which city does Mina live in?",
+            "de": "D01: In welcher Stadt wohnt Mina?"
+          },
+          "options": [
+            "Hamburg",
+            "Berlin",
+            "München"
+          ],
+          "answer": "Hamburg",
+          "feedback": {
+            "tr": "Kayıtta wohnt in Hamburg deniyor; bu ikamet ettiği şehirdir.",
+            "en": "The recording says wohnt in Hamburg; that is her city of residence.",
+            "de": "In der Aufnahme heißt es wohnt in Hamburg."
+          },
+          "errorTag": "listening",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "D01: Mina’nın komşusu nereden geliyor?",
+            "en": "D01: Where does Mina’s neighbour come from?",
+            "de": "D01: Woher kommt Minas Nachbarin?"
+          },
+          "options": [
+            "aus Spanien",
+            "aus Italien",
+            "aus Polen"
+          ],
+          "answer": "aus Italien",
+          "feedback": {
+            "tr": "Mina’nın komşusu aus Italien; her ikisi de Almanca öğrenir.",
+            "en": "Her neighbour comes aus Italien; both learn German.",
+            "de": "Minas Nachbarin kommt aus Italien und lernt ebenfalls Deutsch."
+          },
+          "errorTag": "listening",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "D01: Mina hangi dilleri konuşuyor?",
+            "en": "D01: Which languages does Mina speak?",
+            "de": "D01: Welche Sprachen spricht Mina?"
+          },
+          "options": [
+            "Türkisch und etwas Deutsch",
+            "Italienisch und etwas Deutsch",
+            "Türkisch und Spanisch"
+          ],
+          "answer": "Türkisch und etwas Deutsch",
+          "feedback": {
+            "tr": "Mina Türkçe ve biraz Almanca konuştuğunu belirtir.",
+            "en": "Mina speaks Turkish and some German.",
+            "de": "Mina spricht Türkisch und etwas Deutsch."
+          },
+          "errorTag": "listening",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir kişi için üç Almanca cümle yazın: köken, şehir ve iki dil. Sonra sesli okuyun.",
+        "en": "Write three German sentences for a fictional person: origin, city and two languages. Read them aloud.",
+        "de": "Schreiben Sie drei Sätze über eine erfundene Person: Herkunft, Wohnort und zwei Sprachen. Lesen Sie laut vor."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Fiil çekimi ve evet/hayır soruları",
+        "en": "Verb forms and yes/no questions",
+        "de": "Verbformen und Ja/Nein-Fragen"
+      },
+      "goal": {
+        "tr": "sprechen çekimini kullanın ve dil hakkında kibarca soru sorun.",
+        "en": "Use forms of sprechen and ask polite questions about languages.",
+        "de": "Verwenden Sie Formen von sprechen und stellen Sie höfliche Fragen nach Sprachen."
+      },
+      "minutes": 30,
+      "firstWin": "Sprechen Sie Deutsch?",
+      "firstWinMeaning": {
+        "tr": "Almanca konuşuyor musunuz?",
+        "en": "Do you speak German?",
+        "de": "Frage nach Deutschkenntnissen."
+      },
+      "recall": [
+        {
+          "tr": "L01: Bir köken cümlesi ve bir dil cümlesi söyleyin.",
+          "en": "L01: Say one sentence about origin and one about a language.",
+          "de": "L01: Sagen Sie einen Satz über Herkunft und einen über eine Sprache."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "verbform",
+          "title": {
+            "tr": "sprechen çekimi",
+            "en": "Conjugating sprechen",
+            "de": "Formen von sprechen"
+          },
+          "goal": {
+            "tr": "Özneye uygun konuşmak fiilini seçin.",
+            "en": "Choose the correct form of sprechen.",
+            "de": "Wählen Sie die passende Form von sprechen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "ich spreche — ben konuşuyorum",
+              "en": "ich spreche — I speak",
+              "de": "ich spreche"
+            },
+            {
+              "tr": "du sprichst — sen konuşuyorsun",
+              "en": "du sprichst — you speak (informal)",
+              "de": "du sprichst"
+            },
+            {
+              "tr": "er spricht — o konuşuyor",
+              "en": "er spricht — he speaks",
+              "de": "er spricht"
+            },
+            {
+              "tr": "sie spricht — o konuşuyor",
+              "en": "sie spricht — she speaks",
+              "de": "sie spricht"
+            },
+            {
+              "tr": "Sie sprechen — siz konuşuyorsunuz",
+              "en": "Sie sprechen — you speak (formal)",
+              "de": "Sie sprechen"
+            },
+            {
+              "tr": "wir sprechen — biz konuşuyoruz",
+              "en": "wir sprechen — we speak",
+              "de": "wir sprechen"
+            }
+          ],
+          "example": "Ana spricht Spanisch.",
+          "exampleMeaning": {
+            "tr": "Ana İspanyolca konuşuyor.",
+            "en": "Ana speaks Spanish.",
+            "de": "Ana nennt ihre Sprache."
+          },
+          "rule": {
+            "tr": "ich spreche, du sprichst, er/sie spricht, wir/Sie sprechen. Türkçeden farklı olarak Almancada özne ayrı yazılır.",
+            "en": "ich spreche, du sprichst, er/sie spricht, wir/Sie sprechen. German normally states the subject explicitly.",
+            "de": "ich spreche, du sprichst, er/sie spricht, wir/Sie sprechen. Das Subjekt wird im Deutschen normalerweise genannt."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ]
+        },
+        {
+          "id": "question",
+          "title": {
+            "tr": "Düz cümle ve soru",
+            "en": "Statement and question",
+            "de": "Aussage und Frage"
+          },
+          "goal": {
+            "tr": "Fiilin yerini değiştirerek soru kurun.",
+            "en": "Form a question by moving the verb.",
+            "de": "Bilden Sie eine Frage durch Umstellen des Verbs."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "ja — evet",
+              "en": "ja — yes",
+              "de": "ja"
+            },
+            {
+              "tr": "nein — hayır",
+              "en": "nein — no",
+              "de": "nein"
+            },
+            {
+              "tr": "auch — de/da",
+              "en": "auch — also",
+              "de": "auch"
+            },
+            {
+              "tr": "ein bisschen — biraz",
+              "en": "ein bisschen — a little",
+              "de": "ein bisschen"
+            },
+            {
+              "tr": "Deutsch — Almanca",
+              "en": "Deutsch — German",
+              "de": "Deutsch"
+            }
+          ],
+          "example": "Sprechen Sie Deutsch?",
+          "exampleMeaning": {
+            "tr": "Almanca konuşuyor musunuz?",
+            "en": "Do you speak German?",
+            "de": "Frage nach Deutschkenntnissen."
+          },
+          "rule": {
+            "tr": "Düz cümle: Sie sprechen Deutsch. Soru: Sprechen Sie Deutsch? Çekimli fiil başa gelir; Türkçedeki mi eki gerekmez.",
+            "en": "Statement: Sie sprechen Deutsch. Question: Sprechen Sie Deutsch? The finite verb moves to first position; no separate question particle is needed.",
+            "de": "Aussage: Sie sprechen Deutsch. Frage: Sprechen Sie Deutsch? Das finite Verb steht am Anfang; kein Fragepartikel ist nötig."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ]
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Kartı dinleyin",
+            "en": "Listen to the card",
+            "de": "Hören Sie die Karte"
+          },
+          "goal": {
+            "tr": "Kartta yazan bilgileri sözlü sorudan ayırın.",
+            "en": "Distinguish details on the card from the spoken question.",
+            "de": "Unterscheiden Sie Kartenangaben und gesprochene Frage."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Karte / die Karten — kart/kartlar",
+              "en": "die Karte / die Karten — card/cards",
+              "de": "die Karte / die Karten"
+            },
+            {
+              "tr": "auf der Karte — kartın üzerinde",
+              "en": "auf der Karte — on the card",
+              "de": "auf der Karte"
+            },
+            {
+              "tr": "Spanisch — İspanyolca",
+              "en": "Spanisch — Spanish",
+              "de": "Spanisch"
+            },
+            {
+              "tr": "Englisch — İngilizce",
+              "en": "Englisch — English",
+              "de": "Englisch"
+            }
+          ],
+          "example": "Ich spreche Spanisch und Englisch.",
+          "exampleMeaning": {
+            "tr": "İspanyolca ve İngilizce konuşuyorum.",
+            "en": "I speak Spanish and English.",
+            "de": "Sprachen auf der Karte."
+          },
+          "rule": {
+            "tr": "Önce karttaki bilgiyi, sonra Pierre’in sorusunu ve Ana’nın yanıtını dinleyin.",
+            "en": "Listen first for the information on the card, then Pierre’s question and Ana’s response.",
+            "de": "Hören Sie zuerst die Angaben auf der Karte, dann Pierres Frage und Anas Antwort."
+          },
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Ich",
+          "spreche",
+          "Englisch."
+        ],
+        [
+          "Du",
+          "sprichst",
+          "Spanisch."
+        ],
+        [
+          "Sprechen",
+          "Sie",
+          "Deutsch?"
+        ]
+      ],
+      "explanation": {
+        "tr": "Düz cümlede fiil ikinci ögede; evet/hayır sorusunda ilk ögededir.",
+        "en": "The finite verb comes second in statements and first in yes/no questions.",
+        "de": "Das finite Verb steht in Aussagen an zweiter Stelle, in Ja/Nein-Fragen an erster Stelle."
+      },
+      "why": {
+        "tr": "Çekim ve fiil yeri kısa bir soru ile yanıtı anlaşılır kılar.",
+        "en": "Verb forms and placement make short questions and answers clear.",
+        "de": "Verbform und Verbposition machen kurze Fragen und Antworten verständlich."
+      },
+      "pitfalls": {
+        "tr": "Du sprechst ✗; du sprichst ✓. Sie sprechen → Sprechen Sie …?",
+        "en": "Use du sprichst, not du sprechst. Sie sprechen → Sprechen Sie …?",
+        "de": "Es heißt du sprichst, nicht du sprechst. Sie sprechen → Sprechen Sie …?"
+      },
+      "culture": {
+        "tr": "Yabancılarla Sie kullanın; D02’deki Pierre ve Ana kursta birbirlerine du diyor.",
+        "en": "Use Sie with strangers; Pierre and Ana use du in the course dialogue in D02.",
+        "de": "Verwenden Sie Sie bei Fremden; Pierre und Ana duzen sich im Kursdialog D02."
+      },
+      "pronunciation": {
+        "words": [
+          "spreche",
+          "sprichst",
+          "bisschen"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "D02’de spreche, sprichst ve bisschen içindeki (ch₁) sesini ayırt edin.",
+          "en": "Listen for the Ich-Laut in spreche, sprichst and bisschen in D02.",
+          "de": "Achten Sie in D02 auf den Ich-Laut in spreche, sprichst und bisschen."
+        }
+      },
+      "vocab": [
+        {
+          "de": "ich spreche",
+          "tr": "ben konuşuyorum",
+          "en": "I speak"
+        },
+        {
+          "de": "du sprichst",
+          "tr": "sen konuşuyorsun",
+          "en": "you speak (informal)"
+        },
+        {
+          "de": "er spricht",
+          "tr": "o konuşuyor",
+          "en": "he speaks"
+        },
+        {
+          "de": "sie spricht",
+          "tr": "o konuşuyor",
+          "en": "she speaks"
+        },
+        {
+          "de": "Sie sprechen",
+          "tr": "siz konuşuyorsunuz",
+          "en": "you speak (formal)"
+        },
+        {
+          "de": "wir sprechen",
+          "tr": "biz konuşuyoruz",
+          "en": "we speak"
+        },
+        {
+          "de": "ja",
+          "tr": "evet",
+          "en": "yes"
+        },
+        {
+          "de": "nein",
+          "tr": "hayır",
+          "en": "no"
+        },
+        {
+          "de": "auch",
+          "tr": "de/da",
+          "en": "also"
+        },
+        {
+          "de": "ein bisschen",
+          "tr": "biraz",
+          "en": "a little"
+        },
+        {
+          "de": "die Karte / die Karten",
+          "tr": "kart/kartlar",
+          "en": "card/cards"
+        },
+        {
+          "de": "auf der Karte",
+          "tr": "kartın üzerinde",
+          "en": "on the card"
+        },
+        {
+          "de": "Deutsch",
+          "tr": "Almanca",
+          "en": "German"
+        },
+        {
+          "de": "Englisch",
+          "tr": "İngilizce",
+          "en": "English"
+        },
+        {
+          "de": "Spanisch",
+          "tr": "İspanyolca",
+          "en": "Spanish"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "du / Sie çekimlerini ayırdım.",
+          "en": "I distinguished du and Sie verb forms.",
+          "de": "Ich habe die Verbformen für du und Sie unterschieden."
+        },
+        {
+          "tr": "Evet/hayır sorusuna çekimli fiille başladım.",
+          "en": "I started a yes/no question with the finite verb.",
+          "de": "Ich habe eine Ja/Nein-Frage mit dem finiten Verb begonnen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Bir arkadaşınızı kastediyorsunuz: „Du … Englisch.“",
+            "en": "You address a friend: “Du … Englisch.”",
+            "de": "Sie sprechen einen Freund an: „Du … Englisch.“"
+          },
+          "options": [
+            "spricht",
+            "sprichst",
+            "sprechen"
+          ],
+          "answer": "sprichst",
+          "feedback": {
+            "tr": "du ile sprechen → sprichst; e, i olur.",
+            "en": "With du, sprechen becomes sprichst; e changes to i.",
+            "de": "Bei du wird sprechen zu sprichst; e wechselt zu i."
+          },
+          "errorTag": "verb-form",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "„Ana … Spanisch.“ Eksik fiili yazın.",
+            "en": "Complete “Ana … Spanisch.”",
+            "de": "Ergänzen Sie „Ana … Spanisch.“"
+          },
+          "answer": [
+            "spricht"
+          ],
+          "feedback": {
+            "tr": "Ana = sie; tekil üçüncü şahısta spricht kullanılır.",
+            "en": "Ana = sie; use spricht in the third-person singular.",
+            "de": "Ana = sie; in der dritten Person Singular steht spricht."
+          },
+          "errorTag": "verb-form"
+        },
+        {
+          "id": "l02-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangisi Almanca düz cümlede doğru sözcük sırasıdır?",
+            "en": "Which statement has the right German word order?",
+            "de": "Welcher Aussagesatz hat eine richtige Wortfolge?"
+          },
+          "options": [
+            "Ich Spanisch spreche.",
+            "Ich spreche Spanisch.",
+            "Spreche Spanisch ich."
+          ],
+          "answer": "Ich spreche Spanisch.",
+          "feedback": {
+            "tr": "Düz cümlede çekimli fiil ikinci ögedir: Ich | spreche | Spanisch.",
+            "en": "In a statement the finite verb is the second element: Ich | spreche | Spanisch.",
+            "de": "Im Aussagesatz steht das finite Verb an zweiter Stelle: Ich | spreche | Spanisch."
+          },
+          "errorTag": "word-order",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kurs arkadaşınıza kibarca Almanca konuşup konuşmadığını sorun.",
+            "en": "Politely ask a course participant whether they speak German.",
+            "de": "Fragen Sie einen Kursteilnehmer höflich, ob er Deutsch spricht."
+          },
+          "options": [
+            "Sie sprechen Deutsch.",
+            "Deutsch Sie sprechen?",
+            "Sprechen Sie Deutsch?"
+          ],
+          "answer": "Sprechen Sie Deutsch?",
+          "feedback": {
+            "tr": "Evet/hayır sorusunda fiil başa gelir, Sie ardından gelir.",
+            "en": "In a yes/no question the verb comes first, then Sie.",
+            "de": "In der Ja/Nein-Frage steht das Verb zuerst, dann Sie."
+          },
+          "errorTag": "question-order",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Ana kartında nereden geldiğini yazıyor?",
+            "en": "D02: Where does Ana say she comes from on her card?",
+            "de": "D02: Woher kommt Ana laut ihrer Karte?"
+          },
+          "options": [
+            "aus Italien",
+            "aus Spanien",
+            "aus Deutschland"
+          ],
+          "answer": "aus Spanien",
+          "feedback": {
+            "tr": "Ana kartta Ich komme aus Spanien yazıyor.",
+            "en": "Ana writes Ich komme aus Spanien on the card.",
+            "de": "Auf Anas Karte steht Ich komme aus Spanien."
+          },
+          "errorTag": "listening",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Ana kartında hangi iki dili sayıyor?",
+            "en": "D02: Which two languages does Ana list on her card?",
+            "de": "D02: Welche zwei Sprachen nennt Ana auf ihrer Karte?"
+          },
+          "options": [
+            "Spanisch und Englisch",
+            "Spanisch und Deutsch",
+            "Englisch und Türkisch"
+          ],
+          "answer": "Spanisch und Englisch",
+          "feedback": {
+            "tr": "Kartta Ich spreche Spanisch und Englisch cümlesi var.",
+            "en": "The card says Ich spreche Spanisch und Englisch.",
+            "de": "Auf der Karte steht Ich spreche Spanisch und Englisch."
+          },
+          "errorTag": "listening",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Ana, Pierre’in Almanca sorusuna ne cevap veriyor?",
+            "en": "D02: How does Ana respond to Pierre’s question about German?",
+            "de": "D02: Was antwortet Ana auf Pierres Frage nach Deutsch?"
+          },
+          "options": [
+            "Nein, gar nicht.",
+            "Ein bisschen.",
+            "Ja, sehr gut."
+          ],
+          "answer": "Ein bisschen.",
+          "feedback": {
+            "tr": "Ana Ein bisschen diyerek biraz Almanca konuştuğunu belirtir.",
+            "en": "Ana says Ein bisschen, indicating a little German.",
+            "de": "Mit Ein bisschen nennt Ana geringe Deutschkenntnisse."
+          },
+          "errorTag": "listening",
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal kurs arkadaşınıza hangi dilleri konuştuğunu sorun. Kibar evet/hayır sorusu, kısa yanıt ve dil belirten bir düz cümle yazın. Cümleleri sesli okuyun.",
+        "en": "Ask a fictional course partner about languages. Write a polite yes/no question, a brief answer and a statement naming a language. Read them aloud.",
+        "de": "Fragen Sie eine erfundene Person im Kurs nach Sprachen. Schreiben Sie eine höfliche Ja/Nein-Frage, eine kurze Antwort und einen Aussagesatz mit einer Sprache. Lesen Sie die Sätze laut vor."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Dil kursunda Mina",
+        "en": "Mina in language class",
+        "de": "Mina im Sprachkurs"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U04-D01.mp3",
+      "seconds": 15.46,
+      "sha256": "726c8d346b5c18f902b94b11daaf8a4961dd8c819a9f9a06cc4b75604fb4542b",
+      "de": "Mina stellt sich im Sprachkurs vor. Sie kommt aus der Türkei und wohnt in Hamburg. Sie spricht Türkisch und etwas Deutsch. Ihre Nachbarin kommt aus Italien und lernt ebenfalls Deutsch.",
+      "tr": "Mina dil kursunda kendini tanıtır. Türkiye’den gelir ve Hamburg’da yaşar. Türkçe ve biraz Almanca konuşur. Komşusu İtalya’dan gelir ve o da Almanca öğrenir.",
+      "en": "Mina introduces herself in language class. She comes from Turkey and lives in Hamburg. She speaks Turkish and some German. Her neighbour comes from Italy and is also learning German.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Ana’nın kartı",
+        "en": "Ana’s card",
+        "de": "Anas Karte"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U04-D02.mp3",
+      "seconds": 16.3,
+      "sha256": "10e0724e1077dba9a9daeb512d1f6e11d4a701fee4b745a288ace2f48cd85f32",
+      "de": "Ana schreibt eine kleine Karte. Auf der Karte steht: „Ich komme aus Spanien. Ich spreche Spanisch und Englisch.“ Im Kurs fragt Pierre: „Sprichst du auch Deutsch?“ Ana sagt: „Ein bisschen.“",
+      "tr": "Ana küçük bir kart yazar. Kartta “İspanya’dan geliyorum. İspanyolca ve İngilizce konuşuyorum.” yazar. Kursta Pierre “Almanca da konuşuyor musun?” diye sorar. Ana “Biraz.” der.",
+      "en": "Ana writes a small card. The card says: “I come from Spain. I speak Spanish and English.” In class Pierre asks: “Do you also speak German?” Ana says: “A little.”",
+      "original": true
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "type": "choice",
+      "prompt": {
+        "tr": "Almanya’dan geliyorum cümlesi hangisidir?",
+        "en": "Which sentence means I come from Germany?",
+        "de": "Welcher Satz nennt Deutschland als Herkunft?"
+      },
+      "options": [
+        "Ich wohne aus Deutschland.",
+        "Ich komme aus Deutschland.",
+        "Ich spreche Deutschland."
+      ],
+      "answer": "Ich komme aus Deutschland.",
+      "feedback": {
+        "tr": "Ülke kökeni için komme aus kullanılır.",
+        "en": "Use komme aus to give the country of origin.",
+        "de": "Für die Herkunft steht komme aus."
+      },
+      "errorTag": "origin",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    }
+  ],
+  "reviews": [],
+  "grammarTopics": [
+    {
+      "tr": "kommen aus ve sprechen",
+      "en": "kommen aus and sprechen",
+      "de": "kommen aus und sprechen"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 10
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 1,
+  "estimatedHours": {
+    "min": 1,
+    "max": 2
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-04-progress",
+    "AP-V16-A1-U04-COMM-response",
+    "AP-V16-A1-U04-COMM-objective"
+  ],
+  "turkishReadings": {
+    "Deutsch": "doyç",
+    "Deutschland": "doyçlant",
+    "Englisch": "engliş",
+    "Ich komme aus der Türkei.": "i(ch₁) kome aus deer türkay.",
+    "Italien": "itaalyın",
+    "Italienisch": "itaalyenış",
+    "Spanien": "şpaanyın",
+    "Spanisch": "şpaanış",
+    "Türkisch": "türkiş",
+    "Woher?": "voheer?",
+    "aus": "aus",
+    "der Sprachkurs / die Sprachkurse": "deer şpraa(ch₂)kurs / dii şpraa(ch₂)kurze",
+    "die Türkei": "dii türkay",
+    "etwas": "etvas",
+    "sprechen": "şpre(ch₁)ın",
+    "wohnen": "voonın",
+    "Sie sprechen": "zii şpre(ch₁)ın",
+    "Sprechen Sie Deutsch?": "şpre(ch₁)ın zii doyç?",
+    "auch": "au(ch₂)",
+    "auf der Karte": "auf deer karte",
+    "die Karte / die Karten": "dii karte / dii kartın",
+    "du sprichst": "du şpri(ch₁)st",
+    "ein bisschen": "ayn bis(ch₁)ın",
+    "er spricht": "eer şpri(ch₁)t",
+    "ich spreche": "i(ch₁) şpre(ch₁)ı",
+    "ja": "yaa",
+    "nein": "nayn",
+    "sie spricht": "zii şpri(ch₁)t",
+    "wir sprechen": "viir şpre(ch₁)ın"
+  }
+}
