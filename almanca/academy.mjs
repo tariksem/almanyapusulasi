@@ -50,28 +50,34 @@ function readProgress(id){
  const completed=Array.isArray(value.completed)?[...new Set(value.completed.filter(x=>stepIds.includes(x)))]:[];
  return {checked,completed};
 }
-function progressCount(id){return readProgress(id).completed.length;}
-function completeUnits(){return available.filter(u=>progressCount(u.id)===stepIds.length).length;}
+const refSteps=['l01','l02','l03','l04','l05','l06','project','test'];
+const stepTotal=id=>id==='A1-01'?refSteps.length:stepIds.length;
+function progressCount(id){
+ if(id==='A1-01'){const ref=json('AP-REF-A1-01-v1');return Array.isArray(ref?.completed)?refSteps.filter(x=>ref.completed.includes(x)).length:0;}
+ return readProgress(id).completed.length;
+}
+function completeUnits(){return available.filter(u=>progressCount(u.id)===stepTotal(u.id)).length;}
 function updateProgress(){
  for(const box of document.querySelectorAll('[data-progress-kind]')){
-  const total=Number(box.dataset.progressTotal);
+  const total=box.dataset.progressKind==='unit'&&box.dataset.progressId==='A1-01'?stepTotal('A1-01'):Number(box.dataset.progressTotal);
+  box.querySelector('progress').max=total;
   const count=box.dataset.progressKind==='level'?completeUnits():progressCount(box.dataset.progressId);
   box.querySelector('progress').value=count;
   box.querySelector('[data-progress-label]').textContent=count+' / '+total;
  }
  for(const card of document.querySelectorAll('[data-unit-card]')){
   const id=card.dataset.unitCard;
-  if(unitById.has(id)&&progressCount(id)===6)card.querySelector('[data-unit-status]').textContent=labels('completed');
+  if(unitById.has(id)&&progressCount(id)===stepTotal(id))card.querySelector('[data-unit-status]').textContent=labels('completed');
  }
  const done=document.querySelector('[data-unit-complete]');
  if(done)done.hidden=progressCount(unitId)!==6;
 }
 function updateResume(){
  const last=json(prefix+'last');
- if(last&&unitById.has(last.unit)&&stepIds.includes(last.step)){
+ if(last&&unitById.has(last.unit)&&(stepIds.includes(last.step)||last.unit==='A1-01'&&refSteps.includes(last.step))){
   for(const link of document.querySelectorAll('[data-resume-link]')){
-   if(progressCount(last.unit)===6){
-    const next=available.find(u=>progressCount(u.id)<6);
+   if(progressCount(last.unit)===stepTotal(last.unit)){
+    const next=available.find(u=>progressCount(u.id)<stepTotal(u.id));
     if(next){link.href=unitUrl(next.id);continue;}
    }
    link.href=unitUrl(last.unit)+'#'+last.step.toLowerCase();

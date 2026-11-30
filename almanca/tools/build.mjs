@@ -1,5 +1,6 @@
 // Deterministic static page generator; no edits to V15/V17 sources.
 import fs from 'node:fs';
+import {referenceData,renderReference} from '../reference/render.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { languages, ui, levels, catalogA1, pilots, genreOverrides, commFeedback, loc } from '../content.mjs';
@@ -37,9 +38,10 @@ const titleOf=(unit,l)=>escape(t(unit.title,l));
 const langNames={tr:'Türkçe',en:'English',de:'Deutsch'};
 const flags={tr:'🇹🇷',en:'🇬🇧',de:'🇩🇪'};
 function shell(l,route,title,description,body,attrs=''){
+ const reference=attrs.includes('data-reference');
  const current=href(l,route);
  const alternates=languages.map(x=>`<link rel="alternate" hreflang="${x}" href="${origin+href(x,route)}">`).join('\n');
- const switches=languages.map(x=>`<a class="language-choice${l===x?' selected':''}" data-language="${x}" hreflang="${x}" lang="${x}" href="${href(x,route)}" aria-label="${langNames[x]}"${l===x?' aria-current="true"':''}><span aria-hidden="true">${flags[x]}</span> ${x.toUpperCase()}</a>`).join('');
+ const switches=languages.map(x=>`<a class="language-choice${l===x?' selected':''}" data-language="${x}" hreflang="${x}" lang="${x}" href="${href(x,route)}" aria-label="${langNames[x]}"${l===x?' aria-current="true"':''}>${reference?'':'<span aria-hidden="true">'+flags[x]+'</span> '}${x.toUpperCase()}</a>`).join('');
  const mainSite=l==='tr'?'/':`/${l}/`;
  return `<!doctype html>
 <html lang="${l}">
@@ -57,7 +59,7 @@ ${alternates}
 <link rel="stylesheet" href="/assets/fonts/news-v4/fonts.css">
 <link rel="stylesheet" href="/almanca/academy.css">
 <script defer src="/assets/js/analytics-consent.js"></script>
-<script type="module" src="/almanca/academy.mjs"></script>
+${reference?'<link rel="stylesheet" href="/almanca/reference/reference.css">\n<script type="module" src="/almanca/reference/runtime.mjs"></script>':'<script type="module" src="/almanca/academy.mjs"></script>'}
 </head>
 <body data-academy="v18" data-locale="${l}" data-route="${route}" ${attrs}>
 <a class="skip-link" href="#main">${escape(t(loc('İçeriğe geç','Skip to content','Zum Inhalt'),l))}</a>
@@ -69,7 +71,7 @@ ${alternates}
   </div>
 </div>
 <main id="main" class="academy-main" tabindex="-1">${body}</main>
-<footer class="academy-footer"><div class="wrap academy-footer-inner"><div><strong>Almanya Pusulası · ${T('academy',l)}</strong><p>${T('privacy',l)}</p><p>${T('unofficial',l)}</p></div><div class="academy-footer-links"><a href="${mainSite}">${T('home',l)}</a><a href="/gunluk-almanca/">${T('legacyDaily',l)}</a><a href="/contact/">${T('report',l)}</a></div></div></footer>
+<footer class="academy-footer"><div class="wrap academy-footer-inner"><div><strong>Almanya Pusulası · ${T('academy',l)}</strong><p>${T('privacy',l)}</p><p>${T('unofficial',l)}</p></div><div class="academy-footer-links"><a href="${mainSite}">${T('home',l)}</a><a href="/gunluk-almanca/">${T('legacyDaily',l)}</a><a href="/contact/">${T('report',l)}</a>${reference?'<a href="/impressum/">Impressum</a><a href="/privacy/">Datenschutz</a>':''}</div></div></footer>
 <footer class="footer"></footer>
 <p class="storage-warning" id="storage-warning" role="status" hidden>${T('noStorage',l)}</p>
 </body>
@@ -154,6 +156,7 @@ function commReflection(l,item){
  return `<div class="practice-box"><h3>${T('openTask',l)}</h3><p>${escape(t(commPrompt[item.id],l))}</p><label for="comm-response">${T('draft',l)}</label><textarea id="comm-response" rows="4" lang="de" data-draft-key="AP-V16-${item.id}-response"></textarea><details><summary>${T('model',l)}</summary><p class="model-text" lang="de">${escape(r.model_answer_de)}</p><h4>${T('evidence',l)}</h4><ul lang="de">${r.evidence_de.map(x=>`<li>${escape(x)}</li>`).join('')}</ul><h4>${T('rubric',l)}</h4><ul>${r.rubric.map((x,i)=>`<li>${escape(t(commRubrics[item.id][i],l))} · ${x.points}</li>`).join('')}</ul><p class="muted">${T('selfAssess',l)}</p></details></div>`;
 }
 function unitPage(l,u){
+ if(u.id===referenceData.id)return shell(l,unitRoute(u),'A1 · '+t(referenceData.title,l),t(referenceData.goal,l),renderReference(referenceData,l),'data-page="unit" data-unit="A1-01" data-reference="1"');
  const p=pilots[u.id], prefix='A1-U'+u.number;
  const scenario=comm.get(prefix+'-COMM');
  const titles={...Object.fromEntries(Object.entries(p.sections).map(([s,v])=>[s,t(v.title,l)])),COMM:scenario.title,TEST:t(ui.test,l)};

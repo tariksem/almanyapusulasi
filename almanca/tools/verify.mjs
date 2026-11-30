@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {referenceData as ref} from '../reference/render.mjs';
 import {catalogA1,languages,levels,genreOverrides,pilots,ui} from '../content.mjs';
 const academy=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const root=path.dirname(academy);
@@ -54,6 +55,28 @@ for(const l of languages){
   }
   const unit=pilot.find(x=>route.endsWith(x.slug+'/'));
   if(!unit)continue;
+  if(unit.id===ref.id){
+   assert.equal((html.match(/<audio controls/g)||[]).length,10);
+   assert.equal((html.match(/data-ref-panel="/g)||[]).length,10);
+   assert.equal((html.match(/data-ex="/g)||[]).length,87);
+   assert.ok(html.includes('/impressum/')&&html.includes('/privacy/'));
+   assert.ok(!html.includes('Mevcut dinleme soruları'));
+   assert.ok(!["🇹🇷","🇬🇧","🇩🇪"].some(flag=>html.includes(flag)));
+   assert.equal((html.match(/<noscript>/g)||[]).length,1);
+   for(const item of ref.audio){
+    assert.ok(html.includes('src="'+item.src+'"'));
+    assert.equal(sha(path.join(root,item.src.slice(1))),item.sha256);
+    if(item.original)assert.equal(item.sha256,manifest.get(item.src.replace('/almanca-akademisi-demo/','')));
+    else assert.ok(item.seconds>=30&&item.seconds<=60);
+    audioRefs++;
+   }
+   for(const lesson of ref.lessons){assert.equal(lesson.checklist.length,3);assert.ok(lesson.explanation&&lesson.why&&lesson.pitfalls&&lesson.culture&&lesson.pronunciation);assert.equal(lesson.exercises.length,9);const clip=ref.audio.find(a=>a.id===lesson.pronunciation.audio);for(const word of lesson.pronunciation.words) assert.ok(clip.de.toLocaleLowerCase('de').includes(word.toLocaleLowerCase('de')),lesson.id+' missing pronunciation word '+word);}
+   assert.equal(ref.lessons.length,6);assert.equal(ref.test.length,18);assert.deepEqual(ref.reviews.map(r=>[r.day,r.exercises.length]),[[1,5],[3,5],[7,5]]);
+   const ids=[...ref.lessons.flatMap(s=>s.exercises),...ref.test,...ref.reviews.flatMap(r=>r.exercises)].map(x=>x.id);
+   assert.equal(new Set(ids).size,87);
+   assert.ok(ref.lessons.reduce((n,s)=>n+s.vocab.length,0)>=60&&ref.lessons.reduce((n,s)=>n+s.vocab.length,0)<=80);
+   continue;
+  }
   const content=pilots[unit.id];
   assert.equal(content.objectives.length,3);assert.equal(content.mini.length,5);
   const id='A1-U'+unit.number;
@@ -70,4 +93,4 @@ for(const l of languages){
   }
  }
 }
-console.log(`PASS ${pages} static pages, ${links} local resource/route references, ${audioRefs} locale-specific audio references (10 unique), ${sourceQuestions} source question IDs/keys, canonical and hreflang parity, SHA-256 including apartman.mp3.`);
+console.log(`PASS ${pages} static pages, ${links} local resource/route references, ${audioRefs} locale-specific audio references (15 unique), ${sourceQuestions} source question IDs/keys, canonical and hreflang parity, SHA-256 including apartman.mp3.`);
