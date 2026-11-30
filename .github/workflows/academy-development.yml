@@ -1,0 +1,27 @@
+name: Academy Development Runner
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 */2 * * *'
+permissions:
+  contents: read
+  pull-requests: read
+concurrency:
+  group: academy-development
+  cancel-in-progress: false
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Identify next unit
+        run: |
+          node --input-type=module -e 'import fs from "node:fs"; const c=JSON.parse(fs.readFileSync("almanca/catalog.json","utf8")); const u=c.units.find(u=>["a1","a2","b1","b2"].includes(u.level)&&u.status!=="available"); console.log(u?JSON.stringify(u):"All units available");'
+      - name: Require configured development executor
+        run: |
+          echo "::error::Development executor not installed. This preflight is not a successful development run."
+          exit 1
