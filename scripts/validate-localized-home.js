@@ -20,7 +20,8 @@ for(const lang of ['tr','en','de']){
  const academyLabels={tr:'Almanca öğrenmeye başla',en:'Start learning German',de:'Deutsch lernen'};
  assert.ok(learn.includes('<a class="button navy" href="'+prefix+'/almanca/">'+academyLabels[lang]+'</a>'),lang+' home academy CTA must point to localized academy');
  assert.ok(fs.existsSync((prefix?prefix.slice(1)+'/':'')+'almanca/index.html'),lang+' academy target missing');
- assert.ok(!learn.includes('href="/gunluk-almanca/"'),lang+' outdated home German course CTA');
+ assert.ok(!learn.includes('class="button navy" href="/gunluk-almanca/"'),lang+' outdated primary German course CTA');
+ assert.ok(learn.includes('href="/gunluk-almanca/"'),lang+' secondary everyday German practice link');
  const hubs=html.slice(html.indexOf('id="topics"'),html.indexOf('id="learn"'));
  for(const slug of ['goc-kariyer','is-gelir','yerlesim','aile-cocuk','finans','sigorta','vatandaslik','saglik-sigortasi','vergi','mobilite-arac'])assert.ok(hubs.includes('href="'+prefix+'/'+slug+'/"'),lang+' hub missing: '+slug);
 }
