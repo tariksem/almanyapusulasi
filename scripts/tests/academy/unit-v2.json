@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 2,
+  "id": "A2-99",
+  "title": {
+    "tr": "SENTETİK TEST",
+    "en": "SYNTHETIC TEST",
+    "de": "SYNTHETISCHER TEST"
+  },
+  "goal": "Test only",
+  "lessons": [
+    {
+      "id": "start",
+      "title": {
+        "tr": "Test adımı 1",
+        "en": "Fixture step 1",
+        "de": "Testschritt 1"
+      },
+      "goal": {
+        "tr": "Sentetik hedef",
+        "en": "Synthetic goal",
+        "de": "Synthetisches Ziel"
+      },
+      "minutes": 11,
+      "extra": [],
+      "pattern": [
+        [
+          "Ja",
+          "Nein"
+        ]
+      ],
+      "explanation": "Test fixture",
+      "why": "Test fixture",
+      "pitfalls": "Test fixture",
+      "culture": "Test fixture",
+      "vocab": [],
+      "audio": [],
+      "exercises": [
+        {
+          "id": "start-q",
+          "type": "choice",
+          "prompt": {
+            "tr": "Sentetik kontrol 1",
+            "en": "Synthetic check 1",
+            "de": "Synthetischer Test 1"
+          },
+          "options": [
+            "Ja",
+            "Nein"
+          ],
+          "optionIds": [
+            "yes",
+            "no"
+          ],
+          "answer": "Ja",
+          "feedback": {
+            "tr": "Test verisi: Ja.",
+            "en": "Fixture data: Ja.",
+            "de": "Testdaten: Ja."
+          }
+        }
+      ],
+      "checklist": [
+        "Test A",
+        "Test B"
+      ],
+      "firstWin": "Ja, bitte.",
+      "recall": [
+        "Hallo"
+      ],
+      "integrationTask": "Ja, bitte. Nein, danke.",
+      "blocks": [
+        {
+          "id": "begin",
+          "goal": "Fixture block",
+          "minutes": 3,
+          "vocab": [
+            "Ja",
+            "Nein"
+          ],
+          "example": "Ja, bitte.",
+          "rule": "Fixture rule",
+          "exerciseIds": [
+            "start-q"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "title": {
+        "tr": "Test adımı 2",
+        "en": "Fixture step 2",
+        "de": "Testschritt 2"
+      },
+      "goal": {
+        "tr": "Sentetik hedef",
+        "en": "Synthetic goal",
+        "de": "Synthetisches Ziel"
+      },
+      "minutes": 12,
+      "extra": [],
+      "pattern": [
+        [
+          "Ja",
+          "Nein"
+        ]
+      ],
+      "explanation": "Test fixture",
+      "why": "Test fixture",
+      "pitfalls": "Test fixture",
+      "culture": "Test fixture",
+      "vocab": [],
+      "audio": [],
+      "exercises": [
+        {
+          "id": "middle-q",
+          "type": "choice",
+          "prompt": {
+            "tr": "Sentetik kontrol 2",
+            "en": "Synthetic check 2",
+            "de": "Synthetischer Test 2"
+          },
+          "options": [
+            "Ja",
+            "Nein"
+          ],
+          "optionIds": [
+            "yes",
+            "no"
+          ],
+          "answer": "Ja",
+          "feedback": {
+            "tr": "Test verisi: Ja.",
+            "en": "Fixture data: Ja.",
+            "de": "Testdaten: Ja."
+          }
+        }
+      ],
+      "checklist": [
+        "Test A",
+        "Test B"
+      ]
+    },
+    {
+      "id": "end",
+      "title": {
+        "tr": "Test adımı 3",
+        "en": "Fixture step 3",
+        "de": "Testschritt 3"
+      },
+      "goal": {
+        "tr": "Sentetik hedef",
+        "en": "Synthetic goal",
+        "de": "Synthetisches Ziel"
+      },
+      "minutes": 13,
+      "extra": [],
+      "pattern": [
+        [
+          "Ja",
+          "Nein"
+        ]
+      ],
+      "explanation": "Test fixture",
+      "why": "Test fixture",
+      "pitfalls": "Test fixture",
+      "culture": "Test fixture",
+      "vocab": [],
+      "audio": [],
+      "exercises": [
+        {
+          "id": "end-q",
+          "type": "choice",
+          "prompt": {
+            "tr": "Sentetik kontrol 3",
+            "en": "Synthetic check 3",
+            "de": "Synthetischer Test 3"
+          },
+          "options": [
+            "Ja",
+            "Nein"
+          ],
+          "optionIds": [
+            "yes",
+            "no"
+          ],
+          "answer": "Ja",
+          "feedback": {
+            "tr": "Test verisi: Ja.",
+            "en": "Fixture data: Ja.",
+            "de": "Testdaten: Ja."
+          }
+        }
+      ],
+      "checklist": [
+        "Test A",
+        "Test B"
+      ]
+    }
+  ],
+  "audio": [],
+  "grammarTopics": [
+    "Fixture"
+  ],
+  "test": [
+    {
+      "id": "check-1",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 1",
+        "en": "Synthetic check 1",
+        "de": "Synthetischer Test 1"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-2",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 2",
+        "en": "Synthetic check 2",
+        "de": "Synthetischer Test 2"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-3",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 3",
+        "en": "Synthetic check 3",
+        "de": "Synthetischer Test 3"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-4",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 4",
+        "en": "Synthetic check 4",
+        "de": "Synthetischer Test 4"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-5",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 5",
+        "en": "Synthetic check 5",
+        "de": "Synthetischer Test 5"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-6",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 6",
+        "en": "Synthetic check 6",
+        "de": "Synthetischer Test 6"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-7",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 7",
+        "en": "Synthetic check 7",
+        "de": "Synthetischer Test 7"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-8",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 8",
+        "en": "Synthetic check 8",
+        "de": "Synthetischer Test 8"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-9",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 9",
+        "en": "Synthetic check 9",
+        "de": "Synthetischer Test 9"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-10",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 10",
+        "en": "Synthetic check 10",
+        "de": "Synthetischer Test 10"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 11",
+        "en": "Synthetic check 11",
+        "de": "Synthetischer Test 11"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    },
+    {
+      "id": "check-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sentetik kontrol 12",
+        "en": "Synthetic check 12",
+        "de": "Synthetischer Test 12"
+      },
+      "options": [
+        "Ja",
+        "Nein"
+      ],
+      "optionIds": [
+        "yes",
+        "no"
+      ],
+      "answer": "Ja",
+      "feedback": {
+        "tr": "Test verisi: Ja.",
+        "en": "Fixture data: Ja.",
+        "de": "Testdaten: Ja."
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "day": 2,
+      "exercises": [
+        {
+          "id": "recall-q",
+          "type": "choice",
+          "prompt": {
+            "tr": "Sentetik kontrol 1",
+            "en": "Synthetic check 1",
+            "de": "Synthetischer Test 1"
+          },
+          "options": [
+            "Ja",
+            "Nein"
+          ],
+          "optionIds": [
+            "yes",
+            "no"
+          ],
+          "answer": "Ja",
+          "feedback": {
+            "tr": "Test verisi: Ja.",
+            "en": "Fixture data: Ja.",
+            "de": "Testdaten: Ja."
+          }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "start",
+      "type": "lesson"
+    },
+    {
+      "id": "middle",
+      "type": "lesson"
+    },
+    {
+      "id": "end",
+      "type": "lesson"
+    },
+    {
+      "id": "checkpoint",
+      "type": "test",
+      "title": {
+        "tr": "Test kontrolü",
+        "en": "Checkpoint",
+        "de": "Kontrollpunkt"
+      },
+      "minutes": 15
+    },
+    {
+      "id": "later",
+      "type": "review"
+    },
+    {
+      "id": "notebook",
+      "type": "errors"
+    }
+  ],
+  "testPass": 9,
+  "estimatedHours": {
+    "min": 1,
+    "max": 1
+  }
+}

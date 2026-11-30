@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'almanca/**'
+      - 'scripts/tests/academy/**'
       - 'en/almanca/**'
       - 'de/almanca/**'
       - '.github/workflows/academy-v18-pilot.yml'

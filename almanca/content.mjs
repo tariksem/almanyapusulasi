@@ -95,26 +95,6 @@ export const ui = {
  fullLesson:t('Öğrenin ve uygulayın','Learn and practise','Lernen und anwenden'),
  unitDone:t('Ünitenin tüm adımlarını tamamladınız. İsterseniz tekrar edin veya sonraki üniteye geçin.','All steps in this unit are complete. Review or move to the next unit.','Sie haben alle Schritte dieser Einheit abgeschlossen. Wiederholen Sie sie oder wechseln Sie zur nächsten Einheit.'),
  };
-export const levels=[
- {id:'a1',name:t('Başlangıç','Beginner','Grundstufe'),total:12,desc:t('Tanışma, telaffuz, sayılar ve günlük yaşam.','Introductions, pronunciation, numbers and daily life.','Vorstellung, Aussprache, Zahlen und Alltag.')},
- {id:'a2',name:t('Temel','Elementary','Grundstufe II'),total:12,desc:t('Randevular, alışveriş, sağlık ve kısa mesajlar.','Appointments, shopping, health and short messages.','Termine, Einkaufen, Gesundheit und kurze Nachrichten.')},
- {id:'b1',name:t('Orta','Intermediate','Mittelstufe'),total:15,desc:t('İş, konut, resmî işlemler ve görüş bildirme.','Work, housing, official matters and expressing opinions.','Beruf, Wohnen, Behörden und Meinungen.')},
- {id:'b2',name:t('Orta-ileri','Upper intermediate','Obere Mittelstufe'),total:15,desc:t('Karmaşık metinler, mesleki iletişim ve tartışma.','Complex texts, professional communication and discussion.','Komplexe Texte, berufliche Kommunikation und Diskussion.')},
-];
-export const catalogA1=[
- ['01','selamlasma-ve-tanisma',t('Selamlaşma ve tanışma','Greetings and introductions','Begrüßung und Vorstellung')],
- ['02','alfabe-sesler-ve-heceleme',t('Alfabe, sesler ve heceleme','Alphabet, sounds and spelling','Alphabet, Laute und Buchstabieren')],
- ['03','sayilar-telefon-ve-adres',t('Sayılar, telefon ve adres','Numbers, telephone and address','Zahlen, Telefon und Adresse')],
- ['04','ulkeler-diller-ve-milliyetler',t('Ülkeler, diller ve milliyetler','Countries, languages and nationalities','Länder, Sprachen und Nationalitäten')],
- ['05','aile-ve-kisiler',t('Aile ve kişiler','Family and people','Familie und Personen')],
- ['06','meslekler-ve-calisma-hayati',t('Meslekler ve çalışma hayatına giriş','Jobs and the world of work','Berufe und Arbeitswelt')],
- ['07','gunler-saatler-ve-randevular',t('Günler, saatler ve randevular','Days, times and appointments','Tage, Uhrzeiten und Termine')],
- ['08','gunluk-rutin-ve-zaman',t('Günlük rutin ve zaman','Daily routine and time','Tagesablauf und Zeit')],
- ['09','yiyecekler-ve-market-alisverisi',t('Yiyecekler ve market alışverişi','Food and grocery shopping','Lebensmittel und Einkaufen')],
- ['10','ev-odalar-ve-esyalar',t('Ev, odalar ve eşyalar','Home, rooms and furniture','Wohnung, Räume und Möbel')],
- ['11','sehirde-yol-bulma-ve-ulasim',t('Şehirde yol bulma ve ulaşım','Finding your way and transport','Orientierung und Verkehr')],
- ['12','a1-tekrar-ve-degerlendirme',t('A1 günlük yaşam tekrarı ve değerlendirme','A1 everyday review and assessment','A1-Alltagswiederholung und Lernkontrolle')],
-].map(([number,slug,title],i)=>({id:'A1-'+number,number,slug:'unite-'+number+'-'+slug,title,available:i<2}));
 export const genreOverrides={'A1-U03-COMM':'Telefongespräch'};
 const pair=(de,tr,en,deHint='')=>({de,meaning:t(tr,en,deHint||de)});
 const q=(prompt,options,correct,feedback)=>({prompt,options,correct,feedback});

@@ -1,38 +1,82 @@
-# A1-01 reference unit (schema v1)
-The Turkish route is the reference; localized EN/DE views share stable IDs and
-state. Only A1-01 uses this renderer. A1-02 and V15/V17 source files are unchanged.
+# Data-driven academy reference units (schema v2)
+
+The TR/EN/DE views share stable exercise, step and storage IDs. Existing legacy
+pilot content still uses its original V18 renderer and grading. Reference
+units do not need a new JavaScript module. All production unit registration
+lives in `almanca/catalog.json`; do not add a unit to production without approval.
+
+## Add an approved unit
+1. Copy the v2 JSON structure into a new JSON file under this directory; provide
+   a unique unit ID, translations, audio references and stable exercise IDs.
+2. Set ordered `steps`, lesson minutes, `estimatedHours`, and the explicit
+   test pass score. Keep the chosen IDs stable thereafter.
+3. Add or update the unit's catalog row: `id`, `number`, `level`, `slug`,
+   `title` (TR/EN/DE), `status: "available"`, and relative `json` path.
+   A planned row has status "planned". A legacy row uses its existing
+   `legacy` descriptor rather than a JSON path.
+4. Run build and verify, including browser QA. Commit generated localized
+   pages and `catalog-runtime.mjs`; the latter is derived, not hand edited.
+
+The catalog stores level descriptors and planned unit counts. Ready-unit lesson
+and recording counts come from data; unopened slots use catalog planning
+estimates. Plan summaries combine them. Only available levels and units get
+routes. No production route is generated from the test fixture catalog.
 
 ## Data schema
-`a1-u01.json` is UTF-8, schemaVersion 1. Localizable values have `tr/en/de`
-keys (German example strings are language-neutral). Top-level `id`, `title`,
-`goal`, `grammarTopics`; `lessons[]` with unique `id`, title, goal, minutes,
-example (audio ID), pattern (rows), explanation, why, pitfalls, culture,
-pronunciation (words, audio ID, note), vocab (DE/TR/EN, optional example;
-nouns list singular and plural with articles), extra (parallel readings),
-checklist (3 localized criteria), audio (IDs), exercises.
-`audio[]` holds stable id, localized title, absolute site src, seconds,
-sha256, original flag, exact German transcript and TR/EN translations.
-`project` contains prompt/model/criteria; `test[]` 18 objective items;
-`reviews[]` day and 5 exercises each.
+UTF-8, `schemaVersion: 2`. Localizable text has `tr/en/de` keys (shared German
+examples may be strings). Required top-level fields: `id` (e.g. A1-01), `title`,
+`goal`, `lessons[]`, `audio[]`, `grammarTopics[]`, `test[]`, `reviews[]`,
+`steps[]`, `testPass` (minimum correct answers), `estimatedHours: {min,max}`.
+`project` is optional. `aliases` maps old lowercase fragment names to step IDs;
+`legacyStorageKeys` lists old read-only keys used for the preservation notice.
 
-An exercise has stable id, localized prompt/feedback, type, optional audio ID,
-and answer (string, localized object, or accepted strings). Choices (choice,
-match, dialogue, truefalse) have options; pairs have prompts in pairs, options
-and ordered answers; order has scrambled tokens and expected sentence;
-cloze/short/dictation/translate/error/form accept listed strings (case and
+Each step has a stable lowercase `id`, `type` (lesson/project/test/review/errors)
+and optional translated `title`. Each lesson step must match exactly one lesson
+ID; a project step exists only when project data exists. Project and test
+steps specify `minutes`. Test and error notebook are required, and review is
+included only when review data exists. Required lesson/project/test steps
+precede auxiliary review/errors; their number is derived from the list.
+Lesson numbers count lessons, while project/test numbering uses all required steps.
+
+Lesson fields: `id`, title, goal, minutes, example (audio ID if present),
+pattern (rows), explanation, why, pitfalls, culture, pronunciation (words,
+audio ID if present, note), vocab (DE/TR/EN, optional example; nouns have
+singular and plural with articles), extra (parallel readings), checklist,
+audio (IDs), exercises. The following fields are optional and render simple
+accessible notes/sections when supplied; absence preserves the original layout:
+- `firstWin`: localized text/shared German sentence for the first two minutes.
+- `recall[]`: localized/shared short recall items.
+- `blocks[]`: stable `id`, localized/shared `goal`, integer `minutes`,
+  `vocab[]`, `example`, `rule`, `exerciseIds[]` belonging to that lesson.
+  Blocks link to original exercises, avoiding duplicate controls/IDs.
+- `integrationTask`: localized/shared end-of-lesson mini-task.
+
+Audio records: stable id, translated title, absolute site src, seconds, sha256,
+original flag, exact German transcript and TR/EN translations.
+Project: title/prompt/model/criteria. Test: objective exercises.
+Reviews: day (positive integer) and exercises.
+
+Exercise: stable id, translated prompt/feedback, type, optional audio ID,
+and answer (string, localized object or accepted strings). Choice, match,
+dialogue and truefalse use options; pairs have prompts in pairs, options
+and ordered answers; order has scrambled tokens and expected sentence.
+Cloze/short/dictation/translate/error/form accept listed strings (case and
 punctuation ignored, diacritics preserved). Role/free have model and criteria
-and are self-assessed, not machine-graded. Every item is separately rendered.
-No microphone, recording or network-based grading is used.
+and are self-assessed, not machine-graded.
+Optional `optionIds[]` must parallel options, be unique and stable; the
+renderer emits data-option-id on controls. Existing index-based answer storage
+and scoring intentionally remain unchanged; migration is a separate package.
 
-`render.mjs` produces HTML; `runtime.mjs` handles interactive feedback and
-progress; `reference.css` is scoped. Future units must be approved separately;
-use another JSON file, unique IDs, and register it in build.mjs. Local state
-`AP-REF-A1-01-v1` stores answers/checks, project draft, mistake history,
-completed step IDs, completion date and review dates/results. Old V16/V18
-keys and Daily German data are not overwritten (except navigation/language
-preferences shared by the Academy). New completion requires all six lessons,
-project and 14/18 test; three review dates are relative to completion.
-Early review is recorded but not counted as the scheduled review.
+## Compatibility
+`schema.mjs` reads v1 without rewriting its file: infers lesson steps from IDs,
+optional project, test and auxiliary steps; supplies original v1 20-minute
+project/test defaults, rounds a 75% pass threshold upward (18 → 14), derives
+an hour range, and reconstructs the five original V18 aliases and read-only
+notice keys. V2 explicitly supplies this metadata. Schema version does not
+change the progress storage format: `AP-REF-<unitId>-v1` retains answers, checks,
+draft, mistakes, completion date and scheduled reviews. V16/V18/Daily German
+data stay intact. Scoring, redoing, local persistence and early-review behavior
+are not changed. New reference units use the same runtime.
 
 ## Audio
 Five original records are referenced, unchanged; original D01 and D02 are

@@ -1,0 +1,31 @@
+{
+  "levels": [
+    {
+      "id": "a2",
+      "name": {
+        "tr": "Test",
+        "en": "Test",
+        "de": "Test"
+      },
+      "desc": "Test only",
+      "total": 1,
+      "plannedLessonsPerUnit": 4,
+      "plannedAudioPerUnit": 5
+    }
+  ],
+  "units": [
+    {
+      "id": "A2-99",
+      "level": "a2",
+      "number": "99",
+      "slug": "synthetic-test-only",
+      "title": {
+        "tr": "SENTETİK TEST",
+        "en": "SYNTHETIC TEST",
+        "de": "SYNTHETISCHER TEST"
+      },
+      "status": "available",
+      "json": "unit-v2.json"
+    }
+  ]
+}

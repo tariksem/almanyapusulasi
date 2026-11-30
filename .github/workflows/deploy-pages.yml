@@ -149,6 +149,8 @@ jobs:
           python scripts/test-validate-release-quality.py
           python scripts/validate-release-quality.py .
 
+      - name: Exclude Academy test fixtures from Pages artifact
+        run: rm -rf scripts/tests/academy
       - name: Upload static site
         uses: actions/upload-pages-artifact@v4
         with:

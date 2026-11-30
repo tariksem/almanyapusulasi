@@ -1,0 +1,253 @@
+{
+  "levels": [
+    {
+      "id": "a1",
+      "name": {
+        "tr": "Başlangıç",
+        "en": "Beginner",
+        "de": "Grundstufe"
+      },
+      "total": 12,
+      "desc": {
+        "tr": "Tanışma, telaffuz, sayılar ve günlük yaşam.",
+        "en": "Introductions, pronunciation, numbers and daily life.",
+        "de": "Vorstellung, Aussprache, Zahlen und Alltag."
+      },
+      "plannedLessonsPerUnit": 4,
+      "plannedAudioPerUnit": 5
+    },
+    {
+      "id": "a2",
+      "name": {
+        "tr": "Temel",
+        "en": "Elementary",
+        "de": "Grundstufe II"
+      },
+      "total": 12,
+      "desc": {
+        "tr": "Randevular, alışveriş, sağlık ve kısa mesajlar.",
+        "en": "Appointments, shopping, health and short messages.",
+        "de": "Termine, Einkaufen, Gesundheit und kurze Nachrichten."
+      },
+      "plannedLessonsPerUnit": 4,
+      "plannedAudioPerUnit": 5
+    },
+    {
+      "id": "b1",
+      "name": {
+        "tr": "Orta",
+        "en": "Intermediate",
+        "de": "Mittelstufe"
+      },
+      "total": 15,
+      "desc": {
+        "tr": "İş, konut, resmî işlemler ve görüş bildirme.",
+        "en": "Work, housing, official matters and expressing opinions.",
+        "de": "Beruf, Wohnen, Behörden und Meinungen."
+      },
+      "plannedLessonsPerUnit": 4,
+      "plannedAudioPerUnit": 5
+    },
+    {
+      "id": "b2",
+      "name": {
+        "tr": "Orta-ileri",
+        "en": "Upper intermediate",
+        "de": "Obere Mittelstufe"
+      },
+      "total": 15,
+      "desc": {
+        "tr": "Karmaşık metinler, mesleki iletişim ve tartışma.",
+        "en": "Complex texts, professional communication and discussion.",
+        "de": "Komplexe Texte, berufliche Kommunikation und Diskussion."
+      },
+      "plannedLessonsPerUnit": 4,
+      "plannedAudioPerUnit": 5
+    }
+  ],
+  "units": [
+    {
+      "id": "A1-01",
+      "number": "01",
+      "slug": "unite-01-selamlasma-ve-tanisma",
+      "title": {
+        "tr": "Selamlaşma ve tanışma",
+        "en": "Greetings and introductions",
+        "de": "Begrüßung und Vorstellung"
+      },
+      "level": "a1",
+      "status": "available",
+      "json": "reference/a1-u01.json"
+    },
+    {
+      "id": "A1-02",
+      "number": "02",
+      "slug": "unite-02-alfabe-sesler-ve-heceleme",
+      "title": {
+        "tr": "Alfabe, sesler ve heceleme",
+        "en": "Alphabet, sounds and spelling",
+        "de": "Alphabet, Laute und Buchstabieren"
+      },
+      "level": "a1",
+      "status": "available",
+      "legacy": {
+        "sourcePrefix": "A1-U02",
+        "steps": [
+          {
+            "id": "D01",
+            "role": "vocabulary",
+            "type": "lesson"
+          },
+          {
+            "id": "D02",
+            "role": "sounds",
+            "type": "lesson"
+          },
+          {
+            "id": "D03",
+            "role": "reading",
+            "type": "lesson"
+          },
+          {
+            "id": "COMM",
+            "role": "listening",
+            "type": "listening",
+            "practice": true
+          },
+          {
+            "id": "D04",
+            "role": "speaking",
+            "type": "lesson",
+            "practice": true
+          },
+          {
+            "id": "TEST",
+            "role": "test",
+            "type": "test"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A1-03",
+      "number": "03",
+      "slug": "unite-03-sayilar-telefon-ve-adres",
+      "title": {
+        "tr": "Sayılar, telefon ve adres",
+        "en": "Numbers, telephone and address",
+        "de": "Zahlen, Telefon und Adresse"
+      },
+      "level": "a1",
+      "status": "planned",
+      "genre": "Telefongespräch"
+    },
+    {
+      "id": "A1-04",
+      "number": "04",
+      "slug": "unite-04-ulkeler-diller-ve-milliyetler",
+      "title": {
+        "tr": "Ülkeler, diller ve milliyetler",
+        "en": "Countries, languages and nationalities",
+        "de": "Länder, Sprachen und Nationalitäten"
+      },
+      "level": "a1",
+      "status": "planned"
+    },
+    {
+      "id": "A1-05",
+      "number": "05",
+      "slug": "unite-05-aile-ve-kisiler",
+      "title": {
+        "tr": "Aile ve kişiler",
+        "en": "Family and people",
+        "de": "Familie und Personen"
+      },
+      "level": "a1",
+      "status": "planned"
+    },
+    {
+      "id": "A1-06",
+      "number": "06",
+      "slug": "unite-06-meslekler-ve-calisma-hayati",
+      "title": {
+        "tr": "Meslekler ve çalışma hayatına giriş",
+        "en": "Jobs and the world of work",
+        "de": "Berufe und Arbeitswelt"
+      },
+      "level": "a1",
+      "status": "planned"
+    },
+    {
+      "id": "A1-07",
+      "number": "07",
+      "slug": "unite-07-gunler-saatler-ve-randevular",
+      "title": {
+        "tr": "Günler, saatler ve randevular",
+        "en": "Days, times and appointments",
+        "de": "Tage, Uhrzeiten und Termine"
+      },
+      "level": "a1",
+      "status": "planned"
+    },
+    {
+      "id": "A1-08",
+      "number": "08",
+      "slug": "unite-08-gunluk-rutin-ve-zaman",
+      "title": {
+        "tr": "Günlük rutin ve zaman",
+        "en": "Daily routine and time",
+        "de": "Tagesablauf und Zeit"
+      },
+      "level": "a1",
+      "status": "planned"
+    },
+    {
+      "id": "A1-09",
+      "number": "09",
+      "slug": "unite-09-yiyecekler-ve-market-alisverisi",
+      "title": {
+        "tr": "Yiyecekler ve market alışverişi",
+        "en": "Food and grocery shopping",
+        "de": "Lebensmittel und Einkaufen"
+      },
+      "level": "a1",
+      "status": "planned"
+    },
+    {
+      "id": "A1-10",
+      "number": "10",
+      "slug": "unite-10-ev-odalar-ve-esyalar",
+      "title": {
+        "tr": "Ev, odalar ve eşyalar",
+        "en": "Home, rooms and furniture",
+        "de": "Wohnung, Räume und Möbel"
+      },
+      "level": "a1",
+      "status": "planned"
+    },
+    {
+      "id": "A1-11",
+      "number": "11",
+      "slug": "unite-11-sehirde-yol-bulma-ve-ulasim",
+      "title": {
+        "tr": "Şehirde yol bulma ve ulaşım",
+        "en": "Finding your way and transport",
+        "de": "Orientierung und Verkehr"
+      },
+      "level": "a1",
+      "status": "planned"
+    },
+    {
+      "id": "A1-12",
+      "number": "12",
+      "slug": "unite-12-a1-tekrar-ve-degerlendirme",
+      "title": {
+        "tr": "A1 günlük yaşam tekrarı ve değerlendirme",
+        "en": "A1 everyday review and assessment",
+        "de": "A1-Alltagswiederholung und Lernkontrolle"
+      },
+      "level": "a1",
+      "status": "planned"
+    }
+  ]
+}

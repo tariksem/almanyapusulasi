@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "A1-01",
   "title": {
     "tr": "Selamlaşma ve tanışma",
@@ -130,7 +130,7 @@
         {
           "de": "Bitte",
           "tr": "lütfen / rica ederim",
-          "en": "please / you're welcome"
+          "en": "please / you’re welcome"
         },
         {
           "de": "Danke",
@@ -343,7 +343,7 @@
           ],
           "feedback": {
             "tr": "D01’de Merve’nin ilk selamı Guten Morgen; vedadaki Bis morgen başka bir kalıptır.",
-            "en": "Merve's first greeting in D01 is Guten Morgen; Bis morgen at the end is a different expression.",
+            "en": "Merve’s first greeting in D01 is Guten Morgen; Bis morgen at the end is a different expression.",
             "de": "Merves erste Begrüßung in D01 lautet Guten Morgen; Bis morgen am Ende ist eine andere Wendung."
           },
           "audio": "old-d01",
@@ -360,7 +360,7 @@
             "Auf Wiedersehen"
           ],
           "feedback": {
-            "tr": "Resmî görüşmek üzere ifadesi Auf Wiedersehen'dir; Guten Tag karşılaşmada söylenir, ayrılırken değil.",
+            "tr": "Resmî görüşmek üzere ifadesi Auf Wiedersehen’dir; Guten Tag karşılaşmada söylenir, ayrılırken değil.",
             "en": "The expected formal goodbye is Auf Wiedersehen; Guten Tag is a greeting, not a farewell.",
             "de": "Die erwartete formelle Abschiedsformel lautet Auf Wiedersehen; Guten Tag sagt man zur Begrüßung, nicht zum Abschied."
           },
@@ -580,7 +580,7 @@
             "bin"
           ],
           "feedback": {
-            "tr": "Ich (ben) ile sein sözcüğünün doğru biçimi bin'dir; Ich ist Ada değil Ich bin Ada denir.",
+            "tr": "Ich (ben) ile sein sözcüğünün doğru biçimi bin’dir; Ich ist Ada değil Ich bin Ada denir.",
             "en": "With ich (I), the correct form of sein is bin; say Ich bin Ada, not Ich ist Ada.",
             "de": "Bei ich lautet die passende Form von sein bin; es heißt Ich bin Ada, nicht Ich ist Ada."
           },
@@ -613,7 +613,7 @@
           "answer": "Emre",
           "feedback": {
             "tr": "Nora’nın karşısındaki kişi kendisini Ich heiße Emre diye tanıtıyor; Omar ve Jonas bu konuşmada yer almıyor.",
-            "en": "Nora's conversation partner introduces himself with Ich heiße Emre; Omar and Jonas are not in this conversation.",
+            "en": "Nora’s conversation partner introduces himself with Ich heiße Emre; Omar and Jonas are not in this conversation.",
             "de": "Noras Gesprächspartner stellt sich mit Ich heiße Emre vor; Omar und Jonas kommen in diesem Gespräch nicht vor."
           },
           "options": [
@@ -1294,7 +1294,7 @@
         {
           "de": "Ich verstehe nicht.",
           "tr": "Anlamıyorum.",
-          "en": "I don't understand."
+          "en": "I don’t understand."
         },
         {
           "de": "Was bedeutet …?",
@@ -1467,7 +1467,7 @@
             "Noch einmal, bitte"
           ],
           "feedback": {
-            "tr": "Ayşe'nin tekrar istemek için söylediği kalıp Noch einmal, bitte; Langsamer, bitte başka bir istektir.",
+            "tr": "Ayşe’nin tekrar istemek için söylediği kalıp Noch einmal, bitte; Langsamer, bitte başka bir istektir.",
             "en": "Ayşe requests repetition with Noch einmal, bitte; Langsamer, bitte is a different request.",
             "de": "Ayşe bittet mit Noch einmal, bitte um Wiederholung; Langsamer, bitte ist eine andere Bitte."
           },
@@ -1666,7 +1666,7 @@
             "Sara"
           ],
           "feedback": {
-            "tr": "Form kaydında Sara Mein Vorname ist Sara diyor; soyadı Ali'yi bu alana yazmayın.",
+            "tr": "Form kaydında Sara Mein Vorname ist Sara diyor; soyadı Ali’yi bu alana yazmayın.",
             "en": "In the form recording, Sara says Mein Vorname ist Sara; do not enter her surname Ali in this field.",
             "de": "In der Formularaufnahme sagt Sara Mein Vorname ist Sara; tragen Sie nicht den Nachnamen Ali in dieses Feld ein."
           },
@@ -1721,7 +1721,7 @@
             "Bonn"
           ],
           "feedback": {
-            "tr": "Sara Ich wohne in Bonn diyor; doğum yeri Kairo ile ikamet yeri Bonn'u karıştırmayın.",
+            "tr": "Sara Ich wohne in Bonn diyor; doğum yeri Kairo ile ikamet yeri Bonn’u karıştırmayın.",
             "en": "Sara says Ich wohne in Bonn; do not confuse her birthplace Kairo with her residence Bonn.",
             "de": "Sara sagt Ich wohne in Bonn; verwechseln Sie ihren Geburtsort Kairo nicht mit ihrem Wohnort Bonn."
           },
@@ -1757,7 +1757,7 @@
             "Arabisch"
           ],
           "feedback": {
-            "tr": "Muttersprache sorusunun yanıtı Arabisch'tir; Sara'nın biraz Almanca konuşması ana dilini değiştirmez.",
+            "tr": "Muttersprache sorusunun yanıtı Arabisch’tir; Sara’nın biraz Almanca konuşması ana dilini değiştirmez.",
             "en": "The answer to the Muttersprache question is Arabisch; the fact that Sara speaks some German does not change her native language.",
             "de": "Die Antwort auf die Frage nach der Muttersprache lautet Arabisch; dass Sara etwas Deutsch spricht, ändert ihre Muttersprache nicht."
           },
@@ -1958,7 +1958,7 @@
           },
           "answer": "Marokko",
           "feedback": {
-            "tr": "Samir Ich komme aus Marokko diyor; Polen, Mila'nın geldiği ülkedir.",
+            "tr": "Samir Ich komme aus Marokko diyor; Polen, Mila’nın geldiği ülkedir.",
             "en": "Samir says Ich komme aus Marokko; Polen is the country Mila comes from.",
             "de": "Samir sagt Ich komme aus Marokko; Polen ist Milas Herkunftsland."
           },
@@ -1997,8 +1997,8 @@
           },
           "answer": "Richtig",
           "feedback": {
-            "tr": "Kayıtta Mila kommt aus Polen denildiği için ifade doğru; Marokko Samir'in ülkesidir.",
-            "en": "The statement is true because the recording says Mila kommt aus Polen; Marokko is Samir's country of origin.",
+            "tr": "Kayıtta Mila kommt aus Polen denildiği için ifade doğru; Marokko Samir’in ülkesidir.",
+            "en": "The statement is true because the recording says Mila kommt aus Polen; Marokko is Samir’s country of origin.",
             "de": "Die Aussage stimmt, denn in der Aufnahme heißt es Mila kommt aus Polen; Marokko ist Samirs Herkunftsland."
           },
           "options": [
@@ -2129,7 +2129,7 @@
           ],
           "feedback": {
             "tr": "Modeldeki selam, ad, şehir, tekrar isteği ve vedayı sesli bir bütün hâlinde söyleyin; yalnızca tanışma cümlesiyle yetinmeyin.",
-            "en": "Say the model's greeting, name, city, request for repetition and farewell aloud as a whole; do not stop after the introduction.",
+            "en": "Say the model’s greeting, name, city, request for repetition and farewell aloud as a whole; do not stop after the introduction.",
             "de": "Sprechen Sie Begrüßung, Name, Wohnort, Wiederholungsbitte und Abschied wie im Muster als Ganzes laut aus; hören Sie nicht nach der Vorstellung auf."
           },
           "id": "l06-e09"
@@ -2410,7 +2410,7 @@
         "bist"
       ],
       "feedback": {
-        "tr": "Arkadaşça du ile sein sözcüğünün biçimi bist'tir; Du bin Emre denmez.",
+        "tr": "Arkadaşça du ile sein sözcüğünün biçimi bist’tir; Du bin Emre denmez.",
         "en": "With informal du, the form of sein is bist; Du bin Emre is incorrect.",
         "de": "Bei der informellen Anrede du heißt die Form von sein bist; Du bin Emre ist falsch."
       },
@@ -2426,7 +2426,7 @@
       "answer": "Wie heißen Sie?",
       "feedback": {
         "tr": "Bir yetişkine resmî olarak adını sormak için Wie heißen Sie? kullanılır; Wie heißt du? samimi hitaptır.",
-        "en": "Ask an adult's name formally with Wie heißen Sie?; Wie heißt du? is informal.",
+        "en": "Ask an adult’s name formally with Wie heißen Sie?; Wie heißt du? is informal.",
         "de": "Nach dem Namen einer erwachsenen Person fragt man formell mit Wie heißen Sie?; Wie heißt du? ist informell."
       },
       "options": [
@@ -2447,7 +2447,7 @@
         "wohnt"
       ],
       "feedback": {
-        "tr": "Er (o) ile wohnen, wohnt olur; Ich wohne kalıbındaki -e burada kullanılmaz.",
+        "tr": "O (er) yaşıyor: Er wohnt. Ich wohne kalıbındaki -e burada kullanılmaz.",
         "en": "With er (he), wohnen becomes wohnt; the -e in Ich wohne is not used here.",
         "de": "Bei er wird wohnen zu wohnt; die Endung -e aus Ich wohne passt hier nicht."
       },
@@ -2749,8 +2749,8 @@
           },
           "answer": "Nachname",
           "feedback": {
-            "tr": "Soyad alanı Nachname, ad alanı Vorname'dir; Wohnort kişi adı değil ikamet yeridir.",
-            "en": "Nachname is the surname field and Vorname the given name field; Wohnort is a place of residence, not a person's name.",
+            "tr": "Soyad alanı Nachname, ad alanı Vorname’dir; Wohnort kişi adı değil ikamet yeridir.",
+            "en": "Nachname is the surname field and Vorname the given name field; Wohnort is a place of residence, not a person’s name.",
             "de": "Nachname bezeichnet das Feld für den Familiennamen, Vorname das für den Vornamen; Wohnort ist kein Personenname, sondern der Wohnort."
           },
           "options": [
@@ -2986,5 +2986,66 @@
       "en": "sprechen and word order",
       "de": "sprechen und Satzstellung"
     }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "l06",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 14,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "comm": "l04",
+    "d04": "l06"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-01-progress",
+    "AP-V16-A1-U01-COMM-response",
+    "AP-V16-A1-U01-COMM-objective"
   ]
 }

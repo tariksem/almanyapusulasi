@@ -1,9 +1,10 @@
 // Deterministic static page generator; no edits to V15/V17 sources.
 import fs from 'node:fs';
-import {referenceData,renderReference} from '../reference/render.mjs';
+import {renderReference} from '../reference/render.mjs';
+import {loadCatalog,runtimeCatalog,unitRoute} from './catalog.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { languages, ui, levels, catalogA1, pilots, genreOverrides, commFeedback, loc } from '../content.mjs';
+import { languages, ui, pilots, genreOverrides, commFeedback, loc } from '../content.mjs';
 const academy = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const repo = path.dirname(academy);
 const source = JSON.parse(fs.readFileSync(path.join(repo,'almanca-akademisi-demo/dinleme-v15-kaynak.json'),'utf8'));
@@ -12,13 +13,23 @@ const base = new Map(source.base_lessons.map(x=>[x.id,x]));
 const comm = new Map(quality.scenarios.map(x=>[x.id,x]));
 const origin='https://almanyapusulasi.de';
 const checkOnly=process.argv.includes('--check');
-const stepOrder=['D01','D02','D03','COMM','D04','TEST'];
+// Test-only build uses a fixture catalog and a separate temporary output root.
+const fixture=process.argv.includes('--fixture');
+const outputArg=process.argv.indexOf('--output-dir');
+if(fixture!== (outputArg!==-1))throw Error('--fixture and --output-dir must be supplied together');
+const outRoot=fixture?path.resolve(process.argv[outputArg+1]):repo;
+if(fixture&&(outRoot===repo||outRoot.startsWith(repo+path.sep)||repo.startsWith(outRoot+path.sep)))throw Error('Fixture output must be outside the repository');
+const catalog=loadCatalog(fixture?path.join(repo,'scripts/tests/academy/catalog.json'):undefined);
+const {levels,available,units}=catalog;
+const first=available[0];
+const planTotals=levels.reduce((a,l)=>({units:a.units+l.total,lessons:a.lessons+l.lessonCount,audio:a.audio+l.audioCount}),{units:0,lessons:0,audio:0});
+const readyNotice=l=>t(loc('Kullanıma hazır üniteler: '+available.length+'. Diğer üniteler denetimden geçtikçe açılacak.','Available units: '+available.length+'. Further units will open after review.','Verfügbare Einheiten: '+available.length+'. Weitere Einheiten folgen nach der Prüfung.'),l);
+
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const t=(v,l)=>typeof v==='string'?v:v[l];
 const T=(k,l)=>escape(t(ui[k],l));
 const localePrefix=l=>(l==='tr'?'/':'/'+l+'/')+'almanca/';
 const href=(l,route='')=>localePrefix(l)+route;
-const unitRoute=u=>'a1/'+u.slug+'/';
 const icons={
  book:'<path d="M4 19V5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v16H6a2 2 0 0 1-2-2Zm9-14a2 2 0 0 1 2-2h5v16a2 2 0 0 0-2-2h-5"/>',
  arrow:'<path d="M5 12h14m-6-6 6 6-6 6"/>',
@@ -85,14 +96,14 @@ function progress(l,kind,id,total){
 function legacy(l){return `<section class="legacy-section"><div class="legacy-text"><span class="eyebrow">${T('original',l)}</span><h2>${T('legacyNotice',l)}</h2><p data-legacy-progress hidden></p><p data-legacy-last hidden></p></div><div class="legacy-links"><a class="button button-outline" href="/gunluk-almanca/a1/">${T('legacyA1',l)} ${icon('arrow')}</a><a class="button button-outline" href="/gunluk-almanca/">${T('legacyDaily',l)} ${icon('arrow')}</a></div></section>`;}
 function home(l){
  const levelCards=levels.map(level=>{
-  const available=level.id==='a1';
-  return `<article class="level-card level-${level.id}${available?'':' upcoming'}"><div class="card-top"><span class="level-token">${level.id.toUpperCase()}</span><span class="status-pill${available?' active':''}">${available?T('available',l):T('coming',l)}</span></div><h3>${escape(t(level.name,l))}</h3><p>${escape(t(level.desc,l))}</p><div class="level-count">${level.total} ${T('units',l).toLowerCase()} · ${level.total*4} ${T('lessons',l)} · ${level.total*5} ${T('audio',l)}</div>${available?progress(l,'level','A1',12):''}${available?`<a class="button button-primary" href="${href(l,'a1/')}">${T('plan',l)} ${icon('arrow')}</a>`:`<span class="level-disabled">${icon('lock')} ${T('planned',l)}</span>`}</article>`;
+  const available=level.available;
+  return `<article class="level-card level-${level.id}${available?'':' upcoming'}"><div class="card-top"><span class="level-token">${level.id.toUpperCase()}</span><span class="status-pill${available?' active':''}">${available?T('available',l):T('coming',l)}</span></div><h3>${escape(t(level.name,l))}</h3><p>${escape(t(level.desc,l))}</p><div class="level-count">${level.total} ${T('units',l).toLowerCase()} · ${level.lessonCount} ${T('lessons',l)} · ${level.audioCount} ${T('audio',l)}</div>${available?progress(l,'level',level.id.toUpperCase(),level.total):''}${available?`<a class="button button-primary" href="${href(l,level.id+'/')}">${T('plan',l)} ${icon('arrow')}</a>`:`<span class="level-disabled">${icon('lock')} ${T('planned',l)}</span>`}</article>`;
  }).join('');
  const steps=[['book','vocabulary'],['pen','grammar'],['book','reading'],['audio','listening'],['pen','speaking'],['check','test']];
  return shell(l,'',t(ui.academy,l),t(ui.lead,l),`
  <section class="academy-hero"><div class="wrap academy-hero-grid">
-  <div><span class="eyebrow hero-eyebrow">${T('pilot',l)}</span><h1>${T('learn',l)}</h1><p class="hero-lead">${T('lead',l)}</p><div class="academy-hero-actions"><a class="button button-gold" data-resume-link href="${href(l,unitRoute(catalogA1[0]))}">${T('start',l)} ${icon('arrow')}</a><a class="button button-on-dark" href="#levels">${T('levels',l)}</a></div></div>
-  <div class="hero-summary"><div class="summary-top">${icon('book')}<span>${T('planned',l)}</span></div><div class="hero-stats"><div><strong>54</strong><span>${T('units',l)}</span></div><div><strong>216</strong><span>${T('lessons',l)}</span></div><div><strong>270</strong><span>${T('audio',l)}</span></div></div><div class="pilot-notice">${icon('info')}<p>${T('pilotNotice',l)}</p></div></div>
+  <div><span class="eyebrow hero-eyebrow">Pilot · ${levels.filter(x=>x.available).map(x=>x.id.toUpperCase()).join(' / ')}</span><h1>${T('learn',l)}</h1><p class="hero-lead">${T('lead',l)}</p><div class="academy-hero-actions"><a class="button button-gold" data-resume-link href="${href(l,unitRoute(first))}">${T('start',l)} ${icon('arrow')}</a><a class="button button-on-dark" href="#levels">${T('levels',l)}</a></div></div>
+  <div class="hero-summary"><div class="summary-top">${icon('book')}<span>${T('planned',l)}</span></div><div class="hero-stats"><div><strong>${planTotals.units}</strong><span>${T('units',l)}</span></div><div><strong>${planTotals.lessons}</strong><span>${T('lessons',l)}</span></div><div><strong>${planTotals.audio}</strong><span>${T('audio',l)}</span></div></div><div class="pilot-notice">${icon('info')}<p>${escape(readyNotice(l))}</p></div></div>
  </div></section>
  <div class="wrap content-stack">
   <section id="levels"><div class="section-heading"><div><span class="eyebrow">A1 — B2</span><h2>${T('choose',l)}</h2><p>${T('levelLead',l)}</p></div></div><div class="level-grid">${levelCards}</div></section>
@@ -100,14 +111,15 @@ function home(l){
   ${legacy(l)}
  </div>`,'data-page="home"');
 }
-function levelPage(l){
- const cards=catalogA1.map(u=>`<article class="unit-card${u.available?'':' upcoming'}" data-unit-card="${u.id}"><div class="unit-number">${u.number}</div><div class="unit-card-body"><div class="unit-card-meta">A1 · ${T('unit',l)} ${u.number}<span class="status-pill${u.available?' active':''}" data-unit-status>${T(u.available?'available':'coming',l)}</span></div><h2 class="unit-name">${titleOf(u,l)}</h2>${u.id==='A1-03'?`<span class="genre-label" lang="de">${escape(genreOverrides['A1-U03-COMM'])}</span>`:''}${u.available?progress(l,'unit',u.id,6):`<p class="muted">4 ${T('lessons',l)} · 1 COMM</p>`}</div>${u.available?`<a class="unit-open" href="${href(l,unitRoute(u))}" aria-label="${T('openUnit',l)}: ${titleOf(u,l)}">${T('openUnit',l)} ${icon('arrow')}</a>`:`<span class="unit-locked" aria-label="${T('coming',l)}">${icon('lock')}</span>`}</article>`).join('');
- return shell(l,'a1/',`A1 · ${t(levels[0].name,l)}`,t(levels[0].desc,l),`
+function levelPage(l,level){
+ const entries=units.filter(u=>u.level===level.id), ready=entries.filter(u=>u.available), name=level.id.toUpperCase();
+ const cards=entries.map(u=>`<article class="unit-card${u.available?'':' upcoming'}" data-unit-card="${u.id}"><div class="unit-number">${u.number}</div><div class="unit-card-body"><div class="unit-card-meta">${name} · ${T('unit',l)} ${u.number}<span class="status-pill${u.available?' active':''}" data-unit-status>${T(u.available?'available':'coming',l)}</span></div><h2 class="unit-name">${titleOf(u,l)}</h2>${u.genre?`<span class="genre-label" lang="de">${escape(u.genre)}</span>`:''}${u.available?progress(l,'unit',u.id,u.steps.length):`<p class="muted">${level.plannedLessonsPerUnit} ${T('lessons',l)} · 1 COMM</p>`}</div>${u.available?`<a class="unit-open" href="${href(l,unitRoute(u))}" aria-label="${T('openUnit',l)}: ${titleOf(u,l)}">${T('openUnit',l)} ${icon('arrow')}</a>`:`<span class="unit-locked" aria-label="${T('coming',l)}">${icon('lock')}</span>`}</article>`).join('');
+ return shell(l,level.id+'/',`${name} · ${t(level.name,l)}`,t(level.desc,l),`
  <div class="wrap level-page">
- ${crumb(l,[{title:'A1'}])}
- <section class="level-intro"><div class="level-title"><span class="level-token big">A1</span><div><span class="eyebrow">${T('level',l)} 01 / 04</span><h1>${escape(t(levels[0].name,l))}</h1><p>${escape(t(levels[0].desc,l))}</p></div></div><div class="level-summary"><div class="level-count">12 ${T('units',l).toLowerCase()} · 48 ${T('lessons',l)} · 60 ${T('audio',l)}</div>${progress(l,'level','A1',12)}<a class="button button-primary" data-resume-link href="${href(l,unitRoute(catalogA1[0]))}">${T('start',l)} ${icon('arrow')}</a></div></section>
- <div class="notice">${icon('info')}<p>${T('pilotNotice',l)}</p></div>
- <div class="section-heading"><div><h2>${T('plan',l)}</h2><p>12 ${T('units',l).toLowerCase()} · 2 ${T('available',l).toLowerCase()}</p></div></div>
+ ${crumb(l,[{title:name}])}
+ <section class="level-intro"><div class="level-title"><span class="level-token big">${name}</span><div><span class="eyebrow">${T('level',l)} ${String(levels.indexOf(level)+1).padStart(2,'0')} / ${String(levels.length).padStart(2,'0')}</span><h1>${escape(t(level.name,l))}</h1><p>${escape(t(level.desc,l))}</p></div></div><div class="level-summary"><div class="level-count">${level.total} ${T('units',l).toLowerCase()} · ${level.lessonCount} ${T('lessons',l)} · ${level.audioCount} ${T('audio',l)}</div>${progress(l,'level',level.id.toUpperCase(),level.total)}<a class="button button-primary" data-resume-link href="${href(l,unitRoute(ready[0]))}">${T('start',l)} ${icon('arrow')}</a></div></section>
+ <div class="notice">${icon('info')}<p>${escape(readyNotice(l))}</p></div>
+ <div class="section-heading"><div><h2>${T('plan',l)}</h2><p>${level.total} ${T('units',l).toLowerCase()} · ${ready.length} ${T('available',l).toLowerCase()}</p></div></div>
  <div class="unit-list">${cards}</div>${legacy(l)}
  </div>`,'data-page="level"');
 }
@@ -156,11 +168,15 @@ function commReflection(l,item){
  return `<div class="practice-box"><h3>${T('openTask',l)}</h3><p>${escape(t(commPrompt[item.id],l))}</p><label for="comm-response">${T('draft',l)}</label><textarea id="comm-response" rows="4" lang="de" data-draft-key="AP-V16-${item.id}-response"></textarea><details><summary>${T('model',l)}</summary><p class="model-text" lang="de">${escape(r.model_answer_de)}</p><h4>${T('evidence',l)}</h4><ul lang="de">${r.evidence_de.map(x=>`<li>${escape(x)}</li>`).join('')}</ul><h4>${T('rubric',l)}</h4><ul>${r.rubric.map((x,i)=>`<li>${escape(t(commRubrics[item.id][i],l))} · ${x.points}</li>`).join('')}</ul><p class="muted">${T('selfAssess',l)}</p></details></div>`;
 }
 function unitPage(l,u){
- if(u.id===referenceData.id)return shell(l,unitRoute(u),'A1 · '+t(referenceData.title,l),t(referenceData.goal,l),renderReference(referenceData,l),'data-page="unit" data-unit="A1-01" data-reference="1"');
- const p=pilots[u.id], prefix='A1-U'+u.number;
+ const level=levels.find(x=>x.id===u.level), name=u.level.toUpperCase();
+ if(u.data)return shell(l,unitRoute(u),name+' · '+t(u.data.title,l),t(u.data.goal,l),renderReference(u.data,l),`data-page="unit" data-unit="${u.id}" data-reference="1"`);
+ const stepOrder=u.steps, stepData=new Map(u.legacy.steps.map(s=>[s.id,s]));
+ const nextUnit=available[available.indexOf(u)+1];
+ const levelRoute=u.level+'/';
+ const p=pilots[u.id], prefix=u.legacy.sourcePrefix;
  const scenario=comm.get(prefix+'-COMM');
  const titles={...Object.fromEntries(Object.entries(p.sections).map(([s,v])=>[s,t(v.title,l)])),COMM:scenario.title,TEST:t(ui.test,l)};
- const role={D01:'vocabulary',D02:u.number==='02'?'sounds':'grammar',D03:'reading',COMM:'listening',D04:'speaking',TEST:'test'};
+ const role=Object.fromEntries(u.legacy.steps.map(s=>[s.id,s.role]));
  const nav=stepOrder.map((step,i)=>`<li><a href="#${step.toLowerCase()}" data-step-link="${step}"><span class="step-index">${i+1}</span><span class="step-nav-text"><strong>${T(role[step],l)}</strong><small${step==='COMM'?' lang="de"':''}>${escape(titles[step])}</small></span><span class="step-tick" aria-hidden="true">${icon('check')}</span></a></li>`).join('');
  const sections=stepOrder.map((step,i)=>{
   let content;
@@ -173,28 +189,33 @@ function unitPage(l,u){
    const data=p.sections[step];
    content=`<p class="step-intro">${escape(t(data.intro,l))}</p>${data.blocks.map((b,j)=>block(l,b,u,step,j)).join('')}`+audio(l,item)+quiz(l,baseQuestions(item,l))+baseReflection(l,item,step);
   }
-  const practiceRequired=['COMM','D04'].includes(step);
-  return `<section id="${step.toLowerCase()}" class="lesson-step" data-step="${step}"${step==='COMM'?` data-comm-id="${scenario.id}"`:''} aria-labelledby="heading-${step}"><div class="step-kicker"><span>${i+1} / 6 · ${T(role[step],l)}</span>${step==='TEST'?'':`<span class="source-id">${escape(item.id)}</span>`}</div><h2 tabindex="-1" id="heading-${step}"${step==='COMM'?' lang="de"':''}>${escape(titles[step])}</h2>${content}${practiceRequired?`<label class="practice-confirm"><input type="checkbox" data-practice-confirm> <span>${T('practiceDone',l)}</span></label>`:''}<div class="finish-row"><button type="button" class="button button-primary" data-finish>${T('finish',l)} ${icon('check')}</button><output data-finish-message role="status" aria-live="polite"></output></div><nav class="step-actions" aria-label="${T('lessonPath',l)}">${i>0?`<a class="button button-outline" href="#${stepOrder[i-1].toLowerCase()}">${icon('back')} ${T('prev',l)}</a>`:`<a href="${href(l,'a1/')}">${icon('back')} ${T('back',l)}</a>`}${i<5?`<a class="button button-outline" href="#${stepOrder[i+1].toLowerCase()}">${T('next',l)} ${icon('arrow')}</a>`:u.number==='01'?`<a class="button button-outline" href="${href(l,unitRoute(catalogA1[1]))}">${T('nextUnit',l)} ${icon('arrow')}</a>`:`<a class="button button-outline" href="${href(l,'a1/')}">${T('back',l)} ${icon('arrow')}</a>`}</nav></section>`;
+  const practiceRequired=stepData.get(step).practice;
+  return `<section id="${step.toLowerCase()}" class="lesson-step" data-step="${step}"${step==='COMM'?` data-comm-id="${scenario.id}"`:''} aria-labelledby="heading-${step}"><div class="step-kicker"><span>${i+1} / ${stepOrder.length} · ${T(role[step],l)}</span>${step==='TEST'?'':`<span class="source-id">${escape(item.id)}</span>`}</div><h2 tabindex="-1" id="heading-${step}"${step==='COMM'?' lang="de"':''}>${escape(titles[step])}</h2>${content}${practiceRequired?`<label class="practice-confirm"><input type="checkbox" data-practice-confirm> <span>${T('practiceDone',l)}</span></label>`:''}<div class="finish-row"><button type="button" class="button button-primary" data-finish>${T('finish',l)} ${icon('check')}</button><output data-finish-message role="status" aria-live="polite"></output></div><nav class="step-actions" aria-label="${T('lessonPath',l)}">${i>0?`<a class="button button-outline" href="#${stepOrder[i-1].toLowerCase()}">${icon('back')} ${T('prev',l)}</a>`:`<a href="${href(l,levelRoute)}">${icon('back')} ${T('back',l)}</a>`}${i<stepOrder.length-1?`<a class="button button-outline" href="#${stepOrder[i+1].toLowerCase()}">${T('next',l)} ${icon('arrow')}</a>`:nextUnit?`<a class="button button-outline" href="${href(l,unitRoute(nextUnit))}">${T('nextUnit',l)} ${icon('arrow')}</a>`:`<a class="button button-outline" href="${href(l,levelRoute)}">${T('back',l)} ${icon('arrow')}</a>`}</nav></section>`;
  }).join('');
- return shell(l,unitRoute(u),`A1 · ${t(u.title,l)}`,p.objectives.map(x=>t(x,l)).join(' '),`
- <div class="wrap unit-page">${crumb(l,[{title:'A1',url:href(l,'a1/')},{title:t(u.title,l)}])}
- <section class="unit-intro"><div class="unit-intro-content"><span class="eyebrow">A1 · ${T('unit',l)} ${u.number} / 12</span><h1>${titleOf(u,l)}</h1><div class="level-count">4 ${T('lessons',l)} · 5 ${T('audio',l)} · ${T('test',l)}</div></div><div class="unit-intro-progress">${progress(l,'unit',u.id,6)}</div></section>
+ return shell(l,unitRoute(u),`${name} · ${t(u.title,l)}`,p.objectives.map(x=>t(x,l)).join(' '),`
+ <div class="wrap unit-page">${crumb(l,[{title:name,url:href(l,levelRoute)},{title:t(u.title,l)}])}
+ <section class="unit-intro"><div class="unit-intro-content"><span class="eyebrow">${name} · ${T('unit',l)} ${u.number} / ${level.total}</span><h1>${titleOf(u,l)}</h1><div class="level-count">${u.lessonCount} ${T('lessons',l)} · ${u.audioCount} ${T('audio',l)} · ${T('test',l)}</div></div><div class="unit-intro-progress">${progress(l,'unit',u.id,u.steps.length)}</div></section>
  <section class="objectives"><span class="objective-target">${icon('target')}</span><div><h2>${T('objectives',l)}</h2><ul>${p.objectives.map(x=>`<li>${escape(t(x,l))}</li>`).join('')}</ul></div></section>
  <div class="notice complete-banner" data-unit-complete hidden>${icon('check')}<p>${T('unitDone',l)}</p></div>
  <noscript><p class="notice">${T('noJs',l)}</p></noscript>
- <div class="lesson-layout"><aside class="step-sidebar"><nav aria-label="${T('lessonPath',l)}"><h2>${T('lessonPath',l)}</h2><ol>${nav}</ol></nav><a class="back-link" href="${href(l,'a1/')}">${icon('back')} ${T('back',l)}</a></aside><div class="step-column">${sections}</div></div>
+ <div class="lesson-layout"><aside class="step-sidebar"><nav aria-label="${T('lessonPath',l)}"><h2>${T('lessonPath',l)}</h2><ol>${nav}</ol></nav><a class="back-link" href="${href(l,levelRoute)}">${icon('back')} ${T('back',l)}</a></aside><div class="step-column">${sections}</div></div>
  </div>` ,`data-page="unit" data-unit="${u.id}"`);
 }
 let files=0;
 function write(l,route,html){
  const rel=href(l,route).slice(1)+'index.html';
- const file=path.join(repo,rel);
+ const file=path.join(outRoot,rel);
  if(checkOnly){if(fs.readFileSync(file,'utf8')!==html)throw Error('Generated file is stale: '+rel);}
  else{fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,html);}
  files++;
 }
+const manifestPath=path.join(outRoot,'almanca/catalog-runtime.mjs');
+const manifest='// Generated by tools/build.mjs from catalog.json and unit JSON. Do not edit.\nexport const available='+JSON.stringify(runtimeCatalog(catalog))+';\n';
+if(checkOnly) {if(fs.readFileSync(manifestPath,'utf8')!==manifest)throw Error('Generated catalog is stale');}
+else{fs.mkdirSync(path.dirname(manifestPath),{recursive:true});fs.writeFileSync(manifestPath,manifest);}
 for(const l of languages){
- write(l,'',home(l));write(l,'a1/',levelPage(l));
- for(const u of catalogA1.filter(u=>u.available))write(l,unitRoute(u),unitPage(l,u));
+ write(l,'',home(l));
+ for(const level of levels.filter(x=>x.available))write(l,level.id+'/',levelPage(l,level));
+ for(const u of available)write(l,unitRoute(u),unitPage(l,u));
 }
 console.log(`${checkOnly?'Verified':'Generated'} ${files} static localized pilot pages.`);
