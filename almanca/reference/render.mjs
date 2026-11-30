@@ -12,6 +12,9 @@ export function renderReference(input,l){
  const data=normalizeReference(input);
  const stepList=data.steps, ids=stepList.map(s=>s.id), total=data.completionSteps.length;
  const lessonById=new Map(data.lessons.map(x=>[x.id,x]));
+ const fullBlocks=x=>x.blocks?.length&&x.blocks.flatMap(b=>b.exerciseIds).join('|')===x.exercises.map(q=>q.id).join('|');
+ const design=data.lessons.some(fullBlocks);
+ const lessonSteps=stepList.filter(s=>s.type==='lesson');
  const typeId=kind=>stepList.find(s=>s.type===kind)?.id;
  const duration=data.estimatedHours.min===data.estimatedHours.max?String(data.estimatedHours.max):data.estimatedHours.min+'–'+data.estimatedHours.max;
  const level=data.level,number=data.number;
@@ -39,6 +42,12 @@ export function renderReference(input,l){
   reviewHistory:L('Deneme geçmişi','Attempt history','Versuchsverlauf'),priority:L('Hata defterine göre öncelikli tekrar','Priority review based on your error notebook','Vorrangige Wiederholung nach Ihrem Fehlerheft'),
   priorityHint:L('Önce bu konuları gözden geçirin; soruların sırası değişmez.','Review these topics first; question order stays unchanged.','Wiederholen Sie zuerst diese Themen; die Fragenreihenfolge bleibt gleich.'),
   storageConflict:L('Başka bir sekmede kayıt değişti. Bu sekme eski kaydın üzerine yazmayacak. Devam etmeden önce sayfayı yenileyin.','Another tab changed your record. This tab will not overwrite it. Reload before continuing.','Ein anderer Tab hat den Speicher geändert. Dieser Tab überschreibt ihn nicht. Laden Sie die Seite neu.'),
+ });
+ if(design)Object.assign(allWords,{
+  lesson:L('Ders','Lesson','Lektion'),
+  aboutUnit:L('Ünite hakkında','About this unit','Über die Einheit'),
+  aboutLesson:L('Dersin hedefi','Lesson goal','Lernziel'),
+  blockList:L('Dersin blokları','Lesson blocks','Lernblöcke')
  });
  const errorTags={
   greeting:L('Selamlaşma ve veda','Greetings and farewells','Begrüßung und Abschied'),
@@ -78,7 +87,7 @@ export function renderReference(input,l){
    return `<fieldset class="ref-question" id="${id}" data-ex="${id}" data-type="${e(x.type)}"><legend><span class="ref-number">${n}</span> ${tr(x.prompt)}</legend>${x.audio?audioLink(x.audio):''}${control}${openTypes.has(x.type)||mode==='exam'?'':btn('check','data-check-answer')}<p class="ref-feedback" data-feedback hidden role="status"></p></fieldset>`;
  }
  function exercises(list,mode){return list.map((x,i)=>exercise(x,i+1,mode)).join('')}
- const nav=stepList.map((step,i)=>`<li><a href="#${step.id}" data-ref-step="${step.id}"><span class="ref-nav-index">${data.completionSteps.includes(step.id)?String(i+1).padStart(2,'0'):'•'}</span><span>${tr(stepTitle(step))}</span><span data-ref-tick aria-hidden="true"></span></a></li>`).join('');
+ const nav=stepList.map((step,i)=>`<li><a href="#${step.id}" data-ref-step="${step.id}"><span class="ref-nav-index">${data.completionSteps.includes(step.id)?String(i+1).padStart(2,'0'):'•'}</span><span>${tr(stepTitle(step))}</span><span data-ref-tick aria-hidden="true"></span>${design?'<span class="ref-visually-hidden" data-ref-completion></span>':''}</a></li>`).join('');
  const next=(i)=>`<nav class="ref-next">${i>0?`<a class="button button-outline" href="#${ids[i-1]}">${label('prev',l)}</a>`:''}${i<ids.length-1?`<a class="button button-primary" href="#${ids[i+1]}">${label('next',l)} →</a>`:''}</nav>`;
  const finish=(id)=>`<div class="finish-row">${btn(data.steps.find(s=>s.id===id)?.type==='test'?'submit':'finish',`data-finish="${id}"`)}<output role="status" data-finish-status></output></div>${data.steps.find(s=>s.id===id)?.type==='lesson'?'<div class="ref-assessment" data-lesson-result role="status"></div>':''}`;
  const heading=(id,title,num)=>`<div class="ref-section-head"><span class="eyebrow">${num}</span><h2 tabindex="-1" id="heading-${id}">${tr(title)}</h2></div>`;
@@ -88,7 +97,6 @@ export function renderReference(input,l){
  // Complete authored blocks are the primary lesson flow. Partial v2 block
  // annotations still use the original view; blockless lessons are byte-identical.
  const blockId=(x,b)=>'block-'+x.id+'-'+b.id;
- const fullBlocks=x=>x.blocks?.length&&x.blocks.flatMap(b=>b.exerciseIds).join('|')===x.exercises.map(q=>q.id).join('|');
  const labelsBlock={
   recall:L('Kısaca hatırlayın','Quick recall','Kurz wiederholen'),
   start:L('İlk 2 dakika','First 2 minutes','Die ersten 2 Minuten'),
@@ -108,15 +116,21 @@ export function renderReference(input,l){
  const bl=k=>tr(labelsBlock[k]);
  const extraReading=y=>`<div class="ref-example"><h4>${tr(y.title)}</h4><p lang="de" class="ref-text">${e(y.de)}</p>${translation(y)}</div>`;
  const vocabGrid=vocab=>`<dl class="ref-vocab">${vocab.map(v=>`<div><dt lang="de">${e(v.de)}</dt><dd>${l==='de'?e(v.example||''):e(v[l])+(v.example?` <small lang="de">${e(v.example)}</small>`:'')}</dd></div>`).join('')}</dl>`;
+ // Assets are local, allowlisted by the schema's safe basename; missing alt
+ // indicates decoration, so the phrase remains the accessible teaching content.
+ const illustration=art=>art?`<img class="ref-illustration" src="/almanca/reference/illustrations/${e(art.asset)}.svg" width="240" height="144" loading="lazy" decoding="async" alt="${art.alt?tr(art.alt):''}"${art.alt?'':' aria-hidden="true"'}>`:'';
+ const illustrated=(className,copy,art)=>`<div class="${className}${art?' ref-illustrated':''}">${art?`<div class="ref-illustration-copy">${copy}</div>${illustration(art)}`:copy}</div>`;
  const integrationId=x=>'integration-'+x.id;
  const referenceId=x=>'reference-'+x.id;
  function structuredLesson(s,i,x){
   const blocks=x.blocks, total=blocks.length, assignedExtras=new Set(blocks.flatMap(b=>b.extraIndices??[])), lookupWords=new Set((x.referenceGroups??[]).flatMap(g=>g.words));
   const audioAssigned=blocks.some(b=>b.audioIds!==undefined);
   const qById=new Map(x.exercises.map((q,i)=>[q.id,{q,n:i+1}]));
-  const firstWin=x.firstWin?`<aside class="ref-first-win"><h4>${bl('start')}</h4><p>${bl('startHelp')}</p><p class="ref-win-phrase"${typeof x.firstWin==='string'?' lang="de"':''}>${tr(x.firstWin)}</p>${x.firstWinMeaning?`<p>${tr(x.firstWinMeaning)}</p>`:''}</aside>`:'';
+  const firstWin=x.firstWin?`<aside class="ref-first-win${x.firstWinIllustration?' ref-illustrated':''}"><div class="ref-illustration-copy"><h3>${bl('start')}</h3><p class="ref-win-phrase"${typeof x.firstWin==='string'?' lang="de"':''}>${tr(x.firstWin)}</p>${x.firstWinMeaning?`<p class="ref-win-meaning">${tr(x.firstWinMeaning)}</p>`:''}</div>${illustration(x.firstWinIllustration)}<p class="ref-win-instruction">${bl('startHelp')}</p></aside>`:'';
   const recall=x.recall?.length?`<details class="ref-recall" open><summary>${bl('recall')}</summary><ul>${x.recall.map(v=>`<li>${tr(v)}</li>`).join('')}</ul></details>`:'';
-  const progress=`<nav class="ref-block-nav" aria-label="${bl('position')}"><p><strong>${bl('position')}</strong> <span data-block-position>1 / ${total}</span></p><progress data-block-progress value="1" max="${total}" aria-label="${bl('position')}"></progress><ol>${blocks.map((b,j)=>`<li><a href="#${blockId(x,b)}" data-block-link="${blockId(x,b)}"${j===0?' aria-current="location"':''}>${j+1}. ${tr(b.title??b.goal)}</a></li>`).join('')}</ol></nav>`;
+  const lessonNumber=lessonSteps.findIndex(y=>y.id===s.id)+1;
+  const progress=`<div class="ref-block-nav"><p><strong>${label('lesson',l)} ${lessonNumber}/${lessonSteps.length} · ${bl('block')}</strong> <span data-block-position>1 / ${total}</span></p><progress data-block-progress value="1" max="${total}" aria-label="${bl('position')}"></progress></div>`;
+  const blockLinks=`<details class="ref-block-list"><summary>${label('blockList',l)}</summary><nav aria-label="${bl('position')}"><ol>${blocks.map((b,j)=>`<li><a href="#${blockId(x,b)}" data-block-link="${blockId(x,b)}"${j===0?' aria-current="location"':''}>${j+1}. ${tr(b.title??b.goal)}</a></li>`).join('')}</ol></nav></details>`;
   const groups=x.referenceGroups?.length?`<details class="ref-lookup" id="${referenceId(x)}" data-ref-anchor><summary>${bl('reference')}</summary>${x.referenceNote?`<p>${tr(x.referenceNote)}</p>`:''}${x.referenceGroups.map(g=>`<h4>${tr(g.title)}</h4>${vocabGrid(g.words.map(w=>x.vocab.find(v=>v.de===w))) }`).join('')}</details>`:'';
   const notes=`<details class="ref-lesson-notes"><summary>${bl('details')}</summary>
    ${(x.extra??[]).map((y,n)=>assignedExtras.has(n)?'':extraReading(y)).join('')}
@@ -131,8 +145,7 @@ export function renderReference(input,l){
    return `<section class="ref-learning-block" data-ref-block data-block-number="${j+1}" id="${id}" aria-labelledby="${id}-title" tabindex="-1">
     <div class="ref-block-kicker"><span>${bl('block')} ${j+1} / ${total}</span><span>${b.minutes} ${label('min',l)}</span></div>
     <h3 id="${id}-title">${tr(b.title??b.goal)}</h3><p class="ref-block-goal">${tr(b.goal)}</p>
-    ${j===0?firstWin:''}
-    <h4>${bl('pattern')}</h4><div class="ref-block-example"><p class="ref-text"${typeof b.example==='string'?' lang="de"':''}>${tr(b.example)}</p>${b.exampleMeaning?`<p>${tr(b.exampleMeaning)}</p>`:''}</div>
+    <h4>${bl('pattern')}</h4>${illustrated('ref-block-example',`<p class="ref-text"${typeof b.example==='string'?' lang="de"':''}>${tr(b.example)}</p>${b.exampleMeaning?`<p>${tr(b.exampleMeaning)}</p>`:''}`,b.illustration)}
     ${vocab}
     ${audioIds.length?`<details class="ref-block-listen"><summary>${bl('listen')}</summary>${audioIds.map(audio).join('')}</details>`:''}
     ${(b.extraIndices??[]).map(n=>extraReading(x.extra[n])).join('')}
@@ -144,7 +157,9 @@ export function renderReference(input,l){
   }).join('');
   return `<section class="ref-section ref-structured-lesson" id="${x.id}" data-ref-panel="${x.id}" aria-labelledby="heading-${x.id}">
    ${heading(x.id,stepTitle(s),level+' · '+(stepList.filter(y=>y.type==='lesson').findIndex(y=>y.id===s.id)+1)+' / '+data.lessons.length+' · '+x.minutes+' '+label('min',l))}
-   <p class="ref-goal">${tr(x.goal)}</p>${recall}${progress}${cards}${groups}${notes}
+   ${progress}${firstWin}
+   <details class="ref-lesson-goal"><summary>${label('aboutLesson',l)}</summary><p class="ref-lesson-meta ref-small">${x.minutes} ${label('min',l)}</p><p class="ref-goal">${tr(x.goal)}</p></details>
+   ${recall}${blockLinks}${cards}${groups}${notes}
    <section class="ref-integration" id="${integrationId(x)}" data-ref-anchor tabindex="-1" aria-labelledby="${integrationId(x)}-title"><h3 id="${integrationId(x)}-title">${bl('integration')}</h3>${x.integrationTask?`<p>${tr(x.integrationTask)}</p>`:''}<p class="ref-small">${bl('self')}</p>
    <h4>${label('checklist',l)}</h4>${checkboxes(x.id,x.checklist)}${finish(x.id)}${next(i)}</section>
   </section>`;
@@ -170,10 +185,22 @@ export function renderReference(input,l){
  const sections=stepList.map((s,i)=>sectionRenderers[s.type](s,i)).join('');
  const all=[...data.lessons.flatMap(x=>x.exercises),...data.test,...data.reviews.flatMap(x=>x.exercises)].map(x=>({...x,prompt:t(x.prompt,l),feedback:t(x.feedback,l),answer:Array.isArray(x.answer)?x.answer:t(x.answer,l),options:x.options?.map(o=>t(o,l))}));
  const state={id:data.id,locale:l,steps:ids,labels:Object.fromEntries(Object.entries(allWords).map(([k,v])=>[k,t(v,l)])),exercises:all,owners:Object.fromEntries(data.lessons.flatMap(s=>s.exercises.map(x=>[x.id,s.id])).concat(data.test.map(x=>[x.id,typeId('test')]),data.reviews.flatMap(r=>r.exercises.map(x=>[x.id,typeId('review')])))),audioOwners:Object.fromEntries(owner),reviewDays:data.reviews.map(r=>r.day),reviewOwners:Object.fromEntries(data.reviews.flatMap(r=>r.exercises.map(x=>[x.id,r.day]))),errorTags:Object.fromEntries(Object.entries(errorTags).map(([k,v])=>[k,t(v,l)])),testPass:data.testPass,completionSteps:data.completionSteps,stepKinds:Object.fromEntries(stepList.map(s=>[s.id,s.type])),aliases:data.aliases,legacyStorageKeys:data.legacyStorageKeys,completionMessages,reviewNeed:t(L('Tüm alıştırmaları kontrol edin.','Check every exercise.','Prüfen Sie alle Übungen.'),l)};
- return `<div class="wrap ref-page"><nav class="breadcrumb"><a href="${root}">${l==='tr'?'Almanca Akademisi':l==='en'?'German Academy':'Deutsch-Akademie'}</a><span>/</span><a href="${root+level.toLowerCase()+'/'}">${level}</a><span>/</span><span aria-current="page">${number}</span></nav>
+ if(!design)return `<div class="wrap ref-page"><nav class="breadcrumb"><a href="${root}">${l==='tr'?'Almanca Akademisi':l==='en'?'German Academy':'Deutsch-Akademie'}</a><span>/</span><a href="${root+level.toLowerCase()+'/'}">${level}</a><span>/</span><span aria-current="page">${number}</span></nav>
  <section class="ref-hero"><div><span class="eyebrow">${level} · ${number} · ${l==='tr'?'Referans ünite':l==='en'?'Reference unit':'Referenzeinheit'}</span><h1>${tr(data.title)}</h1><p>${tr(data.goal)}</p><div class="ref-meta"><span>${duration} h</span><span>${data.lessons.length} ${l==='tr'?'ders':l==='en'?'lessons':'Lektionen'}</span><span>${data.audio.length} ${label('audio',l)}</span><span>${data.lessons.reduce((a,x)=>a+x.exercises.length,0)} ${l==='tr'?'alıştırma':l==='en'?'exercises':'Übungen'}</span></div></div><div class="ref-progress"><h2>${label('progress',l)}</h2><strong data-ref-progress-label>0 / ${total}</strong><progress max="${total}" value="0" aria-label="${label('progress',l)}"></progress><p class="ref-small">${label('privacy',l)}</p><p data-ref-storage role="status" hidden>${label('notSaved',l)}</p><p data-ref-legacy class="ref-small" hidden>${label('legacy',l)}</p></div></section>
  <details class="ref-grammar"><summary>${label('grammarLabel',l)} · ${label('grammar',l)}</summary><ul>${data.grammarTopics.map(x=>`<li>${tr(x)}</li>`).join('')}</ul></details>
  <noscript><p class="notice">${label('nojs',l)}</p></noscript>
  <div class="ref-layout"><aside class="ref-sidebar"><h2>${label('guide',l)}</h2><nav aria-label="${label('guide',l)}"><ol>${nav}</ol></nav></aside><div class="ref-content">${sections}</div></div>
+ <script type="application/json" id="ref-model">${asJson(state)}</script></div>`.replace(/[ \t]+$/gm,'');
+ const crumb=`<nav class="breadcrumb" aria-label="${tr(L('Konum','Breadcrumb','Brotkrumennavigation'))}"><a href="${root}">${tr(L('Almanca Akademisi','German Academy','Deutsch-Akademie'))}</a><span aria-hidden="true">/</span><a href="${root+level.toLowerCase()+'/'}">${level}</a><span aria-hidden="true">/</span><span aria-current="page">${number}</span></nav>`;
+ const meta=`<div class="ref-meta"><span>${duration} h</span><span>${data.lessons.length} ${tr(L('ders','lessons','Lektionen'))}</span><span>${data.audio.length} ${label('audio',l)}</span><span>${data.lessons.reduce((a,x)=>a+x.exercises.length,0)} ${tr(L('alıştırma','exercises','Übungen'))}</span></div>`;
+ const unitProgress=`<div class="ref-progress"><h2>${label('progress',l)}</h2><strong data-ref-progress-label>0 / ${total}</strong><progress max="${total}" value="0" aria-label="${label('progress',l)}"></progress><p class="ref-small">${label('privacy',l)}</p></div>`;
+ const grammar=`<details class="ref-grammar"><summary>${label('grammarLabel',l)} · ${label('grammar',l)}</summary><ul>${data.grammarTopics.map(x=>`<li>${tr(x)}</li>`).join('')}</ul></details>`;
+ const initial=stepList[0];
+ return `<div class="wrap ref-page" data-ref-design="d32">
+ <section class="ref-hero"><div class="ref-hero-copy"><span class="eyebrow">${level} · ${number} · ${tr(L('Referans ünite','Reference unit','Referenzeinheit'))}</span><h1>${tr(data.title)}</h1></div>
+ <details class="ref-unit-about"><summary>${data.shortGoal?`<span class="ref-short-goal">${tr(data.shortGoal)}</span>`:''}<span class="ref-about-label">${label('aboutUnit',l)}</span></summary><div class="ref-unit-info">${crumb}<p>${tr(data.goal)}</p>${meta}${unitProgress}${grammar}</div></details></section>
+ <p data-ref-storage class="ref-storage-notice" role="status" hidden>${label('notSaved',l)}</p><p data-ref-legacy class="ref-storage-notice" hidden>${label('legacy',l)}</p><p data-ref-migration-note class="ref-storage-notice" role="status" hidden>${label('firstUnknown',l)}</p>
+ <noscript><p class="notice">${label('nojs',l)}</p></noscript>
+ <div class="ref-layout"><aside class="ref-sidebar"><h2 class="ref-route-heading">${label('guide',l)}</h2><details class="ref-route-details"><summary><span data-route-current>${label('lesson',l)} 1 / ${lessonSteps.length} · ${tr(stepTitle(initial))}</span><span class="ref-route-chevron" aria-hidden="true"></span></summary><nav aria-label="${label('guide',l)}"><ol>${nav}</ol></nav></details></aside><div class="ref-content">${sections}</div></div>
  <script type="application/json" id="ref-model">${asJson(state)}</script></div>`.replace(/[ \t]+$/gm,'');
 }

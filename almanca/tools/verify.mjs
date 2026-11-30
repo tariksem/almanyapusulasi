@@ -68,6 +68,16 @@ for(const l of languages){
    assert.deepEqual(model.completionSteps,unit.steps);assert.equal(model.testPass,ref.testPass);
    assert.deepEqual(model.exercises.map(x=>x.id),exercises.map(x=>x.id));
    for(const q of model.exercises.filter(q=>q.options)){assert.equal(q.optionIds.length,q.options.length);assert.ok(q.optionIds.every(id=>html.includes('data-option-id="'+id+'"')));}
+   if(html.includes('data-ref-design="d32"')){
+    const illustrations=ref.lessons.flatMap(x=>[x.firstWinIllustration,...(x.blocks??[]).map(b=>b.illustration)]).filter(Boolean);
+    assert.equal((html.match(/class="ref-illustration"/g)||[]).length,illustrations.length);
+    for(const art of illustrations)assert.ok(fs.existsSync(path.join(academy,'reference/illustrations',art.asset+'.svg')),'missing illustration '+art.asset);
+    assert.equal((html.match(/data-ref-completion/g)||[]).length,ref.steps.length);
+    for(const lesson of ref.lessons.filter(x=>x.blocks?.length&&x.firstWin)){
+     const section=html.slice(html.indexOf('id="'+lesson.id+'" data-ref-panel'),html.indexOf('id="'+lesson.id+'" data-ref-panel')+html.length);
+     if(lesson.recall?.length)assert.ok(section.indexOf('ref-first-win')<section.indexOf('ref-recall')&&section.indexOf('ref-recall')<section.indexOf('data-ex="'),'recall must precede practice');
+    }
+   }
    assert.deepEqual([...html.matchAll(/data-ex="([^"]+)"/g)].map(m=>m[1]),exercises.map(x=>x.id));
    assert.ok(html.includes('/impressum/')&&html.includes('/privacy/'));
    assert.ok(!html.includes('Mevcut dinleme soruları'));
@@ -152,6 +162,17 @@ const actual=all(ref);
 assert.equal(actual.length,snapshot4.exerciseCount);
 assert.deepEqual(actual.map(q=>q.id),snapshot4.exerciseIds);
 const reconstructed=structuredClone(ref),allowed=snapshot4.allowed;
+// Package 5 permits presentation metadata only; all teaching data still
+// compares against the pre-existing independent content hash.
+assert.ok(ref.shortGoal&&ref.lessons.every(l=>l.firstWinIllustration));
+const arts=ref.lessons.flatMap(l=>[l.firstWinIllustration,...l.blocks.map(b=>b.illustration)]).filter(Boolean);
+assert.equal(arts.length,12);assert.equal(arts.filter(a=>a.alt).length,3);
+assert.equal(new Set(arts.map(a=>a.asset)).size,12);
+delete reconstructed.shortGoal;
+for(const lesson of reconstructed.lessons){delete lesson.firstWinIllustration;for(const block of lesson.blocks??[])delete block.illustration;}
+const bad=structuredClone(ref);bad.lessons[0].firstWinIllustration.asset='../bad';assert.throws(()=>normalizeReference(bad),/local illustration basename/);
+const badAlt=structuredClone(ref);badAlt.lessons[0].firstWinIllustration.alt={tr:'Tek dil'};assert.throws(()=>normalizeReference(badAlt),/TR\/EN\/DE/);
+
 const approved={'l03-e08':'Ich bin aus der Türkei.','l04-e08':'Ich verstehe das nicht.','l04-e09':'Bitte sprechen Sie langsamer.','test-11':'Ich kann ein bisschen Deutsch.'};
 // Independent review approved six additional translation variants (five items).
 const additional={'l04-e08':['Das verstehe ich nicht.'],'l04-e09':['Sprechen Sie bitte langsamer.','Können Sie bitte langsamer sprechen?'],'l06-e06':['Ich lebe in Bonn.'],'r1-04':['Bitte wiederholen Sie das.'],'r7-03':['Ich bin aus Polen.']};
@@ -178,5 +199,6 @@ const migrated=migrateV1({version:1,answers:{'start-q':{value:0,checked:true,cor
 assert.equal(migrated.answers['start-q'].value,'yes');assert.equal(choice.optionIds[1],'yes');assert.ok(isCorrect(choice,'yes'));assert.equal(migrated.legacyUnknown['start-q'],true);
 assert.ok(!validAnswer(choice,'missing'));assert.ok(!isCorrect({type:'short',answer:['Köln']},'Koln'));
 for(const day of [1,3,7])assert.equal(dueDate('2026-10-01T12:00:00',day).getDate(),1+day);
+console.log('PASS Package 5: 12 local optional illustrations (9 decorative, 3 localized contextual); presentation metadata isolated from protected content.');
 console.log('PASS Package 4 content diff: all 90 IDs/order, full data SHA-256 after reversing only 4 Package 4 + 6 independently reviewed answer appends, Kairo note, and assessment metadata; 87 P3 original questions and all audio metadata also unchanged.');
 console.log('PASS stable-option migration after fixture reorder/text edit, accented answer strictness, local calendar dates +1/+3/+7.');
