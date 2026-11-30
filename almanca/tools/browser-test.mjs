@@ -68,6 +68,18 @@ async function noOverflow(page,p){
  assert.ok(metrics.filters.every(x=>x==='none'));
 }
 async function assertUnit(page,u){
+ if(u.id==='A1-01'){
+  assert.equal(await page.locator('[data-ref-panel]').count(),10);
+  assert.equal(await page.locator('[data-ref-panel]:visible').count(),1);
+  assert.equal(await page.locator('audio').count(),10);
+  const model=JSON.parse(await page.locator('#ref-model').textContent());assert.equal(model.exercises.length,87);
+  for(const q of model.exercises.filter(x=>['choice','match','dialogue','truefalse'].includes(x.type))){
+   assert.deepEqual(await page.locator('#'+q.id+' .ref-options label span').allTextContents(),q.options);
+   assert.equal(await page.locator('#'+q.id+' input[type=radio]').count(),q.options.length);
+  }
+  for(const id of model.steps){await page.locator('[data-ref-step="'+id+'"]').click();await page.waitForFunction(s=>document.querySelector('[data-ref-panel="'+s+'"]')?.hidden===false,id);await noOverflow(page,id);}
+  return;
+ }
  assert.equal(await page.locator('[data-step]').count(),6);
  assert.equal(await page.locator('[data-step]:visible').count(),1);
  assert.equal(await page.locator('audio').count(),5);
@@ -127,7 +139,7 @@ try{
     const unit=pilot.find(u=>route.endsWith(u.slug+'/'));
     if(unit)await assertUnit(page,unit);
     if(screenshotDir&&locale==='tr'&&[390,1366].includes(width)){
-     if(unit){await page.locator('[data-step-link=D01]').click();await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));}
+     if(unit){await page.locator(unit.id==='A1-01'?'[data-ref-step=l01]':'[data-step-link=D01]').click();await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));}
      await page.screenshot({path:path.join(screenshotDir,(unit?unit.id:route.endsWith('a1/')?'level':'home')+'-'+width+'.png'),fullPage:false});
     }
    }
@@ -147,45 +159,48 @@ try{
  });
  const page=await ctx.newPage();watch(page);
  await go(page,'/almanca/');assert.match(await page.locator('[data-legacy-progress]').textContent(),/1 \/ 14/);assert.equal(await page.locator('[data-legacy-last] a').getAttribute('href'),'/gunluk-almanca/#apartman');
- await go(page,unitPath('tr',pilot[0]));assert.equal(await page.locator('[data-progress-label]').textContent(),'0 / 6');
- await page.locator('[data-step-link=COMM]').click();
- assert.equal(await page.locator('#comm-response').inputValue(),'Mina ist neu im Kurs.');
- assert.match(await page.locator('[data-legacy-objective]').textContent(),/2 \/ 4/);
- assert.equal(await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-response')),'Mina ist neu im Kurs.');
- const old=await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-objective'));
- await page.locator('[data-step=COMM] [data-finish]').click();
- assert.match(await page.locator('[data-step=COMM] [data-finish-message]').textContent(),/kontrol/);
- assert.equal(await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-objective')),old);
- await page.locator('[data-language=en]').click();await page.waitForURL('**/en/almanca/a1/'+pilot[0].slug+'/#comm');
- assert.equal(await page.locator('[data-step]:visible').getAttribute('data-step'),'COMM');
- assert.equal(await page.locator('#comm-response').inputValue(),'Mina ist neu im Kurs.');
- await page.locator('[data-language=de]').click();await page.waitForURL('**/de/almanca/a1/'+pilot[0].slug+'/#comm');
- assert.match(await page.locator('[data-step=COMM] .practice-box p').first().textContent(),/Erklären Sie/);
- await page.locator('[data-language=tr]').click();await page.waitForURL('**/a1/'+pilot[0].slug+'/#comm');
+ await go(page,unitPath('tr',pilot[0]));assert.equal(await page.locator('[data-ref-progress-label]').textContent(),'0 / 8');
+ const saved=await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-objective'));
+ assert.equal(await page.locator('[data-ref-legacy]').isVisible(),true);
  await validateAudio(page);
- await page.locator('[data-step-link=D01]').click();
- const first=page.locator('[data-step=D01]');
- await first.locator('[data-check]').click();assert.match(await first.locator('[data-score]').textContent(),/tüm soruları/);
- for(const step of steps){
-  await page.locator('[data-step-link="'+step+'"]').click();
-  const section=page.locator('[data-step="'+step+'"]');
-  for(const field of await section.locator('fieldset[data-answer]').all()){
-   const correct=await field.getAttribute('data-answer');await field.locator('input[value="'+correct+'"]').check();
-  }
-  await section.locator('[data-check]').click();
-  const n=await section.locator('fieldset[data-answer]').count();assert.match(await section.locator('[data-score]').textContent(),new RegExp('^'+n+' / '+n));
-  if(step==='COMM'||step==='D04'){await section.locator('[data-finish]').click();assert.match(await section.locator('[data-finish-message]').textContent(),/onaylayın/);await section.locator('[data-practice-confirm]').check();}
-  await section.locator('[data-finish]').click();
-  assert.equal(await page.locator('[data-step-link="'+step+'"]').getAttribute('data-complete'),'true');
+ await page.goto(origin+unitPath('tr',pilot[0])+'#comm');await page.waitForFunction(()=>document.querySelector('[data-ref-panel=l04]')?.hidden===false);
+ await page.locator('[data-language=en]').click();await page.waitForURL('**/en/almanca/a1/'+pilot[0].slug+'/#comm');
+ await page.waitForFunction(()=>document.querySelector('[data-ref-panel=l04]')?.hidden===false);
+ await page.locator('[data-language=tr]').click();await page.waitForURL('**/a1/'+pilot[0].slug+'/#comm');
+ await page.locator('[data-ref-step=l01]').click();
+ const q=page.locator('#l01-e02');await q.locator('input').first().check();await q.locator('[data-check-answer]').click();
+ assert.match(await q.locator('[data-feedback]').textContent(),/Tekrar deneyin/);
+ await page.locator('[data-ref-step=errors]').click();assert.match(await page.locator('[data-errors]').textContent(),/Guten Tag/);
+ await page.locator('[data-errors] a').click();await page.waitForFunction(()=>document.querySelector('[data-ref-panel=l01]')?.hidden===false);
+ await q.locator('input[value="1"]').check();await q.locator('[data-check-answer]').click();assert.match(await q.locator('[data-feedback]').textContent(),/Doğru/);
+ const data=JSON.parse(await page.locator('#ref-model').textContent());
+ async function solve(x){
+  const f=page.locator('#'+x.id);
+  if(x.type==='pairs'){for(let i=0;i<x.answer.length;i++)await f.locator('[data-pair="'+i+'"]').selectOption(String(x.options.indexOf(x.answer[i])));}
+  else if(x.type==='order'){const sorted=x.answer.replace(/[,.!?]/g,'').split(' ');for(const w of sorted){const i=x.options.findIndex(y=>y.replace(/[,.!?]/g,'')===w);assert.ok(i>=0);await f.locator('[data-token="'+i+'"]').click();}}
+  else if(x.options)await f.locator('input[value="'+x.options.indexOf(x.answer)+'"]').check();
+  else if(['role','free'].includes(x.type)){await f.locator('textarea').fill(x.model);await f.locator('[data-self]').check();return}
+  else await f.locator('input').fill(x.answer[0]);
+  await f.locator('[data-check-answer]').click();assert.match(await f.locator('[data-feedback]').textContent(),/Doğru/,x.id);
  }
- assert.equal(await page.locator('[data-progress-label]').textContent(),'6 / 6');
- assert.equal(await page.locator('[data-unit-complete]').isVisible(),true);
+ for(const id of data.steps.slice(0,8)){
+  await page.locator('[data-ref-step="'+id+'"]').click();
+  const section=page.locator('#'+id);
+  await section.locator('[data-finish]').click();assert.ok(!(await section.locator('[data-finish-status]').textContent()).includes('Tamamlandı'));
+  for(const x of data.exercises.filter(x=>data.owners[x.id]===id))await solve(x);
+  if(id==='project')await section.locator('textarea').fill('Guten Tag! Ich heiße Sara. Ich komme aus Ägypten. Ich wohne in Bonn. Ich spreche Arabisch. Langsamer, bitte. Auf Wiedersehen!');
+  for(const c of await section.locator('[data-ref-check]').all())await c.check();
+  await section.locator('[data-finish]').click();assert.equal(await page.locator('[data-ref-step="'+id+'"]').getAttribute('data-complete'),'true');
+ }
+ assert.equal(await page.locator('[data-ref-progress-label]').textContent(),'8 / 8');
+ assert.equal(await page.locator('[data-test-score]').textContent(),'18 / 18');
  await page.reload();await page.waitForFunction(()=>document.body.classList.contains('js-enabled'));
- assert.equal(await page.locator('[data-progress-label]').textContent(),'6 / 6');
- assert.equal(await page.locator('[data-step]:visible').getAttribute('data-step'),'TEST');
- assert.equal(await page.locator('[data-step=TEST] [data-score]').textContent(),'5 / 5 doğru');
+ assert.equal(await page.locator('[data-ref-progress-label]').textContent(),'8 / 8');
+ await page.locator('[data-ref-step=review]').click();
+ for(const day of [1,3,7]){const review=page.locator('[data-review="'+day+'"]');assert.match(await review.locator('[data-review-date]').textContent(),/Tekrar tarihi/);await review.locator('summary').click();for(const x of data.exercises.filter(x=>x.id.startsWith('r'+day+'-')))await solve(x);await review.locator('[data-review-finish]').click();assert.match(await review.locator('[data-review-status]').textContent(),/Erken pratik/);}
+ assert.equal(await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-objective')),saved);
+ assert.equal(await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-response')),'Mina ist neu im Kurs.');
  assert.equal(await page.evaluate(()=>localStorage.getItem('ap-gunluk-almanca:apartman')),'Könnten Sie bitte die Tür leise schließen?');
- const stored=await page.evaluate(()=>JSON.parse(localStorage.getItem('AP-V16-A1-U01-COMM-objective')));assert.equal(stored.correct,4);assert.equal(stored.answered,4);assert.equal(stored.total,4);
  await go(page,'/almanca/a1/');assert.match(await page.locator('[data-progress-id=A1] [data-progress-label]').textContent(),/1 \/ 12/);
  assert.equal(await page.locator('[data-unit-card=A1-01] [data-unit-status]').textContent(),'Tamamlandı');
  assert.ok((await page.locator('[data-resume-link]').getAttribute('href')).includes(pilot[1].slug));
@@ -198,5 +213,5 @@ try{
  await page.waitForFunction(()=>{const a=document.querySelector('[data-step=D01] audio');return !a.paused&&a.readyState>=2;});await panel.locator('audio').evaluate(el=>el.pause());
  await ctx.close();
  assert.deepEqual(errors,[]);
- console.log(`PASS ${visited} responsive route visits (TR/EN/DE × 320/390/1366), ${verifiedQuestions} source-question comparisons, ${audioTests} playable MP3 metadata checks, 6-step completion, storage migration, language switching and audio controls.`);
+ console.log(`PASS ${visited} responsive route visits (TR/EN/DE × 320/390/1366), ${verifiedQuestions} source-question comparisons, ${audioTests} playable MP3 metadata checks, 8-step reference completion, legacy storage preservation, language switching and audio controls.`);
 }finally{await browser.close();server.close();}
