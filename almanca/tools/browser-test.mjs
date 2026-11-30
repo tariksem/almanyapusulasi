@@ -611,6 +611,12 @@ try{
  await go(fpage,'/almanca/a2/');
  assert.equal(await fpage.locator('[data-progress-id="'+synthetic.id+'"] [data-progress-label]').textContent(),'4 / 4');
  assert.equal(await fpage.locator('[data-unit-status]').textContent(),'Tamamlandı');
+ // Both resume branches remain covered: with another fixture available,
+ // completion offers that next unit; once all fixtures are done, it resumes
+ // the current checkpoint (the original single-fixture assertion).
+ assert.equal(await fpage.locator('[data-resume-link]').getAttribute('href'),unitPath('tr',legacyFixture));
+ await fpage.evaluate(({key,steps})=>localStorage.setItem(key,JSON.stringify({checked:{},completed:steps})),{key:legacyFixture.storageKey,steps:legacyFixture.steps});
+ await fpage.reload();await fpage.waitForFunction(()=>document.body.classList.contains('js-enabled'));
  assert.match(await fpage.locator('[data-resume-link]').getAttribute('href'),/#checkpoint$/);
  await fixtureCtx.close();
  console.log('PASS synthetic browser: 3 lessons + checkpoint, 6 panels, 4 required steps, resume #middle, 8/12 initial fails, correction 9/12 separately stored, 4/4 persisted and level card complete.');
