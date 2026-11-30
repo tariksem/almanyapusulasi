@@ -888,11 +888,11 @@
               "de": "neu"
             }
           ],
-          "example": "Er hat eine Kundenkarte. Er wohnt in Bonn.",
+          "example": "Er bestellt eine Kundenkarte. Er wohnt in Bonn.",
           "exampleMeaning": {
-            "tr": "Bir müşteri kartı var. Bonn’da oturuyor. (Alıştırma cümleleri.)",
-            "en": "He has a customer card. He lives in Bonn. (Practice sentences.)",
-            "de": "Beispielsätze zum Üben, nicht wörtliches Zitat."
+            "tr": "Bir müşteri kartı sipariş ediyor. Bonn’da oturuyor.",
+            "en": "He orders a customer card. He lives in Bonn.",
+            "de": "Er bestellt eine Karte und wohnt in Bonn."
           },
           "rule": {
             "tr": "Bir form doldururken önce alanın adını anlayın. D02’de Emre kart sipariş eder; yalnızca kayıtta duyduğunuz ayrıntıları yazın.",
@@ -3042,7 +3042,7 @@
       },
       "errorTag": "numbers",
       "options": [
-        "vierundeinzig",
+        "vierundzwanzig",
         "einundvierzig",
         "vierzehn"
       ],
@@ -3143,7 +3143,7 @@
       "prompt": {
         "tr": "Resmî soru oluşturun: Bir numaranız var mı?",
         "en": "Build a formal question: Do you have a number?",
-        "de": "Bilden Sie eine formelle Frage: Haben Sie eine Nummer?"
+        "de": "Bilden Sie eine formelle Ja-Nein-Frage, die nach einer vorhandenen Nummer fragt."
       },
       "answer": "Haben Sie eine Nummer?",
       "feedback": {
@@ -3483,7 +3483,7 @@
           "options": [
             "sechzehn",
             "einundsechzig",
-            "sechsundeinzig"
+            "sechsundzwanzig"
           ],
           "optionIds": [
             "opt-01",
