@@ -1269,7 +1269,7 @@
             "en": "Tür and grün use ü; schön uses ö. Keep the dots.",
             "de": "Tür und grün haben ü, schön hat ö. Lassen Sie die Punkte nicht weg."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "schön",
             "Tür",
@@ -1317,7 +1317,7 @@
             "en": "The recording says Die Tür ist grün; rot is red and blau is blue.",
             "de": "Die Aufnahme sagt Die Tür ist grün, nicht rot oder blau."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "rot",
             "blau",
@@ -1351,7 +1351,7 @@
             "en": "Grün is written with ü; grun is not the correct spelling.",
             "de": "Grün wird mit ü geschrieben; grun ist nicht korrekt."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "audio": "old-d02",
           "id": "l02-e03"
         },
@@ -1368,7 +1368,7 @@
             "en": "In Miete, ie signals long i; in Mitte, i before tt is short.",
             "de": "In Miete zeigt ie langes i an; in Mitte steht kurzes i vor tt."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "kurzes i",
             "langes i",
@@ -1399,7 +1399,7 @@
             "en": "Mila says Die Miete ist hoch: the rent, not the middle or door.",
             "de": "Mila sagt Die Miete ist hoch: die Miete, nicht Mitte oder Tür."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "die Mitte",
             "die Miete",
@@ -1433,7 +1433,7 @@
             "en": "Miete means rent; Mitte means middle and is spelled differently.",
             "de": "Miete bezeichnet Wohnkosten; Mitte bezeichnet die Mitte und wird anders geschrieben."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "id": "l02-e06"
         },
         {
@@ -1449,7 +1449,7 @@
             "en": "Bett has tt and a short e; wohnen and Miete illustrate long vowels.",
             "de": "Bett hat tt und kurzes e; wohnen und Miete haben lange Vokale."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "wohnen",
             "Miete",
@@ -1480,7 +1480,7 @@
             "en": "Mila wiederholt den Satz langsam: slowly, not quickly or especially loudly.",
             "de": "Mila wiederholt den Satz langsam, nicht schnell oder besonders laut."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "schnell",
             "laut",
@@ -1531,7 +1531,7 @@
             "en": "Mila lives in a small flat (in einer kleinen Wohnung); groß means the opposite.",
             "de": "Mila wohnt in einer kleinen Wohnung; groß ist das Gegenteil."
           },
-          "errorTag": "listening",
+          "errorTag": "language",
           "options": [
             "klein",
             "groß",
@@ -2006,7 +2006,7 @@
             "en": "Schule begins with sch; Buch and ich end in ch.",
             "de": "Schule beginnt mit sch; Buch und ich enden auf ch."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "Buch",
             "Schule",
@@ -2041,7 +2041,7 @@
             "en": "Schule = sch, Buch = ch and Straße starts with st.",
             "de": "Schule = sch, Buch = ch, Straße beginnt mit st."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "st",
             "ch",
@@ -2089,7 +2089,7 @@
             "en": "Er nimmt ein Buch mit: he takes a book, not a bag or notebook.",
             "de": "Er nimmt ein Buch mit, nicht eine Tasche oder ein Heft."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "eine Tasche",
             "ein Buch",
@@ -2121,7 +2121,7 @@
             "en": "sprechen begins with sp; Schule begins with sch and Straße with st.",
             "de": "sprechen beginnt mit sp; Schule mit sch, Straße mit st."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "Schule",
             "sprechen",
@@ -2154,7 +2154,7 @@
             "en": "Stadt begins with st; Schtadt is not standard spelling.",
             "de": "Stadt beginnt mit st; Schtadt ist keine Standardschreibung."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "id": "l03-e05"
         },
         {
@@ -2170,7 +2170,7 @@
             "en": "Die Schule ist in seiner Stadt, not in the countryside or his home.",
             "de": "Die Schule ist in seiner Stadt, nicht auf dem Land oder in seinem Haus."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "in seiner Stadt",
             "auf dem Land",
@@ -2207,7 +2207,7 @@
             "en": "mein = ei, Miete = ie, heute = eu, Haus = au; notice letter order.",
             "de": "mein = ei, Miete = ie, heute = eu, Haus = au; beachten Sie die Reihenfolge."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "Haus",
             "heute",
@@ -2265,7 +2265,7 @@
             "en": "Heute is spelled with eu, not hoite.",
             "de": "Heute wird mit eu geschrieben, nicht hoite."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "audio": "old-d03",
           "id": "l03-e08"
         },
@@ -2282,7 +2282,7 @@
             "en": "Ali says Ein bisschen: a little, not very well.",
             "de": "Ali sagt Ein bisschen, nicht Sehr gut oder Nein, danke."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "Nein, danke.",
             "Ein bisschen.",
@@ -2314,7 +2314,7 @@
             "en": "In Vater, v sounds like f; in words such as Video it differs.",
             "de": "In Vater klingt v wie f; bei Video klingt es anders."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "w",
             "f",
@@ -2345,7 +2345,7 @@
             "en": "Straße contains ß; Straze and Strache are misspellings. Swiss spelling uses Strasse.",
             "de": "Straße enthält ß; Straze und Strache sind falsch. In der Schweiz steht Strasse."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "Straze",
             "Straße",
@@ -2378,7 +2378,7 @@
             "en": "German z is close to ts, not a single Turkish z sound.",
             "de": "Deutsches z entspricht ungefähr ts, nicht dem türkischen z."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "id": "l03-e12"
         },
         {
@@ -2394,7 +2394,7 @@
             "en": "Ali lernt heute Deutsch; English and Turkish are not mentioned as the language he is learning.",
             "de": "Ali lernt heute Deutsch; Englisch und Türkisch werden hier nicht als Lernsprache genannt."
           },
-          "errorTag": "listening",
+          "errorTag": "language",
           "options": [
             "Englisch",
             "Deutsch",
@@ -2999,7 +2999,7 @@
             "en": "Eda confirms the address and thanks Ben; she does not ask him to correct it.",
             "de": "Eda bestätigt die Adresse und bedankt sich; sie verlangt keine Korrektur."
           },
-          "errorTag": "confirmation",
+          "errorTag": "repair",
           "options": [
             "Nein, bitte noch einmal.",
             "Ja, das ist richtig. Vielen Dank.",
@@ -3676,7 +3676,7 @@
             "en": "The final sentence confirms registration is correct; the spelling error was earlier.",
             "de": "Der letzte Satz bestätigt die richtige Anmeldung; der Fehler lag davor."
           },
-          "errorTag": "listening",
+          "errorTag": "language",
           "options": [
             "Die Anmeldung ist falsch.",
             "Die Anmeldung ist richtig.",
@@ -3912,7 +3912,7 @@
         "en": "Schön means lovely, schon means already; ö changes meaning.",
         "de": "Schön bedeutet hübsch, schon bedeutet bereits; ö verändert die Bedeutung."
       },
-      "errorTag": "general",
+      "errorTag": "language",
       "options": [
         "schon",
         "schön",
@@ -3943,7 +3943,7 @@
         "en": "Miete has ie and a long i; Mitte is the short-i example.",
         "de": "Miete enthält ie mit langem i; Mitte hat kurzes i."
       },
-      "errorTag": "general",
+      "errorTag": "language",
       "options": [
         "kurzes i",
         "langes i",
@@ -3974,7 +3974,7 @@
         "en": "Mila says Die Miete ist hoch, not low or free.",
         "de": "Mila sagt Die Miete ist hoch, nicht niedrig oder kostenlos."
       },
-      "errorTag": "general",
+      "errorTag": "language",
       "options": [
         "niedrig",
         "hoch",
@@ -4006,7 +4006,7 @@
         "en": "Schule begins with sh; Zeit begins with ts.",
         "de": "Schule beginnt mit dem Laut sch; Zeit beginnt mit ts."
       },
-      "errorTag": "general",
+      "errorTag": "language",
       "options": [
         "Schule",
         "Buch",
@@ -4037,7 +4037,7 @@
         "en": "Stadt begins with st; Schule starts with sch and Buch with b.",
         "de": "Stadt beginnt mit st; Schule mit sch, Buch mit b."
       },
-      "errorTag": "general",
+      "errorTag": "language",
       "options": [
         "Buch",
         "Schule",
@@ -4072,7 +4072,7 @@
         "en": "mein = ei, Miete = ie, Deutsch = eu; check the order of letters.",
         "de": "mein = ei, Miete = ie, Deutsch = eu; prüfen Sie die Reihenfolge."
       },
-      "errorTag": "general",
+      "errorTag": "language",
       "options": [
         "Deutsch",
         "mein",
@@ -4120,7 +4120,7 @@
         "en": "Ein bisschen means a little, not none or very well.",
         "de": "Ein bisschen bedeutet etwas, nicht gar nicht oder sehr gut."
       },
-      "errorTag": "general",
+      "errorTag": "language",
       "options": [
         "Sehr gut.",
         "Ein bisschen.",
@@ -4352,7 +4352,7 @@
             "en": "Tür contains ü; Tur is not that spelling.",
             "de": "Tür hat ü; Tur ist nicht die richtige Schreibweise."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "id": "r1-02"
         },
         {
@@ -4368,7 +4368,7 @@
             "en": "Miete contains ie; mein has ei and Mitte has tt.",
             "de": "Miete hat ie; mein hat ei, Mitte hat tt."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "Miete",
             "mein",
@@ -4487,7 +4487,7 @@
             "en": "Mitte has a short i; ie in Miete is long i.",
             "de": "Mitte hat kurzes i; ie in Miete steht für langes i."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "langes i",
             "kurzes i",
@@ -4518,7 +4518,7 @@
             "en": "Deutsch uses eu; au appears in Haus and ie in Miete.",
             "de": "Deutsch hat eu; au steht in Haus, ie in Miete."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "au",
             "ie",
@@ -4658,7 +4658,7 @@
             "en": "Schön uses ö; schon has a different meaning.",
             "de": "Schön hat ö; schon bedeutet etwas anderes."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "id": "r7-02"
         },
         {
@@ -4674,7 +4674,7 @@
             "en": "Straße is written st; it sounds like sht initially but is not written scht.",
             "de": "Straße wird mit st geschrieben, gesprochen am Anfang sch-t, nicht geschrieben scht."
           },
-          "errorTag": "general",
+          "errorTag": "language",
           "options": [
             "sch",
             "sp",
