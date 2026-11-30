@@ -63,23 +63,23 @@ try{
     assert.ok(stats.summaryHeight>=44);
     assert.equal(stats.unitAboutClosed,true);
     assert.match(stats.lessonProgress,/Ders 1\/6 · Blok\s*1 \/ 3/);
-    await page.locator('.d32-unit-about summary').click();
+    await page.locator('.d32-unit-about > summary').click();
     assert.equal(await page.locator('.d32-unit-about').evaluate(x=>x.open),true);
     assert.ok(await page.locator('.d32-unit-about .ref-progress').isVisible());
     assert.ok(await page.locator('.d32-unit-about .ref-meta').isVisible());
-    await page.locator('.d32-unit-about summary').click();
+    await page.locator('.d32-unit-about > summary').click();
     const firstWin=page.locator('#l01 .ref-first-win');
     const about=page.locator('#l01 .d32-lesson-about');
     const list=page.locator('#l01 .d32-block-list');
     assert.equal(await about.evaluate(x=>x.open),false);
     assert.equal(await list.evaluate(x=>x.open),false);
     assert.ok((await about.boundingBox()).y >= (await firstWin.boundingBox()).y+(await firstWin.boundingBox()).height-1);
-    await about.locator('summary').focus();await page.keyboard.press('Enter');
+    await about.locator(':scope > summary').focus();await page.keyboard.press('Enter');
     assert.equal(await about.evaluate(x=>x.open),true);
     assert.ok(await about.locator('.ref-goal').isVisible());
     assert.ok(await about.locator('.ref-recall').isVisible());
-    await about.locator('summary').click();
-    await list.locator('summary').click();
+    await about.locator(':scope > summary').click();
+    await list.locator(':scope > summary').click();
     await list.locator('[data-block-link]').nth(1).click();
     await page.waitForFunction(()=>location.hash==='#block-l01-kurzgespraech');
     assert.equal(await page.locator('#l01 [data-block-progress]').getAttribute('max'),'3');
@@ -93,7 +93,8 @@ try{
   assert.match(await page.locator('[data-route-current]').textContent(),/Ders 2 \/ 6/);
   if(compact){
     assert.equal(await page.locator('.ref-route-details').evaluate(x=>x.open),false);
-    assert.match(await page.locator('#l02 .ref-block-nav p').textContent(),/Ders 2\/6 · Blok\s*1 \/ 3/);
+    const max=await page.locator('#l02 [data-block-progress]').getAttribute('max');
+    assert.match(await page.locator('#l02 .ref-block-nav p').textContent(),new RegExp('Ders 2/6 · Blok\\s*1 / '+max));
   }
   await page.evaluate(()=>{state.completed.push('l01');refresh()});
   assert.match(await page.locator('[data-ref-step=l01] [data-ref-completion]').textContent(),/Tamamlandı/);
@@ -117,5 +118,12 @@ try{
  await resize.evaluate(()=>scrollTo(0,0));
  await firstWinFold(resize);
  console.log('PASS responsive resize restores original desktop layout/IDs and mobile fold gate.');
+ // Freshly entered lesson (not a deep link); exercise the same threshold for every authored lesson.
+ const lessonIds=await resize.locator('.ref-structured-lesson').evaluateAll(panels=>panels.map(p=>p.id));
+ for(const id of lessonIds){
+   await resize.evaluate(id=>{show(id,false);window.scrollTo(0,0)},id);
+   const fold=await firstWinFold(resize);
+   console.log('D32_LESSON_FOLD '+id+' '+JSON.stringify(fold));
+ }
  await resize.close();
 }finally{await browser.close();fs.rmSync(dir,{recursive:true,force:true});}
