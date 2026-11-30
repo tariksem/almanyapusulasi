@@ -1,0 +1,51 @@
+name: Academy V18 Pilot QA
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'almanca/**'
+      - 'en/almanca/**'
+      - 'de/almanca/**'
+      - '.github/workflows/academy-v18-pilot.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  academy-pilot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Validate protected audio and original academy
+        run: |
+          node almanca-akademisi-demo/qa-v17.mjs
+          node scripts/validate-academy-demo.mjs
+          node scripts/validate-brand-lock.js
+          node almanca/tools/verify.mjs
+      - name: Install pinned browser test runtime
+        run: npm install --no-save --package-lock=false playwright@1.57.0
+      - name: Check browser executable
+        run: google-chrome --version
+      - name: Test localized pilot, audio, mobile layout and progress
+        env:
+          ACADEMY_SCREENSHOTS: audit-output/academy-v18
+        run: node almanca/tools/browser-test.mjs
+      - name: Verify protected audio again after browser tests
+        if: always()
+        run: |
+          node almanca-akademisi-demo/qa-v17.mjs
+          echo '47b5664ad16d056a56c453699b73a271363ee51d8a72b13d7735660a2a3cbd9e  gunluk-almanca/apartman.mp3' | sha256sum --check
+      - name: Upload pilot screenshots
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: academy-v18-pilot-screenshots
+          path: audit-output/academy-v18/*.png
+          retention-days: 14
+          if-no-files-found: warn

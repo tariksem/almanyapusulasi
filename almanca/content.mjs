@@ -1,0 +1,216 @@
+// Localized instructional overlays. Source recordings, transcripts, and questions
+// are rendered unchanged from the V15/V17 academy JSON by tools/build.mjs.
+export const languages = ['tr','en','de'];
+export const loc = (tr,en,de) => ({tr,en,de});
+const t = loc;
+export const ui = {
+ academy:t('Almanca Akademisi','German Academy','Deutsch-Akademie'),
+ home:t('Ana site','Main website','Hauptseite'),
+ levels:t('Seviyeler','Levels','Niveaus'),
+ level:t('Seviye','Level','Niveau'),
+ units:t('Üniteler','Units','Einheiten'),
+ unit:t('Ünite','Unit','Einheit'),
+ steps:t('adım','steps','Schritte'),
+ lessons:t('ders','lessons','Lektionen'),
+ audio:t('ses kaydı','recordings','Aufnahmen'),
+ planned:t('Planlanan müfredat','Planned curriculum','Geplanter Lehrplan'),
+ pilot:t('Pilot · A1','Pilot · A1','Pilot · A1'),
+ pilotNotice:t('İlk iki A1 ünitesi kullanıma hazır. Diğer üniteler denetimden geçtikçe açılacak.','The first two A1 units are ready. Further units will open after review.','Die ersten beiden A1-Einheiten sind verfügbar. Weitere Einheiten folgen nach der Prüfung.'),
+ learn:t('Almancayı adım adım öğrenin.','Learn German, one step at a time.','Deutsch Schritt für Schritt lernen.'),
+ lead:t('Almanya’da günlük yaşam için planlı bir öğrenme yolu. Kelimelerden gerçek konuşmalara, anlaşılır dersler ve uygulamalarla ilerleyin.','A structured learning path for daily life in Germany. Move from vocabulary to real-life conversations with clear lessons and practice.','Ein strukturierter Lernweg für den Alltag in Deutschland. Lernen Sie mit verständlichen Lektionen und Übungen – vom Wortschatz bis zum Gespräch.'),
+ choose:t('Seviyenizi seçin','Choose your level','Wählen Sie Ihr Niveau'),
+ levelLead:t('Başlangıçtan orta-ileri düzeye kadar dört seviyeli bir öğrenme yolu.','Four levels, from beginner to upper-intermediate.','Vier Niveaus von den Grundlagen bis zur oberen Mittelstufe.'),
+ start:t('Derse başlayın','Start learning','Lernen beginnen'),
+ resume:t('Kaldığınız yerden devam edin','Continue where you left off','Dort weitermachen, wo Sie aufgehört haben'),
+ resumeNone:t('İlk üniteden başlayabilir veya ders planını inceleyebilirsiniz.','Start with the first unit or explore the course plan.','Beginnen Sie mit der ersten Einheit oder sehen Sie sich den Lernplan an.'),
+ available:t('Kullanıma hazır','Available','Verfügbar'),
+ coming:t('Hazırlanıyor','Coming soon','In Vorbereitung'),
+ plan:t('Öğrenme planı','Learning plan','Lernplan'),
+ completed:t('Tamamlandı','Completed','Abgeschlossen'),
+ completion:t('Tamamlanan üniteler','Units completed','Abgeschlossene Einheiten'),
+ unitProgress:t('Ünite ilerlemesi','Unit progress','Fortschritt der Einheit'),
+ courseProgress:t('Seviye ilerlemesi','Level progress','Niveaufortschritt'),
+ openUnit:t('Üniteyi açın','Open unit','Einheit öffnen'),
+ objectives:t('Bu ünitenin sonunda yapabilecekleriniz','What you will be able to do','Das können Sie am Ende der Einheit'),
+ lessonPath:t('Ders akışı','Learning steps','Lernschritte'),
+ next:t('Sonraki adım','Next step','Nächster Schritt'),
+ prev:t('Önceki adım','Previous step','Vorheriger Schritt'),
+ back:t('Ünite listesine dönün','Back to unit list','Zurück zur Einheitenliste'),
+ nextUnit:t('Sonraki ünite','Next unit','Nächste Einheit'),
+ vocabulary:t('Kelime','Vocabulary','Wortschatz'),
+ grammar:t('Dilbilgisi','Grammar','Grammatik'),
+ sounds:t('Ses bilgisi','Sound patterns','Lautlehre'),
+ reading:t('Okuma ve diyalog','Reading and dialogue','Lesen und Dialog'),
+ listening:t('Dinleme','Listening','Hören'),
+ speaking:t('Yazma ve konuşma','Writing and speaking','Schreiben und Sprechen'),
+ test:t('Mini test','Mini test','Kurztest'),
+ note:t('Dikkat edin','Keep in mind','Beachten Sie'),
+ german:t('Almanca','German','Deutsch'),
+ meaning:t('Anlam / kullanım','Meaning / usage','Bedeutung / Verwendung'),
+ term:t('Kelime ve kalıplar','Words and phrases','Wörter und Wendungen'),
+ listen:t('Örnek kaydı dinleyin','Listen to the example recording','Hören Sie die Beispielaufnahme'),
+ listenHelp:t('Önce dinleyin, sonra dilerseniz transkripti açın.','Listen first, then open the transcript if needed.','Hören Sie zuerst zu. Öffnen Sie bei Bedarf das Transkript.'),
+ transcript:t('Almanca transkripti göster','Show German transcript','Deutsches Transkript anzeigen'),
+ speed:t('Oynatma hızı','Playback speed','Wiedergabegeschwindigkeit'),
+ repeat:t('Baştan dinle','Replay from start','Von vorne hören'),
+ download:t('MP3 indir','Download MP3','MP3 herunterladen'),
+ tts:t('Bu kayıt Almanca yapay ses (nöral TTS) ile üretilmiştir.','This German recording uses a synthetic neural TTS voice.','Diese deutsche Aufnahme wurde mit einer synthetischen Stimme (neuronale TTS) erstellt.'),
+ audioError:t('Ses yüklenemedi. Yeniden deneyin veya MP3’ü açın.','Audio could not load. Retry or open the MP3.','Die Aufnahme konnte nicht geladen werden. Versuchen Sie es erneut oder öffnen Sie die MP3.'),
+ retry:t('Yeniden dene','Retry','Erneut versuchen'),
+ check:t('Yanıtları kontrol edin','Check your answers','Antworten prüfen'),
+ checkAll:t('Önce tüm soruları yanıtlayın.','Please answer every question first.','Beantworten Sie zunächst alle Fragen.'),
+ right:t('Doğru','Correct','Richtig'),
+ wrong:t('Tekrar gözden geçirin','Review this answer','Überprüfen Sie diese Antwort'),
+ correctAnswer:t('Doğru yanıt:','Correct answer:','Richtige Antwort:'),
+ evidence:t('Metin kanıtı','Text evidence','Textbeleg'),
+ score:t('doğru','correct','richtig'),
+ finish:t('Adımı tamamla','Complete step','Schritt abschließen'),
+ needCheck:t('Bu adımı tamamlamak için önce tüm soruları kontrol edin.','Check every answer before completing this step.','Prüfen Sie alle Antworten, bevor Sie diesen Schritt abschließen.'),
+ needPractice:t('Bu adımı tamamlamak için uygulamayı yaptığınızı onaylayın.','Confirm you have attempted the practice task to complete this step.','Bestätigen Sie die bearbeitete Übung, um diesen Schritt abzuschließen.'),
+ practiceDone:t('Yazılı veya sözlü uygulamayı yaptım.','I attempted the written or spoken practice.','Ich habe die schriftliche oder mündliche Übung bearbeitet.'),
+ draft:t('Almanca yanıtınız (cihazınızda saklanır)','Your German response (saved on this device)','Ihre deutsche Antwort (auf diesem Gerät gespeichert)'),
+ openTask:t('Açık uçlu uygulama','Open-ended practice','Offene Übung'),
+ model:t('Örnek yanıt ve öz değerlendirme','Model answer and self-assessment','Musterantwort und Selbsteinschätzung'),
+ rubric:t('Öz değerlendirme ölçütleri','Self-assessment criteria','Kriterien zur Selbsteinschätzung'),
+ selfAssess:t('Açık uçlu görevler otomatik puanlanmaz. Yanıtınızı örnek ve ölçütlerle karşılaştırın.','Open-ended tasks are not automatically graded. Compare your response with the model and criteria.','Offene Aufgaben werden nicht automatisch bewertet. Vergleichen Sie Ihre Antwort mit dem Muster und den Kriterien.'),
+ sourceQuestions:t('Mevcut dinleme soruları','Existing listening questions','Bestehende Hörfragen'),
+ choicePrompt:t('Kaydı dinleyin. Hangi cümle geçiyor?','Listen to the recording. Which sentence occurs in it?','Hören Sie die Aufnahme. Welcher Satz kommt darin vor?'),
+ feedbackBase:t('Doğru cümle seslendirmede aynen geçer. Diğer seçenekler bu bölümün metninden değildir.','The correct sentence occurs verbatim in the recording. The other choices do not.','Der richtige Satz kommt wörtlich in der Aufnahme vor. Die anderen Optionen nicht.'),
+ previousResult:t('Önceki dinleme sonucu','Previous listening result','Vorheriges Hörergebnis'),
+ saved:t('Cihaza kaydedildi','Saved on this device','Auf diesem Gerät gespeichert'),
+ noStorage:t('Tarayıcı depolaması kapalı. İlerleme yalnızca bu oturumda kalır.','Browser storage is unavailable. Progress lasts only for this session.','Browserspeicher ist nicht verfügbar. Der Fortschritt bleibt nur in dieser Sitzung.'),
+ privacy:t('İlerleme ve yazılı cevaplar bu tarayıcıda yerel olarak saklanır. Hesap veya mikrofon gerekmez.','Progress and written responses are stored locally in this browser. No account or microphone is required.','Fortschritt und schriftliche Antworten werden lokal im Browser gespeichert. Kein Konto und kein Mikrofon erforderlich.'),
+ original:t('Mevcut kurs ve pratikler','Existing course and practice','Bisheriger Kurs und Übungen'),
+ legacyNotice:t('Önceki kursunuzu kullanmaya devam edebilirsiniz. Eski kayıtlar silinmez.','You can continue using the previous course. Existing records are not deleted.','Sie können den bisherigen Kurs weiter nutzen. Bestehende Daten werden nicht gelöscht.'),
+ legacyA1:t('Önceki A1 kursu','Previous A1 course','Bisheriger A1-Kurs'),
+ legacyDaily:t('Günlük Almanca pratikleri','Daily German practice','Alltagsdeutsch-Übungen'),
+ legacyProgress:t('Önceki A1 kursunda tamamlanan kontroller','Completed checks in the previous A1 course','Abgeschlossene Kontrollen im bisherigen A1-Kurs'),
+ legacyLast:t('Son günlük pratik','Last daily practice','Letzte Alltagsübung'),
+ how:t('Nasıl öğreneceksiniz?','How will you learn?','Wie lernen Sie?'),
+ howLead:t('Her ünite aynı açık yapıyı izler: önce öğrenin, sonra dinleyin ve uygulayın.','Every unit follows a clear structure: learn first, then listen and practise.','Jede Einheit folgt einer klaren Struktur: erst lernen, dann hören und anwenden.'),
+ miniLead:t('Ünitede öğrendiklerinizi yeni örnekler üzerinde kontrol edin.','Check what you have learned using new examples.','Prüfen Sie das Gelernte anhand neuer Beispiele.'),
+ unofficial:t('Bu alıştırmalar resmî bir dil sınavı veya sertifika yerine geçmez.','These exercises do not replace an official language exam or certificate.','Diese Übungen ersetzen keine offizielle Sprachprüfung oder Bescheinigung.'),
+ report:t('Hata bildirin','Report an issue','Fehler melden'),
+ noJs:t('Tüm ders metinlerini okuyabilir ve sesleri dinleyebilirsiniz. Etkileşimli testler ve ilerleme kaydı için JavaScript gerekir.','All lesson texts and audio are available. Interactive tests and progress require JavaScript.','Alle Lektionstexte und Aufnahmen sind verfügbar. Interaktive Tests und Fortschritt benötigen JavaScript.'),
+ fullLesson:t('Öğrenin ve uygulayın','Learn and practise','Lernen und anwenden'),
+ unitDone:t('Ünitenin tüm adımlarını tamamladınız. İsterseniz tekrar edin veya sonraki üniteye geçin.','All steps in this unit are complete. Review or move to the next unit.','Sie haben alle Schritte dieser Einheit abgeschlossen. Wiederholen Sie sie oder wechseln Sie zur nächsten Einheit.'),
+ };
+export const levels=[
+ {id:'a1',name:t('Başlangıç','Beginner','Grundstufe'),total:12,desc:t('Tanışma, telaffuz, sayılar ve günlük yaşam.','Introductions, pronunciation, numbers and daily life.','Vorstellung, Aussprache, Zahlen und Alltag.')},
+ {id:'a2',name:t('Temel','Elementary','Grundstufe II'),total:12,desc:t('Randevular, alışveriş, sağlık ve kısa mesajlar.','Appointments, shopping, health and short messages.','Termine, Einkaufen, Gesundheit und kurze Nachrichten.')},
+ {id:'b1',name:t('Orta','Intermediate','Mittelstufe'),total:15,desc:t('İş, konut, resmî işlemler ve görüş bildirme.','Work, housing, official matters and expressing opinions.','Beruf, Wohnen, Behörden und Meinungen.')},
+ {id:'b2',name:t('Orta-ileri','Upper intermediate','Obere Mittelstufe'),total:15,desc:t('Karmaşık metinler, mesleki iletişim ve tartışma.','Complex texts, professional communication and discussion.','Komplexe Texte, berufliche Kommunikation und Diskussion.')},
+];
+export const catalogA1=[
+ ['01','selamlasma-ve-tanisma',t('Selamlaşma ve tanışma','Greetings and introductions','Begrüßung und Vorstellung')],
+ ['02','alfabe-sesler-ve-heceleme',t('Alfabe, sesler ve heceleme','Alphabet, sounds and spelling','Alphabet, Laute und Buchstabieren')],
+ ['03','sayilar-telefon-ve-adres',t('Sayılar, telefon ve adres','Numbers, telephone and address','Zahlen, Telefon und Adresse')],
+ ['04','ulkeler-diller-ve-milliyetler',t('Ülkeler, diller ve milliyetler','Countries, languages and nationalities','Länder, Sprachen und Nationalitäten')],
+ ['05','aile-ve-kisiler',t('Aile ve kişiler','Family and people','Familie und Personen')],
+ ['06','meslekler-ve-calisma-hayati',t('Meslekler ve çalışma hayatına giriş','Jobs and the world of work','Berufe und Arbeitswelt')],
+ ['07','gunler-saatler-ve-randevular',t('Günler, saatler ve randevular','Days, times and appointments','Tage, Uhrzeiten und Termine')],
+ ['08','gunluk-rutin-ve-zaman',t('Günlük rutin ve zaman','Daily routine and time','Tagesablauf und Zeit')],
+ ['09','yiyecekler-ve-market-alisverisi',t('Yiyecekler ve market alışverişi','Food and grocery shopping','Lebensmittel und Einkaufen')],
+ ['10','ev-odalar-ve-esyalar',t('Ev, odalar ve eşyalar','Home, rooms and furniture','Wohnung, Räume und Möbel')],
+ ['11','sehirde-yol-bulma-ve-ulasim',t('Şehirde yol bulma ve ulaşım','Finding your way and transport','Orientierung und Verkehr')],
+ ['12','a1-tekrar-ve-degerlendirme',t('A1 günlük yaşam tekrarı ve değerlendirme','A1 everyday review and assessment','A1-Alltagswiederholung und Lernkontrolle')],
+].map(([number,slug,title],i)=>({id:'A1-'+number,number,slug:'unite-'+number+'-'+slug,title,available:i<2}));
+export const genreOverrides={'A1-U03-COMM':'Telefongespräch'};
+const pair=(de,tr,en,deHint='')=>({de,meaning:t(tr,en,deHint||de)});
+const q=(prompt,options,correct,feedback)=>({prompt,options,correct,feedback});
+const stage=(title,intro,blocks)=>({title,intro,blocks});
+const paragraph=(text)=>({type:'paragraph',text});
+const examples=(rows)=>({type:'pairs',rows});
+const box=(title,text)=>({type:'note',title,text});
+const table=(headers,rows)=>({type:'table',headers,rows});
+const practice=(prompt,model,criteria)=>({type:'practice',prompt,model,criteria});
+export const pilots = {
+ 'A1-01':{
+  objectives:[
+   t('Sabah, gündüz ve ayrılırken uygun ifadeler kullanabilirsiniz.','Use suitable greetings for the morning, daytime and saying goodbye.','Sie können morgens, tagsüber und beim Abschied passende Wendungen verwenden.'),
+   t('Adınızı söyleyebilir ve kibarca birinin adını sorabilirsiniz.','State your name and politely ask for someone else’s.','Sie können Ihren Namen nennen und höflich nach dem Namen fragen.'),
+   t('Nereden geldiğinizi ve nerede yaşadığınızı söyleyebilirsiniz.','Say where you come from and where you live.','Sie können sagen, woher Sie kommen und wo Sie wohnen.'),
+  ],
+  sections:{
+   D01:stage(t('Merhaba, günaydın ve hoşça kal','Hello, good morning and goodbye','Hallo, guten Morgen und auf Wiedersehen'),
+    t('Almanya’da bir kursa veya iş yerine girerken hangi selamlaşmayı kullanacağınızı öğrenin.','Learn which greeting to use when entering a course or workplace in Germany.','Lernen Sie passende Begrüßungen für einen Kurs oder den Arbeitsplatz in Deutschland.'),[
+     examples([pair('Guten Morgen!','Günaydın!','Good morning!','Begrüßung am Morgen'),pair('Guten Tag!','İyi günler!','Good day!','Höfliche Begrüßung am Tag'),pair('Guten Abend!','İyi akşamlar!','Good evening!','Begrüßung am Abend'),pair('Hallo!','Merhaba! (samimi)','Hello! (informal)','Informelle Begrüßung'),pair('Auf Wiedersehen!','Hoşça kalın! (kibar)','Goodbye! (polite)','Höflicher Abschied'),pair('Tschüss! / Bis morgen!','Hoşça kal! / Yarın görüşürüz!','Bye! / See you tomorrow!','Informeller Abschied'),pair('Freut mich!','Memnun oldum!','Nice to meet you!','Bei einer Vorstellung'),pair('der Kurs · die Kurse','kurs / kurslar','course / courses','Unterrichtsangebot'),pair('der Name · die Namen','isim / isimler','name / names','Bezeichnung einer Person')]),
+     box(t('Resmî mi, samimi mi?','Formal or informal?','Höflich oder informell?'),t('Bir görevliye veya ilk kez karşılaştığınız yetişkine “Guten Tag” ile başlayabilirsiniz. Arkadaşlar arasında “Hallo” yaygındır.','Start with “Guten Tag” for a staff member or an adult you have just met. “Hallo” is common among friends.','Beginnen Sie bei einer Amtsperson oder einer Ihnen unbekannten erwachsenen Person mit „Guten Tag“. Unter Freunden ist „Hallo“ üblich.')),
+    ]),
+   D02:stage(t('Adınızı söyleyin: ich, du, Sie','State your name: ich, du, Sie','Den Namen nennen: ich, du, Sie'),
+    t('Bir cümlede fiil, kişiye göre şekil değiştirir. “Sie” büyük harfle yazılan kibar hitaptır.','In German the verb changes with its subject. “Sie” with a capital S is the polite form of address.','Das Verb verändert seine Form je nach Subjekt. Das großgeschriebene „Sie“ ist die höfliche Anrede.'),[
+     table([t('Kişi','Person','Person'),'sein','heißen','kommen'],[['ich','bin','heiße','komme'],['du','bist','heißt','kommst'],['Sie','sind','heißen','kommen']]),
+     examples([pair('Ich bin Merve.','Ben Merve’yim.','I am Merve.'),pair('Wie heißen Sie?','Adınız nedir?','What is your name?'),pair('Ich heiße Ada Demir.','Adım Ada Demir.','My name is Ada Demir.'),pair('Wie heißt du?','Adın ne? (samimi)','What is your name? (informal)','Informelle Frage nach dem Namen'),pair('Sind Sie Frau Fischer?','Siz Bayan Fischer misiniz?','Are you Ms Fischer?'),pair('der Vorname · die Vornamen','ad / adlar','first name / first names','Persönlicher Name'),pair('der Nachname · die Nachnamen','soyad / soyadlar','surname / surnames','Familienname')]),
+     box(t('Soru cümlesi','Questions','Fragesatz'),t('Wie + fiil + kişi: Wie heißen Sie? Evet/hayır sorusunda çekimli fiil başa gelir: Sind Sie Frau Fischer? “Ich heißen” değil, “Ich heiße”.','Wie + verb + subject: Wie heißen Sie? In yes/no questions, the verb comes first: Sind Sie Frau Fischer? Use “Ich heiße”, not “Ich heißen”.','Wie + Verb + Subjekt: Wie heißen Sie? In Ja-/Nein-Fragen steht das Verb zuerst: Sind Sie Frau Fischer? Verwenden Sie „Ich heiße“, nicht „Ich heißen“.')),
+    ]),
+   D03:stage(t('Nereden geliyorsunuz, nerede yaşıyorsunuz?','Where are you from and where do you live?','Woher kommen Sie, wo wohnen Sie?'),
+    t('Metindeki üç kişinin ülke ve şehir bilgilerini ayırt edin. Woher bir kökeni, wo bir yeri sorar.','Distinguish the countries and cities of the three people in the text. Woher asks about origin; wo asks about location.','Unterscheiden Sie die Länder und Wohnorte der drei Personen im Text. Woher fragt nach der Herkunft, wo nach dem Ort.'),[
+     examples([pair('Woher kommen Sie?','Nereden geliyorsunuz?','Where are you from?'),pair('Ich komme aus der Türkei.','Türkiye’den geliyorum.','I come from Türkiye.'),pair('Wo wohnen Sie?','Nerede yaşıyorsunuz?','Where do you live?'),pair('Ich wohne in Münster.','Münster’de yaşıyorum.','I live in Münster.'),pair('der Wohnort · die Wohnorte','yaşanılan yer','place of residence','Ort, an dem jemand wohnt')]),
+     box(t('aus ve in','aus and in','aus und in'),t('Köken için aus, yaşadığınız yer için in kullanın: aus Spanien, aus der Türkei; in Essen, in Münster.','Use aus for origin and in for where you live: aus Spanien, aus der Türkei; in Essen, in Münster.','Verwenden Sie aus für die Herkunft und in für den Wohnort: aus Spanien, aus der Türkei; in Essen, in Münster.')),
+    ]),
+   D04:stage(t('Kendinizi tanıtın','Introduce yourself','Sich vorstellen'),
+    t('Kursun ilk günü gibi düşünün. Adınızı, kökeninizi ve yaşadığınız şehri üç kısa cümleyle söyleyin.','Imagine the first day of a course. State your name, origin and city in three short sentences.','Stellen Sie sich den ersten Kurstag vor. Nennen Sie Ihren Namen, Ihre Herkunft und Ihren Wohnort in drei kurzen Sätzen.'),[
+     practice(t('Üç kısa Almanca cümle yazın veya yüksek sesle söyleyin. Sonra bir yetişkine kibarca adını sorun.','Write or say three short German sentences. Then politely ask an adult for their name.','Schreiben oder sprechen Sie drei kurze deutsche Sätze. Fragen Sie anschließend eine erwachsene Person höflich nach ihrem Namen.'),'Guten Tag! Ich heiße Elif. Ich komme aus der Türkei. Ich wohne in Münster. Wie heißen Sie?',[
+      t('Ich + çekimli fiil kullandım.','I used ich with the conjugated verb.','Ich habe ich mit der passenden Verbform verwendet.'),
+      t('Köken ve yaşadığım yeri ayırt ettim.','I distinguished origin and place of residence.','Ich habe Herkunft und Wohnort unterschieden.'),
+      t('Kibar soruda Sie kullandım.','I used Sie in the polite question.','Ich habe in der höflichen Frage Sie verwendet.')]),
+    ]),
+  },
+  mini:[
+   q(t('Sabah bir kursa giriyorsunuz.','You enter a course in the morning.','Sie betreten morgens einen Kurs.'),['Guten Morgen!','Guten Abend!','Auf Wiedersehen!'],0,t('Sabah için “Guten Morgen” kullanılır.','Use Guten Morgen in the morning.','Am Morgen sagt man „Guten Morgen“.')),
+   q(t('Ich ___ Deniz.','Ich ___ Deniz.','Ich ___ Deniz.'),['heißen','heißt','heiße'],2,t('ich ile heiße kullanılır.','Ich takes heiße.','Zu ich gehört heiße.')),
+   q(t('Bir görevliye kibarca adını sorun.','Politely ask a staff member their name.','Fragen Sie eine Mitarbeiterin höflich nach ihrem Namen.'),['Wie heißt du?','Wie heißen Sie?','Wo wohnen Sie?'],1,t('Sie kibar hitaptır.','Sie is the polite form of address.','„Sie“ ist die höfliche Anrede.')),
+   q(t('Nereden geldiğinizi söyleyin.','Say where you come from.','Sagen Sie, woher Sie kommen.'),['Ich wohne in Bonn.','Ich komme aus Polen.','Ich bin Frau Weber.'],1,t('aus kökeni belirtir.','Aus indicates origin.','Aus bezeichnet die Herkunft.')),
+   q(t('Nerede yaşadığını sorun.','Ask where someone lives.','Fragen Sie, wo jemand wohnt.'),['Wo wohnen Sie?','Wie heißen Sie?','Woher kommen Sie?'],0,t('Wo yer sorusudur.','Wo asks about location.','Wo fragt nach einem Ort.')),
+  ],
+ },
+ 'A1-02':{
+  objectives:[
+   t('Adınızı Almanca harf adlarıyla heceleyebilirsiniz.','Spell your name using German letter names.','Sie können Ihren Namen mit deutschen Buchstabennamen buchstabieren.'),
+   t('Umlautları ve bazı uzun/kısa ünlüleri ayırt edebilirsiniz.','Recognise umlauts and some long and short vowels.','Sie können Umlaute sowie einige lange und kurze Vokale unterscheiden.'),
+   t('Bir ad veya e-posta adresini kibarca doğrulayabilirsiniz.','Politely confirm a name or email address.','Sie können einen Namen oder eine E-Mail-Adresse höflich bestätigen.'),
+  ],
+  sections:{
+   D01:stage(t('Alfabe ve adınızı heceleme','Alphabet and spelling your name','Alphabet und den Namen buchstabieren'),
+    t('Kayıt sırasında harflerin Almanca adlarını kullanın. Almancada 26 temel harf, ä/ö/ü ve ß ile karşılaşırsınız.','Use the German letter names when registering. German uses 26 basic letters plus ä, ö, ü and ß.','Verwenden Sie bei einer Anmeldung die deutschen Buchstabennamen. Es gibt 26 Grundbuchstaben sowie ä, ö, ü und ß.'),[
+     table([t('Harf','Letter','Buchstabe'),t('Almanca harf adı','German letter name','Deutscher Buchstabenname'),t('Harf','Letter','Buchstabe'),t('Almanca harf adı','German letter name','Deutscher Buchstabenname')],[['A','a','N','en'],['B','be','O','o'],['C','ce','P','pe'],['D','de','Q','ku'],['E','e','R','er'],['F','eff','S','ess'],['G','ge','T','te'],['H','ha','U','u'],['I','i','V','vau'],['J','jot','W','we'],['K','ka','X','iks'],['L','ell','Y','ypsilon'],['M','em','Z','zett']]),
+     examples([pair('Wie schreibt man das?','Bu nasıl yazılır?','How is that written?'),pair('Können Sie das bitte buchstabieren?','Lütfen harf harf söyler misiniz?','Could you spell that, please?'),pair('K – A – Y – A.','Kaya soyadını heceleme.','Spelling the surname Kaya.','Den Nachnamen Kaya buchstabieren'),pair('das Alphabet','alfabe','alphabet','Reihenfolge der Buchstaben'),pair('der Buchstabe · die Buchstaben','harf / harfler','letter / letters','Ein Zeichen des Alphabets')]),
+     box(t('Ä, Ö, Ü ve ß','Ä, Ö, Ü and ß','Ä, Ö, Ü und ß'),t('Ö için “O mit zwei Punkten” diyebilirsiniz. ß harfinin adı “Eszett” veya “scharfes S”dir.','For Ö, you can say “O mit zwei Punkten”. ß is called “Eszett” or “scharfes S”.','Für Ö können Sie „O mit zwei Punkten“ sagen. ß heißt „Eszett“ oder „scharfes S“.')),
+    ]),
+   D02:stage(t('Ünlüler: ä, ö, ü ve uzun/kısa sesler','Vowels: ä, ö, ü and long/short sounds','Vokale: ä, ö, ü und lange/kurze Laute'),
+    t('Almanca yazım ve telaffuz her zaman birebir değildir. Ünlünün uzunluğu bazı kelimeleri birbirinden ayırır.','German spelling and pronunciation do not always match one-to-one. Vowel length can distinguish words.','Schreibung und Aussprache stimmen nicht immer eins zu eins überein. Die Vokallänge kann Wörter unterscheiden.'),[
+     examples([pair('die Küche · die Küchen','mutfak / mutfaklar; ü','kitchen / kitchens; ü','Kurzes ü'),pair('die Tür · die Türen','kapı / kapılar; uzun ü','door / doors; long ü','Langes ü'),pair('schön','güzel; uzun ö','beautiful; long ö','Langes ö'),pair('die Miete · die Mieten','kira / kiralar; uzun i (ie)','rent / rents; long i (ie)','Langes i (ie)'),pair('die Mitte','orta; kısa i','middle; short i','Kurzes i'),pair('das Bett · die Betten','yatak / yataklar; kısa e','bed / beds; short e','Kurzes e'),pair('spät','geç; uzun ä','late; long ä','Langes ä')]),
+     box(t('Sık görülen ipuçları','Common clues','Häufige Hinweise'),t('ie çoğu zaman uzun i sesini, çift ünsüz önceki ünlünün kısalığını gösterir: Miete – Mitte. Bunlar kesin ve istisnasız kurallar değildir.','Ie often signals a long i; a doubled consonant often signals a short preceding vowel: Miete – Mitte. These are clues, not exceptionless rules.','Ie zeigt häufig ein langes i an; ein Doppelkonsonant häufig einen kurzen Vokal davor: Miete – Mitte. Das sind Hinweise, keine ausnahmslosen Regeln.')),
+    ]),
+   D03:stage(t('sch, ch, sp, st, ei, eu ve au','sch, ch, sp, st, ei, eu and au','sch, ch, sp, st, ei, eu und au'),
+    t('Kelime içindeki harf gruplarını metinle birlikte dinleyin. Aşağıdaki örneklerde yerlerine dikkat edin.','Listen to letter groups in the reading. Pay attention to their position in the examples.','Hören Sie die Buchstabengruppen im Lesetext. Achten Sie in den Beispielen auf ihre Position.'),[
+     examples([pair('sch · Schule, schön','Türkçedeki ş sesine yakın.','Similar to English sh.','Wie in Schule'),pair('ch · Buch, ich','Buch ve ich kelimelerinde farklı boğumlanır.','Produced differently in Buch and ich.','Zwei häufige ch-Laute'),pair('sp · sprechen','Kelime/hece başında şp sesine yakın.','At syllable onset, roughly shp.','Am Silbenanfang meist schp'),pair('st · Stadt, Straße','Kelime/hece başında şt sesine yakın.','At syllable onset, roughly sht.','Am Silbenanfang meist scht'),pair('ei · ein, mein','ay sesine yakın.','Similar to the vowel in English “my”.','Diphthong ei'),pair('eu · heute, Deutsch','oy sesine yakın.','Similar to the vowel in English “boy”.','Diphthong eu'),pair('au · Haus, auf','a-u birlikte söylenir.','A diphthong similar to “ow” in “how”.','Diphthong au')]),
+     box(t('Yazıldığı gibi okumayın','Do not read letter by letter','Nicht Buchstabe für Buchstabe lesen'),t('Örneğin Deutsch kelimesinde eu ve tsch birlikte özel sesler oluşturur. Kaydı dinleyip kısa parçalar hâlinde tekrar edin.','For example, eu and tsch form distinct sounds in Deutsch. Listen and repeat short chunks.','Beispielsweise bilden eu und tsch in Deutsch eigene Lautgruppen. Hören Sie zu und wiederholen Sie kurze Abschnitte.')),
+    ]),
+   D04:stage(t('Ad ve e-posta adresini doğrulayın','Confirm a name and email address','Namen und E-Mail-Adresse bestätigen'),
+    t('Bir kayıt formunda yanlış yazılmış bir harfi nazikçe düzeltmek günlük hayatı kolaylaştırır.','Politely correcting a misspelled letter on a registration form makes daily life easier.','Ein falsch geschriebener Buchstabe in einem Anmeldeformular lässt sich höflich korrigieren.'),[
+     examples([pair('Wie bitte?','Efendim? / Tekrar eder misiniz?','Pardon? / Could you repeat that?'),pair('Können Sie das bitte wiederholen?','Lütfen tekrar eder misiniz?','Could you repeat that, please?'),pair('Mit Y, nicht mit J.','J ile değil, Y ile.','With Y, not J.'),pair('Ist das richtig?','Bu doğru mu?','Is that correct?'),pair('Punkt / bei','nokta / @ (e-posta)','dot / at (email)','Zeichen in einer E-Mail-Adresse')]),
+     practice(t('“Selin Kaya” adını heceleyin. Hayalî bir e-posta adresi söyleyin ve karşı tarafa doğru olup olmadığını sorun. Gerçek adresinizi kullanmanız gerekmez.','Spell “Selin Kaya”. Say a fictional email address and ask the other person whether it is correct. Do not use a real address.','Buchstabieren Sie „Selin Kaya“. Nennen Sie eine erfundene E-Mail-Adresse und fragen Sie, ob sie richtig ist. Verwenden Sie keine echte Adresse.'),'S – E – L – I – N, K – A – Y – A. Meine E-Mail-Adresse ist selin Punkt kaya bei beispiel Punkt de. Ist das richtig?',[
+      t('Harfleri doğru sırayla söyledim.','I gave the letters in the right order.','Ich habe die Buchstaben in der richtigen Reihenfolge genannt.'),
+      t('Punkt ve bei ifadelerini kullandım.','I used Punkt and bei.','Ich habe Punkt und bei verwendet.'),
+      t('Nazikçe doğrulama istedim.','I asked politely for confirmation.','Ich habe höflich um Bestätigung gebeten.')]),
+    ]),
+  },
+  mini:[
+   q(t('Birinin soyadını harf harf söylemesini isteyin.','Ask someone to spell their surname.','Bitten Sie jemanden, den Nachnamen zu buchstabieren.'),['Können Sie das bitte buchstabieren?','Wo wohnen Sie?','Wie alt sind Sie?'],0,t('buchstabieren, harf harf söylemek demektir.','Buchstabieren means to spell.','Buchstabieren bedeutet, Buchstaben einzeln zu nennen.')),
+   q(t('Ö harfini nasıl açıklarsınız?','How do you describe the letter Ö?','Wie beschreiben Sie Ö?'),['O mit zwei Punkten','U mit zwei Punkten','A mit zwei Punkten'],0,t('Ö, iki noktalı O olarak tarif edilebilir.','Ö can be described as O with two dots.','Ö lässt sich als O mit zwei Punkten beschreiben.')),
+   q(t('Hangi kelimede uzun i sesi vardır?','Which word has a long i?','Welches Wort enthält ein langes i?'),['Mitte','Miete','Bett'],1,t('Miete’de ie uzun i, Mitte’de kısa i sesidir.','Miete has long i; Mitte has short i.','Miete hat ein langes i, Mitte ein kurzes i.')),
+   q(t('Hangi kelime sch ile başlar?','Which word starts with sch?','Welches Wort beginnt mit sch?'),['Stadt','Buch','Schule'],2,t('Schule’nin ilk üç harfi Sch’dir.','The first three letters of Schule are Sch.','Schule beginnt mit Sch.')),
+   q(t('Bir yazımın doğru olup olmadığını sorun.','Ask whether a spelling is correct.','Fragen Sie, ob die Schreibweise richtig ist.'),['Bis morgen!','Ist das richtig?','Ich komme aus Spanien.'],1,t('“Ist das richtig?” doğrulama sorusudur.','Ist das richtig? asks for confirmation.','„Ist das richtig?“ ist eine Frage zur Bestätigung.')),
+  ],
+ },
+};
+export const commFeedback = {
+ 'A1-U01-COMM-V16-SPEAKER': t('Yanıt doğrudan ilgili konuşmacının sözlerinde bulunur.','The answer is stated directly by the speaker.','Die Antwort steht direkt in der Aussage der Person.'),
+ 'A1-U01-COMM-V16-ORDER': t('Dört ifade arasından konuşmada en son söyleneni seçin.','Choose the statement spoken last among the four.','Wählen Sie die Äußerung, die zuletzt gesprochen wird.'),
+ 'A1-U01-COMM-V16-COMP-1': t('Mina henüz Almancayı güvenle konuşamıyor ve Jonas’tan yavaş konuşmasını istiyor.','Mina is not yet confident in German and asks Jonas to speak slowly.','Mina spricht Deutsch noch nicht sicher und bittet deshalb um langsames Sprechen.'),
+ 'A1-U01-COMM-V16-COMP-2': t('Kursun başlangıç saati açıkça belirtilir.','The starting time of the course is stated explicitly.','Die Kursbeginnzeit wird ausdrücklich genannt.'),
+ 'A1-U02-COMM-V16-SPEAKER': t('Yanıt doğrudan ilgili konuşmacının sözlerinde bulunur.','The answer is stated directly by the speaker.','Die Antwort steht direkt in der Aussage der Person.'),
+ 'A1-U02-COMM-V16-ORDER': t('Dört ifade arasından konuşmada en son söyleneni seçin.','Choose the statement spoken last among the four.','Wählen Sie die Äußerung, die zuletzt gesprochen wird.'),
+ 'A1-U02-COMM-V17-SEM': t('Ben kayıt sırasında yazım hatasını önlemek için adresi tekrarlar; Eda doğru olduğunu onaylar.','Ben repeats the address to avoid errors when registering; Eda confirms it is correct.','Ben wiederholt Edas E-Mail-Adresse, um Schreibfehler bei der Anmeldung zu vermeiden. Eda bestätigt, dass die Adresse richtig ist.'),
+};
