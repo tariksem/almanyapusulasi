@@ -1,0 +1,3873 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-03",
+  "title": {
+    "tr": "Sayılar, telefon ve adres",
+    "en": "Numbers, telephone and address",
+    "de": "Zahlen, Telefon und Adresse"
+  },
+  "goal": {
+    "tr": "0–100 arası sayıları okuyun, haben fiilini kullanın, örnek adres ve telefon bilgilerini bir formda verin; telefon görüşmesinde yanlış rakamı nazikçe düzeltin.",
+    "en": "Read numbers 0–100, use haben, provide fictional address and telephone information on a form, and politely correct an incorrect digit in a call.",
+    "de": "Lesen Sie Zahlen von 0 bis 100, verwenden Sie haben, geben Sie erfundene Adress- und Telefondaten in einem Formular an und korrigieren Sie höflich eine falsche Ziffer am Telefon."
+  },
+  "shortGoal": {
+    "tr": "Sayıları okuyun, adres verin, numarayı doğrulayın.",
+    "en": "Read numbers, give an address, confirm digits.",
+    "de": "Zahlen lesen, Adresse nennen, Nummer bestätigen."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Sayıları okuyun: 0–100",
+        "en": "Read numbers: 0–100",
+        "de": "Zahlen lesen: 0–100"
+      },
+      "goal": {
+        "tr": "Rakam ve sayıları ayırıp telefon numarasını yavaşça okuyun.",
+        "en": "Distinguish digits and numbers and read a telephone number slowly.",
+        "de": "Unterscheiden Sie Ziffern und Zahlen und lesen Sie eine Telefonnummer langsam vor."
+      },
+      "minutes": 30,
+      "firstWin": "Null, eins, fünf, sieben.",
+      "firstWinMeaning": {
+        "tr": "Sıfır, bir, beş, yedi.",
+        "en": "Zero, one, five, seven.",
+        "de": "0, 1, 5, 7."
+      },
+      "recall": [
+        {
+          "tr": "Ünite 02: Kurgusal soyadınızı harf harf söyleyin.",
+          "en": "Unit 02: spell a fictional surname.",
+          "de": "Einheit 02: Buchstabieren Sie einen erfundenen Nachnamen."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "ziffern",
+          "title": {
+            "tr": "Rakamlar 0–5",
+            "en": "Digits 0–5",
+            "de": "Ziffern 0–5"
+          },
+          "goal": {
+            "tr": "Rakamları sırayla söyleyin.",
+            "en": "Say digits in order.",
+            "de": "Sagen Sie die Ziffern der Reihe nach."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "null — sıfır",
+              "en": "null — zero",
+              "de": "null"
+            },
+            {
+              "tr": "eins — bir",
+              "en": "eins — one",
+              "de": "eins"
+            },
+            {
+              "tr": "zwei — iki",
+              "en": "zwei — two",
+              "de": "zwei"
+            },
+            {
+              "tr": "drei — üç",
+              "en": "drei — three",
+              "de": "drei"
+            },
+            {
+              "tr": "vier — dört",
+              "en": "vier — four",
+              "de": "vier"
+            },
+            {
+              "tr": "fünf — beş",
+              "en": "fünf — five",
+              "de": "fünf"
+            }
+          ],
+          "example": "0 = null · 1 = eins · 2 = zwei",
+          "exampleMeaning": {
+            "tr": "0 ve 1 birer rakamdır.",
+            "en": "0 and 1 are single digits.",
+            "de": "0 und 1 sind einzelne Ziffern."
+          },
+          "rule": {
+            "tr": "Telefon numarasında rakamları tek tek okuyun. Bir rakam atlamayın.",
+            "en": "Read telephone numbers digit by digit. Do not skip any digit.",
+            "de": "Lesen Sie Telefonnummern Ziffer für Ziffer. Lassen Sie keine aus."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ]
+        },
+        {
+          "id": "zehner",
+          "title": {
+            "tr": "6–20 ve onluklar",
+            "en": "6–20 and tens",
+            "de": "6–20 und Zehner"
+          },
+          "goal": {
+            "tr": "Düzensiz sayı biçimlerini tanıyın.",
+            "en": "Recognize irregular number forms.",
+            "de": "Erkennen Sie unregelmäßige Zahlformen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "sechs — altı",
+              "en": "sechs — six",
+              "de": "sechs"
+            },
+            {
+              "tr": "sieben — yedi",
+              "en": "sieben — seven",
+              "de": "sieben"
+            },
+            {
+              "tr": "acht — sekiz",
+              "en": "acht — eight",
+              "de": "acht"
+            },
+            {
+              "tr": "neun — dokuz",
+              "en": "neun — nine",
+              "de": "neun"
+            },
+            {
+              "tr": "zehn — on",
+              "en": "zehn — ten",
+              "de": "zehn"
+            },
+            {
+              "tr": "zwanzig — yirmi",
+              "en": "zwanzig — twenty",
+              "de": "zwanzig"
+            }
+          ],
+          "example": "16 = sechzehn · 17 = siebzehn · 20 = zwanzig",
+          "exampleMeaning": {
+            "tr": "16 ve 17 kısalır; 20 zwanzig.",
+            "en": "16 and 17 shorten; 20 is zwanzig.",
+            "de": "16 und 17 werden verkürzt; 20 heißt zwanzig."
+          },
+          "rule": {
+            "tr": "11 elf, 12 zwölf; 13–19 genelde birler + zehn, ancak sechzehn/siebzehn değişir. 30 dreißig; kalan onluklarda -zig kullanılır.",
+            "en": "11 elf, 12 zwölf; 13–19 usually unit + zehn, but sechzehn/siebzehn change. 30 is dreißig; the other tens use -zig.",
+            "de": "11 elf, 12 zwölf; 13–19 meist Einer + zehn, aber sechzehn/siebzehn ändern sich. 30 heißt dreißig, die übrigen Zehner enden auf -zig."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ]
+        },
+        {
+          "id": "kombination",
+          "title": {
+            "tr": "21–100 ve dinleme",
+            "en": "21–100 and listening",
+            "de": "21–100 und Hören"
+          },
+          "goal": {
+            "tr": "Birleri önce söyleyin ve kayıttaki rakamları yazın.",
+            "en": "Say units first and note the recorded digits.",
+            "de": "Nennen Sie zuerst die Einer und notieren Sie die gehörten Ziffern."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "dreiundzwanzig — yirmi üç",
+              "en": "dreiundzwanzig — twenty-three",
+              "de": "dreiundzwanzig"
+            },
+            {
+              "tr": "siebenundvierzig — kırk yedi",
+              "en": "siebenundvierzig — forty-seven",
+              "de": "siebenundvierzig"
+            },
+            {
+              "tr": "hundert — yüz",
+              "en": "hundert — hundred",
+              "de": "hundert"
+            },
+            {
+              "tr": "die Ziffer / die Ziffern — rakam",
+              "en": "die Ziffer / die Ziffern — digit",
+              "de": "die Ziffer / die Ziffern"
+            },
+            {
+              "tr": "die Nummer / die Nummern — numara",
+              "en": "die Nummer / die Nummern — number",
+              "de": "die Nummer / die Nummern"
+            }
+          ],
+          "example": "23 = drei + und + zwanzig = dreiundzwanzig",
+          "exampleMeaning": {
+            "tr": "Almancada önce üç, sonra yirmi gelir.",
+            "en": "German puts three before twenty.",
+            "de": "Im Deutschen kommt drei vor zwanzig."
+          },
+          "rule": {
+            "tr": "21 einundzwanzig (eins değil ein), 47 siebenundvierzig. Tam sayılar bitişik yazılır. 100 hundert/einhundert.",
+            "en": "21 einundzwanzig (ein, not eins), 47 siebenundvierzig. Whole numbers are written as one word. 100 hundert/einhundert.",
+            "de": "21 einundzwanzig (ein, nicht eins), 47 siebenundvierzig. Zahlen werden zusammengeschrieben. 100 hundert/einhundert."
+          },
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "0–10",
+          "null … zehn"
+        ],
+        [
+          "16",
+          "sechzehn"
+        ],
+        [
+          "21",
+          "einundzwanzig"
+        ],
+        [
+          "47",
+          "siebenundvierzig"
+        ],
+        [
+          "100",
+          "hundert"
+        ]
+      ],
+      "explanation": {
+        "tr": "Türkçede yirmi üç; Almancada üç-ve-yirmi. Rakam okuma farklıdır: 23 bir tam sayı olarak dreiundzwanzig, telefon rakamları olarak zwei drei.",
+        "en": "Turkish and English put tens first; German puts units first. Read 23 as dreiundzwanzig for a number, zwei drei for telephone digits.",
+        "de": "Bei Zahlen von 21 bis 99 steht der Einer vor dem Zehner; bei Telefonnummern können Sie zwei drei sagen."
+      },
+      "why": {
+        "tr": "Rakam sırası telefon ve posta kodu aktarımında anlamı değiştirir.",
+        "en": "Digit order changes telephone numbers and postcodes.",
+        "de": "Die Ziffernfolge verändert Telefonnummern und Postleitzahlen."
+      },
+      "pitfalls": {
+        "tr": "vierundsiebzig = 74, siebenundvierzig = 47. einsundzwanzig değil einundzwanzig.",
+        "en": "vierundsiebzig = 74, siebenundvierzig = 47. Use einundzwanzig, not einsundzwanzig.",
+        "de": "vierundsiebzig = 74, siebenundvierzig = 47. Es heißt einundzwanzig, nicht einsundzwanzig."
+      },
+      "culture": {
+        "tr": "Numarayı yavaş söylemek ve tekrar kontrol etmek normaldir.",
+        "en": "It is normal to say a number slowly and check it again.",
+        "de": "Es ist normal, eine Nummer langsam zu sagen und zu prüfen."
+      },
+      "pronunciation": {
+        "words": [
+          "null",
+          "eins",
+          "fünf",
+          "sieben"
+        ],
+        "note": {
+          "tr": "D01’de tam bu dört rakam okunur; die Ziffern ifadesine de dikkat edin.",
+          "en": "D01 contains exactly these four digits; also listen for die Ziffern.",
+          "de": "D01 enthält genau diese vier Ziffern; achten Sie auch auf die Ziffern."
+        },
+        "audio": "old-d01"
+      },
+      "vocab": [
+        {
+          "de": "null",
+          "tr": "sıfır",
+          "en": "zero"
+        },
+        {
+          "de": "eins",
+          "tr": "bir",
+          "en": "one"
+        },
+        {
+          "de": "zwei",
+          "tr": "iki",
+          "en": "two"
+        },
+        {
+          "de": "drei",
+          "tr": "üç",
+          "en": "three"
+        },
+        {
+          "de": "vier",
+          "tr": "dört",
+          "en": "four"
+        },
+        {
+          "de": "fünf",
+          "tr": "beş",
+          "en": "five"
+        },
+        {
+          "de": "sechs",
+          "tr": "altı",
+          "en": "six"
+        },
+        {
+          "de": "sieben",
+          "tr": "yedi",
+          "en": "seven"
+        },
+        {
+          "de": "acht",
+          "tr": "sekiz",
+          "en": "eight"
+        },
+        {
+          "de": "neun",
+          "tr": "dokuz",
+          "en": "nine"
+        },
+        {
+          "de": "zehn",
+          "tr": "on",
+          "en": "ten"
+        },
+        {
+          "de": "zwanzig",
+          "tr": "yirmi",
+          "en": "twenty"
+        },
+        {
+          "de": "dreiundzwanzig",
+          "tr": "yirmi üç",
+          "en": "twenty-three"
+        },
+        {
+          "de": "siebenundvierzig",
+          "tr": "kırk yedi",
+          "en": "forty-seven"
+        },
+        {
+          "de": "hundert",
+          "tr": "yüz",
+          "en": "hundred"
+        },
+        {
+          "de": "die Ziffer / die Ziffern",
+          "tr": "rakam",
+          "en": "digit"
+        },
+        {
+          "de": "die Nummer / die Nummern",
+          "tr": "numara",
+          "en": "number"
+        },
+        {
+          "de": "elf",
+          "tr": "on bir",
+          "en": "eleven"
+        },
+        {
+          "de": "zwölf",
+          "tr": "on iki",
+          "en": "twelve"
+        },
+        {
+          "de": "dreizehn",
+          "tr": "on üç",
+          "en": "thirteen"
+        },
+        {
+          "de": "vierzehn",
+          "tr": "on dört",
+          "en": "fourteen"
+        },
+        {
+          "de": "fünfzehn",
+          "tr": "on beş",
+          "en": "fifteen"
+        },
+        {
+          "de": "sechzehn",
+          "tr": "on altı",
+          "en": "sixteen"
+        },
+        {
+          "de": "siebzehn",
+          "tr": "on yedi",
+          "en": "seventeen"
+        },
+        {
+          "de": "achtzehn",
+          "tr": "on sekiz",
+          "en": "eighteen"
+        },
+        {
+          "de": "neunzehn",
+          "tr": "on dokuz",
+          "en": "nineteen"
+        },
+        {
+          "de": "dreißig",
+          "tr": "otuz",
+          "en": "thirty"
+        },
+        {
+          "de": "vierzig",
+          "tr": "kırk",
+          "en": "forty"
+        },
+        {
+          "de": "fünfzig",
+          "tr": "elli",
+          "en": "fifty"
+        },
+        {
+          "de": "sechzig",
+          "tr": "altmış",
+          "en": "sixty"
+        },
+        {
+          "de": "siebzig",
+          "tr": "yetmiş",
+          "en": "seventy"
+        },
+        {
+          "de": "achtzig",
+          "tr": "seksen",
+          "en": "eighty"
+        },
+        {
+          "de": "neunzig",
+          "tr": "doksan",
+          "en": "ninety"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Sıfırı başta korudum.",
+          "en": "I kept the initial zero.",
+          "de": "Ich habe die führende Null erhalten."
+        },
+        {
+          "tr": "23 ve 47’de birleri önce söyledim.",
+          "en": "I said units first in 23 and 47.",
+          "de": "Ich habe bei 23 und 47 zuerst die Einer genannt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "2 nasıl okunur?",
+            "en": "How do you say 2?",
+            "de": "Wie sagt man 2?"
+          },
+          "answer": "zwei",
+          "feedback": {
+            "tr": "2 zwei, 3 drei, 4 vier olarak okunur.",
+            "en": "2 is zwei, 3 drei and 4 vier.",
+            "de": "2 heißt zwei, 3 drei und 4 vier."
+          },
+          "errorTag": "digits",
+          "options": [
+            "drei",
+            "zwei",
+            "vier"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l01-e01"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "0, 1, 5 rakamlarını Almanca sözcüklerle sırayla yazın.",
+            "en": "Write 0, 1, 5 in German words in order.",
+            "de": "Schreiben Sie 0, 1, 5 als deutsche Wörter in dieser Reihenfolge."
+          },
+          "answer": [
+            "null eins fünf",
+            "null, eins, fünf"
+          ],
+          "feedback": {
+            "tr": "Sıra null – eins – fünf; 0 başta kalır.",
+            "en": "The order is null – eins – fünf; keep the leading zero.",
+            "de": "Die Reihenfolge lautet null – eins – fünf; die Null bleibt vorne."
+          },
+          "errorTag": "digits",
+          "id": "l01-e02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "17 hangisi?",
+            "en": "Which is 17?",
+            "de": "Was ist 17?"
+          },
+          "answer": "siebzehn",
+          "feedback": {
+            "tr": "Sieben → siebzehn; siebzig 70’tir.",
+            "en": "Sieben becomes siebzehn; siebzig is 70.",
+            "de": "Sieben wird zu siebzehn; siebzig ist 70."
+          },
+          "errorTag": "numbers",
+          "options": [
+            "siebzig",
+            "sechzehn",
+            "siebzehn"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l01-e03"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "dreißig kaçtır?",
+            "en": "What number is dreißig?",
+            "de": "Welche Zahl ist dreißig?"
+          },
+          "answer": "30",
+          "feedback": {
+            "tr": "Dreißig 30’dur, dreizehn 13’tür.",
+            "en": "Dreißig is 30, dreizehn is 13.",
+            "de": "Dreißig ist 30, dreizehn ist 13."
+          },
+          "errorTag": "numbers",
+          "options": [
+            "13",
+            "30",
+            "33"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l01-e04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "47 nasıl söylenir?",
+            "en": "How do you say 47?",
+            "de": "Wie sagt man 47?"
+          },
+          "answer": "siebenundvierzig",
+          "feedback": {
+            "tr": "47 için önce sieben, ardından und ve vierzig gelir.",
+            "en": "47 starts with sieben, then und and vierzig.",
+            "de": "Bei 47 kommt zuerst sieben, dann und und vierzig."
+          },
+          "errorTag": "numbers",
+          "options": [
+            "vierundsiebzig",
+            "siebenundvierzig",
+            "siebzehn"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l01-e05"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "D01’i dinleyin: Lara hangi dört rakamı söylüyor? Bitişik rakamla yazın.",
+            "en": "Listen to D01: which four digits does Lara say? Write them together.",
+            "de": "Hören Sie D01: Welche vier Ziffern nennt Lara? Schreiben Sie sie zusammen."
+          },
+          "answer": [
+            "0157"
+          ],
+          "feedback": {
+            "tr": "Lara null, eins, fünf, sieben der: 0157.",
+            "en": "Lara says null, eins, fünf, sieben: 0157.",
+            "de": "Lara sagt null, eins, fünf, sieben: 0157."
+          },
+          "errorTag": "listening",
+          "audio": "old-d01",
+          "id": "l01-e06"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D01: Kim rakamları yazıyor?",
+            "en": "D01: Who writes down the digits?",
+            "de": "D01: Wer schreibt die Ziffern mit?"
+          },
+          "answer": "Die Lehrerin.",
+          "feedback": {
+            "tr": "Öğretmen not alır; Lara numarayı kontrol eder.",
+            "en": "The teacher writes; Lara checks the number.",
+            "de": "Die Lehrerin schreibt mit; Lara prüft die Nummer."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Lara.",
+            "Die Lehrerin.",
+            "Ein Freund."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01",
+          "id": "l01-e07"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir kâğıda 0157, 23 ve 47 yazıp önce rakamları, sonra tam sayıları sesli okuyun.",
+        "en": "Write 0157, 23 and 47; read digits and then whole numbers aloud.",
+        "de": "Schreiben Sie 0157, 23 und 47; lesen Sie Ziffern und dann ganze Zahlen laut."
+      },
+      "referenceGroups": [
+        {
+          "title": {
+            "tr": "Sayılar: 0–100 başvuru listesi",
+            "en": "Numbers: 0–100 reference",
+            "de": "Zahlen: 0–100 Nachschlageliste"
+          },
+          "words": [
+            "elf",
+            "zwölf",
+            "dreizehn",
+            "vierzehn",
+            "fünfzehn",
+            "sechzehn",
+            "siebzehn",
+            "achtzehn",
+            "neunzehn",
+            "dreißig",
+            "vierzig",
+            "fünfzig",
+            "sechzig",
+            "siebzig",
+            "achtzig",
+            "neunzig"
+          ]
+        }
+      ],
+      "referenceNote": {
+        "tr": "Gerektiğinde açıp bakın. Kayıt yalnızca kendi metnini seslendirir.",
+        "en": "Look these up as needed. The recording reads only its own transcript.",
+        "de": "Schlagen Sie bei Bedarf nach. Die Aufnahme spricht nur ihren eigenen Text."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "haben ve adres formu",
+        "en": "haben and address forms",
+        "de": "haben und Adressformular"
+      },
+      "goal": {
+        "tr": "haben fiilini çekimleyip bir formdaki adres alanlarını tanıyın.",
+        "en": "Conjugate haben and recognize address fields on a form.",
+        "de": "Konjugieren Sie haben und erkennen Sie Adressfelder im Formular."
+      },
+      "minutes": 30,
+      "firstWin": "Ich habe eine Telefonnummer.",
+      "firstWinMeaning": {
+        "tr": "Bir telefon numaram var.",
+        "en": "I have a telephone number.",
+        "de": "Ich besitze eine Telefonnummer."
+      },
+      "recall": [
+        {
+          "tr": "23 sayısını tam sayı ve iki rakam olarak söyleyin.",
+          "en": "Say 23 as a whole number and as two digits.",
+          "de": "Sagen Sie 23 als Zahl und als zwei Ziffern."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "haben",
+          "title": {
+            "tr": "haben çekimi",
+            "en": "Conjugating haben",
+            "de": "haben konjugieren"
+          },
+          "goal": {
+            "tr": "Kişiye göre fiili değiştirin.",
+            "en": "Change the verb for the person.",
+            "de": "Passen Sie das Verb an die Person an."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "ich habe — benim var",
+              "en": "ich habe — I have",
+              "de": "ich habe"
+            },
+            {
+              "tr": "du hast — senin var",
+              "en": "du hast — you have (informal)",
+              "de": "du hast"
+            },
+            {
+              "tr": "er/sie hat — onun var",
+              "en": "er/sie hat — he/she has",
+              "de": "er/sie hat"
+            },
+            {
+              "tr": "wir haben — bizim var",
+              "en": "wir haben — we have",
+              "de": "wir haben"
+            },
+            {
+              "tr": "ihr habt — sizin var (samimi çoğul)",
+              "en": "ihr habt — you have (informal plural)",
+              "de": "ihr habt"
+            },
+            {
+              "tr": "Sie haben — sizin var (resmî)",
+              "en": "Sie haben — you have (formal)",
+              "de": "Sie haben"
+            }
+          ],
+          "example": "Ich habe eine Nummer. · Haben Sie eine Nummer?",
+          "exampleMeaning": {
+            "tr": "Benim numaram var. Numaranız var mı?",
+            "en": "I have a number. Do you have a number?",
+            "de": "Ich habe eine Nummer. Haben Sie eine Nummer?"
+          },
+          "rule": {
+            "tr": "ich habe, du hast, er/sie hat, wir haben, ihr habt, sie/Sie haben. Evet-hayır sorusunda fiil başa gelir.",
+            "en": "ich habe, du hast, er/sie hat, wir haben, ihr habt, sie/Sie haben. Put the verb first for yes/no questions.",
+            "de": "ich habe, du hast, er/sie hat, wir haben, ihr habt, sie/Sie haben. In Ja-Nein-Fragen steht das Verb zuerst."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ]
+        },
+        {
+          "id": "formular",
+          "title": {
+            "tr": "Form alanları",
+            "en": "Form fields",
+            "de": "Formularfelder"
+          },
+          "goal": {
+            "tr": "Sokak, kapı numarası, posta kodu ve şehri ayırın.",
+            "en": "Distinguish street, house number, postcode and town.",
+            "de": "Unterscheiden Sie Straße, Hausnummer, PLZ und Wohnort."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Formular / die Formulare — form",
+              "en": "das Formular / die Formulare — form",
+              "de": "das Formular / die Formulare"
+            },
+            {
+              "tr": "der Name / die Namen — isim",
+              "en": "der Name / die Namen — name",
+              "de": "der Name / die Namen"
+            },
+            {
+              "tr": "die Straße / die Straßen — sokak",
+              "en": "die Straße / die Straßen — street",
+              "de": "die Straße / die Straßen"
+            },
+            {
+              "tr": "die Hausnummer / die Hausnummern — kapı numarası",
+              "en": "die Hausnummer / die Hausnummern — house number",
+              "de": "die Hausnummer / die Hausnummern"
+            },
+            {
+              "tr": "die Postleitzahl / die Postleitzahlen — posta kodu",
+              "en": "die Postleitzahl / die Postleitzahlen — postcode",
+              "de": "die Postleitzahl / die Postleitzahlen"
+            },
+            {
+              "tr": "der Wohnort / die Wohnorte — ikamet edilen yer",
+              "en": "der Wohnort / die Wohnorte — place of residence",
+              "de": "der Wohnort / die Wohnorte"
+            }
+          ],
+          "example": "Lindenstraße 23 · 53111 Bonn",
+          "exampleMeaning": {
+            "tr": "Sokak ve 23 kapı numarası; 53111 posta kodu; Bonn şehir. Örnek adres.",
+            "en": "Street plus house number 23; postcode 53111; town Bonn. Example address.",
+            "de": "Straße und Hausnummer 23; PLZ 53111; Wohnort Bonn. Beispieladresse."
+          },
+          "rule": {
+            "tr": "Postleitzahl (PLZ) Almanya’da beş rakamdır. Kapı numarasını sokağın ardından yazın; PLZ ve şehir ayrı alan olabilir.",
+            "en": "German postcodes contain five digits. Write house number after street; postcode and town may have separate fields.",
+            "de": "Deutsche Postleitzahlen haben fünf Ziffern. Schreiben Sie die Hausnummer nach der Straße; PLZ und Ort können getrennte Felder haben."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ]
+        },
+        {
+          "id": "hoeren",
+          "title": {
+            "tr": "Formu dinleyin",
+            "en": "Listen to the form",
+            "de": "Das Formular hören"
+          },
+          "goal": {
+            "tr": "D02’den somut adres bilgisini alın.",
+            "en": "Extract address details from D02.",
+            "de": "Entnehmen Sie D02 konkrete Adressangaben."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Adresse / die Adressen — adres",
+              "en": "die Adresse / die Adressen — address",
+              "de": "die Adresse / die Adressen"
+            },
+            {
+              "tr": "die Nummer / die Nummern — numara",
+              "en": "die Nummer / die Nummern — number",
+              "de": "die Nummer / die Nummern"
+            },
+            {
+              "tr": "neu — yeni",
+              "en": "neu — new",
+              "de": "neu"
+            }
+          ],
+          "example": "Er bestellt eine Kundenkarte. Er wohnt in Bonn.",
+          "exampleMeaning": {
+            "tr": "Bir müşteri kartı sipariş ediyor. Bonn’da oturuyor.",
+            "en": "He orders a customer card. He lives in Bonn.",
+            "de": "Er bestellt eine Karte und wohnt in Bonn."
+          },
+          "rule": {
+            "tr": "Bir form doldururken önce alanın adını anlayın. D02’de Emre kart sipariş eder; yalnızca kayıtta duyduğunuz ayrıntıları yazın.",
+            "en": "Identify the field first. In D02 Emre orders a card; write only details heard in the recording.",
+            "de": "Erkennen Sie zuerst das Feld. Emre bestellt in D02 eine Karte; notieren Sie nur gehörte Angaben."
+          },
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "ich",
+          "habe"
+        ],
+        [
+          "du",
+          "hast"
+        ],
+        [
+          "er/sie/es",
+          "hat"
+        ],
+        [
+          "wir",
+          "haben"
+        ],
+        [
+          "ihr",
+          "habt"
+        ],
+        [
+          "sie/Sie",
+          "haben"
+        ]
+      ],
+      "explanation": {
+        "tr": "haben sahiplik bildirir. Türkçedeki “var” yapısından farklı olarak fiil kişiye göre değişir.",
+        "en": "haben expresses possession; its form changes with the subject.",
+        "de": "haben drückt Besitz aus und wird nach dem Subjekt konjugiert."
+      },
+      "why": {
+        "tr": "Form alanını bilmek yanlış bilgi vermeyi önler.",
+        "en": "Knowing field labels prevents incorrect entries.",
+        "de": "Die Feldbezeichnungen verhindern falsche Angaben."
+      },
+      "pitfalls": {
+        "tr": "Ich hat ✗; Ich habe ✓. PLZ şehir değil posta kodudur.",
+        "en": "Ich hat ✗; Ich habe ✓. PLZ is postcode, not town.",
+        "de": "Ich hat ✗; Ich habe ✓. PLZ ist die Postleitzahl, nicht der Ort."
+      },
+      "culture": {
+        "tr": "Gerçek adresinizi paylaşmadan örnek bir form doldurun.",
+        "en": "Practise with an example form without sharing your real address.",
+        "de": "Üben Sie mit einem Beispielformular ohne Ihre echte Adresse."
+      },
+      "pronunciation": {
+        "words": [
+          "Name",
+          "Straße",
+          "Hausnummer",
+          "Postleitzahl"
+        ],
+        "note": {
+          "tr": "D02 bu form kelimelerini içerir; Straße’de schtr değil ştr başlangıcı vardır.",
+          "en": "D02 contains these form words; Straße begins with a sh-like sound followed by tr.",
+          "de": "D02 enthält diese Formularwörter; Straße beginnt mit [ʃtʁ]."
+        },
+        "audio": "old-d02"
+      },
+      "vocab": [
+        {
+          "de": "ich habe",
+          "tr": "benim var",
+          "en": "I have"
+        },
+        {
+          "de": "du hast",
+          "tr": "senin var",
+          "en": "you have (informal)"
+        },
+        {
+          "de": "er/sie hat",
+          "tr": "onun var",
+          "en": "he/she has"
+        },
+        {
+          "de": "wir haben",
+          "tr": "bizim var",
+          "en": "we have"
+        },
+        {
+          "de": "ihr habt",
+          "tr": "sizin var (samimi çoğul)",
+          "en": "you have (informal plural)"
+        },
+        {
+          "de": "Sie haben",
+          "tr": "sizin var (resmî)",
+          "en": "you have (formal)"
+        },
+        {
+          "de": "das Formular / die Formulare",
+          "tr": "form",
+          "en": "form"
+        },
+        {
+          "de": "der Name / die Namen",
+          "tr": "isim",
+          "en": "name"
+        },
+        {
+          "de": "die Straße / die Straßen",
+          "tr": "sokak",
+          "en": "street"
+        },
+        {
+          "de": "die Hausnummer / die Hausnummern",
+          "tr": "kapı numarası",
+          "en": "house number"
+        },
+        {
+          "de": "die Postleitzahl / die Postleitzahlen",
+          "tr": "posta kodu",
+          "en": "postcode"
+        },
+        {
+          "de": "der Wohnort / die Wohnorte",
+          "tr": "ikamet edilen yer",
+          "en": "place of residence"
+        },
+        {
+          "de": "die Adresse / die Adressen",
+          "tr": "adres",
+          "en": "address"
+        },
+        {
+          "de": "die Nummer / die Nummern",
+          "tr": "numara",
+          "en": "number"
+        },
+        {
+          "de": "neu",
+          "tr": "yeni",
+          "en": "new"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "haben fiilini ich ve Sie ile doğru kullandım.",
+          "en": "I used haben correctly with ich and Sie.",
+          "de": "Ich habe haben mit ich und Sie richtig verwendet."
+        },
+        {
+          "tr": "PLZ, şehir ve kapı numarasını ayrı yazdım.",
+          "en": "I entered postcode, town and house number separately.",
+          "de": "Ich habe PLZ, Ort und Hausnummer getrennt eingetragen."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Ich … eine Nummer.",
+            "en": "Ich … eine Nummer.",
+            "de": "Ich … eine Nummer."
+          },
+          "answer": "habe",
+          "feedback": {
+            "tr": "ich ile habe kullanılır; hat üçüncü tekildir.",
+            "en": "Use habe with ich; hat is third-person singular.",
+            "de": "Mit ich steht habe; hat gehört zur dritten Person Singular."
+          },
+          "errorTag": "haben",
+          "options": [
+            "hat",
+            "haben",
+            "habe"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l02-e01"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Resmî soru: … Sie eine Adresse?",
+            "en": "Formal question: … Sie eine Adresse?",
+            "de": "Formelle Frage: … Sie eine Adresse?"
+          },
+          "answer": "Haben",
+          "feedback": {
+            "tr": "Sie ile haben kullanılır ve soruda başa alınır.",
+            "en": "Use haben with formal Sie and put it first in the question.",
+            "de": "Zu Sie gehört haben; in der Frage steht es vorne."
+          },
+          "errorTag": "haben",
+          "options": [
+            "Haben",
+            "Habt",
+            "Hat"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l02-e02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Hausnummer alanına hangisi yazılır: Lindenstraße 23, 53111 Bonn?",
+            "en": "Which goes in Hausnummer: Lindenstraße 23, 53111 Bonn?",
+            "de": "Was gehört bei Lindenstraße 23, 53111 Bonn ins Feld Hausnummer?"
+          },
+          "answer": "23",
+          "feedback": {
+            "tr": "Hausnummer 23; beş rakam 53111 PLZ alanına gider.",
+            "en": "House number is 23; 53111 belongs in the postcode field.",
+            "de": "Hausnummer ist 23; 53111 gehört ins PLZ-Feld."
+          },
+          "errorTag": "address",
+          "options": [
+            "53111",
+            "23",
+            "Bonn"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l02-e03"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "Aynı örnekte Wohnort alanını doldurun.",
+            "en": "Fill in Wohnort for the same example.",
+            "de": "Füllen Sie im selben Beispiel das Feld Wohnort aus."
+          },
+          "answer": [
+            "Bonn"
+          ],
+          "feedback": {
+            "tr": "Wohnort şehir/yer adıdır; Bonn yazılır.",
+            "en": "Wohnort is the town/place name; write Bonn.",
+            "de": "Wohnort ist der Ortsname; hier Bonn."
+          },
+          "errorTag": "address",
+          "id": "l02-e04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Emre hangi kartı sipariş ediyor?",
+            "en": "D02: Which card does Emre order?",
+            "de": "D02: Welche Karte bestellt Emre?"
+          },
+          "answer": "Eine Kundenkarte.",
+          "feedback": {
+            "tr": "Kayıtta Kundenkarte geçer; banka veya bilet kartı denmez.",
+            "en": "The recording says Kundenkarte, not bank card or travel ticket.",
+            "de": "In der Aufnahme heißt es Kundenkarte, nicht Bankkarte oder Fahrkarte."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Eine Bankkarte.",
+            "Eine Kundenkarte.",
+            "Eine Fahrkarte."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02",
+          "id": "l02-e05"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "D02: Kapı numarasını rakamla yazın.",
+            "en": "D02: Write the house number in digits.",
+            "de": "D02: Schreiben Sie die Hausnummer als Ziffern."
+          },
+          "answer": [
+            "23"
+          ],
+          "feedback": {
+            "tr": "Auf dem Formular … die Hausnummer 23: doğru numara 23.",
+            "en": "The form lists Hausnummer 23.",
+            "de": "Auf dem Formular steht die Hausnummer 23."
+          },
+          "errorTag": "listening",
+          "audio": "old-d02",
+          "id": "l02-e06"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Emre hangi sokakta oturuyor?",
+            "en": "D02: Which street does Emre live on?",
+            "de": "D02: In welcher Straße wohnt Emre?"
+          },
+          "answer": "Lindenstraße",
+          "feedback": {
+            "tr": "Lindenstraße in Bonn duyulur; Markt geçmez.",
+            "en": "You hear Lindenstraße in Bonn, not Markt.",
+            "de": "Man hört Lindenstraße in Bonn, nicht Markt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Markt",
+            "Gartenstraße",
+            "Lindenstraße"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02",
+          "id": "l02-e07"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir örnek formda isim, sokak/kapı, PLZ ve şehir yazın; Haben Sie eine Telefonnummer? sorusuna Ja, ich habe eine Telefonnummer. deyin.",
+        "en": "Fill a sample form with name, street/house number, postcode and town; answer Haben Sie eine Telefonnummer? with Ja, ich habe eine Telefonnummer.",
+        "de": "Füllen Sie ein Beispielformular aus und antworten Sie auf Haben Sie eine Telefonnummer? mit Ja, ich habe eine Telefonnummer."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Adresinizi söyleyin ve düzeltin",
+        "en": "Give and correct your address",
+        "de": "Adresse nennen und korrigieren"
+      },
+      "goal": {
+        "tr": "Resmî soruya adres verip eski ve yeni adresi ayırın.",
+        "en": "Give an address in a formal exchange and distinguish old and new addresses.",
+        "de": "Nennen Sie eine Adresse im formellen Gespräch und unterscheiden Sie alte und neue Adresse."
+      },
+      "minutes": 30,
+      "firstWin": "Ich wohne jetzt am Markt 4.",
+      "firstWinMeaning": {
+        "tr": "Şimdi Markt 4 adresinde oturuyorum.",
+        "en": "I now live at Markt 4.",
+        "de": "Ich wohne jetzt am Markt 4."
+      },
+      "recall": [
+        {
+          "tr": "Form üzerindeki Straße, Hausnummer ve PLZ alanlarını hatırlayın.",
+          "en": "Recall Straße, Hausnummer and PLZ on a form.",
+          "de": "Erinnern Sie sich an Straße, Hausnummer und PLZ."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "wohnen",
+          "title": {
+            "tr": "Nerede oturuyorsunuz?",
+            "en": "Where do you live?",
+            "de": "Wo wohnen Sie?"
+          },
+          "goal": {
+            "tr": "Yer sorusunu ve yanıtı kurun.",
+            "en": "Ask and answer about a place.",
+            "de": "Fragen Sie nach dem Wohnort und antworten Sie."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Wo wohnen Sie? — Nerede oturuyorsunuz?",
+              "en": "Wo wohnen Sie? — Where do you live?",
+              "de": "Wo wohnen Sie?"
+            },
+            {
+              "tr": "ich wohne — oturuyorum",
+              "en": "ich wohne — I live",
+              "de": "ich wohne"
+            },
+            {
+              "tr": "die Straße / die Straßen — sokak",
+              "en": "die Straße / die Straßen — street",
+              "de": "die Straße / die Straßen"
+            },
+            {
+              "tr": "die Hausnummer / die Hausnummern — kapı numarası",
+              "en": "die Hausnummer / die Hausnummern — house number",
+              "de": "die Hausnummer / die Hausnummern"
+            }
+          ],
+          "example": "Wo wohnen Sie? – Ich wohne in Bonn.",
+          "exampleMeaning": {
+            "tr": "Nerede oturuyorsunuz? – Bonn’da oturuyorum.",
+            "en": "Where do you live? – I live in Bonn.",
+            "de": "Frage nach dem Wohnort und Antwort mit einer Stadt."
+          },
+          "rule": {
+            "tr": "Şehirle in Bonn; sokak adında in der Gartenstraße, meydanla am Markt. Kalıpları bütün olarak öğrenin.",
+            "en": "Use in Bonn with a town, in der Gartenstraße for this street and am Markt for the square. Learn these as chunks.",
+            "de": "Lernen Sie die Muster in Bonn, in der Gartenstraße und am Markt als feste Wendungen."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ]
+        },
+        {
+          "id": "korrektur",
+          "title": {
+            "tr": "Eski ve yeni adres",
+            "en": "Old and new address",
+            "de": "Alte und neue Adresse"
+          },
+          "goal": {
+            "tr": "noch ve jetzt ile değişikliği belirtin.",
+            "en": "Indicate change with noch and jetzt.",
+            "de": "Zeigen Sie mit noch und jetzt eine Änderung an."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "noch — hâlâ",
+              "en": "noch — still",
+              "de": "noch"
+            },
+            {
+              "tr": "jetzt — şimdi",
+              "en": "jetzt — now",
+              "de": "jetzt"
+            },
+            {
+              "tr": "neu — yeni",
+              "en": "neu — new",
+              "de": "neu"
+            },
+            {
+              "tr": "richtig — doğru",
+              "en": "richtig — correct",
+              "de": "richtig"
+            },
+            {
+              "tr": "falsch — yanlış",
+              "en": "falsch — wrong",
+              "de": "falsch"
+            }
+          ],
+          "example": "Wohnen Sie noch in der Gartenstraße? – Nein, ich wohne jetzt am Markt 4.",
+          "exampleMeaning": {
+            "tr": "Hâlâ Gartenstraße’de mi oturuyorsunuz? – Hayır, şimdi Markt 4’te.",
+            "en": "Do you still live on Gartenstraße? – No, now at Markt 4.",
+            "de": "Nachfrage zur alten Adresse; Antwort mit der neuen."
+          },
+          "rule": {
+            "tr": "noch = hâlâ; jetzt = şimdi. Önce Nein, sonra doğru bilgiyi söyleyerek yanlış adresi düzeltin.",
+            "en": "noch means still; jetzt means now. Correct the information with Nein, followed by the new address.",
+            "de": "noch bedeutet weiterhin; jetzt bezeichnet die Gegenwart. Korrigieren Sie mit Nein und der neuen Angabe."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04"
+          ]
+        },
+        {
+          "id": "dialog",
+          "title": {
+            "tr": "Adres değişikliğini dinleyin",
+            "en": "Listen to an address change",
+            "de": "Adressänderung hören"
+          },
+          "goal": {
+            "tr": "D03’te eski ve yeni adresi ayırın.",
+            "en": "Distinguish old/new address in D03.",
+            "de": "Unterscheiden Sie in D03 alte und neue Adresse."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Adresse / die Adressen — adres",
+              "en": "die Adresse / die Adressen — address",
+              "de": "die Adresse / die Adressen"
+            },
+            {
+              "tr": "wiederholen — tekrarlamak",
+              "en": "wiederholen — to repeat",
+              "de": "wiederholen"
+            },
+            {
+              "tr": "Können Sie das bitte wiederholen? — Bunu tekrar edebilir misiniz?",
+              "en": "Können Sie das bitte wiederholen? — Could you repeat that, please?",
+              "de": "Können Sie das bitte wiederholen?"
+            }
+          ],
+          "example": "Adresse: am Markt 4. – Ist das richtig?",
+          "exampleMeaning": {
+            "tr": "Adres: Markt 4. – Doğru mu? (Alıştırma.)",
+            "en": "Address: Markt 4. – Is that correct? (Practice.)",
+            "de": "Übung: Adresse wiederholen und prüfen."
+          },
+          "rule": {
+            "tr": "Dinlerken eski adresi ayrı, yeni adresi ayrı not edin; tekrar edilen adresi doğrulayın.",
+            "en": "Note old and new addresses separately; confirm the repeated address.",
+            "de": "Notieren Sie alte und neue Adresse getrennt und bestätigen Sie die Wiederholung."
+          },
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e05",
+            "l03-e06",
+            "l03-e07"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Wo wohnen Sie?",
+          "Ich wohne in Bonn."
+        ],
+        [
+          "Wohnen Sie noch …?",
+          "Nein, ich wohne jetzt …"
+        ]
+      ],
+      "explanation": {
+        "tr": "Yer bildiren kalıpları sabit örnekler olarak kullanın; hâlâ ve şimdi farkıyla adres değişikliğini anlatın.",
+        "en": "Use location phrases as fixed examples; distinguish still from now when updating an address.",
+        "de": "Nutzen Sie Ortsangaben als feste Muster und unterscheiden Sie noch und jetzt."
+      },
+      "why": {
+        "tr": "Yanlış adresi düzeltmek için uzun cümle gerekmez.",
+        "en": "A long sentence is not needed to correct an address.",
+        "de": "Eine Adresskorrektur braucht keinen langen Satz."
+      },
+      "pitfalls": {
+        "tr": "Ich wohne im Bonn ✗; Ich wohne in Bonn ✓.",
+        "en": "Ich wohne im Bonn ✗; Ich wohne in Bonn ✓.",
+        "de": "Ich wohne im Bonn ✗; Ich wohne in Bonn ✓."
+      },
+      "culture": {
+        "tr": "Görevlinin adresi sesli tekrarlamasını rica edebilirsiniz.",
+        "en": "You can ask the official to repeat the address aloud.",
+        "de": "Sie können die Mitarbeiterin um eine Wiederholung bitten."
+      },
+      "pronunciation": {
+        "words": [
+          "Gartenstraße",
+          "Markt",
+          "jetzt"
+        ],
+        "note": {
+          "tr": "D03’te bu kelimeleri dinleyin: Straße başındaki st, Türkçedeki şt sesine yaklaşır.",
+          "en": "Listen for these words in D03; initial st in Straße sounds like sht.",
+          "de": "Hören Sie diese Wörter in D03; Straße beginnt mit [ʃt]."
+        },
+        "audio": "old-d03"
+      },
+      "vocab": [
+        {
+          "de": "Wo wohnen Sie?",
+          "tr": "Nerede oturuyorsunuz?",
+          "en": "Where do you live?"
+        },
+        {
+          "de": "ich wohne",
+          "tr": "oturuyorum",
+          "en": "I live"
+        },
+        {
+          "de": "die Straße / die Straßen",
+          "tr": "sokak",
+          "en": "street"
+        },
+        {
+          "de": "die Hausnummer / die Hausnummern",
+          "tr": "kapı numarası",
+          "en": "house number"
+        },
+        {
+          "de": "noch",
+          "tr": "hâlâ",
+          "en": "still"
+        },
+        {
+          "de": "jetzt",
+          "tr": "şimdi",
+          "en": "now"
+        },
+        {
+          "de": "neu",
+          "tr": "yeni",
+          "en": "new"
+        },
+        {
+          "de": "richtig",
+          "tr": "doğru",
+          "en": "correct"
+        },
+        {
+          "de": "falsch",
+          "tr": "yanlış",
+          "en": "wrong"
+        },
+        {
+          "de": "die Adresse / die Adressen",
+          "tr": "adres",
+          "en": "address"
+        },
+        {
+          "de": "wiederholen",
+          "tr": "tekrarlamak",
+          "en": "to repeat"
+        },
+        {
+          "de": "Können Sie das bitte wiederholen?",
+          "tr": "Bunu tekrar edebilir misiniz?",
+          "en": "Could you repeat that, please?"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Eski ve yeni adresi ayırdım.",
+          "en": "I distinguished old and new addresses.",
+          "de": "Ich habe alte und neue Adresse unterschieden."
+        },
+        {
+          "tr": "Sie biçimiyle konuştum.",
+          "en": "I used formal Sie.",
+          "de": "Ich habe die Sie-Form verwendet."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Resmî adres sorusu hangisi?",
+            "en": "Which is a formal question about residence?",
+            "de": "Welche Frage nach dem Wohnort ist formell?"
+          },
+          "answer": "Wo wohnen Sie?",
+          "feedback": {
+            "tr": "Wo wohnen Sie? yer sorusudur; Wo wohnst du? samimidir.",
+            "en": "Wo wohnen Sie? asks about residence; Wo wohnst du? is informal.",
+            "de": "Wo wohnen Sie? fragt nach dem Wohnort; Wo wohnst du? ist informell."
+          },
+          "errorTag": "address",
+          "options": [
+            "Wo wohnst du?",
+            "Wie heißen Sie?",
+            "Wo wohnen Sie?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l03-e01"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "“Ich wohne … Bonn.” Boşluğu doldurun.",
+            "en": "Complete “Ich wohne … Bonn.”",
+            "de": "Ergänzen Sie „Ich wohne … Bonn.“"
+          },
+          "answer": [
+            "in"
+          ],
+          "feedback": {
+            "tr": "Şehir adı önünde in kullanılır.",
+            "en": "Use in before Bonn.",
+            "de": "Vor Bonn steht in."
+          },
+          "errorTag": "address",
+          "id": "l03-e02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "“Wohnen Sie noch …?” içindeki noch neyi sorar?",
+            "en": "What does noch ask in “Wohnen Sie noch …?”",
+            "de": "Was fragt noch in „Wohnen Sie noch …?“"
+          },
+          "answer": "Ob die alte Adresse noch stimmt.",
+          "feedback": {
+            "tr": "noch eski adresin geçerliliğini sorgular.",
+            "en": "noch asks if the old address is still valid.",
+            "de": "noch fragt, ob die alte Adresse weiterhin stimmt."
+          },
+          "errorTag": "address",
+          "options": [
+            "Ob die Adresse neu ist.",
+            "Ob die alte Adresse noch stimmt.",
+            "Ob die Telefonnummer stimmt."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l03-e03"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "“Şimdi” anlamındaki Almanca sözcüğü yazın.",
+            "en": "Write the German word for “now”.",
+            "de": "Schreiben Sie das Wort für „in diesem Moment“. "
+          },
+          "answer": [
+            "jetzt"
+          ],
+          "feedback": {
+            "tr": "jetzt güncel durumu belirtir; noch devam eden durumu sorar.",
+            "en": "jetzt indicates the current situation; noch refers to continuation.",
+            "de": "jetzt bezeichnet den aktuellen Zustand; noch fragt nach Fortdauer."
+          },
+          "errorTag": "address",
+          "id": "l03-e04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D03: Eski sokak hangisi?",
+            "en": "D03: Which is the old street?",
+            "de": "D03: Wie heißt die alte Straße?"
+          },
+          "answer": "Gartenstraße",
+          "feedback": {
+            "tr": "Görevli hâlâ Gartenstraße’de oturup oturmadığını sorar.",
+            "en": "The official asks whether she still lives on Gartenstraße.",
+            "de": "Die Mitarbeiterin fragt, ob Maja noch in der Gartenstraße wohnt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Lindenstraße",
+            "Markt",
+            "Gartenstraße"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03",
+          "id": "l03-e05"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D03: Maja yeni adresini nasıl söyler?",
+            "en": "D03: How does Maja state her new address?",
+            "de": "D03: Wie nennt Maja ihre neue Adresse?"
+          },
+          "answer": "am Markt 4",
+          "feedback": {
+            "tr": "Maja şimdi am Markt 4 adresinde olduğunu söyler.",
+            "en": "Maja says she now lives at Markt 4.",
+            "de": "Maja sagt, dass sie jetzt am Markt 4 wohnt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "am Markt 14",
+            "am Markt 4",
+            "Gartenstraße 4"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03",
+          "id": "l03-e06"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D03: Görevli sonunda ne yapar?",
+            "en": "D03: What does the official do at the end?",
+            "de": "D03: Was macht die Mitarbeiterin am Ende?"
+          },
+          "answer": "Sie wiederholt die neue Adresse.",
+          "feedback": {
+            "tr": "Yeni adresi tekrar ederek kontrol eder.",
+            "en": "She checks by repeating the new address.",
+            "de": "Sie prüft die Angabe durch Wiederholen der neuen Adresse."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Sie fragt nach dem Namen.",
+            "Sie beendet sofort das Gespräch.",
+            "Sie wiederholt die neue Adresse."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03",
+          "id": "l03-e07"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir görevli olarak örnek eski adresi sorun; öğrenci olarak Nein, ich wohne jetzt … ile düzeltip yeni adresi doğrulayın.",
+        "en": "As the official, ask about an old sample address; as the learner, correct it with Nein, ich wohne jetzt … and confirm the new address.",
+        "de": "Fragen Sie als Mitarbeiter nach einer alten Beispieladresse, korrigieren Sie als Lernender mit Nein, ich wohne jetzt … und bestätigen Sie die neue Adresse."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Telefon numarasını doğrulayın",
+        "en": "Confirm a telephone number",
+        "de": "Telefonnummer bestätigen"
+      },
+      "goal": {
+        "tr": "Telefon görüşmesinde yanlış rakamı duyup nazikçe düzeltin.",
+        "en": "Hear and politely correct an incorrect digit over the phone.",
+        "de": "Hören und korrigieren Sie höflich eine falsche Ziffer im Telefongespräch."
+      },
+      "minutes": 30,
+      "firstWin": "Ja, genau. Vielen Dank!",
+      "firstWinMeaning": {
+        "tr": "Evet, aynen. Çok teşekkürler!",
+        "en": "Yes, exactly. Thank you very much!",
+        "de": "Bestätigung und Dank."
+      },
+      "recall": [
+        {
+          "tr": "0157’yi tek tek okuyun; yanlış son rakamı fark edin.",
+          "en": "Read 0157 digit by digit; notice a wrong final digit.",
+          "de": "Lesen Sie 0157 Ziffer für Ziffer; erkennen Sie eine falsche Endziffer."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "anruf",
+          "title": {
+            "tr": "Telefon açılışı",
+            "en": "Opening a call",
+            "de": "Gesprächsbeginn"
+          },
+          "goal": {
+            "tr": "Kendinizi tanıtıp kimle konuştuğunuzu doğrulayın.",
+            "en": "Introduce yourself and confirm who is speaking.",
+            "de": "Stellen Sie sich vor und prüfen Sie, mit wem Sie sprechen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Hier ist … — Ben … (telefon)",
+              "en": "Hier ist … — This is … (phone)",
+              "de": "Hier ist …"
+            },
+            {
+              "tr": "Spreche ich mit …? — … ile mi görüşüyorum?",
+              "en": "Spreche ich mit …? — Am I speaking to …?",
+              "de": "Spreche ich mit …?"
+            },
+            {
+              "tr": "die Telefonnummer / die Telefonnummern — telefon numarası",
+              "en": "die Telefonnummer / die Telefonnummern — telephone number",
+              "de": "die Telefonnummer / die Telefonnummern"
+            },
+            {
+              "tr": "langsam — yavaş",
+              "en": "langsam — slowly",
+              "de": "langsam"
+            }
+          ],
+          "example": "Guten Tag, hier ist Lea. Spreche ich mit Frau Yılmaz?",
+          "exampleMeaning": {
+            "tr": "İyi günler, ben Lea. Bayan Yılmaz ile mi görüşüyorum?",
+            "en": "Hello, this is Lea. Am I speaking to Ms Yılmaz?",
+            "de": "Begrüßung und Frage nach der Gesprächspartnerin."
+          },
+          "rule": {
+            "tr": "Telefon görüşmesinde Hier ist … kalıbıyla kendinizi tanıtın. Tanımadığınız yetişkinle resmî Sie kullanın.",
+            "en": "Introduce yourself with Hier ist … . Use formal Sie with an adult you do not know.",
+            "de": "Stellen Sie sich mit Hier ist … vor. Verwenden Sie bei unbekannten Erwachsenen die Sie-Form."
+          },
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ]
+        },
+        {
+          "id": "ziffer-pruefen",
+          "title": {
+            "tr": "Bir rakam yanlış",
+            "en": "One digit is wrong",
+            "de": "Eine falsche Ziffer"
+          },
+          "goal": {
+            "tr": "Yanlış ve doğru son rakamı ayırt edin.",
+            "en": "Distinguish the wrong and correct final digit.",
+            "de": "Unterscheiden Sie die falsche und richtige Endziffer."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "fast — neredeyse",
+              "en": "fast — almost",
+              "de": "fast"
+            },
+            {
+              "tr": "die letzten drei Zahlen — son üç sayı",
+              "en": "die letzten drei Zahlen — the last three numbers",
+              "de": "die letzten drei Zahlen"
+            },
+            {
+              "tr": "fünf — beş",
+              "en": "fünf — five",
+              "de": "fünf"
+            },
+            {
+              "tr": "acht — sekiz",
+              "en": "acht — eight",
+              "de": "acht"
+            },
+            {
+              "tr": "sieben — yedi",
+              "en": "sieben — seven",
+              "de": "sieben"
+            },
+            {
+              "tr": "neun — dokuz",
+              "en": "neun — nine",
+              "de": "neun"
+            }
+          ],
+          "example": "Fast. Die letzten drei Zahlen sind fünf acht sieben.",
+          "exampleMeaning": {
+            "tr": "Neredeyse. Son üç sayı beş, sekiz, yedi.",
+            "en": "Almost. The last three numbers are five, eight, seven.",
+            "de": "Korrektur der letzten drei Zahlen."
+          },
+          "rule": {
+            "tr": "Fast ifadesi kısmen doğru olduğunu gösterir. Rakamları gruplayın; düzeltmeden sonra bütün diziyi tekrar dinleyin.",
+            "en": "Fast signals that the information is almost right. Group digits; listen to the entire sequence again after correction.",
+            "de": "Fast signalisiert, dass die Angabe beinahe stimmt. Gruppieren Sie Ziffern und hören Sie die gesamte Folge nach der Korrektur."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04",
+            "l04-e05"
+          ]
+        },
+        {
+          "id": "bestaetigen",
+          "title": {
+            "tr": "Tekrar isteyin ve onaylayın",
+            "en": "Ask for repetition and confirm",
+            "de": "Wiederholung und Bestätigung"
+          },
+          "goal": {
+            "tr": "Doğru numaraya açık onay verin.",
+            "en": "Confirm the correct number explicitly.",
+            "de": "Bestätigen Sie die richtige Nummer ausdrücklich."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "genau — aynen, doğru",
+              "en": "genau — exactly",
+              "de": "genau"
+            },
+            {
+              "tr": "richtig — doğru",
+              "en": "richtig — correct",
+              "de": "richtig"
+            },
+            {
+              "tr": "Können Sie das bitte wiederholen? — Bunu tekrar edebilir misiniz?",
+              "en": "Können Sie das bitte wiederholen? — Could you repeat that, please?",
+              "de": "Können Sie das bitte wiederholen?"
+            },
+            {
+              "tr": "wiederholen — tekrarlamak",
+              "en": "wiederholen — to repeat",
+              "de": "wiederholen"
+            }
+          ],
+          "example": "Können Sie das bitte wiederholen? – Ja, genau.",
+          "exampleMeaning": {
+            "tr": "Tekrar eder misiniz? – Evet, aynen.",
+            "en": "Could you repeat that, please? – Yes, exactly.",
+            "de": "Bitte um Wiederholung und Bestätigung."
+          },
+          "rule": {
+            "tr": "Können Sie …? nazik ricadır. Ja, genau ile doğru bilgiyi onaylayın; emin değilseniz tekrar isteyin.",
+            "en": "Können Sie …? makes a polite request. Confirm with Ja, genau; ask again if unsure.",
+            "de": "Können Sie …? ist eine höfliche Bitte. Bestätigen Sie mit Ja, genau oder fragen Sie bei Unsicherheit nach."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e06",
+            "l04-e07",
+            "l04-e08"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Hier ist …",
+          "Spreche ich mit …?"
+        ],
+        [
+          "Fast. Die letzten drei Zahlen sind …",
+          "Ja, genau."
+        ]
+      ],
+      "explanation": {
+        "tr": "Rakamları bloklar hâlinde dinleyin. Düzeltmenin nereye ait olduğunu saptayın, sonra tüm grup sırasını doğrulayın.",
+        "en": "Listen in groups of digits. Identify which part needs correction, then confirm the whole sequence.",
+        "de": "Hören Sie in Zifferngruppen. Erkennen Sie die zu korrigierende Stelle und bestätigen Sie anschließend die gesamte Folge."
+      },
+      "why": {
+        "tr": "Tek bir yanlış rakam iletişimi engelleyebilir.",
+        "en": "One incorrect digit can prevent contact.",
+        "de": "Eine falsche Ziffer kann den Kontakt verhindern."
+      },
+      "pitfalls": {
+        "tr": "Tam sayı gibi okumak yerine her rakamı ayrı okuyun; son üç rakam değişince diğerlerini değiştirmeyin.",
+        "en": "Read digits separately; do not change the remaining digits when the last group changes.",
+        "de": "Lesen Sie einzelne Ziffern. Ändern Sie bei einer Korrektur der letzten Gruppe nicht die übrigen Ziffern."
+      },
+      "culture": {
+        "tr": "Bu kayıt yapay seslerle oluşturulmuş iki rollü diyalogdur; telefon eğitimi için kullanılır.",
+        "en": "This is a two-role dialogue generated with synthetic voices for telephone practice.",
+        "de": "Dieser Dialog mit zwei Rollen wurde mit synthetischen Stimmen erzeugt."
+      },
+      "pronunciation": {
+        "words": [
+          "Fast",
+          "fünf acht sieben",
+          "Ja, genau"
+        ],
+        "note": {
+          "tr": "Kayıtta tam bu ifadeler geçer; önce yazıya bakmadan dinleyin.",
+          "en": "These phrases occur in the recording; listen first without looking at the text.",
+          "de": "Diese Äußerungen kommen in der Aufnahme vor; hören Sie zunächst ohne Text."
+        },
+        "audio": "old-comm"
+      },
+      "vocab": [
+        {
+          "de": "Hier ist …",
+          "tr": "Ben … (telefon)",
+          "en": "This is … (phone)"
+        },
+        {
+          "de": "Spreche ich mit …?",
+          "tr": "… ile mi görüşüyorum?",
+          "en": "Am I speaking to …?"
+        },
+        {
+          "de": "die Telefonnummer / die Telefonnummern",
+          "tr": "telefon numarası",
+          "en": "telephone number"
+        },
+        {
+          "de": "langsam",
+          "tr": "yavaş",
+          "en": "slowly"
+        },
+        {
+          "de": "fast",
+          "tr": "neredeyse",
+          "en": "almost"
+        },
+        {
+          "de": "die letzten drei Zahlen",
+          "tr": "son üç sayı",
+          "en": "the last three numbers"
+        },
+        {
+          "de": "fünf",
+          "tr": "beş",
+          "en": "five"
+        },
+        {
+          "de": "acht",
+          "tr": "sekiz",
+          "en": "eight"
+        },
+        {
+          "de": "sieben",
+          "tr": "yedi",
+          "en": "seven"
+        },
+        {
+          "de": "neun",
+          "tr": "dokuz",
+          "en": "nine"
+        },
+        {
+          "de": "genau",
+          "tr": "aynen, doğru",
+          "en": "exactly"
+        },
+        {
+          "de": "richtig",
+          "tr": "doğru",
+          "en": "correct"
+        },
+        {
+          "de": "Können Sie das bitte wiederholen?",
+          "tr": "Bunu tekrar edebilir misiniz?",
+          "en": "Could you repeat that, please?"
+        },
+        {
+          "de": "wiederholen",
+          "tr": "tekrarlamak",
+          "en": "to repeat"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Yanlış rakamı doğru rakamla değiştirdim.",
+          "en": "I replaced the wrong digit with the correct one.",
+          "de": "Ich habe die falsche Ziffer korrigiert."
+        },
+        {
+          "tr": "Doğru numarayı duyunca onayladım.",
+          "en": "I confirmed the correct digits.",
+          "de": "Ich habe die richtigen Ziffern bestätigt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Telefonu açan kişi kendisini nasıl tanıtır?",
+            "en": "How does the caller introduce herself?",
+            "de": "Wie stellt sich die Anruferin vor?"
+          },
+          "answer": "Hier ist Lea.",
+          "feedback": {
+            "tr": "Hier ist Lea telefon açılışıdır; Hier wohnt Lea adres bildirir.",
+            "en": "Hier ist Lea is a telephone introduction; Hier wohnt Lea gives a residence.",
+            "de": "Hier ist Lea ist die telefonische Vorstellung; Hier wohnt Lea nennt einen Wohnort."
+          },
+          "errorTag": "phone",
+          "options": [
+            "Hier wohnt Lea.",
+            "Hier ist Lea.",
+            "Hier hat Lea."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l04-e01"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: Lea kiminle görüşmek istiyor?",
+            "en": "COMM: Who is Lea asking to speak to?",
+            "de": "COMM: Mit wem möchte Lea sprechen?"
+          },
+          "answer": "Frau Yılmaz",
+          "feedback": {
+            "tr": "Lea Spreche ich mit Frau Yılmaz? diye sorar.",
+            "en": "Lea asks Spreche ich mit Frau Yılmaz?",
+            "de": "Lea fragt: Spreche ich mit Frau Yılmaz?"
+          },
+          "errorTag": "listening",
+          "options": [
+            "Frau Neumann",
+            "Frau Kaya",
+            "Frau Yılmaz"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm",
+          "id": "l04-e02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: İlk söylenen yanlış son üç rakam?",
+            "en": "COMM: Which final three digits are initially incorrect?",
+            "de": "COMM: Welche letzten drei Ziffern werden zuerst falsch genannt?"
+          },
+          "answer": "589",
+          "feedback": {
+            "tr": "Lea ilk kez fünf acht neun der, yani 589.",
+            "en": "Lea first says fünf acht neun (589).",
+            "de": "Lea sagt zunächst fünf acht neun (589)."
+          },
+          "errorTag": "listening",
+          "options": [
+            "587",
+            "579",
+            "589"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm",
+          "id": "l04-e03"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "COMM: Doğru son üç rakamı aralıksız yazın.",
+            "en": "COMM: Write the corrected last three digits together.",
+            "de": "COMM: Schreiben Sie die korrigierten letzten drei Ziffern zusammen."
+          },
+          "answer": [
+            "587"
+          ],
+          "feedback": {
+            "tr": "Mina fünf acht sieben diyerek 9’u 7 yapar.",
+            "en": "Mina says fünf acht sieben, changing 9 to 7.",
+            "de": "Mina sagt fünf acht sieben und ändert die 9 zur 7."
+          },
+          "errorTag": "listening",
+          "audio": "old-comm",
+          "id": "l04-e04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: “Fast” diyen kim?",
+            "en": "COMM: Who says “Fast”?",
+            "de": "COMM: Wer sagt „Fast“?"
+          },
+          "answer": "Mina",
+          "feedback": {
+            "tr": "Mina yanlış son rakamı düzeltirken Fast der.",
+            "en": "Mina says Fast while correcting the last digit.",
+            "de": "Mina sagt Fast bei der Korrektur der Endziffer."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Lea",
+            "Mina",
+            "Niemand"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm",
+          "id": "l04-e05"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: En son hangi söz duyulur?",
+            "en": "COMM: Which utterance comes last?",
+            "de": "COMM: Welche Äußerung hören Sie zuletzt?"
+          },
+          "answer": "Ja, genau. Vielen Dank!",
+          "feedback": {
+            "tr": "Mina numarayı son kez onaylayıp teşekkür eder.",
+            "en": "Mina confirms the final number and thanks Lea.",
+            "de": "Mina bestätigt die endgültige Nummer und bedankt sich."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Fast.",
+            "Ja, genau. Vielen Dank!",
+            "Guten Tag, hier ist Lea."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm",
+          "id": "l04-e06"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: Mina neden numarayı düzeltiyor?",
+            "en": "COMM: Why does Mina correct the number?",
+            "de": "COMM: Warum korrigiert Mina die Nummer?"
+          },
+          "answer": "Die letzte Ziffer war falsch.",
+          "feedback": {
+            "tr": "Lea önce 589 söyler; son rakam 7 olmalı, 9 değil.",
+            "en": "Lea first says 589; the last digit should be 7, not 9.",
+            "de": "Lea nennt zuerst 589; die Endziffer muss 7 statt 9 sein."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Die Vorwahl war falsch.",
+            "Die erste Ziffer war falsch.",
+            "Die letzte Ziffer war falsch."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm",
+          "id": "l04-e07"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "“Evet, aynen.” onayını Almanca yazın.",
+            "en": "Write “Yes, exactly.” in German.",
+            "de": "Schreiben Sie eine Bestätigung mit genau."
+          },
+          "answer": [
+            "Ja, genau.",
+            "Ja genau",
+            "Genau."
+          ],
+          "feedback": {
+            "tr": "Ja genau ifadesi bilginin doğru olduğunu onaylar.",
+            "en": "Ja genau confirms that the information is correct.",
+            "de": "Ja genau bestätigt, dass die Angabe stimmt."
+          },
+          "errorTag": "repair",
+          "id": "l04-e08"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kayıtla birlikte iki rolü canlandırın. 589’u duyunca 587 olarak düzeltin, tekrar edilen sayıları kontrol edip Ja, genau deyin. Gerçek numarayı aramayın.",
+        "en": "Act out both roles. Correct 589 to 587, check the repeated digits and say Ja, genau. Do not call any number.",
+        "de": "Spielen Sie beide Rollen. Korrigieren Sie 589 zu 587, prüfen Sie die Wiederholung und sagen Sie Ja, genau. Rufen Sie keine Nummer an."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "Numaranızı yazın ve kontrol edin",
+        "en": "Write and check your number",
+        "de": "Nummer schreiben und prüfen"
+      },
+      "goal": {
+        "tr": "Kısa mesajda iletişim bilgisi verip karşılıklı doğrulayın.",
+        "en": "Give contact details in a short message and verify them together.",
+        "de": "Nennen Sie Kontaktdaten in einer kurzen Nachricht und prüfen Sie sie gemeinsam."
+      },
+      "minutes": 30,
+      "firstWin": "Meine Nummer beginnt mit 0176.",
+      "firstWinMeaning": {
+        "tr": "Numaram 0176 ile başlıyor.",
+        "en": "My number starts with 0176.",
+        "de": "Der Anfang meiner Nummer lautet 0176."
+      },
+      "recall": [
+        {
+          "tr": "Telefon görüşmesinde Ja, genau ve Fast ifadelerini tekrar edin.",
+          "en": "Repeat Ja, genau and Fast from the phone call.",
+          "de": "Wiederholen Sie Ja, genau und Fast aus dem Telefongespräch."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "nachricht",
+          "title": {
+            "tr": "Kısa iletişim mesajı",
+            "en": "Short contact message",
+            "de": "Kurze Kontaktnachricht"
+          },
+          "goal": {
+            "tr": "Numarayı ve başlangıç rakamlarını yazın.",
+            "en": "Write a number and its starting digits.",
+            "de": "Schreiben Sie eine Nummer und ihre Anfangsziffern."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Nachricht / die Nachrichten — mesaj",
+              "en": "die Nachricht / die Nachrichten — message",
+              "de": "die Nachricht / die Nachrichten"
+            },
+            {
+              "tr": "der Kontakt / die Kontakte — kişi/iletişim kaydı",
+              "en": "der Kontakt / die Kontakte — contact",
+              "de": "der Kontakt / die Kontakte"
+            },
+            {
+              "tr": "beginnt mit — ile başlıyor",
+              "en": "beginnt mit — starts with",
+              "de": "beginnt mit"
+            },
+            {
+              "tr": "Meine Nummer ist … — Numaram …",
+              "en": "Meine Nummer ist … — My number is …",
+              "de": "Meine Nummer ist …"
+            }
+          ],
+          "example": "Hallo! Meine Nummer beginnt mit 0176.",
+          "exampleMeaning": {
+            "tr": "Merhaba! Numaram 0176 ile başlıyor.",
+            "en": "Hello! My number begins with 0176.",
+            "de": "Informelle Nachricht mit dem Nummernanfang."
+          },
+          "rule": {
+            "tr": "beginnt mit başlangıcı bildirir; ist tam numarayı verir. Arkadaşa Hallo; resmî kişiye Guten Tag.",
+            "en": "beginnt mit gives the beginning; ist gives the full number. Use Hallo with a friend, Guten Tag in a formal exchange.",
+            "de": "beginnt mit nennt den Anfang; ist nennt die ganze Nummer. Hallo bei Freunden, Guten Tag im formellen Kontakt."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ]
+        },
+        {
+          "id": "nachfragen",
+          "title": {
+            "tr": "Bilgiyi isteyin ve yazın",
+            "en": "Request and record information",
+            "de": "Angaben erfragen und notieren"
+          },
+          "goal": {
+            "tr": "Resmî telefon ve adres sorularını seçin.",
+            "en": "Choose formal telephone and address questions.",
+            "de": "Wählen Sie formelle Fragen nach Telefonnummer und Adresse."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Wie ist Ihre Telefonnummer? — Telefon numaranız nedir?",
+              "en": "Wie ist Ihre Telefonnummer? — What is your telephone number?",
+              "de": "Wie ist Ihre Telefonnummer?"
+            },
+            {
+              "tr": "ich habe — benim var",
+              "en": "ich habe — I have",
+              "de": "ich habe"
+            },
+            {
+              "tr": "Sie haben — sizin var (resmî)",
+              "en": "Sie haben — you have (formal)",
+              "de": "Sie haben"
+            },
+            {
+              "tr": "die Adresse / die Adressen — adres",
+              "en": "die Adresse / die Adressen — address",
+              "de": "die Adresse / die Adressen"
+            },
+            {
+              "tr": "prüfen — kontrol etmek",
+              "en": "prüfen — to check",
+              "de": "prüfen"
+            }
+          ],
+          "example": "Wie ist Ihre Telefonnummer? – Meine Nummer ist …",
+          "exampleMeaning": {
+            "tr": "Telefon numaranız nedir? – Numaram …",
+            "en": "What is your telephone number? – My number is …",
+            "de": "Formelle Frage und passende Antwort."
+          },
+          "rule": {
+            "tr": "Resmî hitapta Ihre büyük harfle yazılır. Önce soru, sonra kurgusal bilgi ve kontrol isteği.",
+            "en": "Write formal Ihre with a capital I. Ask, give fictional details, then request confirmation.",
+            "de": "Schreiben Sie das formelle Ihre groß. Erst fragen, dann erfundene Angaben nennen und um Bestätigung bitten."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ]
+        },
+        {
+          "id": "transfer",
+          "title": {
+            "tr": "Dinleyin, yazın, doğrulayın",
+            "en": "Listen, write, verify",
+            "de": "Hören, schreiben, prüfen"
+          },
+          "goal": {
+            "tr": "D04’teki numara başlangıcını ve sonucu anlayın.",
+            "en": "Understand the prefix and outcome in D04.",
+            "de": "Verstehen Sie Nummernanfang und Ergebnis in D04."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Nummer / die Nummern — numara",
+              "en": "die Nummer / die Nummern — number",
+              "de": "die Nummer / die Nummern"
+            },
+            {
+              "tr": "prüfen — kontrol etmek",
+              "en": "prüfen — to check",
+              "de": "prüfen"
+            },
+            {
+              "tr": "richtig — doğru",
+              "en": "richtig — correct",
+              "de": "richtig"
+            },
+            {
+              "tr": "neu — yeni",
+              "en": "neu — new",
+              "de": "neu"
+            }
+          ],
+          "example": "0176 – null eins sieben sechs",
+          "exampleMeaning": {
+            "tr": "0176: dört ayrı rakam.",
+            "en": "0176: four separate digits.",
+            "de": "0176: vier einzelne Ziffern."
+          },
+          "rule": {
+            "tr": "İlk sıfırı koruyun. Tam numara verilmediyse eksik kısmı tahmin etmeyin.",
+            "en": "Keep the leading zero. Never invent the rest of an incomplete number.",
+            "de": "Behalten Sie die führende Null. Ergänzen Sie keine unbekannten Ziffern."
+          },
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Meine Nummer ist …",
+          "Meine Nummer beginnt mit …"
+        ],
+        [
+          "Wie ist Ihre Telefonnummer?",
+          "Können Sie das bitte wiederholen?"
+        ]
+      ],
+      "explanation": {
+        "tr": "Kısa mesajda bilgi ne kadar verildiyse o kadarını yazın; alıcıya kontrol ettirin.",
+        "en": "Write only the information provided in a short message and ask the recipient to check it.",
+        "de": "Schreiben Sie nur die gegebenen Informationen und lassen Sie diese prüfen."
+      },
+      "why": {
+        "tr": "İlk sıfır numaranın parçasıdır, sayı hesabı değildir.",
+        "en": "A leading zero is part of a phone number, not an arithmetic operation.",
+        "de": "Eine führende Null gehört zur Telefonnummer; sie ist keine Rechenzahl."
+      },
+      "pitfalls": {
+        "tr": "0176’yı 176 olarak yazmayın; gerçek telefon numarası yerine kurgusal parçalarla çalışın.",
+        "en": "Do not write 176 instead of 0176; practise with fictional fragments rather than real phone numbers.",
+        "de": "Schreiben Sie nicht 176 statt 0176. Üben Sie mit erfundenen Nummernteilen."
+      },
+      "culture": {
+        "tr": "Resmî kısa mesajda Guten Tag ve Vielen Dank kullanılabilir. Kişisel bilgi girmeyin.",
+        "en": "Guten Tag and Vielen Dank suit a formal short message. Do not enter personal data.",
+        "de": "Guten Tag und Vielen Dank passen zu einer formellen Kurznachricht. Geben Sie keine persönlichen Daten ein."
+      },
+      "pronunciation": {
+        "words": [
+          "Telefonnummer",
+          "Nummer",
+          "Ziffern"
+        ],
+        "note": {
+          "tr": "D04’te bu sözcükleri duyarsınız; aynı başlangıç rakamlarını sesli tekrar edin.",
+          "en": "Listen for these words in D04 and repeat the prefix aloud.",
+          "de": "Hören Sie auf diese Wörter in D04 und wiederholen Sie die Anfangsziffern laut."
+        },
+        "audio": "old-d04"
+      },
+      "vocab": [
+        {
+          "de": "die Nachricht / die Nachrichten",
+          "tr": "mesaj",
+          "en": "message"
+        },
+        {
+          "de": "der Kontakt / die Kontakte",
+          "tr": "kişi/iletişim kaydı",
+          "en": "contact"
+        },
+        {
+          "de": "beginnt mit",
+          "tr": "ile başlıyor",
+          "en": "starts with"
+        },
+        {
+          "de": "Meine Nummer ist …",
+          "tr": "Numaram …",
+          "en": "My number is …"
+        },
+        {
+          "de": "Wie ist Ihre Telefonnummer?",
+          "tr": "Telefon numaranız nedir?",
+          "en": "What is your telephone number?"
+        },
+        {
+          "de": "ich habe",
+          "tr": "benim var",
+          "en": "I have"
+        },
+        {
+          "de": "Sie haben",
+          "tr": "sizin var (resmî)",
+          "en": "you have (formal)"
+        },
+        {
+          "de": "die Adresse / die Adressen",
+          "tr": "adres",
+          "en": "address"
+        },
+        {
+          "de": "prüfen",
+          "tr": "kontrol etmek",
+          "en": "to check"
+        },
+        {
+          "de": "die Nummer / die Nummern",
+          "tr": "numara",
+          "en": "number"
+        },
+        {
+          "de": "richtig",
+          "tr": "doğru",
+          "en": "correct"
+        },
+        {
+          "de": "neu",
+          "tr": "yeni",
+          "en": "new"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Örnek başlangıçtaki sıfırı korudum.",
+          "en": "I kept the leading zero in the example.",
+          "de": "Ich habe die führende Null im Beispiel erhalten."
+        },
+        {
+          "tr": "Samimi mesaj ve resmî ricayı ayırdım.",
+          "en": "I distinguished informal messaging from formal requests.",
+          "de": "Ich habe informelle Nachricht und formelle Bitte unterschieden."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "“Numaram … ile başlıyor.” hangisi?",
+            "en": "Which means “My number starts with …”?",
+            "de": "Welcher Satz nennt nur den Anfang der Nummer?"
+          },
+          "answer": "Meine Nummer beginnt mit …",
+          "feedback": {
+            "tr": "beginnt mit başlangıç demektir; Nummer ist tüm numarayı belirtir.",
+            "en": "beginnt mit states the beginning; Nummer ist states the number.",
+            "de": "beginnt mit nennt den Anfang; Nummer ist nennt die Nummer."
+          },
+          "errorTag": "phone",
+          "options": [
+            "Meine Nummer ist …",
+            "Meine Nummer wohnt in …",
+            "Meine Nummer beginnt mit …"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l05-e01"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "“Meine Nummer beginnt … 0176.” Eksik sözcük?",
+            "en": "Complete “Meine Nummer beginnt … 0176.”",
+            "de": "Ergänzen Sie „Meine Nummer beginnt … 0176.“"
+          },
+          "answer": [
+            "mit"
+          ],
+          "feedback": {
+            "tr": "beginnen mit kalıbında mit kullanılır.",
+            "en": "The pattern beginnen mit requires mit.",
+            "de": "Zu beginnen gehört hier mit."
+          },
+          "errorTag": "phone",
+          "id": "l05-e02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Bir görevliye resmî telefon sorusu?",
+            "en": "Which is a formal phone-number question?",
+            "de": "Welche Frage nach der Telefonnummer ist formell?"
+          },
+          "answer": "Wie ist Ihre Telefonnummer?",
+          "feedback": {
+            "tr": "Ihre resmî hitaptır; deine samimidir.",
+            "en": "Ihre is formal; deine is informal.",
+            "de": "Ihre ist formell, deine informell."
+          },
+          "errorTag": "phone",
+          "options": [
+            "Wie ist deine Telefonnummer?",
+            "Wie ist Ihre Telefonnummer?",
+            "Wo wohnen Sie?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l05-e03"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "“Wir … eine neue Nummer.” haben çekimi?",
+            "en": "Complete “Wir … eine neue Nummer.”",
+            "de": "Ergänzen Sie „Wir … eine neue Nummer.“"
+          },
+          "answer": [
+            "haben"
+          ],
+          "feedback": {
+            "tr": "wir ile haben değişmeden kullanılır.",
+            "en": "Use haben with wir.",
+            "de": "Zu wir gehört haben."
+          },
+          "errorTag": "haben",
+          "id": "l05-e04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: Tobias’ın numarası neyle başlıyor?",
+            "en": "D04: What does Tobias’s number start with?",
+            "de": "D04: Womit beginnt Tobias’ Nummer?"
+          },
+          "answer": "0176",
+          "feedback": {
+            "tr": "Kayıtta Meine Nummer beginnt mit 0176 ifadesi yer alır.",
+            "en": "The recording says Meine Nummer beginnt mit 0176.",
+            "de": "Die Aufnahme enthält Meine Nummer beginnt mit 0176."
+          },
+          "errorTag": "listening",
+          "options": [
+            "0167",
+            "0176",
+            "0716"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04",
+          "id": "l05-e05"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: Arkadaşı ne yapar?",
+            "en": "D04: What does his friend do?",
+            "de": "D04: Was macht seine Freundin?"
+          },
+          "answer": "Sie speichert den Kontakt.",
+          "feedback": {
+            "tr": "Mesajı okur ve kişiyi kaydeder.",
+            "en": "She reads the message and saves the contact.",
+            "de": "Sie liest die Nachricht und speichert den Kontakt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Sie löscht den Kontakt.",
+            "Sie schreibt eine Adresse.",
+            "Sie speichert den Kontakt."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04",
+          "id": "l05-e06"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: Tobias en son ne yapar?",
+            "en": "D04: What does Tobias do last?",
+            "de": "D04: Was macht Tobias zuletzt?"
+          },
+          "answer": "Er prüft die Ziffern.",
+          "feedback": {
+            "tr": "Danach prüft Tobias die Ziffern cümlesi son işlemi belirtir.",
+            "en": "Danach prüft Tobias die Ziffern identifies the final step.",
+            "de": "Danach prüft Tobias die Ziffern beschreibt den letzten Schritt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Er prüft die Ziffern.",
+            "Er bestellt eine Karte.",
+            "Er ändert seinen Wohnort."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04",
+          "id": "l05-e07"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir arkadaş için kurgusal numara başlangıçlı iki cümlelik mesaj yazın; resmî kişiye telefon numarasını sorup tekrarlamasını isteyin.",
+        "en": "Write a two-sentence message to a friend with a fictional prefix; ask a formal contact for their number and request repetition.",
+        "de": "Schreiben Sie einem Freund zwei Sätze mit einem erfundenen Nummernanfang; fragen Sie eine formelle Kontaktperson nach der Nummer und bitten Sie um Wiederholung."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Kurs listesinde rakamlar",
+        "en": "Digits in the course list",
+        "de": "Ziffern in der Kursliste"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U03-D01.mp3",
+      "seconds": 18.07,
+      "sha256": "9bc0a6874be9c4c6205ec762ef63c4b3c08c792f9af2fca92ef805fba93ef268",
+      "de": "Im Kurs gibt Lara ihre Telefonnummer an. Sie sagt die Ziffern langsam: null, eins, fünf, sieben. Die Lehrerin schreibt mit. Lara kontrolliert die Nummer und verbessert eine falsche Ziffer.",
+      "tr": "Kursta Lara telefon numarasını verir. Rakamları yavaşça söyler: sıfır, bir, beş, yedi. Öğretmen not alır. Lara numarayı kontrol eder ve yanlış bir rakamı düzeltir.",
+      "en": "In class Lara gives her telephone number. She says the digits slowly: zero, one, five, seven. The teacher writes them down. Lara checks the number and corrects an incorrect digit.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Müşteri kartı formu",
+        "en": "Customer card form",
+        "de": "Kundenkartenformular"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U03-D02.mp3",
+      "seconds": 16.2,
+      "sha256": "25cae1a6cba15853a95ae7e61a5c6d615fe6d5e7011dc692c187e20cd9276cac",
+      "de": "Emre bestellt eine Kundenkarte. Auf dem Formular stehen sein Name, seine Straße und die Hausnummer 23. Er wohnt in der Lindenstraße in Bonn. Die Postleitzahl kennt er auswendig.",
+      "tr": "Emre bir müşteri kartı sipariş eder. Formda adı, sokağı ve 23 numaralı kapı yer alır. Bonn’da Lindenstraße’de oturur. Posta kodunu ezbere bilir.",
+      "en": "Emre orders a customer card. The form has his name, street and house number 23. He lives on Lindenstraße in Bonn. He knows his postcode by heart.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Yeni adres",
+        "en": "New address",
+        "de": "Neue Adresse"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U03-D03.mp3",
+      "seconds": 15.86,
+      "sha256": "59c0811c73853331ed063a903bc9413d2510ae17d58b8ddc23d961b99332ca0c",
+      "de": "Eine Mitarbeiterin ruft Maja an. Sie fragt: „Wohnen Sie noch in der Gartenstraße?“ Maja antwortet: „Nein, ich wohne jetzt am Markt 4.“ Die Mitarbeiterin wiederholt die neue Adresse.",
+      "tr": "Bir görevli Maja’yı arar. “Hâlâ Gartenstraße’de mi oturuyorsunuz?” diye sorar. Maja “Hayır, şimdi Markt 4’te oturuyorum.” diye cevap verir. Görevli yeni adresi tekrar eder.",
+      "en": "An employee calls Maja. She asks, “Do you still live on Gartenstraße?” Maja answers, “No, I now live at Markt 4.” The employee repeats the new address.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Telefon numarasını doğru anlama",
+        "en": "Understanding a telephone number correctly",
+        "de": "Eine Telefonnummer richtig verstehen"
+      },
+      "src": "/almanca-akademisi-demo/audio_new/A1-U03-COMM.mp3",
+      "seconds": 28.7,
+      "sha256": "bf933aa40ec1b180ba3ebd222272c4bcf36e24032f42cb046c71153cd370ee10",
+      "de": "Lea: Guten Tag, hier ist Lea. Spreche ich mit Frau Yılmaz?\nMina: Ja, guten Tag!\nLea: Wir haben Ihre Telefonnummer nicht richtig. Ist sie null eins sieben sechs, drei zwei vier, fünf acht neun?\nMina: Fast. Die letzten drei Zahlen sind fünf acht sieben.\nLea: Also null eins sieben sechs, drei zwei vier, fünf acht sieben?\nMina: Ja, genau. Vielen Dank!",
+      "tr": "Lea: İyi günler, ben Lea. Bayan Yılmaz ile mi görüşüyorum?\nMina: Evet, iyi günler!\nLea: Telefon numaranız bizde doğru değil. Sıfır bir yedi altı, üç iki dört, beş sekiz dokuz mu?\nMina: Neredeyse. Son üç sayı beş sekiz yedi.\nLea: Yani sıfır bir yedi altı, üç iki dört, beş sekiz yedi mi?\nMina: Evet, aynen. Çok teşekkürler!",
+      "en": "Lea: Hello, this is Lea. Am I speaking to Ms Yılmaz?\nMina: Yes, hello!\nLea: We do not have your telephone number correctly. Is it zero one seven six, three two four, five eight nine?\nMina: Almost. The last three numbers are five eight seven.\nLea: So zero one seven six, three two four, five eight seven?\nMina: Yes, exactly. Thank you very much!",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Kısa telefon mesajı",
+        "en": "Short telephone message",
+        "de": "Kurze Telefonnummernnachricht"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U03-D04.mp3",
+      "seconds": 15.38,
+      "sha256": "7e9705311c8807d0af71433e9205ece9de40c0927ea2445dc857164721726021",
+      "de": "Tobias hat eine neue Telefonnummer. Er schreibt seiner Freundin: „Meine Nummer beginnt mit 0176.“ Seine Freundin liest die Nachricht und speichert den Kontakt. Danach prüft Tobias die Ziffern.",
+      "tr": "Tobias’ın yeni bir telefon numarası var. Arkadaşına “Numaram 0176 ile başlıyor.” diye yazar. Arkadaşı mesajı okur ve kişiyi kaydeder. Ardından Tobias rakamları kontrol eder.",
+      "en": "Tobias has a new telephone number. He writes to his friend, “My number starts with 0176.” His friend reads the message and saves the contact. Then Tobias checks the digits.",
+      "original": true
+    }
+  ],
+  "project": {
+    "title": {
+      "tr": "Telefonla kayıt güncelleme",
+      "en": "Update a registration by phone",
+      "de": "Anmeldung telefonisch aktualisieren"
+    },
+    "prompt": {
+      "tr": "Kurgusal bir kayıt görüşmesi canlandırın. Adres Beispielstraße 8, 12345 Musterstadt. Numara alıştırması: 0157 ve son grup 587. Selam verin, resmî hitap kullanın, adresi ve rakamları söyleyin. Görevli 589 dediğinde düzeltin; doğru tekrarı onaylayın. Bunlar yalnızca örnektir; numaraları aramayın.",
+      "en": "Act out a fictional registration call. Address: Beispielstraße 8, 12345 Musterstadt. Digit practice: 0157 and final group 587. Greet, use formal address, give the address and digits. When the official says 589, correct it and confirm the corrected repetition. These are examples; do not call numbers.",
+      "de": "Spielen Sie ein erfundenes Anmeldegespräch. Adresse: Beispielstraße 8, 12345 Musterstadt. Ziffernübung: 0157 und Endgruppe 587. Begrüßen Sie sich, verwenden Sie Sie, nennen Sie Adresse und Ziffern. Korrigieren Sie 589 zu 587 und bestätigen Sie die Wiederholung. Rufen Sie keine Nummer an."
+    },
+    "model": "Guten Tag, hier ist Frau Kaya.\nWo wohnen Sie jetzt?\nIch wohne in der Beispielstraße 8, 12345 Musterstadt.\nMeine Nummer beginnt mit null eins fünf sieben.\nDie letzten drei Ziffern sind fünf acht sieben.\nAlso fünf acht neun?\nNein, fünf acht sieben.\nKönnen Sie das bitte wiederholen?\nFünf acht sieben.\nJa, genau. Vielen Dank!",
+    "criteria": [
+      {
+        "tr": "Adresi ve rakamları eksiksiz aktardım; gerçek kişisel bilgi girmedim.",
+        "en": "I gave the address and digits accurately without real personal data.",
+        "de": "Ich habe Adresse und Ziffern vollständig genannt, ohne echte persönliche Daten."
+      },
+      {
+        "tr": "Yanlış 589’u 587 ile düzelttim ve tekrarı onayladım.",
+        "en": "I corrected 589 to 587 and confirmed the repetition.",
+        "de": "Ich habe 589 zu 587 korrigiert und die Wiederholung bestätigt."
+      },
+      {
+        "tr": "Resmî Sie, nazik rica ve teşekkür kullandım.",
+        "en": "I used formal Sie, a polite request and thanks.",
+        "de": "Ich habe die Sie-Form, eine höfliche Bitte und Dank verwendet."
+      }
+    ]
+  },
+  "test": [
+    {
+      "type": "pairs",
+      "prompt": {
+        "tr": "Sayıları Almanca karşılıklarıyla eşleştirin.",
+        "en": "Match the numbers to their German equivalents.",
+        "de": "Ordnen Sie die Zahlen den deutschen Zahlwörtern zu."
+      },
+      "answer": [
+        "zwölf",
+        "zwanzig",
+        "siebzig"
+      ],
+      "feedback": {
+        "tr": "12 zwölf, 20 zwanzig, 70 siebzig.",
+        "en": "12 is zwölf, 20 zwanzig, 70 siebzig.",
+        "de": "12 heißt zwölf, 20 zwanzig, 70 siebzig."
+      },
+      "errorTag": "numbers",
+      "options": [
+        "siebzig",
+        "zwölf",
+        "zwanzig"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "pairs": [
+        {
+          "tr": "12",
+          "en": "12",
+          "de": "12"
+        },
+        {
+          "tr": "20",
+          "en": "20",
+          "de": "20"
+        },
+        {
+          "tr": "70",
+          "en": "70",
+          "de": "70"
+        }
+      ],
+      "id": "test-01"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "41 hangi sözcükle yazılır?",
+        "en": "Which word represents 41?",
+        "de": "Welches Wort bezeichnet 41?"
+      },
+      "answer": "einundvierzig",
+      "feedback": {
+        "tr": "41 bir + ve + kırk: einundvierzig.",
+        "en": "41 is one and forty: einundvierzig.",
+        "de": "41 lautet einundvierzig."
+      },
+      "errorTag": "numbers",
+      "options": [
+        "vierundzwanzig",
+        "einundvierzig",
+        "vierzehn"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-02"
+    },
+    {
+      "type": "short",
+      "prompt": {
+        "tr": "“89” tam sayısını Almanca yazın.",
+        "en": "Write 89 as a German whole number.",
+        "de": "Schreiben Sie 89 als deutsches Zahlwort."
+      },
+      "answer": [
+        "neunundachtzig"
+      ],
+      "feedback": {
+        "tr": "89 = neun + und + achtzig, bitişik yazılır.",
+        "en": "89 = neun + und + achtzig, written as one word.",
+        "de": "89 = neun + und + achtzig, zusammengeschrieben."
+      },
+      "errorTag": "numbers",
+      "id": "test-03"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "“Er … eine Kundenkarte.”",
+        "en": "“Er … eine Kundenkarte.”",
+        "de": "„Er … eine Kundenkarte.“"
+      },
+      "answer": "hat",
+      "feedback": {
+        "tr": "er ile hat gelir; habe ich ile kullanılır.",
+        "en": "Er takes hat; habe belongs to ich.",
+        "de": "Zu er gehört hat; habe gehört zu ich."
+      },
+      "errorTag": "haben",
+      "options": [
+        "haben",
+        "habe",
+        "hat"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-04"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "“Ihr … eine neue Adresse.”",
+        "en": "“Ihr … eine neue Adresse.”",
+        "de": "„Ihr … eine neue Adresse.“"
+      },
+      "answer": "habt",
+      "feedback": {
+        "tr": "ihr ile habt kullanılır; haben Sie ile uyumludur.",
+        "en": "Use habt with ihr; haben fits Sie.",
+        "de": "Zu ihr gehört habt; zu Sie gehört haben."
+      },
+      "errorTag": "haben",
+      "options": [
+        "habt",
+        "hat",
+        "habe"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-05"
+    },
+    {
+      "type": "order",
+      "prompt": {
+        "tr": "Resmî soru oluşturun: Bir numaranız var mı?",
+        "en": "Build a formal question: Do you have a number?",
+        "de": "Bilden Sie eine formelle Ja-Nein-Frage, die nach einer vorhandenen Nummer fragt."
+      },
+      "answer": "Haben Sie eine Nummer?",
+      "feedback": {
+        "tr": "Evet-hayır sorusunda Haben ilk sırada, Sie ikinci sıradadır.",
+        "en": "In a yes/no question Haben comes first, Sie second.",
+        "de": "In der Ja-Nein-Frage steht Haben zuerst, Sie danach."
+      },
+      "errorTag": "haben",
+      "options": [
+        "Nummer?",
+        "Sie",
+        "Haben",
+        "eine"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "id": "test-06"
+    },
+    {
+      "type": "pairs",
+      "prompt": {
+        "tr": "Alanları şu örneğe göre eşleştirin: Beispielstraße 8, 12345 Musterstadt.",
+        "en": "Match fields using the fictional address Beispielstraße 8, 12345 Musterstadt.",
+        "de": "Ordnen Sie die Felder zur erfundenen Adresse Beispielstraße 8, 12345 Musterstadt zu."
+      },
+      "answer": [
+        "Beispielstraße",
+        "8",
+        "12345",
+        "Musterstadt"
+      ],
+      "feedback": {
+        "tr": "Straße Beispielstraße, Hausnummer 8, PLZ 12345, Wohnort Musterstadt.",
+        "en": "Street Beispielstraße, house number 8, postcode 12345, town Musterstadt.",
+        "de": "Straße Beispielstraße, Hausnummer 8, PLZ 12345, Wohnort Musterstadt."
+      },
+      "errorTag": "address",
+      "options": [
+        "12345",
+        "Musterstadt",
+        "8",
+        "Beispielstraße"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "pairs": [
+        {
+          "tr": "Straße",
+          "en": "Straße",
+          "de": "Straße"
+        },
+        {
+          "tr": "Hausnummer",
+          "en": "Hausnummer",
+          "de": "Hausnummer"
+        },
+        {
+          "tr": "PLZ",
+          "en": "PLZ",
+          "de": "PLZ"
+        },
+        {
+          "tr": "Wohnort",
+          "en": "Wohnort",
+          "de": "Wohnort"
+        }
+      ],
+      "id": "test-07"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "“Wo wohnen Sie?” sorusuna uygun yanıt?",
+        "en": "Which answer fits “Wo wohnen Sie?”",
+        "de": "Welche Antwort passt zu „Wo wohnen Sie?“"
+      },
+      "answer": "Ich wohne in Münster.",
+      "feedback": {
+        "tr": "Bu soru adres/yer ister; telefon numarası değil.",
+        "en": "This question asks for a place, not a telephone number.",
+        "de": "Die Frage verlangt einen Ort, keine Telefonnummer."
+      },
+      "errorTag": "address",
+      "options": [
+        "Ich heiße Mina.",
+        "Ich wohne in Münster.",
+        "Ich habe eine Nummer."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-08"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "D01: Lara numarasında neden kontrol yapar?",
+        "en": "D01: Why does Lara check her number?",
+        "de": "D01: Warum kontrolliert Lara die Nummer?"
+      },
+      "answer": "Sie verbessert eine falsche Ziffer.",
+      "feedback": {
+        "tr": "Lara yanlış bir rakamı düzeltir.",
+        "en": "Lara corrects an incorrect digit.",
+        "de": "Lara verbessert eine falsche Ziffer."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Sie ändert den Namen.",
+        "Sie verbessert eine falsche Ziffer.",
+        "Sie bestellt eine Karte."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01",
+      "id": "test-09"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "D02: Emre’nin şehri?",
+        "en": "D02: Emre’s town?",
+        "de": "D02: In welcher Stadt wohnt Emre?"
+      },
+      "answer": "Bonn",
+      "feedback": {
+        "tr": "Emre wohnt in der Lindenstraße in Bonn.",
+        "en": "Emre lives on Lindenstraße in Bonn.",
+        "de": "Emre wohnt in der Lindenstraße in Bonn."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Bonn",
+        "Berlin",
+        "Münster"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02",
+      "id": "test-10"
+    },
+    {
+      "type": "short",
+      "prompt": {
+        "tr": "D03: Yeni kapı numarasını rakamla yazın.",
+        "en": "D03: Write the new house number as a digit.",
+        "de": "D03: Schreiben Sie die neue Hausnummer als Ziffer."
+      },
+      "answer": [
+        "4"
+      ],
+      "feedback": {
+        "tr": "Yeni adres am Markt 4, dolayısıyla kapı numarası 4.",
+        "en": "The new address is am Markt 4, so the house number is 4.",
+        "de": "Die neue Adresse ist am Markt 4; die Hausnummer ist 4."
+      },
+      "errorTag": "listening",
+      "audio": "old-d03",
+      "id": "test-11"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "COMM: Lea’nın görüşme amacı nedir?",
+        "en": "COMM: What is Lea’s purpose in calling?",
+        "de": "COMM: Warum ruft Lea an?"
+      },
+      "answer": "Sie überprüft die Telefonnummer.",
+      "feedback": {
+        "tr": "Lea kayıtlı telefon numarasını doğru hâle getirmek ister.",
+        "en": "Lea wants to correct the stored telephone number.",
+        "de": "Lea möchte die gespeicherte Telefonnummer berichtigen."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Sie überprüft die Telefonnummer.",
+        "Sie prüft die Hausnummer.",
+        "Sie fragt nach dem Wohnort."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm",
+      "id": "test-12"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "COMM: Düzeltilen rakam hangisidir?",
+        "en": "COMM: Which digit is corrected?",
+        "de": "COMM: Welche Ziffer wird korrigiert?"
+      },
+      "answer": "9 → 7",
+      "feedback": {
+        "tr": "Son grupta neun yerine sieben gelir: 589 → 587.",
+        "en": "The last group changes from neun to sieben: 589 → 587.",
+        "de": "In der letzten Gruppe wird neun zu sieben: 589 → 587."
+      },
+      "errorTag": "listening",
+      "options": [
+        "7 → 9",
+        "9 → 7",
+        "8 → 5"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm",
+      "id": "test-13"
+    },
+    {
+      "type": "short",
+      "prompt": {
+        "tr": "D04: Tobias’ın numarasının ilk dört rakamı?",
+        "en": "D04: First four digits of Tobias’s number?",
+        "de": "D04: Die ersten vier Ziffern von Tobias’ Nummer?"
+      },
+      "answer": [
+        "0176"
+      ],
+      "feedback": {
+        "tr": "İlk dört rakam 0176; başlangıç sıfırı atılmaz.",
+        "en": "The first four digits are 0176; keep the leading zero.",
+        "de": "Die ersten vier Ziffern sind 0176; lassen Sie die Null nicht weg."
+      },
+      "errorTag": "listening",
+      "audio": "old-d04",
+      "id": "test-14"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "Anlamadığınız numarayı tekrar istemek için ne dersiniz?",
+        "en": "How do you ask for a repeat if you miss the number?",
+        "de": "Wie bitten Sie um Wiederholung, wenn Sie die Nummer nicht verstehen?"
+      },
+      "answer": "Können Sie das bitte wiederholen?",
+      "feedback": {
+        "tr": "Können Sie …? kibar bir tekrar ricasıdır.",
+        "en": "Können Sie …? makes a polite request for repetition.",
+        "de": "Können Sie …? ist eine höfliche Bitte um Wiederholung."
+      },
+      "errorTag": "repair",
+      "options": [
+        "Wo wohnen Sie?",
+        "Ich habe eine Nummer.",
+        "Können Sie das bitte wiederholen?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-15"
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "61 nasıl okunur?",
+            "en": "How is 61 read?",
+            "de": "Wie liest man 61?"
+          },
+          "answer": "einundsechzig",
+          "feedback": {
+            "tr": "61 = ein + und + sechzig; önce bir.",
+            "en": "61 = ein + und + sechzig; one comes first.",
+            "de": "61 = ein + und + sechzig; zuerst der Einer."
+          },
+          "errorTag": "numbers",
+          "options": [
+            "sechzehn",
+            "einundsechzig",
+            "sechsundzwanzig"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r1-01"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "“Du … eine Adresse.”",
+            "en": "“Du … eine Adresse.”",
+            "de": "„Du … eine Adresse.“"
+          },
+          "answer": [
+            "hast"
+          ],
+          "feedback": {
+            "tr": "du biçimi hast, er biçimi hat.",
+            "en": "The du form is hast, er takes hat.",
+            "de": "Die du-Form lautet hast, die er-Form hat."
+          },
+          "errorTag": "haben",
+          "id": "r1-02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Postleitzahl alanına ne girilir?",
+            "en": "What goes into Postleitzahl?",
+            "de": "Was gehört in das Feld Postleitzahl?"
+          },
+          "answer": "12345",
+          "feedback": {
+            "tr": "PLZ beş rakamlıdır; sokak ve şehir ayrı alanlardır.",
+            "en": "A postcode has five digits; street and town have their own fields.",
+            "de": "Die PLZ hat fünf Ziffern; Straße und Wohnort haben eigene Felder."
+          },
+          "errorTag": "address",
+          "options": [
+            "Musterstadt",
+            "12345",
+            "8"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r1-03"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "36 sayısını Almanca sözcük olarak yazın.",
+            "en": "Write 36 in German words.",
+            "de": "Schreiben Sie 36 als deutsches Zahlwort."
+          },
+          "answer": [
+            "sechsunddreißig"
+          ],
+          "feedback": {
+            "tr": "36 = sechs + und + dreißig.",
+            "en": "36 = sechs + und + dreißig.",
+            "de": "36 = sechs + und + dreißig."
+          },
+          "errorTag": "numbers",
+          "id": "r3-01"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "“Sie” ile resmî sahiplik sorusu?",
+            "en": "Which is a formal question of possession?",
+            "de": "Welche Besitzfrage ist formell?"
+          },
+          "answer": "Haben Sie eine Nummer?",
+          "feedback": {
+            "tr": "Haben Sie resmî; Hast du samimi hitaptır.",
+            "en": "Haben Sie is formal; Hast du is informal.",
+            "de": "Haben Sie ist formell; Hast du ist informell."
+          },
+          "errorTag": "haben",
+          "options": [
+            "Hast du eine Nummer?",
+            "Haben Sie eine Nummer?",
+            "Hat Sie eine Nummer?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r3-02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D03: Eski adres geçerli mi?",
+            "en": "D03: Is the old address still valid?",
+            "de": "D03: Ist die alte Adresse noch gültig?"
+          },
+          "answer": "Nein.",
+          "feedback": {
+            "tr": "Maja Nein diyip şimdi Markt 4’te oturduğunu belirtir.",
+            "en": "Maja says Nein and gives Markt 4 as her new address.",
+            "de": "Maja sagt Nein und nennt Markt 4 als neue Adresse."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Ja.",
+            "Nein.",
+            "Das bleibt offen."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03",
+          "id": "r3-03"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "90 hangi sözcük?",
+            "en": "Which word means 90?",
+            "de": "Welches Wort bedeutet 90?"
+          },
+          "answer": "neunzig",
+          "feedback": {
+            "tr": "neunzig 90, neunzehn 19, neun 9.",
+            "en": "neunzig is 90, neunzehn 19, neun 9.",
+            "de": "neunzig ist 90, neunzehn 19, neun 9."
+          },
+          "errorTag": "numbers",
+          "options": [
+            "neunzehn",
+            "neun",
+            "neunzig"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r7-01"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "“Ich wohne jetzt … Markt 4.” Eksik sözcük?",
+            "en": "Complete “Ich wohne jetzt … Markt 4.”",
+            "de": "Ergänzen Sie „Ich wohne jetzt … Markt 4.“"
+          },
+          "answer": [
+            "am"
+          ],
+          "feedback": {
+            "tr": "Markt meydanıyla am Markt kalıbı kullanılır.",
+            "en": "Use the fixed expression am Markt.",
+            "de": "Hier lautet die feste Wendung am Markt."
+          },
+          "errorTag": "address",
+          "id": "r7-02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: Mina son numarayı nasıl onaylar?",
+            "en": "COMM: How does Mina confirm the final number?",
+            "de": "COMM: Wie bestätigt Mina die endgültige Nummer?"
+          },
+          "answer": "Ja, genau.",
+          "feedback": {
+            "tr": "Mina Ja, genau. Vielen Dank! der; düzeltme kabul edilmiştir.",
+            "en": "Mina says Ja, genau. Vielen Dank!; the correction is accepted.",
+            "de": "Mina sagt Ja, genau. Vielen Dank!; die Korrektur ist bestätigt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Nein, noch einmal.",
+            "Ja, genau.",
+            "Fast."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm",
+          "id": "r7-03"
+        }
+      ]
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "Sayılar 0–100; birler + und + onluk",
+      "en": "Numbers 0–100; units + und + tens",
+      "de": "Zahlen 0–100; Einer + und + Zehner"
+    },
+    {
+      "tr": "haben çekimi ve evet-hayır sorusu",
+      "en": "haben and yes/no questions",
+      "de": "haben und Ja-Nein-Fragen"
+    },
+    {
+      "tr": "Adres ve telefon kalıpları, Sie",
+      "en": "Address and telephone phrases, Sie",
+      "de": "Adress- und Telefonwendungen, Sie"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "comm": "l04",
+    "d04": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-03-progress",
+    "AP-V16-A1-U03-COMM-response",
+    "AP-V16-A1-U03-COMM-objective"
+  ],
+  "turkishReadings": {
+    "Hier ist …": "hiir ist",
+    "Ich habe eine Telefonnummer.": "i(ch₁) haabe ayne telefoon-numır.",
+    "Ich wohne jetzt am Markt 4.": "i(ch₁) voone yetst am markt fiir.",
+    "Ja, genau. Vielen Dank!": "yaa, genau. fiilın dank!",
+    "Können Sie das bitte wiederholen?": "könın zii das bite viidırhoolın?",
+    "Meine Nummer beginnt mit 0176.": "mayne numır begint mit nul ayns ziibın zeks.",
+    "Meine Nummer ist …": "mayne numır ist",
+    "Null, eins, fünf, sieben.": "nul, ayns, fünf, ziibın.",
+    "Sie haben": "zii haabın",
+    "Spreche ich mit …?": "şpre(ch₁)e i(ch₁) mit?",
+    "Wie ist Ihre Telefonnummer?": "vii ist iire telefoon-numır?",
+    "Wo wohnen Sie?": "voo voonın zii?",
+    "acht": "a(ch₂)t",
+    "achtzehn": "a(ch₂)t-tseen",
+    "achtzig": "a(ch₂)t-tsi(ch₁)",
+    "beginnt mit": "begint mit",
+    "das Formular / die Formulare": "das formular / dii formulare",
+    "der Kontakt / die Kontakte": "deer kontakt / dii kontakte",
+    "der Name / die Namen": "deer naame / dii naamın",
+    "der Wohnort / die Wohnorte": "deer voon-ort / dii voon-orte",
+    "die Adresse / die Adressen": "dii adrese / dii adresın",
+    "die Hausnummer / die Hausnummern": "dii hausnumır / dii hausnumırn",
+    "die Nachricht / die Nachrichten": "dii naa(ch₂)ri(ch₁)t / dii naa(ch₂)ri(ch₁)tın",
+    "die Nummer / die Nummern": "dii numır / dii numırn",
+    "die Postleitzahl / die Postleitzahlen": "dii postlayttsaal / dii postlayttsaalın",
+    "die Straße / die Straßen": "dii ştraase / dii ştraasın",
+    "die Telefonnummer / die Telefonnummern": "dii telefoon-numır / dii telefoon-numırn",
+    "die Ziffer / die Ziffern": "dii tsifır / dii tsifırn",
+    "die letzten drei Zahlen": "dii letstın dray tsaalın",
+    "drei": "dray",
+    "dreiundzwanzig": "dray-unt-tsvantsi(ch₁)",
+    "dreizehn": "dray-tseen",
+    "dreißig": "draysi(ch₁)",
+    "du hast": "duu hast",
+    "eins": "ayns",
+    "elf": "elf",
+    "er/sie hat": "eer/zii hat",
+    "falsch": "falş",
+    "fast": "fast",
+    "fünf": "fünf",
+    "fünfzehn": "fünf-tseen",
+    "fünfzig": "fünftsi(ch₁)",
+    "genau": "genau",
+    "hundert": "hundırt",
+    "ich habe": "i(ch₁) haabe",
+    "ich wohne": "i(ch₁) voone",
+    "ihr habt": "iir hapt",
+    "jetzt": "yetst",
+    "langsam": "langzaam",
+    "neu": "noy",
+    "neun": "noyn",
+    "neunzehn": "noyn-tseen",
+    "neunzig": "noyntsi(ch₁)",
+    "noch": "no(ch₂)",
+    "null": "nul",
+    "prüfen": "prüüfın",
+    "richtig": "ri(ch₁)ti(ch₁)",
+    "sechs": "zeks",
+    "sechzehn": "ze(ch₁)-tseen",
+    "sechzig": "ze(ch₁)tsi(ch₁)",
+    "sieben": "ziibın",
+    "siebenundvierzig": "ziibın-unt-fiirtsi(ch₁)",
+    "siebzehn": "ziip-tseen",
+    "siebzig": "ziip-tsi(ch₁)",
+    "vier": "fiir",
+    "vierzehn": "fiir-tseen",
+    "vierzig": "fiirtsi(ch₁)",
+    "wiederholen": "viidırhoolın",
+    "wir haben": "viir haabın",
+    "zehn": "tseen",
+    "zwanzig": "tsvantsi(ch₁)",
+    "zwei": "tsvay",
+    "zwölf": "tsvölf"
+  }
+}
