@@ -16,6 +16,11 @@ for(const lang of ['tr','en','de']){
  assert.equal((html.match(/<h1\b/g)||[]).length,1,lang+' one H1');
  assert.ok(!/<meta[^>]+content="[^"]*noindex/i.test(html),lang+' indexed homepage');
  for(const m of html.matchAll(/<a\b[^>]*data-tr-only="1"[^>]*>/g))assert.ok(m[0].includes('hreflang="tr"')&&m[0].includes('/gunluk-almanca/'),lang+' unlabeled Turkish-only link');
+ const learn=html.slice(html.indexOf('id="learn"'),html.indexOf('id="life"'));
+ const academyLabels={tr:'Almanca öğrenmeye başla',en:'Start learning German',de:'Deutsch lernen'};
+ assert.ok(learn.includes('<a class="button navy" href="'+prefix+'/almanca/">'+academyLabels[lang]+'</a>'),lang+' home academy CTA must point to localized academy');
+ assert.ok(fs.existsSync((prefix?prefix.slice(1)+'/':'')+'almanca/index.html'),lang+' academy target missing');
+ assert.ok(!learn.includes('href="/gunluk-almanca/"'),lang+' outdated home German course CTA');
  const hubs=html.slice(html.indexOf('id="topics"'),html.indexOf('id="learn"'));
  for(const slug of ['goc-kariyer','is-gelir','yerlesim','aile-cocuk','finans','sigorta','vatandaslik','saglik-sigortasi','vergi','mobilite-arac'])assert.ok(hubs.includes('href="'+prefix+'/'+slug+'/"'),lang+' hub missing: '+slug);
 }
