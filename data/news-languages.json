@@ -6397,6 +6397,181 @@
         "description": "Kita-Qualitätsreform: Der Bundestag beschloss das Gesetz am 12. November 2026, der Bundesrat rief am 20. November den Vermittlungsausschuss an.",
         "category": "Politik und Zeitgeschehen"
       }
+    },
+    "inflation-kasim-2026-on-veri": {
+      "format": "report",
+      "published": "2026-11-30",
+      "sourceDate": "2026-11-30",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
+      "sourceName": "Destatis",
+      "legalStatus": "official_statistics",
+      "reviewBy": "2026-12-10",
+      "additionalSources": [
+        {
+          "name": "Destatis – English release",
+          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Destatis – Persönlicher Inflationsrechner",
+          "url": "https://service.destatis.de/inflationsrechner/",
+          "date": "2026-11-30",
+          "dateType": "checked"
+        }
+      ],
+      "tr": {
+        "title": "Almanya’da kasım enflasyonu yavaşladı: Enerji fiyatları hâlâ belirgin yüksek",
+        "description": "Destatis’in geçici verilerine göre kasımda yıllık enflasyon yüzde 2,6; enerji fiyatlarındaki yıllık artış yüzde 9,6 oldu.",
+        "heading": "Fiyat artışı yavaşlarken aile bütçeleri neden farklı etkileniyor?",
+        "paragraphs": [
+          "Almanya Federal İstatistik Dairesi 30 Kasım’da kasım ayının ilk tüketici fiyatı tahminini yayımladı. Yıllık enflasyon ekimdeki yüzde 2,8’den yüzde 2,6’ya geriledi. Tüketici fiyat endeksi bir önceki aya göre ise yüzde 0,5 düştü. Bunlar kesin değil, öncü veriler.",
+          "Enerji kaleminde yıllık artış eylülde yüzde 15,1, ekimde yüzde 12,7 ve kasımda tahminen yüzde 9,6 oldu. Bu gerileme enerji fiyat artışının yavaşladığını gösterir; enerjinin bir yıl önceye göre ucuzladığı anlamına gelmez.",
+          "Gıda fiyatlarının bir yıl öncesine göre yüzde 0,8, hizmetlerin yüzde 2,6 arttığı tahmin ediliyor. Gıda ve enerji dışarıda bırakıldığında hesaplanan çekirdek enflasyon ise yüzde 2,2. Bu göstergeler, fiyat baskısının farklı harcama kalemlerinde aynı ölçüde hissedilmediğini anlatıyor.",
+          "Haneler için önemli ayrım, ülke ortalaması ile kişisel harcama sepetidir. Isınma, yakıt, kira ve gıdaya ayrılan pay farklıysa hissedilen enflasyon da değişebilir. Destatis’in kişisel enflasyon hesaplayıcısı, aylık harcamaların dağılımına göre bu farkı incelemeye yardımcı olur.",
+          "Kesin kasım sonuçlarının 10 Aralık 2026’da yayımlanması planlanıyor. O tarihe kadar bu rakamları geçici kabul etmek, kişisel fiyat artışlarını ise faturalar ve aynı ürünlerin karşılaştırılabilir fiyatları üzerinden izlemek daha doğru olacaktır."
+        ],
+        "category": "Ekonomi ve cüzdan"
+      },
+      "en": {
+        "title": "German inflation slowed in November, but energy prices remain markedly higher",
+        "description": "Destatis provisional figures put annual inflation at 2.6 percent in November and annual energy price growth at 9.6 percent.",
+        "heading": "Why households can experience slowing inflation differently",
+        "paragraphs": [
+          "Germany’s Federal Statistical Office released its first November consumer price estimate on 30 November. Annual inflation fell from 2.8 percent in October to 2.6 percent. The consumer price index also declined by 0.5 percent from the previous month. These figures are provisional, not final.",
+          "Energy prices were 15.1 percent higher year on year in September, 12.7 percent higher in October and an estimated 9.6 percent higher in November. This indicates a slower rise in energy prices, not cheaper energy than a year ago.",
+          "Food prices are estimated to have risen 0.8 percent year on year, and services 2.6 percent. Core inflation, which excludes food and energy, is estimated at 2.2 percent. These measures illustrate how price pressures differ between spending categories.",
+          "For households, it is important to distinguish the national average from their own spending basket. If heating, fuel, rent and food account for different shares of expenditure, experienced inflation may differ too. Destatis’s personal inflation calculator can help examine that difference using the distribution of monthly spending.",
+          "Final November figures are scheduled for 10 December 2026. Until then, treat the estimates as provisional and monitor personal price changes through bills and comparable prices for the same products."
+        ],
+        "category": "Economy and money"
+      },
+      "de": {
+        "title": "Inflation in Deutschland sinkt im November, Energie bleibt deutlich teurer",
+        "description": "Nach vorläufigen Destatis-Daten liegt die Jahresteuerung im November bei 2,6 Prozent, bei Energie bei 9,6 Prozent.",
+        "heading": "Warum Haushalte die nachlassende Teuerung unterschiedlich spüren",
+        "paragraphs": [
+          "Das Statistische Bundesamt veröffentlichte am 30. November seine erste Schätzung zur Preisentwicklung im November. Die jährliche Inflationsrate sank von 2,8 Prozent im Oktober auf 2,6 Prozent. Der Verbraucherpreisindex lag zudem 0,5 Prozent unter dem Vormonat. Die Werte sind noch vorläufig.",
+          "Die Energiepreise lagen im September um 15,1 Prozent, im Oktober um 12,7 Prozent und im November voraussichtlich um 9,6 Prozent über dem jeweiligen Vorjahresmonat. Die Energie verteuert sich also langsamer, ist aber nicht günstiger als vor einem Jahr.",
+          "Nahrungsmittel kosteten voraussichtlich 0,8 Prozent mehr als im Vorjahresmonat, Dienstleistungen 2,6 Prozent mehr. Die Kerninflation ohne Nahrungsmittel und Energie wird auf 2,2 Prozent geschätzt. Die Kennzahlen verdeutlichen, dass sich der Preisdruck je nach Ausgabenbereich unterscheidet.",
+          "Für Haushalte zählt die Unterscheidung zwischen dem bundesweiten Durchschnitt und dem eigenen Warenkorb. Wer andere Anteile für Heizung, Kraftstoff, Miete und Lebensmittel ausgibt, kann eine andere Teuerung erleben. Mit dem persönlichen Inflationsrechner von Destatis lässt sich der Unterschied anhand der monatlichen Ausgabenverteilung untersuchen.",
+          "Die endgültigen Novemberzahlen sollen am 10. Dezember 2026 erscheinen. Bis dahin sind diese Angaben als vorläufig zu betrachten; persönliche Preisentwicklungen lassen sich anhand von Rechnungen und vergleichbaren Preisen derselben Produkte verfolgen."
+        ],
+        "category": "Wirtschaft und Geld"
+      }
+    },
+    "trier-noel-pazari-guvenlik-2026-11-30": {
+      "format": "report",
+      "published": "2026-11-30",
+      "sourceDate": "2026-11-30",
+      "source": "https://www.presseportal.de/blaulicht/pm/117701/6400950",
+      "sourceName": "Polizeipräsidium Trier",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-02",
+      "city": "Trier",
+      "state": "Rheinland-Pfalz",
+      "additionalSources": [
+        {
+          "name": "Stadt Trier – Aktuelle Lage",
+          "url": "https://www.trier.de/notfall",
+          "date": "2026-11-30"
+        }
+      ],
+      "tr": {
+        "title": "Trier’de güvenlik alarmı kaldırıldı: Polis şüpheliyi yakaladı",
+        "description": "30 Kasım’da geçici olarak kapatılan Noel pazarı için polis akşam yeniden açılma olanağını duyurdu; belediye hizmetleri 1 Aralık’ta normale dönecek.",
+        "heading": "Saatler süren tedbirlerin ardından son resmî durum",
+        "paragraphs": [
+          "Rheinland-Pfalz eyaletindeki Trier’de 30 Kasım Pazartesi günü polis, sabah alınan güvenlik bilgileri üzerine şehir merkezindeki önlemleri artırdı. Noel pazarı geçici olarak kapatılırken belediye de kalabalıkların önlenmesi için bazı kurum ve etkinlikleri durdurdu.",
+          "Trier Emniyet Müdürlüğü saat 17.29’daki açıklamasında bir şüphelinin geçici olarak gözaltına alındığını ve soruşturmanın sürdüğünü bildirdi. Olası motivasyon ve olayın arka planı henüz araştırılıyor; bu nedenle kesinleşmemiş iddialardan sonuç çıkarmamak önemli.",
+          "Belediyenin saat 17.35 güncellemesinde şehir merkezindeki güvenlik uyarısının kaldırıldığı açıklandı. Polis, tüm tedbirlerin tamamlanmasından sonra Noel pazarının yaklaşık saat 18.00’den itibaren yeniden açılabileceğini belirtti. Pazarın fiilî çalışma saatleri için organizatörün son duyurusunu kontrol etmek gerekiyor.",
+          "Gün içinde iptal edilen belediye randevuları nedeniyle işlem yapamayanlar için de yeni bilgi var: Trier Belediyesi, 1 Aralık Salı günü normal mesai düzenine dönüleceğini ve iptal edilen vatandaş hizmetleri (Bürgeramt) ile araç tescil randevuları için yeni tarih önerisinin e-postayla iletileceğini bildirdi.",
+          "Trier’e gidecek ziyaretçiler güncel belediye ve polis açıklamalarını esas almalı. Bu haber, 30 Kasım akşamı teyit edilen durumu yansıtır; soruşturma sonucu veya gelecekteki güvenlik değerlendirmesi hakkında kesin hüküm içermez."
+        ],
+        "category": "Asayiş ve güvenlik"
+      },
+      "en": {
+        "title": "Trier security alert lifted after police detain a suspect",
+        "description": "Police announced that the Christmas market, temporarily closed on 30 November, could reopen in the evening; municipal services will return to normal on 1 December.",
+        "heading": "The latest official situation after hours of precautions",
+        "paragraphs": [
+          "In Trier in Rhineland-Palatinate, police increased security measures in the city centre on Monday, 30 November, after receiving information about a potential threat in the morning. The Christmas market was temporarily closed, and the municipality suspended some services and events to limit crowds.",
+          "In a statement at 17:29, Trier police confirmed the provisional detention of a suspect and said investigations were continuing. The possible motive and circumstances remain under investigation; unconfirmed allegations should not be treated as established facts.",
+          "The municipality announced at 17:35 that the city-centre security alert had been lifted. Police said the Christmas market could reopen from approximately 18:00 once all police measures were completed. Visitors should check the organiser’s latest announcement for actual opening hours.",
+          "There is also an update for people whose municipal appointments were cancelled during the day: Trier announced it would resume normal operations on Tuesday, 1 December, and email a replacement appointment proposal to people affected by cancellations at the citizen services and vehicle registration offices.",
+          "Visitors to Trier should follow the latest municipal and police announcements. This article reflects the confirmed situation on the evening of 30 November; it makes no definitive claim about the outcome of the investigation or future security assessments."
+        ],
+        "category": "Crime and safety"
+      },
+      "de": {
+        "title": "Gefährdungslage in Trier aufgehoben: Polizei nimmt Verdächtigen fest",
+        "description": "Der am 30. November vorübergehend geschlossene Weihnachtsmarkt sollte laut Polizei abends wieder öffnen können; die Stadtverwaltung nimmt am 1. Dezember den Normalbetrieb auf.",
+        "heading": "Der bestätigte Stand nach stundenlangen Sicherheitsmaßnahmen",
+        "paragraphs": [
+          "In Trier in Rheinland-Pfalz verstärkte die Polizei am Montag, 30. November, ihre Sicherheitsmaßnahmen in der Innenstadt, nachdem am Morgen Informationen zu einer möglichen Gefährdung eingegangen waren. Der Weihnachtsmarkt wurde zeitweise geschlossen, die Stadt setzte einige Angebote und Veranstaltungen aus, um Menschenansammlungen zu vermeiden.",
+          "Um 17.29 Uhr bestätigte das Polizeipräsidium Trier die vorläufige Festnahme eines Verdächtigen und teilte mit, dass die Ermittlungen weiterlaufen. Motiv und Hintergründe werden noch untersucht; unbestätigte Behauptungen sind deshalb nicht als erwiesene Tatsachen zu behandeln.",
+          "Um 17.35 Uhr meldete die Stadt, dass die Gefährdungslage in der Innenstadt aufgehoben sei. Die Polizei erklärte, der Weihnachtsmarkt könne nach Abschluss aller Maßnahmen ab etwa 18 Uhr wieder öffnen. Für die tatsächlichen Öffnungszeiten sollten Besucher die aktuelle Mitteilung des Veranstalters beachten.",
+          "Auch für Personen mit ausgefallenen Verwaltungsterminen gibt es neue Informationen: Die Stadt Trier nimmt am Dienstag, 1. Dezember, den Normalbetrieb wieder auf. Betroffene, deren Termine beim Bürgeramt oder bei der Kfz-Zulassung abgesagt wurden, erhalten einen neuen Terminvorschlag per E-Mail.",
+          "Wer Trier besuchen möchte, sollte die aktuellen Informationen der Stadt und Polizei beachten. Der Artikel gibt den am Abend des 30. November bestätigten Stand wieder; er enthält keine abschließende Aussage zum Ermittlungsergebnis oder zu künftigen Sicherheitsbewertungen."
+        ],
+        "category": "Polizei und Sicherheit"
+      }
+    },
+    "deutscher-lehrkraeftepreis-2026-11-30": {
+      "format": "report",
+      "published": "2026-11-30",
+      "sourceDate": "2026-11-30",
+      "source": "https://www.presseportal.de/pm/74416/6400670",
+      "sourceName": "Deutscher Lehrkräftepreis",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-10",
+      "city": "Berlin",
+      "state": "Berlin",
+      "additionalSources": [
+        {
+          "name": "Berliner Senatsverwaltung – Schweizerhof-Grundschule",
+          "url": "https://www.berlin.de/sen/bjf/service/presse/pressearchiv-2026/pressemitteilung.1745339.php",
+          "date": "2026-11-30"
+        }
+      ],
+      "tr": {
+        "title": "Almanya Öğretmen Ödülleri 2026: Yenilikçi sınıflara ve örnek eğitimcilere ödül",
+        "description": "Berlin’de 30 Kasım’da düzenlenen törende 21 ödül verildi; yeni ilkokul kategorisinin birincisi Schweizerhof-Grundschule’nin projesi oldu.",
+        "heading": "Ödüller sınıf içindeki farklı öğrenme yollarını görünür kılıyor",
+        "paragraphs": [
+          "Almanya'nın öğretmen ve okul yönetimlerini onurlandıran Deutscher Lehrkräftepreis ödülleri 30 Kasım’da Berlin’de açıklandı. Heraeus Bildungsstiftung ile Deutscher Philologenverband tarafından düzenlenen yarışmada 10 öğretmen, 8 öğretmen ekibi ve 3 okul yönetimine ödül verildi. Kazananlar 11 eyalet ve bir yurt dışı okulunu kapsıyor.",
+          "Bu yıl ilk kez verilen güçlü ilkokul kategorisinde birincilik Berlin-Zehlendorf’taki Schweizerhof-Grundschule’ye gitti. Caroline Frey, Annekatrin Krämer ve Jessica Sottrell'in geliştirdiği Raketenklasse projesi, üçüncü sınıfta bireysel öğrenme temposunu disiplinler arası projelerle bir araya getiriyor.",
+          "Berlin eğitim yönetiminin açıklamasına göre projede Almanca ve matematikte çocukların kendi hızlarında ilerlemelerine olanak tanınıyor. Uzay, hayvanlar ve su gibi konular üzerinden dersler ilişkilendiriliyor; farklı çalışma ve dinlenme alanları da öğrenme düzenini destekliyor.",
+          "İlkokul kategorisinde NRW’nin Ense kentindeki Fürstenbergschule, bilimsel araştırma günleriyle ikinci; Hessen’deki Schuldorf Bergstraße, çocuk şehri projesiyle üçüncü oldu. Çevre ve sürdürülebilirlik ile medya ve demokrasi alanlarında da özel ödüller verildi.",
+          "Aileler için bu haber bir okul sıralaması değil, farklı öğretim yaklaşımlarının görülebileceği bir örnekler dizisi. Ödül alan projelerin açıklamalarını incelemek, kendi okulundaki proje tabanlı öğrenme, bireysel destek ve temel becerilerin geliştirilmesi hakkında öğretmenlerle konuşmak için iyi bir başlangıç olabilir."
+        ],
+        "category": "İyi Haberler"
+      },
+      "en": {
+        "title": "German Teachers’ Award 2026 honours innovative classrooms and outstanding educators",
+        "description": "At the Berlin ceremony on 30 November, 21 awards were presented; Schweizerhof primary school won the new primary-school category.",
+        "heading": "The awards highlight different approaches to learning in the classroom",
+        "paragraphs": [
+          "Germany’s Deutscher Lehrkräftepreis, which recognises teachers and school leadership, was awarded in Berlin on 30 November. The competition run by the Heraeus Bildungsstiftung and the German Philologists Association honoured 10 teachers, 8 teacher teams and 3 school leadership groups. Winners came from 11 federal states and one school abroad.",
+          "First prize in the newly introduced strong primary school category went to Schweizerhof primary school in Berlin-Zehlendorf. Caroline Frey, Annekatrin Krämer and Jessica Sottrell developed the Raketenklasse project, combining individual learning pace with cross-curricular projects in the third school year.",
+          "According to Berlin’s education authority, children can progress at their own pace in German and mathematics. Projects on subjects such as space, animals and water connect different lessons, while varied work and quiet spaces support the learning environment.",
+          "In the primary-school category, Fürstenbergschule in Ense, North Rhine-Westphalia, came second with science exploration days, and Schuldorf Bergstraße in Hesse came third with a children’s town project. Special prizes also recognised work on the environment and sustainability, and on media and democracy.",
+          "For families, the news is not a school ranking but a collection of examples of different teaching approaches. Exploring the winning projects can be a starting point for conversations with teachers at your own school about project-based learning, individual support and developing fundamental skills."
+        ],
+        "category": "Good news"
+      },
+      "de": {
+        "title": "Deutscher Lehrkräftepreis 2026 würdigt innovative Klassen und engagierte Pädagogen",
+        "description": "Bei der Verleihung am 30. November in Berlin gab es 21 Auszeichnungen; die Schweizerhof-Grundschule gewann die neue Grundschulkategorie.",
+        "heading": "Auszeichnungen machen unterschiedliche Lernwege im Unterricht sichtbar",
+        "paragraphs": [
+          "Der Deutsche Lehrkräftepreis für Lehrkräfte und Schulleitungen wurde am 30. November in Berlin verliehen. Beim Wettbewerb der Heraeus Bildungsstiftung und des Deutschen Philologenverbands wurden 10 Lehrkräfte, 8 Lehrkräfteteams und 3 Schulleitungen gewürdigt. Die Ausgezeichneten kommen aus 11 Bundesländern und einer Auslandsschule.",
+          "Den ersten Preis in der neu eingeführten Kategorie Starke Grundschule erhielt die Schweizerhof-Grundschule in Berlin-Zehlendorf. Das Projekt Raketenklasse von Caroline Frey, Annekatrin Krämer und Jessica Sottrell verbindet in der dritten Jahrgangsstufe individuelle Lerngeschwindigkeit mit fächerübergreifender Projektarbeit.",
+          "Nach Angaben der Berliner Bildungsverwaltung können die Kinder in Deutsch und Mathematik in ihrem eigenen Tempo vorankommen. Projekte etwa zu Weltraum, Tieren und Wasser verknüpfen verschiedene Unterrichtsfächer; unterschiedliche Arbeits- und Rückzugsbereiche unterstützen das Lernen.",
+          "In der Grundschulkategorie erreichte die Fürstenbergschule in Ense, Nordrhein-Westfalen, mit Forschertagen den zweiten Platz; das Schuldorf Bergstraße in Hessen erhielt für sein Kinderstadt-Projekt den dritten Preis. Sonderpreise würdigten zudem Arbeiten zu Umwelt und Nachhaltigkeit sowie zu Medien und Demokratie.",
+          "Für Familien ist diese Nachricht keine Rangliste von Schulen, sondern eine Sammlung unterschiedlicher Unterrichtsbeispiele. Die ausgezeichneten Projekte können einen Ausgangspunkt für Gespräche mit Lehrkräften der eigenen Schule über Projektlernen, individuelle Förderung und die Entwicklung grundlegender Kompetenzen bieten."
+        ],
+        "category": "Gute Nachrichten"
+      }
     }
   },
   "revisions": {
