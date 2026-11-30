@@ -153,10 +153,13 @@ assert.equal(actual.length,snapshot4.exerciseCount);
 assert.deepEqual(actual.map(q=>q.id),snapshot4.exerciseIds);
 const reconstructed=structuredClone(ref),allowed=snapshot4.allowed;
 const approved={'l03-e08':'Ich bin aus der Türkei.','l04-e08':'Ich verstehe das nicht.','l04-e09':'Bitte sprechen Sie langsamer.','test-11':'Ich kann ein bisschen Deutsch.'};
+// Independent review approved six additional translation variants (five items).
+const additional={'l04-e08':['Das verstehe ich nicht.'],'l04-e09':['Sprechen Sie bitte langsamer.','Können Sie bitte langsamer sprechen?'],'l06-e06':['Ich lebe in Bonn.'],'r1-04':['Bitte wiederholen Sie das.'],'r7-03':['Ich bin aus Polen.']};
 for(const q of all(reconstructed)){
  if(q.options){assert.equal(q.optionIds.length,q.options.length);assert.equal(new Set(q.optionIds).size,q.options.length);assert.deepEqual(q.legacyOptionIds,q.optionIds);}
  assert.ok(q.errorTag);
  delete q.optionIds;delete q.legacyOptionIds;delete q.errorTag;
+ if(additional[q.id]){const variants=additional[q.id];assert.equal(q.type,'translate');assert.deepEqual(q.answer.slice(-variants.length),variants);for(const variant of variants)assert.ok(isCorrect(q,variant),q.id+' '+variant);q.answer.splice(-variants.length);}
  if(approved[q.id]){assert.equal(q.answer.at(-1),approved[q.id]);assert.ok(isCorrect(q,approved[q.id]));q.answer.pop();}
  if(q.id==='l05-e03'){assert.ok(q.feedback.tr.includes('Kairo')&&q.feedback.tr.includes('Cairo'));assert.ok(q.feedbackOnCorrect);delete q.feedbackOnCorrect;q.feedback=allowed[q.id].oldFeedback;assert.ok(isCorrect(q,'Kairo')&&isCorrect(q,'Cairo'));}
 }
@@ -175,5 +178,5 @@ const migrated=migrateV1({version:1,answers:{'start-q':{value:0,checked:true,cor
 assert.equal(migrated.answers['start-q'].value,'yes');assert.equal(choice.optionIds[1],'yes');assert.ok(isCorrect(choice,'yes'));assert.equal(migrated.legacyUnknown['start-q'],true);
 assert.ok(!validAnswer(choice,'missing'));assert.ok(!isCorrect({type:'short',answer:['Köln']},'Koln'));
 for(const day of [1,3,7])assert.equal(dueDate('2026-10-01T12:00:00',day).getDate(),1+day);
-console.log('PASS Package 4 content diff: all 90 IDs/order, full data SHA-256 after reversing only 4 approved answer appends, Kairo note, and assessment metadata; 87 P3 original questions and all audio metadata also unchanged.');
+console.log('PASS Package 4 content diff: all 90 IDs/order, full data SHA-256 after reversing only 4 Package 4 + 6 independently reviewed answer appends, Kairo note, and assessment metadata; 87 P3 original questions and all audio metadata also unchanged.');
 console.log('PASS stable-option migration after fixture reorder/text edit, accented answer strictness, local calendar dates +1/+3/+7.');

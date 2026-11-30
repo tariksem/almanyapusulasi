@@ -2481,7 +2481,8 @@
           },
           "answer": [
             "Ich verstehe nicht",
-            "Ich verstehe das nicht."
+            "Ich verstehe das nicht.",
+            "Das verstehe ich nicht."
           ],
           "feedback": {
             "tr": "Ich verstehe nicht kalıbı anlamadığınızı söyler; nicht sözcüğünü atarsanız olumsuz anlam kaybolur.",
@@ -2501,7 +2502,9 @@
           "answer": [
             "Langsamer bitte",
             "Langsamer, bitte",
-            "Bitte sprechen Sie langsamer."
+            "Bitte sprechen Sie langsamer.",
+            "Sprechen Sie bitte langsamer.",
+            "Können Sie bitte langsamer sprechen?"
           ],
           "feedback": {
             "tr": "„Langsamer, bitte“ konuşma hızının düşmesini ister; Noch einmal, bitte ise tekrar etme isteğidir.",
@@ -3553,7 +3556,8 @@
             "de": "Formulieren Sie Ihren Wohnort Bonn."
           },
           "answer": [
-            "Ich wohne in Bonn"
+            "Ich wohne in Bonn",
+            "Ich lebe in Bonn."
           ],
           "feedback": {
             "tr": "Bonn’da yaşıyorum ifadesi Ich wohne in Bonn şeklindedir; aus Bonn ise köken bildirir.",
@@ -4502,7 +4506,8 @@
           },
           "answer": [
             "Noch einmal bitte",
-            "Noch einmal, bitte"
+            "Noch einmal, bitte",
+            "Bitte wiederholen Sie das."
           ],
           "feedback": {
             "tr": "„Noch einmal, bitte“ bir kez daha söyleme isteğidir; Langsamer, bitte ise konuşma hızını düşürme isteğidir.",
@@ -4740,7 +4745,8 @@
             "de": "Formulieren Sie die Herkunft aus Polen."
           },
           "answer": [
-            "Ich komme aus Polen"
+            "Ich komme aus Polen",
+            "Ich bin aus Polen."
           ],
           "feedback": {
             "tr": "Ich komme aus Polen Polonya’dan geldiğinizi söyler; bu ülke adında aus der gibi ek bir sözcük gerekmez.",
