@@ -48,7 +48,17 @@ accessible notes/sections when supplied; absence preserves the original layout:
 - `recall[]`: localized/shared short recall items.
 - `blocks[]`: stable `id`, localized/shared `goal`, integer `minutes`,
   `vocab[]`, `example`, `rule`, `exerciseIds[]` belonging to that lesson.
-  Blocks link to original exercises, avoiding duplicate controls/IDs.
+  Full blocks partition the existing exercise list exactly once in its original
+  order. The renderer places the original controls inside each block; there are
+  no duplicate controls or IDs. Incomplete annotations retain the original layout.
+- Optional block fields: localized `title`, `exampleMeaning`; `audioIds[]`
+  partitions existing lesson audio; `extraIndices[]` references existing parallel
+  readings (zero-based). Authored blocks with titles must preserve exercise order,
+  total lesson minutes, no more than six focus items per block, and audio coverage.
+- `firstWinMeaning`: translation of the first German phrase.
+- `referenceGroups[]`: localized title and `words[]` referencing exact DE vocabulary
+  strings; `referenceNote` explains optional lookup material. Lookup entries are
+  removed from the main vocabulary notes, not deleted from the data.
 - `integrationTask`: localized/shared end-of-lesson mini-task.
 
 Audio records: stable id, translated title, absolute site src, seconds, sha256,
@@ -75,7 +85,7 @@ an hour range, and reconstructs the five original V18 aliases and read-only
 notice keys. V2 explicitly supplies this metadata. Schema version does not
 change the progress storage format: `AP-REF-<unitId>-v1` retains answers, checks,
 draft, mistakes, completion date and scheduled reviews. V16/V18/Daily German
-data stay intact. Scoring, redoing, local persistence and early-review behavior
+data stay intact. Block position follows the scroll/fragment and is not stored or required for completion. Scoring, redoing, local persistence and early-review behavior
 are not changed. New reference units use the same runtime.
 
 ## Audio

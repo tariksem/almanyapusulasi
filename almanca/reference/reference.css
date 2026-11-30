@@ -15,3 +15,40 @@
 @media(max-width:760px){.ref-hero{grid-template-columns:1fr;gap:12px}.ref-layout{grid-template-columns:1fr;gap:10px}.ref-sidebar{position:static}.ref-sidebar ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.ref-sidebar a{grid-template-columns:22px minmax(0,1fr) 14px;font-size:.82rem;padding:8px 5px}.ref-vocab{grid-template-columns:1fr}.ref-page{width:calc(100% - 24px)}.ref-section{padding:14px}.ref-question{padding:10px 9px}.ref-section .grammar-table th,.ref-section .grammar-table td{font-size:.85rem;padding:7px}.ref-audio-controls{gap:8px}}
 @media(max-width:360px){.ref-sidebar ol{grid-template-columns:1fr}.ref-hero{padding:16px}}
 .ref-pairs{display:grid;gap:8px;margin:10px 0}.ref-pairs label{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px;align-items:center}.ref-pairs select{width:100%;min-width:0;min-height:44px;border:1px solid #bbc9d8;background:white;border-radius:7px;padding:5px}
+
+/* Progressive disclosure for authored learning blocks only. No changes to the
+   blockless reference lesson or legacy Academy presentation. */
+.ref-structured-lesson .ref-section-head h2,.ref-structured-lesson [id]{scroll-margin-top:calc(var(--academy-shell-height,120px) + 18px)}
+.ref-structured-lesson .ref-recall{background:#f6f8fb;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;margin:12px 0}
+.ref-recall ul{margin:4px 0 4px;padding-inline-start:1.3rem}.ref-recall li+li{margin-top:5px}
+.ref-block-nav{padding:12px 14px;border:1px solid var(--border);border-radius:12px;background:#f9fafb;margin:14px 0 20px}
+.ref-block-nav p{margin:0;display:flex;justify-content:space-between;gap:10px;color:#102a43}
+.ref-block-nav ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:6px;padding:0;margin:10px 0 0;list-style:none}
+.ref-block-nav a{display:flex;align-items:center;min-height:44px;padding:7px 10px;text-decoration:none;border:1px solid var(--border);border-radius:7px;color:#1f4e79;background:#fff;font-weight:600;line-height:1.35}
+.ref-block-nav a[aria-current]{background:#e5edf5;border-color:#1f4e79;box-shadow:inset 3px 0 #1f4e79;color:#102a43}
+.ref-learning-block{margin:18px 0;padding:clamp(12px,2vw,20px);border:1px solid #c6d3e1;border-radius:12px;background:#fff}
+.ref-block-kicker{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#1f4e79;font-weight:700;font-size:.86rem}
+.ref-learning-block h3{margin:7px 0 8px;font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.3}
+.ref-learning-block h4{margin:14px 0 7px;font-size:1rem;color:#102a43}
+.ref-block-goal{margin:0 0 12px;font-weight:600;color:#172033}
+.ref-first-win{padding:12px 14px;border:1px solid #a2c8b7;border-left:4px solid #047857;border-radius:8px;background:#f0f9f4;margin:12px 0}
+.ref-first-win h4{margin:0 0 6px}.ref-first-win p{margin:4px 0}
+.ref-win-phrase{font-size:1.3rem;line-height:1.4;font-weight:750;color:#102a43}
+.ref-block-example{border:1px solid #c6d3e1;background:#f6f8fb;border-radius:8px;padding:12px}
+.ref-block-example .ref-text{font-weight:650;color:#102a43;line-height:1.55;margin:0}
+.ref-block-example p+ p{margin:6px 0 0}
+.ref-block-vocab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:6px;padding:0;margin:6px 0 12px;list-style:none}
+.ref-block-vocab li{padding:8px 10px;border:1px solid var(--border);background:#f9fafb;border-radius:7px;line-height:1.4}
+.ref-block-listen,.ref-lookup,.ref-lesson-notes{border:1px solid var(--border);border-radius:9px;padding:10px 12px;margin:12px 0;background:#f9fafb}
+.ref-learning-block .ref-note h4{margin-top:0}
+.ref-block-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:14px}
+.ref-block-actions a{min-height:44px}
+.ref-integration{border:2px solid #1f4e79;border-radius:12px;padding:14px;margin-top:18px;background:#f9fafb}
+.ref-integration h3{margin-top:0}
+.ref-learning-block:focus,.ref-integration:focus{outline:3px solid #1f4e79;outline-offset:3px}
+@media(max-width:480px){
+ .ref-structured-lesson .ref-block-nav ol,.ref-block-vocab{grid-template-columns:1fr}
+ .ref-learning-block{padding:11px;margin:12px 0}
+ .ref-block-actions a{flex:1;justify-content:center;text-align:center}
+ .ref-block-nav,.ref-first-win{padding:10px}
+}

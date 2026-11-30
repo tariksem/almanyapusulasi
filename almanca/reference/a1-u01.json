@@ -372,7 +372,195 @@
         "class"
       ],
       "extra": [],
-      "id": "l01"
+      "id": "l01",
+      "firstWin": "Guten Tag!",
+      "firstWinMeaning": {
+        "tr": "İyi günler!",
+        "en": "Good day!",
+        "de": "Ein Gruß am Tag."
+      },
+      "recall": [
+        {
+          "tr": "Türkçede sabah ve akşam aynı şekilde mi selam verirsiniz? Henüz Almanca bilmeniz gerekmiyor.",
+          "en": "Do you greet someone the same way in the morning and evening in your language? No German needed yet.",
+          "de": "Grüßen Sie morgens und abends in Ihrer Sprache gleich? Sie brauchen noch kein Deutsch."
+        },
+        {
+          "tr": "Bir görevliyle ve bir arkadaşla konuşmayı düşünün. Hangisinde daha resmî konuşursunuz?",
+          "en": "Think of speaking to an official and a friend. Which situation is more formal?",
+          "de": "Denken Sie an ein Gespräch mit einer Amtsperson und mit einem Freund. Wann sprechen Sie formeller?"
+        }
+      ],
+      "integrationTask": {
+        "tr": "Bir kursa gündüz ilk kez girin. Görevliyi selamlayın, nasıl olduğunu sorun, teşekkür edin ve resmî olarak vedalaşın. Sonra aynı durumu sabah ve bir arkadaşla düşünün. Aşağıdaki üç ölçütle kendinizi kontrol edin.",
+        "en": "Imagine arriving at a course during the day. Greet the staff member, ask how they are, thank them and say goodbye formally. Then imagine the morning and a conversation with a friend. Check yourself using the three criteria below.",
+        "de": "Stellen Sie sich vor, Sie kommen tagsüber zum ersten Mal in einen Kurs. Begrüßen Sie die Kurskraft, fragen Sie nach dem Befinden, danken Sie und verabschieden Sie sich höflich. Denken Sie dann an den Morgen und ein Gespräch mit Freunden. Prüfen Sie sich anhand der drei Kriterien unten."
+      },
+      "blocks": [
+        {
+          "id": "gruss",
+          "title": {
+            "tr": "Günün saatine göre selam",
+            "en": "Greetings by time of day",
+            "de": "Grüßen nach Tageszeit"
+          },
+          "goal": {
+            "tr": "Karşılaşınca uygun selamı söyleyin.",
+            "en": "Say the right greeting when you meet someone.",
+            "de": "Sagen Sie bei einer Begegnung den passenden Gruß."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Hallo — merhaba",
+              "en": "Hallo — hello",
+              "de": "Hallo"
+            },
+            {
+              "tr": "Guten Morgen — günaydın",
+              "en": "Guten Morgen — good morning",
+              "de": "Guten Morgen"
+            },
+            {
+              "tr": "Guten Tag — iyi günler",
+              "en": "Guten Tag — good day",
+              "de": "Guten Tag"
+            },
+            {
+              "tr": "Guten Abend — iyi akşamlar",
+              "en": "Guten Abend — good evening",
+              "de": "Guten Abend"
+            }
+          ],
+          "example": "Guten Tag!\nGuten Tag!",
+          "exampleMeaning": {
+            "tr": "Önce iki kişinin selamını sesli söyleyin. Sınıf kaydında sabah selamını da duyacaksınız.",
+            "en": "Say both greetings aloud first. In the class recording you will also hear a morning greeting.",
+            "de": "Sprechen Sie zuerst beide Grüße laut. In der Kursaufnahme hören Sie auch einen Morgengruß."
+          },
+          "rule": {
+            "tr": "Türkçedeki günaydın ve iyi akşamlar gibi, selamı günün saatine göre seçin: sabah Guten Morgen, gündüz Guten Tag, akşam Guten Abend. Bu ifadeleri tek parça öğrenin.",
+            "en": "As with “good morning” and “good evening”, choose by time of day. Learn each greeting as one phrase.",
+            "de": "Wählen Sie den Gruß nach Tageszeit: morgens Guten Morgen, tagsüber Guten Tag, abends Guten Abend. Lernen Sie die Wendungen als Ganzes."
+          },
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ],
+          "audioIds": [
+            "class"
+          ]
+        },
+        {
+          "id": "kurzgespraech",
+          "title": {
+            "tr": "Kısa sohbet ve veda",
+            "en": "A short exchange and farewell",
+            "de": "Kurzes Gespräch und Abschied"
+          },
+          "goal": {
+            "tr": "Birinin nasıl olduğunu sorup kısa yanıt verin.",
+            "en": "Ask how someone is and answer briefly.",
+            "de": "Fragen Sie nach dem Befinden und antworten Sie kurz."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Wie geht es Ihnen? — nasılsınız?",
+              "en": "Wie geht es Ihnen? — how are you?",
+              "de": "Wie geht es Ihnen?"
+            },
+            {
+              "tr": "Danke, gut. Und Ihnen? — teşekkürler, iyiyim. Ya siz?",
+              "en": "Danke, gut. Und Ihnen? — fine, thank you. And you?",
+              "de": "Danke, gut. Und Ihnen?"
+            },
+            {
+              "tr": "Auf Wiedersehen — görüşmek üzere",
+              "en": "Auf Wiedersehen — formal goodbye",
+              "de": "Auf Wiedersehen"
+            },
+            {
+              "tr": "Bis morgen — yarın görüşürüz",
+              "en": "Bis morgen — see you tomorrow",
+              "de": "Bis morgen"
+            },
+            {
+              "tr": "Tschüss — hoşça kal",
+              "en": "Tschüss — bye",
+              "de": "Tschüss"
+            }
+          ],
+          "example": "Wie geht es Ihnen?\nDanke, gut. Und Ihnen?\nAuf Wiedersehen!",
+          "exampleMeaning": {
+            "tr": "Nasılsınız? — Teşekkürler, iyiyim. Ya siz? — Görüşmek üzere. Tek başınıza iki rolü de okuyun.",
+            "en": "How are you? — Fine, thank you. And you? — Goodbye. Read both roles aloud.",
+            "de": "Lesen Sie die beiden Rollen laut und wechseln Sie ab."
+          },
+          "rule": {
+            "tr": "Türkçedeki “siz” gibi resmî bir kalıp seçin. Wie geht es Ihnen? ve Und Ihnen? ifadelerinde Ihnen sözcüğünü değiştirmeden söyleyin; ayrılırken Auf Wiedersehen kullanın, arkadaşla Tschüss veya Bis morgen diyebilirsiniz.",
+            "en": "Use a formal phrase with Ihnen, like polite address in Turkish. Keep it unchanged in both phrases; use Auf Wiedersehen formally, Tschüss or Bis morgen with friends.",
+            "de": "Verwenden Sie die feste höfliche Form Ihnen in beiden Wendungen. Beim Abschied passt Auf Wiedersehen im formellen Gespräch, Tschüss oder Bis morgen unter Freunden."
+          },
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04",
+            "l01-e05",
+            "l01-e06"
+          ],
+          "audioIds": [
+            "old-d01"
+          ]
+        },
+        {
+          "id": "hoeflich",
+          "title": {
+            "tr": "Rica, teşekkür, dikkat çekme",
+            "en": "Asking, thanking and getting attention",
+            "de": "Bitte, Danke und Aufmerksamkeit"
+          },
+          "goal": {
+            "tr": "Günlük nezaket ifadelerini yerinde söyleyin.",
+            "en": "Use everyday polite expressions appropriately.",
+            "de": "Verwenden Sie höfliche Alltagswendungen passend."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Bitte — lütfen / rica ederim",
+              "en": "Bitte — please / you’re welcome",
+              "de": "Bitte"
+            },
+            {
+              "tr": "Danke — teşekkürler",
+              "en": "Danke — thank you",
+              "de": "Danke"
+            },
+            {
+              "tr": "Entschuldigung — pardon / özür dilerim",
+              "en": "Entschuldigung — excuse me / sorry",
+              "de": "Entschuldigung"
+            }
+          ],
+          "example": "Entschuldigung!\nDanke! — Bitte!",
+          "exampleMeaning": {
+            "tr": "Dikkat çekmek: pardon. Teşekkür ve karşılığı: teşekkürler — rica ederim.",
+            "en": "Excuse me. Thank you — you’re welcome.",
+            "de": "Sprechen Sie die Bitte, den Dank und die Antwort laut."
+          },
+          "rule": {
+            "tr": "Türkçede “lütfen” ve “rica ederim” iki ayrı ifadedir; Almancada Bitte ikisinde de kullanılabilir. Danke’ye Bitte ile yanıt verin.",
+            "en": "Turkish uses two different expressions for “please” and “you’re welcome”; German Bitte can be both. Reply to Danke with Bitte.",
+            "de": "Anders als Türkisch kann Deutsch Bitte in beiden Situationen verwenden. Antworten Sie auf Danke mit Bitte."
+          },
+          "exerciseIds": [
+            "l01-e07",
+            "l01-e08",
+            "l01-e09"
+          ],
+          "audioIds": []
+        }
+      ]
     },
     {
       "title": {
@@ -720,7 +908,245 @@
         "friends"
       ],
       "extra": [],
-      "id": "l02"
+      "id": "l02",
+      "firstWin": "Ich heiße Ada.",
+      "firstWinMeaning": {
+        "tr": "Benim adım Ada.",
+        "en": "My name is Ada.",
+        "de": "Sagen Sie Ihren Namen."
+      },
+      "recall": [
+        {
+          "tr": "Bir görevliye gündüz nasıl selam verirsiniz? Sesli söyleyin.",
+          "en": "How do you greet an official during the day? Say it aloud.",
+          "de": "Wie begrüßen Sie tagsüber eine Amtsperson? Sagen Sie es laut."
+        },
+        {
+          "tr": "Danke! karşısında hangi kısa yanıtı verirsiniz?",
+          "en": "What short reply follows Danke?",
+          "de": "Welche kurze Antwort passt auf Danke?"
+        }
+      ],
+      "integrationTask": {
+        "tr": "Kurs görevlisine hayalî ad ve soyadınızı söyleyin; adını resmî olarak sorun. Ardından hayalî bir kurs arkadaşını Das ist … ile tanıtın ve Freut mich ile konuşmayı tamamlayın. Aşağıdaki üç ölçütle kontrol edin.",
+        "en": "Tell a course staff member your fictional first and last name, ask their name formally, introduce a fictional classmate with Das ist … and finish with Freut mich. Use the three criteria below.",
+        "de": "Nennen Sie der Kurskraft einen erfundenen Vor- und Nachnamen. Fragen Sie höflich nach dem Namen, stellen Sie einen erfundenen Kursteilnehmer mit Das ist … vor und schließen Sie mit Freut mich ab. Prüfen Sie die drei Kriterien unten."
+      },
+      "blocks": [
+        {
+          "id": "name",
+          "title": {
+            "tr": "Adınızı söyleyin",
+            "en": "Say your name",
+            "de": "Den Namen nennen"
+          },
+          "goal": {
+            "tr": "İki ayrı ad alanını ayırt edin ve kendinizi tanıtın.",
+            "en": "Distinguish first and last name and introduce yourself.",
+            "de": "Unterscheiden Sie Vor- und Nachname und stellen Sie sich vor."
+          },
+          "minutes": 8,
+          "vocab": [
+            {
+              "tr": "ich — ben",
+              "en": "ich — I",
+              "de": "ich"
+            },
+            {
+              "tr": "Ich bin … — Ben …",
+              "en": "Ich bin … — I am …",
+              "de": "Ich bin …"
+            },
+            {
+              "tr": "Ich heiße … — Benim adım …",
+              "en": "Ich heiße … — my name is …",
+              "de": "Ich heiße …"
+            },
+            {
+              "tr": "Vorname — ad",
+              "en": "Vorname — first name",
+              "de": "Vorname"
+            },
+            {
+              "tr": "Nachname — soyad",
+              "en": "Nachname — last name",
+              "de": "Nachname"
+            }
+          ],
+          "example": "Ich bin Ada.\nIch heiße Ada Demir.",
+          "exampleMeaning": {
+            "tr": "Ben Ada’yım. Benim adım Ada Demir. Kendi hayalî adınızı yerleştirin.",
+            "en": "I am Ada. My name is Ada Demir. Substitute a fictional name.",
+            "de": "Setzen Sie einen erfundenen eigenen Namen ein."
+          },
+          "rule": {
+            "tr": "Türkçede “Ada’yım” deriz; Almancada ich’den sonra bin veya heiße gelir. Ich bin ve Ich heiße kalıplarını bir bütün olarak öğrenin.",
+            "en": "In Turkish “I am Ada” can be one word; German uses ich followed by bin or heiße. Learn these two chunks.",
+            "de": "Im Türkischen kann Ada’yım ein Wort sein. Im Deutschen stehen nach ich die Formen bin oder heiße. Lernen Sie die Wendungen als Ganzes."
+          },
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02",
+            "l02-e03"
+          ],
+          "audioIds": [
+            "old-d02"
+          ]
+        },
+        {
+          "id": "anrede",
+          "title": {
+            "tr": "Adı resmî veya arkadaşça sorun",
+            "en": "Ask a name formally or informally",
+            "de": "Höflich oder vertraut nach dem Namen fragen"
+          },
+          "goal": {
+            "tr": "Sie ve du ile doğru kalıbı seçin.",
+            "en": "Choose the right phrase with Sie or du.",
+            "de": "Wählen Sie die passende Wendung mit Sie oder du."
+          },
+          "minutes": 8,
+          "vocab": [
+            {
+              "tr": "Sie — siz (resmî)",
+              "en": "Sie — you (formal)",
+              "de": "Sie"
+            },
+            {
+              "tr": "du — sen",
+              "en": "du — you (informal)",
+              "de": "du"
+            },
+            {
+              "tr": "Wie heißen Sie? — Adınız nedir?",
+              "en": "Wie heißen Sie? — What is your name? (formal)",
+              "de": "Wie heißen Sie?"
+            },
+            {
+              "tr": "Wie heißt du? — Adın ne?",
+              "en": "Wie heißt du? — What is your name? (informal)",
+              "de": "Wie heißt du?"
+            }
+          ],
+          "example": "Wie heißen Sie? — Ich heiße Ada Demir.\nWie heißt du? — Ich heiße Nora.",
+          "exampleMeaning": {
+            "tr": "İlk konuşma görevliyle, ikincisi arkadaşla. Her iki rolü sesli söyleyin.",
+            "en": "The first exchange is formal, the second is with a friend. Say both roles aloud.",
+            "de": "Das erste Gespräch ist höflich, das zweite vertraut. Sprechen Sie beide Rollen laut."
+          },
+          "rule": {
+            "tr": "Türkçede “sen” ve “siz” değişince sözcük de değişebilir; Almancada resmî Sie ile heißen, arkadaşça du ile heißt kullanın. Sie resmî hitapta büyük yazılır.",
+            "en": "Like Turkish sen and siz, the forms differ: heißen with formal Sie, heißt with informal du. Formal Sie is capitalized.",
+            "de": "Wie bei sen und siz im Türkischen ändern sich die Formen: heißen bei höflichem Sie, heißt bei vertrautem du. Schreiben Sie die Höflichkeitsform Sie groß."
+          },
+          "exerciseIds": [
+            "l02-e04",
+            "l02-e05"
+          ],
+          "audioIds": [
+            "friends"
+          ]
+        },
+        {
+          "id": "vorstellen",
+          "title": {
+            "tr": "Bir başkasını tanıtın",
+            "en": "Introduce someone else",
+            "de": "Eine andere Person vorstellen"
+          },
+          "goal": {
+            "tr": "Das ist … ile yeni kişiyi gösterin.",
+            "en": "Introduce a person with Das ist …",
+            "de": "Stellen Sie eine Person mit Das ist … vor."
+          },
+          "minutes": 8,
+          "vocab": [
+            {
+              "tr": "Das ist … — Bu …",
+              "en": "Das ist … — This is …",
+              "de": "Das ist …"
+            },
+            {
+              "tr": "Herr — Bay",
+              "en": "Herr — Mr",
+              "de": "Herr"
+            },
+            {
+              "tr": "Frau — Bayan",
+              "en": "Frau — Ms",
+              "de": "Frau"
+            },
+            {
+              "tr": "er — o (erkek)",
+              "en": "er — he",
+              "de": "er"
+            },
+            {
+              "tr": "sie — o (kadın)",
+              "en": "sie — she",
+              "de": "sie"
+            }
+          ],
+          "example": "Das ist Herr Wolf. Er heißt Wolf.\nDas ist Frau Kaya. Sie heißt Kaya.",
+          "exampleMeaning": {
+            "tr": "Bu Bay Wolf. Adı Wolf. Bu Bayan Kaya. Adı Kaya.",
+            "en": "This is Mr Wolf. His name is Wolf. This is Ms Kaya. Her name is Kaya.",
+            "de": "Lesen Sie beide Vorstellungen laut."
+          },
+          "rule": {
+            "tr": "Türkçedeki tek “o” Almancada erkek için er, kadın için sie olur. İkisiyle de heißt kullanın; kendi adınızda ich heiße deyin.",
+            "en": "Turkish uses one o; German distinguishes er and sie. Both take heißt, while you say ich heiße about yourself.",
+            "de": "Das türkische o entspricht je nach Person er oder sie. Bei beiden heißt es heißt; über sich selbst sagen Sie ich heiße."
+          },
+          "exerciseIds": [
+            "l02-e06",
+            "l02-e07"
+          ],
+          "audioIds": []
+        },
+        {
+          "id": "kontakt",
+          "title": {
+            "tr": "Tanışmayı tamamlayın",
+            "en": "Finish an introduction",
+            "de": "Eine Vorstellung abschließen"
+          },
+          "goal": {
+            "tr": "Selam, ad ve memnuniyet ifadesini birleştirin.",
+            "en": "Combine greeting, name and a polite response.",
+            "de": "Verbinden Sie Gruß, Name und freundliche Antwort."
+          },
+          "minutes": 8,
+          "vocab": [
+            {
+              "tr": "Freut mich — memnun oldum",
+              "en": "Freut mich — nice to meet you",
+              "de": "Freut mich"
+            },
+            {
+              "tr": "Freut mich auch — ben de memnun oldum",
+              "en": "Freut mich auch — nice to meet you, too",
+              "de": "Freut mich auch"
+            }
+          ],
+          "example": "Guten Tag! Ich heiße Ada Demir.\nFreut mich! — Freut mich auch!",
+          "exampleMeaning": {
+            "tr": "İki kişi tanışıyor. Önce okuyun, sonra adınızı değiştirerek söyleyin.",
+            "en": "Two people are meeting. Read first, then substitute your name.",
+            "de": "Zwei Personen lernen sich kennen. Lesen Sie zuerst und ersetzen Sie dann den Namen."
+          },
+          "rule": {
+            "tr": "Türkçedeki “ben de” anlamı burada auch ile verilir. Freut mich auch ifadesini hazır bir yanıt olarak kullanın.",
+            "en": "The Turkish “me too” is expressed here with auch. Use Freut mich auch as a ready-made response.",
+            "de": "Das türkische ben de wird hier mit auch ausgedrückt. Nutzen Sie Freut mich auch als feste Antwort."
+          },
+          "exerciseIds": [
+            "l02-e08",
+            "l02-e09"
+          ],
+          "audioIds": []
+        }
+      ]
     },
     {
       "title": {
@@ -1177,6 +1603,66 @@
             "de": "Mit Ich wohne in Köln geben Sie den Wohnort an; aus Köln bezeichnet die Herkunft, nicht den Wohnort."
           },
           "id": "l03-e09"
+        },
+        {
+          "id": "l03-e10",
+          "type": "choice",
+          "prompt": {
+            "tr": "Almanya’dan geliyorum. Hangi cümle doğru?",
+            "en": "I come from Germany. Which sentence is correct?",
+            "de": "Sie kommen aus Deutschland. Welcher Satz ist richtig?"
+          },
+          "options": [
+            "Ich komme aus Deutschland.",
+            "Ich komme aus der Deutschland.",
+            "Ich wohne in Deutschland."
+          ],
+          "answer": "Ich komme aus Deutschland.",
+          "feedback": {
+            "tr": "Deutschland tek başına kullanılır: aus Deutschland. Woher sorusu kökeni sorar; wohnen yerleşim yerini anlatır.",
+            "en": "Deutschland is used without an article: aus Deutschland. Woher asks about origin; wohnen describes where someone lives.",
+            "de": "Deutschland steht hier ohne Artikel: aus Deutschland. Woher fragt nach der Herkunft; wohnen bezeichnet den Wohnort."
+          }
+        },
+        {
+          "id": "l03-e11",
+          "type": "choice",
+          "prompt": {
+            "tr": "İsviçre’de yaşıyorum. Hangi cümle doğru?",
+            "en": "I live in Switzerland. Which sentence is correct?",
+            "de": "Sie wohnen in der Schweiz. Welcher Satz passt?"
+          },
+          "options": [
+            "Ich wohne in der Schweiz.",
+            "Ich wohne in die Schweiz.",
+            "Ich komme aus der Schweiz."
+          ],
+          "answer": "Ich wohne in der Schweiz.",
+          "feedback": {
+            "tr": "Nerede yaşadığınızı söylerken die Schweiz → in der Schweiz olur. aus der Schweiz nereden geldiğinizi anlatır.",
+            "en": "When saying where you live, die Schweiz becomes in der Schweiz. aus der Schweiz describes where you come from.",
+            "de": "Bei der Angabe des Wohnorts wird die Schweiz zu in der Schweiz. aus der Schweiz beschreibt die Herkunft."
+          }
+        },
+        {
+          "id": "l03-e12",
+          "type": "choice",
+          "prompt": {
+            "tr": "ABD’de yaşıyorum. Hangi cümle doğru?",
+            "en": "I live in the USA. Which sentence is correct?",
+            "de": "Sie wohnen in den USA. Welcher Satz passt?"
+          },
+          "options": [
+            "Ich wohne in der USA.",
+            "Ich wohne in den USA.",
+            "Ich komme aus den USA."
+          ],
+          "answer": "Ich wohne in den USA.",
+          "feedback": {
+            "tr": "die USA çoğul bir addır; “ABD’de” derken in den USA kalıbını kullanın. aus den USA kökeni anlatır.",
+            "en": "die USA is a plural name; say in den USA for “in the USA”. aus den USA describes origin.",
+            "de": "die USA ist ein Pluralname. Für den Wohnort heißt es in den USA; aus den USA bezeichnet die Herkunft."
+          }
         }
       ],
       "audio": [
@@ -1184,7 +1670,271 @@
         "reception"
       ],
       "extra": [],
-      "id": "l03"
+      "id": "l03",
+      "firstWin": "Ich wohne in Münster.",
+      "firstWinMeaning": {
+        "tr": "Münster’de yaşıyorum.",
+        "en": "I live in Münster.",
+        "de": "Sie nennen Ihren Wohnort."
+      },
+      "recall": [
+        {
+          "tr": "Adınızı Ich heiße … ile söyleyin.",
+          "en": "Say your name with Ich heiße …",
+          "de": "Sagen Sie Ihren Namen mit Ich heiße …"
+        },
+        {
+          "tr": "Bir görevlinin adını resmî olarak sorun.",
+          "en": "Ask an official for their name formally.",
+          "de": "Fragen Sie eine Amtsperson höflich nach dem Namen."
+        },
+        {
+          "tr": "Guten Tag ile başlayıp Freut mich ile bitirin.",
+          "en": "Start with Guten Tag and finish with Freut mich.",
+          "de": "Beginnen Sie mit Guten Tag und schließen Sie mit Freut mich ab."
+        }
+      ],
+      "integrationTask": {
+        "tr": "Bir görevliyle tanıştığınızı düşünün. Selamlayın, adınızı söyleyin, Woher kommen Sie? ve Wo wohnen Sie? sorularına iki ayrı cümleyle yanıt verin. Hayalî bir şehir veya ülke seçebilirsiniz; başvuru listesine bakmak serbest. Ardından iki soruyu siz sorun. Üç ölçütle kontrol edin.",
+        "en": "Imagine meeting an official. Greet them, say your name, and answer Woher kommen Sie? and Wo wohnen Sie? in separate sentences. Choose any fictional country or city; use the reference list if needed. Then ask both questions yourself. Check the three criteria.",
+        "de": "Stellen Sie sich ein Gespräch mit einer Amtsperson vor. Grüßen Sie, nennen Sie Ihren Namen und beantworten Sie Woher kommen Sie? und Wo wohnen Sie? in getrennten Sätzen. Wählen Sie einen erfundenen Ort; die Nachschlageliste ist erlaubt. Stellen Sie dann beide Fragen selbst. Prüfen Sie die drei Kriterien."
+      },
+      "blocks": [
+        {
+          "id": "ort-herkunft",
+          "title": {
+            "tr": "Nereden ve nerede?",
+            "en": "Where from and where?",
+            "de": "Woher und wo?"
+          },
+          "goal": {
+            "tr": "Köken ile şu an yaşadığınız yeri ayırın.",
+            "en": "Distinguish origin and current home.",
+            "de": "Unterscheiden Sie Herkunft und heutigen Wohnort."
+          },
+          "minutes": 9,
+          "vocab": [
+            {
+              "tr": "Woher? — nereden?",
+              "en": "Woher? — where from?",
+              "de": "Woher?"
+            },
+            {
+              "tr": "Wo? — nerede?",
+              "en": "Wo? — where?",
+              "de": "Wo?"
+            },
+            {
+              "tr": "aus — …-den",
+              "en": "aus — from",
+              "de": "aus"
+            },
+            {
+              "tr": "in — …-de",
+              "en": "in — in",
+              "de": "in"
+            },
+            {
+              "tr": "Münster — Münster",
+              "en": "Münster — Münster",
+              "de": "Münster"
+            }
+          ],
+          "example": "Woher kommen Sie? — Ich komme aus der Türkei.\nWo wohnen Sie? — Ich wohne in Münster.",
+          "exampleMeaning": {
+            "tr": "Nereden geliyorsunuz? — Türkiye’den geliyorum. Nerede yaşıyorsunuz? — Münster’de yaşıyorum. Ses kaydında şehirleri ayırt edin.",
+            "en": "Where are you from? — I come from Türkiye. Where do you live? — I live in Münster. Listen for the cities in the recording.",
+            "de": "Achten Sie in der Aufnahme darauf, woher die Personen kommen und wo sie wohnen."
+          },
+          "rule": {
+            "tr": "Türkçede “-den” ve “-de” sözcüğün sonuna gelir. Almancada burada aus ve in yer adının önüne gelir. Woher → aus; Wo → in.",
+            "en": "Turkish suffixes -den and -de follow the place name; German aus and in come before it here. Woher → aus; Wo → in.",
+            "de": "Im Türkischen stehen -den und -de am Ortsnamen. Im Deutschen stehen aus und in hier davor. Woher → aus; Wo → in."
+          },
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02",
+            "l03-e03"
+          ],
+          "audioIds": [
+            "old-d03",
+            "reception"
+          ]
+        },
+        {
+          "id": "ich-sie",
+          "title": {
+            "tr": "Ben geliyorum, siz geliyorsunuz",
+            "en": "I come, you come",
+            "de": "Ich komme, Sie kommen"
+          },
+          "goal": {
+            "tr": "Kişi değişince eylemi söyleyen sözcüğün biçimini seçin.",
+            "en": "Choose the verb form according to the person.",
+            "de": "Wählen Sie die passende Verbform je nach Person."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "kommen — gelmek",
+              "en": "kommen — to come",
+              "de": "kommen"
+            },
+            {
+              "tr": "wohnen — yaşamak / oturmak",
+              "en": "wohnen — to live",
+              "de": "wohnen"
+            }
+          ],
+          "example": "Ich komme aus der Schweiz.\nSie kommen aus der Schweiz.\nIch wohne in Berlin.\nSie wohnen in Berlin.",
+          "exampleMeaning": {
+            "tr": "Ben / siz ile gelen sözcüğün sonuna dikkat edin. Cümleleri sesli söyleyin.",
+            "en": "Notice the ending after I / formal you. Say the sentences aloud.",
+            "de": "Achten Sie auf die Endung nach ich und Sie. Sprechen Sie die Sätze laut."
+          },
+          "rule": {
+            "tr": "Türkçede “geliyorum/geliyorsunuz” örneğinde son değişir. Almancada da burada ich ile -e, resmî Sie ile -en kullanın: ich komme / Sie kommen; ich wohne / Sie wohnen.",
+            "en": "Like Turkish geliyorum/geliyorsunuz, the ending changes. Here ich uses -e and formal Sie uses -en.",
+            "de": "Wie im Türkischen geliyorum/geliyorsunuz ändert sich die Endung. Hier steht -e nach ich und -en nach höflichem Sie."
+          },
+          "exerciseIds": [
+            "l03-e04",
+            "l03-e05"
+          ],
+          "audioIds": []
+        },
+        {
+          "id": "land",
+          "title": {
+            "tr": "Ülkenin adından önce ne gelir?",
+            "en": "What goes before a country name?",
+            "de": "Was steht vor dem Ländernamen?"
+          },
+          "goal": {
+            "tr": "Deutschland, die Türkei ve die USA ile doğru köken kalıplarını kullanın.",
+            "en": "Use the right origin phrases for Deutschland, die Türkei and die USA.",
+            "de": "Nutzen Sie die passenden Herkunftswendungen mit Deutschland, die Türkei und die USA."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Deutschland — Almanya",
+              "en": "Deutschland — Germany",
+              "de": "Deutschland"
+            },
+            {
+              "tr": "die Türkei — Türkiye",
+              "en": "die Türkei — Türkiye",
+              "de": "die Türkei"
+            },
+            {
+              "tr": "die USA — ABD",
+              "en": "die USA — USA",
+              "de": "die USA"
+            }
+          ],
+          "example": "Ich komme aus Deutschland.\nIch komme aus der Türkei.\nIch komme aus den USA.",
+          "exampleMeaning": {
+            "tr": "Almanya’dan / Türkiye’den / ABD’den geliyorum. Bunları yüksek sesle söyleyin.",
+            "en": "I come from Germany / Türkiye / the USA. Say all three aloud.",
+            "de": "Sprechen Sie alle drei Herkunftssätze laut."
+          },
+          "rule": {
+            "tr": "Türkçede ülke adının önünde die gibi bir sözcük yoktur. Almancada ülke adından önce gelen bu sözcüğe artikel denir. Çoğu ülke adı burada tek başına durur; die Türkei gibi adlarda aus der, çoğul (birden çok) biçimdeki die USA ile aus den kullanılır. Şimdilik bu üç kalıbı ezberleyin.",
+            "en": "Turkish has no word like die before a country name. German calls it an article. Most country names stand alone here; use aus der for names like die Türkei and aus den for the plural name die USA. Learn these three chunks.",
+            "de": "Im Türkischen steht kein Wort wie die vor dem Ländernamen. Im Deutschen heißt es Artikel. Die meisten Ländernamen stehen hier allein; bei Namen wie die Türkei steht aus der, beim Pluralnamen die USA aus den. Lernen Sie diese drei Wendungen."
+          },
+          "exerciseIds": [
+            "l03-e06",
+            "l03-e07",
+            "l03-e08"
+          ],
+          "audioIds": []
+        },
+        {
+          "id": "wohnen-in",
+          "title": {
+            "tr": "Yaşadığınız yeri söyleyin",
+            "en": "Say where you live",
+            "de": "Den Wohnort nennen"
+          },
+          "goal": {
+            "tr": "in ile şehir ve ülke adını kullanın; aus ile karıştırmayın.",
+            "en": "Use in with cities and countries; distinguish it from aus.",
+            "de": "Verwenden Sie in mit Städten und Ländern und unterscheiden Sie es von aus."
+          },
+          "minutes": 9,
+          "vocab": [],
+          "example": "Ich wohne in Münster.\nIch wohne in Deutschland.\nIch wohne in der Schweiz.\nIch wohne in den USA.",
+          "exampleMeaning": {
+            "tr": "Münster’de / Almanya’da / İsviçre’de / ABD’de yaşıyorum. Listeyi açarak adları seçebilirsiniz.",
+            "en": "I live in Münster / Germany / Switzerland / the USA. You may consult the list.",
+            "de": "Schlagen Sie die Ortsnamen bei Bedarf in der Liste nach."
+          },
+          "rule": {
+            "tr": "Türkçede “-de” aynı anlamı verir; Almancada yer bildirirken in kullanın. die Schweiz ve die Türkei ile in der, die USA ile in den; şehir adları burada tek başına gelir. Liste bir başvuru aracıdır, ezber zorunluluğu değildir.",
+            "en": "Turkish -de expresses the same idea; use in for location. With die Schweiz and die Türkei say in der, with die USA in den; city names stand alone here. The list is a reference, not a memorization task.",
+            "de": "Das türkische -de drückt den Ort aus. Verwenden Sie dafür in: in der Schweiz, in der Türkei, in den USA; Städtenamen stehen hier allein. Die Liste dient zum Nachschlagen, nicht zum Auswendiglernen."
+          },
+          "exerciseIds": [
+            "l03-e09",
+            "l03-e10",
+            "l03-e11",
+            "l03-e12"
+          ],
+          "audioIds": []
+        }
+      ],
+      "referenceGroups": [
+        {
+          "title": {
+            "tr": "Ülkeler (15)",
+            "en": "Countries (15)",
+            "de": "Länder (15)"
+          },
+          "words": [
+            "Deutschland",
+            "die Türkei",
+            "die Schweiz",
+            "die USA (Plural)",
+            "Spanien",
+            "Polen",
+            "Frankreich",
+            "Italien",
+            "Griechenland",
+            "Portugal",
+            "Österreich",
+            "Marokko",
+            "Ägypten",
+            "Syrien",
+            "die Ukraine"
+          ]
+        },
+        {
+          "title": {
+            "tr": "Şehirler (10)",
+            "en": "Cities (10)",
+            "de": "Städte (10)"
+          },
+          "words": [
+            "Münster",
+            "Berlin",
+            "Bonn",
+            "Köln",
+            "Düsseldorf",
+            "Essen",
+            "Dortmund",
+            "Leipzig",
+            "Hamburg",
+            "München"
+          ]
+        }
+      ],
+      "referenceNote": {
+        "tr": "Önce kendi ülkenizi ve şehrinizi seçin. Aşağıdaki 25 özel adı topluca ezberlemeniz gerekmez. Ülke adının önündeki die işaretini gerektiğinde kontrol edin.",
+        "en": "Choose your own country and city first. You do not need to memorize all 25 names. Check whether a country name has die when needed.",
+        "de": "Wählen Sie zuerst Ihr Land und Ihre Stadt. Sie müssen die 25 Namen nicht auswendig lernen. Prüfen Sie bei Bedarf, ob vor dem Ländernamen die steht."
+      }
     },
     {
       "title": {
@@ -1515,7 +2265,189 @@
         "old-comm"
       ],
       "extra": [],
-      "id": "l04"
+      "id": "l04",
+      "firstWin": "Noch einmal, bitte.",
+      "firstWinMeaning": {
+        "tr": "Bir kez daha, lütfen.",
+        "en": "Once more, please.",
+        "de": "Bitten Sie um Wiederholung."
+      },
+      "recall": [
+        {
+          "tr": "Woher kommen Sie? sorusuna cevap verin.",
+          "en": "Answer Woher kommen Sie?",
+          "de": "Beantworten Sie Woher kommen Sie?"
+        },
+        {
+          "tr": "Wo wohnen Sie? sorusuna cevap verin.",
+          "en": "Answer Wo wohnen Sie?",
+          "de": "Beantworten Sie Wo wohnen Sie?"
+        },
+        {
+          "tr": "Teşekkür ve resmî vedayı söyleyin.",
+          "en": "Say a thank you and formal goodbye.",
+          "de": "Danken und verabschieden Sie sich höflich."
+        }
+      ],
+      "integrationTask": {
+        "tr": "Telefonla bir kurs merkezine ulaştığınızı hayal edin. Selam ve adla başlayın. Hangi dili konuştuğunuzu söyleyin. Karşınızdaki hızlı konuşuyorsa tekrar ve yavaş konuşma isteyin. Anlamadıysanız bunu belirtin, teşekkür edip vedalaşın. Üç ölçütü uygulayın.",
+        "en": "Imagine calling a language school. Greet them, introduce yourself, say which language you speak, request repetition and slower speech, admit when you do not understand, thank them and say goodbye. Use the three criteria.",
+        "de": "Stellen Sie sich einen Anruf bei einer Sprachschule vor. Grüßen Sie, nennen Sie Ihren Namen und Ihre Sprache, bitten Sie um Wiederholung und langsameres Sprechen, sagen Sie, wenn Sie etwas nicht verstehen, danken Sie und verabschieden Sie sich. Prüfen Sie die drei Kriterien."
+      },
+      "blocks": [
+        {
+          "id": "wiederholen",
+          "title": {
+            "tr": "Anlamadıysanız durdurun",
+            "en": "Ask for repetition",
+            "de": "Um Wiederholung bitten"
+          },
+          "goal": {
+            "tr": "Konuşmayı kaybetmeden nazikçe tekrar isteyin.",
+            "en": "Politely ask for repetition without losing the conversation.",
+            "de": "Bitten Sie höflich um Wiederholung, ohne das Gespräch abzubrechen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Wie bitte? — efendim?",
+              "en": "Wie bitte? — pardon?",
+              "de": "Wie bitte?"
+            },
+            {
+              "tr": "Noch einmal, bitte — bir kez daha lütfen",
+              "en": "Noch einmal, bitte — once more, please",
+              "de": "Noch einmal, bitte"
+            },
+            {
+              "tr": "Langsamer, bitte — daha yavaş lütfen",
+              "en": "Langsamer, bitte — slower, please",
+              "de": "Langsamer, bitte"
+            }
+          ],
+          "example": "Sprechen Sie Deutsch?\nNoch einmal, bitte.\nSprechen Sie Deutsch?",
+          "exampleMeaning": {
+            "tr": "Almanca konuşuyor musunuz? — Bir kez daha, lütfen. — Almanca konuşuyor musunuz? Telefon kaydında aynı rica kalıbını dinleyin.",
+            "en": "Do you speak German? — Once more, please. — Do you speak German? Listen for the repair phrase in the call.",
+            "de": "Hören Sie in der Telefonaufnahme auf die Bitte um Wiederholung."
+          },
+          "rule": {
+            "tr": "Türkçede “bir daha söyler misiniz?” gibi, Almancada Noch einmal, bitte kısa ama nazik bir ricadır. Aynı ifadeyi kelime kelime çevirmeden kullanın.",
+            "en": "Like a polite request to repeat in Turkish, Noch einmal, bitte is a short complete request. Use it as a chunk.",
+            "de": "Wie die türkische Bitte um Wiederholung ist Noch einmal, bitte eine kurze, höfliche Wendung."
+          },
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02",
+            "l04-e03",
+            "l04-e04"
+          ],
+          "audioIds": [
+            "phone",
+            "old-comm"
+          ]
+        },
+        {
+          "id": "sprache",
+          "title": {
+            "tr": "Hangi dili konuşuyorsunuz?",
+            "en": "Which language do you speak?",
+            "de": "Welche Sprache sprechen Sie?"
+          },
+          "goal": {
+            "tr": "Konuştuğunuz dili ve biraz Almanca bildiğinizi söyleyin.",
+            "en": "Say what language you speak and that you speak a little German.",
+            "de": "Nennen Sie Ihre Sprache und sagen Sie, dass Sie ein bisschen Deutsch sprechen."
+          },
+          "minutes": 11,
+          "vocab": [
+            {
+              "tr": "sprechen — konuşmak",
+              "en": "sprechen — speak",
+              "de": "sprechen"
+            },
+            {
+              "tr": "Türkisch — Türkçe",
+              "en": "Türkisch — Turkish",
+              "de": "Türkisch"
+            },
+            {
+              "tr": "Deutsch — Almanca",
+              "en": "Deutsch — German",
+              "de": "Deutsch"
+            },
+            {
+              "tr": "ein bisschen — biraz",
+              "en": "ein bisschen — a little",
+              "de": "ein bisschen"
+            }
+          ],
+          "example": "Ich spreche Türkisch und ein bisschen Deutsch.\nSprechen Sie Deutsch? — Ein bisschen.",
+          "exampleMeaning": {
+            "tr": "Türkçe ve biraz Almanca konuşuyorum. Almanca konuşuyor musunuz? — Biraz.",
+            "en": "I speak Turkish and a little German. Do you speak German? — A little.",
+            "de": "Sprechen Sie die Antwort laut."
+          },
+          "rule": {
+            "tr": "Türkçedeki konuşuyorum / konuşuyorsun gibi kişi değişince biçim de değişir: ich spreche, resmî Sie sprechen, arkadaşça du sprichst. Dil adının önüne burada der/die/das gelmez.",
+            "en": "As in Turkish, the form changes with the person: ich spreche, formal Sie sprechen, informal du sprichst. No article precedes the language name here.",
+            "de": "Wie im Türkischen ändert sich die Form mit der Person: ich spreche, höflich Sie sprechen, vertraut du sprichst. Vor dem Sprachnamen steht hier kein Artikel."
+          },
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06"
+          ],
+          "audioIds": []
+        },
+        {
+          "id": "klaeren",
+          "title": {
+            "tr": "Anlamı sorun ve görüşmeyi kapatın",
+            "en": "Ask for meaning and end a call",
+            "de": "Nach der Bedeutung fragen und das Gespräch beenden"
+          },
+          "goal": {
+            "tr": "Anlamadığınızı söyleyin ve görüşmeyi sürdürebilin.",
+            "en": "Say when you do not understand and keep the conversation going.",
+            "de": "Sagen Sie, wenn Sie etwas nicht verstehen, und führen Sie das Gespräch weiter."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Ich verstehe nicht — anlamıyorum",
+              "en": "Ich verstehe nicht — I do not understand",
+              "de": "Ich verstehe nicht"
+            },
+            {
+              "tr": "Was bedeutet …? — … ne anlama gelir?",
+              "en": "Was bedeutet …? — what does … mean?",
+              "de": "Was bedeutet …?"
+            },
+            {
+              "tr": "Auf Wiederhören — telefonda görüşmek üzere",
+              "en": "Auf Wiederhören — goodbye on the phone",
+              "de": "Auf Wiederhören"
+            }
+          ],
+          "example": "Ich verstehe nicht.\nWas bedeutet „Termin“?\nLangsamer, bitte.\nVielen Dank. Auf Wiederhören.",
+          "exampleMeaning": {
+            "tr": "Anlamıyorum. Termin ne demek? Daha yavaş lütfen. Çok teşekkürler, telefonda görüşmek üzere.",
+            "en": "I do not understand. What does Termin mean? Slower, please. Thank you, goodbye.",
+            "de": "Lesen Sie die Fragen und den höflichen Abschied laut."
+          },
+          "rule": {
+            "tr": "Türkçede anlamıyorum tek sözcüktür; Almanca burada Ich verstehe nicht hazır olumsuz kalıptır. Bir sözcüğün anlamını Was bedeutet …? ile sorabilirsiniz.",
+            "en": "Turkish anlamıyorum is one word; German uses the fixed negative phrase Ich verstehe nicht here. Ask the meaning with Was bedeutet …?",
+            "de": "Das türkische anlamıyorum ist ein Wort. Lernen Sie Ich verstehe nicht als feste Wendung und fragen Sie mit Was bedeutet …? nach einer Bedeutung."
+          },
+          "exerciseIds": [
+            "l04-e07",
+            "l04-e08",
+            "l04-e09"
+          ],
+          "audioIds": []
+        }
+      ]
     },
     {
       "title": {
@@ -1863,7 +2795,247 @@
           "en": "Dear Ms Keller,\nmy name is Sara Ali. I come from Egypt and live in Bonn. I speak Arabic and a little German.\nKind regards\nSara Ali"
         }
       ],
-      "id": "l05"
+      "id": "l05",
+      "firstWin": "Mein Vorname ist Sara.",
+      "firstWinMeaning": {
+        "tr": "Adım Sara.",
+        "en": "My first name is Sara.",
+        "de": "Sie nennen Ihren Vornamen."
+      },
+      "recall": [
+        {
+          "tr": "Hayalî adınızı ve soyadınızı söyleyin.",
+          "en": "Say a fictional first and last name.",
+          "de": "Nennen Sie einen erfundenen Vor- und Nachnamen."
+        },
+        {
+          "tr": "Şehrinizi Ich wohne in … ile söyleyin.",
+          "en": "Say your city with Ich wohne in …",
+          "de": "Nennen Sie Ihre Stadt mit Ich wohne in …"
+        },
+        {
+          "tr": "Bir kez daha ve daha yavaş rica kalıplarını söyleyin.",
+          "en": "Say the phrases for repetition and slower speech.",
+          "de": "Bitten Sie um Wiederholung und langsameres Sprechen."
+        }
+      ],
+      "integrationTask": {
+        "tr": "Hayalî Sara Ali için bir kurs kaydı yapın: ad, soyad, doğum yeri, yaşadığı yer, vatandaşlık ve ana dili ayrı ayrı yazın. Görevliye Ich habe einen Termin deyin; ardından üç cümlelik resmî e-posta yazın. Kayıt ve e-posta örneğiyle karşılaştırıp üç ölçütü işaretleyin. Gerçek kişisel veri girmeyin.",
+        "en": "Complete a fictional course form for Sara Ali: first name, surname, birthplace, current residence, nationality and first language. Tell the staff member Ich habe einen Termin, then write a three-sentence formal email. Compare with the examples and tick the three criteria. Do not enter real personal data.",
+        "de": "Füllen Sie eine erfundene Kursanmeldung für Sara Ali aus: Vorname, Nachname, Geburtsort, Wohnort, Staatsangehörigkeit und Muttersprache. Sagen Sie der Kurskraft Ich habe einen Termin und schreiben Sie eine formelle E-Mail mit drei Sätzen. Vergleichen Sie mit den Beispielen und markieren Sie die drei Kriterien. Geben Sie keine echten persönlichen Daten ein."
+      },
+      "blocks": [
+        {
+          "id": "formular-name",
+          "title": {
+            "tr": "Adı doğru kutuya yazın",
+            "en": "Put the name in the right field",
+            "de": "Den Namen richtig eintragen"
+          },
+          "goal": {
+            "tr": "Formdaki ad ve soyadı ayrı alanlara yazın.",
+            "en": "Enter first and last names separately.",
+            "de": "Tragen Sie Vor- und Nachname getrennt ein."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Formular — form",
+              "en": "das Formular — form",
+              "de": "das Formular"
+            },
+            {
+              "tr": "Vorname — ad (önceki ders)",
+              "en": "Vorname — first name (review)",
+              "de": "Vorname"
+            },
+            {
+              "tr": "Nachname — soyad (önceki ders)",
+              "en": "Nachname — last name (review)",
+              "de": "Nachname"
+            },
+            {
+              "tr": "Mein Vorname ist … — adım …",
+              "en": "Mein Vorname ist … — my first name is …",
+              "de": "Mein Vorname ist …"
+            },
+            {
+              "tr": "Mein Nachname ist … — soyadım …",
+              "en": "Mein Nachname ist … — my surname is …",
+              "de": "Mein Nachname ist …"
+            }
+          ],
+          "example": "Was ist Ihr Vorname? — Mein Vorname ist Sara.\nMein Nachname ist Ali.",
+          "exampleMeaning": {
+            "tr": "Adınız nedir? — Adım Sara. Soyadım Ali. Kayıt sesini dinleyin.",
+            "en": "What is your first name? — My first name is Sara. My surname is Ali. Listen to the recording.",
+            "de": "Hören Sie die Anmeldung und achten Sie auf Vor- und Nachname."
+          },
+          "rule": {
+            "tr": "Türkçede formda “Sara” yazmak yeterli olduğu gibi, Almanca Vorname alanına sadece Sara yazın. Konuşurken tam kalıp Mein Vorname ist Sara kullanılır.",
+            "en": "As in a Turkish form, just write Sara in the Vorname field. When speaking, use Mein Vorname ist Sara.",
+            "de": "Wie in einem türkischen Formular genügt im Feld Vorname Sara. Im Gespräch sagen Sie Mein Vorname ist Sara."
+          },
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ],
+          "audioIds": [
+            "form"
+          ]
+        },
+        {
+          "id": "geburts-wohnort",
+          "title": {
+            "tr": "Doğduğunuz yer ve yaşadığınız yer",
+            "en": "Birthplace and current residence",
+            "de": "Geburtsort und Wohnort"
+          },
+          "goal": {
+            "tr": "İki şehir farklı olsa bile doğru alanı doldurun.",
+            "en": "Fill the two fields correctly even when the cities differ.",
+            "de": "Füllen Sie beide Felder auch bei unterschiedlichen Städten richtig aus."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Geburtsort — doğum yeri",
+              "en": "Geburtsort — birthplace",
+              "de": "Geburtsort"
+            },
+            {
+              "tr": "Wohnort — ikamet yeri",
+              "en": "Wohnort — place of residence",
+              "de": "Wohnort"
+            }
+          ],
+          "example": "Geburtsort: Kairo\nWohnort: Bonn\nIch wohne in Bonn.",
+          "exampleMeaning": {
+            "tr": "Doğum yeri Kahire, şimdi yaşadığı yer Bonn.",
+            "en": "Birthplace Cairo, current home Bonn.",
+            "de": "Die Person wurde in Kairo geboren und wohnt in Bonn."
+          },
+          "rule": {
+            "tr": "Türkçedeki doğum yeri ile yaşadığınız yer aynı bilgi değildir. Almancada da Geburtsort doğduğunuz yeri, Wohnort şimdi yaşadığınız yeri sorar.",
+            "en": "Birthplace and where you live are different pieces of information. Geburtsort asks where you were born, Wohnort where you live now.",
+            "de": "Geburtsort und Wohnort sind verschiedene Angaben. Geburtsort fragt nach dem Ort der Geburt, Wohnort nach dem heutigen Wohnort."
+          },
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ],
+          "audioIds": []
+        },
+        {
+          "id": "nationalitaet",
+          "title": {
+            "tr": "Vatandaşlık ve ana dili ayırın",
+            "en": "Distinguish nationality and first language",
+            "de": "Staatsangehörigkeit und Muttersprache unterscheiden"
+          },
+          "goal": {
+            "tr": "Vatandaşlığı ve ilk öğrenilen dili farklı alanlara yazın.",
+            "en": "Enter nationality and first language in different fields.",
+            "de": "Tragen Sie Staatsangehörigkeit und Muttersprache in getrennte Felder ein."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Staatsangehörigkeit — vatandaşlık",
+              "en": "Staatsangehörigkeit — nationality",
+              "de": "Staatsangehörigkeit"
+            },
+            {
+              "tr": "Muttersprache — ana dil",
+              "en": "Muttersprache — first language",
+              "de": "Muttersprache"
+            },
+            {
+              "tr": "ägyptisch — Mısır vatandaşlığı örneği",
+              "en": "ägyptisch — Egyptian (example)",
+              "de": "ägyptisch"
+            },
+            {
+              "tr": "Arabisch — Arapça",
+              "en": "Arabisch — Arabic",
+              "de": "Arabisch"
+            }
+          ],
+          "example": "Staatsangehörigkeit: ägyptisch\nMuttersprache: Arabisch",
+          "exampleMeaning": {
+            "tr": "Bu örnekte vatandaşlık Mısır, ana dil Arapça. İkisi ayrı bilgi.",
+            "en": "In this example the nationality is Egyptian and the first language Arabic. They are separate.",
+            "de": "In diesem Beispiel ist die Staatsangehörigkeit ägyptisch, die Muttersprache Arabisch."
+          },
+          "rule": {
+            "tr": "Türkçede de vatandaşlık ile dil birbirinden farklıdır. Bu örnek formda vatandaşlık ägyptisch, dil Arabisch yazılır; her formun istediği biçime dikkat edin.",
+            "en": "Nationality and language are separate. In this example the entries are ägyptisch and Arabisch; follow the format of each form.",
+            "de": "Staatsangehörigkeit und Sprache sind getrennte Angaben. In diesem Beispiel steht ägyptisch bzw. Arabisch. Achten Sie auf die Vorgaben des jeweiligen Formulars."
+          },
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ],
+          "audioIds": []
+        },
+        {
+          "id": "email",
+          "title": {
+            "tr": "Görevliye hitap edin ve kısa e-posta yazın",
+            "en": "Address staff and write a short email",
+            "de": "Eine Kurskraft ansprechen und eine kurze E-Mail schreiben"
+          },
+          "goal": {
+            "tr": "Randevuda konuşun ve e-postada resmî başlangıç ile kapanışı kullanın.",
+            "en": "Speak at an appointment and use a formal greeting and closing in email.",
+            "de": "Sprechen Sie beim Termin und verwenden Sie eine formelle Anrede und Grußformel."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Ich habe einen Termin — randevum var",
+              "en": "Ich habe einen Termin — I have an appointment",
+              "de": "Ich habe einen Termin"
+            },
+            {
+              "tr": "Sehr geehrte Frau … — Sayın Bayan …",
+              "en": "Sehr geehrte Frau … — Dear Ms …",
+              "de": "Sehr geehrte Frau …"
+            },
+            {
+              "tr": "Sehr geehrter Herr … — Sayın Bay …",
+              "en": "Sehr geehrter Herr … — Dear Mr …",
+              "de": "Sehr geehrter Herr …"
+            },
+            {
+              "tr": "Mit freundlichen Grüßen — saygılarımla",
+              "en": "Mit freundlichen Grüßen — kind regards",
+              "de": "Mit freundlichen Grüßen"
+            }
+          ],
+          "example": "Guten Tag. Ich habe einen Termin.\nSehr geehrte Frau Keller,\nich heiße Sara Ali.\nMit freundlichen Grüßen",
+          "exampleMeaning": {
+            "tr": "İyi günler, randevum var. E-postada Sayın Bayan Keller, adım Sara Ali, saygılarımla. Tam örnekleri aşağıda okuyun.",
+            "en": "Good day, I have an appointment. In email: Dear Ms Keller, my name is Sara Ali, kind regards. Read the full examples below.",
+            "de": "Lesen Sie die vollständigen Beispiele unten."
+          },
+          "rule": {
+            "tr": "Türkçedeki “Sayın” gibi, e-posta başında Sehr geehrte Frau … veya Sehr geehrter Herr … yazılır. Virgülden sonra bu örnekte ich küçük harfle başlar; Mit freundlichen Grüßen sonuna virgül koymayın.",
+            "en": "Like a formal salutation in Turkish, use Sehr geehrte Frau … or Sehr geehrter Herr …. After the comma ich starts in lowercase here; no comma follows Mit freundlichen Grüßen.",
+            "de": "Wie bei einer höflichen türkischen Anrede schreiben Sie Sehr geehrte Frau … oder Sehr geehrter Herr …. Nach dem Komma beginnt ich hier klein; nach Mit freundlichen Grüßen steht kein Komma."
+          },
+          "exerciseIds": [
+            "l05-e08",
+            "l05-e09"
+          ],
+          "audioIds": [],
+          "extraIndices": [
+            0,
+            1
+          ]
+        }
+      ]
     },
     {
       "title": {
@@ -2139,7 +3311,135 @@
         "old-d04"
       ],
       "extra": [],
-      "id": "l06"
+      "id": "l06",
+      "firstWin": "Guten Tag! Ich heiße Samir.",
+      "firstWinMeaning": {
+        "tr": "İyi günler! Benim adım Samir.",
+        "en": "Good day! My name is Samir.",
+        "de": "Beginnen Sie eine Vorstellung."
+      },
+      "recall": [
+        {
+          "tr": "Bir görevliye gündüz selam verin ve adınızı söyleyin.",
+          "en": "Greet an official during the day and say your name.",
+          "de": "Grüßen Sie tagsüber eine Amtsperson und nennen Sie Ihren Namen."
+        },
+        {
+          "tr": "Köken ve şehir sorularını ayrı yanıtlayın.",
+          "en": "Answer the origin and city questions separately.",
+          "de": "Beantworten Sie Herkunfts- und Wohnortfrage getrennt."
+        },
+        {
+          "tr": "Anlamadığınızda Almanca hangi kısa rica kalıbını söyleyebilirsiniz?",
+          "en": "Say a German repair phrase when you do not understand.",
+          "de": "Verwenden Sie eine deutsche Bitte, wenn Sie etwas nicht verstehen."
+        }
+      ],
+      "integrationTask": {
+        "tr": "Bir kursun ilk gününde görevliyle baştan sona konuşun: selam, ad, köken, şehir, dil, tekrar isteği, teşekkür ve veda. Önce notlara bakarak, ikinci kez notlara bakmadan deneyin. Sonra kısa formu ve kursta tanıştığınız görevliye üç cümlelik e-postayı hayalî bilgilerle hazırlayın. Aşağıdaki üç ölçütle kontrol edin; puanlanmaz.",
+        "en": "Carry out a first-day conversation with a course official: greeting, name, origin, city, language, request for repetition, thanks and farewell. Try with notes, then without notes. Complete a short fictional form and a three-sentence email. Check the three criteria below; this is not graded.",
+        "de": "Führen Sie ein vollständiges Gespräch am ersten Kurstag: Gruß, Name, Herkunft, Wohnort, Sprache, Bitte um Wiederholung, Dank und Abschied. Versuchen Sie es zuerst mit Notizen, dann ohne. Füllen Sie ein kurzes erfundenes Formular aus und schreiben Sie eine E-Mail mit drei Sätzen. Prüfen Sie die drei Kriterien; das wird nicht benotet."
+      },
+      "blocks": [
+        {
+          "id": "informationen",
+          "title": {
+            "tr": "İlk gün konuşmasından bilgi seçin",
+            "en": "Pick out information from a first-day conversation",
+            "de": "Informationen aus dem ersten Kurstag entnehmen"
+          },
+          "goal": {
+            "tr": "Ses kaydında ad, ülke ve şehri ayırt edin.",
+            "en": "Distinguish name, country and city in the recording.",
+            "de": "Unterscheiden Sie Namen, Land und Stadt in der Aufnahme."
+          },
+          "minutes": 9,
+          "vocab": [],
+          "example": "Ich heiße Samir Haddad.\nIch komme aus Marokko.\nIch wohne in Düsseldorf.",
+          "exampleMeaning": {
+            "tr": "Adım Samir Haddad. Fas’tan geliyorum. Düsseldorf’ta yaşıyorum. Dinlerken sadece üç bilgiye dikkat edin.",
+            "en": "My name is Samir Haddad. I come from Morocco. I live in Düsseldorf. Listen for only these three kinds of information.",
+            "de": "Achten Sie beim Hören nur auf die drei Angaben."
+          },
+          "rule": {
+            "tr": "Bir konuşmadaki her sözcüğü anlamanız şart değil. Türkçede olduğu gibi sorulan bilgiye odaklanın: ad, köken veya şehir.",
+            "en": "You do not need to understand every word. Focus on the information asked for: name, origin or city.",
+            "de": "Sie müssen nicht jedes Wort verstehen. Achten Sie wie im Türkischen auf die erfragte Information: Name, Herkunft oder Wohnort."
+          },
+          "exerciseIds": [
+            "l06-e01",
+            "l06-e02",
+            "l06-e03"
+          ],
+          "audioIds": [
+            "old-d04"
+          ]
+        },
+        {
+          "id": "antworten",
+          "title": {
+            "tr": "Sorulara tek tek yanıt verin",
+            "en": "Answer questions one at a time",
+            "de": "Fragen einzeln beantworten"
+          },
+          "goal": {
+            "tr": "Öğrendiğiniz kalıplarla kısa yanıtlar kurun.",
+            "en": "Build short responses using familiar phrases.",
+            "de": "Bilden Sie kurze Antworten mit bekannten Wendungen."
+          },
+          "minutes": 10,
+          "vocab": [],
+          "example": "Wie heißen Sie? — Ich heiße Samir.\nWo wohnen Sie? — Ich wohne in Bonn.\nSprechen Sie Türkisch? — Ja, ich spreche Türkisch.",
+          "exampleMeaning": {
+            "tr": "Adınız ne? — Adım Samir. Nerede yaşıyorsunuz? — Bonn’da. Türkçe konuşuyor musunuz? — Evet.",
+            "en": "What is your name? — Samir. Where do you live? — Bonn. Do you speak Turkish? — Yes.",
+            "de": "Lesen Sie die Fragen und antworten Sie laut."
+          },
+          "rule": {
+            "tr": "Türkçedeki kısa cevaplar gibi Almancada da her soruya tek kısa cümle kurabilirsiniz. Ich’den sonra öğretilen heiße, wohne veya spreche biçimini seçin.",
+            "en": "As in Turkish, one short answer per question is enough here. Choose the learned form heiße, wohne or spreche after ich.",
+            "de": "Wie im Türkischen genügt hier ein kurzer Antwortsatz. Wählen Sie nach ich die gelernte Form heiße, wohne oder spreche."
+          },
+          "exerciseIds": [
+            "l06-e04",
+            "l06-e05",
+            "l06-e06"
+          ],
+          "audioIds": []
+        },
+        {
+          "id": "ganzes-gespraech",
+          "title": {
+            "tr": "Konuşmayı baştan sona sürdürün",
+            "en": "Manage the whole conversation",
+            "de": "Das gesamte Gespräch führen"
+          },
+          "goal": {
+            "tr": "Hata düzeltme, rica ve vedayı doğal akışta uygulayın.",
+            "en": "Correct mistakes, ask politely and say goodbye in context.",
+            "de": "Korrigieren Sie Fehler, bitten Sie höflich und verabschieden Sie sich im Gespräch."
+          },
+          "minutes": 10,
+          "vocab": [],
+          "example": "Ich spreche Türkisch.\nLangsamer, bitte.\nVielen Dank. Auf Wiedersehen!",
+          "exampleMeaning": {
+            "tr": "Türkçe konuşuyorum. Daha yavaş, lütfen. Çok teşekkürler, görüşmek üzere.",
+            "en": "I speak Turkish. Slower, please. Thank you, goodbye.",
+            "de": "Sprechen Sie die Wendungen nacheinander laut."
+          },
+          "rule": {
+            "tr": "Türkçede “Türküm” kimliği, “Türkçe konuşuyorum” dili anlatır. Dilden söz ederken Ich spreche Türkisch deyin; anlamazsanız hazır rica kalıbınızı kullanın.",
+            "en": "Turkish distinguishes identity from the language you speak. For language use Ich spreche Türkisch; if needed, use a repair phrase.",
+            "de": "Unterscheiden Sie wie im Türkischen Identität und Sprache. Für die Sprache sagen Sie Ich spreche Türkisch; verwenden Sie bei Bedarf Ihre Bitte um Wiederholung."
+          },
+          "exerciseIds": [
+            "l06-e07",
+            "l06-e08",
+            "l06-e09"
+          ],
+          "audioIds": []
+        }
+      ]
     }
   ],
   "audio": [

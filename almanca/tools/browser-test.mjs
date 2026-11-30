@@ -158,6 +158,44 @@ try{
    await context.close();
   }
  }
+ // Pedagogical blocks: actual responsive rendering, keyboard focus, progress,
+ // deep links and the optional lookup list; block position is display-only.
+ for(const width of [375,1280]){
+  const context=await browser.newContext({locale:'tr-TR',viewport:{width,height:width===375?812:900},deviceScaleFactor:1});
+  await context.addInitScript(()=>localStorage.setItem('ap_cookie_consent','rejected'));
+  const page=await context.newPage();watch(page);
+  for(const lid of ['l01','l03','l05']){
+   await go(page,unitPath('tr',reference)+'#'+lid);
+   const lesson=reference.data.lessons.find(l=>l.id===lid), panel=page.locator('#'+lid);
+   assert.equal(await panel.locator('[data-ref-block]').count(),lesson.blocks.length);
+   assert.equal(await panel.locator('.ref-first-win').count(),1);
+   assert.equal(await panel.locator('.ref-integration [data-ref-check]').count(),lesson.checklist.length);
+   const blocks=panel.locator('[data-ref-block]'), first=blocks.first();
+   const firstId=await first.getAttribute('id'), secondId=await blocks.nth(1).getAttribute('id');
+   await panel.locator('[data-block-link]').first().click();
+   await page.waitForFunction(id=>document.activeElement?.id===id,firstId);
+   await noOverflow(page,lid+' '+width);
+   if(screenshotDir)await page.screenshot({path:path.join(screenshotDir,'A1-01-'+lid+'-'+width+'.png'),fullPage:false});
+   const next=first.locator('.ref-block-actions a').last();
+   await next.focus();await page.keyboard.press('Enter');
+   await page.waitForFunction(id=>document.activeElement?.id===id,secondId);
+   await page.waitForFunction(({lid,n})=>document.querySelector('#'+lid+' [data-block-progress]')?.value===n,{lid,n:2});
+   assert.equal(await panel.locator('[aria-current=location]').getAttribute('href'),'#'+secondId);
+   const audio=lesson.audio[0];
+   if(audio){await page.goto(origin+unitPath('tr',reference)+'#audio-'+audio);await page.waitForFunction(id=>{const a=document.getElementById('audio-'+id);return a&&(!a.closest('details')||a.closest('details').open)},audio);}
+   if(lid==='l03'){
+    const lookup=panel.locator('#reference-l03');
+    assert.equal(await lookup.locator('.ref-vocab').count(),2);
+    assert.deepEqual(await lookup.locator('.ref-vocab').evaluateAll(els=>els.map(el=>el.querySelectorAll('dt').length)),[15,10]);
+    await lookup.locator('summary').click();await noOverflow(page,'lookup '+width);
+   }
+   await blocks.last().locator('.ref-block-actions a').last().click();
+   await page.waitForFunction(id=>document.activeElement?.id==='integration-'+id,lid);
+   await noOverflow(page,'integration '+width);
+  }
+  await context.close();
+ }
+ console.log('PASS 375/1280px lesson 1, 3, 5; block keyboard navigation, focus, position, audio deep links, lookup 15+10, integration anchors and horizontal overflow.');
  // Pre-existing AP-REF v1 state from before this refactor, including all payload fields.
  const oldCtx=await browser.newContext({locale:'tr-TR',viewport:{width:390,height:844}});
  const oldState={version:1,answers:{'l01-e02':{value:1,checked:true,correct:true}},checks:{'l01-c0':true},mistakes:{'l01-e02':{count:1,value:'Hallo',corrected:true,at:'2026-10-01T00:00:00.000Z'}},completed:['l01'],reviews:{1:{at:'2026-10-02T00:00:00.000Z',scheduled:false,score:4}},draft:'Guten Tag.',last:'l02',completedAt:null};
@@ -256,6 +294,7 @@ try{
  assert.equal(await fpage.locator('[data-project-draft]').count(),0);
  assert.equal(await fpage.locator('#block-start-begin').count(),1);
  assert.equal(await fpage.locator('#start-q [data-option-id=yes]').count(),1);
+ assert.equal(await fpage.locator('#middle [data-ref-block],#middle .ref-structured-lesson').count(),0);
  await fpage.locator('[data-ref-step=middle]').click();
  // A fragment click schedules a hashchange task; wait for the actual
  // activation and persisted resume pointer before leaving the document.

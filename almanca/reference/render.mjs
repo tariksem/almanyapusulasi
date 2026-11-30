@@ -57,7 +57,71 @@ export function renderReference(input,l){
  const requiredHeading=(s,minutes)=>level+' · '+(data.completionSteps.indexOf(s.id)+1)+' / '+total+' · '+minutes+' '+label('min',l);
  const extraNote=(title,value)=>value?`<aside class="ref-note"><h3>${tr(title)}</h3><p>${tr(value)}</p></aside>`:'';
  const blocks=x=>x.blocks?.map(b=>`<section class="ref-note" aria-labelledby="block-${e(x.id)}-${e(b.id)}"><h3 id="block-${e(x.id)}-${e(b.id)}">${tr(b.goal)} · ${b.minutes} ${label('min',l)}</h3><ul>${b.vocab.map(v=>`<li>${tr(v)}</li>`).join('')}</ul><p>${tr(b.example)}</p><p>${tr(b.rule)}</p><ul>${b.exerciseIds.map(id=>`<li><a href="#${e(id)}">${tr(x.exercises.find(q=>q.id===id).prompt)}</a></li>`).join('')}</ul></section>`).join('')??'';
- const lessonSection=(s,i)=>{const x=lessonById.get(s.id);return `<section class="ref-section" id="${x.id}" data-ref-panel="${x.id}" aria-labelledby="heading-${x.id}">
+ // Complete authored blocks are the primary lesson flow. Partial v2 block
+ // annotations still use the original view; blockless lessons are byte-identical.
+ const blockId=(x,b)=>'block-'+x.id+'-'+b.id;
+ const fullBlocks=x=>x.blocks?.length&&x.blocks.flatMap(b=>b.exerciseIds).join('|')===x.exercises.map(q=>q.id).join('|');
+ const labelsBlock={
+  recall:L('Kısaca hatırlayın','Quick recall','Kurz wiederholen'),
+  start:L('İlk 2 dakika','First 2 minutes','Die ersten 2 Minuten'),
+  startHelp:L('Okuyun ve iki kez sesli söyleyin. Kusursuz olması gerekmiyor.','Read and say it aloud twice. It does not need to be perfect.','Lesen Sie und sprechen Sie zweimal laut. Es muss nicht perfekt sein.'),
+  block:L('Blok','Block','Block'),position:L('Ders içindeki konum','Position in lesson','Position in der Lektion'),
+  next:L('Sonraki blok','Next block','Nächster Block'),prev:L('Önceki blok','Previous block','Vorheriger Block'),
+  pattern:L('Kalıbı kullanın','Use the phrase','Die Wendung anwenden'),
+  focus:L('Bu blokta','In this block','In diesem Block'),
+  rule:L('Tek küçük kural','One small rule','Eine kleine Regel'),
+  listen:L('Mevcut kaydı dinleyin / metni açın','Listen / open transcript','Hören / Text öffnen'),
+  reference:L('Başvuru listesi (ezber zorunlu değil)','Reference list (no memorization required)','Nachschlageliste (kein Auswendiglernen)'),
+  details:L('Dersin başvuru notları','Lesson reference notes','Nachschlagen zur Lektion'),
+  integration:L('Bütünleyici görev','Integration task','Integrationsaufgabe'),
+  self:L('Kendi kendinizi kontrol edin; bu görev otomatik puanlanmaz.','Check yourself; this task is not automatically graded.','Prüfen Sie sich selbst; diese Aufgabe wird nicht automatisch bewertet.'),
+  toTask:L('Bütünleyici göreve geç','Go to integration task','Zur Integrationsaufgabe')
+ };
+ const bl=k=>tr(labelsBlock[k]);
+ const extraReading=y=>`<div class="ref-example"><h4>${tr(y.title)}</h4><p lang="de" class="ref-text">${e(y.de)}</p>${translation(y)}</div>`;
+ const vocabGrid=vocab=>`<dl class="ref-vocab">${vocab.map(v=>`<div><dt lang="de">${e(v.de)}</dt><dd>${l==='de'?e(v.example||''):e(v[l])+(v.example?` <small lang="de">${e(v.example)}</small>`:'')}</dd></div>`).join('')}</dl>`;
+ const integrationId=x=>'integration-'+x.id;
+ const referenceId=x=>'reference-'+x.id;
+ function structuredLesson(s,i,x){
+  const blocks=x.blocks, total=blocks.length, assignedExtras=new Set(blocks.flatMap(b=>b.extraIndices??[])), lookupWords=new Set((x.referenceGroups??[]).flatMap(g=>g.words));
+  const audioAssigned=blocks.some(b=>b.audioIds!==undefined);
+  const qById=new Map(x.exercises.map((q,i)=>[q.id,{q,n:i+1}]));
+  const firstWin=x.firstWin?`<aside class="ref-first-win"><h4>${bl('start')}</h4><p>${bl('startHelp')}</p><p class="ref-win-phrase"${typeof x.firstWin==='string'?' lang="de"':''}>${tr(x.firstWin)}</p>${x.firstWinMeaning?`<p>${tr(x.firstWinMeaning)}</p>`:''}</aside>`:'';
+  const recall=x.recall?.length?`<details class="ref-recall" open><summary>${bl('recall')}</summary><ul>${x.recall.map(v=>`<li>${tr(v)}</li>`).join('')}</ul></details>`:'';
+  const progress=`<nav class="ref-block-nav" aria-label="${bl('position')}"><p><strong>${bl('position')}</strong> <span data-block-position>1 / ${total}</span></p><progress data-block-progress value="1" max="${total}" aria-label="${bl('position')}"></progress><ol>${blocks.map((b,j)=>`<li><a href="#${blockId(x,b)}" data-block-link="${blockId(x,b)}"${j===0?' aria-current="location"':''}>${j+1}. ${tr(b.title??b.goal)}</a></li>`).join('')}</ol></nav>`;
+  const groups=x.referenceGroups?.length?`<details class="ref-lookup" id="${referenceId(x)}" data-ref-anchor><summary>${bl('reference')}</summary>${x.referenceNote?`<p>${tr(x.referenceNote)}</p>`:''}${x.referenceGroups.map(g=>`<h4>${tr(g.title)}</h4>${vocabGrid(g.words.map(w=>x.vocab.find(v=>v.de===w))) }`).join('')}</details>`:'';
+  const notes=`<details class="ref-lesson-notes"><summary>${bl('details')}</summary>
+   ${(x.extra??[]).map((y,n)=>assignedExtras.has(n)?'':extraReading(y)).join('')}
+   <h3>${label('pattern',l)}</h3><div class="ref-table-wrap"><table class="grammar-table"><tbody>${x.pattern.map((row,n)=>`<tr>${row.map((v,j)=>`<${j===0||(!n&&row[0]==='')?'th':'td'} lang="de">${e(v)}</${j===0||(!n&&row[0]==='')?'th':'td'}>`).join('')}</tr>`).join('')}</tbody></table></div><h3>${label('explain',l)}</h3><p>${tr(x.explanation)}</p>
+   ${[['why',x.why],['pit',x.pitfalls],['culture',x.culture]].map(([k,v])=>`<aside class="ref-note ref-${k}"><h4>${label(k,l)}</h4><p>${tr(v)}</p></aside>`).join('')}
+   ${x.pronunciation?`<div class="ref-note"><h4>${label('pron',l)}</h4><p lang="de" class="ref-pron-words">${x.pronunciation.words.map(e).join(' · ')}</p><p>${tr(x.pronunciation.note)}</p>${x.pronunciation.audio?audioLink(x.pronunciation.audio):''}</div>`:''}
+   ${x.vocab.filter(v=>!lookupWords.has(v.de)).length?`<h3>${label('vocab',l)}</h3>${vocabGrid(x.vocab.filter(v=>!lookupWords.has(v.de))) }`:''}
+  </details>`;
+  const cards=blocks.map((b,j)=>{
+   const id=blockId(x,b), audioIds=audioAssigned?(b.audioIds??[]):j===0?x.audio:[];
+   const vocab=b.vocab.length?`<h4>${bl('focus')}</h4><ul class="ref-block-vocab">${b.vocab.map(v=>`<li${l==='de'||typeof v==='string'?' lang="de"':''}>${tr(v)}</li>`).join('')}</ul>`:'';
+   return `<section class="ref-learning-block" data-ref-block data-block-number="${j+1}" id="${id}" aria-labelledby="${id}-title" tabindex="-1">
+    <div class="ref-block-kicker"><span>${bl('block')} ${j+1} / ${total}</span><span>${b.minutes} ${label('min',l)}</span></div>
+    <h3 id="${id}-title">${tr(b.title??b.goal)}</h3><p class="ref-block-goal">${tr(b.goal)}</p>
+    ${j===0?firstWin:''}
+    <h4>${bl('pattern')}</h4><div class="ref-block-example"><p class="ref-text"${typeof b.example==='string'?' lang="de"':''}>${tr(b.example)}</p>${b.exampleMeaning?`<p>${tr(b.exampleMeaning)}</p>`:''}</div>
+    ${vocab}
+    ${audioIds.length?`<details class="ref-block-listen"><summary>${bl('listen')}</summary>${audioIds.map(audio).join('')}</details>`:''}
+    ${(b.extraIndices??[]).map(n=>extraReading(x.extra[n])).join('')}
+    <aside class="ref-note"><h4>${bl('rule')}</h4><p>${tr(b.rule)}</p></aside>
+    ${groups&&j>=total-2?`<a class="ref-audio-link" href="#${referenceId(x)}">${bl('reference')}</a>`:''}
+    ${b.exerciseIds.length?`<h4>${label('practice',l)}</h4>${b.exerciseIds.map(id=>{const {q,n}=qById.get(id);return exercise(q,n)}).join('')}`:''}
+    <nav class="ref-block-actions" aria-label="${bl('position')}">${j>0?`<a class="button button-outline" href="#${blockId(x,blocks[j-1])}">${bl('prev')}</a>`:''}<a class="button button-primary" href="#${j+1<total?blockId(x,blocks[j+1]):integrationId(x)}">${bl(j+1<total?'next':'toTask')} →</a></nav>
+   </section>`;
+  }).join('');
+  return `<section class="ref-section ref-structured-lesson" id="${x.id}" data-ref-panel="${x.id}" aria-labelledby="heading-${x.id}">
+   ${heading(x.id,stepTitle(s),level+' · '+(stepList.filter(y=>y.type==='lesson').findIndex(y=>y.id===s.id)+1)+' / '+data.lessons.length+' · '+x.minutes+' '+label('min',l))}
+   <p class="ref-goal">${tr(x.goal)}</p>${recall}${progress}${cards}${groups}${notes}
+   <section class="ref-integration" id="${integrationId(x)}" data-ref-anchor tabindex="-1" aria-labelledby="${integrationId(x)}-title"><h3 id="${integrationId(x)}-title">${bl('integration')}</h3>${x.integrationTask?`<p>${tr(x.integrationTask)}</p>`:''}<p class="ref-small">${bl('self')}</p>
+   <h4>${label('checklist',l)}</h4>${checkboxes(x.id,x.checklist)}${finish(x.id)}${next(i)}</section>
+  </section>`;
+ }
+ const lessonSection=(s,i)=>{const x=lessonById.get(s.id);if(fullBlocks(x))return structuredLesson(s,i,x);return `<section class="ref-section" id="${x.id}" data-ref-panel="${x.id}" aria-labelledby="heading-${x.id}">
  ${heading(x.id,stepTitle(s),level+' · '+(stepList.filter(s=>s.type==='lesson').findIndex(y=>y.id===s.id)+1)+' / '+data.lessons.length+' · '+x.minutes+' '+label('min',l))}
  <p class="ref-goal">${tr(x.goal)}</p>
  ${extraNote(L('İlk adım','First win','Erster Erfolg'),x.firstWin)}${x.recall?.length?`<aside class="ref-note"><h3>${tr(L('Hatırlayın','Recall','Wiederholen'))}</h3><ul>${x.recall.map(v=>`<li>${tr(v)}</li>`).join('')}</ul></aside>`:''}${x.example?`<h3>${label('example',l)}</h3><div class="ref-example"><p lang="de" class="ref-text">${e(a.get(x.example).de)}</p>${translation(a.get(x.example))}</div>`:''}

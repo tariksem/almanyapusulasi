@@ -66,6 +66,7 @@ for(const l of languages){
    const model=JSON.parse(html.match(/<script type="application\/json" id="ref-model">(.*?)<\/script>/s)[1]);
    assert.deepEqual(model.completionSteps,unit.steps);assert.equal(model.testPass,ref.testPass);
    assert.deepEqual(model.exercises.map(x=>x.id),exercises.map(x=>x.id));
+   assert.deepEqual([...html.matchAll(/data-ex="([^"]+)"/g)].map(m=>m[1]),exercises.map(x=>x.id));
    assert.ok(html.includes('/impressum/')&&html.includes('/privacy/'));
    assert.ok(!html.includes('Mevcut dinleme soruları'));
    assert.ok(!["🇹🇷","🇬🇧","🇩🇪"].some(flag=>html.includes(flag)));
@@ -113,11 +114,20 @@ try{
   const model=JSON.parse(html.match(/<script type="application\/json" id="ref-model">(.*?)<\/script>/s)[1]);
   assert.equal(d.lessons.length,3);assert.equal(d.project,undefined);assert.equal(d.test.length,12);
   assert.deepEqual(model.completionSteps,['start','middle','end','checkpoint']);assert.equal(model.testPass,9);
-  assert.ok(html.includes('max="4"')&&html.includes('data-option-id="yes"')&&html.includes('block-start-begin')&&html.includes('href="#start-q"'));
+  assert.ok(html.includes('max="4"')&&html.includes('data-option-id="yes"')&&html.includes('block-start-begin')&&html.includes('id="start-q"'));
   assert.ok(!html.includes('data-project-draft'));
   assert.equal((html.match(/data-ref-panel="/g)||[]).length,d.steps.length);
   assert.ok(html.includes('name="robots" content="noindex, follow"'));
  }
+ const blockless=structuredClone(d);
+ for(const lesson of blockless.lessons)for(const field of ['blocks','firstWin','integrationTask','recall'])delete lesson[field];
+ const baseline=JSON.parse(fs.readFileSync(path.join(root,'scripts/tests/academy/no-block-render-sha256.json'),'utf8'));
+ for(const l of languages){
+  const html=renderReference(blockless,l);
+  assert.equal(crypto.createHash('sha256').update(html).digest('hex'),baseline[l],l+' blockless renderer changed');
+  assert.ok(!html.includes('data-ref-block'));
+ }
+ console.log('PASS blockless synthetic fixture: exact pre-Package-3 HTML SHA-256 in TR/EN/DE.');
  // A real v1-shaped document (same input fields as the original v1 JSON);
  // reader populates v2 metadata without modifying the v1 source.
  const v1=structuredClone(d);v1.schemaVersion=1;
@@ -128,3 +138,20 @@ try{
  for(const l of languages)assert.equal(renderReference(v1,l),renderReference(normalized,l));
  console.log('PASS schema v1 reader: identical normalized rendering in TR/EN/DE; v2 fixture: 3 lessons, no project, 12 questions (9 pass), 4 required steps; fixture absent from production catalog.');
 }finally{fs.rmSync(temp,{recursive:true,force:true});}
+
+// Reference U01 immutable pre-Package-3 snapshot. The old question objects
+// include IDs, order, answers, options, translations and feedback.
+const protectedData=JSON.parse(fs.readFileSync(path.join(root,'scripts/tests/academy/package3-regression.json'),'utf8'));
+const ref=JSON.parse(fs.readFileSync(path.join(academy,'reference/a1-u01.json'),'utf8'));
+const oldIds=new Set(protectedData.exerciseIds);
+const oldExercises=ref.lessons.flatMap(l=>l.exercises).concat(ref.test,ref.reviews.flatMap(r=>r.exercises)).filter(q=>oldIds.has(q.id));
+const hashObject=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+assert.deepEqual(oldExercises.map(q=>q.id),protectedData.exerciseIds);
+assert.equal(hashObject(oldExercises),protectedData.exercisesSha256);
+assert.equal(hashObject(ref.audio),protectedData.audioSha256);
+assert.deepEqual(ref.lessons.map(l=>l.id),protectedData.lessonIds);
+assert.equal(hashObject(ref.lessons.map(l=>l.goal)),protectedData.lessonGoalsSha256);
+assert.equal(hashObject(Object.fromEntries(Object.entries(ref).filter(([k])=>k!=='lessons'))),protectedData.protectedUnitSha256);
+assert.equal(ref.lessons.reduce((n,l)=>n+l.exercises.length,0),57);
+assert.equal(ref.lessons.reduce((n,l)=>n+l.blocks.length,0),21);
+console.log('PASS Package 3: 87 old exercise objects/order, audio metadata, lesson ordering/goals and all other unit fields unchanged; 57 lesson exercises in 21 blocks.');
