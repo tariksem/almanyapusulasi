@@ -257,13 +257,18 @@ try{
  assert.equal(await fpage.locator('#block-start-begin').count(),1);
  assert.equal(await fpage.locator('#start-q [data-option-id=yes]').count(),1);
  await fpage.locator('[data-ref-step=middle]').click();
+ // A fragment click schedules a hashchange task; wait for the actual
+ // activation and persisted resume pointer before leaving the document.
+ await fpage.waitForFunction(id=>{const last=JSON.parse(localStorage.getItem('AP-V18-last')||'null');return document.querySelector('[data-ref-panel=middle]')?.hidden===false&&last?.unit===id&&last.step==='middle';},synthetic.id);
  await go(fpage,'/almanca/a2/');
- assert.ok((await fpage.locator('[data-resume-link]').getAttribute('href')).endsWith('#middle'));
+ const fixtureResume=await fpage.locator('[data-resume-link]').getAttribute('href');
+ assert.ok(fixtureResume.endsWith('#middle'),JSON.stringify({fixtureResume,last:await fpage.evaluate(()=>localStorage.getItem('AP-V18-last'))}));
  await fpage.locator('[data-resume-link]').click();
  await fpage.waitForFunction(()=>document.querySelector('[data-ref-panel=middle]')?.hidden===false);
  for(const [i,id] of model.completionSteps.entries()){
   await fpage.locator('[data-ref-step="'+id+'"]').click();
   const panel=fpage.locator('[data-ref-panel="'+id+'"]');
+  await panel.waitFor({state:'visible'});
   await panel.locator('[data-finish]').click();
   assert.notEqual(await panel.locator('[data-finish-status]').textContent(),'Tamamlandı.');
   const qs=model.exercises.filter(q=>model.owners[q.id]===id);
