@@ -6,6 +6,17 @@ const key='AP-REF-'+model.id+'-v2',oldKey='AP-REF-'+model.id+'-v1';
 let state=freshState(steps[0]),lastWritten=null,storageBlocked=false;
 const $=(s,p=document)=>p.querySelector(s);
 const $$=(s,p=document)=>[...p.querySelectorAll(s)];
+// One independent, display-only preference shared between reference units.
+const pronKey='AP-REF-turkish-readings-v1';
+const pronToggles=$$('[data-pronunciation-toggle]');
+if(pronToggles.length){
+ const update=enabled=>{for(const el of $$('[data-tr-reading]'))el.hidden=!enabled;for(const control of pronToggles){control.checked=enabled;control.closest('[data-pronunciation-control]').hidden=false;}};
+ let enabled=pronToggles[0].dataset.default==='on';
+ try{const saved=localStorage.getItem(pronKey);if(saved==='on'||saved==='off')enabled=saved==='on';}catch{}
+ update(enabled);
+ for(const control of pronToggles)control.addEventListener('change',()=>{update(control.checked);try{localStorage.setItem(pronKey,control.checked?'on':'off');}catch{}});
+ window.addEventListener('storage',ev=>{if(ev.key===pronKey)update(ev.newValue==='on'||ev.newValue===null&&pronToggles[0].dataset.default==='on');});
+}
 function storageWarning(message){const el=$('[data-ref-storage]');if(message)el.textContent=message;el.hidden=false}
 function save(){
  if(storageBlocked)return;

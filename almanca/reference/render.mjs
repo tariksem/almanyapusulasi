@@ -69,6 +69,20 @@ export function renderReference(input,l){
  const a=new Map(data.audio.map(x=>[x.id,x]));
  const owner=new Map(data.lessons.flatMap(x=>x.audio.map(id=>[id,x.id])));
  const tr=(v)=>e(t(v,l));
+ // Optional pronunciation aid. Turkish hints never enter the exam model.
+ const readingMap=l==='tr'?data.turkishReadings:undefined;
+ const showByDefault=level==='A1';
+ const pronGuide=root+'telaffuz/';
+ const guideLabel=tr(L('Telaffuz rehberi','Pronunciation guide','Aussprachehilfe'));
+ const guideLink=`<a class="ref-pron-guide-link" href="${pronGuide}">${guideLabel} →</a>`;
+ const germanLabel=v=>typeof v==='string'?v:v?.de;
+ const reading=v=>{
+  const key=germanLabel(v);
+  if(!readingMap||!Object.hasOwn(readingMap,key))return '';
+  const text=e(readingMap[key]).replace(/\(ch([₁₂])\)/g,(_,n)=>`<a class="ref-sound-marker" href="${pronGuide}#ch${n==='₁'?'1':'2'}" aria-label="CH${n}: ses açıklaması">ch${n}</a>`);
+  return `<span class="ref-tr-reading" data-tr-reading${showByDefault?'':' hidden'} lang="tr"><span class="ref-reading-label">≈ </span>${text}</span>`;
+ };
+ const readingTools=x=>(data.turkishReadings||design)?`<div class="ref-pronunciation-tools">${reading(x.firstWin)}<div class="ref-pronunciation-controls">${readingMap?`<label data-pronunciation-control hidden><input type="checkbox" data-pronunciation-toggle data-default="${showByDefault?'on':'off'}"${showByDefault?' checked':''}> Türkçe okunuşları göster</label>`:''}${guideLink}</div>${readingMap?'<p class="ref-pronunciation-caption" data-tr-reading'+(showByDefault?'':' hidden')+'>Yaklaşık okunuş — gerçek Almanca sesin yerine geçmez.</p>':''}</div>`:'';
  const btn=(k,attr='')=>`<button type="button" class="button button-outline" ${attr}>${label(k,l)}</button>`;
  const audioLink=id=>`<a class="ref-audio-link" href="#audio-${e(id)}" data-ref-audio="${e(id)}" data-ref-target="${e(owner.get(id))}">${label('audioLink',l)}: ${tr(a.get(id).title)}</a>`;
  function translation(item){return l==='de'?'':`<details><summary>${label('read',l)}</summary><p class="ref-text">${e(item[l])}</p></details>`}
@@ -93,7 +107,7 @@ export function renderReference(input,l){
  const heading=(id,title,num)=>`<div class="ref-section-head"><span class="eyebrow">${num}</span><h2 tabindex="-1" id="heading-${id}">${tr(title)}</h2></div>`;
  const requiredHeading=(s,minutes)=>level+' · '+(data.completionSteps.indexOf(s.id)+1)+' / '+total+' · '+minutes+' '+label('min',l);
  const extraNote=(title,value)=>value?`<aside class="ref-note"><h3>${tr(title)}</h3><p>${tr(value)}</p></aside>`:'';
- const blocks=x=>x.blocks?.map(b=>`<section class="ref-note" aria-labelledby="block-${e(x.id)}-${e(b.id)}"><h3 id="block-${e(x.id)}-${e(b.id)}">${tr(b.goal)} · ${b.minutes} ${label('min',l)}</h3><ul>${b.vocab.map(v=>`<li>${tr(v)}</li>`).join('')}</ul><p>${tr(b.example)}</p><p>${tr(b.rule)}</p><ul>${b.exerciseIds.map(id=>`<li><a href="#${e(id)}">${tr(x.exercises.find(q=>q.id===id).prompt)}</a></li>`).join('')}</ul></section>`).join('')??'';
+ const blocks=x=>x.blocks?.map(b=>`<section class="ref-note" aria-labelledby="block-${e(x.id)}-${e(b.id)}"><h3 id="block-${e(x.id)}-${e(b.id)}">${tr(b.goal)} · ${b.minutes} ${label('min',l)}</h3><ul>${b.vocab.map(v=>`<li>${tr(v)}${reading(v)}</li>`).join('')}</ul><p>${tr(b.example)}</p><p>${tr(b.rule)}</p><ul>${b.exerciseIds.map(id=>`<li><a href="#${e(id)}">${tr(x.exercises.find(q=>q.id===id).prompt)}</a></li>`).join('')}</ul></section>`).join('')??'';
  // Complete authored blocks are the primary lesson flow. Partial v2 block
  // annotations still use the original view; blockless lessons are byte-identical.
  const blockId=(x,b)=>'block-'+x.id+'-'+b.id;
@@ -115,7 +129,7 @@ export function renderReference(input,l){
  };
  const bl=k=>tr(labelsBlock[k]);
  const extraReading=y=>`<div class="ref-example"><h4>${tr(y.title)}</h4><p lang="de" class="ref-text">${e(y.de)}</p>${translation(y)}</div>`;
- const vocabGrid=vocab=>`<dl class="ref-vocab">${vocab.map(v=>`<div><dt lang="de">${e(v.de)}</dt><dd>${l==='de'?e(v.example||''):e(v[l])+(v.example?` <small lang="de">${e(v.example)}</small>`:'')}</dd></div>`).join('')}</dl>`;
+ const vocabGrid=vocab=>`<dl class="ref-vocab">${vocab.map(v=>`<div><dt lang="de">${e(v.de)}</dt><dd>${l==='de'?e(v.example||''):e(v[l])+(v.example?` <small lang="de">${e(v.example)}</small>`:'')}${reading(v.de)}</dd></div>`).join('')}</dl>`;
  // Assets are local, allowlisted by the schema's safe basename; missing alt
  // indicates decoration, so the phrase remains the accessible teaching content.
  const illustration=art=>art?`<img class="ref-illustration" src="/almanca/reference/illustrations/${e(art.asset)}.svg" width="240" height="144" loading="lazy" decoding="async" alt="${art.alt?tr(art.alt):''}"${art.alt?'':' aria-hidden="true"'}>`:'';
@@ -141,7 +155,7 @@ export function renderReference(input,l){
   </details>`;
   const cards=blocks.map((b,j)=>{
    const id=blockId(x,b), audioIds=audioAssigned?(b.audioIds??[]):j===0?x.audio:[];
-   const vocab=b.vocab.length?`<h4>${bl('focus')}</h4><ul class="ref-block-vocab">${b.vocab.map(v=>`<li${l==='de'||typeof v==='string'?' lang="de"':''}>${tr(v)}</li>`).join('')}</ul>`:'';
+   const vocab=b.vocab.length?`<h4>${bl('focus')}</h4><ul class="ref-block-vocab">${b.vocab.map(v=>`<li${l==='de'||typeof v==='string'?' lang="de"':''}>${tr(v)}${reading(v)}</li>`).join('')}</ul>`:'';
    return `<section class="ref-learning-block" data-ref-block data-block-number="${j+1}" id="${id}" aria-labelledby="${id}-title" tabindex="-1">
     <div class="ref-block-kicker"><span>${bl('block')} ${j+1} / ${total}</span><span>${b.minutes} ${label('min',l)}</span></div>
     <h3 id="${id}-title">${tr(b.title??b.goal)}</h3><p class="ref-block-goal">${tr(b.goal)}</p>
@@ -157,7 +171,7 @@ export function renderReference(input,l){
   }).join('');
   return `<section class="ref-section ref-structured-lesson" id="${x.id}" data-ref-panel="${x.id}" aria-labelledby="heading-${x.id}">
    ${heading(x.id,stepTitle(s),level+' · '+(stepList.filter(y=>y.type==='lesson').findIndex(y=>y.id===s.id)+1)+' / '+data.lessons.length+' · '+x.minutes+' '+label('min',l))}
-   ${progress}${firstWin}
+   ${progress}${firstWin}${readingTools(x)}
    <details class="ref-lesson-goal"><summary>${label('aboutLesson',l)}</summary><p class="ref-lesson-meta ref-small">${x.minutes} ${label('min',l)}</p><p class="ref-goal">${tr(x.goal)}</p></details>
    ${recall}${blockLinks}${cards}${groups}${notes}
    <section class="ref-integration" id="${integrationId(x)}" data-ref-anchor tabindex="-1" aria-labelledby="${integrationId(x)}-title"><h3 id="${integrationId(x)}-title">${bl('integration')}</h3>${x.integrationTask?`<p>${tr(x.integrationTask)}</p>`:''}<p class="ref-small">${bl('self')}</p>
@@ -167,12 +181,12 @@ export function renderReference(input,l){
  const lessonSection=(s,i)=>{const x=lessonById.get(s.id);if(fullBlocks(x))return structuredLesson(s,i,x);return `<section class="ref-section" id="${x.id}" data-ref-panel="${x.id}" aria-labelledby="heading-${x.id}">
  ${heading(x.id,stepTitle(s),level+' · '+(stepList.filter(s=>s.type==='lesson').findIndex(y=>y.id===s.id)+1)+' / '+data.lessons.length+' · '+x.minutes+' '+label('min',l))}
  <p class="ref-goal">${tr(x.goal)}</p>
- ${extraNote(L('İlk adım','First win','Erster Erfolg'),x.firstWin)}${x.recall?.length?`<aside class="ref-note"><h3>${tr(L('Hatırlayın','Recall','Wiederholen'))}</h3><ul>${x.recall.map(v=>`<li>${tr(v)}</li>`).join('')}</ul></aside>`:''}${x.example?`<h3>${label('example',l)}</h3><div class="ref-example"><p lang="de" class="ref-text">${e(a.get(x.example).de)}</p>${translation(a.get(x.example))}</div>`:''}
+ ${extraNote(L('İlk adım','First win','Erster Erfolg'),x.firstWin)}${readingTools(x)}${x.recall?.length?`<aside class="ref-note"><h3>${tr(L('Hatırlayın','Recall','Wiederholen'))}</h3><ul>${x.recall.map(v=>`<li>${tr(v)}</li>`).join('')}</ul></aside>`:''}${x.example?`<h3>${label('example',l)}</h3><div class="ref-example"><p lang="de" class="ref-text">${e(a.get(x.example).de)}</p>${translation(a.get(x.example))}</div>`:''}
  ${(x.extra??[]).map(y=>`<div class="ref-example"><h4>${tr(y.title)}</h4><p lang="de" class="ref-text">${e(y.de)}</p>${translation(y)}</div>`).join('')}
  <h3>${label('pattern',l)}</h3><div class="ref-table-wrap"><table class="grammar-table"><tbody>${x.pattern.map((row,n)=>`<tr>${row.map((v,j)=>`<${j===0||(!n&&row[0]==='')?'th':'td'} lang="de">${e(v)}</${j===0||(!n&&row[0]==='')?'th':'td'}>`).join('')}</tr>`).join('')}</tbody></table></div><h3>${label('explain',l)}</h3><p>${tr(x.explanation)}</p>
  ${[['why',x.why],['pit',x.pitfalls],['culture',x.culture]].map(([k,v])=>`<aside class="ref-note ref-${k}"><h4>${label(k,l)}</h4><p>${tr(v)}</p></aside>`).join('')}
  ${x.pronunciation?`<div class="ref-note"><h4>${label('pron',l)}</h4><p lang="de" class="ref-pron-words">${x.pronunciation.words.map(e).join(' · ')}</p><p>${tr(x.pronunciation.note)}</p>${x.pronunciation.audio?audioLink(x.pronunciation.audio):''}</div>`:''}
- ${x.vocab.length?`<h3>${label('vocab',l)} · ${x.vocab.length}</h3><dl class="ref-vocab">${x.vocab.map(v=>`<div><dt lang="de">${e(v.de)}</dt><dd>${l==='de'?e(v.example||''):e(v[l])+(v.example?` <small lang="de">${e(v.example)}</small>`:'')}</dd></div>`).join('')}</dl>`:''}
+ ${x.vocab.length?`<h3>${label('vocab',l)} · ${x.vocab.length}</h3><dl class="ref-vocab">${x.vocab.map(v=>`<div><dt lang="de">${e(v.de)}</dt><dd>${l==='de'?e(v.example||''):e(v[l])+(v.example?` <small lang="de">${e(v.example)}</small>`:'')}${reading(v.de)}</dd></div>`).join('')}</dl>`:''}
  ${x.audio.length?`<h3>${label('audio',l)}</h3>${x.audio.map(audio).join('')}`:''}
  ${blocks(x)}<h3>${label('practice',l)} · ${x.exercises.length}</h3>${exercises(x.exercises)}${extraNote(L('Bütünleyici görev','Integration task','Integrationsaufgabe'),x.integrationTask)}
  <h3>${label('checklist',l)}</h3>${checkboxes(x.id,x.checklist)}${finish(x.id)}${next(i)}

@@ -35,7 +35,7 @@ function existsRoute(url){
  return fs.existsSync(path.join(root,target))||tracked.has(target);
 }
 for(const l of languages){
- for(const route of ['',...levels.filter(x=>x.available).map(x=>x.id+'/'),...pilot.map(unitRoute)]){
+ for(const route of ['','telaffuz/',...levels.filter(x=>x.available).map(x=>x.id+'/'),...pilot.map(unitRoute)]){
   const url=origin+prefix(l)+route;
   const file=path.join(root,prefix(l).slice(1)+route,'index.html');
   const html=fs.readFileSync(file,'utf8');pages++;
@@ -60,6 +60,13 @@ for(const l of languages){
   const unit=pilot.find(x=>route===unitRoute(x));
   if(!unit)continue;
   if(unit.data){
+   if(unit.data.turkishReadings){
+    assert.equal(html.includes('data-pronunciation-toggle'),l==='tr');
+    assert.equal(html.includes('class="ref-tr-reading"'),l==='tr');
+    assert.ok(html.includes(prefix(l)+'telaffuz/'));
+    for(const field of html.matchAll(/<fieldset class="ref-question"[^>]*>[\s\S]*?<\/fieldset>/g))assert.ok(!field[0].includes('data-tr-reading'));
+    for(const panel of html.matchAll(/<section class="ref-section" id="(?:project|test|review|errors)"[\s\S]*?<\/section>/g))assert.ok(!panel[0].includes('data-tr-reading'));
+   }
    const ref=unit.data, exercises=[...ref.lessons.flatMap(s=>s.exercises),...ref.test,...ref.reviews.flatMap(r=>r.exercises)];
    assert.equal((html.match(/<audio controls/g)||[]).length,ref.audio.length);
    assert.equal((html.match(/data-ref-panel="/g)||[]).length,ref.steps.length);
@@ -194,6 +201,7 @@ const arts=ref.lessons.flatMap(l=>[l.firstWinIllustration,...l.blocks.map(b=>b.i
 assert.equal(arts.length,12);assert.equal(arts.filter(a=>a.alt).length,3);
 assert.equal(new Set(arts.map(a=>a.asset)).size,12);
 delete reconstructed.shortGoal;
+delete reconstructed.turkishReadings;
 for(const lesson of reconstructed.lessons){delete lesson.firstWinIllustration;for(const block of lesson.blocks??[])delete block.illustration;}
 const bad=structuredClone(ref);bad.lessons[0].firstWinIllustration.asset='../bad';assert.throws(()=>normalizeReference(bad),/local illustration basename/);
 const badAlt=structuredClone(ref);badAlt.lessons[0].firstWinIllustration.alt={tr:'Tek dil'};assert.throws(()=>normalizeReference(badAlt),/TR\/EN\/DE/);
@@ -227,3 +235,23 @@ for(const day of [1,3,7])assert.equal(dueDate('2026-10-01T12:00:00',day).getDate
 console.log('PASS Package 5: 12 local optional illustrations (9 decorative, 3 localized contextual); presentation metadata isolated from protected content.');
 console.log('PASS Package 4 content diff: all 90 IDs/order, full data SHA-256 after reversing only 4 Package 4 + 6 independently reviewed answer appends, Kairo note, and assessment metadata; 87 P3 original questions and all audio metadata also unchanged.');
 console.log('PASS stable-option migration after fixture reorder/text edit, accented answer strictness, local calendar dates +1/+3/+7.');
+
+// Pronunciation-only addition: prior full unit content and audio unchanged.
+const oldUnitHashes={'a1-u01':'a481ecf781bfc73415013337baa6007752896c984fe7cf522f8c4e0b54df4b43','a1-u02':'0fa9af44bdefa21343e95b4b200b259c4649f1076a3f7fe7c4e76db9ba880228'};
+let readings=0;
+for(const [name,hash] of Object.entries(oldUnitHashes)){
+ const d=JSON.parse(fs.readFileSync(path.join(academy,'reference',name+'.json'),'utf8'));
+ const norm=normalizeReference(d);readings+=Object.keys(norm.turkishReadings).length;
+ const stripped=structuredClone(d);delete stripped.turkishReadings;assert.equal(hashObject(stripped),hash,name+' protected content changed');
+ const invalid=structuredClone(d);delete invalid.turkishReadings[Object.keys(invalid.turkishReadings)[0]];assert.throws(()=>normalizeReference(invalid),/must cover/);
+ const a2=structuredClone(d);a2.id='A2-99';assert.ok(renderReference(a2,'tr').includes('data-pronunciation-toggle data-default="off"'));assert.ok(renderReference(a2,'tr').includes('data-tr-reading hidden'));
+ const b1=structuredClone(d);b1.id='B1-99';b1.turkishReadings=Object.fromEntries(Object.entries(b1.turkishReadings).slice(0,1));assert.ok(renderReference(b1,'tr').includes('data-pronunciation-toggle data-default="off"'));
+}
+for(const l of languages){
+ const g=fs.readFileSync(path.join(root,prefix(l).slice(1),'telaffuz/index.html'),'utf8');
+ assert.ok(g.includes('id="ch1"')&&g.includes('id="ch2"')&&g.includes('class="ref-mouth-diagram"'));
+ assert.equal(g.includes('class="ref-approx"'),l==='tr');
+ assert.equal((g.match(/class="ref-mouth-diagram"/g)||[]).length,2);
+ assert.ok(g.includes('name="robots" content="noindex, follow"'));
+}
+console.log('PASS pronunciation: '+readings+' unique authored reading entries, full A1/A2 coverage, B1 selective, default on/off, no answer hints in practice/test, original A1-01/02 JSON hashes after removing display-only field, guide TR/EN/DE.');

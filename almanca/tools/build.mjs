@@ -1,6 +1,7 @@
 // Deterministic static page generator; no edits to V15/V17 sources.
 import fs from 'node:fs';
 import {renderReference} from '../reference/render.mjs';
+import {pronunciationTitle,pronunciationIntro,renderPronunciationGuide} from '../reference/pronunciation-guide.mjs';
 import {loadCatalog,runtimeCatalog,unitRoute} from './catalog.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -50,9 +51,10 @@ const langNames={tr:'Türkçe',en:'English',de:'Deutsch'};
 const flags={tr:'🇹🇷',en:'🇬🇧',de:'🇩🇪'};
 function shell(l,route,title,description,body,attrs=''){
  const reference=attrs.includes('data-reference');
+ const guide=attrs.includes('data-pronunciation-guide');
  const current=href(l,route);
  const alternates=languages.map(x=>`<link rel="alternate" hreflang="${x}" href="${origin+href(x,route)}">`).join('\n');
- const switches=languages.map(x=>`<a class="language-choice${l===x?' selected':''}" data-language="${x}" hreflang="${x}" lang="${x}" href="${href(x,route)}" aria-label="${langNames[x]}"${l===x?' aria-current="true"':''}>${reference?'':'<span aria-hidden="true">'+flags[x]+'</span> '}${x.toUpperCase()}</a>`).join('');
+ const switches=languages.map(x=>`<a class="language-choice${l===x?' selected':''}" data-language="${x}" hreflang="${x}" lang="${x}" href="${href(x,route)}" aria-label="${langNames[x]}"${l===x?' aria-current="true"':''}>${(reference||guide)?'':'<span aria-hidden="true">'+flags[x]+'</span> '}${x.toUpperCase()}</a>`).join('');
  const mainSite=l==='tr'?'/':`/${l}/`;
  return `<!doctype html>
 <html lang="${l}">
@@ -70,7 +72,7 @@ ${alternates}
 <link rel="stylesheet" href="/assets/fonts/news-v4/fonts.css">
 <link rel="stylesheet" href="/almanca/academy.css">
 <script defer src="/assets/js/analytics-consent.js"></script>
-${reference?'<link rel="stylesheet" href="/almanca/reference/reference.css">\n<script type="module" src="/almanca/reference/runtime.mjs"></script>':'<script type="module" src="/almanca/academy.mjs"></script>'}
+${reference||guide?'<link rel="stylesheet" href="/almanca/reference/reference.css">\n':''}${reference?'<script type="module" src="/almanca/reference/runtime.mjs"></script>':'<script type="module" src="/almanca/academy.mjs"></script>'}
 </head>
 <body data-academy="v18" data-locale="${l}" data-route="${route}" ${attrs}>
 <a class="skip-link" href="#main">${escape(t(loc('İçeriğe geç','Skip to content','Zum Inhalt'),l))}</a>
@@ -108,6 +110,7 @@ function home(l){
  <div class="wrap content-stack">
   <section id="levels"><div class="section-heading"><div><span class="eyebrow">A1 — B2</span><h2>${T('choose',l)}</h2><p>${T('levelLead',l)}</p></div></div><div class="level-grid">${levelCards}</div></section>
   <section class="learning-guide"><div class="section-heading"><div><h2>${T('how',l)}</h2><p>${T('howLead',l)}</p></div></div><ol class="flow-grid">${steps.map(([i,k],n)=>`<li><span class="flow-number">${n+1}</span>${icon(i)}<strong>${T(k,l)}</strong></li>`).join('')}</ol></section>
+  <section class="notice"><p><a href="${href(l,'telaffuz/')}">${escape(t(pronunciationTitle,l))} →</a></p></section>
   ${legacy(l)}
  </div>`,'data-page="home"');
 }
@@ -215,6 +218,7 @@ if(checkOnly) {if(fs.readFileSync(manifestPath,'utf8')!==manifest)throw Error('G
 else{fs.mkdirSync(path.dirname(manifestPath),{recursive:true});fs.writeFileSync(manifestPath,manifest);}
 for(const l of languages){
  write(l,'',home(l));
+ write(l,'telaffuz/',shell(l,'telaffuz/',t(pronunciationTitle,l),t(pronunciationIntro,l),renderPronunciationGuide(l,href),'data-page="pronunciation" data-pronunciation-guide'));
  for(const level of levels.filter(x=>x.available))write(l,level.id+'/',levelPage(l,level));
  for(const u of available)write(l,unitRoute(u),unitPage(l,u));
 }

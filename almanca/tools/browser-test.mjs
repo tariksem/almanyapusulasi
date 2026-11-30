@@ -192,6 +192,64 @@ try{
    await context.close();
   }
  }
+ // Pronunciation aid: persistent independent preference, exact language
+ // isolation, reachable CH markers, and no grading/assessment assistance.
+ {
+ const pronCtx=await browser.newContext({locale:'tr-TR',viewport:{width:375,height:667},deviceScaleFactor:1});
+ await pronCtx.addInitScript(()=>localStorage.setItem('ap_cookie_consent','rejected'));
+ const pronPage=await pronCtx.newPage();watch(pronPage);
+ await go(pronPage,unitPath('tr',reference));
+ let panel=pronPage.locator('[data-ref-panel]:visible');
+ assert.ok(await panel.locator('.ref-pronunciation-tools [data-pronunciation-toggle]').isChecked());
+ assert.ok(await panel.locator('.ref-pronunciation-tools .ref-tr-reading').isVisible());
+ assert.match(await panel.locator('.ref-pronunciation-tools .ref-tr-reading').textContent(),/guutın taak/);
+ const before=await pronPage.evaluate(key=>localStorage.getItem(key),reference.storageKey);
+ await panel.locator('[data-pronunciation-toggle]').uncheck();
+ assert.equal(await pronPage.locator('[data-tr-reading]:visible').count(),0);
+ assert.equal(await pronPage.evaluate(key=>localStorage.getItem(key),reference.storageKey),before);
+ await clickRefStep(pronPage,'l02');await pronPage.waitForFunction(()=>document.getElementById('l02')?.hidden===false);
+ panel=pronPage.locator('[data-ref-panel]:visible');assert.ok(!await panel.locator('[data-pronunciation-toggle]').isChecked());
+ await pronPage.reload();await pronPage.waitForFunction(()=>document.body.classList.contains('js-enabled'));
+ assert.equal(await pronPage.locator('[data-tr-reading]:visible').count(),0);
+ const after=await pronPage.evaluate(key=>JSON.parse(localStorage.getItem(key)),reference.storageKey);
+ if(before!==null)for(const field of ['answers','completed','firstAttempts'])assert.deepEqual(after?.[field],JSON.parse(before)?.[field]);
+ await go(pronPage,unitPath('tr',second));panel=pronPage.locator('[data-ref-panel]:visible');assert.ok(!await panel.locator('[data-pronunciation-toggle]').isChecked());
+ await panel.locator('[data-pronunciation-toggle]').check();
+ assert.ok(await panel.locator('.ref-pronunciation-tools .ref-tr-reading').isVisible());
+ await clickRefStep(pronPage,'l03');await pronPage.waitForFunction(()=>document.getElementById('l03')?.hidden===false);
+ panel=pronPage.locator('[data-ref-panel]:visible');
+ assert.ok(await panel.locator('.ref-sound-marker[href$="#ch1"]').first().isVisible());
+ assert.ok(await panel.locator('.ref-sound-marker[href$="#ch2"]').first().isVisible());
+ if(screenshotDir)await pronPage.screenshot({path:path.join(screenshotDir,'pronunciation-A1-02-375.png'),fullPage:false});
+ await panel.locator('.ref-sound-marker[href$="#ch1"]').first().click();
+ await pronPage.waitForURL('**/almanca/telaffuz/#ch1');
+ await pronPage.waitForFunction(()=>document.body.classList.contains('js-enabled'));
+ await pronPage.evaluate(()=>document.fonts.ready);
+ assert.ok(await pronPage.locator('#ch1').isVisible());
+ await noOverflow(pronPage,'pronunciation guide 375');
+ if(screenshotDir)await pronPage.screenshot({path:path.join(screenshotDir,'pronunciation-guide-375.png'),fullPage:false});
+ for(const l of ['en','de']){
+  await go(pronPage,unitPath(l,second));
+  assert.equal(await pronPage.locator('[data-tr-reading],[data-pronunciation-toggle]').count(),0);
+  assert.ok(await pronPage.locator('[data-ref-panel]:visible .ref-pron-guide-link').isVisible());
+ }
+ await go(pronPage,unitPath('tr',reference));assert.ok(await pronPage.locator('[data-ref-panel]:visible [data-pronunciation-toggle]').isChecked());
+ for(const id of ['test','project','review','errors']){await clickRefStep(pronPage,id);await pronPage.waitForFunction(id=>document.getElementById(id)?.hidden===false,id);assert.equal(await pronPage.locator('[data-ref-panel]:visible [data-tr-reading]').count(),0);}
+ await pronCtx.close();
+ for(const l of languages)for(const width of [375,1280]){
+  const c=await browser.newContext({locale:l==='tr'?'tr-TR':l==='en'?'en-GB':'de-DE',viewport:{width,height:900},deviceScaleFactor:1});
+  await c.addInitScript(()=>localStorage.setItem('ap_cookie_consent','rejected'));
+  const p=await c.newPage();watch(p);await go(p,langRoot(l)+'telaffuz/');
+  await noOverflow(p,'pronunciation guide '+l+' '+width);
+  assert.equal(await p.locator('.ref-mouth-diagram').count(),2);
+  assert.equal(await p.locator('.ref-approx').count()>0,l==='tr');
+  const summary=p.locator('#ch1 details summary');await summary.focus();await p.keyboard.press('Enter');
+  assert.ok(await p.locator('#ch1 details').evaluate(el=>el.open));
+  if(screenshotDir&&l==='tr')await p.screenshot({path:path.join(screenshotDir,'pronunciation-guide-'+width+'.png'),fullPage:false});
+  await c.close();
+ }
+ console.log('PASS Turkish approximation toggle persists across lessons/reloads/units; separate storage, CH marker links, TR only, no assessment hints; guide TR/EN/DE mobile/desktop and keyboard IPA disclosure.');
+ }
  // Package 5: read the production-generated routes (not a standalone HTML
  // prototype). A future unit uses this same gate solely by entering the catalog.
  for(const u of pilot.filter(u=>u.data)){

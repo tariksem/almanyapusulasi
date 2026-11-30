@@ -106,6 +106,20 @@ export function normalizeReference(input){
    unique(words,'reference word');
   }
  }
+ // Optional display-only Turkish approximation map, keyed by the exact German
+ // first-win or vocabulary label. Never used in scoring or source audio.
+ if(d.turkishReadings!==undefined){
+  const readings=d.turkishReadings;
+  assert.ok(readings&&typeof readings==='object'&&!Array.isArray(readings),'turkishReadings must be a map');
+  const german=v=>typeof v==='string'?v:v.de;
+  const labels=new Set(lessons.flatMap(l=>[l.firstWin,...l.vocab.map(v=>v.de),...(l.blocks??[]).flatMap(b=>b.vocab)].filter(Boolean).map(german)));
+  for(const [key,reading] of Object.entries(readings)){
+   assert.ok(labels.has(key),'unknown Turkish reading label: '+key);
+   assert.ok(typeof reading==='string'&&reading.trim()&&reading.length<=240&&!/[<>\r\n]/.test(reading),'invalid Turkish reading: '+key);
+   assert.ok(!/\(ch[^)]*\)/.test(reading.replaceAll('(ch₁)','').replaceAll('(ch₂)','')),'unknown ch marker: '+key);
+  }
+  if(['A1','A2'].includes(d.level))assert.deepEqual(Object.keys(readings).sort(),[...labels].sort(),'A1/A2 Turkish reading map must cover all first-win and vocabulary labels');
+ }
  validateExercises(d.test);
  for(const r of d.reviews){integer(r.day,'review day',1);validateExercises(r.exercises);}
  unique(d.reviews.map(r=>r.day),'review day');unique(exerciseIds,'exercise IDs');
