@@ -1,6 +1,6 @@
 // Reference-unit interaction. State is local, isolated from V15/V16/V18.
 const model=JSON.parse(document.getElementById('ref-model').textContent);
-const {labels,locale,steps,owners,audioOwners}=model;
+const {labels,locale,steps,owners,audioOwners,completionSteps,stepKinds,aliases,legacyStorageKeys,completionMessages}=model;
 const key='AP-REF-'+model.id+'-v1';
 const fresh=()=>({version:1,answers:{},checks:{},mistakes:{},completed:[],reviews:{},draft:'',last:steps[0],completedAt:null});
 let state=fresh();
@@ -10,13 +10,12 @@ function storageWarning(){$('[data-ref-storage]').hidden=false}
 try{
  const saved=JSON.parse(localStorage.getItem(key)||'null');
  if(saved?.version===1&&Array.isArray(saved.completed))state={...fresh(),...saved};
- if(localStorage.getItem('AP-V18-'+model.id+'-progress')||localStorage.getItem('AP-V16-A1-U01-COMM-response')||localStorage.getItem('AP-V16-A1-U01-COMM-objective'))$('[data-ref-legacy]').hidden=false;
+ if(legacyStorageKeys.some(key=>localStorage.getItem(key)))$('[data-ref-legacy]').hidden=false;
 }catch{storageWarning()}
 function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{storageWarning()}}
 function saveLast(id){try{localStorage.setItem('AP-V18-last',JSON.stringify({unit:model.id,step:id}));}catch{storageWarning()}}
-const exam=model.exercises.filter(x=>owners[x.id]==='test');
+const exam=model.exercises.filter(x=>stepKinds[owners[x.id]]==='test');
 const exercises=new Map(model.exercises.map(x=>[x.id,x]));
-const aliases={d01:'l01',d02:'l02',d03:'l03',comm:'l04',d04:'l06'};
 const normalize=x=>String(x??'').normalize('NFC').toLocaleLowerCase('de').replace(/[,.!?;:„“"’']/g,'').trim().replace(/\s+/g,' ');
 const panels=$$('[data-ref-panel]');
 let active=steps[0];
@@ -28,7 +27,7 @@ function show(id,focus=false,target=null){
   if(link.dataset.refStep===id)link.setAttribute('aria-current','step');else link.removeAttribute('aria-current');
  }
  for(const a of $$('audio'))if(a.closest('[data-ref-panel]')?.hidden)a.pause();
- if(id!=='review'&&id!=='errors'){state.last=id;saveLast(id);save()}
+ if(completionSteps.includes(id)){state.last=id;saveLast(id);save()}
  if(focus){
   const dest=target||document.getElementById('heading-'+id);
   if(dest){if(!target)dest.focus({preventScroll:true});dest.scrollIntoView({block:'start'});}
@@ -121,21 +120,21 @@ for(const c of $$('[data-ref-check]')){
  c.checked=!!state.checks[c.dataset.refCheck];
  c.addEventListener('change',()=>{state.checks[c.dataset.refCheck]=c.checked;save()});
 }
-const draft=$('[data-project-draft]');draft.value=state.draft;
-draft.addEventListener('input',()=>{state.draft=draft.value;save()});
+const draft=$('[data-project-draft]');
+if(draft){draft.value=state.draft;draft.addEventListener('input',()=>{state.draft=draft.value;save()});}
 function checked(id){return $$('[data-ref-check]',document.getElementById(id)).every(x=>x.checked)}
 function sectionAnswers(id){return model.exercises.filter(x=>owners[x.id]===id)}
 function mark(id){
  if(!state.completed.includes(id))state.completed.push(id);
- if(steps.slice(0,8).every(x=>state.completed.includes(x))&&!state.completedAt)state.completedAt=new Date().toISOString();
+ if(completionSteps.every(x=>state.completed.includes(x))&&!state.completedAt)state.completedAt=new Date().toISOString();
  save();refresh();
 }
 for(const button of $$('[data-finish]'))button.addEventListener('click',()=>{
  const id=button.dataset.finish,section=document.getElementById(id),msg=$('[data-finish-status]',section);
  let ok,missing;
- if(id==='project'){ok=state.draft.trim().length>0&&checked(id);missing=labels.needProject}
- else if(id==='test'){ok=exam.every(q=>state.answers[q.id]?.checked)&&exam.filter(q=>state.answers[q.id]?.correct).length>=model.testPass;missing=labels.needTest}
- else{ok=sectionAnswers(id).every(q=>state.answers[q.id]?.checked)&&checked(id);missing=labels.need}
+ if(stepKinds[id]==='project'){ok=state.draft.trim().length>0&&checked(id);missing=completionMessages[id]}
+ else if(stepKinds[id]==='test'){ok=exam.every(q=>state.answers[q.id]?.checked)&&exam.filter(q=>state.answers[q.id]?.correct).length>=model.testPass;missing=labels.needTest}
+ else{ok=sectionAnswers(id).every(q=>state.answers[q.id]?.checked)&&checked(id);missing=completionMessages[id]}
  if(ok){mark(id);msg.textContent=labels.done}else msg.textContent=missing;
 });
 function dueDate(day){if(!state.completedAt)return null;const d=new Date(state.completedAt);d.setDate(d.getDate()+day);return d}
@@ -143,15 +142,15 @@ for(const review of $$('[data-review]')){
  const day=Number(review.dataset.review);
  $('[data-review-finish]',review).addEventListener('click',()=>{
   const items=$$('[data-ex]',review);const result=$('[data-review-status]',review);
-  if(!items.every(x=>state.answers[x.dataset.ex]?.checked)){result.textContent=labels.need.replace(' ve üç kutuyu işaretleyin','').replace(' and tick all three items','').replace(' und markieren Sie die drei Punkte','');return}
+  if(!items.every(x=>state.answers[x.dataset.ex]?.checked)){result.textContent=model.reviewNeed;return}
   const due=dueDate(day),now=new Date();
   state.reviews[day]={at:now.toISOString(),scheduled:!!due&&now>=due,score:items.filter(x=>state.answers[x.dataset.ex]?.correct).length};
   result.textContent=state.reviews[day].scheduled?labels.done:labels.reviewEarly;save();refresh();
  });
 }
 function refresh(){
- const count=steps.slice(0,8).filter(x=>state.completed.includes(x)).length;
- $('[data-ref-progress-label]').textContent=count+' / 8';$('.ref-progress progress').value=count;
+ const count=completionSteps.filter(x=>state.completed.includes(x)).length;
+ $('[data-ref-progress-label]').textContent=count+' / '+completionSteps.length;$('.ref-progress progress').value=count;
  for(const link of $$('[data-ref-step]')){$('[data-ref-tick]',link).textContent=state.completed.includes(link.dataset.refStep)?'✓':'';link.dataset.complete=String(state.completed.includes(link.dataset.refStep))}
  $('[data-test-score]').textContent=exam.filter(x=>state.answers[x.id]?.correct).length+' / '+exam.length;
  for(const review of $$('[data-review]')){

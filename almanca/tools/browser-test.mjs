@@ -6,16 +6,26 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
-import {catalogA1,languages} from '../content.mjs';
+import {languages} from '../content.mjs';
+import {loadCatalog,unitRoute} from './catalog.mjs';
+import os from 'node:os';
+import {execFileSync} from 'node:child_process';
 const require=createRequire(import.meta.url);
 const { chromium }=require('playwright');
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
+const fixtureOutput=fs.mkdtempSync(path.join(os.tmpdir(),'academy-browser-'));
+execFileSync(process.execPath,[path.join(root,'almanca/tools/build.mjs'),'--fixture','--output-dir',fixtureOutput],{stdio:'inherit'});
+const synthetic=loadCatalog(path.join(root,'scripts/tests/academy/catalog.json')).available[0];
 const staticTypes={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.ico':'image/x-icon','.woff2':'font/woff2','.mp3':'audio/mpeg','.json':'application/json; charset=utf-8'};
 const server=createServer((req,res)=>{
  try{
   const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
   let file=path.resolve(root,'.'+pathname);
-  if(!file.startsWith(root+path.sep)&&file!==root){res.writeHead(403).end();return;}
+  if(req.headers['x-academy-fixture']==='1' && (file===root||file.startsWith(root+path.sep))){
+   let candidate=path.resolve(fixtureOutput,'.'+pathname);
+   if(candidate.startsWith(fixtureOutput+path.sep)&&fs.existsSync(candidate))file=candidate;
+  }
+  if(!file.startsWith(root+path.sep)&&file!==root&&!file.startsWith(fixtureOutput+path.sep)){res.writeHead(403).end();return;}
   if(fs.existsSync(file)&&fs.statSync(file).isDirectory())file=path.join(file,'index.html');
   if(!fs.existsSync(file)){res.writeHead(404).end();return;}
   const stat=fs.statSync(file);
@@ -33,10 +43,11 @@ const server=createServer((req,res)=>{
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const origin='http://127.0.0.1:'+server.address().port;
 const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_BIN?{executablePath:process.env.CHROMIUM_BIN}:{channel:'chrome'}),args:['--no-sandbox','--disable-dev-shm-usage']});
-const pilot=catalogA1.filter(u=>u.available);
-const steps=['D01','D02','D03','COMM','D04','TEST'];
+const catalog=loadCatalog();
+const pilot=catalog.available;
+const reference=pilot.find(u=>u.data), legacy=pilot.find(u=>u.legacy);
 const langRoot=l=>(l==='tr'?'/':'/'+l+'/')+'almanca/';
-const unitPath=(l,u)=>langRoot(l)+'a1/'+u.slug+'/';
+const unitPath=(l,u)=>langRoot(l)+unitRoute(u);
 const source=JSON.parse(fs.readFileSync(path.join(root,'almanca-akademisi-demo/dinleme-v15-kaynak.json'),'utf8'));
 const quality=JSON.parse(fs.readFileSync(path.join(root,'almanca-akademisi-demo/dinleme-v17-kalite.json'),'utf8'));
 const baseMap=new Map(source.base_lessons.map(x=>[x.id,x]));
@@ -68,11 +79,11 @@ async function noOverflow(page,p){
  assert.ok(metrics.filters.every(x=>x==='none'));
 }
 async function assertUnit(page,u){
- if(u.id==='A1-01'){
-  assert.equal(await page.locator('[data-ref-panel]').count(),10);
+ if(u.data){
+  assert.equal(await page.locator('[data-ref-panel]').count(),u.data.steps.length);
   assert.equal(await page.locator('[data-ref-panel]:visible').count(),1);
-  assert.equal(await page.locator('audio').count(),10);
-  const model=JSON.parse(await page.locator('#ref-model').textContent());assert.equal(model.exercises.length,87);
+  assert.equal(await page.locator('audio').count(),u.audioCount);
+  const model=JSON.parse(await page.locator('#ref-model').textContent());assert.equal(model.exercises.length,u.data.lessons.reduce((n,s)=>n+s.exercises.length,0)+u.data.test.length+u.data.reviews.reduce((n,r)=>n+r.exercises.length,0));
   for(const q of model.exercises.filter(x=>['choice','match','dialogue','truefalse'].includes(x.type))){
    assert.deepEqual(await page.locator('#'+q.id+' .ref-options label span').allTextContents(),q.options);
    assert.equal(await page.locator('#'+q.id+' input[type=radio]').count(),q.options.length);
@@ -80,14 +91,15 @@ async function assertUnit(page,u){
   for(const id of model.steps){await page.locator('[data-ref-step="'+id+'"]').click();await page.waitForFunction(s=>document.querySelector('[data-ref-panel="'+s+'"]')?.hidden===false,id);await noOverflow(page,id);}
   return;
  }
- assert.equal(await page.locator('[data-step]').count(),6);
+ const steps=u.steps;
+ assert.equal(await page.locator('[data-step]').count(),steps.length);
  assert.equal(await page.locator('[data-step]:visible').count(),1);
- assert.equal(await page.locator('audio').count(),5);
+ assert.equal(await page.locator('audio').count(),u.audioCount);
  const ids=await page.locator('[data-step]').evaluateAll(els=>els.map(x=>x.dataset.step));
  assert.deepEqual(ids,steps);
- const number=u.number;
+ const sourcePrefix=u.legacy.sourcePrefix;
  for(const step of steps.filter(x=>x!=='TEST')){
-  const item=step==='COMM'?commMap.get('A1-U'+number+'-COMM'):baseMap.get('A1-U'+number+'-'+step);
+  const item=step==='COMM'?commMap.get(sourcePrefix+'-COMM'):baseMap.get(sourcePrefix+'-'+step);
   const section=page.locator('[data-step="'+step+'"]');
   assert.equal(await section.locator('audio').getAttribute('src'),'/almanca-akademisi-demo/'+item.audio_path);
   const text=await section.locator('.transcript p').textContent();
@@ -128,24 +140,44 @@ try{
    const context=await browser.newContext({locale:locale==='tr'?'tr-TR':locale==='en'?'en-GB':'de-DE',viewport:{width,height:width===1366?900:844},deviceScaleFactor:1});
    await context.addInitScript(()=>localStorage.setItem('ap_cookie_consent','rejected'));
    const page=await context.newPage();watch(page);
-   for(const route of [langRoot(locale),langRoot(locale)+'a1/',...pilot.map(u=>unitPath(locale,u))]){
+   for(const route of [langRoot(locale),...catalog.levels.filter(l=>l.available).map(l=>langRoot(locale)+l.id+'/'),...pilot.map(u=>unitPath(locale,u))]){
     await go(page,route);visited++;
     assert.equal(await page.locator('html').getAttribute('lang'),locale);
     assert.equal(await page.locator('h1').count(),1);
     assert.equal(await page.locator('link[rel=alternate][hreflang]').count(),4);
     await noOverflow(page,route);
-    if(route.endsWith('a1/')){const badgeLines=await page.locator('.level-token.big').evaluate(el=>{const range=document.createRange();range.selectNodeContents(el);return range.getClientRects().length;});assert.equal(badgeLines,1);assert.equal(await page.locator('[data-unit-card]').count(),12);assert.equal(await page.locator('.unit-open').count(),2);assert.equal(await page.locator('.genre-label').textContent(),'Telefongespräch');}
-    if(route===langRoot(locale))assert.equal(await page.locator('.level-card').count(),4);
+    const level=catalog.levels.find(l=>route===langRoot(locale)+l.id+'/');if(level){const badgeLines=await page.locator('.level-token.big').evaluate(el=>{const range=document.createRange();range.selectNodeContents(el);return range.getClientRects().length;});assert.equal(badgeLines,1);assert.equal(await page.locator('[data-unit-card]').count(),catalog.units.filter(u=>u.level===level.id).length);assert.equal(await page.locator('.unit-open').count(),level.availableCount);}
+    if(route===langRoot(locale))assert.equal(await page.locator('.level-card').count(),catalog.levels.length);
     const unit=pilot.find(u=>route.endsWith(u.slug+'/'));
     if(unit)await assertUnit(page,unit);
     if(screenshotDir&&locale==='tr'&&[390,1366].includes(width)){
-     if(unit){await page.locator(unit.id==='A1-01'?'[data-ref-step=l01]':'[data-step-link=D01]').click();await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));}
+     if(unit){await page.locator(unit.data?`[data-ref-step="${unit.steps[0]}"]`:`[data-step-link="${unit.steps[0]}"]`).click();await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));}
      await page.screenshot({path:path.join(screenshotDir,(unit?unit.id:route.endsWith('a1/')?'level':'home')+'-'+width+'.png'),fullPage:false});
     }
    }
    await context.close();
   }
  }
+ // Pre-existing AP-REF v1 state from before this refactor, including all payload fields.
+ const oldCtx=await browser.newContext({locale:'tr-TR',viewport:{width:390,height:844}});
+ const oldState={version:1,answers:{'l01-e02':{value:1,checked:true,correct:true}},checks:{'l01-c0':true},mistakes:{'l01-e02':{count:1,value:'Hallo',corrected:true,at:'2026-10-01T00:00:00.000Z'}},completed:['l01'],reviews:{1:{at:'2026-10-02T00:00:00.000Z',scheduled:false,score:4}},draft:'Guten Tag.',last:'l02',completedAt:null};
+ await oldCtx.addInitScript(({key,state})=>{localStorage.setItem('ap_cookie_consent','rejected');if(localStorage.getItem(key)===null)localStorage.setItem(key,JSON.stringify(state));},{key:reference.storageKey,state:oldState});
+ const oldPage=await oldCtx.newPage();watch(oldPage);
+ await go(oldPage,unitPath('tr',reference));
+ assert.equal(await oldPage.locator('[data-ref-progress-label]').textContent(),'1 / '+reference.steps.length);
+ assert.equal(await oldPage.locator('[data-ref-panel]:visible').getAttribute('id'),'l02');
+ await oldPage.reload();await oldPage.waitForFunction(()=>document.body.classList.contains('js-enabled'));
+ assert.deepEqual(await oldPage.evaluate(key=>JSON.parse(localStorage.getItem(key)),reference.storageKey),oldState);
+ await go(oldPage,'/almanca/a1/');
+ assert.equal(await oldPage.locator('[data-progress-id="'+reference.id+'"] [data-progress-label]').textContent(),'1 / '+reference.steps.length);
+ assert.ok((await oldPage.locator('[data-resume-link]').getAttribute('href')).endsWith('#l02'));
+ await oldPage.evaluate(id=>localStorage.setItem('AP-V18-last',JSON.stringify({unit:id,step:'COMM'})),reference.id);
+ await oldPage.reload();await oldPage.waitForFunction(()=>document.body.classList.contains('js-enabled'));
+ assert.ok((await oldPage.locator('[data-resume-link]').getAttribute('href')).endsWith('#comm'));
+ await oldPage.locator('[data-resume-link]').click();
+ await oldPage.waitForFunction(()=>document.querySelector('[data-ref-panel=l04]')?.hidden===false);
+ await oldCtx.close();
+ console.log('PASS pre-existing reference v1 state: answers, checks, mistakes, draft, review, completed, last, completedAt unchanged after reload; resume and catalog progress correct.');
  // Progress, old storage preservation, exact content plus playback across two units.
  const ctx=await browser.newContext({locale:'tr-TR',viewport:{width:390,height:844}});
  await ctx.addInitScript(()=>{
@@ -159,14 +191,14 @@ try{
  });
  const page=await ctx.newPage();watch(page);
  await go(page,'/almanca/');assert.match(await page.locator('[data-legacy-progress]').textContent(),/1 \/ 14/);assert.equal(await page.locator('[data-legacy-last] a').getAttribute('href'),'/gunluk-almanca/#apartman');
- await go(page,unitPath('tr',pilot[0]));assert.equal(await page.locator('[data-ref-progress-label]').textContent(),'0 / 8');
+ await go(page,unitPath('tr',reference));assert.equal(await page.locator('[data-ref-progress-label]').textContent(),'0 / 8');
  const saved=await page.evaluate(()=>localStorage.getItem('AP-V16-A1-U01-COMM-objective'));
  assert.equal(await page.locator('[data-ref-legacy]').isVisible(),true);
  await validateAudio(page);
- await page.goto(origin+unitPath('tr',pilot[0])+'#comm');await page.waitForFunction(()=>document.querySelector('[data-ref-panel=l04]')?.hidden===false);
- await page.locator('[data-language=en]').click();await page.waitForURL('**/en/almanca/a1/'+pilot[0].slug+'/#comm');
+ await page.goto(origin+unitPath('tr',reference)+'#comm');await page.waitForFunction(()=>document.querySelector('[data-ref-panel=l04]')?.hidden===false);
+ await page.locator('[data-language=en]').click();await page.waitForURL('**/en/almanca/a1/'+reference.slug+'/#comm');
  await page.waitForFunction(()=>document.querySelector('[data-ref-panel=l04]')?.hidden===false);
- await page.locator('[data-language=tr]').click();await page.waitForURL('**/a1/'+pilot[0].slug+'/#comm');
+ await page.locator('[data-language=tr]').click();await page.waitForURL('**/a1/'+reference.slug+'/#comm');
  await page.locator('[data-ref-step=l01]').click();
  const q=page.locator('#l01-e02');await q.locator('input').first().check();await q.locator('[data-check-answer]').click();
  assert.match(await q.locator('[data-feedback]').textContent(),/Tekrar deneyin/);
@@ -183,7 +215,7 @@ try{
   else await f.locator('input').fill(x.answer[0]);
   await f.locator('[data-check-answer]').click();assert.match(await f.locator('[data-feedback]').textContent(),/Doğru/,x.id);
  }
- for(const id of data.steps.slice(0,8)){
+ for(const id of data.completionSteps){
   await page.locator('[data-ref-step="'+id+'"]').click();
   const section=page.locator('#'+id);
   await section.locator('[data-finish]').click();assert.ok(!(await section.locator('[data-finish-status]').textContent()).includes('Tamamlandı'));
@@ -203,8 +235,8 @@ try{
  assert.equal(await page.evaluate(()=>localStorage.getItem('ap-gunluk-almanca:apartman')),'Könnten Sie bitte die Tür leise schließen?');
  await go(page,'/almanca/a1/');assert.match(await page.locator('[data-progress-id=A1] [data-progress-label]').textContent(),/1 \/ 12/);
  assert.equal(await page.locator('[data-unit-card=A1-01] [data-unit-status]').textContent(),'Tamamlandı');
- assert.ok((await page.locator('[data-resume-link]').getAttribute('href')).includes(pilot[1].slug));
- await go(page,unitPath('tr',pilot[1]));await validateAudio(page);
+ assert.ok((await page.locator('[data-resume-link]').getAttribute('href')).includes(legacy.slug));
+ await go(page,unitPath('tr',legacy));await validateAudio(page);
  // Explicit audio controls must actually set the rate and replay the source.
  const panel=page.locator('[data-step=D01] [data-audio-panel]');
  await panel.locator('[data-rate]').selectOption('0.75');
@@ -212,6 +244,61 @@ try{
  await panel.locator('[data-replay]').click();
  await page.waitForFunction(()=>{const a=document.querySelector('[data-step=D01] audio');return !a.paused&&a.readyState>=2;});await panel.locator('audio').evaluate(el=>el.pause());
  await ctx.close();
+ const fixtureCtx=await browser.newContext({locale:'tr-TR',viewport:{width:390,height:844},extraHTTPHeaders:{'x-academy-fixture':'1'}});
+ await fixtureCtx.addInitScript(()=>localStorage.setItem('ap_cookie_consent','rejected'));
+ const fpage=await fixtureCtx.newPage();watch(fpage);
+ await go(fpage,unitPath('tr',synthetic));
+ const model=JSON.parse(await fpage.locator('#ref-model').textContent());
+ assert.deepEqual(model.completionSteps,['start','middle','end','checkpoint']);
+ assert.equal(await fpage.locator('[data-ref-progress-label]').textContent(),'0 / 4');
+ assert.equal(await fpage.locator('.ref-progress progress').getAttribute('max'),'4');
+ assert.equal(await fpage.locator('[data-ref-panel]').count(),6);
+ assert.equal(await fpage.locator('[data-project-draft]').count(),0);
+ assert.equal(await fpage.locator('#block-start-begin').count(),1);
+ assert.equal(await fpage.locator('#start-q [data-option-id=yes]').count(),1);
+ await fpage.locator('[data-ref-step=middle]').click();
+ // A fragment click schedules a hashchange task; wait for the actual
+ // activation and persisted resume pointer before leaving the document.
+ await fpage.waitForFunction(id=>{const last=JSON.parse(localStorage.getItem('AP-V18-last')||'null');return document.querySelector('[data-ref-panel=middle]')?.hidden===false&&last?.unit===id&&last.step==='middle';},synthetic.id);
+ await go(fpage,'/almanca/a2/');
+ const fixtureResume=await fpage.locator('[data-resume-link]').getAttribute('href');
+ assert.ok(fixtureResume.endsWith('#middle'),JSON.stringify({fixtureResume,last:await fpage.evaluate(()=>localStorage.getItem('AP-V18-last'))}));
+ await fpage.locator('[data-resume-link]').click();
+ await fpage.waitForFunction(()=>document.querySelector('[data-ref-panel=middle]')?.hidden===false);
+ for(const [i,id] of model.completionSteps.entries()){
+  await fpage.locator('[data-ref-step="'+id+'"]').click();
+  const panel=fpage.locator('[data-ref-panel="'+id+'"]');
+  await panel.waitFor({state:'visible'});
+  await panel.locator('[data-finish]').click();
+  assert.notEqual(await panel.locator('[data-finish-status]').textContent(),'Tamamlandı.');
+  const qs=model.exercises.filter(q=>model.owners[q.id]===id);
+  for(const [n,q] of qs.entries()){
+   const field=panel.locator('#'+q.id);
+   // Test requires 9/12: intentionally answer four incorrectly first.
+   await field.locator('input[value="'+(id==='checkpoint'&&n<4?'1':'0')+'"]').check();
+   await field.locator('[data-check-answer]').click();
+  }
+  for(const c of await panel.locator('[data-ref-check]').all())await c.check();
+  await panel.locator('[data-finish]').click();
+  if(id==='checkpoint'){
+   assert.equal(await panel.locator('[data-test-score]').textContent(),'8 / 12');
+   assert.equal(await fpage.locator('[data-ref-progress-label]').textContent(),'3 / 4');
+   const q=panel.locator('#'+qs[0].id);
+   await q.locator('input[value="0"]').check();await q.locator('[data-check-answer]').click();
+   await panel.locator('[data-finish]').click();
+   assert.equal(await panel.locator('[data-test-score]').textContent(),'9 / 12');
+  }
+  assert.equal(await fpage.locator('[data-ref-progress-label]').textContent(),(i+1)+' / 4');
+ }
+ await fpage.reload();await fpage.waitForFunction(()=>document.body.classList.contains('js-enabled'));
+ assert.equal(await fpage.locator('[data-ref-progress-label]').textContent(),'4 / 4');
+ assert.ok(await fpage.evaluate(key=>JSON.parse(localStorage.getItem(key)).completedAt,synthetic.storageKey));
+ await go(fpage,'/almanca/a2/');
+ assert.equal(await fpage.locator('[data-progress-id="'+synthetic.id+'"] [data-progress-label]').textContent(),'4 / 4');
+ assert.equal(await fpage.locator('[data-unit-status]').textContent(),'Tamamlandı');
+ assert.match(await fpage.locator('[data-resume-link]').getAttribute('href'),/#checkpoint$/);
+ await fixtureCtx.close();
+ console.log('PASS synthetic browser: 3 lessons + checkpoint, 6 panels, 4 required steps, resume #middle, 8/12 fails, 9/12 passes, 4/4 persisted and level card complete.');
  assert.deepEqual(errors,[]);
  console.log(`PASS ${visited} responsive route visits (TR/EN/DE × 320/390/1366), ${verifiedQuestions} source-question comparisons, ${audioTests} playable MP3 metadata checks, 8-step reference completion, legacy storage preservation, language switching and audio controls.`);
-}finally{await browser.close();server.close();}
+}finally{await browser.close();server.close();fs.rmSync(fixtureOutput,{recursive:true,force:true});}

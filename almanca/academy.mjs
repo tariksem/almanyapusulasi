@@ -1,4 +1,5 @@
-import { ui, catalogA1, languages } from './content.mjs';
+import { ui, languages } from './content.mjs';
+import {available} from './catalog-runtime.mjs';
 const locale=document.body.dataset.locale;
 const page=document.body.dataset.page;
 document.body.classList.add('js-enabled');
@@ -15,13 +16,11 @@ if(siteHeader){
  document.addEventListener('ap:shell-ready',updateShellHeight);
 }
 const unitId=document.body.dataset.unit;
-const stepIds=['D01','D02','D03','COMM','D04','TEST'];
 const labels=key=>ui[key][locale];
 const prefix='AP-V18-';
-const available=catalogA1.filter(u=>u.available);
 const unitById=new Map(available.map(u=>[u.id,u]));
 const localeRoot=l=>(l==='tr'?'/':'/'+l+'/')+'almanca/';
-const unitUrl=(id,l=locale)=>localeRoot(l)+'a1/'+unitById.get(id).slug+'/';
+const unitUrl=(id,l=locale)=>localeRoot(l)+unitById.get(id).level+'/'+unitById.get(id).slug+'/';
 const memory=new Map();
 let storageAvailable=true;
 function warnStorage(){
@@ -42,26 +41,27 @@ function json(key){
  try{return JSON.parse(get(key));}catch{return null;}
 }
 function setJSON(key,value){set(key,JSON.stringify(value));}
-const progressKey=id=>prefix+id+'-progress';
+const progressKey=id=>unitById.get(id).storageKey;
 function readProgress(id){
  const value=json(progressKey(id));
  if(!value||typeof value!=='object'||Array.isArray(value))return {checked:{},completed:[]};
  const checked=value.checked&&typeof value.checked==='object'&&!Array.isArray(value.checked)?value.checked:{};
- const completed=Array.isArray(value.completed)?[...new Set(value.completed.filter(x=>stepIds.includes(x)))]:[];
+ const completed=Array.isArray(value.completed)?[...new Set(value.completed.filter(x=>unitById.get(id).steps.includes(x)))]:[];
  return {checked,completed};
 }
-const refSteps=['l01','l02','l03','l04','l05','l06','project','test'];
-const stepTotal=id=>id==='A1-01'?refSteps.length:stepIds.length;
+const stepTotal=id=>unitById.get(id).steps.length;
 function progressCount(id){
- if(id==='A1-01'){const ref=json('AP-REF-A1-01-v1');return Array.isArray(ref?.completed)?refSteps.filter(x=>ref.completed.includes(x)).length:0;}
+ const unit=unitById.get(id);
+ if(!unit)return 0;
+ if(unit.reference){const ref=json(unit.storageKey);return Array.isArray(ref?.completed)?unit.steps.filter(x=>ref.completed.includes(x)).length:0;}
  return readProgress(id).completed.length;
 }
-function completeUnits(){return available.filter(u=>progressCount(u.id)===stepTotal(u.id)).length;}
+function completeUnits(level){return available.filter(u=>u.level===level.toLowerCase()&&progressCount(u.id)===stepTotal(u.id)).length;}
 function updateProgress(){
  for(const box of document.querySelectorAll('[data-progress-kind]')){
-  const total=box.dataset.progressKind==='unit'&&box.dataset.progressId==='A1-01'?stepTotal('A1-01'):Number(box.dataset.progressTotal);
+  const total=box.dataset.progressKind==='unit'&&unitById.has(box.dataset.progressId)?stepTotal(box.dataset.progressId):Number(box.dataset.progressTotal);
   box.querySelector('progress').max=total;
-  const count=box.dataset.progressKind==='level'?completeUnits():progressCount(box.dataset.progressId);
+  const count=box.dataset.progressKind==='level'?completeUnits(box.dataset.progressId):progressCount(box.dataset.progressId);
   box.querySelector('progress').value=count;
   box.querySelector('[data-progress-label]').textContent=count+' / '+total;
  }
@@ -70,11 +70,14 @@ function updateProgress(){
   if(unitById.has(id)&&progressCount(id)===stepTotal(id))card.querySelector('[data-unit-status]').textContent=labels('completed');
  }
  const done=document.querySelector('[data-unit-complete]');
- if(done)done.hidden=progressCount(unitId)!==6;
+ if(done)done.hidden=progressCount(unitId)!==stepTotal(unitId);
 }
 function updateResume(){
  const last=json(prefix+'last');
- if(last&&unitById.has(last.unit)&&(stepIds.includes(last.step)||last.unit==='A1-01'&&refSteps.includes(last.step))){
+ const unit=unitById.get(last?.unit);
+ const fragment=typeof last?.step==='string'?last.step.toLowerCase():'';
+ const resumeStep=unit?.reference?(unit.aliases[fragment]||fragment):last?.step;
+ if(unit&&unit.steps.includes(resumeStep)){
   for(const link of document.querySelectorAll('[data-resume-link]')){
    if(progressCount(last.unit)===stepTotal(last.unit)){
     const next=available.find(u=>progressCount(u.id)<stepTotal(u.id));
@@ -162,6 +165,7 @@ for(const panel of document.querySelectorAll('[data-audio-panel]')){
 }
 if(page==='unit'&&unitById.has(unitId)){
  const sections=[...document.querySelectorAll('[data-step]')];
+ const firstStep=unitById.get(unitId).steps[0];
  const byStep=new Map(sections.map(s=>[s.dataset.step,s]));
  let data=readProgress(unitId);
  const sessionChecks=new Set();
@@ -198,7 +202,7 @@ if(page==='unit'&&unitById.has(unitId)){
  }
  function saveProgress(){setJSON(progressKey(unitId),data);updateStepNav();}
  function activate(step,scroll){
-  if(!byStep.has(step))step='D01';
+  if(!byStep.has(step))step=firstStep;
   for(const section of sections){
    const isActive=section.dataset.step===step;
    section.hidden=!isActive;
@@ -221,7 +225,7 @@ if(page==='unit'&&unitById.has(unitId)){
   // Other existing anchors (e.g. the skip link) should not change the active lesson.
   if(requested&&!byStep.has(requested))return;
   const saved=get(prefix+unitId+'-last-step');
-  activate(byStep.has(requested)?requested:byStep.has(saved)?saved:'D01',scroll);
+  activate(byStep.has(requested)?requested:byStep.has(saved)?saved:firstStep,scroll);
  }
  for(const section of sections){
   const step=section.dataset.step;
@@ -277,7 +281,7 @@ if(page==='unit'&&unitById.has(unitId)){
  window.addEventListener('hashchange',()=>selectFromHash(true));
  // An invalid fragment should leave a usable default unit, not 6 expanded lessons.
  const initial=location.hash.slice(1).toUpperCase();
- if(initial&&!byStep.has(initial)){activate('D01',false);}else selectFromHash(false);
+ if(initial&&!byStep.has(initial)){activate(firstStep,false);}else selectFromHash(false);
  updateStepNav();
 }else{
  updateProgress();updateResume();showLegacySummary();
