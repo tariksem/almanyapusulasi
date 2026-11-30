@@ -61,6 +61,27 @@ window.addEventListener('resize',scheduleBlockPosition);
 function revealDetails(target){
  for(let el=target;el;el=el.parentElement)if(el.tagName==='DETAILS')el.open=true;
 }
+// Visual disclosure only; native details remain usable without JavaScript.
+const routeDetails=$('.ref-route-details');
+const routeMedia=window.matchMedia('(min-width: 1024px)');
+function syncRouteLayout(){
+ if(!routeDetails)return;
+ const focused=routeDetails.contains(document.activeElement),summary=$('summary',routeDetails);
+ const summaryFocused=document.activeElement===summary;
+ routeDetails.open=routeMedia.matches;
+ routeDetails.classList.toggle('ref-route-desktop',routeMedia.matches);
+ if(focused&&!routeMedia.matches)summary.focus();
+ if(summaryFocused&&routeMedia.matches)$('[data-ref-step][aria-current]',routeDetails)?.focus();
+}
+syncRouteLayout();
+routeMedia.addEventListener('change',syncRouteLayout);
+function updateRouteLabel(id){
+ if(!routeDetails)return;
+ const link=$$('[data-ref-step]').find(a=>a.dataset.refStep===id);
+ const lessons=steps.filter(step=>stepKinds[step]==='lesson');
+ const index=lessons.indexOf(id),name=link.children[1].textContent;
+ $('[data-route-current]',routeDetails).textContent=index>=0?labels.lesson+' '+(index+1)+' / '+lessons.length+' · '+name:name;
+}
 function show(id,focus=false,target=null){
  if(!steps.includes(id))id=steps[0];
  active=id;
@@ -68,6 +89,8 @@ function show(id,focus=false,target=null){
  for(const link of $$('[data-ref-step]')){
   if(link.dataset.refStep===id)link.setAttribute('aria-current','step');else link.removeAttribute('aria-current');
  }
+ updateRouteLabel(id);
+ if(focus&&routeDetails&&!routeMedia.matches)routeDetails.open=false;
  for(const a of $$('audio'))if(a.closest('[data-ref-panel]')?.hidden)a.pause();
  if(completionSteps.includes(id)){state.last=id;saveLast(id);save()}
  if(focus){
@@ -247,7 +270,14 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshOpe
 function refresh(){
  const count=completionSteps.filter(x=>state.completed.includes(x)).length;
  $('[data-ref-progress-label]').textContent=count+' / '+completionSteps.length;$('.ref-progress progress').value=count;
- for(const link of $$('[data-ref-step]')){$('[data-ref-tick]',link).textContent=state.completed.includes(link.dataset.refStep)?'✓':'';link.dataset.complete=String(state.completed.includes(link.dataset.refStep))}
+ for(const link of $$('[data-ref-step]')){
+  const completed=state.completed.includes(link.dataset.refStep), status=$('[data-ref-completion]',link);
+  $('[data-ref-tick]',link).textContent=completed?'✓':'';
+  link.dataset.complete=String(completed);
+  if(status)status.textContent=completed?' · '+labels.done:'';
+ }
+ const migrationNote=$('[data-ref-migration-note]');
+ if(migrationNote)migrationNote.hidden=!(Object.values(state.legacyUnknown).some(Boolean)||state.migration?.legacyTestRecorded);
  for(const section of panels.filter(p=>stepKinds[p.id]==='lesson')){
   const qs=sectionAnswers(section.id).filter(q=>!isOpen(q)),first=qs.filter(q=>state.firstAttempts[q.id]),right=first.filter(q=>state.firstAttempts[q.id].correct).length,unknown=qs.filter(q=>state.legacyUnknown[q.id]).length;
   const output=$('[data-lesson-result]',section);

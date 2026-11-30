@@ -579,7 +579,10 @@
           ],
           "audioIds": [
             "old-d01"
-          ]
+          ],
+          "illustration": {
+            "asset": "farewell"
+          }
         },
         {
           "id": "hoeflich",
@@ -629,7 +632,10 @@
           ],
           "audioIds": []
         }
-      ]
+      ],
+      "firstWinIllustration": {
+        "asset": "greeting"
+      }
     },
     {
       "title": {
@@ -1175,7 +1181,10 @@
           ],
           "audioIds": [
             "friends"
-          ]
+          ],
+          "illustration": {
+            "asset": "formal-address"
+          }
         },
         {
           "id": "vorstellen",
@@ -1276,7 +1285,15 @@
           ],
           "audioIds": []
         }
-      ]
+      ],
+      "firstWinIllustration": {
+        "asset": "self-introduction",
+        "alt": {
+          "tr": "Bir yetişkin kendisini tanıtırken elini göğsüne koyuyor.",
+          "en": "An adult introduces themself with a hand on their chest.",
+          "de": "Eine erwachsene Person stellt sich vor und legt die Hand auf die Brust."
+        }
+      }
     },
     {
       "title": {
@@ -2095,7 +2112,10 @@
             "l03-e11",
             "l03-e12"
           ],
-          "audioIds": []
+          "audioIds": [],
+          "illustration": {
+            "asset": "home-location"
+          }
         }
       ],
       "referenceGroups": [
@@ -2147,6 +2167,14 @@
         "tr": "Önce kendi ülkenizi ve şehrinizi seçin. Aşağıdaki 25 özel adı topluca ezberlemeniz gerekmez. Ülke adının önündeki die işaretini gerektiğinde kontrol edin.",
         "en": "Choose your own country and city first. You do not need to memorize all 25 names. Check whether a country name has die when needed.",
         "de": "Wählen Sie zuerst Ihr Land und Ihre Stadt. Sie müssen die 25 Namen nicht auswendig lernen. Prüfen Sie bei Bedarf, ob vor dem Ländernamen die steht."
+      },
+      "firstWinIllustration": {
+        "asset": "locations-map",
+        "alt": {
+          "tr": "Evler ve yer işaretleriyle iki konumun gösterildiği basit harita.",
+          "en": "A simple map showing two locations with houses and map pins.",
+          "de": "Eine einfache Karte zeigt zwei Orte mit Häusern und Ortsmarkierungen."
+        }
       }
     },
     {
@@ -2652,7 +2680,10 @@
             "l04-e05",
             "l04-e06"
           ],
-          "audioIds": []
+          "audioIds": [],
+          "illustration": {
+            "asset": "language-conversation"
+          }
         },
         {
           "id": "klaeren",
@@ -2702,7 +2733,15 @@
           ],
           "audioIds": []
         }
-      ]
+      ],
+      "firstWinIllustration": {
+        "asset": "request-repetition",
+        "alt": {
+          "tr": "Bir yetişkin konuşuyor, diğeri dinleyerek yeniden söylemesini rica ediyor.",
+          "en": "One adult speaks while another listens and asks for repetition.",
+          "de": "Eine erwachsene Person spricht, die andere hört zu und bittet um Wiederholung."
+        }
+      }
     },
     {
       "title": {
@@ -3318,9 +3357,15 @@
           "extraIndices": [
             0,
             1
-          ]
+          ],
+          "illustration": {
+            "asset": "email"
+          }
         }
-      ]
+      ],
+      "firstWinIllustration": {
+        "asset": "form"
+      }
     },
     {
       "title": {
@@ -3780,9 +3825,15 @@
             "l06-e08",
             "l06-e09"
           ],
-          "audioIds": []
+          "audioIds": [],
+          "illustration": {
+            "asset": "conversation"
+          }
         }
-      ]
+      ],
+      "firstWinIllustration": {
+        "asset": "personal-details"
+      }
     }
   ],
   "audio": [
@@ -4896,5 +4947,10 @@
     "AP-V18-A1-01-progress",
     "AP-V16-A1-U01-COMM-response",
     "AP-V16-A1-U01-COMM-objective"
-  ]
+  ],
+  "shortGoal": {
+    "tr": "Tanışın, resmî konuşun, form doldurun.",
+    "en": "Introduce yourself, speak formally, fill in a form.",
+    "de": "Sich vorstellen, höflich sprechen, ein Formular ausfüllen."
+  }
 }

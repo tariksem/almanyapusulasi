@@ -16,7 +16,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const fixtureOutput=fs.mkdtempSync(path.join(os.tmpdir(),'academy-browser-'));
 execFileSync(process.execPath,[path.join(root,'almanca/tools/build.mjs'),'--fixture','--output-dir',fixtureOutput],{stdio:'inherit'});
 const synthetic=loadCatalog(path.join(root,'scripts/tests/academy/catalog.json')).available[0];
-const staticTypes={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.ico':'image/x-icon','.woff2':'font/woff2','.mp3':'audio/mpeg','.json':'application/json; charset=utf-8'};
+const staticTypes={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.svg':'image/svg+xml','.ico':'image/x-icon','.woff2':'font/woff2','.mp3':'audio/mpeg','.json':'application/json; charset=utf-8'};
 const server=createServer((req,res)=>{
  try{
   const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
@@ -80,6 +80,37 @@ async function noOverflow(page,p){
  assert.match(metrics.headingFont,/Inter/);
  assert.ok(metrics.filters.every(x=>x==='none'));
 }
+async function openDisclosure(locator){
+ if(await locator.count()&&!(await locator.evaluate(el=>el.open)))await locator.locator(':scope > summary').click();
+}
+async function clickRefStep(page,id){
+ await openDisclosure(page.locator('.ref-route-details'));
+ await page.locator('[data-ref-step="'+id+'"]').click();
+}
+async function clickUnitStart(page,unit){
+ if(unit.data)await clickRefStep(page,unit.steps[0]);
+ else await page.locator('[data-step-link="'+unit.steps[0]+'"]').click();
+}
+async function assertFirstWinFold(page,unit,locale,width,height,lesson){
+ await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));
+ await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+ const panel=page.locator('[data-ref-panel]:visible');
+ const win=panel.locator('.ref-first-win');if(!await win.count())return;
+ const art=win.locator('.ref-illustration');
+ if(await art.count())await page.waitForFunction(()=>{const img=document.querySelector('[data-ref-panel]:not([hidden]) .ref-first-win .ref-illustration');return img?.complete&&img.naturalWidth>0;});
+ const metrics=await win.evaluate(el=>{
+  const r=el.getBoundingClientRect(),phrase=el.querySelector('.ref-win-phrase').getBoundingClientRect();
+  return {top:r.top,height:r.height,visible:Math.max(0,Math.min(r.bottom,innerHeight)-Math.max(r.top,0))/r.height,phraseTop:phrase.top,phraseBottom:phrase.bottom};
+ });
+ const limit=width>=1024?450:600;
+ const info=JSON.stringify({unit:unit.id,locale,width,height,lesson,metrics});
+ assert.ok(metrics.top<=limit, 'First win top exceeds '+limit+'px: '+info);
+ assert.ok(metrics.visible>=.5,'Less than half of first win card visible: '+info);
+ assert.ok(metrics.phraseBottom<=height+1,'First German phrase must be readable without scrolling: '+info);
+ console.log('D32_FOLD '+info);
+ if(screenshotDir&&unit.id===reference.id&&lesson===unit.data.lessons[0].id)
+  await page.screenshot({path:path.join(screenshotDir,'P5-'+unit.id+'-'+locale+'-'+width+'x'+height+'.png')});
+}
 async function assertUnit(page,u){
  if(u.data){
   assert.equal(await page.locator('[data-ref-panel]').count(),u.data.steps.length);
@@ -90,7 +121,7 @@ async function assertUnit(page,u){
    assert.deepEqual(await page.locator('#'+q.id+' .ref-options label span').allTextContents(),q.options);
    assert.equal(await page.locator('#'+q.id+' input[type=radio]').count(),q.options.length);
   }
-  for(const id of model.steps){await page.locator('[data-ref-step="'+id+'"]').click();await page.waitForFunction(s=>document.querySelector('[data-ref-panel="'+s+'"]')?.hidden===false,id);await noOverflow(page,id);}
+  for(const id of model.steps){await clickRefStep(page,id);await page.waitForFunction(s=>document.querySelector('[data-ref-panel="'+s+'"]')?.hidden===false,id);await noOverflow(page,id);}
   return;
  }
  const steps=u.steps;
@@ -153,13 +184,77 @@ try{
     const unit=pilot.find(u=>route.endsWith(u.slug+'/'));
     if(unit)await assertUnit(page,unit);
     if(screenshotDir&&locale==='tr'&&[390,1366].includes(width)){
-     if(unit){await page.locator(unit.data?`[data-ref-step="${unit.steps[0]}"]`:`[data-step-link="${unit.steps[0]}"]`).click();await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));}
+     if(unit){await clickUnitStart(page,unit);await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));}
      await page.screenshot({path:path.join(screenshotDir,(unit?unit.id:route.endsWith('a1/')?'level':'home')+'-'+width+'.png'),fullPage:false});
     }
    }
    await context.close();
   }
  }
+ // Package 5: read the production-generated routes (not a standalone HTML
+ // prototype). A future unit uses this same gate solely by entering the catalog.
+ for(const u of pilot.filter(u=>u.data)){
+  for(const locale of languages){
+   for(const [width,height] of [[375,560],[360,640],[375,667],[768,1024],[1280,720]]){
+    const context=await browser.newContext({locale:locale==='tr'?'tr-TR':locale==='en'?'en-GB':'de-DE',viewport:{width,height},deviceScaleFactor:1});
+    await context.addInitScript(()=>localStorage.setItem('ap_cookie_consent','rejected'));
+    const page=await context.newPage();watch(page);
+    await go(page,unitPath(locale,u));
+    const compact=width<1024,route=page.locator('.ref-route-details');
+    if(!await route.count()){await context.close();continue;} // legacy blockless unit
+    assert.equal(await route.evaluate(el=>el.open),!compact);
+    assert.equal(await page.locator('.ref-sidebar').evaluate(el=>getComputedStyle(el).position),compact?'static':'sticky');
+    const unitAbout=page.locator('.ref-unit-about');
+    assert.equal(await unitAbout.evaluate(el=>el.open),false);
+    // Native keyboard activation, full untruncated goal, all statistics, original
+    // privacy explanation and grammar map remain in the same single DOM.
+    await unitAbout.locator(':scope > summary').focus();await page.keyboard.press('Enter');
+    assert.equal(await unitAbout.evaluate(el=>el.open),true);
+    assert.ok(await unitAbout.locator('.ref-progress').isVisible());
+    assert.ok(await unitAbout.locator('.ref-meta').isVisible());
+    assert.ok(await unitAbout.locator('.ref-grammar').isVisible());
+    const fullGoal=typeof u.data.goal==='string'?u.data.goal:u.data.goal[locale];
+    assert.equal(await unitAbout.locator('.ref-unit-info > p').textContent(),fullGoal);
+    await unitAbout.locator(':scope > summary').focus();await page.keyboard.press('Enter');
+    assert.equal(await unitAbout.evaluate(el=>el.open),false);
+    if(compact)assert.ok(await route.locator(':scope > summary').evaluate(el=>el.getBoundingClientRect().height>=44));
+    for(const lesson of u.data.lessons){
+     if((await page.locator('[data-ref-panel]:visible').getAttribute('id'))!==lesson.id){
+      await clickRefStep(page,lesson.id);
+      await page.waitForFunction(id=>document.getElementById(id)?.hidden===false,lesson.id);
+     }
+     if(compact)assert.equal(await route.evaluate(el=>el.open),false);
+     await noOverflow(page,lesson.id+' '+width+'x'+height);
+     await assertFirstWinFold(page,u,locale,width,height,lesson.id);
+     const panel=page.locator('#'+lesson.id);
+     if(await panel.locator('.ref-first-win').count()){
+      // Recall is visible and before all first practice items; goal is complete.
+      const recall=panel.locator('.ref-recall');
+      if(lesson.recall?.length){
+       assert.equal(await recall.evaluate(el=>el.open),true);
+       assert.deepEqual(await recall.locator('li').allTextContents(),lesson.recall.map(v=>typeof v==='string'?v:v[locale]));
+       assert.ok(await recall.evaluate(el=>!!(el.compareDocumentPosition(el.closest('[data-ref-panel]').querySelector('[data-ex]'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+      }
+      const goal=panel.locator('.ref-lesson-goal');await goal.locator(':scope > summary').focus();await page.keyboard.press('Enter');
+      const text=typeof lesson.goal==='string'?lesson.goal:lesson.goal[locale];
+      assert.equal(await goal.locator('.ref-goal').textContent(),text);
+      await goal.locator(':scope > summary').focus();await page.keyboard.press('Enter');
+      assert.equal(await goal.evaluate(el=>el.open),false);
+     }
+    }
+    // All artwork is a local static asset. Decorative images are silent and
+    // contextual images have genuine locale-specific text, without fake logos.
+    for(const img of await page.locator('.ref-illustration').all()){
+     const meta=await img.evaluate(el=>({alt:el.alt,hidden:el.getAttribute('aria-hidden'),src:el.getAttribute('src')}));
+     assert.equal(meta.hidden==='true',meta.alt==='');
+     assert.match(meta.src,/^\/almanca\/reference\/illustrations\/[a-z0-9-]+\.svg$/);
+     assert.ok(await img.evaluate(el=>new Promise(resolve=>{const probe=new Image();probe.onload=()=>resolve(probe.naturalWidth>0);probe.onerror=()=>resolve(false);probe.src=el.src;})),meta.src);
+    }
+    await context.close();
+   }
+  }
+ }
+ console.log('PASS Package 5 production fold: all authored lessons, TR/EN/DE; 375x560, 360x640, 375x667, 768x1024, 1280x720; native disclosures, complete recall and goals.');
  // Pedagogical blocks: actual responsive rendering, keyboard focus, progress,
  // deep links and the optional lookup list; block position is display-only.
  for(const width of [375,1280]){
@@ -175,6 +270,7 @@ try{
    assert.equal(await panel.locator('.ref-integration [data-ref-check]').count(),lesson.checklist.length);
    const blocks=panel.locator('[data-ref-block]'), first=blocks.first();
    const firstId=await first.getAttribute('id'), secondId=await blocks.nth(1).getAttribute('id');
+   await openDisclosure(panel.locator('.ref-block-list'));
    await panel.locator('[data-block-link]').first().click();
    await page.waitForFunction(id=>document.activeElement?.id===id,firstId);
    await noOverflow(page,lid+' '+width);
@@ -207,6 +303,11 @@ try{
  await go(oldPage,unitPath('tr',reference));
  assert.equal(await oldPage.locator('[data-ref-progress-label]').textContent(),'1 / '+reference.steps.length);
  assert.equal(await oldPage.locator('[data-ref-panel]:visible').getAttribute('id'),'l02');
+ assert.ok(await oldPage.locator('[data-ref-migration-note]').isVisible());
+ assert.match(await oldPage.locator('[data-ref-migration-note]').textContent(),/Eski kayıtta/);
+ await openDisclosure(oldPage.locator('.ref-route-details'));
+ assert.match(await oldPage.locator('[data-ref-step=l01]').ariaSnapshot(),/Tamamlandı/);
+ await oldPage.locator('.ref-route-details > summary').click();
  await oldPage.reload();await oldPage.waitForFunction(()=>document.body.classList.contains('js-enabled'));
  assert.deepEqual(await oldPage.evaluate(key=>JSON.parse(localStorage.getItem(key)),reference.legacyStorageKey),oldState);
  const migrated=await oldPage.evaluate(key=>JSON.parse(localStorage.getItem(key)),reference.storageKey);
@@ -218,8 +319,8 @@ try{
  assert.deepEqual(migrated.answers['l01-e06'].value,['opt-01','opt-02','opt-03','opt-04']);
  for(const id of Object.keys(oldState.answers)){assert.equal(migrated.answers[id].checked,oldState.answers[id].checked);assert.equal(migrated.answers[id].correct,oldState.answers[id].correct);}
  assert.equal(migrated.answers['l01-e05'].value,'Ihnen');assert.equal(migrated.answers['l02-e09'].value,'Guten Tag!');assert.equal(migrated.migration.legacyTestRecorded,true);
- await oldPage.locator('[data-ref-step=l01]').click();await oldPage.locator('#l01').waitFor({state:'visible'});assert.ok(await oldPage.locator('#l01-e02 [data-option-id=opt-02]').isChecked());assert.match(await oldPage.locator('#l01 [data-lesson-result]').textContent(),/Eski kayıtta/);
- await oldPage.locator('[data-ref-step=l02]').click();await oldPage.locator('#l02').waitFor({state:'visible'});
+ await clickRefStep(oldPage,'l01');await oldPage.locator('#l01').waitFor({state:'visible'});assert.ok(await oldPage.locator('#l01-e02 [data-option-id=opt-02]').isChecked());assert.match(await oldPage.locator('#l01 [data-lesson-result]').textContent(),/Eski kayıtta/);
+ await clickRefStep(oldPage,'l02');await oldPage.locator('#l02').waitFor({state:'visible'});
  await go(oldPage,'/almanca/a1/');
  assert.equal(await oldPage.locator('[data-progress-id="'+reference.id+'"] [data-progress-label]').textContent(),'1 / '+reference.steps.length);
  assert.ok((await oldPage.locator('[data-resume-link]').getAttribute('href')).endsWith('#l02'));
@@ -251,10 +352,10 @@ try{
  await page.locator('[data-language=en]').click();await page.waitForURL('**/en/almanca/a1/'+reference.slug+'/#comm');
  await page.waitForFunction(()=>document.querySelector('[data-ref-panel=l04]')?.hidden===false);
  await page.locator('[data-language=tr]').click();await page.waitForURL('**/a1/'+reference.slug+'/#comm');
- await page.locator('[data-ref-step=l01]').click();
+ await clickRefStep(page,'l01');
  const q=page.locator('#l01-e02');await q.locator('input').first().check();await q.locator('[data-check-answer]').click();
  assert.match(await q.locator('[data-feedback]').textContent(),/Tekrar deneyin/);
- await page.locator('[data-ref-step=errors]').click();assert.match(await page.locator('[data-errors]').textContent(),/Guten Tag/);
+ await clickRefStep(page,'errors');assert.match(await page.locator('[data-errors]').textContent(),/Guten Tag/);
  await page.locator('[data-errors] a').click();await page.waitForFunction(()=>document.querySelector('[data-ref-panel=l01]')?.hidden===false);
  await q.locator('input[value="1"]').check();await q.locator('[data-check-answer]').click();assert.match(await q.locator('[data-feedback]').textContent(),/Doğru/);
  const data=JSON.parse(await page.locator('#ref-model').textContent());
@@ -282,7 +383,7 @@ try{
   if(!screenshotDir)return;await target.scrollIntoViewIfNeeded();await page.screenshot({path:path.join(screenshotDir,name+'.png'),fullPage:false});
  }
  for(const id of data.completionSteps){
-  await page.locator('[data-ref-step="'+id+'"]').click();
+  await clickRefStep(page,id);
   const section=page.locator('#'+id);await section.waitFor({state:'visible'});
   await section.locator('[data-finish]').click();assert.ok(!(await section.locator('[data-finish-status]').textContent()).includes('Tamamlandı'));
   const items=data.exercises.filter(x=>data.owners[x.id]===id);
@@ -321,7 +422,7 @@ try{
  await page.reload();await page.waitForFunction(()=>document.body.classList.contains('js-enabled'));
  assert.equal(await page.locator('[data-ref-progress-label]').textContent(),'8 / 8');
  assert.equal((await v2save()).testAttempts[0].correct,13);
- await page.locator('[data-ref-step=review]').click();await page.locator('#review').waitFor({state:'visible'});
+ await clickRefStep(page,'review');await page.locator('#review').waitFor({state:'visible'});
  assert.match(await page.locator('[data-review-priority]').textContent(),/Selamlaşma/);
  for(const day of [1,3,7]){
   const review=page.locator('[data-review="'+day+'"]');assert.match(await review.locator('[data-review-date]').textContent(),/Tekrar tarihi/);
@@ -369,6 +470,9 @@ try{
  await fixtureCtx.addInitScript(({key})=>{localStorage.setItem('ap_cookie_consent','rejected');if(localStorage.getItem(key)===null)localStorage.setItem(key,JSON.stringify({version:1,answers:{'start-q':{value:0,checked:true,correct:true}},completed:[],last:'start'}));},{key:synthetic.legacyStorageKey});
  const fpage=await fixtureCtx.newPage();watch(fpage);
  await go(fpage,unitPath('tr',synthetic));
+ assert.ok(await fpage.locator('[data-ref-design=d32] .ref-first-win').isVisible());
+ assert.equal(await fpage.locator('.ref-illustration').count(),0);
+ await assertFirstWinFold(fpage,synthetic,'tr',390,844,synthetic.data.lessons[0].id);
  const model=JSON.parse(await fpage.locator('#ref-model').textContent());
  assert.deepEqual(model.completionSteps,['start','middle','end','checkpoint']);
  assert.equal(await fpage.locator('[data-ref-progress-label]').textContent(),'0 / 4');
@@ -385,7 +489,7 @@ try{
  assert.equal(await fpage.evaluate(key=>JSON.parse(localStorage.getItem(key)).answers['start-q'].value,synthetic.storageKey),'yes');
  console.log('PASS fixture legacy index 0 → stable yes at new index 1 and revised text, remains selected after v2 reload.');
  assert.equal(await fpage.locator('#middle [data-ref-block],#middle .ref-structured-lesson').count(),0);
- await fpage.locator('[data-ref-step=middle]').click();
+ await clickRefStep(fpage,'middle');
  // A fragment click schedules a hashchange task; wait for the actual
  // activation and persisted resume pointer before leaving the document.
  await fpage.waitForFunction(id=>{const last=JSON.parse(localStorage.getItem('AP-V18-last')||'null');return document.querySelector('[data-ref-panel=middle]')?.hidden===false&&last?.unit===id&&last.step==='middle';},synthetic.id);
@@ -395,7 +499,7 @@ try{
  await fpage.locator('[data-resume-link]').click();
  await fpage.waitForFunction(()=>document.querySelector('[data-ref-panel=middle]')?.hidden===false);
  for(const [i,id] of model.completionSteps.entries()){
-  await fpage.locator('[data-ref-step="'+id+'"]').click();
+  await clickRefStep(fpage,id);
   const panel=fpage.locator('[data-ref-panel="'+id+'"]');
   await panel.waitFor({state:'visible'});
   await panel.locator('[data-finish]').click();

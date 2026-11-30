@@ -6,6 +6,11 @@ const local=(v,name)=>assert.ok(typeof v==='string'&&v.length||v&&locales.every(
 const integer=(v,name,min=0)=>assert.ok(Number.isInteger(v)&&v>=min,name+' must be an integer >= '+min);
 const unique=(items,name)=>assert.equal(new Set(items).size,items.length,'duplicate '+name);
 const list=(v,name)=>{assert.ok(Array.isArray(v),name+' must be an array');return v;};
+const illustration=(v,name)=>{
+ assert.ok(v&&typeof v==='object'&&!Array.isArray(v),name+' must be an object');
+ assert.match(v.asset,safeId,name+' must use a local illustration basename');
+ if(v.alt!==undefined){assert.ok(v.alt&&typeof v.alt==='object',name+' alt must be localized');local(v.alt,name+' alt');}
+};
 const stepKinds=new Set(['lesson','project','test','review','errors']);
 export function normalizeReference(input){
  assert.ok([1,2].includes(input.schemaVersion),'Unsupported reference schema');
@@ -31,6 +36,7 @@ export function normalizeReference(input){
  }
  d.level=unitId[1];d.number=unitId[2];
  local(d.title,'title');local(d.goal,'goal');
+ if(d.shortGoal!==undefined)local(d.shortGoal,'shortGoal');
  const steps=list(d.steps,'steps');
  unique(steps.map(s=>s.id),'step IDs');
  for(const s of steps){assert.match(s.id,safeId,'step ID');assert.ok(stepKinds.has(s.type),'unknown step type '+s.type);if(s.title)local(s.title,'step title');if(s.type==='project'||s.type==='test')integer(s.minutes,s.id+' minutes',1);}
@@ -67,6 +73,7 @@ export function normalizeReference(input){
   for(const id of [...list(lesson.audio,'lesson audio'),lesson.example,lesson.pronunciation?.audio].filter(Boolean))assert.ok(audioIds.includes(id),lesson.id+' unknown audio '+id);
   if(lesson.firstWin!==undefined)local(lesson.firstWin,'firstWin');
   if(lesson.firstWinMeaning!==undefined)local(lesson.firstWinMeaning,'firstWinMeaning');
+  if(lesson.firstWinIllustration!==undefined){illustration(lesson.firstWinIllustration,'firstWinIllustration');assert.ok(lesson.firstWin,'illustration needs a firstWin');}
   if(lesson.integrationTask!==undefined)local(lesson.integrationTask,'integrationTask');
   if(lesson.recall!==undefined)list(lesson.recall,'recall').forEach(x=>local(x,'recall item'));
   if(lesson.blocks!==undefined){
@@ -75,6 +82,7 @@ export function normalizeReference(input){
     assert.match(b.id,safeId);local(b.goal,'block goal');integer(b.minutes,'block minutes',1);
     if(b.title!==undefined)local(b.title,'block title');
     if(b.exampleMeaning!==undefined)local(b.exampleMeaning,'block example meaning');
+    if(b.illustration!==undefined)illustration(b.illustration,'block illustration');
     if(b.audioIds!==undefined)for(const id of list(b.audioIds,'block audioIds'))assert.ok(lesson.audio.includes(id),'audio not owned by lesson '+id);
     if(b.extraIndices!==undefined)for(const n of list(b.extraIndices,'block extraIndices')){integer(n,'extra index');assert.ok(n<(lesson.extra??[]).length,'unknown extra index');}
     for(const v of list(b.vocab,'block vocab'))local(v,'block vocabulary');

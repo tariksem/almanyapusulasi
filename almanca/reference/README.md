@@ -135,3 +135,49 @@ Run `node almanca/tools/build.mjs`, `node almanca/tools/verify.mjs`,
 `node scripts/validate-academy-demo.mjs`, `node scripts/validate-brand-lock.js`.
 Playwright CI: `node almanca/tools/browser-test.mjs` (Chrome). Screenshots
 via ACADEMY_SCREENSHOTS. Main route stays noindex, no deployment in this PR.
+
+## Package 5 — D.3.2 learning-first presentation
+
+Structured lessons use the reusable D.3.2 renderer. The unit title and optional
+short goal lead into a closed native “About this unit” disclosure (complete goal,
+breadcrumb, counts, overall progress, local-device privacy note and grammar map).
+The lesson route is a native disclosure below 1024 px and a bounded sticky
+vertical navigation at larger widths. Previous/translated lesson names, IDs,
+answers, progress semantics and the noindex pilot remain unchanged. Storage
+failure/conflict, prior pilot records and unavailable historical first-attempt
+scores remain visible outside the closed unit disclosure. The complete lesson
+goal, open recall list, and optional block-link disclosure follow the first-win
+card, **before** the first learning block/exercise. The first-win card is never
+an assessment item. All disclosures are keyboard-operable and the current
+step/completion label is exposed to assistive technology.
+
+Optional schema-v2 presentation fields (not learning or scoring data):
+
+- Unit `shortGoal`: short localized TR/EN/DE summary; the full `goal` remains intact.
+- Lesson `firstWinIllustration`: `{"asset":"greeting"}` or
+  `{"asset":"self-introduction","alt":{"tr":"…","en":"…","de":"…"}}`.
+- Block `illustration`: the same optional object for the worked example.
+  `asset` is a safe local basename in `almanca/reference/illustrations/`
+  (no path, URL, HTML, or SVG injection). Missing `alt` marks an explicitly
+  decorative image; a contextual image supplies localized alt text. No art is
+  required. The 12 original teaching SVG illustrations in this directory were
+  authored for this project, without stock imagery; the logo is not part of
+  these illustrations. The normal site shell uses the unchanged canonical logo.
+
+Adding a structured reference unit: author a JSON document with existing schema
+v2 lesson/block data, add its catalog entry, and run build + verification. Reuse
+an existing illustration asset or omit art; no unit-specific JS or CSS.
+The independent test catalog provides a three-lesson, project-free fixture with
+different IDs, 12 test questions and no illustrations. Blockless documents
+continue rendering the previous template exactly. No prototype fixture or
+test-only unit is included in the production catalog.
+
+Chrome checks cover actual generated pages and the shared production shell,
+not a detached HTML mock-up. Fresh entry into every authored lesson in all
+three languages is tested at 375×560, 360×640, 375×667, 768×1024 and
+1280×720: first-win top ≤600 px (≤450 px on desktop), at least half the
+card visible, and the German phrase readable before scrolling. Keyboard
+disclosures, recall order, SVG decoding, completion announcements and legacy
+storage notices are also verified. Human usability test remains a distinct
+acceptance step: ask 3–5 learners on real phones “Do you immediately know
+what to do first?” before extending the curriculum.
