@@ -61,16 +61,36 @@ export function normalizeReference(input){
   validateExercises(lesson.exercises);
   for(const id of [...list(lesson.audio,'lesson audio'),lesson.example,lesson.pronunciation?.audio].filter(Boolean))assert.ok(audioIds.includes(id),lesson.id+' unknown audio '+id);
   if(lesson.firstWin!==undefined)local(lesson.firstWin,'firstWin');
+  if(lesson.firstWinMeaning!==undefined)local(lesson.firstWinMeaning,'firstWinMeaning');
   if(lesson.integrationTask!==undefined)local(lesson.integrationTask,'integrationTask');
   if(lesson.recall!==undefined)list(lesson.recall,'recall').forEach(x=>local(x,'recall item'));
   if(lesson.blocks!==undefined){
    const blocks=list(lesson.blocks,'blocks');unique(blocks.map(b=>b.id),'block IDs');
    for(const b of blocks){
     assert.match(b.id,safeId);local(b.goal,'block goal');integer(b.minutes,'block minutes',1);
+    if(b.title!==undefined)local(b.title,'block title');
+    if(b.exampleMeaning!==undefined)local(b.exampleMeaning,'block example meaning');
+    if(b.audioIds!==undefined)for(const id of list(b.audioIds,'block audioIds'))assert.ok(lesson.audio.includes(id),'audio not owned by lesson '+id);
+    if(b.extraIndices!==undefined)for(const n of list(b.extraIndices,'block extraIndices')){integer(n,'extra index');assert.ok(n<(lesson.extra??[]).length,'unknown extra index');}
     for(const v of list(b.vocab,'block vocab'))local(v,'block vocabulary');
     local(b.example,'block example');local(b.rule,'block rule');
     for(const id of list(b.exerciseIds,'block exerciseIds'))assert.ok(lesson.exercises.some(x=>x.id===id),'unknown block exercise '+id);
    }
+   // Full pedagogical blocks (with titles) must partition the existing exercise order.
+   if(blocks.some(b=>b.title!==undefined)){
+    assert.ok(blocks.every(b=>b.title!==undefined),'all authored blocks need titles');
+    assert.deepEqual(blocks.flatMap(b=>b.exerciseIds),lesson.exercises.map(q=>q.id),'blocks must cover exercises once, in source order');
+    assert.equal(blocks.reduce((n,b)=>n+b.minutes,0),lesson.minutes,'block minutes must sum to lesson minutes');
+    assert.ok(blocks.every(b=>b.vocab.length<=6),'max six focus items per block');
+    if(blocks.some(b=>b.audioIds!==undefined))assert.deepEqual(blocks.flatMap(b=>b.audioIds??[]).sort(),[...lesson.audio].sort(),'block audio must cover lesson audio once');
+    const extras=blocks.flatMap(b=>b.extraIndices??[]);unique(extras,'block extra index');
+   }
+  }
+  if(lesson.referenceNote!==undefined)local(lesson.referenceNote,'reference note');
+  if(lesson.referenceGroups!==undefined){
+   const words=[];
+   for(const g of list(lesson.referenceGroups,'reference groups')){local(g.title,'reference group title');for(const word of list(g.words,'reference words')){assert.ok(lesson.vocab.some(v=>v.de===word),'unknown reference word '+word);words.push(word);}}
+   unique(words,'reference word');
   }
  }
  validateExercises(d.test);
