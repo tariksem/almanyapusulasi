@@ -5086,38 +5086,52 @@
       "legalStatus": "official_announcement",
       "reviewBy": "2027-01-10",
       "tr": {
-        "title": "Sahte internet mağazalarına karşı tek tıklamalı kontrol",
-        "description": "Brandenburg tüketicileri indirim döneminde şüpheli alışveriş sitelerini kontrol etmeye çağırıyor.",
+        "title": "İnternetten alışverişte sahte mağaza riski: Siparişten önce tek tıklamayla kontrol",
+        "description": "Brandenburg’un uyarısının ardından Fakeshop-Finder’ın yeni tarayıcı yer imi, mağazanın güvenilirliğini ödeme öncesinde incelemeyi kolaylaştırıyor.",
         "category": "Tüketici ve fırsatlar",
-        "heading": "Siparişten önce mağazayı inceleyin",
+        "heading": "Kontrol aracı nasıl kullanılır, çıkan sonuca göre ne yapılır?",
         "paragraphs": [
-          "23 Kasım’da Brandenburg tüketici koruma makamı sahte mağazaların oluşturduğu riske dikkat çekti. Yeni tarayıcı yer imi üzerinden bir mağazanın adresi hızlıca Fakeshop-Finder aracında kontrol edilebiliyor.",
-          "Araç şüpheli siteleri ve yönlendirmeleri inceliyor; sonuçların renklerle gösterilmesi tüketicilerin ilk değerlendirmesini kolaylaştırıyor. Olumlu sonuç ise alışverişin tamamen risksiz olduğunun garantisi değil.",
-          "Beklenmedik derecede düşük fiyatlar, belirsiz şirket bilgileri ve yalnızca peşin havale seçeneği uyarı işaretleri olabilir. Ödeme yapmadan önce mağazayı bağımsız biçimde araştırmak önemlidir."
+          "Brandenburg’un tüketici koruma bakanlığı 23 Kasım’da yıl sonu alışveriş dönemindeki sahte mağaza tehlikesine dikkat çekti. Gerçek bir satış sitesi izlenimi veren sayfalar, cazip fiyatlarla ödeme toplamayı hedefleyebiliyor; sipariş edilen ürün hiç gelmeyebiliyor. Bu nedenle kontrolü siparişten önce yapmak önemli.",
+          "Tüketici merkezlerinin ücretsiz Fakeshop-Finder aracı, web adreslerini otomatik olarak inceliyor. Yeni özellik, aracı tarayıcıda bir yer imi olarak kaydetmeye ve açık olan mağaza sayfasını adresi elle kopyalamadan kontrol etmeye imkân veriyor. Yer iminin kurulumunu aracın kendi sayfasından yapın; alternatif olarak mağaza adresini kontrol kutusuna yapıştırabilirsiniz.",
+          "Değerlendirme üç renk üzerinden gösteriliyor: kırmızı ciddi risk işaretlerine karşı uyarıyor; sarı, mağazanın bilgilerini ayrıca incelemek gerektiğini bildiriyor; yeşil ise bilinen olumsuzluk bulunmadığını gösteriyor. Hiçbir renk satışın sorunsuz tamamlanacağını garanti etmiyor.",
+          "Ödeme öncesinde şirketin Impressum bölümünü, iletişim bilgilerini, iade koşullarını ve sunulan ödeme seçeneklerini inceleyin. Piyasaya göre aşırı ucuz ürünler, şüpheli şirket adresi ya da sadece önceden banka havalesi yapılabilmesi karşısında acele etmeyin. Bilinmeyen bir mağazada güvenli ödeme yöntemini tercih etmek, riski azaltmak için ayrı bir önlem.",
+          "Ödeme yapmış ve dolandırıldığınızı düşünüyorsanız banka veya ödeme hizmetiyle mümkün olduğunca hızlı iletişime geçin. Sipariş onayını, ödeme belgesini ve mağaza adresini saklayın; sahte mağazayı polise bildirin. Para iadesi her zaman mümkün olmayabilir. Bu kontrol yöntemi yalnızca indirim günlerinde değil, yıl boyunca internet alışverişlerinde kullanılabilir."
         ]
       },
       "en": {
-        "title": "One-click checks aim to expose fake online shops",
-        "description": "Brandenburg urges consumers to check suspicious shopping sites during the sales season.",
+        "title": "Fake online shops: A one-click check before placing an order",
+        "description": "Following Brandenburg’s warning, Fakeshop-Finder’s new browser bookmark makes it easier to assess retailers before paying.",
         "category": "Consumer news and offers",
-        "heading": "Check the shop before ordering",
+        "heading": "How to use the checker and respond to its result",
         "paragraphs": [
-          "On 23 November Brandenburg’s consumer protection authority highlighted the risks of fake shops. A new browser bookmark enables shoppers to check a store address quickly with Fakeshop-Finder.",
-          "The tool examines suspicious sites and redirects; colour-coded results make an initial assessment easier. A favourable result is not a guarantee of a risk-free purchase.",
-          "Unexpectedly low prices, unclear company details and payment only by advance bank transfer can be warning signs. Research the seller independently before paying."
+          "On 23 November Brandenburg’s consumer protection ministry highlighted the danger of fraudulent shops during the end-of-year shopping season. Websites that look like legitimate retailers may lure people into paying with tempting prices and then fail to deliver the products. Checking before ordering is therefore crucial.",
+          "The consumer centres’ free Fakeshop-Finder automatically assesses website addresses. Its new feature lets you save a browser bookmark and submit an open shop page without having to copy the address manually. Set up the bookmark using the tool’s own website, or paste the shop address into the checker directly.",
+          "The assessment uses three colours: red warns of serious risk indicators; yellow signals that you should investigate the retailer’s details yourself; green indicates no known adverse findings. No colour guarantees that a transaction will be trouble-free.",
+          "Before paying, examine the retailer’s legal notice (Impressum), contact details, return conditions and payment options. Avoid rushing into purchases when prices are unusually low, the company address is suspicious or advance bank transfer is the only payment option. A secure payment method is a separate precaution when dealing with an unfamiliar shop.",
+          "If you have already paid and suspect fraud, contact your bank or payment service as soon as possible. Keep your order confirmation, proof of payment and the shop address, and report the fake shop to the police. Recovery of the money is not always possible. You can use the checker throughout the year, not just on major sales days."
         ]
       },
       "de": {
-        "title": "Fakeshops mit einem Klick prüfen",
-        "description": "Brandenburg rät in der Rabattsaison zur Überprüfung verdächtiger Online-Shops.",
+        "title": "Fakeshops beim Onlinekauf: Mit einem Klick vor der Bestellung prüfen",
+        "description": "Nach Brandenburgs Warnung erleichtert ein neues Browser-Lesezeichen des Fakeshop-Finders die Prüfung von Shops vor der Bezahlung.",
         "category": "Verbraucher und Angebote",
-        "heading": "Vor der Bestellung den Shop prüfen",
+        "heading": "So funktioniert die Prüfung und so reagieren Sie auf das Ergebnis",
         "paragraphs": [
-          "Am 23. November warnte Brandenburgs Verbraucherschutz vor betrügerischen Shops. Über ein neues Browser-Lesezeichen lässt sich eine Shop-Adresse schnell mit dem Fakeshop-Finder überprüfen.",
-          "Das Werkzeug untersucht verdächtige Seiten und Weiterleitungen; farblich gekennzeichnete Ergebnisse erleichtern eine erste Einschätzung. Ein positives Ergebnis garantiert jedoch keinen risikofreien Einkauf.",
-          "Ungewöhnlich niedrige Preise, unklare Anbieterangaben und ausschließlich angebotene Vorkasse können Warnsignale sein. Vor der Zahlung sollte der Anbieter unabhängig geprüft werden."
+          "Brandenburgs Verbraucherschutzministerium machte am 23. November auf betrügerische Shops in der Einkaufssaison zum Jahresende aufmerksam. Webseiten, die wie echte Händler aussehen, können mit attraktiven Preisen zur Zahlung verleiten, ohne anschließend die bestellten Waren zu liefern. Eine Prüfung vor der Bestellung ist deshalb wichtig.",
+          "Der kostenlose Fakeshop-Finder der Verbraucherzentralen bewertet Internetadressen automatisiert. Neu ist ein Browser-Lesezeichen, über das sich die gerade geöffnete Shopseite ohne manuelles Kopieren der Adresse prüfen lässt. Richten Sie das Lesezeichen auf der Werkzeug-Webseite ein oder geben Sie die Shopadresse direkt in die Suchmaske ein.",
+          "Das Ergebnis erscheint in drei Farben: Rot warnt vor gravierenden Risikomerkmalen, Gelb empfiehlt eine eigene Überprüfung der Anbieterangaben, bei Grün liegen keine bekannten negativen Befunde vor. Keine der Farben garantiert einen problemlosen Kauf.",
+          "Überprüfen Sie vor der Bezahlung das Impressum, die Kontaktangaben, Rückgabebedingungen und Zahlungsarten. Bei ungewöhnlich niedrigen Preisen, zweifelhaften Firmenadressen oder ausschließlich angebotener Vorauszahlung per Überweisung ist Vorsicht sinnvoll. Eine sichere Zahlungsart ist bei unbekannten Shops eine zusätzliche Schutzmaßnahme.",
+          "Haben Sie bereits gezahlt und vermuten einen Betrug, kontaktieren Sie möglichst schnell Ihre Bank oder Ihren Zahlungsdienstleister. Bewahren Sie die Bestellbestätigung, den Zahlungsnachweis und die Shopadresse auf und melden Sie den Fakeshop der Polizei. Eine Rückerstattung ist nicht immer möglich. Die Prüfung lässt sich das ganze Jahr über nutzen, nicht nur an Aktionstagen."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "Verbraucherzentrale – Fakeshop-Finder",
+          "url": "https://www.verbraucherzentrale.de/fakeshopfinder-71560",
+          "date": "2026-11-30",
+          "dateType": "checked"
+        }
+      ]
     },
     "yabanci-ciraklar-mesleki-egitim-2026": {
       "format": "report",
@@ -5128,38 +5142,52 @@
       "legalStatus": "official_statistics",
       "reviewBy": "2027-01-10",
       "tr": {
-        "title": "Yabancı uyruklu meslek eğitimi mezunlarının sayısı artıyor",
-        "description": "BIBB verileri, yabancı uyruklu gençlerin nitelikli işgücü yetişmesindeki artan rolüne işaret ediyor.",
+        "title": "Almanya’da yabancı uyruklu çıraklar: Mesleki eğitimde mezuniyetler artıyor",
+        "description": "BIBB’nin 2025 verileri, yabancı uyrukluların başarılı ikili mesleki eğitim mezuniyetlerinin ve yeni eğitim sözleşmelerinin arttığını gösteriyor.",
         "category": "Göç ve vatandaşlık",
-        "heading": "Mesleki eğitimi tamamlayanlar",
+        "heading": "Mezuniyet ile yeni eğitim sözleşmesi arasındaki fark",
         "paragraphs": [
-          "BIBB’nin 26 Kasım’da yayımladığı bilgiye göre 2025 yılında Alman vatandaşlığı olmayan yaklaşık 33.200 kişi ikili mesleki eğitimi başarıyla tamamladı. Sayı önceki yıla göre yaklaşık yüzde 12 arttı.",
-          "Başarılı mezunların yaklaşık her 10 kişisinden biri yabancı uyrukluydu. İstatistik vatandaşlığa göre hazırlanıyor; göç geçmişi olan tüm Alman vatandaşlarını ayrı olarak kapsamıyor.",
-          "Veriler eğitim yoluyla iş piyasasına katılımın önemini gösteriyor. Mesleki eğitim düşünen kişiler için dil desteği, yerel meslek danışmanlığı ve ilgili eğitim koşullarını araştırmak yararlı olabilir."
+          "Federal Mesleki Eğitim Enstitüsü (BIBB), 26 Kasım’da yayımladığı istatistikte 2025 yılında Alman vatandaşlığı bulunmayan yaklaşık 33.200 kişinin ikili mesleki eğitimini başarıyla tamamladığını bildirdi. Bu, önceki yıla göre yaklaşık yüzde 12, on yıl öncesine göre yaklaşık yüzde 49 artış.",
+          "Yabancı uyrukluların başarılı mezuniyetlerdeki payı 2015’te yüzde 5,4 iken 2025’te yüzde 9,8’e ulaştı. BIBB ayrıca 2025’te yabancı uyruklularla yaklaşık 82.400 yeni eğitim sözleşmesi imzalandığını bildiriyor. Bunlar henüz tamamlanmış eğitimler değil; yeni başlayan eğitim ilişkilerini gösteriyor.",
+          "Yeni sözleşmelerin yoğunlaştığı meslekler arasında diş hekimi asistanlığı, satış ve otomotiv mekatroniği var. Gastronomi alanında da yabancı uyruklu adayların payı yüksek. Bu tablo işverenlerin nitelikli çalışan yetiştirmesinde ikili eğitimin rolünü ortaya koyuyor, ancak istatistik tek başına iş veya eğitim yeri garantisi anlamına gelmiyor.",
+          "Veriyi doğru okumak önemli: ölçüt kişinin vatandaşlığı. Alman vatandaşlığı edinmiş ve göç geçmişi bulunan kişiler bu yabancı uyruklu gruba girmez. Ayrıca bir kişinin hangi ülkede büyüdüğü veya mültecilik deneyimi bu rakamlardan doğrudan anlaşılamaz.",
+          "Almanya’da Ausbildung düşünenler önce ilgi duydukları meslekleri ve işyerlerinin ilanlarını karşılaştırabilir; yerel meslek danışmanlığından destek alabilir. Eğitimdeki dil gerekliliklerini, meslek okulu programını, ulaşımı ve adayın durumuna göre oturum koşullarını başvuru öncesinde ayrı ayrı kontrol etmek faydalı. BIBB’nin DAZUBI verileri meslek ve eyalet bazında daha ayrıntılı incelemeye imkân veriyor."
         ]
       },
       "en": {
-        "title": "More foreign nationals complete vocational training",
-        "description": "BIBB data show the growing contribution of foreign nationals to Germany’s skilled workforce.",
+        "title": "Foreign nationals in German apprenticeships: More are finishing vocational training",
+        "description": "BIBB’s 2025 data show an increase in both successful dual vocational training completions and new training contracts among foreign nationals.",
         "category": "Migration and citizenship",
-        "heading": "Successful vocational training graduates",
+        "heading": "Distinguishing completed training from new contracts",
         "paragraphs": [
-          "According to information published by BIBB on 26 November, around 33,200 people without German citizenship successfully completed dual vocational training in 2025. The figure was almost 12 percent higher than in the previous year.",
-          "Approximately 1 in 10 successful graduates was a foreign national. The statistics are based on citizenship; they do not separately include all German citizens with a migration background.",
-          "The figures highlight the importance of training for labour market participation. Prospective apprentices may benefit from researching language support, local career guidance and training requirements."
+          "In statistics released on 26 November, the Federal Institute for Vocational Education and Training (BIBB) reported that around 33,200 people without German citizenship successfully completed dual vocational training in 2025. That was nearly 12 percent more than the previous year and about 49 percent more than a decade earlier.",
+          "The share of successful completions accounted for by foreign nationals increased from 5.4 percent in 2015 to 9.8 percent in 2025. BIBB also reported approximately 82,400 new training contracts with foreign nationals in 2025. These are new training arrangements, rather than completed qualifications.",
+          "Occupations with many new contracts include dental assistance, retail sales and automotive mechatronics. Foreign nationals also make up a substantial share of new apprentices in hospitality occupations. The findings illustrate the role of dual training in developing a skilled workforce, but do not guarantee a job or an apprenticeship place for any individual.",
+          "Citizenship is the classification used in these statistics. People with a migration background who have acquired German citizenship are not part of this foreign-national group. Nor can the figures directly establish where somebody grew up or whether they have experienced displacement.",
+          "Anyone considering an Ausbildung in Germany can start by comparing occupations and employers’ vacancies and seek local career guidance. Before applying, check the language requirements, vocational school arrangements, travel and any residence conditions relevant to your circumstances separately. BIBB’s DAZUBI database allows more detailed exploration by occupation and federal state."
         ]
       },
       "de": {
-        "title": "Mehr ausländische Auszubildende bestehen Berufsabschluss",
-        "description": "BIBB-Daten zeigen die wachsende Bedeutung ausländischer Staatsangehöriger für den Fachkräftenachwuchs.",
+        "title": "Ausländische Auszubildende: Immer mehr erwerben in Deutschland einen Berufsabschluss",
+        "description": "Die BIBB-Daten für 2025 zeigen sowohl mehr erfolgreiche duale Ausbildungsabschlüsse als auch einen Zuwachs bei neuen Verträgen mit ausländischen Staatsangehörigen.",
         "category": "Migration und Einbürgerung",
-        "heading": "Erfolgreiche Ausbildungsabschlüsse",
+        "heading": "Erfolgreiche Abschlüsse und neue Ausbildungsverträge unterscheiden",
         "paragraphs": [
-          "Nach Angaben des BIBB vom 26. November schlossen 2025 rund 33.200 Menschen ohne deutsche Staatsangehörigkeit eine duale Berufsausbildung erfolgreich ab. Das waren knapp 12 Prozent mehr als im Vorjahr.",
-          "Etwa 1 von 10 erfolgreichen Absolventinnen und Absolventen hatte eine ausländische Staatsangehörigkeit. Die Statistik erfasst die Staatsangehörigkeit, nicht gesondert alle Deutschen mit Einwanderungsgeschichte.",
-          "Die Zahlen verdeutlichen die Bedeutung der Ausbildung für die Arbeitsmarktteilhabe. Ausbildungsinteressierte können sich über Sprachförderung, Berufsberatung vor Ort und Zugangsvoraussetzungen informieren."
+          "Das Bundesinstitut für Berufsbildung (BIBB) meldete am 26. November: Rund 33.200 Menschen ohne deutsche Staatsangehörigkeit haben 2025 eine duale Ausbildung erfolgreich beendet. Das entspricht knapp 12 Prozent mehr als im Vorjahr und rund 49 Prozent mehr als vor zehn Jahren.",
+          "Ihr Anteil an erfolgreichen Abschlüssen stieg von 5,4 Prozent im Jahr 2015 auf 9,8 Prozent im Jahr 2025. Außerdem verzeichnete das BIBB 2025 etwa 82.400 neue Ausbildungsverträge mit ausländischen Staatsangehörigen. Diese Zahl beschreibt begonnene Ausbildungsverhältnisse, nicht bereits erworbene Abschlüsse.",
+          "Viele neue Verträge entfallen auf zahnmedizinische Fachangestellte, den Verkauf und die Kraftfahrzeugmechatronik. Auch in Gastronomieberufen haben ausländische Staatsangehörige einen hohen Anteil an neuen Ausbildungsverträgen. Das verdeutlicht die Rolle der dualen Ausbildung für den Fachkräftenachwuchs, ist aber keine Garantie für einen individuellen Ausbildungs- oder Arbeitsplatz.",
+          "Maßgeblich ist bei dieser Statistik die Staatsangehörigkeit. Menschen mit Einwanderungsgeschichte, die die deutsche Staatsangehörigkeit erworben haben, gehören nicht zu dieser Gruppe ausländischer Staatsangehöriger. Aus den Zahlen lässt sich außerdem nicht unmittelbar ablesen, wo jemand aufgewachsen ist oder ob eine Fluchtgeschichte vorliegt.",
+          "Wer eine Ausbildung in Deutschland erwägt, kann zunächst Berufe und offene Stellen bei Betrieben vergleichen sowie die Berufsberatung vor Ort nutzen. Vor einer Bewerbung empfiehlt es sich, Sprachanforderungen, Berufsschule, Fahrtwege und gegebenenfalls die persönlichen Aufenthaltsvoraussetzungen getrennt zu klären. Die BIBB-Datenbank DAZUBI ermöglicht eine nähere Betrachtung nach Beruf und Bundesland."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "BIBB – DAZUBI",
+          "url": "https://www.bibb.de/de/1864.php",
+          "date": "2026-11-30",
+          "dateType": "checked"
+        }
+      ]
     },
     "noel-pazarlari-yankesicilik-uyarisi-2026": {
       "format": "report",
@@ -5634,38 +5662,52 @@
       "legalStatus": "reported_event",
       "reviewBy": "2026-12-20",
       "tr": {
-        "title": "Hannover-Berlin demiryolu: Aralıkta bazı bağlantılar iyileşiyor",
-        "description": "13 Aralık’taki tarife değişikliğinde Stendal daha fazla IC bağlantısı kazanacak, Wolfsburg-Berlin yolculuğu kısalacak.",
+        "title": "Hannover–Berlin tren yolculuğunda Aralık değişiklikleri: Kimler daha hızlı ulaşacak?",
+        "description": "13 Aralık’tan itibaren Stendal’da daha fazla IC seferi, Wolfsburg–Berlin arasında daha kısa yolculuk; Hannover–Berlin ana hattında ise inşaat kaynaklı gecikmeler sürecek.",
         "category": "Tüketici ve fırsatlar",
-        "heading": "İnşaat nedeniyle ana hat hâlâ dolambaçlı",
+        "heading": "Yeni tarife, devam eden inşaat ve yolculuk planı",
         "paragraphs": [
-          "Deutsche Bahn’ın 20 Kasım açıklamasına göre Stendal’da günde 9 ek tren çifti duracak. Braunschweig’daki yeni aktarma düzeni Wolfsburg’dan Berlin’e yolculuğu 30 dakika kısaltarak yaklaşık 2,5 saate indirecek.",
-          "Hannover ile Berlin arasındaki uzun mesafe trenleri inşaat nedeniyle Braunschweig ve Magdeburg üzerinden gitmeye devam edecek. Bu yolculuk normal güzergâha kıyasla yaklaşık 80 dakika daha uzun sürecek.",
-          "Bazı bölgesel hatlarda tren işletmesine geri dönülürken başka bölümlerde ikame otobüsleri çalışacak. Yolcular, yolculuk tarihine göre güncel tarife ve aktarma bilgilerini kontrol etmeli."
+          "Deutsche Bahn’ın 20 Kasım açıklamasına göre 13 Aralık 2026’da başlayacak yeni tarife, Hannover ile Berlin arasındaki kapsamlı hat yenilemesi sırasında bazı bağlantıları iyileştiriyor. İnşaat bitmiş değil; yeni düzenin avantajı, özellikle Stendal ve Wolfsburg gibi ara duraklarda hissedilecek.",
+          "Stendal’da günde 9 ek tren çifti IC bağlantısını güçlendirecek. Wolfsburg’dan Berlin’e giden yolcular, Braunschweig’da RE50’den ICE’ye daha uygun aktarma sayesinde yaklaşık 3 saat yerine 2,5 saatte ulaşabilecek. Ters yöndeki kazanç ise yaklaşık 15 dakika.",
+          "Hannover–Berlin arasında uzun mesafe trenleri Braunschweig ve Magdeburg üzerinden dolaşmaya devam edecek; normal rotaya göre yolculuk yaklaşık 80 dakika daha uzun. Bu yüzden Wolfsburg’daki iyileşmeyi tüm hattın normale dönmesi şeklinde okumamak gerekiyor.",
+          "Bölgesel yolculuklarda Berlin’den kalkan RE4 yeniden Wustermark’a kadar işleyecek. RB35, Wolfsburg–Mieste arasında en az iki saatte bir çalışacak; yoğun saatlerde ek seferler planlanıyor. Kapalı kalan kesimlerde ikame otobüsleri kullanılmaya devam edecek.",
+          "Noel ziyareti ya da işe gidiş planlayanlar için en güvenli yaklaşım, DB Navigator veya bahn.de’de yolculuk gününü seçip aktarmaları yeniden kontrol etmek. Önceden kaydedilmiş güzergâh yerine güncel tarifeyi kullanın; mümkünse önemli randevulara ek zaman bırakın. Bölgesel otobüs bağlantıları inşaatın ilerleyen aşamalarında yeniden değişebilir."
         ]
       },
       "en": {
-        "title": "Hannover–Berlin rail line: Some connections improve in December",
-        "description": "At the timetable change on 13 December, Stendal gains more IC services and the Wolfsburg–Berlin journey becomes shorter.",
+        "title": "Hannover–Berlin rail changes in December: Who will get a faster journey?",
+        "description": "From 13 December, Stendal gains more IC services and Wolfsburg–Berlin journeys become shorter; construction-related delays on the Hannover–Berlin route continue.",
         "category": "Consumer news and offers",
-        "heading": "Main route still diverted due to construction",
+        "heading": "The new timetable, continuing construction and travel planning",
         "paragraphs": [
-          "According to Deutsche Bahn’s 20 November announcement, 9 additional daily train pairs will stop at Stendal. A new connection arrangement at Braunschweig will shorten journeys from Wolfsburg to Berlin by 30 minutes to around 2.5 hours.",
-          "Long-distance trains between Hannover and Berlin will continue to be diverted via Braunschweig and Magdeburg because of construction. This journey remains around 80 minutes longer than the normal route.",
-          "Rail services will resume on some regional sections while replacement buses will continue on others. Passengers should check the current timetable and connections for their travel date."
+          "Deutsche Bahn announced on 20 November that its new timetable, starting on 13 December 2026, will improve some connections during the extensive renewal of the Hannover–Berlin line. Construction is not finished: passengers at intermediate stations such as Stendal and Wolfsburg stand to benefit most.",
+          "Stendal will gain 9 additional pairs of IC services each day. Better connections from the RE50 to ICE services at Braunschweig mean passengers from Wolfsburg to Berlin can travel in around 2.5 rather than 3 hours. The time saving in the opposite direction is around 15 minutes.",
+          "Long-distance trains between Hannover and Berlin will continue to take the diversion via Braunschweig and Magdeburg, adding around 80 minutes compared with the normal route. The improvement for Wolfsburg should therefore not be interpreted as a return to normal across the entire line.",
+          "On regional services, the RE4 from Berlin will again run as far as Wustermark. The RB35 will run between Wolfsburg and Mieste at least every two hours, with additional peak-time services planned. Rail replacement buses will continue on sections that remain closed.",
+          "For Christmas visits or commuting, the safest approach is to choose your travel date in DB Navigator or on bahn.de and check your connections again. Use the current timetable rather than a previously saved route and allow additional time for important appointments where possible. Regional bus connections may change again in later phases of construction."
         ]
       },
       "de": {
-        "title": "Bahnstrecke Hannover–Berlin: Einige Verbindungen werden im Dezember besser",
-        "description": "Zum Fahrplanwechsel am 13. Dezember erhält Stendal mehr IC-Verbindungen und die Reise Wolfsburg–Berlin wird kürzer.",
+        "title": "Bahn Hannover–Berlin: Wer profitiert vom Fahrplanwechsel im Dezember?",
+        "description": "Ab 13. Dezember mehr IC-Verbindungen in Stendal und kürzere Fahrten Wolfsburg–Berlin; die baubedingten längeren Reisezeiten Hannover–Berlin bleiben.",
         "category": "Verbraucher und Angebote",
-        "heading": "Hauptstrecke bleibt wegen Bauarbeiten umgeleitet",
+        "heading": "Neuer Fahrplan, laufende Bauarbeiten und Reiseplanung",
         "paragraphs": [
-          "Laut Mitteilung der Deutschen Bahn vom 20. November halten täglich 9 zusätzliche Zugpaare in Stendal. Durch bessere Anschlüsse in Braunschweig verkürzt sich die Fahrt von Wolfsburg nach Berlin um 30 Minuten auf rund 2,5 Stunden.",
-          "Fernzüge zwischen Hannover und Berlin werden wegen der Bauarbeiten weiterhin über Braunschweig und Magdeburg umgeleitet. Die Fahrt dauert weiterhin etwa 80 Minuten länger als auf dem regulären Weg.",
-          "Auf einigen Regionalabschnitten fahren wieder Züge, auf anderen weiterhin Ersatzbusse. Reisende sollten den aktuellen Fahrplan und die Anschlüsse für ihr Reisedatum prüfen."
+          "Die Deutsche Bahn kündigte am 20. November an, mit dem Fahrplan ab 13. Dezember 2026 einzelne Verbindungen während der umfangreichen Streckenerneuerung zwischen Hannover und Berlin zu verbessern. Die Arbeiten sind nicht abgeschlossen; besonders Fahrgäste an Zwischenstationen wie Stendal und Wolfsburg profitieren.",
+          "In Stendal verbessern täglich 9 zusätzliche IC-Zugpaare das Angebot. Günstigere Übergänge vom RE50 zum ICE in Braunschweig verkürzen die Fahrt von Wolfsburg nach Berlin von etwa 3 auf 2,5 Stunden. In der Gegenrichtung beträgt der Zeitgewinn etwa 15 Minuten.",
+          "Fernzüge Hannover–Berlin nehmen weiterhin den Umweg über Braunschweig und Magdeburg und benötigen dadurch rund 80 Minuten länger als auf der üblichen Strecke. Die Verbesserung in Wolfsburg bedeutet deshalb nicht, dass der Verkehr auf der gesamten Achse wieder normal läuft.",
+          "Im Nahverkehr fährt der RE4 aus Berlin wieder bis Wustermark. Die RB35 verbindet Wolfsburg mit Mieste mindestens alle zwei Stunden; zusätzliche Fahrten zur Hauptverkehrszeit sind vorgesehen. Auf weiterhin gesperrten Abschnitten bleiben Ersatzbusse im Einsatz.",
+          "Wer Weihnachtsbesuche oder den Arbeitsweg plant, sollte im DB Navigator oder auf bahn.de das konkrete Reisedatum eingeben und die Anschlüsse erneut prüfen. Nutzen Sie den aktuellen Fahrplan statt einer älteren gespeicherten Verbindung und planen Sie bei wichtigen Terminen nach Möglichkeit einen Zeitpuffer ein. Regionale Busanschlüsse können sich in späteren Bauphasen erneut ändern."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "DB Reiseauskunft",
+          "url": "https://www.bahn.de/",
+          "date": "2026-11-30",
+          "dateType": "checked"
+        }
+      ]
     },
     "erfurt-sophie-marceau-fotoausstellung-2026": {
       "format": "report",
