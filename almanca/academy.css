@@ -331,3 +331,6 @@ body[data-academy] .footer .privacy-settings-link {max-width:100%;white-space:no
  body[data-academy] .academy-hero-grid {grid-template-columns:minmax(0,1fr)}
  body[data-academy] .academy-hero-grid>* {min-width:0}
 }
+
+/* Shared page-share label must remain readable on the dark academy hero. */
+body[data-academy] .academy-hero .ap-share-label {color:#dae7f1}
