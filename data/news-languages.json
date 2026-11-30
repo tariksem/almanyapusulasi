@@ -6604,59 +6604,70 @@
         "category": "Gute Nachrichten"
       }
     },
-    "vzbv-sprit-heizoel-margendeckel-2026-11-30": {
+    "saarland-kasim-enflasyon-heizoel-2026-11-30": {
       "format": "report",
       "published": "2026-11-30",
       "sourceDate": "2026-11-30",
-      "source": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
-      "sourceName": "Verbraucherzentrale Bundesverband (vzbv)",
-      "legalStatus": "proposal",
+      "source": "https://www.tagesschau.de/inland/regional/saarland/sr-heizoel-benzin-und-diesel-im-saarland-deutlich-teurer-als-vor-einem-jahr-102.html",
+      "sourceName": "SR / Tagesschau – Statistisches Amt Saarland",
+      "legalStatus": "reported_event",
       "reviewBy": "2026-12-10",
+      "state": "Saarland",
       "additionalSources": [
+        {
+          "name": "SR / Tagesschau – Meldung vom 30. November",
+          "url": "https://www.tagesschau.de/inland/regional/saarland/sr-heizoel-benzin-und-diesel-im-saarland-deutlich-teurer-als-vor-einem-jahr-100.html",
+          "date": "2026-11-30"
+        },
         {
           "name": "Destatis – Vorläufige Inflationsrate November 2026",
           "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
           "date": "2026-11-30"
+        },
+        {
+          "name": "vzbv – Stellungnahme zu Sprit und Heizöl",
+          "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
+          "date": "2026-11-30"
         }
       ],
       "tr": {
-        "title": "Benzin ve kalorifer yakıtı için yeni talep: Tüketici örgütü rafineri kârlarına sınır istiyor",
-        "description": "Almanya Tüketici Merkezleri Federal Birliği 30 Kasım’da akaryakıt ve kalorifer yakıtında rafineri kâr marjlarının sınırlanmasını istedi. Bu bir öneri, yürürlüğe giren fiyat indirimi değil.",
-        "heading": "Pompa fiyatı tavanı ile kâr marjı sınırı arasındaki fark",
+        "title": "Saarland’da kasım enflasyonu yüzde 2,9; kalorifer yakıtı yüzde 71,3 pahalı",
+        "description": "SR’nin eyalet istatistik dairesinden aktardığı geçici verilere göre Saarland’da enflasyon ekimdeki yüzde 3,4’ten kasımda yüzde 2,9’a geriledi. Kalorifer yakıtında yıllık artış yüzde 71,3.",
+        "heading": "Saarland’daki enerji fiyatları aynı yönde hareket etmiyor",
         "paragraphs": [
-          "Verbraucherzentrale Bundesverband (vzbv), 30 Kasım’da federal hükümete akaryakıt ile hafif kalorifer yakıtında aşırı kâr marjlarının sınırlanması çağrısında bulundu. Kuruluş, benzin istasyonlarındaki nihai fiyatı sınırlandırmak yerine fiyat zincirinin daha erken bir aşamasında, rafinerilerde müdahale edilmesini savunuyor.",
-          "İki yaklaşım farklı noktaları hedefliyor. Nihai fiyat tavanı tüketicinin ödediği fiyatı sınırlandırmayı amaçlarken marj sınırı, üretim ve tedarik maliyetlerinin üzerinde kalan kazancı hedefliyor. Vzbv, normal maliyetlerin, makul kazancın ve yatırımların korunmasını, olağanüstü kriz kârlarının ise azaltılmasını istiyor.",
-          "Kuruluşun gerekçesi, artan fiyatların yalnızca arz sorunlarıyla açıklanamayacağı ve rafineri kâr marjlarının da etkili olduğu yönündeki değerlendirmesi. Bu bir tüketici örgütünün görüşü; açıklama tek başına şirketlerin kârlarının ne kadarının aşırı olduğu veya önerinin fiyatları ne kadar düşüreceği hakkında kesin sonuç vermiyor.",
-          "Önerinin günlük hayat açısından iki önemli hedef grubu var: işine araçla gitmek zorunda olanlar ve konutlarında kalorifer yakıtı kullanılan haneler. Özellikle ısıtma sistemini kendisi seçemeyen kiracılar yüksek yakıt maliyetini daha sonraki ısınma gideri hesabında hissedebilir.",
-          "Destatis aynı gün kasım ayına ilişkin öncü enflasyon verisinde enerji fiyatlarının bir yıl öncesine göre yüzde 9,6 arttığını tahmin etti. Bu genel enerji göstergesidir; yalnız benzin veya kalorifer yakıtı fiyatı değildir. Vzbv’nin talebinin yürürlüğe girdiğine ilişkin bu açıklamada bir karar bulunmuyor. Bu nedenle bugünkü satın alma kararlarında mevcut fiyatları ve sözleşme koşullarını esas almak, yasal gelişmeleri ise resmî açıklamadan izlemek gerekir."
+          "30 Kasım’da Saarländischer Rundfunk, Saarland İstatistik Dairesinin kasım ayına ilişkin ilk tüketici fiyatı sonuçlarını aktardı. Yıllık enflasyon yüzde 2,9 olurken tüketici fiyat endeksi ekime kıyasla yüzde 0,6 gerileyerek 125,5 puana indi. Ekimde yıllık enflasyon yüzde 3,4’tü.",
+          "En belirgin yıllık artışlardan biri ısınmada kullanılan kalorifer yakıtında görüldü: Kasım 2025’e kıyasla yüzde 71,3. SR’nin haberine göre akaryakıt da yıllık karşılaştırmada belirgin biçimde pahalı kalırken son dönemde pompa fiyatları geriledi. Yıllık artış ile son haftalardaki düşüşün bir arada görülmesi çelişki değil; iki farklı karşılaştırma dönemidir.",
+          "Fiyat endeksi bütün bir tüketim sepetinin ortalama değişimini gösterir. Kalorifer yakıtı alan veya günlük ulaşımda otomobil kullanan haneler, bu kalemleri çok az tüketen hanelerden farklı bir maliyet artışı yaşayabilir. Eyaletin yüzde 2,9’luk genel enflasyon oranı, her bir enerji ürününün fiyatının aynı oranda arttığı anlamını taşımaz.",
+          "Gıda grubundaki ortalama artış yüzde 0,7 oldu. Sebzeler yıl öncesine göre yüzde 8 daha pahalıyken meyve yüzde 2, süt ürünleri ve yumurta yüzde 4,1 daha ucuzdu. Bir hane, bölgesel ortalamanın kendi alışveriş sepetiyle aynı olmadığını dikkate almalı. Destatis, aynı gün Almanya genelinde öncü yıllık enflasyonu yüzde 2,6 olarak açıkladı.",
+          "Kalorifer yakıtı alan okuyucular için güncel teslimat fiyatlarını, miktarı ve teslim koşullarını karşılaştırmak, kiracılar için ise ısınma gideri hesabını incelemek yararlı olabilir. Tüketici Merkezleri Federal Birliği aynı gün rafineri kâr marjlarına sınır getirilmesini istedi. Bu bir tüketici örgütünün talebidir; fiyatların otomatik olarak düşeceği veya talebin yasalaştığı anlamına gelmez."
         ],
-        "category": "Ekonomi ve cüzdan"
+        "category": "Yerel haberler"
       },
       "en": {
-        "title": "German consumer group calls for a cap on refinery margins for fuel and heating oil",
-        "description": "On 30 November, Germany’s consumer federation proposed limiting refinery margins on motor fuel and heating oil. It is a proposal, not a price reduction that has entered into force.",
-        "heading": "The difference between a pump-price cap and a margin cap",
+        "title": "Saarland inflation falls to 2.9 percent, heating oil costs 71.3 percent more",
+        "description": "According to provisional state statistics reported by SR, annual inflation in Saarland declined from 3.4 percent in October to 2.9 percent in November. Heating oil was 71.3 percent more expensive year on year.",
+        "heading": "Energy prices in Saarland are moving in different directions",
         "paragraphs": [
-          "On 30 November, the German Federation of Consumer Organisations (vzbv) called on the federal government to limit excessive margins on motor fuel and light heating oil. It argues for intervention earlier in the price chain, at the refinery level, rather than a cap on the final price paid at filling stations.",
-          "The two approaches target different points. A retail-price cap aims to limit the price paid by consumers, whereas a margin cap targets the return above production and supply costs. Vzbv wants ordinary costs, reasonable profits and investment capacity to be preserved while exceptional crisis-related profits are restricted.",
-          "The federation argues that supply problems alone do not explain the price increases and that refinery margins also play a role. This is the consumer organisation’s assessment; the statement does not by itself establish how much company profit is excessive or how much the proposal would reduce prices.",
-          "The proposal has two important target groups in everyday life: people dependent on cars for commuting and households using heating oil. Tenants who cannot choose their heating system may feel high fuel costs later in their heating-cost statements.",
-          "Destatis’s provisional inflation data released the same day estimated energy prices to be 9.6 percent higher than a year earlier. This is the broad energy indicator, not a figure specifically for petrol or heating oil. The vzbv announcement contains no decision putting its demand into force. Purchase decisions should therefore be based on current prices and contract terms, while legal developments should be followed through official announcements."
+          "On 30 November, Saarländischer Rundfunk reported the first November consumer price results from Saarland’s statistical office. Annual inflation stood at 2.9 percent, while the consumer price index declined by 0.6 percent compared with October to reach 125.5 points. Annual inflation had been 3.4 percent in October.",
+          "One of the most striking year-on-year increases was in heating oil, up 71.3 percent compared with November 2025. SR reported that motor fuel also remained markedly more expensive in annual terms, although pump prices had recently fallen. An annual increase and a decline in recent weeks are not contradictory: they measure different periods.",
+          "The price index measures the average change for an entire consumption basket. Households buying heating oil or relying on cars for daily travel may experience a different increase in costs from those with little expenditure on these items. Saarland’s overall inflation rate of 2.9 percent does not mean that each energy product increased by that amount.",
+          "Food prices increased by an average of 0.7 percent. Vegetables cost 8 percent more than a year earlier, while fruit was 2 percent cheaper and dairy products and eggs were 4.1 percent cheaper. Households should keep in mind that a regional average is not their own shopping basket. On the same day, Destatis reported provisional nationwide annual inflation of 2.6 percent.",
+          "Readers buying heating oil may find it useful to compare current delivered prices, quantities and delivery conditions; tenants can review their heating-cost statements. The German consumer federation also called for a cap on refinery margins that day. This is a demand from a consumer organisation, not a guarantee of automatic price reductions or a measure enacted into law."
         ],
-        "category": "Economy and money"
+        "category": "Local news"
       },
       "de": {
-        "title": "Verbraucherschützer fordern Margendeckel für Kraftstoffe und Heizöl",
-        "description": "Der Verbraucherzentrale Bundesverband fordert am 30. November eine Begrenzung der Raffineriemargen bei Kraftstoffen und Heizöl. Es handelt sich um einen Vorschlag, nicht um eine beschlossene Preissenkung.",
-        "heading": "Der Unterschied zwischen Endpreisdeckel und Margenbegrenzung",
+        "title": "Inflation im Saarland sinkt auf 2,9 Prozent, Heizöl ist 71,3 Prozent teurer",
+        "description": "Nach vorläufigen Landesdaten, über die der SR berichtet, sank die Jahresteuerung im Saarland von 3,4 Prozent im Oktober auf 2,9 Prozent im November. Heizöl verteuerte sich binnen Jahresfrist um 71,3 Prozent.",
+        "heading": "Die Energiepreise im Saarland entwickeln sich unterschiedlich",
         "paragraphs": [
-          "Der Verbraucherzentrale Bundesverband (vzbv) forderte am 30. November die Bundesregierung auf, überhöhte Margen bei Kraftstoffen und leichtem Heizöl zu begrenzen. Statt den Endpreis an der Tankstelle zu deckeln, plädiert er für einen Eingriff an einer früheren Stelle der Preiskette, auf Raffinerieebene.",
-          "Die beiden Ansätze setzen an unterschiedlichen Stellen an. Ein Endpreisdeckel soll den von Verbraucherinnen und Verbrauchern gezahlten Preis begrenzen. Ein Margendeckel zielt dagegen auf den Ertrag oberhalb der Produktions- und Versorgungskosten. Der vzbv will reguläre Kosten, angemessene Gewinne und Investitionen erhalten, außergewöhnliche Krisengewinne jedoch einschränken.",
-          "Der Verband vertritt die Auffassung, dass Lieferprobleme allein den Preisanstieg nicht erklären und Raffineriemargen ebenfalls eine Rolle spielen. Dies ist die Einschätzung einer Verbraucherschutzorganisation; die Mitteilung belegt für sich genommen weder die Höhe überhöhter Unternehmensgewinne noch eine konkrete Preissenkung durch den Vorschlag.",
-          "Im Alltag richtet sich der Vorschlag insbesondere an zwei Gruppen: Menschen, die für ihren Arbeitsweg auf das Auto angewiesen sind, und Haushalte mit Ölheizung. Mietende, die das Heizsystem nicht selbst wählen können, spüren höhere Brennstoffkosten möglicherweise erst in einer späteren Heizkostenabrechnung.",
-          "Destatis schätzte in den vorläufigen Inflationsdaten vom selben Tag, dass die Energiepreise im November um 9,6 Prozent über dem Vorjahresmonat lagen. Das ist der allgemeine Energieindikator, kein Preiswert ausschließlich für Benzin oder Heizöl. Die vzbv-Mitteilung enthält keinen Beschluss, der die Forderung in Kraft setzt. Kaufentscheidungen sollten daher auf aktuellen Preisen und Vertragsbedingungen beruhen, rechtliche Entwicklungen auf offiziellen Bekanntmachungen."
+          "Am 30. November berichtete der Saarländische Rundfunk über die ersten November-Ergebnisse des Statistischen Amts des Saarlandes. Die Jahresteuerung betrug 2,9 Prozent, während der Verbraucherpreisindex gegenüber Oktober um 0,6 Prozent auf 125,5 Punkte sank. Im Oktober hatte die jährliche Inflationsrate 3,4 Prozent betragen.",
+          "Einer der auffälligsten Preisanstiege im Jahresvergleich betraf Heizöl: Gegenüber November 2025 lag der Preis um 71,3 Prozent höher. Nach Angaben des SR blieben auch Kraftstoffe gegenüber dem Vorjahr deutlich teurer, obwohl die Tankstellenpreise zuletzt gesunken waren. Ein Anstieg im Jahresvergleich und ein Rückgang in den vergangenen Wochen sind kein Widerspruch; es sind unterschiedliche Vergleichszeiträume.",
+          "Der Preisindex misst die durchschnittliche Veränderung eines gesamten Warenkorbs. Haushalte, die Heizöl kaufen oder im Alltag auf das Auto angewiesen sind, können eine andere Kostenentwicklung erleben als Haushalte mit geringen Ausgaben in diesen Bereichen. Die allgemeine Inflationsrate von 2,9 Prozent bedeutet nicht, dass sich jedes Energieprodukt im gleichen Umfang verteuert hat.",
+          "Nahrungsmittel verteuerten sich im Durchschnitt um 0,7 Prozent. Gemüse kostete 8 Prozent mehr als vor einem Jahr, Obst dagegen 2 Prozent weniger und Molkereiprodukte sowie Eier 4,1 Prozent weniger. Haushalte sollten bedenken, dass der regionale Durchschnitt nicht dem eigenen Warenkorb entspricht. Am selben Tag meldete Destatis bundesweit eine vorläufige Jahresteuerung von 2,6 Prozent.",
+          "Für Heizölkäufer kann es sinnvoll sein, aktuelle Lieferpreise, Mengen und Lieferbedingungen zu vergleichen; Mietende können ihre Heizkostenabrechnungen prüfen. Der Verbraucherzentrale Bundesverband forderte am selben Tag außerdem eine Begrenzung der Raffineriemargen. Das ist eine Forderung des Verbraucherschutzes, keine Garantie für automatisch sinkende Preise oder eine in Kraft getretene Regelung."
         ],
-        "category": "Wirtschaft und Geld"
+        "category": "Regionalnachrichten"
       }
     }
   },

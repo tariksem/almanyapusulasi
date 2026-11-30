@@ -1829,16 +1829,17 @@
       "region": "Berlin",
       "editorialV4EnrichedOn": "2026-11-30"
     },
-    "vzbv-sprit-heizoel-margendeckel-2026-11-30": {
+    "saarland-kasim-enflasyon-heizoel-2026-11-30": {
       "state": "published",
-      "category": "Ekonomi ve cüzdan",
-      "topic": "money",
+      "category": "Yerel haberler",
+      "topic": "local",
       "sourceDate": "2026-11-30",
       "reviewBy": "2026-12-10",
       "verifiedOn": "2026-11-30",
-      "legalStatus": "proposal",
-      "priority": 18,
-      "source": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
+      "legalStatus": "reported_event",
+      "priority": 16,
+      "source": "https://www.tagesschau.de/inland/regional/saarland/sr-heizoel-benzin-und-diesel-im-saarland-deutlich-teurer-als-vor-einem-jahr-102.html",
+      "region": "Saarland",
       "editorialV4EnrichedOn": "2026-11-30"
     }
   }
