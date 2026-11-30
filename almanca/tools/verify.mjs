@@ -70,7 +70,7 @@ for(const l of languages){
     else assert.ok(item.seconds>=30&&item.seconds<=60);
     audioRefs++;
    }
-   for(const lesson of ref.lessons){assert.equal(lesson.checklist.length,3);assert.ok(lesson.explanation&&lesson.why&&lesson.pitfalls&&lesson.culture&&lesson.pronunciation);assert.equal(lesson.exercises.length,9);}
+   for(const lesson of ref.lessons){assert.equal(lesson.checklist.length,3);assert.ok(lesson.explanation&&lesson.why&&lesson.pitfalls&&lesson.culture&&lesson.pronunciation);assert.equal(lesson.exercises.length,9);const clip=ref.audio.find(a=>a.id===lesson.pronunciation.audio);for(const word of lesson.pronunciation.words) assert.ok(clip.de.toLocaleLowerCase('de').includes(word.toLocaleLowerCase('de')),lesson.id+' missing pronunciation word '+word);}
    assert.equal(ref.lessons.length,6);assert.equal(ref.test.length,18);assert.deepEqual(ref.reviews.map(r=>[r.day,r.exercises.length]),[[1,5],[3,5],[7,5]]);
    const ids=[...ref.lessons.flatMap(s=>s.exercises),...ref.test,...ref.reviews.flatMap(r=>r.exercises)].map(x=>x.id);
    assert.equal(new Set(ids).size,87);

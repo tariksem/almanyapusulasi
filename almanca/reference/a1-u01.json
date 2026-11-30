@@ -241,9 +241,9 @@
           },
           "answer": "Bis morgen!",
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "Kurstan sonra Merve ile Jonas “Bis morgen!” der.",
+            "en": "After the course, Merve and Jonas say “Bis morgen!”",
+            "de": "Nach dem Kurs sagen Merve und Jonas „Bis morgen!“."
           },
           "options": [
             "Guten Morgen!",
@@ -787,7 +787,7 @@
           "Zürich",
           "Schweiz",
           "wohne",
-          "Münster"
+          "Köln"
         ],
         "audio": "friends",
         "note": {
@@ -1014,9 +1014,9 @@
             "Essen"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Omar Münster’de, Nina Dortmund’da, Elena Essen’de yaşıyor.",
+            "en": "Omar lives in Münster, Nina in Dortmund and Elena in Essen.",
+            "de": "Omar wohnt in Münster, Nina in Dortmund und Elena in Essen."
           },
           "options": [
             "Essen",
@@ -1334,9 +1334,9 @@
           },
           "answer": "Noch einmal, bitte.",
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "Ayşe “Noch einmal, bitte.” diyerek tekrar istiyor.",
+            "en": "Ayşe says “Noch einmal, bitte.” to request repetition.",
+            "de": "Ayşe bittet mit „Noch einmal, bitte.“ um Wiederholung."
           },
           "options": [
             "Noch einmal, bitte.",
@@ -1579,15 +1579,15 @@
       "pronunciation": {
         "words": [
           "Vorname",
-          "Wohnort",
+          "wohne",
           "Staatsangehörigkeit",
           "Muttersprache"
         ],
         "audio": "form",
         "note": {
-          "tr": "Vorname’daki v genellikle f, Wohnort’taki w v sesidir. Uzun kelimeleri parçalayın: Staats-angehörig-keit.",
-          "en": "v in Vorname sounds like f, w in Wohnort like v. Break long words into parts.",
-          "de": "v in Vorname klingt wie f, w in Wohnort ist stimmhaft. Lange Wörter in Teile gliedern."
+          "tr": "Vorname’daki v genellikle f, wohne’deki w v sesidir. Uzun kelimeleri parçalayın: Staats-angehörig-keit.",
+          "en": "v in Vorname sounds like f, w in wohne like v. Break long words into parts.",
+          "de": "v in Vorname klingt wie f, w in wohne ist stimmhaft. Lange Wörter in Teile gliedern."
         }
       },
       "vocab": [
