@@ -2,6 +2,18 @@ import { ui, catalogA1, languages } from './content.mjs';
 const locale=document.body.dataset.locale;
 const page=document.body.dataset.page;
 document.body.classList.add('js-enabled');
+// The shared site header is sticky and changes height with the language and
+// viewport. Set the scroll offset on this page only, never in the shared shell.
+const siteHeader=document.querySelector('.site-header');
+function updateShellHeight(){
+ if(siteHeader)document.documentElement.style.setProperty('--academy-shell-height',Math.ceil(siteHeader.getBoundingClientRect().height)+'px');
+}
+if(siteHeader){
+ updateShellHeight();
+ if(typeof ResizeObserver==='function')new ResizeObserver(updateShellHeight).observe(siteHeader);
+ window.addEventListener('resize',updateShellHeight);
+ document.addEventListener('ap:shell-ready',updateShellHeight);
+}
 const unitId=document.body.dataset.unit;
 const stepIds=['D01','D02','D03','COMM','D04','TEST'];
 const labels=key=>ui[key][locale];

@@ -86,7 +86,10 @@ async function assertUnit(page,u){
   verifiedQuestions+=rendered.length;
   if(step==='COMM')assert.equal(await section.locator('.model-text').textContent(),item.reflection.model_answer_de);
  }
- for(const step of steps){await page.locator('[data-step-link="'+step+'"]').click();await page.waitForFunction(s=>document.querySelector('[data-step="'+s+'"]')?.hidden===false,step);assert.equal(await page.locator('[data-step]:visible').getAttribute('data-step'),step);await noOverflow(page,step);}
+ for(const step of steps){await page.locator('[data-step-link="'+step+'"]').click();await page.waitForFunction(s=>document.querySelector('[data-step="'+s+'"]')?.hidden===false,step);assert.equal(await page.locator('[data-step]:visible').getAttribute('data-step'),step);await noOverflow(page,step);
+  const positioning=await page.evaluate(()=>({top:document.querySelector('[data-step]:not([hidden]) h2').getBoundingClientRect().top,header:document.querySelector('.site-header').getBoundingClientRect().bottom}));
+  assert.ok(positioning.top>=positioning.header-1,JSON.stringify({step,positioning}));
+ }
 }
 async function validateAudio(page){
  for(const audio of await page.locator('audio').all()){
@@ -119,12 +122,12 @@ try{
     assert.equal(await page.locator('h1').count(),1);
     assert.equal(await page.locator('link[rel=alternate][hreflang]').count(),4);
     await noOverflow(page,route);
-    if(route.endsWith('a1/')){assert.equal(await page.locator('[data-unit-card]').count(),12);assert.equal(await page.locator('.unit-open').count(),2);assert.equal(await page.locator('.genre-label').textContent(),'Telefongespräch');}
+    if(route.endsWith('a1/')){const badgeLines=await page.locator('.level-token.big').evaluate(el=>{const range=document.createRange();range.selectNodeContents(el);return range.getClientRects().length;});assert.equal(badgeLines,1);assert.equal(await page.locator('[data-unit-card]').count(),12);assert.equal(await page.locator('.unit-open').count(),2);assert.equal(await page.locator('.genre-label').textContent(),'Telefongespräch');}
     if(route===langRoot(locale))assert.equal(await page.locator('.level-card').count(),4);
     const unit=pilot.find(u=>route.endsWith(u.slug+'/'));
     if(unit)await assertUnit(page,unit);
     if(screenshotDir&&locale==='tr'&&[390,1366].includes(width)){
-     if(unit){await page.locator('[data-step-link=D01]').click();await page.evaluate(()=>window.scrollTo(0,0));}
+     if(unit){await page.locator('[data-step-link=D01]').click();await page.evaluate(()=>window.scrollTo({top:0,left:0,behavior:'instant'}));}
      await page.screenshot({path:path.join(screenshotDir,(unit?unit.id:route.endsWith('a1/')?'level':'home')+'-'+width+'.png'),fullPage:false});
     }
    }
