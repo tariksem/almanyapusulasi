@@ -11,6 +11,22 @@
       "total": 1,
       "plannedLessonsPerUnit": 4,
       "plannedAudioPerUnit": 5
+    },
+    {
+      "id": "a1",
+      "name": {
+        "tr": "Başlangıç",
+        "en": "Beginner",
+        "de": "Grundstufe"
+      },
+      "total": 1,
+      "desc": {
+        "tr": "Tanışma, telaffuz, sayılar ve günlük yaşam.",
+        "en": "Introductions, pronunciation, numbers and daily life.",
+        "de": "Vorstellung, Aussprache, Zahlen und Alltag."
+      },
+      "plannedLessonsPerUnit": 4,
+      "plannedAudioPerUnit": 5
     }
   ],
   "units": [
@@ -26,6 +42,55 @@
       },
       "status": "available",
       "json": "unit-v2.json"
+    },
+    {
+      "id": "A1-02",
+      "number": "02",
+      "slug": "legacy-a1-02-test-only",
+      "title": {
+        "tr": "Alfabe, sesler ve heceleme",
+        "en": "Alphabet, sounds and spelling",
+        "de": "Alphabet, Laute und Buchstabieren"
+      },
+      "level": "a1",
+      "status": "available",
+      "legacy": {
+        "sourcePrefix": "A1-U02",
+        "steps": [
+          {
+            "id": "D01",
+            "role": "vocabulary",
+            "type": "lesson"
+          },
+          {
+            "id": "D02",
+            "role": "sounds",
+            "type": "lesson"
+          },
+          {
+            "id": "D03",
+            "role": "reading",
+            "type": "lesson"
+          },
+          {
+            "id": "COMM",
+            "role": "listening",
+            "type": "listening",
+            "practice": true
+          },
+          {
+            "id": "D04",
+            "role": "speaking",
+            "type": "lesson",
+            "practice": true
+          },
+          {
+            "id": "TEST",
+            "role": "test",
+            "type": "test"
+          }
+        ]
+      }
     }
   ]
 }

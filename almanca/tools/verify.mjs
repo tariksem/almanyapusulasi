@@ -113,13 +113,38 @@ console.log(`PASS ${pages} static pages, ${links} local resource/route reference
 
 // Same build and stale-output checks, separate test-only catalog and output root.
 const fixturePath=path.join(root,'scripts/tests/academy/catalog.json');
-const fixture=loadCatalog(fixturePath), synthetic=fixture.available[0];
+const fixture=loadCatalog(fixturePath), synthetic=fixture.available.find(u=>u.data),legacyFixture=fixture.available.find(u=>u.legacy);
 assert.ok(!pilot.some(u=>u.id===synthetic.id),'fixture leaked into production catalog');
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'academy-fixture-'));
 try{
  const args=[path.join(academy,'tools/build.mjs'),'--fixture','--output-dir',temp];
  execFileSync(process.execPath,args,{stdio:'inherit'});
  execFileSync(process.execPath,[...args,'--check'],{stdio:'inherit'});
+ // The previous legacy pilot remains fully tested, but its fixture URL is not published.
+ assert.ok(!pilot.some(u=>unitRoute(u)===unitRoute(legacyFixture)));
+ const sourceItems=[...source.base_lessons,...quality.scenarios].filter(i=>i.id.startsWith('A1-U02-'));
+ for(const l of languages){
+  const html=fs.readFileSync(path.join(temp,prefix(l).slice(1),unitRoute(legacyFixture),'index.html'),'utf8');
+  for(const item of sourceItems){
+   assert.ok(html.includes('src="/almanca-akademisi-demo/'+item.audio_path+'"'));
+   for(const q of item.questions||item.objective)assert.ok(html.includes('data-question-id="'+q.id+'" data-answer="'+q.answer_index+'"'));
+  }
+ }
+ const u02=pilot.find(u=>u.id==='A1-02').data;
+ assert.equal(u02.audio.length,sourceItems.length);
+ for(const item of sourceItems){
+  const audio=u02.audio.find(a=>a.src==='/almanca-akademisi-demo/'+item.audio_path);
+  assert.ok(audio&&audio.original,item.id);assert.equal(audio.de,item.transcript);assert.equal(audio.sha256,manifest.get(item.audio_path));
+ }
+ const q02=u02.lessons.flatMap(l=>l.exercises).concat(u02.test,u02.reviews.flatMap(r=>r.exercises));
+ for(const l of u02.lessons){
+  assert.ok(l.blocks.length>=3&&l.blocks.length<=4);
+  assert.deepEqual(l.blocks.flatMap(b=>b.exerciseIds),l.exercises.map(q=>q.id));
+  for(const b of l.blocks)assert.ok(b.vocab.length<=6,b.id+' exceeds 6 focus items');
+ }
+ for(const locale of languages)assert.equal(new Set(q02.map(q=>q.feedback[locale])).size,q02.length,'Repeated feedback '+locale);
+ assert.equal(u02.testPass,12);assert.equal(u02.test.length,15);
+ console.log('PASS A1-02: all five original transcripts/paths/hashes identical; preserved 15 legacy source question keys in isolated fixture; '+q02.length+' questions with unique TR/EN/DE feedback and ordered blocks.');
  const d=synthetic.data;
  for(const l of languages){
   const html=fs.readFileSync(path.join(temp,prefix(l).slice(1),unitRoute(synthetic),'index.html'),'utf8');

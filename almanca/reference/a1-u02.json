@@ -1,0 +1,4845 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-02",
+  "title": {
+    "tr": "Alfabe, sesler ve heceleme",
+    "en": "Alphabet, sounds and spelling",
+    "de": "Alphabet, Laute und Buchstabieren"
+  },
+  "goal": {
+    "tr": "Almanya’da bir kayıt masasında kurgusal adınızı harf harf söyleyin, temel Almanca sesleri tanıyın, yanlış yazılan adı ve e-posta adresini nazikçe doğrulayın.",
+    "en": "At a registration desk in Germany, spell a fictional name, recognize core German sounds, politely correct and confirm a misspelled name and email.",
+    "de": "Buchstabieren Sie bei einer Anmeldung einen erfundenen Namen, erkennen Sie grundlegende deutsche Laute und korrigieren und bestätigen Sie höflich Name und E-Mail-Adresse."
+  },
+  "shortGoal": {
+    "tr": "Adınızı heceleyin, sesleri tanıyın, yazımı doğrulayın.",
+    "en": "Spell a name, recognize sounds, confirm spelling.",
+    "de": "Namen buchstabieren, Laute erkennen, Schreibweise prüfen."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Alfabe ve adınızı yazdırma",
+        "en": "The alphabet and spelling your name",
+        "de": "Alphabet und Namen buchstabieren"
+      },
+      "goal": {
+        "tr": "Bir görevliye soyadınızı harf harf söyleyebilirsiniz.",
+        "en": "You can spell your surname to an official.",
+        "de": "Sie können einer Mitarbeiterin oder einem Mitarbeiter Ihren Nachnamen buchstabieren."
+      },
+      "minutes": 30,
+      "firstWin": "K – A – Y – A.",
+      "firstWinMeaning": {
+        "tr": "Kaya: Ka, A, Ypsilon, A.",
+        "en": "Kaya: Ka, A, Ypsilon, A.",
+        "de": "Kaya: Ka, A, Ypsilon, A."
+      },
+      "recall": [
+        {
+          "tr": "Ünite 01: Resmî olarak selam verin.",
+          "en": "Unit 01: give a formal greeting.",
+          "de": "Einheit 01: Begrüßen Sie jemanden formell."
+        },
+        {
+          "tr": "Mein Nachname ist … kalıbıyla kurgusal soyadınızı söyleyin.",
+          "en": "Use Mein Nachname ist … with a fictional surname.",
+          "de": "Sagen Sie mit Mein Nachname ist … einen erfundenen Nachnamen."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "buchstaben",
+          "title": {
+            "tr": "Harf adı ile sesi ayırın",
+            "en": "Letter names versus sounds",
+            "de": "Buchstabenname und Laut"
+          },
+          "goal": {
+            "tr": "Harfleri tek tek adlandırın.",
+            "en": "Name individual letters.",
+            "de": "Benennen Sie einzelne Buchstaben."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Buchstabe / die Buchstaben — harf",
+              "en": "der Buchstabe / die Buchstaben — letter",
+              "de": "der Buchstabe / die Buchstaben"
+            },
+            {
+              "tr": "buchstabieren — harf harf söylemek",
+              "en": "buchstabieren — to spell",
+              "de": "buchstabieren"
+            },
+            {
+              "tr": "A — A — a harfi",
+              "en": "A — A — letter A",
+              "de": "A — A"
+            },
+            {
+              "tr": "K — Ka — k harfi",
+              "en": "K — Ka — letter K",
+              "de": "K — Ka"
+            },
+            {
+              "tr": "Y — Ypsilon — y harfi",
+              "en": "Y — Ypsilon — letter Y",
+              "de": "Y — Ypsilon"
+            }
+          ],
+          "example": "Kaya: K – A – Y – A.\nK (Ka), A (A), Y (Ypsilon), A (A).",
+          "exampleMeaning": {
+            "tr": "Kaya kelimesini değil, tek tek harfleri söylüyorsunuz.",
+            "en": "You are saying each letter, not pronouncing the word Kaya.",
+            "de": "Sie nennen die einzelnen Buchstaben, nicht das ganze Wort."
+          },
+          "rule": {
+            "tr": "Harf adı, kelime içindeki sese eşit olmak zorunda değildir. Örneğin K harfi Ka diye adlandırılır. Soyadını yazdırırken harf adlarını kullanın.",
+            "en": "A letter’s name is not necessarily its sound in a word. K is called Ka. Use letter names when spelling a surname.",
+            "de": "Der Buchstabenname ist nicht unbedingt der Laut im Wort. K heißt Ka. Beim Buchstabieren verwenden Sie die Buchstabennamen."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02",
+            "l01-e03"
+          ]
+        },
+        {
+          "id": "verwechslung",
+          "title": {
+            "tr": "Karıştırılan harfler",
+            "en": "Letters easily confused",
+            "de": "Leicht verwechselte Buchstaben"
+          },
+          "goal": {
+            "tr": "J, V, W, Z, I ve E adlarını ayırt edin.",
+            "en": "Distinguish J, V, W, Z, I and E.",
+            "de": "Unterscheiden Sie J, V, W, Z, I und E."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "J — Jot — j harfi",
+              "en": "J — Jot — letter J",
+              "de": "J — Jot"
+            },
+            {
+              "tr": "V — Vau — v harfi",
+              "en": "V — Vau — letter V",
+              "de": "V — Vau"
+            },
+            {
+              "tr": "W — We — w harfi",
+              "en": "W — We — letter W",
+              "de": "W — We"
+            },
+            {
+              "tr": "Z — Zett — z harfi",
+              "en": "Z — Zett — letter Z",
+              "de": "Z — Zett"
+            },
+            {
+              "tr": "I — I — i harfi",
+              "en": "I — I — letter I",
+              "de": "I — I"
+            },
+            {
+              "tr": "E — E — e harfi",
+              "en": "E — E — letter E",
+              "de": "E — E"
+            }
+          ],
+          "example": "J — Jot\nV — Vau\nW — We\nZ — Zett",
+          "exampleMeaning": {
+            "tr": "Almanca harf adlarını ayrı ayrı söyleyin.",
+            "en": "Say each German letter name separately.",
+            "de": "Sagen Sie die deutschen Buchstabennamen einzeln."
+          },
+          "rule": {
+            "tr": "Türkçede V ve W böyle adlandırılmaz. Almancada V = Vau, W = We; J = Jot, Z = Zett. Almanca harf adlarını ezberleyin, Türkçe adlarla değiştirmeyin.",
+            "en": "German letter names differ from Turkish: V = Vau, W = We, J = Jot, Z = Zett. Learn the German names, not the Turkish ones.",
+            "de": "Die deutschen Buchstabennamen unterscheiden sich von den türkischen: V = Vau, W = We, J = Jot, Z = Zett."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e04",
+            "l01-e05",
+            "l01-e06"
+          ]
+        },
+        {
+          "id": "kursliste",
+          "title": {
+            "tr": "Kurstaki soyadı",
+            "en": "Surname at the course",
+            "de": "Nachname im Kurs"
+          },
+          "goal": {
+            "tr": "Soyadının yazılışını dinleyip doğrulayın.",
+            "en": "Listen to and confirm a surname.",
+            "de": "Hören Sie die Schreibweise eines Nachnamens und bestätigen Sie sie."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Nachname / die Nachnamen — soyadı",
+              "en": "der Nachname / die Nachnamen — surname",
+              "de": "der Nachname / die Nachnamen"
+            },
+            {
+              "tr": "Wie schreibt man das? — Nasıl yazılıyor?",
+              "en": "Wie schreibt man das? — How is that written?",
+              "de": "Wie schreibt man das?"
+            },
+            {
+              "tr": "richtig — doğru",
+              "en": "richtig — correct",
+              "de": "richtig"
+            },
+            {
+              "tr": "wiederholen — tekrar etmek",
+              "en": "wiederholen — to repeat",
+              "de": "wiederholen"
+            }
+          ],
+          "example": "Mein Nachname ist Kaya.\nWie schreibt man das?\nK – A – Y – A.\nJa, richtig!",
+          "exampleMeaning": {
+            "tr": "Bir görevli yazıyor, siz harfleri söylüyor ve doğruluyorsunuz.",
+            "en": "An official writes; you spell and confirm.",
+            "de": "Eine Person schreibt, Sie buchstabieren und bestätigen."
+          },
+          "rule": {
+            "tr": "Anlamadıysa görevli Wie schreibt man das? diyebilir. İsim kayda geçerken yanlış harfi hemen düzeltin. Bu kalıpları bütün olarak öğrenin.",
+            "en": "An official may ask Wie schreibt man das? Correct a wrong letter immediately. Learn these phrases as a whole.",
+            "de": "Eine Person kann fragen: Wie schreibt man das? Korrigieren Sie falsche Buchstaben sofort. Lernen Sie die Wendungen als Ganzes."
+          },
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e07",
+            "l01-e08",
+            "l01-e09",
+            "l01-e10"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Mein Nachname ist Kaya.",
+          "Wie schreibt man das?"
+        ],
+        [
+          "K – A – Y – A.",
+          "Ja, richtig!"
+        ]
+      ],
+      "explanation": {
+        "tr": "Alfabe A–Z temel harflerinden ve ayrıca Ä, Ö, Ü ile ß yazı işaretlerinden oluşur. Başvuru listesini gerektiğinde açın; hepsini ilk derste ezberlemek zorunda değilsiniz.",
+        "en": "The basic alphabet runs from A to Z, with the additional written forms Ä, Ö, Ü and ß. Use the lookup list as needed; do not memorize everything today.",
+        "de": "Das Grundalphabet reicht von A bis Z; dazu kommen die Schriftzeichen Ä, Ö, Ü und ß. Nutzen Sie die Nachschlageliste bei Bedarf."
+      },
+      "why": {
+        "tr": "Harf adı bir adlandırmadır, kelime içindeki ses başka olabilir. Örneğin W harfinin adı We; wohnen kelimesinde Türkçe v’ye yakın duyulur.",
+        "en": "A letter name is a label; its sound in a word may differ. W is called We and sounds like English v in wohnen.",
+        "de": "Buchstabenname und Laut im Wort können verschieden sein. W heißt We und klingt in wohnen wie [v]."
+      },
+      "pitfalls": {
+        "tr": "Kaya → Kaja ✗: Y ve J farklı harflerdir. İki noktalı harfleri ve ß’yi de atlamayın.",
+        "en": "Kaya → Kaja ✗: Y and J are distinct letters. Do not omit umlauts or ß.",
+        "de": "Kaya → Kaja ✗: Y und J sind verschiedene Buchstaben. Lassen Sie auch Umlaute und ß nicht weg."
+      },
+      "culture": {
+        "tr": "Adı doğru yazdırmak için tekrar istemek normaldir. Gerçek adınız yerine kurgusal ad kullanabilirsiniz.",
+        "en": "Asking for repetition to get a name right is normal. Use a fictional name for practice.",
+        "de": "Nachfragen zur richtigen Namensschreibung ist normal. Üben Sie mit einem erfundenen Namen."
+      },
+      "pronunciation": {
+        "words": [
+          "Kaya",
+          "buchstabiert",
+          "K – A – Y – A"
+        ],
+        "note": {
+          "tr": "D01’de adın harflerini dinleyin; sesler yapay olduğundan bu bir model kayıt, telaffuz sınavı değildir.",
+          "en": "Listen to the spelling in D01; the synthetic recording is a model, not a pronunciation test.",
+          "de": "Hören Sie die Buchstaben in D01; die synthetische Aufnahme ist ein Modell, keine Ausspracheprüfung."
+        },
+        "audio": "old-d01"
+      },
+      "vocab": [
+        {
+          "de": "der Buchstabe / die Buchstaben",
+          "tr": "harf",
+          "en": "letter"
+        },
+        {
+          "de": "das Alphabet / die Alphabete",
+          "tr": "alfabe",
+          "en": "alphabet"
+        },
+        {
+          "de": "der Nachname / die Nachnamen",
+          "tr": "soyadı",
+          "en": "surname"
+        },
+        {
+          "de": "buchstabieren",
+          "tr": "harf harf söylemek",
+          "en": "to spell"
+        },
+        {
+          "de": "Wie schreibt man das?",
+          "tr": "Nasıl yazılıyor?",
+          "en": "How is that written?"
+        },
+        {
+          "de": "richtig",
+          "tr": "doğru",
+          "en": "correct"
+        },
+        {
+          "de": "A — A",
+          "tr": "A harfinin Almanca adı: A",
+          "en": "German letter name: A",
+          "example": "A — A"
+        },
+        {
+          "de": "B — Be",
+          "tr": "B harfinin Almanca adı: Be",
+          "en": "German letter name: Be",
+          "example": "B — Be"
+        },
+        {
+          "de": "C — Ce",
+          "tr": "C harfinin Almanca adı: Ce",
+          "en": "German letter name: Ce",
+          "example": "C — Ce"
+        },
+        {
+          "de": "D — De",
+          "tr": "D harfinin Almanca adı: De",
+          "en": "German letter name: De",
+          "example": "D — De"
+        },
+        {
+          "de": "E — E",
+          "tr": "E harfinin Almanca adı: E",
+          "en": "German letter name: E",
+          "example": "E — E"
+        },
+        {
+          "de": "F — Ef",
+          "tr": "F harfinin Almanca adı: Ef",
+          "en": "German letter name: Ef",
+          "example": "F — Ef"
+        },
+        {
+          "de": "G — Ge",
+          "tr": "G harfinin Almanca adı: Ge",
+          "en": "German letter name: Ge",
+          "example": "G — Ge"
+        },
+        {
+          "de": "H — Ha",
+          "tr": "H harfinin Almanca adı: Ha",
+          "en": "German letter name: Ha",
+          "example": "H — Ha"
+        },
+        {
+          "de": "I — I",
+          "tr": "I harfinin Almanca adı: I",
+          "en": "German letter name: I",
+          "example": "I — I"
+        },
+        {
+          "de": "J — Jot",
+          "tr": "J harfinin Almanca adı: Jot",
+          "en": "German letter name: Jot",
+          "example": "J — Jot"
+        },
+        {
+          "de": "K — Ka",
+          "tr": "K harfinin Almanca adı: Ka",
+          "en": "German letter name: Ka",
+          "example": "K — Ka"
+        },
+        {
+          "de": "L — El",
+          "tr": "L harfinin Almanca adı: El",
+          "en": "German letter name: El",
+          "example": "L — El"
+        },
+        {
+          "de": "M — Em",
+          "tr": "M harfinin Almanca adı: Em",
+          "en": "German letter name: Em",
+          "example": "M — Em"
+        },
+        {
+          "de": "N — En",
+          "tr": "N harfinin Almanca adı: En",
+          "en": "German letter name: En",
+          "example": "N — En"
+        },
+        {
+          "de": "O — O",
+          "tr": "O harfinin Almanca adı: O",
+          "en": "German letter name: O",
+          "example": "O — O"
+        },
+        {
+          "de": "P — Pe",
+          "tr": "P harfinin Almanca adı: Pe",
+          "en": "German letter name: Pe",
+          "example": "P — Pe"
+        },
+        {
+          "de": "Q — Qu",
+          "tr": "Q harfinin Almanca adı: Qu",
+          "en": "German letter name: Qu",
+          "example": "Q — Qu"
+        },
+        {
+          "de": "R — Er",
+          "tr": "R harfinin Almanca adı: Er",
+          "en": "German letter name: Er",
+          "example": "R — Er"
+        },
+        {
+          "de": "S — Es",
+          "tr": "S harfinin Almanca adı: Es",
+          "en": "German letter name: Es",
+          "example": "S — Es"
+        },
+        {
+          "de": "T — Te",
+          "tr": "T harfinin Almanca adı: Te",
+          "en": "German letter name: Te",
+          "example": "T — Te"
+        },
+        {
+          "de": "U — U",
+          "tr": "U harfinin Almanca adı: U",
+          "en": "German letter name: U",
+          "example": "U — U"
+        },
+        {
+          "de": "V — Vau",
+          "tr": "V harfinin Almanca adı: Vau",
+          "en": "German letter name: Vau",
+          "example": "V — Vau"
+        },
+        {
+          "de": "W — We",
+          "tr": "W harfinin Almanca adı: We",
+          "en": "German letter name: We",
+          "example": "W — We"
+        },
+        {
+          "de": "X — Ix",
+          "tr": "X harfinin Almanca adı: Ix",
+          "en": "German letter name: Ix",
+          "example": "X — Ix"
+        },
+        {
+          "de": "Y — Ypsilon",
+          "tr": "Y harfinin Almanca adı: Ypsilon",
+          "en": "German letter name: Ypsilon",
+          "example": "Y — Ypsilon"
+        },
+        {
+          "de": "Z — Zett",
+          "tr": "Z harfinin Almanca adı: Zett",
+          "en": "German letter name: Zett",
+          "example": "Z — Zett"
+        },
+        {
+          "de": "Ä ä — Ä",
+          "tr": "iki noktalı a",
+          "en": "a with umlaut",
+          "example": "A mit zwei Punkten"
+        },
+        {
+          "de": "Ö ö — Ö",
+          "tr": "iki noktalı o",
+          "en": "o with umlaut",
+          "example": "O mit zwei Punkten"
+        },
+        {
+          "de": "Ü ü — Ü",
+          "tr": "iki noktalı u",
+          "en": "u with umlaut",
+          "example": "U mit zwei Punkten"
+        },
+        {
+          "de": "ß — Eszett",
+          "tr": "keskin s / Eszett",
+          "en": "sharp s / Eszett",
+          "example": "Straße"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Soyadını tek tek doğru harfledim.",
+          "en": "I spelled the surname correctly.",
+          "de": "Ich habe den Nachnamen richtig buchstabiert."
+        },
+        {
+          "tr": "Ypsilon ve Jot’u ayırdım.",
+          "en": "I distinguished Ypsilon and Jot.",
+          "de": "Ich habe Ypsilon und Jot unterschieden."
+        },
+        {
+          "tr": "Selam ve onay ifadesini sesli söyledim.",
+          "en": "I said the greeting and confirmation aloud.",
+          "de": "Ich habe Gruß und Bestätigung laut gesagt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Kaya soyadında üçüncü harfin adı hangisi?",
+            "en": "What is the name of the third letter in Kaya?",
+            "de": "Wie heißt der dritte Buchstabe in Kaya?"
+          },
+          "answer": "Ypsilon",
+          "feedback": {
+            "tr": "Kaya’nın üçüncü harfi Y’dir; Ypsilon denir, Jot J’nin adıdır.",
+            "en": "The third letter is Y, called Ypsilon; Jot is J.",
+            "de": "Der dritte Buchstabe ist Y, Ypsilon; Jot heißt J."
+          },
+          "errorTag": "name",
+          "options": [
+            "Jot",
+            "Ypsilon",
+            "Zett"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l01-e01"
+        },
+        {
+          "type": "pairs",
+          "prompt": {
+            "tr": "Harfleri Almanca adlarıyla eşleştirin.",
+            "en": "Match the letters to their German names.",
+            "de": "Ordnen Sie den Buchstaben ihre Namen zu."
+          },
+          "answer": [
+            "Ka",
+            "Ypsilon",
+            "A"
+          ],
+          "feedback": {
+            "tr": "K = Ka, Y = Ypsilon, A = A; harfin adını kelimenin sesinden ayırın.",
+            "en": "K = Ka, Y = Ypsilon, A = A; distinguish letter names from word sounds.",
+            "de": "K = Ka, Y = Ypsilon, A = A; trennen Sie Buchstabennamen vom Wortlaut."
+          },
+          "errorTag": "name",
+          "options": [
+            "A",
+            "Ypsilon",
+            "Ka"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "pairs": [
+            {
+              "tr": "K",
+              "en": "K",
+              "de": "K"
+            },
+            {
+              "tr": "Y",
+              "en": "Y",
+              "de": "Y"
+            },
+            {
+              "tr": "A",
+              "en": "A",
+              "de": "A"
+            }
+          ],
+          "id": "l01-e02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Harf harf yazdırmak için hangi fiili kullanırsınız?",
+            "en": "Which verb means to spell letter by letter?",
+            "de": "Welches Verb bedeutet, einzelne Buchstaben zu nennen?"
+          },
+          "answer": "buchstabieren",
+          "feedback": {
+            "tr": "Buchstabieren harfleri tek tek söylemektir; sprechen genel olarak konuşmaktır.",
+            "en": "Buchstabieren means spelling out letters; sprechen means speaking.",
+            "de": "Buchstabieren heißt einzelne Buchstaben nennen; sprechen ist allgemeiner."
+          },
+          "errorTag": "name",
+          "options": [
+            "wohnen",
+            "buchstabieren",
+            "sprechen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l01-e03"
+        },
+        {
+          "type": "pairs",
+          "prompt": {
+            "tr": "Dört harfin doğru adını seçin.",
+            "en": "Choose the names of the four letters.",
+            "de": "Wählen Sie die Namen der vier Buchstaben."
+          },
+          "answer": [
+            "Vau",
+            "We",
+            "Jot",
+            "Zett"
+          ],
+          "feedback": {
+            "tr": "Vau V, We W, Jot J ve Zett Z harfidir; özellikle V/W’yi değiştirmeyin.",
+            "en": "Vau is V, We is W, Jot is J and Zett is Z; do not swap V and W.",
+            "de": "Vau gehört zu V, We zu W, Jot zu J und Zett zu Z; vertauschen Sie V und W nicht."
+          },
+          "errorTag": "name",
+          "options": [
+            "Jot",
+            "Zett",
+            "We",
+            "Vau"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "pairs": [
+            {
+              "tr": "V",
+              "en": "V",
+              "de": "V"
+            },
+            {
+              "tr": "W",
+              "en": "W",
+              "de": "W"
+            },
+            {
+              "tr": "J",
+              "en": "J",
+              "de": "J"
+            },
+            {
+              "tr": "Z",
+              "en": "Z",
+              "de": "Z"
+            }
+          ],
+          "id": "l01-e04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Almanca Ypsilon adı hangi harfe ait?",
+            "en": "Which letter is named Ypsilon in German?",
+            "de": "Welcher Buchstabe heißt Ypsilon?"
+          },
+          "answer": "Y",
+          "feedback": {
+            "tr": "Ypsilon Y’nin adıdır; I ayrı bir harftir, J ise Jot’tur.",
+            "en": "Ypsilon is Y, not I or J (Jot).",
+            "de": "Ypsilon bezeichnet Y, nicht I oder J (Jot)."
+          },
+          "errorTag": "name",
+          "options": [
+            "J",
+            "I",
+            "Y"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l01-e05"
+        },
+        {
+          "type": "cloze",
+          "prompt": {
+            "tr": "Z harfinin Almanca adını yazın.",
+            "en": "Write the German name of Z.",
+            "de": "Schreiben Sie den Namen des Buchstabens Z."
+          },
+          "answer": [
+            "Zett"
+          ],
+          "feedback": {
+            "tr": "Z Almancada Zett diye adlandırılır; Zet yerine iki t yazın.",
+            "en": "Z is called Zett; use two t letters, not Zet.",
+            "de": "Z heißt Zett; schreiben Sie zwei t, nicht Zet."
+          },
+          "errorTag": "name",
+          "id": "l01-e06"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D01: Frau Neumann isimleri nereye yazıyor?",
+            "en": "D01: Where does Ms Neumann write the names?",
+            "de": "D01: Wohin schreibt Frau Neumann die Namen?"
+          },
+          "answer": "auf eine Liste",
+          "feedback": {
+            "tr": "Kayıtta auf eine Liste deniyor; Buch ve Karte bu yazım yerini anlatmıyor.",
+            "en": "The recording says auf eine Liste, not a book or card.",
+            "de": "Die Aufnahme sagt auf eine Liste, nicht Buch oder Karte."
+          },
+          "errorTag": "name",
+          "options": [
+            "auf ein Buch",
+            "auf eine Liste",
+            "auf eine Karte"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01",
+          "id": "l01-e07"
+        },
+        {
+          "type": "dictation",
+          "prompt": {
+            "tr": "D01: Arda’nın soyadını tek kelime olarak yazın.",
+            "en": "D01: Write Arda’s surname as one word.",
+            "de": "D01: Schreiben Sie Ardas Nachnamen als ein Wort."
+          },
+          "answer": [
+            "Kaya"
+          ],
+          "feedback": {
+            "tr": "Arda K – A – Y – A diye harfliyor; üçüncü harf Y, J değil.",
+            "en": "Arda spells K – A – Y – A; the third letter is Y, not J.",
+            "de": "Arda buchstabiert K – A – Y – A; Y, nicht J."
+          },
+          "errorTag": "name",
+          "audio": "old-d01",
+          "id": "l01-e08"
+        },
+        {
+          "type": "truefalse",
+          "prompt": {
+            "tr": "D01: Arda tekrar edilen soyadını onaylıyor mu?",
+            "en": "D01: Does Arda confirm the repeated surname?",
+            "de": "D01: Bestätigt Arda den wiederholten Nachnamen?"
+          },
+          "answer": "Ja",
+          "feedback": {
+            "tr": "Arda Ja, richtig! diyerek doğrular; soyadını reddetmez.",
+            "en": "Arda confirms with Ja, richtig!, rather than rejecting it.",
+            "de": "Arda bestätigt mit Ja, richtig!, statt zu widersprechen."
+          },
+          "errorTag": "name",
+          "options": [
+            "Nein",
+            "Ja"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "audio": "old-d01",
+          "id": "l01-e09"
+        },
+        {
+          "type": "order",
+          "prompt": {
+            "tr": "Soyadı sorma sorusunu sıralayın.",
+            "en": "Put the spelling question in order.",
+            "de": "Ordnen Sie die Frage nach der Schreibweise."
+          },
+          "answer": "Wie schreibt man das?",
+          "feedback": {
+            "tr": "Wie ile başlar, schreibt hemen ardından gelir; das? sonda kalır.",
+            "en": "Start with Wie, follow with schreibt, and put das? last.",
+            "de": "Beginnen Sie mit Wie, dann schreibt; das? steht am Ende."
+          },
+          "errorTag": "repair",
+          "options": [
+            "das?",
+            "man",
+            "Wie",
+            "schreibt"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "id": "l01-e10"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir kayıt masası canlandırın. Guten Tag! deyin, kurgusal soyadınız Kaya’yı söyleyin, K – A – Y – A diye harfleyip Ja, richtig! ile bitirin.",
+        "en": "Act out registration. Say Guten Tag!, give the fictional surname Kaya, spell K – A – Y – A, and finish with Ja, richtig!",
+        "de": "Spielen Sie eine Anmeldung: Guten Tag!, Nachname Kaya, K – A – Y – A, dann Ja, richtig!"
+      },
+      "referenceGroups": [
+        {
+          "title": {
+            "tr": "A–Z harf adları",
+            "en": "A–Z letter names",
+            "de": "A–Z Buchstabennamen"
+          },
+          "words": [
+            "A — A",
+            "B — Be",
+            "C — Ce",
+            "D — De",
+            "E — E",
+            "F — Ef",
+            "G — Ge",
+            "H — Ha",
+            "I — I",
+            "J — Jot",
+            "K — Ka",
+            "L — El",
+            "M — Em",
+            "N — En",
+            "O — O",
+            "P — Pe",
+            "Q — Qu",
+            "R — Er",
+            "S — Es",
+            "T — Te",
+            "U — U",
+            "V — Vau",
+            "W — We",
+            "X — Ix",
+            "Y — Ypsilon",
+            "Z — Zett"
+          ]
+        },
+        {
+          "title": {
+            "tr": "Ek yazı işaretleri",
+            "en": "Additional written forms",
+            "de": "Weitere Schriftzeichen"
+          },
+          "words": [
+            "Ä ä — Ä",
+            "Ö ö — Ö",
+            "Ü ü — Ü",
+            "ß — Eszett"
+          ]
+        }
+      ],
+      "referenceNote": {
+        "tr": "Gerektiğinde bakın. Harf adları yazılı referanstır; mevcut kayıtta yalnızca Kaya harfleri seslendirilir.",
+        "en": "Look up as needed. This is a written letter-name reference; the recording spells Kaya only.",
+        "de": "Schlagen Sie bei Bedarf nach. Die Buchstabennamen sind eine schriftliche Referenz; die Aufnahme buchstabiert nur Kaya."
+      },
+      "firstWinIllustration": {
+        "asset": "self-introduction"
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Ünlüler, umlaut ve uzunluk",
+        "en": "Vowels, umlauts and length",
+        "de": "Vokale, Umlaute und Länge"
+      },
+      "goal": {
+        "tr": "Ö, Ü ve Ä seslerini ve bazı uzun-kısa örüntülerini fark edebilirsiniz.",
+        "en": "You can recognize Ö, Ü, Ä and common vowel-length patterns.",
+        "de": "Sie können Ö, Ü, Ä und typische Längenmuster erkennen."
+      },
+      "minutes": 30,
+      "firstWin": "Die Tür ist grün.",
+      "firstWinMeaning": {
+        "tr": "Kapı yeşil.",
+        "en": "The door is green.",
+        "de": "Eine grüne Tür."
+      },
+      "recall": [
+        {
+          "tr": "Kaya soyadının dört harfini söyleyin.",
+          "en": "Say the four letters of Kaya.",
+          "de": "Buchstabieren Sie Kaya."
+        },
+        {
+          "tr": "Bir sesi anlamadığınızda Wie bitte? deyin.",
+          "en": "Say Wie bitte? when you miss a sound.",
+          "de": "Sagen Sie Wie bitte?, wenn Sie etwas nicht verstehen."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "umlaut",
+          "title": {
+            "tr": "İki noktalı sesler",
+            "en": "Umlaut vowels",
+            "de": "Umlautvokale"
+          },
+          "goal": {
+            "tr": "Ö, Ü ve Ä seslerini yazılı örneklerle deneyin.",
+            "en": "Try Ö, Ü and Ä with written examples.",
+            "de": "Üben Sie Ö, Ü und Ä mit schriftlichen Beispielen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "schön — güzel",
+              "en": "schön — lovely",
+              "de": "schön"
+            },
+            {
+              "tr": "grün — yeşil",
+              "en": "grün — green",
+              "de": "grün"
+            },
+            {
+              "tr": "die Tür / die Türen — kapı",
+              "en": "die Tür / die Türen — door",
+              "de": "die Tür / die Türen"
+            },
+            {
+              "tr": "die Küche / die Küchen — mutfak",
+              "en": "die Küche / die Küchen — kitchen",
+              "de": "die Küche / die Küchen"
+            },
+            {
+              "tr": "Ä ä — umlaut a",
+              "en": "Ä ä — a with umlaut",
+              "de": "Ä ä"
+            },
+            {
+              "tr": "spät — geç",
+              "en": "spät — late",
+              "de": "spät"
+            }
+          ],
+          "example": "Die Küche ist schön.\nDie Tür ist grün.\nEs ist spät.",
+          "exampleMeaning": {
+            "tr": "Mutfak güzel. Kapı yeşil. Geç oldu. (spät kayıtta geçmez.)",
+            "en": "The kitchen is lovely. The door is green. It is late. (spät is not in the recording.)",
+            "de": "Üben Sie die Umlaute. Spät kommt in der Aufnahme nicht vor."
+          },
+          "rule": {
+            "tr": "Türkçedeki ö ve ü iyi başlangıçtır; Almancada uzun-kısa farkı da olabilir. Ä genellikle e’ye yakın duyulur. Ü’yi i ile, Ö’yü o ile değiştirmeyin.",
+            "en": "Turkish ö and ü are good starting points; German also distinguishes length. Ä often sounds close to e. Do not replace Ü with i or Ö with o.",
+            "de": "Türkisches ö und ü sind gute Ausgangspunkte; im Deutschen gibt es auch Längenunterschiede. Ä klingt oft e-ähnlich. Ersetzen Sie Ü nicht durch i oder Ö durch o."
+          },
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02",
+            "l02-e03"
+          ]
+        },
+        {
+          "id": "lang-kurz",
+          "title": {
+            "tr": "Uzun ve kısa ünlüler",
+            "en": "Long and short vowels",
+            "de": "Lange und kurze Vokale"
+          },
+          "goal": {
+            "tr": "Miete ve Mitte gibi iki örneği karşılaştırın.",
+            "en": "Compare examples such as Miete and Mitte.",
+            "de": "Vergleichen Sie Beispiele wie Miete und Mitte."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Miete / die Mieten — kira",
+              "en": "die Miete / die Mieten — rent",
+              "de": "die Miete / die Mieten"
+            },
+            {
+              "tr": "die Mitte / die Mitten — orta",
+              "en": "die Mitte / die Mitten — middle",
+              "de": "die Mitte / die Mitten"
+            },
+            {
+              "tr": "der Staat / die Staaten — devlet",
+              "en": "der Staat / die Staaten — state",
+              "de": "der Staat / die Staaten"
+            },
+            {
+              "tr": "die Stadt / die Städte — şehir",
+              "en": "die Stadt / die Städte — city",
+              "de": "die Stadt / die Städte"
+            }
+          ],
+          "example": "Miete — Mitte\nStaat — Stadt",
+          "exampleMeaning": {
+            "tr": "Miete: uzun i; Mitte: kısa i. Staat: uzun a; Stadt: kısa a.",
+            "en": "Miete: long i; Mitte: short i. Staat: long a; Stadt: short a.",
+            "de": "Miete: langes i; Mitte: kurzes i. Staat: langes a; Stadt: kurzes a."
+          },
+          "rule": {
+            "tr": "ie çoğu kez uzun i; iki aynı ünlü (aa) veya uzatma h’si sıkça uzunluğu gösterir. Çift ünsüz (tt gibi) çoğu zaman kısa ünlünün işaretidir. Bunlar ipucudur; her kelimeye uyan kesin kural değildir.",
+            "en": "ie often signals long i; doubled vowels or a lengthening h often signal length. A double consonant such as tt often signals a short vowel. These are clues, not universal rules.",
+            "de": "ie weist meist auf langes i hin; doppelte Vokale oder Dehnungs-h sind häufig Längenhinweise. Doppelkonsonanten wie tt weisen oft auf einen kurzen Vokal hin. Das sind Hinweise, keine ausnahmslosen Regeln."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e04",
+            "l02-e05",
+            "l02-e06"
+          ]
+        },
+        {
+          "id": "hinweise",
+          "title": {
+            "tr": "Yazıdan ses ipucu",
+            "en": "Clues in the spelling",
+            "de": "Hinweise in der Schreibung"
+          },
+          "goal": {
+            "tr": "h, ie ve çift ünsüzü birer ipucu olarak kullanın.",
+            "en": "Use h, ie and double consonants as clues.",
+            "de": "Nutzen Sie h, ie und Doppelkonsonanten als Hinweise."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "wohnen — oturmak",
+              "en": "wohnen — to live",
+              "de": "wohnen"
+            },
+            {
+              "tr": "hoch — yüksek",
+              "en": "hoch — high",
+              "de": "hoch"
+            },
+            {
+              "tr": "langsam — yavaş",
+              "en": "langsam — slow",
+              "de": "langsam"
+            },
+            {
+              "tr": "das Bett / die Betten — yatak",
+              "en": "das Bett / die Betten — bed",
+              "de": "das Bett / die Betten"
+            }
+          ],
+          "example": "wohnen — Miete — Bett\nMila wohnt. Die Miete ist hoch.",
+          "exampleMeaning": {
+            "tr": "Uzun o, uzun i ve kısa e örneklerini karşılaştırın.",
+            "en": "Compare the examples of long o, long i and short e.",
+            "de": "Vergleichen Sie langes o, langes i und kurzes e."
+          },
+          "rule": {
+            "tr": "wohnen’deki h harfi ayrı duyulmaz, o uzundur. Bett’te tt’den önce e kısadır. Uzunluğu sadece harf sayısından tahmin etmeyin; örnek kelime ve ses kaydını birlikte öğrenin.",
+            "en": "In wohnen the h is not pronounced separately and o is long. In Bett, e before tt is short. Do not infer length solely from letter count; learn words with recordings.",
+            "de": "In wohnen wird h nicht einzeln gesprochen; o ist lang. In Bett ist e vor tt kurz. Lernen Sie Wörter mit Aufnahmen, statt nur die Buchstaben zu zählen."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e07",
+            "l02-e08",
+            "l02-e09",
+            "l02-e10"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Miete",
+          "Mitte"
+        ],
+        [
+          "Staat",
+          "Stadt"
+        ],
+        [
+          "wohnen",
+          "Bett"
+        ],
+        [
+          "schön",
+          "grün"
+        ]
+      ],
+      "explanation": {
+        "tr": "Ünlü, ağızdan tek başına söylenebilen bir sestir (a, e, i, o, u ve umlautlar). Almanca bazen sesin uzunluğu ve niteliğiyle ayrım yapar.",
+        "en": "A vowel is a sound like a, e, i, o, u or an umlaut. German distinguishes vowel length and sometimes quality.",
+        "de": "Vokale sind Laute wie a, e, i, o, u und Umlaute. Die Länge und oft die Klangqualität unterscheiden Wörter."
+      },
+      "why": {
+        "tr": "Türkçede ö/ü vardır, ancak Almancada örneğin Miete/Mitte ayrımında sesin uzunluğu da önem taşır. Yazı ipucu yardımcıdır, kayıt örneği daha değerlidir.",
+        "en": "Turkish has ö/ü, but German also contrasts length, as in Miete/Mitte. Spelling helps; recorded examples are valuable.",
+        "de": "Türkisch hat ö/ü; im Deutschen ist auch die Länge wichtig, wie in Miete/Mitte. Schrift hilft, Aufnahmen unterstützen."
+      },
+      "pitfalls": {
+        "tr": "schon (zaten) ile schön (güzel) aynı değildir; Miete ve Mitte de ayrı kelimelerdir. Nokta veya ünlü uzunluğunu ihmal etmeyin.",
+        "en": "schon (already) and schön (lovely) differ; Miete and Mitte are different words. Notice dots and vowel length.",
+        "de": "schon und schön sind verschieden, ebenso Miete und Mitte. Achten Sie auf Punkte und Vokallänge."
+      },
+      "culture": {
+        "tr": "İnsanların bölgesel telaffuzları değişebilir. Bu ders standart yazım ve anlaşılır konuşma için örnek verir, aksanınızı yargılamaz.",
+        "en": "Regional accents vary. The lesson models standard spelling and intelligible speech, not accent judgment.",
+        "de": "Regionale Aussprache variiert. Hier geht es um Standardschreibung und verständliches Sprechen, nicht um Akzentbewertung."
+      },
+      "pronunciation": {
+        "words": [
+          "Küche",
+          "schön",
+          "Tür",
+          "grün",
+          "Miete",
+          "wohnt"
+        ],
+        "note": {
+          "tr": "D02’yi 0.75× ve 1× dinleyin. Bu kayıtta Miete var, Mitte yok; karşılaştırma yazılı pratik, otomatik ses ölçümü değildir.",
+          "en": "Listen to D02 at 0.75× and 1×. It contains Miete, not Mitte; the contrast is written practice, not automatic pronunciation scoring.",
+          "de": "Hören Sie D02 bei 0,75× und 1×. Miete kommt vor, Mitte nicht; der Vergleich ist schriftliche Übung, keine automatische Aussprachebewertung."
+        },
+        "audio": "old-d02"
+      },
+      "vocab": [
+        {
+          "de": "die Küche / die Küchen",
+          "tr": "mutfak",
+          "en": "kitchen"
+        },
+        {
+          "de": "die Tür / die Türen",
+          "tr": "kapı",
+          "en": "door"
+        },
+        {
+          "de": "schön",
+          "tr": "güzel",
+          "en": "lovely"
+        },
+        {
+          "de": "grün",
+          "tr": "yeşil",
+          "en": "green"
+        },
+        {
+          "de": "die Miete / die Mieten",
+          "tr": "kira",
+          "en": "rent"
+        },
+        {
+          "de": "die Mitte / die Mitten",
+          "tr": "orta",
+          "en": "middle"
+        },
+        {
+          "de": "der Staat / die Staaten",
+          "tr": "devlet",
+          "en": "state"
+        },
+        {
+          "de": "die Stadt / die Städte",
+          "tr": "şehir",
+          "en": "city"
+        },
+        {
+          "de": "wohnen",
+          "tr": "oturmak",
+          "en": "to live"
+        },
+        {
+          "de": "hoch",
+          "tr": "yüksek",
+          "en": "high"
+        },
+        {
+          "de": "langsam",
+          "tr": "yavaş",
+          "en": "slow"
+        },
+        {
+          "de": "das Bett / die Betten",
+          "tr": "yatak",
+          "en": "bed"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Ö ve Ü yazımlarını karıştırmadım.",
+          "en": "I did not confuse Ö and Ü spellings.",
+          "de": "Ich habe Ö und Ü nicht verwechselt."
+        },
+        {
+          "tr": "Miete ve Mitte anlamlarını ayırdım.",
+          "en": "I distinguished Miete and Mitte.",
+          "de": "Ich habe Miete und Mitte unterschieden."
+        },
+        {
+          "tr": "D02’yi dinleyip üç cümleyi sesli söyledim.",
+          "en": "I listened to D02 and said three sentences aloud.",
+          "de": "Ich habe D02 gehört und drei Sätze laut gesagt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "pairs",
+          "prompt": {
+            "tr": "Yazılışla doğru kelimeyi eşleştirin.",
+            "en": "Match the meaning to the spelling.",
+            "de": "Ordnen Sie der Bedeutung das richtige Wort zu."
+          },
+          "answer": [
+            "Tür",
+            "grün",
+            "schön"
+          ],
+          "feedback": {
+            "tr": "Tür ve grün ü, schön ö ile yazılır; noktaları unutmayın.",
+            "en": "Tür and grün use ü; schön uses ö. Keep the dots.",
+            "de": "Tür und grün haben ü, schön hat ö. Lassen Sie die Punkte nicht weg."
+          },
+          "errorTag": "general",
+          "options": [
+            "schön",
+            "Tür",
+            "grün"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "pairs": [
+            {
+              "tr": "Kapı",
+              "en": "door",
+              "de": "Öffnung zum Raum"
+            },
+            {
+              "tr": "Yeşil",
+              "en": "green",
+              "de": "Farbe von Gras"
+            },
+            {
+              "tr": "Güzel",
+              "en": "lovely",
+              "de": "hübsch"
+            }
+          ],
+          "id": "l02-e01"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Kapı ne renk?",
+            "en": "D02: What colour is the door?",
+            "de": "D02: Welche Farbe hat die Tür?"
+          },
+          "answer": "grün",
+          "feedback": {
+            "tr": "Die Tür ist grün deniyor; rot kırmızı, blau mavi olur.",
+            "en": "The recording says Die Tür ist grün; rot is red and blau is blue.",
+            "de": "Die Aufnahme sagt Die Tür ist grün, nicht rot oder blau."
+          },
+          "errorTag": "general",
+          "options": [
+            "rot",
+            "blau",
+            "grün"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02",
+          "id": "l02-e02"
+        },
+        {
+          "type": "dictation",
+          "prompt": {
+            "tr": "D02: “Die Tür ist ___.” Eksik rengi yazın.",
+            "en": "D02: “Die Tür ist ___.” Write the missing colour.",
+            "de": "D02: „Die Tür ist ___.“ Schreiben Sie die Farbe."
+          },
+          "answer": [
+            "grün"
+          ],
+          "feedback": {
+            "tr": "Grün iki noktalı ü ile yazılır; grun doğru Almanca yazımı değildir.",
+            "en": "Grün is written with ü; grun is not the correct spelling.",
+            "de": "Grün wird mit ü geschrieben; grun ist nicht korrekt."
+          },
+          "errorTag": "general",
+          "audio": "old-d02",
+          "id": "l02-e03"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Yazılı Miete kelimesinde ie neyi işaret eder?",
+            "en": "In written Miete, what does ie indicate?",
+            "de": "Was zeigt ie im Wort Miete an?"
+          },
+          "answer": "langes i",
+          "feedback": {
+            "tr": "Miete’de ie uzun i’ye işaret eder; Mitte’de çift t’den önce i kısadır.",
+            "en": "In Miete, ie signals long i; in Mitte, i before tt is short.",
+            "de": "In Miete zeigt ie langes i an; in Mitte steht kurzes i vor tt."
+          },
+          "errorTag": "general",
+          "options": [
+            "kurzes i",
+            "langes i",
+            "langes e"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l02-e04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Mila neyin yüksek olduğunu söylüyor?",
+            "en": "D02: What does Mila say is high?",
+            "de": "D02: Was ist laut Mila hoch?"
+          },
+          "answer": "die Miete",
+          "feedback": {
+            "tr": "Mila Die Miete ist hoch der: yüksek olan kira, ortası veya kapı değil.",
+            "en": "Mila says Die Miete ist hoch: the rent, not the middle or door.",
+            "de": "Mila sagt Die Miete ist hoch: die Miete, nicht Mitte oder Tür."
+          },
+          "errorTag": "general",
+          "options": [
+            "die Mitte",
+            "die Miete",
+            "die Tür"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02",
+          "id": "l02-e05"
+        },
+        {
+          "type": "cloze",
+          "prompt": {
+            "tr": "“Kira” anlamındaki kelimeyi yazın (artikelsiz).",
+            "en": "Write the German word for “rent” without its article.",
+            "de": "Schreiben Sie das Wort für die Wohnkosten ohne Artikel."
+          },
+          "answer": [
+            "Miete"
+          ],
+          "feedback": {
+            "tr": "Miete kira demektir; Mitte ortadır ve farklı yazılır.",
+            "en": "Miete means rent; Mitte means middle and is spelled differently.",
+            "de": "Miete bezeichnet Wohnkosten; Mitte bezeichnet die Mitte und wird anders geschrieben."
+          },
+          "errorTag": "general",
+          "id": "l02-e06"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi yazılı örnekte çift ünsüz kısa ünlü için ipucu?",
+            "en": "Which written example has a double consonant suggesting a short vowel?",
+            "de": "Welches Wort hat einen Doppelkonsonanten als Hinweis auf einen kurzen Vokal?"
+          },
+          "answer": "Bett",
+          "feedback": {
+            "tr": "Bett’te iki t vardır ve e kısadır; wohnen ve Miete uzun ünlü örnekleridir.",
+            "en": "Bett has tt and a short e; wohnen and Miete illustrate long vowels.",
+            "de": "Bett hat tt und kurzes e; wohnen und Miete haben lange Vokale."
+          },
+          "errorTag": "general",
+          "options": [
+            "wohnen",
+            "Miete",
+            "Bett"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l02-e07"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Mila son cümlesini nasıl tekrar ediyor?",
+            "en": "D02: How does Mila repeat her sentence?",
+            "de": "D02: Wie wiederholt Mila den Satz?"
+          },
+          "answer": "langsam",
+          "feedback": {
+            "tr": "Mila wiederholt den Satz langsam: yavaş söyler, hızlı veya özellikle yüksek sesle değil.",
+            "en": "Mila wiederholt den Satz langsam: slowly, not quickly or especially loudly.",
+            "de": "Mila wiederholt den Satz langsam, nicht schnell oder besonders laut."
+          },
+          "errorTag": "general",
+          "options": [
+            "schnell",
+            "laut",
+            "langsam"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02",
+          "id": "l02-e08"
+        },
+        {
+          "type": "translate",
+          "prompt": {
+            "tr": "“Efendim?” diyerek tekrar isteyin (Ünite 01).",
+            "en": "Ask for repetition with “Pardon?” (Unit 01).",
+            "de": "Bitten Sie mit „Wie …?“ um Wiederholung (Einheit 01)."
+          },
+          "answer": [
+            "Wie bitte?",
+            "Wie bitte"
+          ],
+          "feedback": {
+            "tr": "Wie bitte? anlamadığınızda kısa bir tekrar isteğidir; Warum? sebebi sorar.",
+            "en": "Wie bitte? is a short clarification request; Warum? asks why.",
+            "de": "Wie bitte? ist eine kurze Rückfrage; Warum? fragt nach dem Grund."
+          },
+          "errorTag": "repair",
+          "id": "l02-e09"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Mila nasıl bir evde oturuyor?",
+            "en": "D02: What kind of flat does Mila live in?",
+            "de": "D02: Wie ist Milas Wohnung?"
+          },
+          "answer": "klein",
+          "feedback": {
+            "tr": "Mila küçük bir dairede oturuyor (in einer kleinen Wohnung); groß bunun tersidir.",
+            "en": "Mila lives in a small flat (in einer kleinen Wohnung); groß means the opposite.",
+            "de": "Mila wohnt in einer kleinen Wohnung; groß ist das Gegenteil."
+          },
+          "errorTag": "listening",
+          "options": [
+            "klein",
+            "groß",
+            "neu"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l02-e10",
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Mila’nın evini anlatan üç cümleyi sesli söyleyin: Die Küche ist schön. Die Tür ist grün. Die Miete ist hoch. Sonra Miete ve Mitte’yi sırayla yavaşça söyleyin.",
+        "en": "Say three sentences about Mila’s home aloud: Die Küche ist schön. Die Tür ist grün. Die Miete ist hoch. Then say Miete and Mitte slowly in turn.",
+        "de": "Sagen Sie drei Sätze über Milas Wohnung laut: Die Küche ist schön. Die Tür ist grün. Die Miete ist hoch. Sprechen Sie danach Miete und Mitte langsam."
+      },
+      "firstWinIllustration": {
+        "asset": "home-location"
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Harf grupları ve sesler",
+        "en": "Letter groups and sounds",
+        "de": "Buchstabengruppen und Laute"
+      },
+      "goal": {
+        "tr": "sch, ch, sp/st, ei/ie, eu ve au örneklerini tanıyabilirsiniz.",
+        "en": "You can recognize examples of sch, ch, sp/st, ei/ie, eu and au.",
+        "de": "Sie können Beispiele mit sch, ch, sp/st, ei/ie, eu und au erkennen."
+      },
+      "minutes": 40,
+      "firstWin": "Ich spreche Deutsch.",
+      "firstWinMeaning": {
+        "tr": "Almanca konuşuyorum.",
+        "en": "I speak German.",
+        "de": "Sie sprechen Deutsch."
+      },
+      "recall": [
+        {
+          "tr": "schön ve grün kelimelerindeki iki noktalı harfleri söyleyin.",
+          "en": "Name the umlaut letters in schön and grün.",
+          "de": "Nennen Sie die Umlaute in schön und grün."
+        },
+        {
+          "tr": "Miete’nin ne anlama geldiğini hatırlayın.",
+          "en": "Recall what Miete means.",
+          "de": "Erinnern Sie sich an die Bedeutung von Miete."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "sch-ch",
+          "title": {
+            "tr": "sch, ch ve iki ch sesi",
+            "en": "sch, ch and the two ch sounds",
+            "de": "sch, ch und die zwei ch-Laute"
+          },
+          "goal": {
+            "tr": "Schule, ich ve Buch seslerini karşılaştırın.",
+            "en": "Compare Schule, ich and Buch.",
+            "de": "Vergleichen Sie Schule, ich und Buch."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Schule / die Schulen — okul",
+              "en": "die Schule / die Schulen — school",
+              "de": "die Schule / die Schulen"
+            },
+            {
+              "tr": "ich — ben",
+              "en": "ich — I",
+              "de": "ich"
+            },
+            {
+              "tr": "das Buch / die Bücher — kitap",
+              "en": "das Buch / die Bücher — book",
+              "de": "das Buch / die Bücher"
+            },
+            {
+              "tr": "ein bisschen — biraz",
+              "en": "ein bisschen — a little",
+              "de": "ein bisschen"
+            }
+          ],
+          "example": "Schule — ich — Buch\nIch habe ein Buch.",
+          "exampleMeaning": {
+            "tr": "sch, ich’teki ch ve Buch’taki ch ayrı seslerdir.",
+            "en": "sch, ch in ich and ch in Buch are different sounds.",
+            "de": "sch, der ich-Laut und der ach-Laut sind verschieden."
+          },
+          "rule": {
+            "tr": "sch Türkçe ş’ye yakındır. ich’teki ch yumuşak, Buch’ta dilin arkasıyla çıkar. ch’yi her yerde k veya ş yapmayın. Türkçede ich sesi için tam eşdeğer yoktur.",
+            "en": "sch resembles English sh. ch in ich is a soft palatal sound; in Buch it is produced farther back. Do not always pronounce ch as k or sh.",
+            "de": "sch klingt wie [ʃ]. ch in ich wird vorn, in Buch weiter hinten gebildet. Sprechen Sie ch nicht immer wie k oder sch."
+          },
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02",
+            "l03-e03"
+          ]
+        },
+        {
+          "id": "sp-st",
+          "title": {
+            "tr": "Kelime başında sp ve st",
+            "en": "Initial sp and st",
+            "de": "sp und st am Wortanfang"
+          },
+          "goal": {
+            "tr": "sprechen ve Stadt örneklerini okuyun.",
+            "en": "Read sprechen and Stadt.",
+            "de": "Lesen Sie sprechen und Stadt."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "sprechen — konuşmak",
+              "en": "sprechen — to speak",
+              "de": "sprechen"
+            },
+            {
+              "tr": "die Stadt / die Städte — şehir",
+              "en": "die Stadt / die Städte — city",
+              "de": "die Stadt / die Städte"
+            },
+            {
+              "tr": "die Straße / die Straßen — cadde",
+              "en": "die Straße / die Straßen — street",
+              "de": "die Straße / die Straßen"
+            },
+            {
+              "tr": "der Sport (genellikle çoğulsuz) — spor",
+              "en": "der Sport (usually no plural) — sport",
+              "de": "der Sport (meist ohne Plural)"
+            }
+          ],
+          "example": "sprechen — Stadt — Straße — Sport",
+          "exampleMeaning": {
+            "tr": "Başlangıçtaki sp, şp’ye; st, şt’ye yakındır.",
+            "en": "Initial sp sounds like shp and st like sht.",
+            "de": "Am Wortanfang klingt sp wie sch-p und st wie sch-t."
+          },
+          "rule": {
+            "tr": "Standart Almancada yerli kelimelerin başında sp ve st çoğunlukla şp/şt gibi söylenir. Bu örneklerde yazı sp/st kalır; ayrı bir sch yazmayın.",
+            "en": "In standard German, sp and st at the beginning of native words are commonly pronounced shp/sht. They are still written sp/st, not schp/scht.",
+            "de": "Im Standarddeutschen werden sp und st am Anfang einheimischer Wörter meist wie sch-p/sch-t gesprochen. Geschrieben bleibt sp/st."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e04",
+            "l03-e05",
+            "l03-e06"
+          ]
+        },
+        {
+          "id": "diphthonge",
+          "title": {
+            "tr": "ei, ie, eu ve au",
+            "en": "ei, ie, eu and au",
+            "de": "ei, ie, eu und au"
+          },
+          "goal": {
+            "tr": "Yazılı grupları ayırt edin.",
+            "en": "Distinguish the written vowel groups.",
+            "de": "Unterscheiden Sie die geschriebenen Vokalgruppen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "mein — benim",
+              "en": "mein — my",
+              "de": "mein"
+            },
+            {
+              "tr": "die Miete / die Mieten — kira",
+              "en": "die Miete / die Mieten — rent",
+              "de": "die Miete / die Mieten"
+            },
+            {
+              "tr": "heute — bugün",
+              "en": "heute — today",
+              "de": "heute"
+            },
+            {
+              "tr": "Deutsch — Almanca",
+              "en": "Deutsch — German",
+              "de": "Deutsch"
+            },
+            {
+              "tr": "das Haus / die Häuser — ev",
+              "en": "das Haus / die Häuser — house",
+              "de": "das Haus / die Häuser"
+            }
+          ],
+          "example": "mein — Miete — heute — Haus",
+          "exampleMeaning": {
+            "tr": "ei: ay’a; ie: uzun i’ye; eu: oy’a; au: au’ya yakın.",
+            "en": "ei is like eye; ie is long ee; eu resembles oy; au resembles ow.",
+            "de": "ei klingt wie [aɪ̯], ie meist wie langes i, eu wie [ɔʏ̯], au wie [aʊ̯]."
+          },
+          "rule": {
+            "tr": "İki ünlü harf yan yana gelince her zaman tek tek okunmaz. ei ile ie’yi ters çevirmek anlamı değiştirir; eu ve äu çoğu kez aynı birleşik sese işaret eder.",
+            "en": "Two vowel letters are not always pronounced separately. Switching ei and ie changes the sound; eu and äu often indicate the same diphthong.",
+            "de": "Zwei Vokalbuchstaben werden nicht immer einzeln gesprochen. ei und ie klingen verschieden; eu und äu stehen oft für denselben Diphthong."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e07",
+            "l03-e08",
+            "l03-e09"
+          ]
+        },
+        {
+          "id": "weitere",
+          "title": {
+            "tr": "w, v, z ve ß",
+            "en": "w, v, z and ß",
+            "de": "w, v, z und ß"
+          },
+          "goal": {
+            "tr": "Bazı tanıdık yazım ve ses farklılıklarını tanıyın.",
+            "en": "Recognize common spelling–sound differences.",
+            "de": "Erkennen Sie typische Unterschiede zwischen Schrift und Laut."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "wohnen — oturmak",
+              "en": "wohnen — to live",
+              "de": "wohnen"
+            },
+            {
+              "tr": "der Vater / die Väter — baba",
+              "en": "der Vater / die Väter — father",
+              "de": "der Vater / die Väter"
+            },
+            {
+              "tr": "die Zeit / die Zeiten — zaman",
+              "en": "die Zeit / die Zeiten — time",
+              "de": "die Zeit / die Zeiten"
+            },
+            {
+              "tr": "die Straße / die Straßen — cadde",
+              "en": "die Straße / die Straßen — street",
+              "de": "die Straße / die Straßen"
+            },
+            {
+              "tr": "der Zoo / die Zoos — hayvanat bahçesi",
+              "en": "der Zoo / die Zoos — zoo",
+              "de": "der Zoo / die Zoos"
+            }
+          ],
+          "example": "wohnen — Vater — Zeit — Straße",
+          "exampleMeaning": {
+            "tr": "w v’ye, Vater’deki v f’ye, z ts’ye, ß s’ye yakın.",
+            "en": "w sounds like v, v in Vater like f, z like ts and ß like s.",
+            "de": "w klingt wie [v], v in Vater wie [f], z wie [ts], ß wie stimmloses s."
+          },
+          "rule": {
+            "tr": "v her kelimede f değildir (örneğin Video’da v gibi). ß, çift noktalı harf değildir; Straße kelimesinde keskin s’yi gösterir. Türkçede z ile Almanca z aynı okunmaz.",
+            "en": "v is not always f (for example Video has a v sound). ß is not an umlaut; in Straße it marks a voiceless s. German z differs from Turkish z.",
+            "de": "v klingt nicht immer wie f (z. B. Video mit [v]). ß ist kein Umlaut; in Straße steht es für stimmloses s. Deutsches z klingt wie [ts]."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e10",
+            "l03-e11",
+            "l03-e12",
+            "l03-e13"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Schule",
+          "Buch"
+        ],
+        [
+          "sprechen",
+          "Stadt"
+        ],
+        [
+          "mein",
+          "Miete"
+        ],
+        [
+          "heute",
+          "Haus"
+        ],
+        [
+          "wohnen",
+          "Vater",
+          "Zeit",
+          "Straße"
+        ]
+      ],
+      "explanation": {
+        "tr": "Yazı ile ses bire bir örtüşmez. Bazı harf grupları tek ses veya birleşik ses oluşturur. Her kelimenin bağlam içinde yazılışını ve söylenişini birlikte öğrenin.",
+        "en": "Spelling and sound do not map one-to-one. Some groups form a single sound or diphthong. Learn spelling and pronunciation in context.",
+        "de": "Schrift und Laut stimmen nicht eins zu eins überein. Manche Gruppen bilden einen Laut oder Diphthong. Lernen Sie Schreibweise und Aussprache im Kontext."
+      },
+      "why": {
+        "tr": "Türkçedeki ş ve Almanca sch benzer; ama ich/Buch ch’si veya sp/st başlangıcı farklıdır. Bu bir yakınlık rehberidir, bire bir Türkçe fonetik yazım değildir.",
+        "en": "Turkish ş resembles German sch, but ch and initial sp/st are different. These are approximate guides, not exact phonetic spellings.",
+        "de": "Türkisches ş ähnelt deutschem sch, doch ch und anfängliches sp/st unterscheiden sich. Das sind Näherungen, keine exakten Umschriften."
+      },
+      "pitfalls": {
+        "tr": "mein ≠ Miete; Schtadt ✗; Buh ✗. Hangi harf grubu yazılıysa onu koruyun.",
+        "en": "mein ≠ Miete; Schtadt ✗; Buh ✗. Preserve the correct written group.",
+        "de": "mein ≠ Miete; Schtadt ✗; Buh ✗. Achten Sie auf die richtige Buchstabengruppe."
+      },
+      "culture": {
+        "tr": "Kayıttaki öğretmen Ali’ye du diye sesleniyor. Yetişkinlerle ilk resmî karşılaşmada Ünite 01’deki Sie kalıbını tercih edin.",
+        "en": "The teacher in the recording addresses Ali with du. In a formal first encounter with adults, prefer the Sie form from Unit 01.",
+        "de": "Die Lehrerin in der Aufnahme sagt du zu Ali. Bei einer formellen ersten Begegnung mit Erwachsenen verwenden Sie Sie."
+      },
+      "pronunciation": {
+        "words": [
+          "Schule",
+          "Buch",
+          "Sprichst",
+          "Stadt",
+          "Straße",
+          "heute",
+          "Deutsch",
+          "ein"
+        ],
+        "note": {
+          "tr": "Kayıt D03’te bu kelimeleri duyarsınız. Sp/st ve ch’yi ayrı ayrı fark edin; kayıtta geçmeyen Haus/Vater gibi örnekler yazılı alıştırmadır.",
+          "en": "You hear these words in D03. Notice sp/st and ch separately; Haus/Vater are written examples not in the recording.",
+          "de": "Diese Wörter hören Sie in D03. Achten Sie auf sp/st und ch; Haus/Vater sind schriftliche Beispiele außerhalb der Aufnahme."
+        },
+        "audio": "old-d03"
+      },
+      "vocab": [
+        {
+          "de": "die Schule / die Schulen",
+          "tr": "okul",
+          "en": "school"
+        },
+        {
+          "de": "das Buch / die Bücher",
+          "tr": "kitap",
+          "en": "book"
+        },
+        {
+          "de": "ich",
+          "tr": "ben",
+          "en": "I"
+        },
+        {
+          "de": "ein bisschen",
+          "tr": "biraz",
+          "en": "a little"
+        },
+        {
+          "de": "sprechen",
+          "tr": "konuşmak",
+          "en": "to speak"
+        },
+        {
+          "de": "die Stadt / die Städte",
+          "tr": "şehir",
+          "en": "city"
+        },
+        {
+          "de": "die Straße / die Straßen",
+          "tr": "cadde",
+          "en": "street"
+        },
+        {
+          "de": "der Sport (meist ohne Plural)",
+          "tr": "spor",
+          "en": "sport"
+        },
+        {
+          "de": "mein",
+          "tr": "benim",
+          "en": "my"
+        },
+        {
+          "de": "die Miete / die Mieten",
+          "tr": "kira",
+          "en": "rent"
+        },
+        {
+          "de": "heute",
+          "tr": "bugün",
+          "en": "today"
+        },
+        {
+          "de": "Deutsch",
+          "tr": "Almanca",
+          "en": "German"
+        },
+        {
+          "de": "das Haus / die Häuser",
+          "tr": "ev",
+          "en": "house"
+        },
+        {
+          "de": "wohnen",
+          "tr": "oturmak",
+          "en": "to live"
+        },
+        {
+          "de": "der Vater / die Väter",
+          "tr": "baba",
+          "en": "father"
+        },
+        {
+          "de": "die Zeit / die Zeiten",
+          "tr": "zaman",
+          "en": "time"
+        },
+        {
+          "de": "der Zoo / die Zoos",
+          "tr": "hayvanat bahçesi",
+          "en": "zoo"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "sch ve ch farkını hatırladım.",
+          "en": "I recalled sch versus ch.",
+          "de": "Ich erinnere mich an sch und ch."
+        },
+        {
+          "tr": "ei ve ie yazımını ayırdım.",
+          "en": "I distinguished ei and ie.",
+          "de": "Ich habe ei und ie unterschieden."
+        },
+        {
+          "tr": "Dört örneği sesli söyleyip iki çalışma hedefi seçtim.",
+          "en": "I said four examples aloud and chose two practice goals.",
+          "de": "Ich habe vier Beispiele laut gesprochen und zwei Übungsziele gewählt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi kelimede sch harf grubu bulunur?",
+            "en": "Which word contains sch?",
+            "de": "Welches Wort enthält sch?"
+          },
+          "answer": "Schule",
+          "feedback": {
+            "tr": "Schule başında sch vardır; Buch ve ich sonunda ch içerir.",
+            "en": "Schule begins with sch; Buch and ich end in ch.",
+            "de": "Schule beginnt mit sch; Buch und ich enden auf ch."
+          },
+          "errorTag": "general",
+          "options": [
+            "Buch",
+            "Schule",
+            "ich"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l03-e01"
+        },
+        {
+          "type": "pairs",
+          "prompt": {
+            "tr": "Kelimeyle yazılı harf grubunu eşleştirin.",
+            "en": "Match each word to its written letter group.",
+            "de": "Ordnen Sie jedem Wort die Buchstabengruppe zu."
+          },
+          "answer": [
+            "sch",
+            "ch",
+            "st"
+          ],
+          "feedback": {
+            "tr": "Schule = sch, Buch = ch, Straße başında st; yazıda her grupta farklı harfler vardır.",
+            "en": "Schule = sch, Buch = ch and Straße starts with st.",
+            "de": "Schule = sch, Buch = ch, Straße beginnt mit st."
+          },
+          "errorTag": "general",
+          "options": [
+            "st",
+            "ch",
+            "sch"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "pairs": [
+            {
+              "tr": "Schule",
+              "en": "Schule",
+              "de": "Schule"
+            },
+            {
+              "tr": "Buch",
+              "en": "Buch",
+              "de": "Buch"
+            },
+            {
+              "tr": "Straße",
+              "en": "Straße",
+              "de": "Straße"
+            }
+          ],
+          "id": "l03-e02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D03: Ali yanına ne alıyor?",
+            "en": "D03: What does Ali take with him?",
+            "de": "D03: Was nimmt Ali mit?"
+          },
+          "answer": "ein Buch",
+          "feedback": {
+            "tr": "Er nimmt ein Buch mit: kitap alır, çanta veya defter değil.",
+            "en": "Er nimmt ein Buch mit: he takes a book, not a bag or notebook.",
+            "de": "Er nimmt ein Buch mit, nicht eine Tasche oder ein Heft."
+          },
+          "errorTag": "general",
+          "options": [
+            "eine Tasche",
+            "ein Buch",
+            "ein Heft"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03",
+          "id": "l03-e03"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi örnek sp ile başlar?",
+            "en": "Which example begins with sp?",
+            "de": "Welches Beispiel beginnt mit sp?"
+          },
+          "answer": "sprechen",
+          "feedback": {
+            "tr": "sprechen’in başı sp’dir; Schule sch, Straße st ile başlar.",
+            "en": "sprechen begins with sp; Schule begins with sch and Straße with st.",
+            "de": "sprechen beginnt mit sp; Schule mit sch, Straße mit st."
+          },
+          "errorTag": "general",
+          "options": [
+            "Schule",
+            "sprechen",
+            "Straße"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l03-e04"
+        },
+        {
+          "type": "cloze",
+          "prompt": {
+            "tr": "“Şehir” sözcüğünü Almanca yazın (artikelsiz).",
+            "en": "Write the German word for “city” without the article.",
+            "de": "Schreiben Sie das Wort für eine größere Ortschaft ohne Artikel."
+          },
+          "answer": [
+            "Stadt"
+          ],
+          "feedback": {
+            "tr": "Stadt st ile başlar; Schtadt standart yazım değildir.",
+            "en": "Stadt begins with st; Schtadt is not standard spelling.",
+            "de": "Stadt beginnt mit st; Schtadt ist keine Standardschreibung."
+          },
+          "errorTag": "general",
+          "id": "l03-e05"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D03: Ali’nin okulu nerede?",
+            "en": "D03: Where is Ali’s school?",
+            "de": "D03: Wo ist Alis Schule?"
+          },
+          "answer": "in seiner Stadt",
+          "feedback": {
+            "tr": "Die Schule ist in seiner Stadt; kayıt kırsal alan veya ev demiyor.",
+            "en": "Die Schule ist in seiner Stadt, not in the countryside or his home.",
+            "de": "Die Schule ist in seiner Stadt, nicht auf dem Land oder in seinem Haus."
+          },
+          "errorTag": "general",
+          "options": [
+            "in seiner Stadt",
+            "auf dem Land",
+            "in seinem Haus"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03",
+          "id": "l03-e06"
+        },
+        {
+          "type": "pairs",
+          "prompt": {
+            "tr": "Harf grubunu uygun örneğe bağlayın.",
+            "en": "Match the written group to an example.",
+            "de": "Ordnen Sie die Buchstabengruppe einem Beispiel zu."
+          },
+          "answer": [
+            "mein",
+            "Miete",
+            "heute",
+            "Haus"
+          ],
+          "feedback": {
+            "tr": "mein = ei, Miete = ie, heute = eu, Haus = au; harf sırasına dikkat edin.",
+            "en": "mein = ei, Miete = ie, heute = eu, Haus = au; notice letter order.",
+            "de": "mein = ei, Miete = ie, heute = eu, Haus = au; beachten Sie die Reihenfolge."
+          },
+          "errorTag": "general",
+          "options": [
+            "Haus",
+            "heute",
+            "mein",
+            "Miete"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "pairs": [
+            {
+              "tr": "ei",
+              "en": "ei",
+              "de": "ei"
+            },
+            {
+              "tr": "ie",
+              "en": "ie",
+              "de": "ie"
+            },
+            {
+              "tr": "eu",
+              "en": "eu",
+              "de": "eu"
+            },
+            {
+              "tr": "au",
+              "en": "au",
+              "de": "au"
+            }
+          ],
+          "id": "l03-e07"
+        },
+        {
+          "type": "dictation",
+          "prompt": {
+            "tr": "“Bugün” kelimesini yazın.",
+            "en": "Write the German word for “today”.",
+            "de": "Schreiben Sie das Wort für den heutigen Tag."
+          },
+          "answer": [
+            "heute"
+          ],
+          "feedback": {
+            "tr": "Heute eu ile yazılır; hoite doğru yazım değildir.",
+            "en": "Heute is spelled with eu, not hoite.",
+            "de": "Heute wird mit eu geschrieben, nicht hoite."
+          },
+          "errorTag": "general",
+          "audio": "old-d03",
+          "id": "l03-e08"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D03: Ali öğretmenine ne yanıt veriyor?",
+            "en": "D03: What does Ali answer his teacher?",
+            "de": "D03: Was antwortet Ali seiner Lehrerin?"
+          },
+          "answer": "Ein bisschen.",
+          "feedback": {
+            "tr": "Ali Ein bisschen der; biraz Almanca konuştuğunu belirtir, çok iyi değil.",
+            "en": "Ali says Ein bisschen: a little, not very well.",
+            "de": "Ali sagt Ein bisschen, nicht Sehr gut oder Nein, danke."
+          },
+          "errorTag": "general",
+          "options": [
+            "Nein, danke.",
+            "Ein bisschen.",
+            "Sehr gut."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03",
+          "id": "l03-e09"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Vater örneğinde ilk v genellikle nasıl duyulur?",
+            "en": "How does initial v in Vater usually sound?",
+            "de": "Wie klingt das erste v in Vater normalerweise?"
+          },
+          "answer": "f",
+          "feedback": {
+            "tr": "Vater’de v, f sesidir; Video gibi bazı kelimelerde v farklı duyulur.",
+            "en": "In Vater, v sounds like f; in words such as Video it differs.",
+            "de": "In Vater klingt v wie f; bei Video klingt es anders."
+          },
+          "errorTag": "general",
+          "options": [
+            "w",
+            "f",
+            "z"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l03-e10"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Cadde anlamındaki sözcüğün Almanya’daki standart yazımı hangisi?",
+            "en": "Which is the standard spelling in Germany for “street”?",
+            "de": "Welche Schreibweise für die Straße ist in Deutschland standardsprachlich?"
+          },
+          "answer": "Straße",
+          "feedback": {
+            "tr": "Straße’de ß vardır; Straze ve Strache yanlış yazımdır. İsviçre’de Strasse yazımı kullanılır.",
+            "en": "Straße contains ß; Straze and Strache are misspellings. Swiss spelling uses Strasse.",
+            "de": "Straße enthält ß; Straze und Strache sind falsch. In der Schweiz steht Strasse."
+          },
+          "errorTag": "general",
+          "options": [
+            "Straze",
+            "Straße",
+            "Strache"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l03-e11"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "Almanca z’nin yaklaşık iki harfli ses karşılığını yazın: t + s.",
+            "en": "Write the approximate two-letter sound of German z: t + s.",
+            "de": "Schreiben Sie die Lautfolge für z: t + s."
+          },
+          "answer": [
+            "ts"
+          ],
+          "feedback": {
+            "tr": "z Alman standart sesinde ts’ye yakındır; Türkçedeki z gibi tek başına düşünmeyin.",
+            "en": "German z is close to ts, not a single Turkish z sound.",
+            "de": "Deutsches z entspricht ungefähr ts, nicht dem türkischen z."
+          },
+          "errorTag": "general",
+          "id": "l03-e12"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D03: Ali bugün hangi dili öğreniyor?",
+            "en": "D03: Which language is Ali learning today?",
+            "de": "D03: Welche Sprache lernt Ali heute?"
+          },
+          "answer": "Deutsch",
+          "feedback": {
+            "tr": "Ali lernt heute Deutsch; kayıtta İngilizce veya Türkçe öğrenmesi söylenmiyor.",
+            "en": "Ali lernt heute Deutsch; English and Turkish are not mentioned as the language he is learning.",
+            "de": "Ali lernt heute Deutsch; Englisch und Türkisch werden hier nicht als Lernsprache genannt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Englisch",
+            "Deutsch",
+            "Türkisch"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l03-e13",
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "D03’ü dinleyin. Schule, Stadt, Buch, Deutsch kelimelerini sesli söyleyin. Bir arkadaş rolünde Ich spreche ein bisschen Deutsch. deyin. Sonra kendinizden emin olmadığınız iki harf grubunu not alın.",
+        "en": "Listen to D03. Say Schule, Stadt, Buch, Deutsch aloud. In a friend role say Ich spreche ein bisschen Deutsch. Note two letter groups to practise.",
+        "de": "Hören Sie D03. Sagen Sie Schule, Stadt, Buch, Deutsch laut. Sagen Sie in einer Freundesrolle Ich spreche ein bisschen Deutsch. Notieren Sie zwei unsichere Buchstabengruppen."
+      },
+      "firstWinIllustration": {
+        "asset": "language-conversation"
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "İsmi harf harf doğrulama",
+        "en": "Confirming a name letter by letter",
+        "de": "Namen buchstabieren und bestätigen"
+      },
+      "goal": {
+        "tr": "Bir kayıt konuşmasında nazikçe heceleme, tekrar ve düzeltme isteyebilirsiniz.",
+        "en": "You can politely ask for spelling, repetition and correction during registration.",
+        "de": "Sie können bei der Anmeldung höflich um Buchstabieren, Wiederholung und Korrektur bitten."
+      },
+      "minutes": 30,
+      "firstWin": "Können Sie das bitte buchstabieren?",
+      "firstWinMeaning": {
+        "tr": "Bunu lütfen harf harf söyler misiniz?",
+        "en": "Could you spell that, please?",
+        "de": "Eine höfliche Bitte um Buchstabieren."
+      },
+      "recall": [
+        {
+          "tr": "Vau ve We hangi iki harfin adlarıdır?",
+          "en": "Which letters are Vau and We?",
+          "de": "Welche Buchstaben heißen Vau und We?"
+        },
+        {
+          "tr": "Ünite 01: Yavaş konuşma isteğini Langsamer, bitte. ile söyleyin.",
+          "en": "Unit 01: ask for slower speech with Langsamer, bitte.",
+          "de": "Einheit 01: Bitten Sie mit Langsamer, bitte. um langsameres Sprechen."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "bitte",
+          "title": {
+            "tr": "Nazikçe heceleme isteyin",
+            "en": "Ask politely for spelling",
+            "de": "Höflich um Buchstabieren bitten"
+          },
+          "goal": {
+            "tr": "Resmî bir isteği kalıp olarak söyleyin.",
+            "en": "Say a polite request as a whole phrase.",
+            "de": "Sprechen Sie eine höfliche Bitte als Ganzes."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Können Sie das bitte buchstabieren? — Bunu harf harf söyler misiniz?",
+              "en": "Können Sie das bitte buchstabieren? — Could you spell that?",
+              "de": "Können Sie das bitte buchstabieren?"
+            },
+            {
+              "tr": "Noch einmal, bitte. — Bir kez daha, lütfen.",
+              "en": "Noch einmal, bitte. — Once more, please.",
+              "de": "Noch einmal, bitte."
+            },
+            {
+              "tr": "Langsamer, bitte. — Daha yavaş, lütfen.",
+              "en": "Langsamer, bitte. — More slowly, please.",
+              "de": "Langsamer, bitte."
+            },
+            {
+              "tr": "Wie bitte? — Efendim?",
+              "en": "Wie bitte? — Pardon?",
+              "de": "Wie bitte?"
+            }
+          ],
+          "example": "Können Sie das bitte buchstabieren?\nJa, natürlich. E – D – A.",
+          "exampleMeaning": {
+            "tr": "Bir kişi harfleri ister; diğeri örnek adı harfler.",
+            "en": "One asks for the letters; the other spells the sample name.",
+            "de": "Eine Person bittet um Buchstabieren, die andere buchstabiert den Beispielnamen."
+          },
+          "rule": {
+            "tr": "Können Sie …? resmî ve nazik bir rica kalıbıdır. Bitte sözcüğünü ekleyin; buchstabieren en sonda kalır. Şimdilik çekim tablosu yerine kalıbı kullanın.",
+            "en": "Können Sie …? is a polite formal request. Include bitte and keep buchstabieren at the end. Learn the phrase before a conjugation table.",
+            "de": "Können Sie …? ist eine höfliche Bitte. Fügen Sie bitte ein; buchstabieren steht am Ende. Lernen Sie zunächst die Wendung."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02",
+            "l04-e03"
+          ]
+        },
+        {
+          "id": "punkte",
+          "title": {
+            "tr": "Özel harfi açıklayın",
+            "en": "Clarify a special letter",
+            "de": "Sonderbuchstaben erklären"
+          },
+          "goal": {
+            "tr": "İki noktalı harfleri ve soyadındaki karakterleri doğru yazın.",
+            "en": "Write umlaut letters and the surname correctly.",
+            "de": "Schreiben Sie Umlaute und den Nachnamen richtig."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "O mit zwei Punkten — iki noktalı O",
+              "en": "O mit zwei Punkten — O with two dots",
+              "de": "O mit zwei Punkten"
+            },
+            {
+              "tr": "Özdemir — örnek soyadı",
+              "en": "Özdemir — sample surname",
+              "de": "Özdemir"
+            },
+            {
+              "tr": "der Vorname / die Vornamen — ad",
+              "en": "der Vorname / die Vornamen — first name",
+              "de": "der Vorname / die Vornamen"
+            },
+            {
+              "tr": "der Nachname / die Nachnamen — soyadı",
+              "en": "der Nachname / die Nachnamen — surname",
+              "de": "der Nachname / die Nachnamen"
+            }
+          ],
+          "example": "Eda Özdemir.\nO mit zwei Punkten, Z, D, E, M, I, R.",
+          "exampleMeaning": {
+            "tr": "Eda önce Ö’yü açıklıyor, sonra diğer harfleri söylüyor.",
+            "en": "Eda explains Ö first, then spells the remaining letters.",
+            "de": "Eda erklärt zuerst Ö und nennt dann die übrigen Buchstaben."
+          },
+          "rule": {
+            "tr": "O mit zwei Punkten = Ö. E-posta adresi kayıtta oezdemir olarak söyleniyor; bu örnekteki adresin kendisi böyle yazılır. Gerçek soyadı ve e-posta farklı yazılabilir; tahmin etmeyin.",
+            "en": "O mit zwei Punkten = Ö. The recorded email uses oezdemir; that is how this specific address is written. A surname and an email can differ; do not assume.",
+            "de": "O mit zwei Punkten = Ö. Die E-Mail-Adresse in der Aufnahme enthält oezdemir. Name und Adresse können verschieden geschrieben sein; raten Sie nicht."
+          },
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e04",
+            "l04-e05",
+            "l04-e06"
+          ]
+        },
+        {
+          "id": "bestaetigen",
+          "title": {
+            "tr": "Doğrulama ve düzeltme",
+            "en": "Confirming and correcting",
+            "de": "Bestätigen und korrigieren"
+          },
+          "goal": {
+            "tr": "Karşı tarafın yazdığını kontrol edin.",
+            "en": "Check what the other person wrote.",
+            "de": "Überprüfen Sie, was Ihr Gegenüber geschrieben hat."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Ist das richtig? — Bu doğru mu?",
+              "en": "Ist das richtig? — Is that correct?",
+              "de": "Ist das richtig?"
+            },
+            {
+              "tr": "Ja, genau. — Evet, aynen.",
+              "en": "Ja, genau. — Yes, exactly.",
+              "de": "Ja, genau."
+            },
+            {
+              "tr": "Nein, mit Y. — Hayır, Y ile.",
+              "en": "Nein, mit Y. — No, with Y.",
+              "de": "Nein, mit Y."
+            },
+            {
+              "tr": "Vielen Dank. — Çok teşekkürler.",
+              "en": "Vielen Dank. — Thank you very much.",
+              "de": "Vielen Dank."
+            }
+          ],
+          "example": "Ist das richtig?\nNein, mit Y, bitte.\nAh, Kaya.\nJa, genau. Vielen Dank.",
+          "exampleMeaning": {
+            "tr": "Hata varsa nazikçe düzeltip doğru şekli onaylayın.",
+            "en": "Politely correct an error and confirm the corrected form.",
+            "de": "Korrigieren Sie einen Fehler höflich und bestätigen Sie die richtige Form."
+          },
+          "rule": {
+            "tr": "Ist das richtig? evet/hayır cevabı bekler. Yanlışsa Nein, mit … diyerek harfi belirtin. Mit Y kalıptır; bu derste çekim öğrenmek gerekmiyor.",
+            "en": "Ist das richtig? expects yes or no. If wrong, say Nein, mit … and give the letter. Learn mit Y as a phrase here.",
+            "de": "Ist das richtig? erwartet Ja oder Nein. Bei einem Fehler sagen Sie Nein, mit … und nennen den Buchstaben. Lernen Sie mit Y als Wendung."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e07",
+            "l04-e08",
+            "l04-e09",
+            "l04-e10"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Können Sie das bitte buchstabieren?",
+          "Ja, natürlich."
+        ],
+        [
+          "Ist das richtig?",
+          "Ja, genau."
+        ],
+        [
+          "Ist das richtig?",
+          "Nein, mit Y, bitte."
+        ]
+      ],
+      "explanation": {
+        "tr": "İsim heceleme sırasında tek sözcüklü cevaplar yeterli olabilir, fakat yanlış harfi açıkça belirtin. İsim ve adres doğrulamasını ayrı düşünün.",
+        "en": "Short answers can be enough when spelling, but name the incorrect letter clearly. Treat name and address checks separately.",
+        "de": "Kurze Antworten können beim Buchstabieren reichen; nennen Sie aber den falschen Buchstaben klar. Prüfen Sie Name und Adresse getrennt."
+      },
+      "why": {
+        "tr": "Können ve Sie yer değiştirince rica sorusu oluşur. Türkçede “-bilir misiniz” sondadır; bu kalıpta Können baştadır.",
+        "en": "The request starts with Können followed by Sie. In Turkish the equivalent question element is at the end; here Können comes first.",
+        "de": "Die höfliche Frage beginnt mit Können, danach Sie. Im Türkischen steht das entsprechende Frageelement am Ende."
+      },
+      "pitfalls": {
+        "tr": "Können sie … ✗ (yazıda resmî Sie büyük harflidir); Özdemir ile kayıtlı e-posta oezdemir farklıdır.",
+        "en": "Können sie … ✗ (formal Sie is capitalized in writing); Özdemir and recorded oezdemir are different strings.",
+        "de": "Können sie … ✗ (Anrede Sie schreibt man groß); Özdemir und oezdemir in der Adresse sind unterschiedlich."
+      },
+      "culture": {
+        "tr": "Kayıt işlemlerinde kimlikte yazan adı esas alın. Karşı tarafın yanlış yazması halinde sakin biçimde tekrar edebilirsiniz.",
+        "en": "For registration use the name as printed on the relevant ID. Calmly repeat if it is misspelled.",
+        "de": "Bei der Anmeldung orientieren Sie sich an der Schreibweise im Ausweis. Wiederholen Sie den Namen bei einem Fehler ruhig."
+      },
+      "pronunciation": {
+        "words": [
+          "buchstabieren",
+          "Nachname",
+          "Vorname",
+          "richtig",
+          "wiederhole"
+        ],
+        "note": {
+          "tr": "COMM’de özellikle isteği, Ö açıklamasını ve son onayı dinleyin.",
+          "en": "Listen for the request, the clarification of Ö and the final confirmation in COMM.",
+          "de": "Hören Sie in COMM auf die Bitte, die Erklärung von Ö und die Bestätigung."
+        },
+        "audio": "old-comm"
+      },
+      "vocab": [
+        {
+          "de": "Können Sie das bitte buchstabieren?",
+          "tr": "Bunu lütfen harf harf söyler misiniz?",
+          "en": "Could you spell that, please?"
+        },
+        {
+          "de": "der Vorname / die Vornamen",
+          "tr": "ad",
+          "en": "first name"
+        },
+        {
+          "de": "der Nachname / die Nachnamen",
+          "tr": "soyadı",
+          "en": "surname"
+        },
+        {
+          "de": "O mit zwei Punkten",
+          "tr": "iki noktalı O",
+          "en": "O with two dots"
+        },
+        {
+          "de": "Ist das richtig?",
+          "tr": "Bu doğru mu?",
+          "en": "Is that correct?"
+        },
+        {
+          "de": "genau",
+          "tr": "aynen",
+          "en": "exactly"
+        },
+        {
+          "de": "Nein, mit Y, bitte.",
+          "tr": "Hayır, Y ile, lütfen.",
+          "en": "No, with Y, please."
+        },
+        {
+          "de": "Vielen Dank.",
+          "tr": "Çok teşekkürler.",
+          "en": "Thank you very much."
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Resmî nazik rica kullandım.",
+          "en": "I used a polite formal request.",
+          "de": "Ich habe eine höfliche Bitte verwendet."
+        },
+        {
+          "tr": "Ö harfini açıkça belirttim.",
+          "en": "I identified Ö clearly.",
+          "de": "Ich habe Ö klar benannt."
+        },
+        {
+          "tr": "Bir yazımı düzelttim ve onayladım.",
+          "en": "I corrected and confirmed a spelling.",
+          "de": "Ich habe eine Schreibweise korrigiert und bestätigt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "order",
+          "prompt": {
+            "tr": "Nazik heceleme isteğini sıralayın.",
+            "en": "Order the polite request to spell.",
+            "de": "Ordnen Sie die höfliche Bitte zum Buchstabieren."
+          },
+          "answer": "Können Sie das bitte buchstabieren?",
+          "feedback": {
+            "tr": "Können başta, Sie ardından, buchstabieren sonda gelir.",
+            "en": "Können comes first, Sie follows and buchstabieren comes last.",
+            "de": "Können steht am Anfang, Sie folgt, buchstabieren steht am Ende."
+          },
+          "errorTag": "repair",
+          "options": [
+            "bitte",
+            "Können",
+            "buchstabieren?",
+            "das",
+            "Sie"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "id": "l04-e01"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Harf harf söylemesini istemek için doğru rica?",
+            "en": "Which request asks someone to spell?",
+            "de": "Welche Bitte verlangt Buchstabieren?"
+          },
+          "answer": "Können Sie das bitte buchstabieren?",
+          "feedback": {
+            "tr": "Buchstabieren harf harf söylemektir; wiederholen sadece tekrar, langsamer ise daha yavaş konuşma ister.",
+            "en": "Buchstabieren asks for letters; wiederholen asks for repetition and langsamer for slower speech.",
+            "de": "Buchstabieren verlangt einzelne Buchstaben; wiederholen verlangt Wiederholung, langsamer ein geringeres Tempo."
+          },
+          "errorTag": "repair",
+          "options": [
+            "Können Sie das bitte wiederholen?",
+            "Können Sie das bitte buchstabieren?",
+            "Können Sie bitte langsamer sprechen?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l04-e02"
+        },
+        {
+          "type": "translate",
+          "prompt": {
+            "tr": "“Bir kez daha, lütfen.” deyin.",
+            "en": "Say “Once more, please.”",
+            "de": "Bitten Sie um eine Wiederholung mit einmal."
+          },
+          "answer": [
+            "Noch einmal, bitte.",
+            "Bitte noch einmal.",
+            "Noch mal, bitte.",
+            "Bitte noch mal."
+          ],
+          "feedback": {
+            "tr": "Noch einmal, bitte tekrar ister; Langsamer, bitte hızın düşmesini ister.",
+            "en": "Noch einmal, bitte asks for repetition, not a slower pace.",
+            "de": "Noch einmal, bitte bittet um Wiederholung; Langsamer, bitte um ein geringeres Tempo."
+          },
+          "errorTag": "repair",
+          "id": "l04-e03"
+        },
+        {
+          "type": "dictation",
+          "prompt": {
+            "tr": "COMM: Eda’nın soyadı nasıl yazılıyor? Tek kelime yazın.",
+            "en": "COMM: Write Eda’s surname as one word.",
+            "de": "COMM: Schreiben Sie Edas Nachnamen als ein Wort."
+          },
+          "answer": [
+            "Özdemir"
+          ],
+          "feedback": {
+            "tr": "Eda O mit zwei Punkten ile Ö’yü söyler. Soyadında Özdemir, e-posta örneğinde oezdemir vardır.",
+            "en": "Eda specifies O mit zwei Punkten, i.e. Ö. The surname is Özdemir, the email example uses oezdemir.",
+            "de": "Eda nennt O mit zwei Punkten, also Ö. Der Nachname lautet Özdemir, in der E-Mail steht oezdemir."
+          },
+          "errorTag": "name",
+          "audio": "old-comm",
+          "id": "l04-e04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: Kim soyadı harf harf söylüyor?",
+            "en": "COMM: Who spells the surname?",
+            "de": "COMM: Wer buchstabiert den Nachnamen?"
+          },
+          "answer": "Eda",
+          "feedback": {
+            "tr": "Eda soyadını kendi söylüyor; Ben istekte bulunan görevli.",
+            "en": "Eda spells her own surname; Ben makes the request.",
+            "de": "Eda buchstabiert ihren Nachnamen; Ben bittet darum."
+          },
+          "errorTag": "name",
+          "options": [
+            "Ben",
+            "Eda"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "audio": "old-comm",
+          "id": "l04-e05"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "COMM: Ben’in doğruladığı Vorname nedir?",
+            "en": "COMM: What first name does Ben confirm?",
+            "de": "COMM: Welchen Vornamen bestätigt Ben?"
+          },
+          "answer": [
+            "Eda"
+          ],
+          "feedback": {
+            "tr": "Ben E, D, A diye tekrar eder; Özdemir soyadıdır.",
+            "en": "Ben repeats E, D, A; Özdemir is the surname.",
+            "de": "Ben wiederholt E, D, A; Özdemir ist der Nachname."
+          },
+          "errorTag": "name",
+          "audio": "old-comm",
+          "id": "l04-e06"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: Ben niçin e-posta adresini yeniden söylüyor?",
+            "en": "COMM: Why does Ben repeat the email address?",
+            "de": "COMM: Warum wiederholt Ben die E-Mail-Adresse?"
+          },
+          "answer": "Er prüft, ob die Adresse richtig ist.",
+          "feedback": {
+            "tr": "Ben Ist das richtig? diye soruyor; amacı doğruluğu kontrol etmek, adresi değiştirmek değil.",
+            "en": "Ben asks Ist das richtig? to check the address, not change it.",
+            "de": "Ben fragt Ist das richtig?, um die Adresse zu prüfen, nicht um sie zu ändern."
+          },
+          "errorTag": "repair",
+          "options": [
+            "Er fragt nach dem Nachnamen.",
+            "Er prüft, ob die Adresse richtig ist.",
+            "Er möchte die Adresse ändern."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm",
+          "id": "l04-e07"
+        },
+        {
+          "type": "dialogue",
+          "prompt": {
+            "tr": "Görevli Kaya’yı Kaja yazdı. Ne dersiniz?",
+            "en": "The official wrote Kaja instead of Kaya. What do you say?",
+            "de": "Die Person schreibt Kaja statt Kaya. Was sagen Sie?"
+          },
+          "answer": "Nein, mit Y, bitte.",
+          "feedback": {
+            "tr": "Kaya üçüncü harf Y ile yazılır; J’yi doğrulamayın.",
+            "en": "Kaya has Y as its third letter; do not confirm J.",
+            "de": "Kaya hat Y als dritten Buchstaben; bestätigen Sie J nicht."
+          },
+          "errorTag": "repair",
+          "options": [
+            "Ja, das ist richtig.",
+            "Nein, mit Y, bitte.",
+            "Nein, mit J, bitte."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l04-e08"
+        },
+        {
+          "type": "role",
+          "prompt": {
+            "tr": "İki tarafı da canlandırın: Kurgusal soyadı Kaya yanlış yazıldı. Düzeltin, görevli tekrar etsin, onaylayın.",
+            "en": "Act out both sides: the fictional surname Kaya is misspelled. Correct it, have it repeated and confirm.",
+            "de": "Spielen Sie beide Rollen: Der erfundene Name Kaya ist falsch geschrieben. Korrigieren, wiederholen und bestätigen Sie ihn."
+          },
+          "model": "Ben: Ist Kaja richtig?\nAda: Nein, mit Y, bitte. K – A – Y – A.\nBen: Kaya?\nAda: Ja, genau. Vielen Dank.",
+          "criteria": [
+            {
+              "tr": "Doğru Y harfini belirttim.",
+              "en": "I specified Y.",
+              "de": "Ich habe Y genannt."
+            },
+            {
+              "tr": "Nazikçe düzelttim.",
+              "en": "I corrected politely.",
+              "de": "Ich habe höflich korrigiert."
+            },
+            {
+              "tr": "Doğru yazımı onayladım.",
+              "en": "I confirmed the spelling.",
+              "de": "Ich habe die richtige Schreibweise bestätigt."
+            }
+          ],
+          "feedback": {
+            "tr": "Modelde bir yanlış harf açıklanıyor, sonra doğrulanıyor; tek başına Nein demek hangi harfin yanlış olduğunu göstermez.",
+            "en": "The model identifies the wrong letter, then confirms; Nein alone does not tell the other person what to correct.",
+            "de": "Im Muster wird der falsche Buchstabe geklärt und danach bestätigt; Nein allein nennt den Fehler nicht."
+          },
+          "errorTag": "repair",
+          "id": "l04-e09"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: Eda kapanışta adresi nasıl onaylıyor?",
+            "en": "COMM: How does Eda confirm the address at the end?",
+            "de": "COMM: Wie bestätigt Eda am Ende die Adresse?"
+          },
+          "answer": "Ja, das ist richtig. Vielen Dank.",
+          "feedback": {
+            "tr": "Eda adresi doğru bulur ve teşekkür eder; Nein ile düzeltme istemez.",
+            "en": "Eda confirms the address and thanks Ben; she does not ask him to correct it.",
+            "de": "Eda bestätigt die Adresse und bedankt sich; sie verlangt keine Korrektur."
+          },
+          "errorTag": "confirmation",
+          "options": [
+            "Nein, bitte noch einmal.",
+            "Ja, das ist richtig. Vielen Dank.",
+            "Ich verstehe nicht."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l04-e10",
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal kayıt konuşmasını sesli oynayın. Bir kişi Können Sie das bitte buchstabieren? desin, diğeri Ö’lü soyadı Ö ile açıklasın, ilk yazım hatasını düzeltsin ve teşekkür etsin.",
+        "en": "Act out a fictional registration aloud. One asks for spelling, the other explains Ö in a surname, corrects a first misspelling and thanks the official.",
+        "de": "Spielen Sie eine Anmeldung laut. Eine Person bittet um Buchstabieren, die andere erklärt Ö im Nachnamen, korrigiert einen Fehler und bedankt sich."
+      },
+      "firstWinIllustration": {
+        "asset": "formal-address"
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "E-posta ve yazım kontrolü",
+        "en": "Email and spelling checks",
+        "de": "E-Mail und Schreibweise prüfen"
+      },
+      "goal": {
+        "tr": "Kurgusal e-posta adresini harfler ve işaretlerle aktarabilir, yanlış yazımı düzeltebilirsiniz.",
+        "en": "You can convey a fictional email address with letters and symbols and correct a misspelling.",
+        "de": "Sie können eine erfundene E-Mail-Adresse mit Buchstaben und Zeichen übermitteln und korrigieren."
+      },
+      "minutes": 30,
+      "firstWin": "Ist das richtig?",
+      "firstWinMeaning": {
+        "tr": "Bu doğru mu?",
+        "en": "Is that correct?",
+        "de": "Sie prüfen, ob die Schreibweise stimmt."
+      },
+      "recall": [
+        {
+          "tr": "İst das richtig? sorusuna Ja, genau ile cevap verin.",
+          "en": "Answer Ist das richtig? with Ja, genau.",
+          "de": "Antworten Sie auf Ist das richtig? mit Ja, genau."
+        },
+        {
+          "tr": "Kaya ve Kaja arasında hangi harf değişiyor?",
+          "en": "Which letter changes between Kaya and Kaja?",
+          "de": "Welcher Buchstabe unterscheidet Kaya und Kaja?"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "zeichen",
+          "title": {
+            "tr": "E-posta işaretlerini söyleyin",
+            "en": "Say email symbols",
+            "de": "E-Mail-Zeichen benennen"
+          },
+          "goal": {
+            "tr": "Punkt, at/bei ve iki çizgiyi ayırın.",
+            "en": "Distinguish Punkt, at/bei and the two line symbols.",
+            "de": "Unterscheiden Sie Punkt, at/bei und die beiden Striche."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Punkt / die Punkte — nokta .",
+              "en": "der Punkt / die Punkte — dot .",
+              "de": "der Punkt / die Punkte"
+            },
+            {
+              "tr": "das At-Zeichen / die At-Zeichen — @ işareti",
+              "en": "das At-Zeichen / die At-Zeichen — at sign @",
+              "de": "das At-Zeichen / die At-Zeichen"
+            },
+            {
+              "tr": "bei — adres okurken @",
+              "en": "bei — at in an email",
+              "de": "bei"
+            },
+            {
+              "tr": "der Bindestrich / die Bindestriche — tire -",
+              "en": "der Bindestrich / die Bindestriche — hyphen -",
+              "de": "der Bindestrich / die Bindestriche"
+            },
+            {
+              "tr": "der Unterstrich / die Unterstriche — alt çizgi _",
+              "en": "der Unterstrich / die Unterstriche — underscore _",
+              "de": "der Unterstrich / die Unterstriche"
+            }
+          ],
+          "example": "ada Punkt kaya at example Punkt com\nada.kaya@example.com",
+          "exampleMeaning": {
+            "tr": "Nokta, @, alan adı ve son nokta. Adres yalnızca örnektir.",
+            "en": "Dot, @, domain and final dot. This is only an example address.",
+            "de": "Punkt, @, Domain und letzter Punkt. Die Adresse ist nur ein Beispiel."
+          },
+          "rule": {
+            "tr": "E-posta adresinde . Punkt, @ at veya bei diye söylenebilir. - Bindestrich, _ Unterstrich’tir. İşaretleri kağıtta tam olarak yerlerine koyun; otomatik test noktalama farkını ölçmez.",
+            "en": "In email, . is Punkt and @ may be at or bei. - is Bindestrich, _ is Unterstrich. Check the symbols on paper; automatic grading does not distinguish punctuation.",
+            "de": "In E-Mail-Adressen heißt . Punkt und @ at oder bei. - ist Bindestrich, _ Unterstrich. Prüfen Sie die Zeichen auf Papier; die automatische Bewertung unterscheidet keine Satzzeichen."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02",
+            "l05-e03"
+          ]
+        },
+        {
+          "id": "anmeldung",
+          "title": {
+            "tr": "E-posta adresini dinleyin",
+            "en": "Listen for the email address",
+            "de": "E-Mail-Adresse heraushören"
+          },
+          "goal": {
+            "tr": "Kayıttaki adresin bölümlerini ayırın.",
+            "en": "Identify the parts of the recorded address.",
+            "de": "Erkennen Sie die Teile der gehörten Adresse."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die E-Mail-Adresse / die E-Mail-Adressen — e-posta adresi",
+              "en": "die E-Mail-Adresse / die E-Mail-Adressen — email address",
+              "de": "die E-Mail-Adresse / die E-Mail-Adressen"
+            },
+            {
+              "tr": "die Anmeldung / die Anmeldungen — kayıt",
+              "en": "die Anmeldung / die Anmeldungen — registration",
+              "de": "die Anmeldung / die Anmeldungen"
+            },
+            {
+              "tr": "korrigieren — düzeltmek",
+              "en": "korrigieren — to correct",
+              "de": "korrigieren"
+            },
+            {
+              "tr": "freundlich — nazikçe",
+              "en": "freundlich — politely",
+              "de": "freundlich"
+            }
+          ],
+          "example": "Selin Punkt Kaya at Beispiel Punkt de.\nK – A – Y – A.",
+          "exampleMeaning": {
+            "tr": "Kaydın söylediği örnek adresi yazın, parçalarını kontrol edin.",
+            "en": "Write the recorded example address and check its parts.",
+            "de": "Schreiben Sie die gehörte Beispieladresse und prüfen Sie ihre Teile."
+          },
+          "rule": {
+            "tr": "Adresin @ öncesindeki kısmında Kaya yazılıyor. Tam adresi kendi kendinize karakter karakter kontrol edin; bir harf değişirse farklı adres olabilir.",
+            "en": "The part before @ contains Kaya. Check the full address character by character yourself; one changed letter may mean a different address.",
+            "de": "Vor @ steht unter anderem Kaya. Prüfen Sie die vollständige Adresse Zeichen für Zeichen; ein anderer Buchstabe kann eine andere Adresse ergeben."
+          },
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e04",
+            "l05-e05",
+            "l05-e06"
+          ]
+        },
+        {
+          "id": "kontrolle",
+          "title": {
+            "tr": "Yanlış yazımı düzeltin",
+            "en": "Correct a misspelling",
+            "de": "Schreibfehler korrigieren"
+          },
+          "goal": {
+            "tr": "Tüm adresi tekrar edip nazikçe onaylayın.",
+            "en": "Repeat the whole address and confirm politely.",
+            "de": "Wiederholen Sie die Adresse und bestätigen Sie höflich."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Ich wiederhole. — Tekrar ediyorum.",
+              "en": "Ich wiederhole. — I am repeating.",
+              "de": "Ich wiederhole."
+            },
+            {
+              "tr": "Ist das richtig? — Bu doğru mu?",
+              "en": "Ist das richtig? — Is that correct?",
+              "de": "Ist das richtig?"
+            },
+            {
+              "tr": "mit Y — Y ile",
+              "en": "mit Y — with Y",
+              "de": "mit Y"
+            },
+            {
+              "tr": "Ja, das ist richtig. — Evet, doğru.",
+              "en": "Ja, das ist richtig. — Yes, that is correct.",
+              "de": "Ja, das ist richtig."
+            }
+          ],
+          "example": "Meine E-Mail-Adresse ist ada Punkt kaya bei example Punkt com.\nKaya, mit Y.\nIst das richtig?\nJa, das ist richtig.",
+          "exampleMeaning": {
+            "tr": "Bir kurstaki kurgusal adresi açıklama ve doğrulama.",
+            "en": "Explaining and confirming a fictional course email.",
+            "de": "Eine erfundene Kursadresse erklären und bestätigen."
+          },
+          "rule": {
+            "tr": "İşaretleri söyleyin, gerektiğinde harfleri tek tek belirtin ve tekrar isteyin. Gerçek adresinizi burada yazmak zorunda değilsiniz; kurgusal örneği kullanın.",
+            "en": "Read out symbols, spell letters if needed and ask for repetition. Do not enter your real email; use the fictional example.",
+            "de": "Nennen Sie Zeichen und bei Bedarf einzelne Buchstaben; bitten Sie um Wiederholung. Geben Sie keine echte Adresse ein, nutzen Sie das erfundene Beispiel."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e07",
+            "l05-e08",
+            "l05-e09",
+            "l05-e10"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          ".",
+          "Punkt"
+        ],
+        [
+          "@",
+          "at / bei"
+        ],
+        [
+          "-",
+          "Bindestrich"
+        ],
+        [
+          "_",
+          "Unterstrich"
+        ],
+        [
+          "Ist das richtig?",
+          "Ja, das ist richtig."
+        ]
+      ],
+      "explanation": {
+        "tr": "Bir e-posta adresinin @ öncesi kullanıcı kısmı, sonrası alan adıdır. Kurgusal örneklerle öğrenin. Büyük/küçük harf ve noktalama için otomatik alıştırma ölçümü sınırlıdır; gerçek yazım için kağıt üzerinde karşılaştırın.",
+        "en": "An email has a local part before @ and a domain after it. Practise using fictional addresses. Automatic exercises have limited case and punctuation scoring; check exact spelling on paper.",
+        "de": "Vor @ steht der lokale Teil, danach die Domain. Üben Sie mit erfundenen Adressen. Groß-/Kleinschreibung und Satzzeichen werden nur eingeschränkt automatisch bewertet; prüfen Sie die genaue Schreibweise auf Papier."
+      },
+      "why": {
+        "tr": "Türkçede de nokta denir, Almancada Punkt. @ için at ve bei duyabilirsiniz. Söylenen işaretle yazılan işaretin yerini belirleyin.",
+        "en": "Turkish also names the dot; German uses Punkt. You may hear at and bei for @. Map spoken symbols to their written position.",
+        "de": "Der Punkt heißt auf Deutsch Punkt. Für @ hören Sie at oder bei. Ordnen Sie die gesprochenen Zeichen ihrer Position zu."
+      },
+      "pitfalls": {
+        "tr": "kaya ≠ kaja; Punkt ≠ Unterstrich. Kurgusal adresin yazılışını aynen kontrol edin, yalnızca telaffuza güvenmeyin.",
+        "en": "kaya ≠ kaja; Punkt ≠ Unterstrich. Verify the exact written address, not just the sound.",
+        "de": "kaya ≠ kaja; Punkt ≠ Unterstrich. Prüfen Sie die genaue Schreibweise der Adresse."
+      },
+      "culture": {
+        "tr": "Kurs kayıt masasında adresi tekrarlatmak iyi bir alışkanlıktır. Gerçek kişisel bilgilerinizi alıştırmaya girmeyin.",
+        "en": "Having an address repeated at registration is a good habit. Do not enter personal details in practice.",
+        "de": "Eine Adresse bei der Anmeldung wiederholen zu lassen ist sinnvoll. Geben Sie beim Üben keine echten persönlichen Daten ein."
+      },
+      "pronunciation": {
+        "words": [
+          "punkt",
+          "at",
+          "beispiel",
+          "Kaja",
+          "buchstabiert"
+        ],
+        "note": {
+          "tr": "D04’te bu sözcükleri dinleyin; kayıt kısa olduğundan bütün adresi gerektiğinde yeniden oynatın.",
+          "en": "Listen for these words in D04; replay the short recording as needed.",
+          "de": "Hören Sie in D04 auf diese Wörter; wiederholen Sie die kurze Aufnahme bei Bedarf."
+        },
+        "audio": "old-d04"
+      },
+      "vocab": [
+        {
+          "de": "der Punkt / die Punkte",
+          "tr": "nokta",
+          "en": "dot"
+        },
+        {
+          "de": "das At-Zeichen / die At-Zeichen",
+          "tr": "@ işareti",
+          "en": "at sign"
+        },
+        {
+          "de": "der Bindestrich / die Bindestriche",
+          "tr": "tire",
+          "en": "hyphen"
+        },
+        {
+          "de": "der Unterstrich / die Unterstriche",
+          "tr": "alt çizgi",
+          "en": "underscore"
+        },
+        {
+          "de": "die E-Mail-Adresse / die E-Mail-Adressen",
+          "tr": "e-posta adresi",
+          "en": "email address"
+        },
+        {
+          "de": "die Anmeldung / die Anmeldungen",
+          "tr": "kayıt",
+          "en": "registration"
+        },
+        {
+          "de": "korrigieren",
+          "tr": "düzeltmek",
+          "en": "to correct"
+        },
+        {
+          "de": "freundlich",
+          "tr": "nazikçe",
+          "en": "politely"
+        },
+        {
+          "de": "Ich wiederhole.",
+          "tr": "Tekrar ediyorum.",
+          "en": "I am repeating."
+        },
+        {
+          "de": "Ist das richtig?",
+          "tr": "Bu doğru mu?",
+          "en": "Is that correct?"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İşaretleri adlandırdım.",
+          "en": "I named the symbols.",
+          "de": "Ich habe die Zeichen benannt."
+        },
+        {
+          "tr": "Kağıtta adresi tam kontrol ettim.",
+          "en": "I checked the exact address on paper.",
+          "de": "Ich habe die Adresse auf Papier genau geprüft."
+        },
+        {
+          "tr": "Nazik düzeltme ve onay söyledim.",
+          "en": "I said a polite correction and confirmation.",
+          "de": "Ich habe höflich korrigiert und bestätigt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "pairs",
+          "prompt": {
+            "tr": "Yazı işaretiyle Almanca adını eşleştirin.",
+            "en": "Match the symbol to its German name.",
+            "de": "Ordnen Sie dem Zeichen den Namen zu."
+          },
+          "answer": [
+            "Punkt",
+            "At-Zeichen",
+            "Bindestrich",
+            "Unterstrich"
+          ],
+          "feedback": {
+            "tr": "Punkt nokta, At-Zeichen @, Bindestrich tire, Unterstrich alt çizgidir; çizgiler farklıdır.",
+            "en": "Punkt is dot, At-Zeichen @, Bindestrich hyphen and Unterstrich underscore.",
+            "de": "Punkt = ., At-Zeichen = @, Bindestrich = -, Unterstrich = _."
+          },
+          "errorTag": "email",
+          "options": [
+            "Unterstrich",
+            "Punkt",
+            "Bindestrich",
+            "At-Zeichen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "pairs": [
+            {
+              "tr": ".",
+              "en": ".",
+              "de": "."
+            },
+            {
+              "tr": "@",
+              "en": "@",
+              "de": "@"
+            },
+            {
+              "tr": "-",
+              "en": "-",
+              "de": "-"
+            },
+            {
+              "tr": "_",
+              "en": "_",
+              "de": "_"
+            }
+          ],
+          "id": "l05-e01"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "@ işareti söylenirken hangi ifade kullanılabilir?",
+            "en": "Which word can be used when reading @ aloud?",
+            "de": "Wie kann man @ beim Vorlesen einer Adresse nennen?"
+          },
+          "answer": "bei",
+          "feedback": {
+            "tr": "Bei veya at, @ işaretidir; Punkt . işaretidir.",
+            "en": "Bei or at can represent @, whereas Punkt represents a dot.",
+            "de": "Bei oder at steht für @; Punkt für einen Punkt."
+          },
+          "errorTag": "email",
+          "options": [
+            "Punkt",
+            "bei",
+            "Bindestrich"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l05-e02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Alt çizginin Almanca adı hangisi?",
+            "en": "What is the German name for an underscore?",
+            "de": "Wie heißt das Zeichen _?"
+          },
+          "answer": "Unterstrich",
+          "feedback": {
+            "tr": "Unterstrich _ işaretidir; Bindestrich - işaretidir.",
+            "en": "Unterstrich is _, Bindestrich is -.",
+            "de": "Unterstrich ist _, Bindestrich ist -."
+          },
+          "errorTag": "email",
+          "options": [
+            "Bindestrich",
+            "Punkt",
+            "Unterstrich"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l05-e03"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: Selin neden kayıt yaptırıyor?",
+            "en": "D04: What is Selin registering for?",
+            "de": "D04: Wofür meldet sich Selin an?"
+          },
+          "answer": "für einen Deutschkurs",
+          "feedback": {
+            "tr": "D04 für einen Deutschkurs diyor; spor veya yemek kursu değil.",
+            "en": "D04 says für einen Deutschkurs, not a sports or cooking course.",
+            "de": "D04 sagt für einen Deutschkurs, nicht einen Sport- oder Kochkurs."
+          },
+          "errorTag": "email",
+          "options": [
+            "für einen Deutschkurs",
+            "für einen Sportkurs",
+            "für einen Kochkurs"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04",
+          "id": "l05-e04"
+        },
+        {
+          "type": "dictation",
+          "prompt": {
+            "tr": "D04: Görevli e-posta adresindeki Kaya bölümünü önce nasıl yazıyor?",
+            "en": "D04: How does the employee initially write the Kaya part of the email address?",
+            "de": "D04: Wie schreibt der Mitarbeiter zunächst den Teil Kaya in der E-Mail-Adresse?"
+          },
+          "answer": [
+            "Kaja"
+          ],
+          "feedback": {
+            "tr": "Kayıtta önce Kaja yazılıyor; doğru biçim Kaya daha sonra harf harf veriliyor.",
+            "en": "Kaja is written first; the correct Kaya is then spelled out.",
+            "de": "Zuerst steht Kaja; Kaya wird anschließend buchstabiert."
+          },
+          "errorTag": "name",
+          "audio": "old-d04",
+          "id": "l05-e05"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: At işaretinden sonra hangi kelime söyleniyor?",
+            "en": "D04: Which word follows at in the address?",
+            "de": "D04: Welches Wort folgt auf at?"
+          },
+          "answer": "beispiel",
+          "feedback": {
+            "tr": "Selin at beispiel Punkt de diyor; @ sonrasındaki örnek alan adı beispiel.de.",
+            "en": "Selin says at beispiel Punkt de; the example domain is beispiel.de.",
+            "de": "Selin sagt at beispiel Punkt de; die Beispieldomain lautet beispiel.de."
+          },
+          "errorTag": "email",
+          "options": [
+            "kurs",
+            "beispiel",
+            "schule"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04",
+          "id": "l05-e06"
+        },
+        {
+          "type": "order",
+          "prompt": {
+            "tr": "“Bu doğru mu?” sorusunu sıralayın.",
+            "en": "Order the question “Is that correct?”",
+            "de": "Ordnen Sie die Frage nach der Richtigkeit."
+          },
+          "answer": "Ist das richtig?",
+          "feedback": {
+            "tr": "Evet/hayır sorusunda Ist başta, das ikinci, richtig sonda.",
+            "en": "The yes/no question starts with Ist, then das, then richtig.",
+            "de": "In dieser Ja/Nein-Frage steht Ist am Anfang, dann das, dann richtig."
+          },
+          "errorTag": "repair",
+          "options": [
+            "richtig?",
+            "das",
+            "Ist"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l05-e07"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Kurgusal adresteki kaya bölümünü kaja yazdılar. Hangisi uygun düzeltme?",
+            "en": "The fictional address has kaja instead of kaya. Which correction fits?",
+            "de": "In der erfundenen Adresse steht kaja statt kaya. Was passt?"
+          },
+          "answer": "Kaya mit Y, bitte.",
+          "feedback": {
+            "tr": "Kaya’da Y var, J yok; doğrulamak yerine doğru harfi belirtin.",
+            "en": "Kaya has Y, not J; name the correct letter instead of confirming.",
+            "de": "Kaya hat Y, nicht J. Nennen Sie den Buchstaben statt den Fehler zu bestätigen."
+          },
+          "errorTag": "email",
+          "options": [
+            "Kaya mit J, bitte.",
+            "Kaya mit Y, bitte.",
+            "Ja, richtig."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l05-e08"
+        },
+        {
+          "type": "role",
+          "prompt": {
+            "tr": "Kurgusal ada.kaya@example.com adresini bir görevliye okuyun. Kağıtta tam yazın, yeniden okutun ve işaretleri kontrol edin.",
+            "en": "Read the fictional ada.kaya@example.com address to an official. Write it exactly on paper, repeat it and check the symbols.",
+            "de": "Lesen Sie die erfundene Adresse ada.kaya@example.com vor. Schreiben Sie sie genau auf Papier, lassen Sie sie wiederholen und prüfen Sie die Zeichen."
+          },
+          "model": "Meine E-Mail-Adresse ist ada Punkt kaya bei example Punkt com.\nKaya, mit Y.\nIst das richtig?\nJa, das ist richtig.",
+          "criteria": [
+            {
+              "tr": "Kağıtta iki noktayı ve @ işaretini doğru konuma yazdım.",
+              "en": "On paper I put both dots and @ in the correct places.",
+              "de": "Auf Papier stehen beide Punkte und @ an der richtigen Stelle."
+            },
+            {
+              "tr": "Kaya’nın Y harfini söyledim.",
+              "en": "I said Y in Kaya.",
+              "de": "Ich habe Y in Kaya genannt."
+            },
+            {
+              "tr": "Tekrar edip doğruladım.",
+              "en": "I repeated and confirmed.",
+              "de": "Ich habe wiederholt und bestätigt."
+            }
+          ],
+          "feedback": {
+            "tr": "Modeli kağıttaki tam yazımla karşılaştırın. Noktalar ve @ için öz kontrol gerekir; otomatik puanlama yazımı karakter karakter ölçmez.",
+            "en": "Compare the model with your exact written address. Check dots and @ yourself; automatic scoring does not check each character.",
+            "de": "Vergleichen Sie das Muster mit Ihrer genauen Schreibweise. Prüfen Sie Punkte und @ selbst; die automatische Bewertung prüft nicht Zeichen für Zeichen."
+          },
+          "errorTag": "email",
+          "id": "l05-e09"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: Selin yazımı düzelttikten sonra kayıt ne durumda?",
+            "en": "D04: What happens after Selin corrects the spelling?",
+            "de": "D04: Wie ist die Anmeldung nach Selins Korrektur?"
+          },
+          "answer": "Die Anmeldung ist richtig.",
+          "feedback": {
+            "tr": "Son cümlede kayıt doğru hâle gelir; yanlış yazım önceki aşamadadır.",
+            "en": "The final sentence confirms registration is correct; the spelling error was earlier.",
+            "de": "Der letzte Satz bestätigt die richtige Anmeldung; der Fehler lag davor."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Die Anmeldung ist falsch.",
+            "Die Anmeldung ist richtig.",
+            "Die Anmeldung fehlt."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "l05-e10",
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir kursa kurgusal e-posta verin: ada.kaya@example.com. Noktaları, @ işaretini ve Y’yi sesli belirtin. Muhatap rolü adresi tekrar etsin; yazılı modelle karşılaştırıp doğrulayın.",
+        "en": "Give a fictional email to a course: ada.kaya@example.com. Say the dots, @ and Y aloud. Have the other role repeat it, compare to the written model and confirm.",
+        "de": "Geben Sie bei einer Kursanmeldung die erfundene Adresse ada.kaya@example.com an. Nennen Sie Punkte, @ und Y laut. Lassen Sie die andere Rolle wiederholen, vergleichen und bestätigen Sie."
+      },
+      "firstWinIllustration": {
+        "asset": "email"
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Kurs listesinde soyadı",
+        "en": "Surname on the course list",
+        "de": "Nachname auf der Kursliste"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U02-D01.mp3",
+      "seconds": 19.37,
+      "sha256": "c2ee3e3d006b363b1b1e87ed9ef40a28add2e27b5e157b92636e5b3c56004aca",
+      "de": "Im Deutschkurs schreibt Frau Neumann die Namen auf eine Liste. Arda sagt: „Mein Nachname ist Kaya.“ Frau Neumann fragt: „Wie schreibt man das?“ Arda buchstabiert: „K – A – Y – A.“ Frau Neumann wiederholt den Namen. Arda sagt: „Ja, richtig!“",
+      "tr": "Almanca kursunda Bayan Neumann isimleri bir listeye yazar. Arda “Soyadım Kaya.” der. Bayan Neumann “Nasıl yazılıyor?” diye sorar. Arda “K – A – Y – A.” diye harf harf söyler. Bayan Neumann adı tekrar eder. Arda “Evet, doğru!” der.",
+      "en": "In the German course Ms Neumann writes the names on a list. Arda says, “My surname is Kaya.” Ms Neumann asks, “How is that written?” Arda spells, “K – A – Y – A.” Ms Neumann repeats the name. Arda says, “Yes, correct!”",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Mila’nın evi: ünlüler",
+        "en": "Mila’s home: vowels",
+        "de": "Milas Wohnung: Vokale"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U02-D02.mp3",
+      "seconds": 17.26,
+      "sha256": "97caa27fe7394b86f3a24c1bf5dbc8061e5389e01a3a359a67bf5494eb21e8b3",
+      "de": "Mila wohnt in einer kleinen Wohnung. Die Küche ist schön. Die Tür ist grün. Mila sagt: „Die Miete ist hoch.“ Ihr Freund fragt: „Wie bitte?“ Mila wiederholt den Satz langsam.",
+      "tr": "Mila küçük bir dairede oturuyor. Mutfak güzel. Kapı yeşil. Mila “Kira yüksek.” der. Arkadaşı “Efendim?” diye sorar. Mila cümleyi yavaşça tekrar eder.",
+      "en": "Mila lives in a small flat. The kitchen is lovely. The door is green. Mila says, “The rent is high.” Her friend asks, “Pardon?” Mila repeats the sentence slowly.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Ali’nin okul günü",
+        "en": "Ali’s school day",
+        "de": "Alis Schultag"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U02-D03.mp3",
+      "seconds": 16.54,
+      "sha256": "66c1a3ab1ca2111c7a3d29b665daa43a47eca07f27d7b2e583fdbee1ac5bbc2b",
+      "de": "Ali lernt heute Deutsch. Die Schule ist in seiner Stadt. Er nimmt ein Buch mit. Seine Lehrerin fragt: „Sprichst du Deutsch?“ Ali antwortet: „Ein bisschen.“ Am Nachmittag trifft er einen Freund auf der Straße.",
+      "tr": "Ali bugün Almanca öğreniyor. Okul onun şehrinde. Yanına bir kitap alır. Öğretmeni “Almanca konuşuyor musun?” diye sorar. Ali “Biraz.” diye cevap verir. Öğleden sonra sokakta bir arkadaşıyla karşılaşır.",
+      "en": "Ali is learning German today. The school is in his city. He takes a book with him. His teacher asks, “Do you speak German?” Ali answers, “A little.” In the afternoon he meets a friend in the street.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Kayıt masasında Eda ve Ben",
+        "en": "Eda and Ben at registration",
+        "de": "Eda und Ben bei der Anmeldung"
+      },
+      "src": "/almanca-akademisi-demo/audio_v14/A1-U02-COMM.mp3",
+      "seconds": 39.24,
+      "sha256": "f598ebceeec59c89ab0048410ca09246696c3d919822468cc0d926012146ae71",
+      "de": "Eda: Guten Morgen. Ich möchte mich für den Kurs anmelden.\nBen: Guten Morgen. Wie heißen Sie?\nEda: Eda Özdemir. Mein Nachname ist nicht einfach.\nBen: Können Sie ihn bitte buchstabieren?\nEda: Ja: O mit zwei Punkten, Z, D, E, M, I, R.\nBen: Danke. Und Ihr Vorname? E, D, A?\nEda: Genau. Meine E-Mail-Adresse ist eda Punkt oezdemir bei beispiel Punkt de.\nBen: Ich wiederhole die Adresse lieber. Ist das richtig?\nEda: Ja, das ist richtig. Vielen Dank.",
+      "tr": "Eda: Günaydın. Kursa kayıt yaptırmak istiyorum.\nBen: Günaydın. Adınız nedir?\nEda: Eda Özdemir. Soyadım kolay değil.\nBen: Lütfen harf harf söyleyebilir misiniz?\nEda: Evet: iki noktalı O, Z, D, E, M, I, R.\nBen: Teşekkürler. Peki adınız? E, D, A?\nEda: Aynen. E-posta adresim eda nokta oezdemir at beispiel nokta de.\nBen: Adresi tekrar etsem daha iyi. Doğru mu?\nEda: Evet, doğru. Çok teşekkürler.",
+      "en": "Eda: Good morning. I would like to register for the course.\nBen: Good morning. What is your name?\nEda: Eda Özdemir. My surname is not easy.\nBen: Could you spell it, please?\nEda: Yes: O with two dots, Z, D, E, M, I, R.\nBen: Thank you. And your first name? E, D, A?\nEda: Exactly. My email address is eda dot oezdemir at beispiel dot de.\nBen: I had better repeat the address. Is that correct?\nEda: Yes, that is correct. Thank you very much.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "E-posta adresini doğrulama",
+        "en": "Checking an email address",
+        "de": "E-Mail-Adresse prüfen"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U02-D04.mp3",
+      "seconds": 27.72,
+      "sha256": "38f3766c5fb78493c4479782cfc243189bbf15ba8b5faafa42ce269a7bca1e3b",
+      "de": "Selin meldet sich für einen Deutschkurs an. Der Mitarbeiter fragt nach ihrer E-Mail-Adresse. Selin sagt: „selin punkt kaya at beispiel punkt de“. Der Mitarbeiter schreibt zuerst „Kaja“. Selin korrigiert ihn freundlich und buchstabiert: „K – A – Y – A“. Dann ist die Anmeldung richtig.",
+      "tr": "Selin Almanca kursuna kayıt yaptırır. Görevli e-posta adresini sorar. Selin “selin nokta kaya at beispiel nokta de” der. Görevli önce “Kaja” yazar. Selin onu kibarca düzeltir ve “K – A – Y – A” diye harf harf söyler. Sonra kayıt doğru olur.",
+      "en": "Selin registers for a German course. The employee asks for her email address. Selin says, “selin dot kaya at beispiel dot de”. The employee first writes “Kaja”. Selin politely corrects him and spells “K – A – Y – A”. Then the registration is correct.",
+      "original": true
+    }
+  ],
+  "project": {
+    "title": {
+      "tr": "Kayıt masasında harf harf",
+      "en": "Spelling at the registration desk",
+      "de": "Buchstabieren am Anmeldetisch"
+    },
+    "prompt": {
+      "tr": "Bir görevli ve bir kursiyer rolünü oynayın. Kurgusal ad Ada Kaya, kurgusal adres ada.kaya@example.com. Selamlaşın, adınızı söyleyin, soyadını harfleyin, e-posta işaretlerini okuyun, bir yazım hatasını düzeltin ve onaylayın. Yalnızca kurgusal bilgileri taslağa yazın; tam adresi kağıtta karakter karakter kontrol edin.",
+      "en": "Act out an official and a learner. Fictional name Ada Kaya, fictional address ada.kaya@example.com. Greet, give the name, spell the surname, read the email symbols, correct one spelling error and confirm. Write only fictional details; check the exact address on paper.",
+      "de": "Spielen Sie Mitarbeiter und Kursteilnehmer. Erfunden: Ada Kaya, ada.kaya@example.com. Begrüßen, Namen nennen, Nachnamen buchstabieren, E-Mail-Zeichen vorlesen, einen Fehler korrigieren und bestätigen. Verwenden Sie nur erfundene Daten und prüfen Sie die genaue Adresse auf Papier."
+    },
+    "model": "Guten Tag! Ich heiße Ada Kaya.\nKönnen Sie Ihren Nachnamen bitte buchstabieren?\nK – A – Y – A.\nMeine E-Mail-Adresse ist ada Punkt kaya bei example Punkt com.\nKaya, mit Y, bitte.\nIst das richtig?\nJa, das ist richtig. Vielen Dank! Auf Wiedersehen!",
+    "criteria": [
+      {
+        "tr": "Soyadı ve Y harfini doğru söyledim; yanlış J’yi düzelttim.",
+        "en": "I spelled the surname and Y correctly, correcting an erroneous J.",
+        "de": "Ich habe den Nachnamen und Y richtig genannt und ein falsches J korrigiert."
+      },
+      {
+        "tr": "Kurgusal adresi tüm işaretleriyle kağıtta doğruladım.",
+        "en": "I checked the fictional address on paper including every symbol.",
+        "de": "Ich habe die erfundene Adresse mit allen Zeichen auf Papier geprüft."
+      },
+      {
+        "tr": "Resmî rica, onay ve veda kullandım; diyaloğu sesli söyledim.",
+        "en": "I used a formal request, confirmation and farewell and spoke aloud.",
+        "de": "Ich habe höflich gebeten, bestätigt und mich verabschiedet; ich habe laut gesprochen."
+      }
+    ]
+  },
+  "test": [
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "Frau Kaya adını yazdırıyor. “Y”nin Almanca harf adı?",
+        "en": "Ms Kaya is spelling her name. German name of Y?",
+        "de": "Frau Kaya buchstabiert ihren Namen. Wie heißt Y?"
+      },
+      "answer": "Ypsilon",
+      "feedback": {
+        "tr": "Ypsilon Y’nin adıdır; Kaya’da Jot değil Ypsilon duyulmalıdır.",
+        "en": "Ypsilon is Y; Kaya needs Ypsilon, not Jot.",
+        "de": "Ypsilon heißt Y; Kaya enthält Ypsilon und nicht Jot."
+      },
+      "errorTag": "name",
+      "options": [
+        "Zett",
+        "Jot",
+        "Ypsilon"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-01"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "V ile W’nin adları hangi sırada?",
+        "en": "What are the letter names of V then W?",
+        "de": "Wie heißen V und danach W?"
+      },
+      "answer": "Vau – We",
+      "feedback": {
+        "tr": "V önce Vau, W sonra We; sıraları ters çevirmeyin.",
+        "en": "V is Vau first, W is We second; do not reverse them.",
+        "de": "V heißt Vau, W heißt We; vertauschen Sie sie nicht."
+      },
+      "errorTag": "name",
+      "options": [
+        "We – Vau",
+        "Vau – We",
+        "Ef – We"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-02"
+    },
+    {
+      "type": "dictation",
+      "prompt": {
+        "tr": "D01: Arda’nın soyadı?",
+        "en": "D01: Arda’s surname?",
+        "de": "D01: Ardas Nachname?"
+      },
+      "answer": [
+        "Kaya"
+      ],
+      "feedback": {
+        "tr": "Arda K – A – Y – A harflerini veriyor; üçüncü harf J değildir.",
+        "en": "Arda gives K – A – Y – A; the third letter is not J.",
+        "de": "Arda nennt K – A – Y – A; der dritte Buchstabe ist nicht J."
+      },
+      "errorTag": "name",
+      "audio": "old-d01",
+      "id": "test-03"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "Hangisi “güzel” demektir ve ö ile yazılır?",
+        "en": "Which means lovely and is written with ö?",
+        "de": "Welches Wort bedeutet hübsch und hat ö?"
+      },
+      "answer": "schön",
+      "feedback": {
+        "tr": "Schön güzel, schon zaten demektir; ö anlamı değiştirir.",
+        "en": "Schön means lovely, schon means already; ö changes meaning.",
+        "de": "Schön bedeutet hübsch, schon bedeutet bereits; ö verändert die Bedeutung."
+      },
+      "errorTag": "general",
+      "options": [
+        "schon",
+        "schön",
+        "grün"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-04"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "Miete kelimesindeki ünlü genellikle nasıl?",
+        "en": "What is the vowel in Miete?",
+        "de": "Wie ist der Vokal in Miete?"
+      },
+      "answer": "langes i",
+      "feedback": {
+        "tr": "Miete ie ile yazılır ve uzun i içerir; Mitte kısa i örneğidir.",
+        "en": "Miete has ie and a long i; Mitte is the short-i example.",
+        "de": "Miete enthält ie mit langem i; Mitte hat kurzes i."
+      },
+      "errorTag": "general",
+      "options": [
+        "kurzes i",
+        "langes i",
+        "langes e"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-05"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "D02: Kira nasıl?",
+        "en": "D02: How is the rent?",
+        "de": "D02: Wie ist die Miete?"
+      },
+      "answer": "hoch",
+      "feedback": {
+        "tr": "Mila Die Miete ist hoch der; düşük veya ücretsiz demiyor.",
+        "en": "Mila says Die Miete ist hoch, not low or free.",
+        "de": "Mila sagt Die Miete ist hoch, nicht niedrig oder kostenlos."
+      },
+      "errorTag": "general",
+      "options": [
+        "niedrig",
+        "hoch",
+        "kostenlos"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02",
+      "id": "test-06"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "Hangisinin başında Türkçedeki ş’ye yakın bir ses duyulur?",
+        "en": "Which word begins with a sound similar to English sh?",
+        "de": "Welches Wort beginnt mit demselben Laut wie Schuh?"
+      },
+      "answer": "Schule",
+      "feedback": {
+        "tr": "Schule’de sch, ş’ye yakın tek sestir; Zeit başındaki z, ts sesidir.",
+        "en": "Schule begins with sh; Zeit begins with ts.",
+        "de": "Schule beginnt mit dem Laut sch; Zeit beginnt mit ts."
+      },
+      "errorTag": "general",
+      "options": [
+        "Schule",
+        "Buch",
+        "Zeit"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-07"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "Hangi kelimede baştaki st yazılır, şt’ye yakın söylenir?",
+        "en": "Which word starts with written st pronounced like sht?",
+        "de": "Welches Wort beginnt mit st, gesprochen wie sch-t?"
+      },
+      "answer": "Stadt",
+      "feedback": {
+        "tr": "Stadt st ile yazılır; Schule sch ile, Buch ise b ile başlar.",
+        "en": "Stadt begins with st; Schule starts with sch and Buch with b.",
+        "de": "Stadt beginnt mit st; Schule mit sch, Buch mit b."
+      },
+      "errorTag": "general",
+      "options": [
+        "Buch",
+        "Schule",
+        "Stadt"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "id": "test-08"
+    },
+    {
+      "type": "pairs",
+      "prompt": {
+        "tr": "Yazılı ünlü gruplarını örneklerle eşleştirin.",
+        "en": "Match the written vowel groups with examples.",
+        "de": "Ordnen Sie den Vokalgruppen Beispiele zu."
+      },
+      "answer": [
+        "mein",
+        "Miete",
+        "Deutsch"
+      ],
+      "feedback": {
+        "tr": "mein = ei, Miete = ie, Deutsch = eu. Harf sırasını teker teker kontrol edin.",
+        "en": "mein = ei, Miete = ie, Deutsch = eu; check the order of letters.",
+        "de": "mein = ei, Miete = ie, Deutsch = eu; prüfen Sie die Reihenfolge."
+      },
+      "errorTag": "general",
+      "options": [
+        "Deutsch",
+        "mein",
+        "Miete"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "pairs": [
+        {
+          "tr": "ei",
+          "en": "ei",
+          "de": "ei"
+        },
+        {
+          "tr": "ie",
+          "en": "ie",
+          "de": "ie"
+        },
+        {
+          "tr": "eu",
+          "en": "eu",
+          "de": "eu"
+        }
+      ],
+      "id": "test-09"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "D03: Ali öğretmenine Almanca için hangi yanıtı veriyor?",
+        "en": "D03: What does Ali answer about his German?",
+        "de": "D03: Wie antwortet Ali auf die Frage nach Deutsch?"
+      },
+      "answer": "Ein bisschen.",
+      "feedback": {
+        "tr": "Ein bisschen biraz demektir; Ali hiç konuşmadığını veya çok iyi bildiğini söylemiyor.",
+        "en": "Ein bisschen means a little, not none or very well.",
+        "de": "Ein bisschen bedeutet etwas, nicht gar nicht oder sehr gut."
+      },
+      "errorTag": "general",
+      "options": [
+        "Sehr gut.",
+        "Ein bisschen.",
+        "Gar nicht."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03",
+      "id": "test-10"
+    },
+    {
+      "type": "translate",
+      "prompt": {
+        "tr": "Resmî biçimde “Bunu lütfen harf harf söyler misiniz?” yazın.",
+        "en": "Write “Could you spell that, please?” formally.",
+        "de": "Schreiben Sie eine höfliche Bitte, das zu buchstabieren."
+      },
+      "answer": [
+        "Können Sie das bitte buchstabieren?",
+        "Könnten Sie das bitte buchstabieren?",
+        "Bitte buchstabieren Sie das.",
+        "Buchstabieren Sie das bitte.",
+        "Können Sie bitte das buchstabieren?",
+        "Könnten Sie bitte das buchstabieren?",
+        "Können Sie das buchstabieren, bitte?",
+        "Könnten Sie das buchstabieren, bitte?",
+        "Können Sie das buchstabieren?",
+        "Könnten Sie das buchstabieren?"
+      ],
+      "feedback": {
+        "tr": "Buchstabieren harf harf söylemektir; resmî rica Sie ile kurulur, tekrar etmek tek başına aynı şey değildir.",
+        "en": "Buchstabieren is spelling out, not merely repeating; use formal Sie for the request.",
+        "de": "Buchstabieren heißt Buchstaben einzeln nennen, nicht bloß wiederholen; die Bitte verwendet Sie."
+      },
+      "errorTag": "repair",
+      "id": "test-11"
+    },
+    {
+      "type": "short",
+      "prompt": {
+        "tr": "COMM: O mit zwei Punkten ifadesi hangi harfi belirtir?",
+        "en": "COMM: Which letter does O mit zwei Punkten mean?",
+        "de": "COMM: Welchen Buchstaben meint O mit zwei Punkten?"
+      },
+      "answer": [
+        "Ö"
+      ],
+      "feedback": {
+        "tr": "O’nun üzerinde iki nokta Ö oluşturur; bu soru soyadındaki harfi ister, oe biçimini değil.",
+        "en": "Two dots above O give Ö; this question asks for the letter in the surname, not oe.",
+        "de": "Zwei Punkte über O ergeben Ö; gefragt ist der Buchstabe im Namen, nicht oe."
+      },
+      "errorTag": "name",
+      "audio": "old-comm",
+      "id": "test-12"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "COMM: Ben adresi tekrar edince neyi amaçlıyor?",
+        "en": "COMM: What is Ben doing by repeating the address?",
+        "de": "COMM: Was bezweckt Ben mit der Wiederholung?"
+      },
+      "answer": "die Adresse prüfen",
+      "feedback": {
+        "tr": "Ben doğru anlayıp anlamadığını kontrol ediyor; kursu iptal etmiyor.",
+        "en": "Ben is checking whether he understood correctly, not cancelling the course.",
+        "de": "Ben prüft, ob er richtig verstanden hat; er sagt den Kurs nicht ab."
+      },
+      "errorTag": "repair",
+      "options": [
+        "die Adresse prüfen",
+        "einen anderen Namen wählen",
+        "den Kurs absagen"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm",
+      "id": "test-13"
+    },
+    {
+      "type": "pairs",
+      "prompt": {
+        "tr": "E-posta işaretlerini adlandırın.",
+        "en": "Name the email symbols.",
+        "de": "Benennen Sie die E-Mail-Zeichen."
+      },
+      "answer": [
+        "At-Zeichen",
+        "Punkt",
+        "Unterstrich"
+      ],
+      "feedback": {
+        "tr": "At-Zeichen @, Punkt . ve Unterstrich _ işaretini ifade eder; bu eşleştirmede noktalama değil harf adları puanlanır.",
+        "en": "At-Zeichen means @, Punkt is . and Unterstrich is _; grading checks the names.",
+        "de": "At-Zeichen = @, Punkt = ., Unterstrich = _; bewertet werden die Namen."
+      },
+      "errorTag": "email",
+      "options": [
+        "Punkt",
+        "Unterstrich",
+        "At-Zeichen"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "pairs": [
+        {
+          "tr": "@",
+          "en": "@",
+          "de": "@"
+        },
+        {
+          "tr": ".",
+          "en": ".",
+          "de": "."
+        },
+        {
+          "tr": "_",
+          "en": "_",
+          "de": "_"
+        }
+      ],
+      "id": "test-14"
+    },
+    {
+      "type": "choice",
+      "prompt": {
+        "tr": "D04: Kaja yanlışını düzeltirken hangi harf kullanılıyor?",
+        "en": "D04: Which letter corrects Kaja?",
+        "de": "D04: Welcher Buchstabe korrigiert Kaja?"
+      },
+      "answer": "Y",
+      "feedback": {
+        "tr": "Kayıtta K – A – Y – A deniyor; Y doğru, J yanlış başlangıç yazımına aittir.",
+        "en": "The recording gives K – A – Y – A; Y is correct, J belongs to the misspelling.",
+        "de": "In der Aufnahme heißt es K – A – Y – A; Y ist richtig, J war der Fehler."
+      },
+      "errorTag": "email",
+      "options": [
+        "J",
+        "I",
+        "Y"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04",
+      "id": "test-15"
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Yarın bir kayıt görevlisi Y’nin adını sorarsa?",
+            "en": "Tomorrow a registration official asks the name of Y.",
+            "de": "Bei der Anmeldung fragt jemand nach dem Namen von Y. Was passt?"
+          },
+          "answer": "Ypsilon",
+          "feedback": {
+            "tr": "Ypsilon ile Y belirtilir; Jot J, We W harfidir.",
+            "en": "Ypsilon identifies Y; Jot is J and We is W.",
+            "de": "Ypsilon bezeichnet Y; Jot ist J, We ist W."
+          },
+          "errorTag": "name",
+          "options": [
+            "Ypsilon",
+            "Jot",
+            "We"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r1-01"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "Kapı kelimesini artikelsiz yazın.",
+            "en": "Write “door” without its article.",
+            "de": "Schreiben Sie das Wort für die Tür ohne Artikel."
+          },
+          "answer": [
+            "Tür"
+          ],
+          "feedback": {
+            "tr": "Tür’de ü vardır; Tur aynı yazım değildir.",
+            "en": "Tür contains ü; Tur is not that spelling.",
+            "de": "Tür hat ü; Tur ist nicht die richtige Schreibweise."
+          },
+          "errorTag": "general",
+          "id": "r1-02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi kelimede ie uzun i’ye işaret eder?",
+            "en": "Where does ie indicate a long i?",
+            "de": "In welchem Wort zeigt ie ein langes i?"
+          },
+          "answer": "Miete",
+          "feedback": {
+            "tr": "Miete ie içerir; mein ei, Mitte çift t içerir.",
+            "en": "Miete contains ie; mein has ei and Mitte has tt.",
+            "de": "Miete hat ie; mein hat ei, Mitte hat tt."
+          },
+          "errorTag": "general",
+          "options": [
+            "Miete",
+            "mein",
+            "Mitte"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r1-03"
+        },
+        {
+          "type": "translate",
+          "prompt": {
+            "tr": "Bir kez daha rica edin.",
+            "en": "Ask for repetition once more.",
+            "de": "Bitten Sie mit einmal oder mal um Wiederholung."
+          },
+          "answer": [
+            "Noch einmal, bitte.",
+            "Bitte noch einmal.",
+            "Noch mal, bitte.",
+            "Bitte noch mal."
+          ],
+          "feedback": {
+            "tr": "Bu kısa rica tekrar içindir; Wie heißen Sie? isim sorusudur.",
+            "en": "This short request asks for repetition; Wie heißen Sie? asks for a name.",
+            "de": "Diese kurze Bitte verlangt Wiederholung; Wie heißen Sie? fragt nach dem Namen."
+          },
+          "errorTag": "repair",
+          "id": "r1-04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Adresteki . işareti ne diye okunur?",
+            "en": "What is . called in an email address?",
+            "de": "Wie heißt . in einer E-Mail-Adresse?"
+          },
+          "answer": "Punkt",
+          "feedback": {
+            "tr": "Nokta Punkt olarak okunur; bei @ için kullanılabilir.",
+            "en": "A dot is Punkt; bei may represent @.",
+            "de": "Der Punkt heißt Punkt; bei kann für @ stehen."
+          },
+          "errorTag": "email",
+          "options": [
+            "bei",
+            "Punkt",
+            "Unterstrich"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r1-05"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi harfin adı We?",
+            "en": "Which letter is called We?",
+            "de": "Welcher Buchstabe heißt We?"
+          },
+          "answer": "W",
+          "feedback": {
+            "tr": "We W’dir; V Vau olarak adlandırılır.",
+            "en": "We is W; V is called Vau.",
+            "de": "We ist W; V heißt Vau."
+          },
+          "errorTag": "name",
+          "options": [
+            "V",
+            "W",
+            "Z"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r3-01"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Mitte’deki çift t önceki i hakkında hangi ipucunu verir?",
+            "en": "What clue does tt in Mitte give about the i?",
+            "de": "Was zeigt tt in Mitte über i?"
+          },
+          "answer": "kurzes i",
+          "feedback": {
+            "tr": "Mitte’nin i’si kısadır; Miete’deki ie ise uzun i’dir.",
+            "en": "Mitte has a short i; ie in Miete is long i.",
+            "de": "Mitte hat kurzes i; ie in Miete steht für langes i."
+          },
+          "errorTag": "general",
+          "options": [
+            "langes i",
+            "kurzes i",
+            "langes e"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r3-02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Deutsch kelimesinde hangi ünlü harf grubu var?",
+            "en": "Which vowel group is in Deutsch?",
+            "de": "Welche Vokalgruppe steht in Deutsch?"
+          },
+          "answer": "eu",
+          "feedback": {
+            "tr": "Deutsch eu ile yazılır; au Haus, ie Miete içindedir.",
+            "en": "Deutsch uses eu; au appears in Haus and ie in Miete.",
+            "de": "Deutsch hat eu; au steht in Haus, ie in Miete."
+          },
+          "errorTag": "general",
+          "options": [
+            "au",
+            "ie",
+            "eu"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r3-03"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "Kayıttaki ismin ilk adını heceleyen Ben hangi adı söylüyordu?",
+            "en": "Which first name does Ben spell in the recording?",
+            "de": "Welchen Vornamen buchstabiert Ben in der Aufnahme?"
+          },
+          "answer": [
+            "Eda"
+          ],
+          "feedback": {
+            "tr": "Ben E, D, A diyerek Eda adını doğrular; Özdemir soyadıdır.",
+            "en": "Ben confirms E, D, A as Eda; Özdemir is the surname.",
+            "de": "Ben bestätigt E, D, A als Eda; Özdemir ist der Nachname."
+          },
+          "errorTag": "name",
+          "audio": "old-comm",
+          "id": "r3-04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Yanlış yazılan Kaya için hangi nazik düzeltme?",
+            "en": "Which polite correction fits a misspelled Kaya?",
+            "de": "Welche höfliche Korrektur passt bei falsch geschriebenem Kaya?"
+          },
+          "answer": "Mit Y, bitte.",
+          "feedback": {
+            "tr": "Mit Y, bitte doğru harfi verir; Kaja’da yanlış olan J’dir.",
+            "en": "Mit Y, bitte supplies the correct letter; Kaja has the incorrect J.",
+            "de": "Mit Y, bitte nennt den richtigen Buchstaben; J in Kaja ist falsch."
+          },
+          "errorTag": "repair",
+          "options": [
+            "Mit J, bitte.",
+            "Mit I, bitte.",
+            "Mit Y, bitte."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r3-05"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "type": "pairs",
+          "prompt": {
+            "tr": "Üç kolay karışan harf adını yeniden eşleştirin.",
+            "en": "Match three easily confused letters again.",
+            "de": "Ordnen Sie drei leicht verwechselte Buchstaben erneut zu."
+          },
+          "answer": [
+            "Jot",
+            "Ypsilon",
+            "Zett"
+          ],
+          "feedback": {
+            "tr": "Jot J, Ypsilon Y, Zett Z’yi belirtir; Almanca adlar Türkçeden farklıdır.",
+            "en": "Jot is J, Ypsilon Y and Zett Z; German names differ from Turkish.",
+            "de": "Jot = J, Ypsilon = Y, Zett = Z; die Buchstabennamen unterscheiden sich vom Türkischen."
+          },
+          "errorTag": "name",
+          "options": [
+            "Zett",
+            "Jot",
+            "Ypsilon"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "pairs": [
+            {
+              "tr": "J",
+              "en": "J",
+              "de": "J"
+            },
+            {
+              "tr": "Y",
+              "en": "Y",
+              "de": "Y"
+            },
+            {
+              "tr": "Z",
+              "en": "Z",
+              "de": "Z"
+            }
+          ],
+          "id": "r7-01"
+        },
+        {
+          "type": "short",
+          "prompt": {
+            "tr": "“Güzel” kelimesini Almanca yazın.",
+            "en": "Write the German word for lovely.",
+            "de": "Schreiben Sie das Wort für hübsch."
+          },
+          "answer": [
+            "schön"
+          ],
+          "feedback": {
+            "tr": "Schön ö ile yazılır; schon başka anlam taşır.",
+            "en": "Schön uses ö; schon has a different meaning.",
+            "de": "Schön hat ö; schon bedeutet etwas anderes."
+          },
+          "errorTag": "general",
+          "id": "r7-02"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "Straße neyle başlar?",
+            "en": "What does Straße begin with in writing?",
+            "de": "Womit beginnt Straße in der Schrift?"
+          },
+          "answer": "st",
+          "feedback": {
+            "tr": "Straße st ile yazılır; başlangıç şt’ye yakındır ama scht yazılmaz.",
+            "en": "Straße is written st; it sounds like sht initially but is not written scht.",
+            "de": "Straße wird mit st geschrieben, gesprochen am Anfang sch-t, nicht geschrieben scht."
+          },
+          "errorTag": "general",
+          "options": [
+            "sch",
+            "sp",
+            "st"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r7-03"
+        },
+        {
+          "type": "order",
+          "prompt": {
+            "tr": "“Bu doğru mu?” için üç sözcüğü dizin.",
+            "en": "Order the three words for “Is that correct?”",
+            "de": "Ordnen Sie die drei Wörter der Frage."
+          },
+          "answer": "Ist das richtig?",
+          "feedback": {
+            "tr": "Ist soru başında gelir, ardından das ve richtig.",
+            "en": "Ist starts the question, followed by das and richtig.",
+            "de": "Ist steht am Anfang, dann das und richtig."
+          },
+          "errorTag": "repair",
+          "options": [
+            "das",
+            "richtig?",
+            "Ist"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "id": "r7-04"
+        },
+        {
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: Selin’in düzelttiği yanlış yazım hangisiydi?",
+            "en": "D04: What misspelling did Selin correct?",
+            "de": "D04: Welche falsche Schreibweise korrigierte Selin?"
+          },
+          "answer": "Kaja",
+          "feedback": {
+            "tr": "Görevli önce Kaja yazıyor; Selin Kaya’yı harfleyerek düzeltiyor.",
+            "en": "The employee first writes Kaja; Selin spells Kaya to correct it.",
+            "de": "Zuerst schreibt der Mitarbeiter Kaja; Selin korrigiert es mit K – A – Y – A."
+          },
+          "errorTag": "email",
+          "options": [
+            "Kaya",
+            "Kaja",
+            "Kara"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04",
+          "id": "r7-05"
+        }
+      ]
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "Alfabe ve harf adları",
+      "en": "Alphabet and letter names",
+      "de": "Alphabet und Buchstabennamen"
+    },
+    {
+      "tr": "Umlaut ve ünlü uzunluğu",
+      "en": "Umlauts and vowel length",
+      "de": "Umlaute und Vokallänge"
+    },
+    {
+      "tr": "Harf grupları ve sesler",
+      "en": "Letter groups and sounds",
+      "de": "Buchstabengruppen und Laute"
+    },
+    {
+      "tr": "Können Sie …? nazik rica",
+      "en": "Können Sie …? polite requests",
+      "de": "Können Sie …? höfliche Bitte"
+    },
+    {
+      "tr": "E-posta işaretleri ve doğrulama",
+      "en": "Email symbols and confirmation",
+      "de": "E-Mail-Zeichen und Bestätigung"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "comm": "l04",
+    "d04": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-02-progress",
+    "AP-V16-A1-U02-COMM-response",
+    "AP-V16-A1-U02-COMM-objective"
+  ]
+}

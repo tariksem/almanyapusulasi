@@ -15,7 +15,8 @@ const { chromium }=require('playwright');
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const fixtureOutput=fs.mkdtempSync(path.join(os.tmpdir(),'academy-browser-'));
 execFileSync(process.execPath,[path.join(root,'almanca/tools/build.mjs'),'--fixture','--output-dir',fixtureOutput],{stdio:'inherit'});
-const synthetic=loadCatalog(path.join(root,'scripts/tests/academy/catalog.json')).available[0];
+const fixtureCatalog=loadCatalog(path.join(root,'scripts/tests/academy/catalog.json'));
+const synthetic=fixtureCatalog.available.find(u=>u.data),legacyFixture=fixtureCatalog.available.find(u=>u.legacy);
 const staticTypes={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.svg':'image/svg+xml','.ico':'image/x-icon','.woff2':'font/woff2','.mp3':'audio/mpeg','.json':'application/json; charset=utf-8'};
 const server=createServer((req,res)=>{
  try{
@@ -45,7 +46,7 @@ const origin='http://127.0.0.1:'+server.address().port;
 const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_BIN?{executablePath:process.env.CHROMIUM_BIN}:{channel:'chrome'}),args:['--no-sandbox','--disable-dev-shm-usage']});
 const catalog=loadCatalog();
 const pilot=catalog.available;
-const reference=pilot.find(u=>u.data), legacy=pilot.find(u=>u.legacy);
+const reference=pilot.find(u=>u.id==='A1-01'), second=pilot.find(u=>u.id==='A1-02');
 const langRoot=l=>(l==='tr'?'/':'/'+l+'/')+'almanca/';
 const unitPath=(l,u)=>langRoot(l)+unitRoute(u);
 const source=JSON.parse(fs.readFileSync(path.join(root,'almanca-akademisi-demo/dinleme-v15-kaynak.json'),'utf8'));
@@ -105,7 +106,7 @@ async function assertFirstWinFold(page,unit,locale,width,height,lesson){
  const limit=width>=1024?450:600;
  const info=JSON.stringify({unit:unit.id,locale,width,height,lesson,metrics});
  console.log('D32_FOLD '+info);
- if(screenshotDir&&unit.id===reference.id&&lesson===unit.data.lessons[0].id)
+ if(screenshotDir&&lesson===unit.data.lessons[0].id)
   await page.screenshot({path:path.join(screenshotDir,'P5-'+unit.id+'-'+locale+'-'+width+'x'+height+'.png')});
  assert.ok(metrics.top<=limit, 'First win top exceeds '+limit+'px: '+info);
  assert.ok(metrics.visible>=.5,'Less than half of first win card visible: '+info);
@@ -457,15 +458,92 @@ try{
  assert.equal(await page.evaluate(()=>localStorage.getItem('ap-gunluk-almanca:apartman')),'Könnten Sie bitte die Tür leise schließen?');
  await go(page,'/almanca/a1/');assert.match(await page.locator('[data-progress-id=A1] [data-progress-label]').textContent(),/1 \/ 12/);
  assert.equal(await page.locator('[data-unit-card=A1-01] [data-unit-status]').textContent(),'Tamamlandı');
- assert.ok((await page.locator('[data-resume-link]').getAttribute('href')).includes(legacy.slug));
- await go(page,unitPath('tr',legacy));await validateAudio(page);
- // Explicit audio controls must actually set the rate and replay the source.
- const panel=page.locator('[data-step=D01] [data-audio-panel]');
+ assert.ok((await page.locator('[data-resume-link]').getAttribute('href')).includes(second.slug));
+ await go(page,unitPath('tr',second));await validateAudio(page);
+ await page.goto(origin+unitPath('tr',second)+'#audio-old-d01');
+ const panel=page.locator('#audio-old-d01');
+ await panel.waitFor({state:'visible'});
  await panel.locator('[data-rate]').selectOption('0.75');
  assert.equal(await panel.locator('audio').evaluate(el=>el.playbackRate),0.75);
  await panel.locator('[data-replay]').click();
- await page.waitForFunction(()=>{const a=document.querySelector('[data-step=D01] audio');return !a.paused&&a.readyState>=2;});await panel.locator('audio').evaluate(el=>el.pause());
+ await page.waitForFunction(()=>{const a=document.querySelector('#audio-old-d01 audio');return !a.paused&&a.readyState>=2;});await panel.locator('audio').evaluate(el=>el.pause());
  await ctx.close();
+ // The original pilot overlay remains a test-only fixture: retain the same
+ // source question, exact transcript, model response, playback and route checks.
+ for(const locale of languages)for(const width of [320,390,1366]){
+  const legacyCtx=await browser.newContext({locale:locale==='tr'?'tr-TR':locale==='en'?'en-GB':'de-DE',viewport:{width,height:width===1366?900:844},extraHTTPHeaders:{'x-academy-fixture':'1'}});
+  await legacyCtx.addInitScript(()=>localStorage.setItem('ap_cookie_consent','rejected'));
+  const legacyPage=await legacyCtx.newPage();watch(legacyPage);
+  await go(legacyPage,unitPath(locale,legacyFixture));
+  await assertUnit(legacyPage,legacyFixture);visited++;
+  if(locale==='tr'&&width===390){
+   await validateAudio(legacyPage);await legacyPage.locator('[data-step-link=D01]').click();
+   await legacyPage.waitForFunction(()=>document.querySelector('[data-step=D01]')?.hidden===false);
+   const oldPanel=legacyPage.locator('[data-step=D01] [data-audio-panel]');
+   await oldPanel.locator('[data-rate]').selectOption('0.75');assert.equal(await oldPanel.locator('audio').evaluate(el=>el.playbackRate),0.75);
+   await oldPanel.locator('[data-replay]').click();await legacyPage.waitForFunction(()=>{const a=document.querySelector('[data-step=D01] audio');return !a.paused&&a.readyState>=2;});await oldPanel.locator('audio').evaluate(el=>el.pause());
+  }
+  await legacyCtx.close();
+ }
+ // Real second unit runs the SAME renderer and assessment with different
+ // lesson/test totals and legacy aliases; no special unit runtime.
+ const secondCtx=await browser.newContext({locale:'tr-TR',timezoneId:'Europe/Berlin',viewport:{width:375,height:812}});
+ const legacyRecords={'AP-V18-A1-02-progress':JSON.stringify({checked:{'A1-U02-D01-Q1':0},completed:['D01']}),'AP-V16-A1-U02-COMM-response':'Eda buchstabiert ihren Namen.','AP-V16-A1-U02-COMM-objective':JSON.stringify({correct:2,answered:3,total:3})};
+ await secondCtx.addInitScript(records=>{localStorage.setItem('ap_cookie_consent','rejected');for(const [k,v] of Object.entries(records))if(localStorage.getItem(k)===null)localStorage.setItem(k,v);},legacyRecords);
+ const p2=await secondCtx.newPage();watch(p2);await p2.clock.setFixedTime(new Date('2026-10-10T10:00:00Z'));
+ await go(p2,unitPath('tr',second)+'#d01');
+ assert.ok(await p2.locator('[data-ref-legacy]').isVisible());assert.equal(await p2.locator('[data-ref-progress-label]').textContent(),'0 / 7');
+ await p2.goto(origin+unitPath('tr',second)+'#comm');
+ await p2.waitForFunction(()=>document.querySelector('[data-ref-panel=l04]')?.hidden===false);
+ await p2.locator('[data-language=en]').click();await p2.waitForURL('**/en/almanca/a1/'+second.slug+'/#comm');
+ await p2.waitForFunction(()=>document.querySelector('[data-ref-panel=l04]')?.hidden===false);
+ await p2.locator('[data-language=tr]').click();await p2.waitForURL('**/a1/'+second.slug+'/#comm');
+ const m2=JSON.parse(await p2.locator('#ref-model').textContent());
+ assert.equal(m2.testPass,12);assert.equal(m2.completionSteps.length,7);
+ async function fillSecond(q,wrong=false){
+  const field=p2.locator('#'+q.id);
+  if(q.type==='pairs'){for(let i=0;i<q.answer.length;i++)await field.locator('[data-pair="'+i+'"]').selectOption(String(q.options.indexOf(q.answer[i])));}
+  else if(q.type==='order'){await field.locator('[data-reset-order]').click();const used=new Set();for(const w of q.answer.replace(/[,.!?]/g,'').split(' ')){const i=q.options.findIndex((v,j)=>!used.has(j)&&v.replace(/[,.!?]/g,'')===w);assert.ok(i>=0,q.id);used.add(i);await field.locator('[data-token="'+i+'"]').click();}}
+  else if(q.options){const i=q.options.indexOf(q.answer);await field.locator('input[value="'+(wrong?(i+1)%q.options.length:i)+'"]').check();}
+  else if(['role','free'].includes(q.type)){await field.locator('textarea').fill(q.model);await field.locator('[data-self]').check();assert.equal(await field.locator('[data-feedback]').textContent(),q.feedback);}
+  else await field.locator('input').fill(wrong?'falsch':q.answer[0]);
+ }
+ async function solveSecond(q){await fillSecond(q);if(!['role','free'].includes(q.type)){const field=p2.locator('#'+q.id);await field.locator('[data-check-answer]').click();assert.match(await field.locator('[data-feedback]').textContent(),/Doğru/,q.id);}}
+ for(const id of m2.completionSteps){
+  await clickRefStep(p2,id);const section=p2.locator('#'+id);await section.waitFor({state:'visible'});
+  const items=m2.exercises.filter(q=>m2.owners[q.id]===id);
+  if(id==='test'){
+   for(const [n,q] of items.entries())await fillSecond(q,n<4);
+   assert.equal(await section.locator('[data-feedback]:visible').count(),0);
+   await section.locator('[data-finish]').click();
+   assert.equal(await section.locator('[data-test-score]').textContent(),'11 / 15');
+   assert.match(await section.locator('[data-test-pass]').textContent(),/geçmedi/);
+   assert.equal(await section.locator('[data-feedback]:visible').count(),15);
+   await section.locator('[data-test-retry]').click();for(const q of items)await fillSecond(q);
+   await section.locator('[data-finish]').click();
+   assert.equal(await section.locator('[data-test-score]').textContent(),'11 / 15');
+   assert.match(await section.locator('[data-test-latest]').textContent(),/15 \/ 15/);
+   assert.match(await section.locator('[data-test-pass]').textContent(),/geçmedi/);
+  }else{
+   for(const q of items)await solveSecond(q);
+   if(id==='project')await section.locator('textarea').fill('Guten Tag! Ich heiße Ada Kaya. K – A – Y – A. Meine E-Mail-Adresse ist ada Punkt kaya bei example Punkt com. Nein, mit Y, bitte. Ja, das ist richtig.');
+   for(const c of await section.locator('[data-ref-check]').all())await c.check();
+   await section.locator('[data-finish]').click();
+  }
+  assert.equal(await p2.locator('[data-ref-step="'+id+'"]').getAttribute('data-complete'),'true',id);
+ }
+ assert.equal(await p2.locator('[data-ref-progress-label]').textContent(),'7 / 7');
+ await clickRefStep(p2,'review');const r2=p2.locator('[data-review="1"]');await r2.locator('summary').click();
+ await p2.waitForFunction(()=>document.querySelector('[data-review="1"] [data-review-mode]').textContent.includes('Erken pratik'));
+ for(const q of m2.exercises.filter(q=>m2.reviewOwners[q.id]===1))await solveSecond(q);
+ await r2.locator('[data-review-finish]').click();assert.match(await r2.locator('[data-review-status]').textContent(),/Erken pratik/);
+ await p2.reload();await p2.waitForFunction(()=>document.body.classList.contains('js-enabled'));
+ assert.equal(await p2.locator('[data-ref-progress-label]').textContent(),'7 / 7');
+ assert.deepEqual(await p2.evaluate(keys=>Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)])),Object.keys(legacyRecords)),legacyRecords);
+ const s2=await p2.evaluate(key=>JSON.parse(localStorage.getItem(key)),second.storageKey);
+ assert.equal(s2.testAttempts[0].correct,11);assert.equal(s2.testAttempts[1].correct,15);assert.equal(s2.reviewSessions[1].attempts[0].mode,'early');
+ await secondCtx.close();
+ console.log('PASS A1-02: 5 lessons + project + test, 7/7 completion; first 11/15 fails, correction 15/15 separate; 5 audio files playable, legacy aliases, unchanged V16/V18 records, early practice and persistence.');
  const fixtureCtx=await browser.newContext({locale:'tr-TR',viewport:{width:390,height:844},extraHTTPHeaders:{'x-academy-fixture':'1'}});
  await fixtureCtx.addInitScript(({key})=>{localStorage.setItem('ap_cookie_consent','rejected');if(localStorage.getItem(key)===null)localStorage.setItem(key,JSON.stringify({version:1,answers:{'start-q':{value:0,checked:true,correct:true}},completed:[],last:'start'}));},{key:synthetic.legacyStorageKey});
  const fpage=await fixtureCtx.newPage();watch(fpage);
