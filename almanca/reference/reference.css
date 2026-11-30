@@ -178,3 +178,25 @@ body[data-reference]:has(.ref-page[data-ref-design="d32"]) .academy-header .lang
 @media(prefers-reduced-motion:reduce){
  [data-ref-design="d32"] *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+
+/* Keep the usable phrase ahead of instructions, even on 560px-tall phones. */
+[data-ref-design="d32"] .ref-first-win.ref-illustrated{row-gap:4px;align-items:start}
+[data-ref-design="d32"] .ref-first-win .ref-win-instruction{grid-column:1/-1;margin:3px 0 0}
+[data-ref-design="d32"] .ref-first-win .ref-illustration{align-self:center}
+[data-ref-design="d32"] .ref-unit-about>summary{flex-wrap:wrap;column-gap:8px;row-gap:0}
+[data-ref-design="d32"] .ref-unit-about>summary .ref-short-goal{flex:1 1 150px;font-weight:400;color:var(--ink)}
+[data-ref-design="d32"] .ref-unit-about>summary .ref-about-label{white-space:nowrap}
+[data-ref-design="d32"] .ref-lesson-meta{display:none}
+@media(max-width:1023px){
+ [data-ref-design="d32"] .ref-hero{gap:0;padding:5px 10px}
+ [data-ref-design="d32"] .ref-hero-copy{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:6px}
+ [data-ref-design="d32"] .ref-hero .eyebrow{font-size:.65rem;letter-spacing:.02em}
+ [data-ref-design="d32"] .ref-hero h1{margin:1px 0 3px}
+ [data-ref-design="d32"] .ref-unit-about>summary{min-height:44px;font-size:.84rem}
+ [data-ref-design="d32"] .ref-structured-lesson .ref-section-head .eyebrow{display:none}
+ [data-ref-design="d32"] .ref-lesson-meta{display:block;margin:0 0 4px}
+ [data-ref-design="d32"] .ref-first-win{margin-top:4px;padding:8px 10px}
+ [data-ref-design="d32"] .ref-structured-lesson .ref-section-head h2{margin:0 0 3px}
+ [data-ref-design="d32"] .ref-block-nav{margin:0 0 5px}
+}

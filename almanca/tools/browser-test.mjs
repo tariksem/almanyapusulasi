@@ -100,16 +100,16 @@ async function assertFirstWinFold(page,unit,locale,width,height,lesson){
  if(await art.count())await page.waitForFunction(()=>{const img=document.querySelector('[data-ref-panel]:not([hidden]) .ref-first-win .ref-illustration');return img?.complete&&img.naturalWidth>0;});
  const metrics=await win.evaluate(el=>{
   const r=el.getBoundingClientRect(),phrase=el.querySelector('.ref-win-phrase').getBoundingClientRect();
-  return {top:r.top,height:r.height,visible:Math.max(0,Math.min(r.bottom,innerHeight)-Math.max(r.top,0))/r.height,phraseTop:phrase.top,phraseBottom:phrase.bottom};
+  return {top:r.top,height:r.height,visible:Math.max(0,Math.min(r.bottom,innerHeight)-Math.max(r.top,0))/r.height,phraseTop:phrase.top,phraseBottom:phrase.bottom, layout:Object.fromEntries([".site-header",".academy-header",".ref-hero",".ref-sidebar",".ref-section-head",".ref-block-nav"].map(s=>{const e=document.querySelector(s);const b=e.getBoundingClientRect();return [s,{top:b.top,height:b.height}]}))};
  });
  const limit=width>=1024?450:600;
  const info=JSON.stringify({unit:unit.id,locale,width,height,lesson,metrics});
- assert.ok(metrics.top<=limit, 'First win top exceeds '+limit+'px: '+info);
- assert.ok(metrics.visible>=.5,'Less than half of first win card visible: '+info);
- assert.ok(metrics.phraseBottom<=height+1,'First German phrase must be readable without scrolling: '+info);
  console.log('D32_FOLD '+info);
  if(screenshotDir&&unit.id===reference.id&&lesson===unit.data.lessons[0].id)
   await page.screenshot({path:path.join(screenshotDir,'P5-'+unit.id+'-'+locale+'-'+width+'x'+height+'.png')});
+ assert.ok(metrics.top<=limit, 'First win top exceeds '+limit+'px: '+info);
+ assert.ok(metrics.visible>=.5,'Less than half of first win card visible: '+info);
+ assert.ok(metrics.phraseBottom<=height+1,'First German phrase must be readable without scrolling: '+info);
 }
 async function assertUnit(page,u){
  if(u.data){

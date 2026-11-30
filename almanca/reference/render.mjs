@@ -126,7 +126,7 @@ export function renderReference(input,l){
   const blocks=x.blocks, total=blocks.length, assignedExtras=new Set(blocks.flatMap(b=>b.extraIndices??[])), lookupWords=new Set((x.referenceGroups??[]).flatMap(g=>g.words));
   const audioAssigned=blocks.some(b=>b.audioIds!==undefined);
   const qById=new Map(x.exercises.map((q,i)=>[q.id,{q,n:i+1}]));
-  const firstWin=x.firstWin?`<aside class="ref-first-win${x.firstWinIllustration?' ref-illustrated':''}"><div class="ref-illustration-copy"><h3>${bl('start')}</h3><p class="ref-win-instruction">${bl('startHelp')}</p><p class="ref-win-phrase"${typeof x.firstWin==='string'?' lang="de"':''}>${tr(x.firstWin)}</p>${x.firstWinMeaning?`<p class="ref-win-meaning">${tr(x.firstWinMeaning)}</p>`:''}</div>${illustration(x.firstWinIllustration)}</aside>`:'';
+  const firstWin=x.firstWin?`<aside class="ref-first-win${x.firstWinIllustration?' ref-illustrated':''}"><div class="ref-illustration-copy"><h3>${bl('start')}</h3><p class="ref-win-phrase"${typeof x.firstWin==='string'?' lang="de"':''}>${tr(x.firstWin)}</p>${x.firstWinMeaning?`<p class="ref-win-meaning">${tr(x.firstWinMeaning)}</p>`:''}</div>${illustration(x.firstWinIllustration)}<p class="ref-win-instruction">${bl('startHelp')}</p></aside>`:'';
   const recall=x.recall?.length?`<details class="ref-recall" open><summary>${bl('recall')}</summary><ul>${x.recall.map(v=>`<li>${tr(v)}</li>`).join('')}</ul></details>`:'';
   const lessonNumber=lessonSteps.findIndex(y=>y.id===s.id)+1;
   const progress=`<div class="ref-block-nav"><p><strong>${label('lesson',l)} ${lessonNumber}/${lessonSteps.length} · ${bl('block')}</strong> <span data-block-position>1 / ${total}</span></p><progress data-block-progress value="1" max="${total}" aria-label="${bl('position')}"></progress></div>`;
@@ -158,7 +158,7 @@ export function renderReference(input,l){
   return `<section class="ref-section ref-structured-lesson" id="${x.id}" data-ref-panel="${x.id}" aria-labelledby="heading-${x.id}">
    ${heading(x.id,stepTitle(s),level+' · '+(stepList.filter(y=>y.type==='lesson').findIndex(y=>y.id===s.id)+1)+' / '+data.lessons.length+' · '+x.minutes+' '+label('min',l))}
    ${progress}${firstWin}
-   <details class="ref-lesson-goal"><summary>${label('aboutLesson',l)}</summary><p class="ref-goal">${tr(x.goal)}</p></details>
+   <details class="ref-lesson-goal"><summary>${label('aboutLesson',l)}</summary><p class="ref-lesson-meta ref-small">${x.minutes} ${label('min',l)}</p><p class="ref-goal">${tr(x.goal)}</p></details>
    ${recall}${blockLinks}${cards}${groups}${notes}
    <section class="ref-integration" id="${integrationId(x)}" data-ref-anchor tabindex="-1" aria-labelledby="${integrationId(x)}-title"><h3 id="${integrationId(x)}-title">${bl('integration')}</h3>${x.integrationTask?`<p>${tr(x.integrationTask)}</p>`:''}<p class="ref-small">${bl('self')}</p>
    <h4>${label('checklist',l)}</h4>${checkboxes(x.id,x.checklist)}${finish(x.id)}${next(i)}</section>
@@ -197,8 +197,8 @@ export function renderReference(input,l){
  const grammar=`<details class="ref-grammar"><summary>${label('grammarLabel',l)} · ${label('grammar',l)}</summary><ul>${data.grammarTopics.map(x=>`<li>${tr(x)}</li>`).join('')}</ul></details>`;
  const initial=stepList[0];
  return `<div class="wrap ref-page" data-ref-design="d32">
- <section class="ref-hero"><div class="ref-hero-copy"><span class="eyebrow">${level} · ${number} · ${tr(L('Referans ünite','Reference unit','Referenzeinheit'))}</span><h1>${tr(data.title)}</h1>${data.shortGoal?`<p class="ref-short-goal">${tr(data.shortGoal)}</p>`:''}</div>
- <details class="ref-unit-about"><summary>${label('aboutUnit',l)}</summary><div class="ref-unit-info">${crumb}<p>${tr(data.goal)}</p>${meta}${unitProgress}${grammar}</div></details></section>
+ <section class="ref-hero"><div class="ref-hero-copy"><span class="eyebrow">${level} · ${number} · ${tr(L('Referans ünite','Reference unit','Referenzeinheit'))}</span><h1>${tr(data.title)}</h1></div>
+ <details class="ref-unit-about"><summary>${data.shortGoal?`<span class="ref-short-goal">${tr(data.shortGoal)}</span>`:''}<span class="ref-about-label">${label('aboutUnit',l)}</span></summary><div class="ref-unit-info">${crumb}<p>${tr(data.goal)}</p>${meta}${unitProgress}${grammar}</div></details></section>
  <p data-ref-storage class="ref-storage-notice" role="status" hidden>${label('notSaved',l)}</p><p data-ref-legacy class="ref-storage-notice" hidden>${label('legacy',l)}</p><p data-ref-migration-note class="ref-storage-notice" role="status" hidden>${label('firstUnknown',l)}</p>
  <noscript><p class="notice">${label('nojs',l)}</p></noscript>
  <div class="ref-layout"><aside class="ref-sidebar"><h2 class="ref-route-heading">${label('guide',l)}</h2><details class="ref-route-details"><summary><span data-route-current>${label('lesson',l)} 1 / ${lessonSteps.length} · ${tr(stepTitle(initial))}</span><span class="ref-route-chevron" aria-hidden="true"></span></summary><nav aria-label="${label('guide',l)}"><ol>${nav}</ol></nav></details></aside><div class="ref-content">${sections}</div></div>
