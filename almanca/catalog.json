@@ -102,8 +102,9 @@
         "de": "Zahlen, Telefon und Adresse"
       },
       "level": "a1",
-      "status": "planned",
-      "genre": "Telefongespräch"
+      "status": "available",
+      "genre": "Telefongespräch",
+      "json": "reference/a1-u03.json"
     },
     {
       "id": "A1-04",
