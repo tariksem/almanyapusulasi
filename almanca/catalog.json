@@ -90,43 +90,7 @@
       },
       "level": "a1",
       "status": "available",
-      "legacy": {
-        "sourcePrefix": "A1-U02",
-        "steps": [
-          {
-            "id": "D01",
-            "role": "vocabulary",
-            "type": "lesson"
-          },
-          {
-            "id": "D02",
-            "role": "sounds",
-            "type": "lesson"
-          },
-          {
-            "id": "D03",
-            "role": "reading",
-            "type": "lesson"
-          },
-          {
-            "id": "COMM",
-            "role": "listening",
-            "type": "listening",
-            "practice": true
-          },
-          {
-            "id": "D04",
-            "role": "speaking",
-            "type": "lesson",
-            "practice": true
-          },
-          {
-            "id": "TEST",
-            "role": "test",
-            "type": "test"
-          }
-        ]
-      }
+      "json": "reference/a1-u02.json"
     },
     {
       "id": "A1-03",
