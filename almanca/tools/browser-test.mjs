@@ -58,8 +58,10 @@ const screenshotDir=process.env.ACADEMY_SCREENSHOTS;
 if(screenshotDir)fs.mkdirSync(screenshotDir,{recursive:true});
 function watch(page){page.on('pageerror',e=>errors.push(String(e)));}
 async function go(page,p){
- const response=await page.goto(origin+p,{waitUntil:'domcontentloaded'});
- assert.equal(response.status(),200,p);
+ const previous=new URL(page.url()),target=new URL(origin+p);
+ const response=await page.goto(target.href,{waitUntil:'domcontentloaded'});
+ if(response)assert.equal(response.status(),200,p);
+ else assert.equal(previous.origin+previous.pathname,target.origin+target.pathname,'Unexpected missing navigation response: '+p);
  await page.waitForFunction(()=>document.body.classList.contains('js-enabled'));
  await page.evaluate(()=>document.fonts.ready);
  await page.waitForFunction(()=>{ const img=document.querySelector('.site-header .site-brand-logo');return window.__apShellReady===true&&img?.complete&&img.naturalWidth>0&&document.documentElement.lang===document.body.dataset.locale; });
@@ -167,6 +169,7 @@ try{
   for(const lid of ['l01','l03','l05']){
    await go(page,unitPath('tr',reference)+'#'+lid);
    const lesson=reference.data.lessons.find(l=>l.id===lid), panel=page.locator('#'+lid);
+   await panel.waitFor({state:'visible'});
    assert.equal(await panel.locator('[data-ref-block]').count(),lesson.blocks.length);
    assert.equal(await panel.locator('.ref-first-win').count(),1);
    assert.equal(await panel.locator('.ref-integration [data-ref-check]').count(),lesson.checklist.length);
