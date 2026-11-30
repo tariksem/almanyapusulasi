@@ -49,9 +49,9 @@
         "de": "Guten Morgen am Morgen, Guten Tag tagsüber, Guten Abend am Abend. Beim Abschied formell Auf Wiedersehen, informell Tschüss/Bis morgen. Bitte dient als Bitte oder Dankantwort; Entschuldigung als Anrede oder Entschuldigung."
       },
       "why": {
-        "tr": "Wie geht es Ihnen? kalıbında Ihnen resmî Sie’nin yönelme biçimidir; kalıbı bütün öğrenin.",
-        "en": "Ihnen is the dative of formal Sie; learn the whole phrase.",
-        "de": "Ihnen ist der Dativ von Sie; lernen Sie die Wendung als Ganzes."
+        "tr": "Wie geht es Ihnen? kalıbını bir bütün olarak öğrenin; bu soruda Sie yerine Ihnen kullanılır.",
+        "en": "Learn Wie geht es Ihnen? as a whole; in this question use Ihnen rather than Sie.",
+        "de": "Lernen Sie Wie geht es Ihnen? als ganze Wendung; in dieser Frage steht Ihnen statt Sie."
       },
       "pitfalls": {
         "tr": "Guten Nacht ✗ → Gute Nacht (yatarken); Wie geht es Sie? ✗ → Wie geht es Ihnen?",
@@ -184,9 +184,9 @@
             "Auf Wiedersehen"
           ],
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "Sabah Guten Morgen, akşam Guten Abend, resmî vedada Auf Wiedersehen kullanılır; selam ile vedayı karıştırmayın.",
+            "en": "Use Guten Morgen in the morning, Guten Abend in the evening and Auf Wiedersehen for a formal goodbye; distinguish greetings from farewells.",
+            "de": "Am Morgen sagt man Guten Morgen, am Abend Guten Abend und beim formellen Abschied Auf Wiedersehen; verwechseln Sie Begrüßung nicht mit Abschied."
           },
           "options": [
             "Auf Wiedersehen",
@@ -221,9 +221,9 @@
           },
           "answer": "Guten Tag!",
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "Görevliyi gündüz Guten Tag! ile selamlarsınız; Tschüss bir vedadır, Guten Abend ise akşam selamıdır.",
+            "en": "Greet the official during the day with Guten Tag!; Tschüss is a farewell and Guten Abend is an evening greeting.",
+            "de": "Tagsüber begrüßen Sie die Amtsperson mit Guten Tag!; Tschüss ist ein Abschied, Guten Abend ein Abendgruß."
           },
           "options": [
             "Guten Abend!",
@@ -235,15 +235,15 @@
         {
           "type": "choice",
           "prompt": {
-            "tr": "D01: Merve kurstan ayrılırken ne söylüyor?",
-            "en": "D01: What does Merve say when leaving?",
-            "de": "D01: Was sagt Merve beim Abschied?"
+            "tr": "D01: Merve ile Jonas kurstan ayrılırken hangi ifadeyi kullanıyor?",
+            "en": "D01: Which expression do Merve and Jonas use when leaving the course?",
+            "de": "D01: Welche Wendung verwenden Merve und Jonas beim Abschied vom Kurs?"
           },
           "answer": "Bis morgen!",
           "feedback": {
-            "tr": "Kurstan sonra Merve ile Jonas “Bis morgen!” der.",
-            "en": "After the course, Merve and Jonas say “Bis morgen!”",
-            "de": "Nach dem Kurs sagen Merve und Jonas „Bis morgen!“."
+            "tr": "Merve ve Jonas kurstan ayrılırken Bis morgen! derler; Guten Morgen! kapıdaki ilk selamlarıdır.",
+            "en": "Merve and Jonas say Bis morgen! when leaving the course; Guten Morgen! is their first greeting at the door.",
+            "de": "Merve und Jonas sagen beim Abschied vom Kurs Bis morgen!; Guten Morgen! ist ihre Begrüßung an der Tür."
           },
           "options": [
             "Guten Morgen!",
@@ -256,15 +256,15 @@
         {
           "type": "truefalse",
           "prompt": {
-            "tr": "Sınıf kaydı: Aylin’in durumu iyi. Doğru mu?",
-            "en": "Class recording: Aylin is doing well. True?",
-            "de": "Kursaufnahme: Aylin geht es gut. Richtig?"
+            "tr": "Sınıf kaydını düşünün: Aylin iyi olduğunu söylüyor. Doğru mu, yanlış mı?",
+            "en": "Think of the classroom recording: Aylin says she is well. True or false?",
+            "de": "Denken Sie an die Aufnahme aus dem Kurs: Aylin sagt, dass es ihr gut geht. Richtig oder falsch?"
           },
           "answer": "Richtig",
           "feedback": {
-            "tr": "Aylin, Danke, gut diyor.",
-            "en": "Aylin says Danke, gut.",
-            "de": "Aylin sagt Danke, gut."
+            "tr": "Aylin Danke, gut diyerek iyi olduğunu söylüyor; Und Ihnen? kendi durumunu değil, karşısındakinin durumunu sorar.",
+            "en": "Aylin says Danke, gut to indicate that she is well; Und Ihnen? asks how the other person is, not how she herself is.",
+            "de": "Aylin sagt Danke, gut und meint damit, dass es ihr gut geht; mit Und Ihnen? fragt sie nach dem Befinden der anderen Person."
           },
           "options": [
             "Richtig",
@@ -284,9 +284,9 @@
             "Ihnen"
           ],
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "Resmî hâl hatır sorma kalıbı Wie geht es Ihnen? şeklindedir; boşluğa Sie değil Ihnen yazılır.",
+            "en": "The formal question is Wie geht es Ihnen?; fill the gap with Ihnen, not Sie.",
+            "de": "Die formelle Frage lautet Wie geht es Ihnen?; in die Lücke gehört Ihnen, nicht Sie."
           },
           "id": "l01-e05"
         },
@@ -299,9 +299,9 @@
           },
           "answer": "Danke, gut. Und Ihnen?",
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "Danke, gut. Und Ihnen? önce yanıtı, sonra karşı soruyu verir; Ihnen sözcüğünü Und’dan sonra yerleştirin.",
+            "en": "Danke, gut. Und Ihnen? gives the answer first and then asks back; put Ihnen after Und.",
+            "de": "Danke, gut. Und Ihnen? enthält zuerst die Antwort und dann die Rückfrage; setzen Sie Ihnen hinter Und."
           },
           "options": [
             "gut.",
@@ -320,9 +320,9 @@
           },
           "answer": "Bitte!",
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "Danke! bir teşekkür, Bitte! ise bu bağlamda “rica ederim” yanıtıdır; Tschüss bir veda kalıbıdır.",
+            "en": "Danke! expresses thanks and Bitte! means “you’re welcome” here; Tschüss is a farewell.",
+            "de": "Danke! drückt Dank aus, Bitte! ist hier die passende Erwiderung; Tschüss ist eine Abschiedsformel."
           },
           "options": [
             "Bitte!",
@@ -342,9 +342,9 @@
             "Guten Morgen"
           ],
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "D01’de Merve’nin ilk selamı Guten Morgen; vedadaki Bis morgen başka bir kalıptır.",
+            "en": "Merve's first greeting in D01 is Guten Morgen; Bis morgen at the end is a different expression.",
+            "de": "Merves erste Begrüßung in D01 lautet Guten Morgen; Bis morgen am Ende ist eine andere Wendung."
           },
           "audio": "old-d01",
           "id": "l01-e08"
@@ -352,17 +352,17 @@
         {
           "type": "translate",
           "prompt": {
-            "tr": "Çevirin: Görüşmek üzere. (resmî)",
-            "en": "Translate: Goodbye (formal).",
-            "de": "Formulieren Sie den formellen Abschied."
+            "tr": "Resmî bir görüşmeden ayrılırken “Görüşmek üzere” deyin.",
+            "en": "Say “Goodbye” when leaving a formal meeting.",
+            "de": "Verabschieden Sie sich formell von einer anderen Person."
           },
           "answer": [
             "Auf Wiedersehen"
           ],
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "Resmî görüşmek üzere ifadesi Auf Wiedersehen'dir; Guten Tag karşılaşmada söylenir, ayrılırken değil.",
+            "en": "The expected formal goodbye is Auf Wiedersehen; Guten Tag is a greeting, not a farewell.",
+            "de": "Die erwartete formelle Abschiedsformel lautet Auf Wiedersehen; Guten Tag sagt man zur Begrüßung, nicht zum Abschied."
           },
           "id": "l01-e09"
         }
@@ -420,9 +420,9 @@
         "de": "Ich bin Aylin oder Ich heiße Aylin. Wie heißen Sie? formell; Wie heißt du? informell. Das ist Herr Wolf. Er heißt Wolf. Das ist Frau Kaya. Sie heißt Kaya (sie = weibliche dritte Person)."
       },
       "why": {
-        "tr": "Almancada özne genellikle yazılır. Bildirme cümlesinde çekimli fiil ikinci konumdadır; Wie heißen Sie? sorusunda Wie birinci, fiil ikinci. Sie resmî hitapta büyük harfle yazılır.",
-        "en": "The subject is generally explicit. The finite verb occupies position two in statements and wh-questions. Formal Sie is capitalized.",
-        "de": "Das Subjekt steht normalerweise ausdrücklich da. Das finite Verb steht in Aussagen und W-Fragen an zweiter Stelle. Die Anrede Sie wird großgeschrieben."
+        "tr": "Ich heiße Aylin cümlesine bakın: önce ich (ben), sonra adı söyleyen heiße gelir; burada heiße, heißen fiilinin (adı olmak) ich ile kullanılan biçimidir. Wie heißen Sie? sorusunda Wie ilk, heißen ikinci sıradadır; resmî Sie büyük harfle yazılır.",
+        "en": "Look at Ich heiße Aylin: ich (I) comes first, then heiße, the form of the verb heißen (to be called) used with ich. In Wie heißen Sie?, Wie comes first and heißen second; formal Sie is capitalized.",
+        "de": "Betrachten Sie Ich heiße Aylin: Erst steht ich, dann heiße, die zu ich passende Form des Verbs heißen. In Wie heißen Sie? steht Wie zuerst und heißen an zweiter Stelle; die formelle Anrede Sie wird großgeschrieben."
       },
       "pitfalls": {
         "tr": "Ich heißen Ada ✗ → Ich heiße Ada. Ich Ada ✗ → Ich bin Ada. Herr/Frau + soyadı.",
@@ -530,15 +530,15 @@
         {
           "type": "match",
           "prompt": {
-            "tr": "Vorname neyi ifade eder?",
-            "en": "What is Vorname?",
-            "de": "Was ist ein Vorname?"
+            "tr": "D02: Kurs kaydındaki kişinin Vorname alanına hangi bilgi yazılır?",
+            "en": "D02: What goes in the person’s Vorname field in the registration recording?",
+            "de": "D02: Was wird im Kursanmeldegespräch in das Feld Vorname eingetragen?"
           },
           "answer": "Ada",
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Ada kişinin adı (Vorname), Demir soyadı (Nachname), Bonn ise kursun bulunduğu şehirdir.",
+            "en": "Ada is the given name (Vorname), Demir the surname (Nachname), and Bonn the city of the course.",
+            "de": "Ada ist der Vorname, Demir der Nachname und Bonn die Stadt, in der der Kurs stattfindet."
           },
           "options": [
             "Ada",
@@ -551,15 +551,15 @@
         {
           "type": "choice",
           "prompt": {
-            "tr": "D02: Ada hangi şehirde kursa gidiyor?",
-            "en": "D02: In which city does Ada attend a course?",
-            "de": "D02: In welcher Stadt besucht Ada einen Kurs?"
+            "tr": "D02: Ada’nın kursunun bulunduğu şehri seçin.",
+            "en": "D02: Choose the city where Ada attends the course.",
+            "de": "D02: Wählen Sie die Stadt, in der Ada den Kurs besucht."
           },
           "answer": "Bonn",
           "feedback": {
-            "tr": "Metinde Bonn söyleniyor.",
-            "en": "The recording says Bonn.",
-            "de": "In der Aufnahme heißt es Bonn."
+            "tr": "Kaydın başında Ada Demir’in Bonn’da kursa gittiği söyleniyor; başka şehirleri seçmeyin.",
+            "en": "The recording begins by saying that Ada Demir attends a course in Bonn; do not choose another city.",
+            "de": "Am Anfang der Aufnahme heißt es, dass Ada Demir einen Kurs in Bonn besucht; wählen Sie keine andere Stadt."
           },
           "options": [
             "Bonn",
@@ -580,9 +580,9 @@
             "bin"
           ],
           "feedback": {
-            "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-            "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-            "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+            "tr": "Ich (ben) ile sein sözcüğünün doğru biçimi bin'dir; Ich ist Ada değil Ich bin Ada denir.",
+            "en": "With ich (I), the correct form of sein is bin; say Ich bin Ada, not Ich ist Ada.",
+            "de": "Bei ich lautet die passende Form von sein bin; es heißt Ich bin Ada, nicht Ich ist Ada."
           },
           "id": "l02-e03"
         },
@@ -597,24 +597,24 @@
             "heißen"
           ],
           "feedback": {
-            "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-            "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-            "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+            "tr": "Resmî Sie ile Wie heißen Sie? denir; Wie heißt du? arkadaşça hitaptır.",
+            "en": "With formal Sie, ask Wie heißen Sie?; Wie heißt du? is informal.",
+            "de": "Mit der formellen Anrede Sie fragt man Wie heißen Sie?; Wie heißt du? ist informell."
           },
           "id": "l02-e04"
         },
         {
           "type": "choice",
           "prompt": {
-            "tr": "Arkadaş diyalogunda Nora kiminle konuşuyor?",
-            "en": "In the friendly dialogue, whom does Nora meet?",
-            "de": "Wen trifft Nora im freundschaftlichen Dialog?"
+            "tr": "Arkadaşça tanışmada Nora’nın karşısındaki kişi kim?",
+            "en": "Who is Nora speaking to in the informal introduction?",
+            "de": "Wer ist Noras Gesprächspartner beim informellen Kennenlernen?"
           },
           "answer": "Emre",
           "feedback": {
-            "tr": "Emre kendini tanıtıyor.",
-            "en": "Emre introduces himself.",
-            "de": "Emre stellt sich vor."
+            "tr": "Nora’nın karşısındaki kişi kendisini Ich heiße Emre diye tanıtıyor; Omar ve Jonas bu konuşmada yer almıyor.",
+            "en": "Nora's conversation partner introduces himself with Ich heiße Emre; Omar and Jonas are not in this conversation.",
+            "de": "Noras Gesprächspartner stellt sich mit Ich heiße Emre vor; Omar und Jonas kommen in diesem Gespräch nicht vor."
           },
           "options": [
             "Emre",
@@ -627,15 +627,15 @@
         {
           "type": "order",
           "prompt": {
-            "tr": "Cümleyi kurun: Bu Bay Wolf.",
-            "en": "Build: This is Mr Wolf.",
-            "de": "Bilden Sie den Satz: Das ist Herr Wolf."
+            "tr": "Verilen sözcüklerle Bay Wolf’u tanıtın.",
+            "en": "Introduce Mr Wolf using the given words.",
+            "de": "Stellen Sie Herrn Wolf mit den vorgegebenen Wörtern vor."
           },
           "answer": "Das ist Herr Wolf",
           "feedback": {
-            "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-            "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-            "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+            "tr": "Birini tanıtırken Das ist Herr Wolf deriz; Herr hitabı Wolf soyadından önce gelir.",
+            "en": "Introduce someone with Das ist Herr Wolf; Herr comes before the surname Wolf.",
+            "de": "Beim Vorstellen sagt man Das ist Herr Wolf; Herr steht vor dem Nachnamen Wolf."
           },
           "options": [
             "Wolf.",
@@ -656,9 +656,9 @@
             "Ich heiße Ada"
           ],
           "feedback": {
-            "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-            "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-            "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+            "tr": "Ich ile heißen, heiße olur; Ich heißen Ada yerine Ich heiße Ada yazın.",
+            "en": "With ich, heißen becomes heiße; write Ich heiße Ada rather than Ich heißen Ada.",
+            "de": "Bei ich wird heißen zu heiße; schreiben Sie Ich heiße Ada statt Ich heißen Ada."
           },
           "id": "l02-e07"
         },
@@ -671,9 +671,9 @@
           },
           "answer": "Freut mich auch!",
           "feedback": {
-            "tr": "Memnun olma ifadesine auch ile yanıt verilir.",
-            "en": "auch reciprocates the greeting.",
-            "de": "auch erwidert die Höflichkeit."
+            "tr": "Freut mich auch! memnuniyetinizi karşılıklı olarak belirtir; Ich wohne auch! tanışma ifadesine yanıt olmaz.",
+            "en": "Freut mich auch! expresses pleasure in return; Ich wohne auch! does not respond to that greeting.",
+            "de": "Freut mich auch! erwidert die Freude über das Kennenlernen; Ich wohne auch! passt nicht als Antwort."
           },
           "options": [
             "Freut mich auch!",
@@ -708,9 +708,9 @@
             }
           ],
           "feedback": {
-            "tr": "Modeli ve ölçütleri karşılaştırın.",
-            "en": "Compare the model and criteria.",
-            "de": "Vergleichen Sie Muster und Kriterien."
+            "tr": "Modeldeki gibi resmî bir selam, Ich heiße ile adınız ve Freut mich kullanarak tanışın; sadece adınızı söyleyip diğer iki adımı atlamayın.",
+            "en": "As in the model, introduce yourself with a formal greeting, your name using Ich heiße and Freut mich; do not omit the other two steps after giving your name.",
+            "de": "Stellen Sie sich wie im Muster mit einer formellen Begrüßung, dem Namen nach Ich heiße und Freut mich vor; lassen Sie die beiden anderen Schritte nicht aus."
           },
           "id": "l02-e09"
         }
@@ -763,19 +763,19 @@
         ]
       ],
       "explanation": {
-        "tr": "Woher kommen Sie? Ich komme aus der Türkei. Wo wohnen Sie? Ich wohne in Münster. Çoğu ülke artikelsizdir; die Türkei/die Schweiz/die Ukraine için aus der…, die USA (çoğul) için aus den USA. Yaşama yeri için in Deutschland, in der Türkei, in der Schweiz, in den USA. Şehirler artikelsizdir.",
-        "en": "Woher kommen Sie? Ich komme aus der Türkei. Wo wohnen Sie? Ich wohne in Münster. Most countries have no article; die Türkei/die Schweiz/die Ukraine use aus der, the plural die USA uses aus den. For residence: in Deutschland, in der Türkei, in der Schweiz, in den USA. Cities take no article.",
-        "de": "Woher kommen Sie? Ich komme aus der Türkei. Wo wohnen Sie? Ich wohne in Münster. Die meisten Länder ohne Artikel; die Türkei/die Schweiz/die Ukraine mit aus der, die USA (Plural) mit aus den. Wohnort: in Deutschland, in der Türkei, in der Schweiz, in den USA. Städte ohne Artikel."
+        "tr": "Woher kommen Sie? Ich komme aus der Türkei. Wo wohnen Sie? Ich wohne in Münster. Ülke adının önündeki die gibi sözcüklere artikel denir. Deutschland gibi çoğu ülke adı tek başına kullanılır: aus Deutschland. die Türkei, die Schweiz ve die Ukraine için aus der; die USA için aus den USA kullanın. Yaşadığınız yeri söylerken in Deutschland, in der Türkei, in der Schweiz, in den USA; şehirlerde in Münster gibi söyleyin.",
+        "en": "Woher kommen Sie? Ich komme aus der Türkei. Wo wohnen Sie? Ich wohne in Münster. A word before a country name, such as die, is called an article. Most country names such as Deutschland are used alone: aus Deutschland. Use aus der with die Türkei, die Schweiz and die Ukraine, and aus den USA for die USA. For residence say in Deutschland, in der Türkei, in der Schweiz, in den USA, or in Münster for a city.",
+        "de": "Woher kommen Sie? Ich komme aus der Türkei. Wo wohnen Sie? Ich wohne in Münster. Ein Wort vor dem Ländernamen wie die nennt man Artikel. Die meisten Ländernamen wie Deutschland stehen allein: aus Deutschland. Für die Ländernamen „die Türkei“, „die Schweiz“ und „die Ukraine“ verwenden Sie aus der, für „die USA“ aus den USA. Den Wohnort geben Sie mit in Deutschland, in der Türkei, in der Schweiz, in den USA oder bei Städten etwa in Münster an."
       },
       "why": {
-        "tr": "aus her zaman yönelme (Dativ) ister. Wo? ile sabit konumda in de Dativ alır. -e/-st/-en/-t sonları özneye göre değişir.",
-        "en": "aus always takes the dative. For stationary location (Wo?), in takes the dative too. Endings -e/-st/-en/-t depend on the subject.",
-        "de": "aus regiert den Dativ; in steht bei einer festen Ortsangabe (Wo?) ebenfalls mit Dativ. -e/-st/-en/-t richten sich nach dem Subjekt."
+        "tr": "die Türkei, nereden geldiğinizi söylerken aus der Türkei; nerede yaşadığınızı söylerken in der Türkei olur. kommen/wohnen biçimlerini tablodan kişiyle birlikte öğrenin: ich komme, du kommst, Sie kommen, er kommt.",
+        "en": "die Türkei becomes aus der Türkei when stating origin, and in der Türkei when stating residence. Learn the forms of kommen/wohnen from the table together with the person, for example ich komme, du kommst, Sie kommen, er kommt.",
+        "de": "die Türkei wird bei der Herkunft zu aus der Türkei, beim Wohnort zu in der Türkei. Lernen Sie die Formen von kommen/wohnen aus der Tabelle mit der jeweiligen Person, etwa ich komme, du kommst, Sie kommen, er kommt."
       },
       "pitfalls": {
-        "tr": "Ich komme von Türkei ✗ → Ich komme aus der Türkei. Ich wohne aus Münster ✗ → Ich wohne in Münster. Wie = nasıl/ad; Woher = köken; Wo = yer.",
-        "en": "Ich komme von Türkei ✗ → Ich komme aus der Türkei. Ich wohne aus Münster ✗ → Ich wohne in Münster. Wie = how/name; Woher = origin; Wo = location.",
-        "de": "Ich komme von Türkei ✗ → Ich komme aus der Türkei. Ich wohne aus Münster ✗ → Ich wohne in Münster. Wie = Art/Name; Woher = Herkunft; Wo = Ort."
+        "tr": "Ich komme von Türkei ✗ → Ich komme aus der Türkei. Ich wohne aus Münster ✗ → Ich wohne in Münster. Wie? = nasıl? (Wie heißen Sie?: Adınız nedir?); Woher? = nereden?; Wo? = nerede?",
+        "en": "Ich komme von Türkei ✗ → Ich komme aus der Türkei. Ich wohne aus Münster ✗ → Ich wohne in Münster. Wie? = how? (Wie heißen Sie?: What is your name?); Woher? = where from?; Wo? = where?",
+        "de": "Ich komme von Türkei ✗ → Ich komme aus der Türkei. Ich wohne aus Münster ✗ → Ich wohne in Münster. Wie? fragt nach der Art (z. B. Wie heißen Sie? nach dem Namen); Woher? nach der Herkunft; Wo? nach dem Ort."
       },
       "culture": {
         "tr": "Köken sorusu vatandaşlıkla aynı şey değildir; kişinin yanıtına saygı gösterin.",
@@ -1014,9 +1014,9 @@
             "Essen"
           ],
           "feedback": {
-            "tr": "Omar Münster’de, Nina Dortmund’da, Elena Essen’de yaşıyor.",
-            "en": "Omar lives in Münster, Nina in Dortmund and Elena in Essen.",
-            "de": "Omar wohnt in Münster, Nina in Dortmund und Elena in Essen."
+            "tr": "Omar Münster’de, Nina Dortmund’da, Elena Essen’de yaşıyor; geldikleri şehirleri yaşadıkları yerlerle karıştırmayın.",
+            "en": "Omar lives in Münster, Nina in Dortmund and Elena in Essen; do not confuse their places of origin with their current homes.",
+            "de": "Omar wohnt in Münster, Nina in Dortmund und Elena in Essen; verwechseln Sie Herkunftsorte nicht mit Wohnorten."
           },
           "options": [
             "Essen",
@@ -1034,15 +1034,15 @@
         {
           "type": "match",
           "prompt": {
-            "tr": "D03: Elena — köken ülkesi?",
-            "en": "D03: Elena — country of origin?",
-            "de": "D03: Elena — Herkunftsland?"
+            "tr": "D03: Elena’nın geldiği ülkeyi seçin.",
+            "en": "D03: Choose the country Elena comes from.",
+            "de": "D03: Wählen Sie Elenas Herkunftsland."
           },
           "answer": "Spanien",
           "feedback": {
-            "tr": "Elena Madrid’den, yani İspanya’dan geliyor.",
-            "en": "Elena comes from Madrid, Spain.",
-            "de": "Elena kommt aus Madrid in Spanien."
+            "tr": "Elena İspanya’nın (Spanien) Madrid şehrinden geliyor; Essen ise şu anda yaşadığı şehirdir.",
+            "en": "Elena comes from Madrid in Spain (Spanien); Essen is where she currently lives.",
+            "de": "Elena kommt aus Madrid in Spanien; Essen ist ihre jetzige Wohnstadt."
           },
           "options": [
             "Spanien",
@@ -1055,17 +1055,17 @@
         {
           "type": "short",
           "prompt": {
-            "tr": "D03: Nina nerede yaşıyor? (şehir)",
-            "en": "D03: Where does Nina live? (city)",
-            "de": "D03: Wo wohnt Nina? (Stadt)"
+            "tr": "D03: Nina’nın şu an yaşadığı şehrin adını yazın.",
+            "en": "D03: Write the name of the city where Nina lives now.",
+            "de": "D03: Schreiben Sie den Namen der Stadt, in der Nina jetzt wohnt."
           },
           "answer": [
             "Dortmund"
           ],
           "feedback": {
-            "tr": "Nina Leipzig’den geliyor, Dortmund’da yaşıyor.",
-            "en": "Nina comes from Leipzig but lives in Dortmund.",
-            "de": "Nina kommt aus Leipzig und wohnt in Dortmund."
+            "tr": "Nina Dortmund’da yaşıyor; Leipzig onun geldiği şehirdir.",
+            "en": "Nina lives in Dortmund; Leipzig is where she comes from.",
+            "de": "Nina wohnt in Dortmund; Leipzig ist ihre Herkunftsstadt."
           },
           "audio": "old-d03",
           "id": "l03-e03"
@@ -1081,9 +1081,9 @@
             "komme"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Ich ile kommen sözcüğü komme biçimini alır; Ich kommt veya Ich kommen yazmayın.",
+            "en": "With ich, kommen takes the form komme; do not write Ich kommt or Ich kommen.",
+            "de": "Bei ich lautet die Form von kommen komme; schreiben Sie nicht Ich kommt oder Ich kommen."
           },
           "id": "l03-e04"
         },
@@ -1098,24 +1098,24 @@
             "wohnen"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Resmî Sie ile wohnen kullanılır; Sie wohnt burada resmî siz hitabını karşılamaz.",
+            "en": "Use wohnen with formal Sie; Sie wohnt does not express the formal you in this context.",
+            "de": "Zur formellen Anrede Sie gehört wohnen; Sie wohnt drückt hier nicht die formelle Anrede aus."
           },
           "id": "l03-e05"
         },
         {
           "type": "choice",
           "prompt": {
-            "tr": "ABD’den geliyorum.",
-            "en": "I come from the USA.",
-            "de": "Wählen Sie den richtigen Satz."
+            "tr": "ABD’den geldiğinizi nasıl söylersiniz?",
+            "en": "How do you say that you come from the USA?",
+            "de": "Wie geben Sie die USA als Herkunftsland an?"
           },
           "answer": "Ich komme aus den USA.",
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Köken bildirirken aus den USA denir; bu kalıpta den yerine der kullanılmaz.",
+            "en": "Use aus den USA for origin; in this expression do not replace den with der.",
+            "de": "Bei der Herkunft heißt es aus den USA; verwenden Sie in dieser Wendung den statt der."
           },
           "options": [
             "Ich komme aus der USA.",
@@ -1133,9 +1133,9 @@
           },
           "answer": "Wo wohnen Sie?",
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Yaşanılan yeri sormak için Wo wohnen Sie? deriz; soru Wo ile başlar, Sie sonda kalır.",
+            "en": "Ask about residence with Wo wohnen Sie?; start with Wo and put Sie at the end.",
+            "de": "Nach dem Wohnort fragt man mit Wo wohnen Sie?; Wo steht am Anfang und Sie am Ende."
           },
           "options": [
             "Sie?",
@@ -1147,17 +1147,17 @@
         {
           "type": "translate",
           "prompt": {
-            "tr": "Türkiye’den geliyorum.",
-            "en": "I come from Türkiye.",
-            "de": "Formulieren Sie die Herkunft aus der Türkei."
+            "tr": "Kökeninizi belirtin: Türkiye’den geliyorum.",
+            "en": "State your origin: I come from Türkiye.",
+            "de": "Geben Sie die Türkei als Herkunftsland an."
           },
           "answer": [
             "Ich komme aus der Türkei"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Ich komme aus der Türkei köken bildirir; ülke adı die Türkei olduğu için bu kalıpta der sözcüğünü atlamayın.",
+            "en": "Ich komme aus der Türkei expresses origin; the country name is die Türkei, so do not omit der in this expression.",
+            "de": "Ich komme aus der Türkei nennt die Herkunft; der Ländername lautet die Türkei, lassen Sie deshalb der in dieser Wendung nicht weg."
           },
           "id": "l03-e08"
         },
@@ -1172,9 +1172,9 @@
             "Ich wohne in Köln"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Köln’de yaşamayı Ich wohne in Köln ile anlatırsınız; aus Köln bir yerden gelmeyi belirtir, ikameti değil.",
+            "en": "Ich wohne in Köln expresses living in Cologne; aus Köln marks origin, not residence.",
+            "de": "Mit Ich wohne in Köln geben Sie den Wohnort an; aus Köln bezeichnet die Herkunft, nicht den Wohnort."
           },
           "id": "l03-e09"
         }
@@ -1227,9 +1227,9 @@
         "de": "Ich spreche Türkisch und ein bisschen Deutsch. Sprechen Sie Deutsch? Wie bitte? Noch einmal, bitte. Langsamer, bitte. Ich verstehe nicht. Was bedeutet …? Diese Wendungen helfen bei Verständigungsproblemen."
       },
       "why": {
-        "tr": "sprechen’de du ve er/sie ile e → i değişir. Evet/hayır sorusunda çekimli fiil başa gelir: Sprechen Sie Deutsch?",
-        "en": "sprechen changes e to i for du and er/sie. A yes/no question starts with the finite verb: Sprechen Sie Deutsch?",
-        "de": "Bei sprechen wird e bei du und er/sie zu i. Entscheidungsfragen beginnen mit dem finiten Verb: Sprechen Sie Deutsch?"
+        "tr": "sprechen sözcüğünü kişiyle birlikte öğrenin: ich spreche, du sprichst, er/sie spricht; du ve er/sie biçimlerinde e yerine i gelir. Evet ya da hayır ile yanıtlanabilen bu soruda konuşmayı anlatan sözcük baştadır: Sprechen Sie Deutsch?",
+        "en": "Learn sprechen together with the person: ich spreche, du sprichst, er/sie spricht; e changes to i with du and er/sie. In this question that can be answered yes or no, the word for speaking comes first: Sprechen Sie Deutsch?",
+        "de": "Lernen Sie sprechen mit der jeweiligen Person: ich spreche, du sprichst, er/sie spricht; bei du und er/sie wird e zu i. In dieser Frage mit Ja- oder Nein-Antwort steht Sprechen am Anfang: Sprechen Sie Deutsch?"
       },
       "pitfalls": {
         "tr": "Ich bin Türkisch ✗ (dil için) → Ich spreche Türkisch. Ich sprechen ✗ → Ich spreche. Daha yavaş: Langsamer, bitte.",
@@ -1328,15 +1328,15 @@
         {
           "type": "choice",
           "prompt": {
-            "tr": "Telefon: Ayşe ne istiyor?",
-            "en": "Phone: What does Ayşe ask for?",
-            "de": "Telefon: Worum bittet Ayşe?"
+            "tr": "Telefon görüşmesinde Ayşe hangi ricada bulunuyor?",
+            "en": "What does Ayşe ask for during the phone call?",
+            "de": "Worum bittet Ayşe im Telefonat?"
           },
           "answer": "Noch einmal, bitte.",
           "feedback": {
-            "tr": "Ayşe “Noch einmal, bitte.” diyerek tekrar istiyor.",
-            "en": "Ayşe says “Noch einmal, bitte.” to request repetition.",
-            "de": "Ayşe bittet mit „Noch einmal, bitte.“ um Wiederholung."
+            "tr": "Ayşe telefonda „Noch einmal, bitte“ diyerek tekrar istiyor; Auf Wiedersehen bir veda ifadesidir.",
+            "en": "Ayşe says “Noch einmal, bitte” on the phone to request repetition; Auf Wiedersehen is a farewell.",
+            "de": "Ayşe bittet am Telefon mit „Noch einmal, bitte“ um Wiederholung; Auf Wiedersehen ist eine Abschiedsformel."
           },
           "options": [
             "Noch einmal, bitte.",
@@ -1349,17 +1349,17 @@
         {
           "type": "short",
           "prompt": {
-            "tr": "Telefon: Ayşe hangi şehirde yaşıyor?",
-            "en": "Phone: where does Ayşe live?",
-            "de": "Telefon: Wo wohnt Ayşe?"
+            "tr": "Telefon görüşmesinden Ayşe’nin yaşadığı şehrin adını yazın.",
+            "en": "Write the name of Ayşe’s city of residence from the phone call.",
+            "de": "Schreiben Sie den Namen von Ayşes Wohnstadt aus dem Telefonat."
           },
           "answer": [
             "Berlin"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Ayşe Ich wohne in Berlin diyerek yaşadığı şehri söylüyor; Türkiye onun geldiği ülkedir, yaşadığı şehir değil.",
+            "en": "Ayşe says Ich wohne in Berlin to name her city of residence; Türkiye is her country of origin, not her city.",
+            "de": "Ayşe nennt mit Ich wohne in Berlin ihren Wohnort; die Türkei ist ihr Herkunftsland, nicht ihre Wohnstadt."
           },
           "audio": "phone",
           "id": "l04-e02"
@@ -1373,9 +1373,9 @@
           },
           "answer": "Falsch",
           "feedback": {
-            "tr": "Mein Deutsch ist noch nicht so gut diyor.",
-            "en": "She says Mein Deutsch ist noch nicht so gut.",
-            "de": "Sie sagt: Mein Deutsch ist noch nicht so gut."
+            "tr": "Mina Mein Deutsch ist noch nicht so gut diyor; nicht sözcüğü nedeniyle Almancasının çok iyi olduğu iddiası yanlış.",
+            "en": "Mina says Mein Deutsch ist noch nicht so gut; nicht indicates that the claim about her German being very good is false.",
+            "de": "Mina sagt Mein Deutsch ist noch nicht so gut; wegen nicht ist die Aussage, ihr Deutsch sei sehr gut, falsch."
           },
           "options": [
             "Richtig",
@@ -1387,9 +1387,9 @@
         {
           "type": "choice",
           "prompt": {
-            "tr": "COMM: Konuşmanın ana fikri nedir?",
-            "en": "COMM: What is the main idea?",
-            "de": "COMM: Was ist der Kerngedanke?"
+            "tr": "COMM: İki kursiyerin konuşmasını en iyi hangi seçenek anlatıyor?",
+            "en": "COMM: Which option best describes the two course members’ conversation?",
+            "de": "COMM: Welche Antwort beschreibt das Gespräch der beiden Kursteilnehmer am besten?"
           },
           "answer": {
             "tr": "İki kursiyer tanışıp birbirine yardım ediyor.",
@@ -1397,9 +1397,9 @@
             "de": "Zwei Kursteilnehmer lernen sich kennen und helfen einander."
           },
           "feedback": {
-            "tr": "Jonas yavaş konuşmayı ve birlikte çalışmayı öneriyor.",
-            "en": "Jonas offers to speak slowly and practise together.",
-            "de": "Jonas bietet langsames Sprechen und gemeinsames Üben an."
+            "tr": "Mina ve Jonas kursta tanışıp birlikte çalışmayı konuşuyor; konuşma iş görüşmesi veya form teslimi hakkında değil.",
+            "en": "Mina and Jonas meet in class and discuss practising together; the conversation is not about a job interview or submitting a form.",
+            "de": "Mina und Jonas lernen sich im Kurs kennen und sprechen über gemeinsames Üben; es geht weder um ein Bewerbungsgespräch noch um eine Formularabgabe."
           },
           "options": [
             {
@@ -1432,9 +1432,9 @@
             "spreche"
           ],
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "Ich ile sprechen sözcüğü spreche olur; Ich sprechen Türkisch yerine Ich spreche Türkisch yazın.",
+            "en": "With ich, sprechen becomes spreche; write Ich spreche Türkisch rather than Ich sprechen Türkisch.",
+            "de": "Bei ich wird sprechen zu spreche; schreiben Sie Ich spreche Türkisch statt Ich sprechen Türkisch."
           },
           "id": "l04-e05"
         },
@@ -1449,9 +1449,9 @@
             "sprichst"
           ],
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "Arkadaşça du ile sprechen, sprichst olur; sprechst yazmayın.",
+            "en": "With informal du, sprechen becomes sprichst; do not write sprechst.",
+            "de": "Bei der informellen Anrede du wird sprechen zu sprichst; schreiben Sie nicht sprechst."
           },
           "id": "l04-e06"
         },
@@ -1467,9 +1467,9 @@
             "Noch einmal, bitte"
           ],
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "Ayşe'nin tekrar istemek için söylediği kalıp Noch einmal, bitte; Langsamer, bitte başka bir istektir.",
+            "en": "Ayşe requests repetition with Noch einmal, bitte; Langsamer, bitte is a different request.",
+            "de": "Ayşe bittet mit Noch einmal, bitte um Wiederholung; Langsamer, bitte ist eine andere Bitte."
           },
           "audio": "phone",
           "id": "l04-e07"
@@ -1477,35 +1477,35 @@
         {
           "type": "translate",
           "prompt": {
-            "tr": "Çevirin: Anlamıyorum.",
-            "en": "Translate: I do not understand.",
-            "de": "Formulieren Sie, dass Sie nicht verstehen."
+            "tr": "Anlamadığınızı belirtin: Anlamıyorum.",
+            "en": "Say that you do not understand: I do not understand.",
+            "de": "Sagen Sie, dass Sie etwas nicht verstehen."
           },
           "answer": [
             "Ich verstehe nicht"
           ],
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "Ich verstehe nicht kalıbı anlamadığınızı söyler; nicht sözcüğünü atarsanız olumsuz anlam kaybolur.",
+            "en": "Ich verstehe nicht says that you do not understand; omitting nicht removes the negation.",
+            "de": "Ich verstehe nicht drückt aus, dass Sie etwas nicht verstehen; ohne nicht fehlt die Verneinung."
           },
           "id": "l04-e08"
         },
         {
           "type": "translate",
           "prompt": {
-            "tr": "Çevirin: Daha yavaş, lütfen.",
-            "en": "Translate: more slowly, please.",
-            "de": "Bitten Sie um langsameres Sprechen."
+            "tr": "Karşınızdakinden daha yavaş konuşmasını rica edin: Daha yavaş, lütfen.",
+            "en": "Ask the other person to speak more slowly: More slowly, please.",
+            "de": "Bitten Sie Ihr Gegenüber, langsamer zu sprechen."
           },
           "answer": [
             "Langsamer bitte",
             "Langsamer, bitte"
           ],
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "„Langsamer, bitte“ konuşma hızının düşmesini ister; Noch einmal, bitte ise tekrar etme isteğidir.",
+            "en": "“Langsamer, bitte” asks for slower speech; Noch einmal, bitte asks for repetition.",
+            "de": "„Langsamer, bitte“ bittet um langsameres Sprechen; Noch einmal, bitte bittet um Wiederholung."
           },
           "id": "l04-e09"
         }
@@ -1557,19 +1557,19 @@
         ]
       ],
       "explanation": {
-        "tr": "Formda alan adı ve kısa yanıt yeterli. Staatsangehörigkeit vatandaşlıktır, ülke veya ana dille karıştırmayın. Randevuda Guten Tag, Ich heiße …, Ich habe einen Termin. E-posta: Sehr geehrte Frau Keller, (virgülden sonra yeni satır küçük harfle); Mit freundlichen Grüßen (sonunda virgül yok).",
-        "en": "Forms need short field values. Staatsangehörigkeit is citizenship, not country of origin or language. At reception: Guten Tag, Ich heiße …, Ich habe einen Termin. Email: Sehr geehrte Frau Keller, (after comma, next line lower case); Mit freundlichen Grüßen (no comma).",
-        "de": "Im Formular genügen kurze Angaben. Staatsangehörigkeit ist nicht Herkunft oder Muttersprache. Am Empfang: Guten Tag, Ich heiße …, Ich habe einen Termin. E-Mail: Sehr geehrte Frau Keller, (nach Komma klein weiter); Mit freundlichen Grüßen (ohne Komma)."
+        "tr": "Formda her alana kısa bilgi yazın. Staatsangehörigkeit vatandaşlıktır; geldiğiniz ülke veya ana dilinizle karıştırmayın. Randevuda Guten Tag, Ich heiße …, Ich habe einen Termin. E-postada Sehr geehrte Frau Keller, hitabından sonra yeni satırda ich heiße … küçük i ile başlar; Mit freundlichen Grüßen sonunda virgül kullanılmaz.",
+        "en": "Enter short information in each form field. Staatsangehörigkeit is citizenship; do not confuse it with your country of origin or native language. At reception: Guten Tag, Ich heiße …, Ich habe einen Termin. In an email, after Sehr geehrte Frau Keller, start the next line with ich heiße … using a lower-case i; omit a comma after Mit freundlichen Grüßen.",
+        "de": "Tragen Sie kurze Angaben in die Formularfelder ein. Staatsangehörigkeit bezeichnet nicht Herkunft oder Muttersprache. Am Empfang: Guten Tag, Ich heiße …, Ich habe einen Termin. Nach der E-Mail-Anrede Sehr geehrte Frau Keller, beginnt die nächste Zeile mit ich heiße … mit kleinem i; nach Mit freundlichen Grüßen steht kein Komma."
       },
       "why": {
-        "tr": "Alanlara isim/yer yazılır; tam cümle şart değil. E-postada özne + çekimli fiil: ich heiße, ich wohne. Staatsangehörigkeit sıfat olarak küçük, dil adı isim olarak büyük yazılır.",
-        "en": "Fields take short names/places. In email, subject + finite verb: ich heiße, ich wohne. Nationality adjectives are lowercase; language nouns capitalized.",
-        "de": "Felder enthalten kurze Angaben. In E-Mails: Subjekt + finites Verb. Staatsangehörigkeit als Adjektiv klein, substantivierte Sprachen groß."
+        "tr": "Formda Sara, Bonn gibi kısa bilgiler yeterli; tam cümle gerekmez. E-postada ich heiße, ich wohne gibi kalıplar kullanın. Bu form örneğinde vatandaşlık ägyptisch küçük harfle, ana dil Arabisch büyük harfle yazılır.",
+        "en": "Short entries such as Sara or Bonn are enough in a form; a complete sentence is not required. Use phrases such as ich heiße and ich wohne in your email. In this form example, the citizenship entry ägyptisch starts with a lower-case letter, while the native language Arabisch starts with a capital.",
+        "de": "Im Formular genügen kurze Angaben wie Sara oder Bonn; ein vollständiger Satz ist nicht nötig. Verwenden Sie in der E-Mail Wendungen wie ich heiße und ich wohne. In diesem Formularbeispiel wird die Staatsangehörigkeit ägyptisch klein und die Muttersprache Arabisch großgeschrieben."
       },
       "pitfalls": {
-        "tr": "Vorname ve Nachname ters yazmayın. Geburtsort ≠ Wohnort. Sehr geehrte Herr ✗ → Sehr geehrter Herr; Sehr geehrte Frau.",
-        "en": "Do not reverse Vorname and Nachname; birthplace ≠ residence. Sehr geehrte Herr ✗ → Sehr geehrter Herr; Sehr geehrte Frau.",
-        "de": "Vorname und Nachname nicht vertauschen. Geburtsort ≠ Wohnort. Sehr geehrte Herr ✗ → Sehr geehrter Herr; Sehr geehrte Frau."
+        "tr": "Vorname (ad) ile Nachname (soyad) alanlarını ters yazmayın. Geburtsort (doğum yeri) ile Wohnort (yaşanılan yer) aynı bilgi değildir. Sehr geehrte Herr ✗ → Sehr geehrter Herr; Sehr geehrte Frau.",
+        "en": "Do not swap Vorname (given name) and Nachname (surname). Geburtsort (birthplace) and Wohnort (place of residence) are different information. Sehr geehrte Herr ✗ → Sehr geehrter Herr; Sehr geehrte Frau.",
+        "de": "Vertauschen Sie Vorname und Nachname nicht. Geburtsort und Wohnort sind unterschiedliche Angaben. Sehr geehrte Herr ✗ → Sehr geehrter Herr; Sehr geehrte Frau."
       },
       "culture": {
         "tr": "Form gerçek kimlik bilgisi isteyebilir; bu alıştırmada kurgusal bilgiler kullanın. Resmî e-postada Sie kullanılır; hitap soyadla.",
@@ -1658,17 +1658,17 @@
         {
           "type": "form",
           "prompt": {
-            "tr": "Form kaydı: Vorname",
-            "en": "Form recording: Vorname",
-            "de": "Formularaufnahme: Vorname"
+            "tr": "Form kaydında Vorname alanına ne yazılır?",
+            "en": "What goes in the Vorname field in the form recording?",
+            "de": "Was gehört nach der Formularaufnahme ins Feld Vorname?"
           },
           "answer": [
             "Sara"
           ],
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Form kaydında Sara Mein Vorname ist Sara diyor; soyadı Ali'yi bu alana yazmayın.",
+            "en": "In the form recording, Sara says Mein Vorname ist Sara; do not enter her surname Ali in this field.",
+            "de": "In der Formularaufnahme sagt Sara Mein Vorname ist Sara; tragen Sie nicht den Nachnamen Ali in dieses Feld ein."
           },
           "audio": "form",
           "id": "l05-e01"
@@ -1676,17 +1676,17 @@
         {
           "type": "form",
           "prompt": {
-            "tr": "Form kaydı: Nachname",
-            "en": "Form recording: Nachname",
-            "de": "Formularaufnahme: Nachname"
+            "tr": "Kayıttan Nachname bilgisini yazın.",
+            "en": "Write the Nachname information from the recording.",
+            "de": "Tragen Sie den Nachnamen aus der Aufnahme ein."
           },
           "answer": [
             "Ali"
           ],
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Sara Mein Nachname ist Ali diyor; bu alanda ad değil soyad isteniyor.",
+            "en": "Sara says Mein Nachname ist Ali; this field asks for the surname, not the given name.",
+            "de": "Sara sagt Mein Nachname ist Ali; gefragt ist hier der Nachname, nicht der Vorname."
           },
           "audio": "form",
           "id": "l05-e02"
@@ -1694,18 +1694,18 @@
         {
           "type": "form",
           "prompt": {
-            "tr": "Form kaydı: Geburtsort",
-            "en": "Form recording: Geburtsort",
-            "de": "Formularaufnahme: Geburtsort"
+            "tr": "Formdaki Geburtsort alanını kayda göre doldurun.",
+            "en": "Complete the Geburtsort field using the recording.",
+            "de": "Füllen Sie anhand der Aufnahme das Feld Geburtsort aus."
           },
           "answer": [
             "Kairo",
             "Cairo"
           ],
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Sara’nın doğum yeri Kairo (Cairo da kabul edilir), Bonn ise şu anda yaşadığı şehirdir.",
+            "en": "Sara’s birthplace is Kairo (Cairo is also accepted), whereas Bonn is where she currently lives.",
+            "de": "Saras Geburtsort ist Kairo (Cairo wird ebenfalls akzeptiert), während Bonn ihr jetziger Wohnort ist."
           },
           "audio": "form",
           "id": "l05-e03"
@@ -1713,17 +1713,17 @@
         {
           "type": "form",
           "prompt": {
-            "tr": "Form kaydı: Wohnort",
-            "en": "Form recording: Wohnort",
-            "de": "Formularaufnahme: Wohnort"
+            "tr": "Şimdi Wohnort alanına gereken bilgiyi yazın.",
+            "en": "Now enter the information needed for the Wohnort field.",
+            "de": "Tragen Sie nun die Angabe zum Wohnort ein."
           },
           "answer": [
             "Bonn"
           ],
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Sara Ich wohne in Bonn diyor; doğum yeri Kairo ile ikamet yeri Bonn'u karıştırmayın.",
+            "en": "Sara says Ich wohne in Bonn; do not confuse her birthplace Kairo with her residence Bonn.",
+            "de": "Sara sagt Ich wohne in Bonn; verwechseln Sie ihren Geburtsort Kairo nicht mit ihrem Wohnort Bonn."
           },
           "audio": "form",
           "id": "l05-e04"
@@ -1731,17 +1731,17 @@
         {
           "type": "form",
           "prompt": {
-            "tr": "Form kaydı: Staatsangehörigkeit",
-            "en": "Form recording: Staatsangehörigkeit",
-            "de": "Formularaufnahme: Staatsangehörigkeit"
+            "tr": "Kayıttaki Staatsangehörigkeit bilgisini belirtin.",
+            "en": "Give the Staatsangehörigkeit information from the recording.",
+            "de": "Geben Sie die Staatsangehörigkeit aus der Aufnahme an."
           },
           "answer": [
             "ägyptisch"
           ],
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Sara vatandaşlık sorusuna ägyptisch yanıtını veriyor; Arabisch ise ana dilidir.",
+            "en": "Sara answers ägyptisch to the nationality question; Arabisch is her native language.",
+            "de": "Sara beantwortet die Frage nach der Staatsangehörigkeit mit ägyptisch; Arabisch ist ihre Muttersprache."
           },
           "audio": "form",
           "id": "l05-e05"
@@ -1749,17 +1749,17 @@
         {
           "type": "form",
           "prompt": {
-            "tr": "Form kaydı: Muttersprache",
-            "en": "Form recording: Muttersprache",
-            "de": "Formularaufnahme: Muttersprache"
+            "tr": "Son olarak formun Muttersprache alanını kayda göre doldurun.",
+            "en": "Finally, complete the Muttersprache field using the recording.",
+            "de": "Füllen Sie zuletzt anhand der Aufnahme das Feld Muttersprache aus."
           },
           "answer": [
             "Arabisch"
           ],
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Muttersprache sorusunun yanıtı Arabisch'tir; Sara'nın biraz Almanca konuşması ana dilini değiştirmez.",
+            "en": "The answer to the Muttersprache question is Arabisch; the fact that Sara speaks some German does not change her native language.",
+            "de": "Die Antwort auf die Frage nach der Muttersprache lautet Arabisch; dass Sara etwas Deutsch spricht, ändert ihre Muttersprache nicht."
           },
           "audio": "form",
           "id": "l05-e06"
@@ -1773,9 +1773,9 @@
           },
           "answer": "Sie schreibt eine E-Mail.",
           "feedback": {
-            "tr": "Ich schreibe Ihnen eine E-Mail diyor.",
-            "en": "She says Ich schreibe Ihnen eine E-Mail.",
-            "de": "Sie sagt: Ich schreibe Ihnen eine E-Mail."
+            "tr": "Ayşe Ich schreibe Ihnen eine E-Mail diyor; form dolduracağını veya tekrar arayacağını söylemiyor.",
+            "en": "Ayşe says Ich schreibe Ihnen eine E-Mail; she does not say she will fill in a form or call again.",
+            "de": "Ayşe sagt Ich schreibe Ihnen eine E-Mail; sie sagt nicht, dass sie ein Formular ausfüllt oder nochmals anruft."
           },
           "options": [
             "Sie schreibt eine E-Mail.",
@@ -1794,9 +1794,9 @@
           },
           "answer": "Sehr geehrte Frau Keller,",
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "„Sehr geehrte Frau Keller,“ resmî e-posta hitabıdır; Hallo daha samimi, Tschüss ise vedadır.",
+            "en": "“Sehr geehrte Frau Keller,” is a formal email salutation; Hallo is less formal and Tschüss a farewell.",
+            "de": "„Sehr geehrte Frau Keller,“ ist eine formelle E-Mail-Anrede; Hallo ist weniger formell und Tschüss ein Abschied."
           },
           "options": [
             "Hallo Frau Keller!",
@@ -1831,9 +1831,9 @@
             }
           ],
           "feedback": {
-            "tr": "Modeli ve ölçütleri karşılaştırın.",
-            "en": "Compare the model and criteria.",
-            "de": "Vergleichen Sie Muster und Kriterien."
+            "tr": "Modeldeki gibi resmî hitap, kurgusal ad ve tanışma bilgileriyle yazıp Mit freundlichen Grüßen ile bitirin; kişisel gerçek bilgilerinizi kullanmayın.",
+            "en": "As in the model, use a formal salutation, fictional name and introductory details, then close with Mit freundlichen Grüßen; do not use real personal data.",
+            "de": "Schreiben Sie wie im Muster mit formeller Anrede, erfundenem Namen und Angaben zur Vorstellung und schließen Sie mit Mit freundlichen Grüßen; verwenden Sie keine echten persönlichen Daten."
           },
           "id": "l05-e09"
         }
@@ -1897,14 +1897,14 @@
         ]
       ],
       "explanation": {
-        "tr": "Selam → ad → köken → şehir → dil → anlamadığınızda rica → teşekkür ve veda. Bilgilerinizi kısa cümlelerle aktarın. Almanca ve diğer dil adları bu kullanımlarda artikelsizdir; ülke ve şehir adları özel ad olduğundan normal bir çoğul gösterilmez (USA zaten çoğuldur).",
-        "en": "Greeting → name → origin → city → language → request if needed → thanks and farewell. Use short sentences. Language names take no article in these uses; countries and cities are proper names and have no ordinary plural (USA is already plural).",
-        "de": "Begrüßung → Name → Herkunft → Wohnort → Sprache → Rückfrage → Dank und Abschied. Verwenden Sie kurze Sätze. Sprachnamen stehen hier ohne Artikel; Länder- und Städtenamen sind Eigennamen ohne gewöhnlichen Plural (USA steht bereits im Plural)."
+        "tr": "Selam → ad → köken → şehir → dil → anlamadığınızda rica → teşekkür ve veda. Bilgilerinizi kısa cümlelerle aktarın. Ich spreche Deutsch örneğinde dil adının önüne der, die veya das gelmez. Ülke ve şehir adlarını burada oldukları gibi kullanın; örneğin Münster, Deutschland, die USA.",
+        "en": "Greeting → name → origin → city → language → request if needed → thanks and farewell. Use short sentences. In Ich spreche Deutsch, no der, die or das comes before the language name. In these examples, use country and city names as shown: Münster, Deutschland, die USA.",
+        "de": "Begrüßung → Name → Herkunft → Wohnort → Sprache → Rückfrage → Dank und Abschied. Verwenden Sie kurze Sätze. In Ich spreche Deutsch steht kein der, die oder das vor dem Sprachnamen. Verwenden Sie Länder- und Städtenamen in diesen Beispielen wie angegeben: Münster, Deutschland, die USA."
       },
       "why": {
-        "tr": "Bildirme cümlesinde fiil ikinci, W-sorusunda W sözcüğünden sonra, evet/hayır sorusunda baştadır.",
-        "en": "Finite verb second in a statement, after the wh-word in a wh-question, first in a yes/no question.",
-        "de": "Verb an zweiter Stelle im Aussagesatz und in W-Fragen, an erster Stelle in Entscheidungsfragen."
+        "tr": "Tablodaki üç sıralamayı karşılaştırın: Ich heiße … cümlesinde heiße ikinci sırada; Wie heißen Sie? sorusunda heißen, Wie’den sonra; Sprechen Sie Deutsch? gibi evet/hayır sorularında Sprechen baştadır.",
+        "en": "Compare three word orders in the table: in Ich heiße …, heiße comes second; in Wie heißen Sie?, heißen follows Wie; in a yes/no question such as Sprechen Sie Deutsch?, Sprechen comes first.",
+        "de": "Vergleichen Sie die drei Satzstellungen in der Tabelle: In Ich heiße … steht heiße an zweiter Stelle, in Wie heißen Sie? folgt heißen auf Wie, und in einer Frage mit Ja- oder Nein-Antwort wie Sprechen Sie Deutsch? steht Sprechen am Anfang."
       },
       "pitfalls": {
         "tr": "Ich aus Marokko komme ✗ → Ich komme aus Marokko. Sie heißen wie? yerine başlangıç kalıbı Wie heißen Sie?",
@@ -1958,9 +1958,9 @@
           },
           "answer": "Marokko",
           "feedback": {
-            "tr": "Samir, Ich komme aus Marokko diyor.",
-            "en": "Samir says Ich komme aus Marokko.",
-            "de": "Samir sagt Ich komme aus Marokko."
+            "tr": "Samir Ich komme aus Marokko diyor; Polen, Mila'nın geldiği ülkedir.",
+            "en": "Samir says Ich komme aus Marokko; Polen is the country Mila comes from.",
+            "de": "Samir sagt Ich komme aus Marokko; Polen ist Milas Herkunftsland."
           },
           "options": [
             "Polen",
@@ -1973,17 +1973,17 @@
         {
           "type": "short",
           "prompt": {
-            "tr": "D04: Samir nerede yaşıyor?",
-            "en": "D04: Where does Samir live?",
-            "de": "D04: Wo wohnt Samir?"
+            "tr": "D04: Samir’in şimdiki ikamet yerini şehir adıyla yazın.",
+            "en": "D04: Write the city where Samir lives now.",
+            "de": "D04: Schreiben Sie Samirs jetzigen Wohnort als Stadtnamen."
           },
           "answer": [
             "Düsseldorf"
           ],
           "feedback": {
-            "tr": "Samir şu anda Düsseldorf’ta yaşıyor.",
-            "en": "Samir now lives in Düsseldorf.",
-            "de": "Samir wohnt jetzt in Düsseldorf."
+            "tr": "Samir şu anda Düsseldorf’ta yaşıyor; Marokko onun geldiği ülkedir.",
+            "en": "Samir now lives in Düsseldorf; Marokko is his country of origin.",
+            "de": "Samir wohnt jetzt in Düsseldorf; Marokko ist sein Herkunftsland."
           },
           "audio": "old-d04",
           "id": "l06-e02"
@@ -1997,9 +1997,9 @@
           },
           "answer": "Richtig",
           "feedback": {
-            "tr": "Mila kommt aus Polen deniyor.",
-            "en": "The recording says Mila kommt aus Polen.",
-            "de": "Es heißt: Mila kommt aus Polen."
+            "tr": "Kayıtta Mila kommt aus Polen denildiği için ifade doğru; Marokko Samir'in ülkesidir.",
+            "en": "The statement is true because the recording says Mila kommt aus Polen; Marokko is Samir's country of origin.",
+            "de": "Die Aussage stimmt, denn in der Aufnahme heißt es Mila kommt aus Polen; Marokko ist Samirs Herkunftsland."
           },
           "options": [
             "Falsch",
@@ -2017,9 +2017,9 @@
           },
           "answer": "Ich heiße Samir Haddad.",
           "feedback": {
-            "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-            "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-            "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+            "tr": "Wie heißen Sie? adınızı sorar, bu yüzden Ich heiße Samir Haddad doğru yanıttır; ikamet veya dil bilgisi sorulmuyor.",
+            "en": "Wie heißen Sie? asks for your name, so Ich heiße Samir Haddad is the correct reply; it does not ask about residence or language.",
+            "de": "Wie heißen Sie? fragt nach dem Namen, daher passt Ich heiße Samir Haddad; Wohnort oder Sprache werden nicht erfragt."
           },
           "options": [
             "Ich wohne in Düsseldorf.",
@@ -2031,15 +2031,15 @@
         {
           "type": "order",
           "prompt": {
-            "tr": "Dili konuştuğunuzu ifade edin.",
-            "en": "Express which language you speak.",
-            "de": "Bilden Sie die Aussage zur Sprache."
+            "tr": "Verilen sözcükleri sıralayarak hangi dili konuştuğunuzu belirtin.",
+            "en": "Arrange the given words to state which language you speak.",
+            "de": "Ordnen Sie die vorgegebenen Wörter zu einer Aussage darüber, welche Sprache Sie sprechen."
           },
           "answer": "Ich spreche Türkisch",
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "Ich spreche Türkisch sıralamasında Ich başta, spreche ikinci sırada, Türkisch sonda yer alır; burada Ich Türkisch spreche yazmayın.",
+            "en": "In Ich spreche Türkisch, Ich comes first, spreche second and Türkisch last; do not write Ich Türkisch spreche here.",
+            "de": "In Ich spreche Türkisch steht Ich am Anfang, spreche an zweiter Stelle und Türkisch am Ende; schreiben Sie hier nicht Ich Türkisch spreche."
           },
           "options": [
             "Türkisch.",
@@ -2059,9 +2059,9 @@
             "Ich wohne in Bonn"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Bonn’da yaşıyorum ifadesi Ich wohne in Bonn şeklindedir; aus Bonn ise köken bildirir.",
+            "en": "Ich wohne in Bonn means I live in Bonn; aus Bonn instead indicates origin.",
+            "de": "Ich wohne in Bonn gibt den Wohnort Bonn an; aus Bonn bezeichnet dagegen die Herkunft."
           },
           "id": "l06-e06"
         },
@@ -2076,9 +2076,9 @@
             "Ich spreche Türkisch"
           ],
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "Bir dil konuştuğunuzu söylemek için Ich spreche Türkisch kullanın; Ich bin Türkisch bu anlamı vermez.",
+            "en": "Use Ich spreche Türkisch to say that you speak Turkish; Ich bin Türkisch does not express that meaning.",
+            "de": "Wenn Sie sagen möchten, dass Sie Türkisch sprechen, verwenden Sie Ich spreche Türkisch; Ich bin Türkisch drückt das nicht aus."
           },
           "id": "l06-e07"
         },
@@ -2091,9 +2091,9 @@
           },
           "answer": "Langsamer, bitte.",
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "„Langsamer, bitte“ görevlinin daha yavaş konuşmasını isteyen uygun bir ricadır; Freut mich tanışma ifadesidir.",
+            "en": "“Langsamer, bitte” is a suitable request for the official to speak more slowly; Freut mich is used when meeting someone.",
+            "de": "„Langsamer, bitte“ ist eine passende Bitte um langsameres Sprechen; Freut mich gehört zum Kennenlernen."
           },
           "options": [
             "Freut mich.",
@@ -2128,9 +2128,9 @@
             }
           ],
           "feedback": {
-            "tr": "Modeli ve ölçütleri karşılaştırın.",
-            "en": "Compare the model and criteria.",
-            "de": "Vergleichen Sie Muster und Kriterien."
+            "tr": "Modeldeki selam, ad, şehir, tekrar isteği ve vedayı sesli bir bütün hâlinde söyleyin; yalnızca tanışma cümlesiyle yetinmeyin.",
+            "en": "Say the model's greeting, name, city, request for repetition and farewell aloud as a whole; do not stop after the introduction.",
+            "de": "Sprechen Sie Begrüßung, Name, Wohnort, Wiederholungsbitte und Abschied wie im Muster als Ganzes laut aus; hören Sie nicht nach der Vorstellung auf."
           },
           "id": "l06-e09"
         }
@@ -2334,9 +2334,9 @@
       },
       "answer": "Guten Abend!",
       "feedback": {
-        "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-        "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-        "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+        "tr": "Akşam resmî karşılaşmada Guten Abend! denir; Guten Tag gündüz, Bis morgen ise vedada kullanılır.",
+        "en": "Use Guten Abend! for a formal evening greeting; Guten Tag is used during the day and Bis morgen at parting.",
+        "de": "Bei einer formellen Begegnung am Abend sagt man Guten Abend!; Guten Tag gilt tagsüber, Bis morgen beim Abschied."
       },
       "options": [
         "Guten Tag!",
@@ -2348,15 +2348,15 @@
     {
       "type": "choice",
       "prompt": {
-        "tr": "Sabah vedası (resmî)?",
-        "en": "Formal farewell in the morning?",
-        "de": "Formeller Abschied am Morgen?"
+        "tr": "Sabah yapılan resmî bir görüşmeden ayrılırken ne dersiniz?",
+        "en": "What do you say when leaving a formal meeting in the morning?",
+        "de": "Was sagen Sie beim Abschied von einer formellen Begegnung am Morgen?"
       },
       "answer": "Auf Wiedersehen!",
       "feedback": {
-        "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-        "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-        "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+        "tr": "Sabah da resmî vedada Auf Wiedersehen! uygundur; Guten Morgen! ayrılırken değil karşılaşırken söylenir.",
+        "en": "Auf Wiedersehen! is suitable for a formal goodbye even in the morning; Guten Morgen! is a greeting, not a farewell.",
+        "de": "Auch morgens ist Auf Wiedersehen! ein formeller Abschied; Guten Morgen! dient der Begrüßung."
       },
       "options": [
         "Guten Morgen!",
@@ -2376,9 +2376,9 @@
         "Ihnen"
       ],
       "feedback": {
-        "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-        "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-        "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+        "tr": "Wie geht es Ihnen? resmî kalıptır; Ihnen yerine Sie koymayın.",
+        "en": "Wie geht es Ihnen? is the formal expression; do not substitute Sie for Ihnen.",
+        "de": "Wie geht es Ihnen? ist die formelle Wendung; ersetzen Sie Ihnen nicht durch Sie."
       },
       "id": "test-03"
     },
@@ -2393,9 +2393,9 @@
         "heiße"
       ],
       "feedback": {
-        "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-        "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-        "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+        "tr": "Ich ile adınızı söylemek için heiße kullanılır; Ich heißen Nora yerine Ich heiße Nora yazın.",
+        "en": "With ich, use heiße to state your name; write Ich heiße Nora, not Ich heißen Nora.",
+        "de": "Bei ich lautet die Form heiße; schreiben Sie Ich heiße Nora, nicht Ich heißen Nora."
       },
       "id": "test-04"
     },
@@ -2410,24 +2410,24 @@
         "bist"
       ],
       "feedback": {
-        "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-        "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-        "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+        "tr": "Arkadaşça du ile sein sözcüğünün biçimi bist'tir; Du bin Emre denmez.",
+        "en": "With informal du, the form of sein is bist; Du bin Emre is incorrect.",
+        "de": "Bei der informellen Anrede du heißt die Form von sein bist; Du bin Emre ist falsch."
       },
       "id": "test-05"
     },
     {
       "type": "choice",
       "prompt": {
-        "tr": "Resmî ad sorusu?",
-        "en": "Formal name question?",
-        "de": "Formelle Namensfrage?"
+        "tr": "Görevlinin adını resmî olarak nasıl sorarsınız?",
+        "en": "How do you ask an official for their name formally?",
+        "de": "Wie fragen Sie eine Amtsperson formell nach ihrem Namen?"
       },
       "answer": "Wie heißen Sie?",
       "feedback": {
-        "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-        "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-        "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+        "tr": "Bir yetişkine resmî olarak adını sormak için Wie heißen Sie? kullanılır; Wie heißt du? samimi hitaptır.",
+        "en": "Ask an adult's name formally with Wie heißen Sie?; Wie heißt du? is informal.",
+        "de": "Nach dem Namen einer erwachsenen Person fragt man formell mit Wie heißen Sie?; Wie heißt du? ist informell."
       },
       "options": [
         "Wie heißt du?",
@@ -2447,9 +2447,9 @@
         "wohnt"
       ],
       "feedback": {
-        "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-        "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-        "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+        "tr": "Er (o) ile wohnen, wohnt olur; Ich wohne kalıbındaki -e burada kullanılmaz.",
+        "en": "With er (he), wohnen becomes wohnt; the -e in Ich wohne is not used here.",
+        "de": "Bei er wird wohnen zu wohnt; die Endung -e aus Ich wohne passt hier nicht."
       },
       "id": "test-07"
     },
@@ -2462,9 +2462,9 @@
       },
       "answer": "Ich komme aus der Schweiz.",
       "feedback": {
-        "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-        "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-        "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+        "tr": "İsviçre’den gelmek aus der Schweiz ile ifade edilir; aus sonrasında burada die değil der kullanın.",
+        "en": "Use aus der Schweiz to say you are from Switzerland; use der, not die, after aus here.",
+        "de": "Wenn Sie aus der Schweiz kommen, sagen Sie aus der Schweiz; nach aus steht hier der statt die."
       },
       "options": [
         "Ich komme aus die Schweiz.",
@@ -2482,9 +2482,9 @@
       },
       "answer": "Woher kommen Sie?",
       "feedback": {
-        "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-        "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-        "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+        "tr": "Woher kommen Sie? kişinin nereden geldiğini sorar; Wo wohnen Sie? yaşadığı yeri sorar.",
+        "en": "Woher kommen Sie? asks where the person is from; Wo wohnen Sie? asks where they live.",
+        "de": "Woher kommen Sie? fragt nach der Herkunft; Wo wohnen Sie? fragt nach dem Wohnort."
       },
       "options": [
         "Wo wohnen Sie?",
@@ -2504,9 +2504,9 @@
         "sprechen"
       ],
       "feedback": {
-        "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-        "en": "Use sprechen for a language: Ich spreche Türkisch.",
-        "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+        "tr": "Bu cümlede Sie resmî siz anlamındadır ve sprechen ile kullanılır; spricht biçimi er/sie (o) içindir.",
+        "en": "Here Sie means formal you and takes sprechen; spricht is the form for er/sie (he/she).",
+        "de": "Hier ist Sie die formelle Anrede und wird mit sprechen verwendet; spricht gehört zu er/sie."
       },
       "id": "test-10"
     },
@@ -2521,9 +2521,9 @@
         "Ich spreche ein bisschen Deutsch"
       ],
       "feedback": {
-        "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-        "en": "Use sprechen for a language: Ich spreche Türkisch.",
-        "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+        "tr": "Ich spreche ein bisschen Deutsch, konuşulan Almancanın az olduğunu ifade eder; ein bisschen kısmını atlamayın.",
+        "en": "Ich spreche ein bisschen Deutsch says that you speak a little German; do not omit ein bisschen.",
+        "de": "Ich spreche ein bisschen Deutsch drückt aus, dass Sie etwas Deutsch sprechen; lassen Sie ein bisschen nicht weg."
       },
       "id": "test-11"
     },
@@ -2536,9 +2536,9 @@
       },
       "answer": "Wie bitte?",
       "feedback": {
-        "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-        "en": "Use sprechen for a language: Ich spreche Türkisch.",
-        "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+        "tr": "Wie bitte? anlamadığınızda kibarca tekrar isteme ifadesidir; Freut mich tanışırken söylenir.",
+        "en": "Wie bitte? politely requests repetition when you do not understand; Freut mich is used when introducing yourself.",
+        "de": "Wie bitte? bittet höflich um Wiederholung, wenn Sie etwas nicht verstehen; Freut mich gehört zur Vorstellung."
       },
       "options": [
         "Freut mich.",
@@ -2556,9 +2556,9 @@
       },
       "answer": "Geburtsort",
       "feedback": {
-        "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-        "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-        "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+        "tr": "Geburtsort doğum yeridir; Wohnort şu anda yaşadığınız yeri, Muttersprache ana dilinizi belirtir.",
+        "en": "Geburtsort is the place of birth; Wohnort is the place of residence and Muttersprache the native language.",
+        "de": "Geburtsort ist der Ort der Geburt; Wohnort ist der Ort, an dem Sie leben, und Muttersprache bezeichnet die Erstsprache."
       },
       "options": [
         "Wohnort",
@@ -2578,9 +2578,9 @@
         "Ruiz"
       ],
       "feedback": {
-        "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-        "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-        "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+        "tr": "Elena Ruiz örneğinde Nachname alanına Ruiz yazılır; Elena kişinin adıdır.",
+        "en": "For Elena Ruiz, enter Ruiz in the Nachname field; Elena is the given name.",
+        "de": "Bei Elena Ruiz gehört Ruiz ins Feld Nachname; Elena ist der Vorname."
       },
       "id": "test-14"
     },
@@ -2593,9 +2593,9 @@
       },
       "answer": "Mit freundlichen Grüßen",
       "feedback": {
-        "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-        "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-        "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+        "tr": "Mit freundlichen Grüßen resmî e-postayı bitiren kalıptır; Hallo Frau Keller bir başlangıç hitabıdır.",
+        "en": "Mit freundlichen Grüßen closes a formal email; Hallo Frau Keller is an opening greeting.",
+        "de": "Mit freundlichen Grüßen schließt eine formelle E-Mail ab; Hallo Frau Keller ist eine Anrede am Anfang."
       },
       "options": [
         "Hallo Frau Keller",
@@ -2607,15 +2607,15 @@
     {
       "type": "choice",
       "prompt": {
-        "tr": "Resmî karşılama kaydı: Leyla nereden geliyor?",
-        "en": "Reception recording: where is Leyla from?",
-        "de": "Empfangsaufnahme: Woher kommt Leyla?"
+        "tr": "Resmî karşılama kaydındaki Leyla’nın geldiği ülkeyi seçin.",
+        "en": "Choose Leyla’s country of origin from the formal reception recording.",
+        "de": "Wählen Sie Leylas Herkunftsland aus der Aufnahme am Empfang."
       },
       "answer": "Türkei",
       "feedback": {
-        "tr": "Leyla, Ich komme aus der Türkei diyor.",
-        "en": "Leyla says Ich komme aus der Türkei.",
-        "de": "Leyla sagt Ich komme aus der Türkei."
+        "tr": "Leyla Ich komme aus der Türkei diyor; Münster onun yaşadığı şehirdir, köken ülkesi değil.",
+        "en": "Leyla says Ich komme aus der Türkei; Münster is her city of residence, not her country of origin.",
+        "de": "Leyla sagt Ich komme aus der Türkei; Münster ist ihr Wohnort, nicht ihr Herkunftsland."
       },
       "options": [
         "Schweiz",
@@ -2628,17 +2628,17 @@
     {
       "type": "short",
       "prompt": {
-        "tr": "Arkadaş kaydı: Nora şimdi nerede yaşıyor?",
-        "en": "Friendly recording: where does Nora live now?",
-        "de": "Freundschaftlicher Dialog: Wo wohnt Nora jetzt?"
+        "tr": "Arkadaşça tanışma kaydında Nora’nın şimdiki yaşadığı şehir nedir?",
+        "en": "In the informal introduction recording, what city does Nora live in now?",
+        "de": "In welcher Stadt wohnt Nora jetzt in der Aufnahme zum Kennenlernen?"
       },
       "answer": [
         "Köln"
       ],
       "feedback": {
-        "tr": "Nora artık Köln’de oturuyor; kökeni İsviçre.",
-        "en": "Nora now lives in Cologne; she is from Switzerland.",
-        "de": "Nora wohnt jetzt in Köln; sie kommt aus der Schweiz."
+        "tr": "Nora Ich wohne jetzt in Köln diyor; Zürich onun geldiği şehirdir.",
+        "en": "Nora says Ich wohne jetzt in Köln; Zürich is where she comes from.",
+        "de": "Nora sagt Ich wohne jetzt in Köln; Zürich ist ihre Herkunftsstadt."
       },
       "audio": "friends",
       "id": "test-17"
@@ -2652,9 +2652,9 @@
       },
       "answer": "Ich bin Sara",
       "feedback": {
-        "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-        "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-        "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+        "tr": "Verilen sözcüklerle Ich bin Sara kurulur; Ich Sara bin sırası bu basit cümlede kullanılmaz.",
+        "en": "The given words form Ich bin Sara; Ich Sara bin is not the word order of this simple sentence.",
+        "de": "Aus den vorgegebenen Wörtern entsteht Ich bin Sara; Ich Sara bin ist hier nicht die passende Satzstellung."
       },
       "options": [
         "bin",
@@ -2671,15 +2671,15 @@
         {
           "type": "choice",
           "prompt": {
-            "tr": "Gündüz karşılaşma?",
-            "en": "Daytime greeting?",
-            "de": "Begrüßung tagsüber?"
+            "tr": "Gündüz birini gördüğünüzde hangi selamı kullanırsınız?",
+            "en": "Which greeting do you use when you meet someone during the day?",
+            "de": "Welche Begrüßung verwenden Sie bei einer Begegnung tagsüber?"
           },
           "answer": "Guten Tag!",
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "Gündüz birini görüp selamladığınızda Guten Tag! kullanabilirsiniz; Tschüss ve Bis morgen ayrılırken söylenir.",
+            "en": "Use Guten Tag! when greeting someone during the day; Tschüss and Bis morgen are farewells.",
+            "de": "Bei einer Begegnung tagsüber können Sie Guten Tag! sagen; Tschüss und Bis morgen verwendet man beim Abschied."
           },
           "options": [
             "Tschüss!",
@@ -2699,9 +2699,9 @@
             "bin"
           ],
           "feedback": {
-            "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-            "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-            "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+            "tr": "Ich bin Emre cümlesinde Ich ile bin eşleşir; bist arkadaşça du için kullanılır.",
+            "en": "In Ich bin Emre, ich goes with bin; bist is used with informal du.",
+            "de": "In Ich bin Emre gehört bin zu ich; bist verwendet man bei der informellen Anrede du."
           },
           "id": "r1-02"
         },
@@ -2716,9 +2716,9 @@
             "wohnst"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Du ile wohnen -st ile biter: Du wohnst in Köln; wohne biçimi ich ile kullanılır.",
+            "en": "With du, the form of wohnen ends in -st: Du wohnst in Köln; wohne is used with ich.",
+            "de": "Bei du endet die Form von wohnen auf -st: Du wohnst in Köln; wohne gehört zu ich."
           },
           "id": "r1-03"
         },
@@ -2734,9 +2734,9 @@
             "Noch einmal, bitte"
           ],
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "„Noch einmal, bitte“ bir kez daha söyleme isteğidir; Langsamer, bitte ise konuşma hızını düşürme isteğidir.",
+            "en": "“Noch einmal, bitte” requests repetition; Langsamer, bitte requests slower speech.",
+            "de": "„Noch einmal, bitte“ bittet um Wiederholung; Langsamer, bitte bittet um langsameres Sprechen."
           },
           "id": "r1-04"
         },
@@ -2749,9 +2749,9 @@
           },
           "answer": "Nachname",
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Soyad alanı Nachname, ad alanı Vorname'dir; Wohnort kişi adı değil ikamet yeridir.",
+            "en": "Nachname is the surname field and Vorname the given name field; Wohnort is a place of residence, not a person's name.",
+            "de": "Nachname bezeichnet das Feld für den Familiennamen, Vorname das für den Vornamen; Wohnort ist kein Personenname, sondern der Wohnort."
           },
           "options": [
             "Vorname",
@@ -2776,9 +2776,9 @@
             "kommen"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Resmî Sie ile Sie kommen aus Deutschland denir; ich komme biçimini burada kullanmayın.",
+            "en": "With formal Sie, say Sie kommen aus Deutschland; do not use the ich form komme here.",
+            "de": "Bei der formellen Anrede Sie heißt es Sie kommen aus Deutschland; verwenden Sie hier nicht die ich-Form komme."
           },
           "id": "r3-01"
         },
@@ -2791,9 +2791,9 @@
           },
           "answer": "Ich komme aus der Türkei.",
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Türkiye’den geldiğinizi Ich komme aus der Türkei ile söylersiniz; aus Türkei ifadesinde der eksiktir.",
+            "en": "Use Ich komme aus der Türkei to say you are from Türkiye; aus Türkei is missing der.",
+            "de": "Die Herkunft aus der Türkei geben Sie mit Ich komme aus der Türkei an; in aus Türkei fehlt der."
           },
           "options": [
             "Ich komme aus Türkei.",
@@ -2813,9 +2813,9 @@
             "spricht"
           ],
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "Er ile sprechen sözcüğü spricht olur; du için kullanılan sprichst biçimini seçmeyin.",
+            "en": "With er, sprechen becomes spricht; do not use sprichst, the form for du.",
+            "de": "Bei er wird sprechen zu spricht; verwenden Sie nicht sprichst, die Form bei du."
           },
           "id": "r3-03"
         },
@@ -2828,9 +2828,9 @@
           },
           "answer": "Muttersprache",
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Ana dili soran form alanı Muttersprache’dir; Staatsangehörigkeit vatandaşlığı sorar.",
+            "en": "Muttersprache is the form field for the native language; Staatsangehörigkeit asks about citizenship.",
+            "de": "Muttersprache fragt im Formular nach der Erstsprache; Staatsangehörigkeit bezeichnet die rechtliche Zugehörigkeit zu einem Staat."
           },
           "options": [
             "Staatsangehörigkeit",
@@ -2842,17 +2842,17 @@
         {
           "type": "short",
           "prompt": {
-            "tr": "Karşılama: Leyla’nın yaşadığı şehir?",
-            "en": "Reception: Leyla’s city?",
-            "de": "Empfang: Leylas Wohnort?"
+            "tr": "Karşılama kaydından Leyla’nın ikamet ettiği şehri hatırlayıp yazın.",
+            "en": "Recall and write Leyla’s city of residence from the reception recording.",
+            "de": "Erinnern Sie sich an Leylas Wohnort aus der Aufnahme am Empfang und schreiben Sie den Stadtnamen."
           },
           "answer": [
             "Münster"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Leyla Ich wohne in Münster diyerek ikamet yerini bildiriyor; Türkiye’den geldiğini de söylüyor ama soru şehirle ilgili.",
+            "en": "Leyla names her residence with Ich wohne in Münster; she also gives her country of origin, but this question asks for the city.",
+            "de": "Leyla nennt mit Ich wohne in Münster ihren Wohnort; sie nennt auch ihre Herkunft, doch hier geht es um die Stadt."
           },
           "audio": "reception",
           "id": "r3-05"
@@ -2871,9 +2871,9 @@
           },
           "answer": "Auf Wiederhören.",
           "feedback": {
-            "tr": "Guten Tag resmî/gündüz selamıdır; Auf Wiedersehen vedadır.",
-            "en": "Guten Tag is a daytime/formal greeting; Auf Wiedersehen is a farewell.",
-            "de": "Guten Tag ist eine Begrüßung; Auf Wiedersehen ein Abschied."
+            "tr": "Telefonu kapatırken „Auf Wiederhören“ uygundur; Guten Morgen bir selam, Freut mich tanışma ifadesidir.",
+            "en": "Use “Auf Wiederhören” when ending a phone call; Guten Morgen is a greeting and Freut mich is used when meeting someone.",
+            "de": "Beim Beenden eines Telefonats passt „Auf Wiederhören“; Guten Morgen ist eine Begrüßung und Freut mich gehört zum Kennenlernen."
           },
           "options": [
             "Guten Morgen.",
@@ -2885,15 +2885,15 @@
         {
           "type": "order",
           "prompt": {
-            "tr": "Resmî ad sorusu.",
-            "en": "Formal name question.",
-            "de": "Formelle Namensfrage."
+            "tr": "Verilen sözcüklerle bir yetişkinin adını resmî biçimde sorun.",
+            "en": "Use the given words to ask an adult’s name formally.",
+            "de": "Fragen Sie mit den vorgegebenen Wörtern formell nach dem Namen einer erwachsenen Person."
           },
           "answer": "Wie heißen Sie?",
           "feedback": {
-            "tr": "ich bin, du bist, Sie sind; heißen fiili ich ile heiße olur.",
-            "en": "Use ich bin, du bist, Sie sind; with ich, heißen becomes heiße.",
-            "de": "ich bin, du bist, Sie sind; bei ich heißt es heiße."
+            "tr": "Resmî ad sorusunu Wie heißen Sie? biçiminde kurun; Wie ilk, heißen ikinci, Sie son sıradadır.",
+            "en": "Build the formal name question as Wie heißen Sie?; Wie comes first, heißen second and Sie last.",
+            "de": "Bilden Sie die formelle Frage nach dem Namen als Wie heißen Sie?; Wie steht zuerst, heißen an zweiter Stelle und Sie zuletzt."
           },
           "options": [
             "Sie?",
@@ -2913,9 +2913,9 @@
             "Ich komme aus Polen"
           ],
           "feedback": {
-            "tr": "Woher kökeni sorar: aus der Türkei / aus Deutschland. Wo yaşanılan yeri sorar: in Münster.",
-            "en": "Woher asks origin: aus der Türkei / aus Deutschland. Wo asks location: in Münster.",
-            "de": "Woher fragt nach Herkunft: aus der Türkei / aus Deutschland. Wo fragt nach dem Ort: in Münster."
+            "tr": "Ich komme aus Polen Polonya’dan geldiğinizi söyler; bu ülke adında aus der gibi ek bir sözcük gerekmez.",
+            "en": "Ich komme aus Polen expresses origin from Poland; this country name does not need an additional word such as der after aus.",
+            "de": "Ich komme aus Polen gibt die Herkunft aus Polen an; nach aus ist bei diesem Ländernamen kein zusätzliches der nötig."
           },
           "id": "r7-03"
         },
@@ -2930,24 +2930,24 @@
             "Ich spreche Deutsch"
           ],
           "feedback": {
-            "tr": "Bir dil sprechen ile söylenir; Ich spreche Türkisch.",
-            "en": "Use sprechen for a language: Ich spreche Türkisch.",
-            "de": "Sprachen nennt man mit sprechen: Ich spreche Türkisch."
+            "tr": "Ich sprechen Deutsch cümlesinde sprechen yerine spreche yazın; ich ile kullanılan biçim budur.",
+            "en": "Replace sprechen with spreche in Ich sprechen Deutsch; that is the form used with ich.",
+            "de": "Ersetzen Sie in Ich sprechen Deutsch das Wort sprechen durch spreche; diese Form gehört zu ich."
           },
           "id": "r7-04"
         },
         {
           "type": "choice",
           "prompt": {
-            "tr": "Form: Sara’nın vatandaşlığı?",
-            "en": "Form: Sara’s citizenship?",
-            "de": "Formular: Saras Staatsangehörigkeit?"
+            "tr": "Form kaydına göre Sara hangi vatandaşlığa sahip?",
+            "en": "According to the form recording, what is Sara’s citizenship?",
+            "de": "Welche Staatsangehörigkeit hat Sara laut der Formularaufnahme?"
           },
           "answer": "ägyptisch",
           "feedback": {
-            "tr": "Vorname ad, Nachname soyad; Wohnort yaşanılan, Geburtsort doğulan yerdir.",
-            "en": "Vorname is given name, Nachname surname; Wohnort residence, Geburtsort birthplace.",
-            "de": "Vorname ist der erste Name, Nachname der Familienname; Wohnort und Geburtsort sind verschieden."
+            "tr": "Sara vatandaşlığı sorulduğunda ägyptisch yanıtını veriyor; türkisch ve polnisch kayıtta verilen vatandaşlık değildir.",
+            "en": "When Sara is asked about her citizenship, she answers ägyptisch; türkisch and polnisch are not the citizenship given in the recording.",
+            "de": "Auf die Frage nach ihrer Staatsangehörigkeit antwortet Sara ägyptisch; türkisch und polnisch werden nicht als ihre Staatsangehörigkeit genannt."
           },
           "options": [
             "türkisch",
