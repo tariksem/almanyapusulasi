@@ -3956,38 +3956,57 @@
       "legalStatus": "reported_event",
       "reviewBy": "2027-01-15",
       "tr": {
-        "title": "4,7 milyon kişi 2025’te evini yeterince ısıtamadı",
-        "description": "Destatis’in Kasım ayında yayımladığı araştırmaya göre 2025’te nüfusun yüzde 5,7’si maddi nedenlerle evini yeterince sıcak tutamayan hanelerde yaşıyordu.",
-        "category": "Ekonomi ve cüzdan",
-        "heading": "Isınma masrafları ve yaşam koşulları",
+        "title": "Almanya’da 4,7 milyon kişi evini yeterince ısıtamadı: Faturalar nasıl kontrol edilir?",
+        "description": "Destatis’in 2025 verilerine göre ülke nüfusunun yüzde 5,7’si maddi nedenlerle konutunu yeterince sıcak tutamayan hanelerde yaşıyordu. AB ortalaması yüzde 8,8.",
+        "heading": "Isınma giderleri ve hanelerin karşılaştığı mali baskı",
         "paragraphs": [
-          "Federal İstatistik Dairesinin 19 Kasım 2026’da duyurduğu sonuçlar, gelir ve yaşam koşulları araştırmasına (EU-SILC) dayanıyor. Araştırmada yaklaşık 4,7 milyon kişinin maddi imkânsızlıklar yüzünden evini yeterince sıcak tutamadığını bildiren hanelerde yaşadığı görüldü.",
-          "Oran 2024’te yüzde 6,3 iken 2025’te yüzde 5,7’ye indi. Ancak düşüşe rağmen milyonlarca kişi açısından ısınma giderleri önemli bir sorun olmaya devam ediyor.",
-          "Araştırma katılımcılarının kendi değerlendirmesini yansıtıyor; evlerde termometreyle ölçülmüş sıcaklıklar veya 2026 kışına ilişkin yeni bir tahmin değil. Güncel enerji sözleşmesi ve bütçe sorunlarında bağımsız tüketici danışmanlığına başvurulabilir."
-        ]
+          "Federal İstatistik Dairesinin 19 Kasım’da yayımladığı EU-SILC araştırması, evini geçim sıkıntısı nedeniyle yeterince sıcak tutamadığını bildiren hanelerde yaşayanların sayısını yaklaşık 4,7 milyon olarak tahmin ediyor. Nüfus içindeki pay 2024’teki yüzde 6,3’ten 2025’te yüzde 5,7’ye indi; buna rağmen sorun milyonlarca kişinin günlük hayatını etkiliyor.",
+          "Avrupa Birliği genelinde aynı gösterge 2025’te yüzde 8,8’di. Almanya’nın oranı AB ortalamasından düşük olsa da bu, ülkedeki her hanenin ısınma koşullarının yeterli olduğu anlamına gelmiyor. Gelir, konutun yalıtımı, kullanılan enerji ve giderlerin hane bütçesindeki payı kişisel durumu değiştirir.",
+          "Bu istatistik, araştırmaya katılanların kendi hanelerine dair bildirimlerini esas alıyor. Evde belirli bir sıcaklığın ölçülmesi, ödenmemiş faturaların sayımı veya 2026 kışına ait bir tahmin değil. Bu nedenle oranı doğrudan bugünkü enerji fiyatlarına ya da belirli bir aileye uygulamak doğru olmaz.",
+          "Özellikle kiracılar için yıllık ısınma gideri hesabını önceki yıl ile karşılaştırmak önemlidir. Tüketici merkezleri, hesap dönemini, önceden ödenen avansların doğru işlenip işlenmediğini ve tüketim ile maliyetteki değişimleri kontrol etmeyi öneriyor. Belirsizliklerde bağımsız enerji danışmanlığı veya kiracı derneklerinden yardım alınabilir.",
+          "Isınma ya da elektrik faturasını ödemekte zorlananlar, sorun büyümeden enerji tedarikçisiyle iletişime geçebilir ve mali durumlarına göre bağımsız danışmanlıktan destek alabilir. Aşağıdaki Verbraucherzentrale rehberleri, fatura kontrolünü ve ödeme zorluğunda değerlendirilebilecek seçenekleri açıklıyor. İstatistikteki iyileşme, bireysel bir hanenin giderlerinin düştüğü anlamına gelmez."
+        ],
+        "category": "Ekonomi ve cüzdan"
       },
       "en": {
-        "title": "4.7 million people could not adequately heat their homes in 2025",
-        "description": "A study published by Destatis in November found that 5.7 percent of the population lived in households unable to keep their homes adequately warm for financial reasons in 2025.",
-        "category": "Economy and money",
-        "heading": "Heating costs and living conditions",
+        "title": "4.7 million people in Germany could not heat their homes adequately: how to check bills",
+        "description": "Destatis found that 5.7 percent of Germany’s population lived in households unable to keep homes adequately warm for financial reasons in 2025. The EU average was 8.8 percent.",
+        "heading": "Heating costs and financial pressure on households",
         "paragraphs": [
-          "The results released by the Federal Statistical Office on 19 November 2026 come from the survey on income and living conditions (EU-SILC). Around 4.7 million people were living in households reporting that financial constraints prevented them from keeping their homes adequately warm.",
-          "The share fell from 6.3 percent in 2024 to 5.7 percent in 2025. Despite that decline, heating costs remain a significant concern for millions of people.",
-          "The survey reflects respondents’ own assessments; it is not a measurement of home temperatures or a new forecast for winter 2026. Independent consumer advice is available for current energy contract and household budget problems."
-        ]
+          "The EU-SILC survey released by Germany’s Federal Statistical Office on 19 November estimates that around 4.7 million people lived in households reporting that financial constraints prevented them from heating their homes adequately. The population share declined from 6.3 percent in 2024 to 5.7 percent in 2025, but the issue continues to affect the everyday lives of millions.",
+          "Across the European Union, the same indicator was 8.8 percent in 2025. Germany’s lower share does not mean that heating conditions are adequate in every household. Income, building insulation, energy source and the share of expenditure in the household budget affect individual situations.",
+          "This statistic is based on respondents’ reports about their own households. It is not a measurement of a particular indoor temperature, a count of unpaid bills or a forecast for winter 2026. It should therefore not be directly applied to current energy prices or a particular family.",
+          "For tenants in particular, comparing annual heating bills with the previous year can be useful. Consumer centres recommend checking the billing period, whether advance payments were properly accounted for, and changes in consumption and costs. Independent energy advisers or tenants’ associations can help clarify uncertainties.",
+          "People struggling to pay heating or electricity bills can contact their energy supplier before problems escalate and seek independent advice tailored to their financial situation. The Verbraucherzentrale guides below explain how to check bills and options to consider in case of payment difficulties. The improvement in the statistic does not mean that any individual household’s costs have fallen."
+        ],
+        "category": "Economy and money"
       },
       "de": {
-        "title": "4,7 Millionen Menschen konnten ihre Wohnung 2025 nicht ausreichend heizen",
-        "description": "Nach einer im November veröffentlichten Destatis-Erhebung lebten 2025 5,7 Prozent der Bevölkerung in Haushalten, die ihre Wohnung aus finanziellen Gründen nicht angemessen warmhalten konnten.",
-        "category": "Wirtschaft und Geld",
-        "heading": "Heizkosten und Lebensbedingungen",
+        "title": "4,7 Millionen Menschen in Deutschland konnten nicht ausreichend heizen: Heizkostenabrechnungen prüfen",
+        "description": "2025 lebten laut Destatis 5,7 Prozent der Bevölkerung in Haushalten, die ihre Wohnung aus finanziellen Gründen nicht angemessen warmhalten konnten. Der EU-Durchschnitt lag bei 8,8 Prozent.",
+        "heading": "Heizkosten und finanzielle Belastung der Haushalte",
         "paragraphs": [
-          "Die am 19. November 2026 veröffentlichten Ergebnisse des Statistischen Bundesamts beruhen auf der Erhebung zu Einkommen und Lebensbedingungen (EU-SILC). Rund 4,7 Millionen Menschen lebten in Haushalten, die angaben, ihre Wohnung aus Geldmangel nicht angemessen warmhalten zu können.",
-          "Der Anteil sank von 6,3 Prozent im Jahr 2024 auf 5,7 Prozent im Jahr 2025. Trotz des Rückgangs bleiben Heizkosten für Millionen Menschen ein erhebliches Problem.",
-          "Die Erhebung beruht auf Selbsteinschätzungen der Befragten. Sie misst weder tatsächliche Raumtemperaturen noch liefert sie eine neue Prognose für den Winter 2026. Bei aktuellen Fragen zu Energieverträgen und Haushaltsbudgets kann unabhängige Verbraucherberatung helfen."
-        ]
-      }
+          "Die am 19. November veröffentlichte EU-SILC-Erhebung des Statistischen Bundesamts schätzt die Zahl der Menschen in Haushalten, die ihre Wohnung nach eigener Angabe aus Geldmangel nicht ausreichend warmhalten konnten, auf rund 4,7 Millionen. Der Bevölkerungsanteil sank von 6,3 Prozent im Jahr 2024 auf 5,7 Prozent im Jahr 2025. Dennoch betrifft das Problem weiterhin den Alltag von Millionen Menschen.",
+          "In der Europäischen Union lag derselbe Indikator 2025 bei 8,8 Prozent. Der niedrigere Anteil in Deutschland bedeutet nicht, dass die Heizbedingungen in jedem Haushalt ausreichend sind. Einkommen, Gebäudedämmung, Energieart und der Anteil der Ausgaben am Haushaltsbudget beeinflussen die individuelle Lage.",
+          "Die Statistik beruht auf Angaben der Befragten zu ihrem eigenen Haushalt. Sie misst weder eine konkrete Raumtemperatur noch zählt sie unbezahlte Rechnungen oder prognostiziert den Winter 2026. Die Quote lässt sich daher nicht unmittelbar auf aktuelle Energiepreise oder eine bestimmte Familie übertragen.",
+          "Insbesondere für Mietende kann es hilfreich sein, die jährliche Heizkostenabrechnung mit dem Vorjahr zu vergleichen. Verbraucherzentralen empfehlen, den Abrechnungszeitraum, die Berücksichtigung der geleisteten Vorauszahlungen sowie Veränderungen des Verbrauchs und der Kosten zu prüfen. Bei Unklarheiten können unabhängige Energieberatung oder Mietervereine weiterhelfen.",
+          "Wer Schwierigkeiten hat, Heiz- oder Stromrechnungen zu bezahlen, kann frühzeitig den Energieversorger kontaktieren und unabhängige Beratung passend zur eigenen finanziellen Lage in Anspruch nehmen. Die unten verlinkten Ratgeber der Verbraucherzentrale erklären die Abrechnungsprüfung und mögliche Schritte bei Zahlungsschwierigkeiten. Die Verbesserung des Indikators bedeutet nicht, dass die Kosten jedes einzelnen Haushalts gesunken sind."
+        ],
+        "category": "Wirtschaft und Geld"
+      },
+      "additionalSources": [
+        {
+          "name": "Verbraucherzentrale – Heizkostenabrechnung prüfen",
+          "url": "https://www.verbraucherzentrale.de/wissen/energie/heizen-und-warmwasser/heizkostenabrechnungen-pruefen-so-erkennen-sie-teure-fehler-29217",
+          "date": "2026-08-07"
+        },
+        {
+          "name": "Verbraucherzentrale – Zahlungsschwierigkeiten bei Gas- oder Stromrechnung",
+          "url": "https://www.verbraucherzentrale.de/wissen/energie/strom-sparen/nicht-genug-geld-fuer-die-gas-oder-stromrechnung-was-kann-ich-tun-75600",
+          "date": "2026-11-30",
+          "dateType": "checked"
+        }
+      ]
     },
     "zoll-finanzkriminalitaet-bundestag-november-2026": {
       "format": "report",
@@ -4633,43 +4652,55 @@
       "legalStatus": "reported_event",
       "reviewBy": "2027-01-15",
       "tr": {
-        "title": "Almanya’ya göç etmiş kişilerin istihdam oranı yüzde 70’e ulaştı",
-        "description": "Destatis’in 11 Kasım verilerine göre 2025’te 15–64 yaş arasındaki göç etmiş kişilerin yüzde 70’i çalışıyordu; 2005’te bu oran yüzde 57’ydi.",
-        "category": "Göç ve vatandaşlık",
-        "heading": "İşgücüne katılımda ilerleme ve farklar",
+        "title": "Göçmenlerin istihdamı yüzde 70’e çıktı: Ücret ve kadın istihdamındaki farklar sürüyor",
+        "description": "Destatis’e göre Almanya’ya göç etmiş 15–64 yaş grubunda çalışanların payı 2005’te yüzde 57 iken 2025’te yüzde 70’e yükseldi. Göç geçmişi olmayanlarda oran yüzde 81.",
+        "heading": "Yirmi yıllık ilerleme, eşitsizliklerin bittiği anlamına gelmiyor",
         "paragraphs": [
-          "Federal İstatistik Dairesi, Mikrozensus sonuçlarına dayanarak göç etmiş kişilerin istihdam oranındaki yirmi yıllık artışı açıkladı. 2005’ten 2025’e artış 13 yüzde puanı olarak ölçüldü.",
-          "Göç geçmişi olmayan aynı yaş grubunda oran 2025’te yüzde 81 olarak kaydedildi. Böylece iki grubun istihdam oranları arasında hâlâ 11 yüzde puanlık fark bulunuyordu.",
-          "Bu istatistik sadece bizzat göç etmiş, çalışma yaşındaki kişileri kapsayan bir istihdam göstergesidir. İşsizlik oranıyla aynı değildir ve tek başına işlerin niteliği, çalışma saatleri veya ücret eşitliği hakkında sonuç vermez."
-        ]
+          "Federal İstatistik Dairesinin 11 Kasım 2026’da açıkladığı Mikrozensus sonuçları, Almanya’ya bizzat göç etmiş 15–64 yaş aralığındaki kişilerin işgücü piyasasındaki konumunun nasıl değiştiğini ortaya koyuyor: 2005–2025 arasında istihdam oranı 13 yüzde puan arttı. Göç geçmişi olmayanlarda aynı dönemde yüzde 68’den yüzde 81’e yükseldi.",
+          "Her iki ebeveyni Almanya’ya göç etmiş kişilerde istihdam oranı yüzde 47’den yüzde 70’e, yalnız bir ebeveyni göç etmiş kişilerde yüzde 48’den yüzde 72’ye çıktı. Destatis, bu grupların yaş yapısındaki değişimin de artışlarda rol oynadığına dikkat çekiyor. Oranların yakınlaşması tek başına aynı koşullara sahip olunduğunu göstermiyor.",
+          "Kadın ve erkekler ayrı değerlendirildiğinde daha belirgin bir fark ortaya çıkıyor. 2025’te göç etmiş erkeklerin yüzde 76’sı, kadınların yüzde 62’si istihdamdaydı. Göç geçmişi olmayanlarda oran erkeklerde yüzde 83, kadınlarda yüzde 79’du. Kadınlar arasındaki fark 17, erkekler arasındaki fark 7 yüzde puandı.",
+          "Gelir açısından da farklılık var: 17–64 yaşındaki tam zamanlı göç etmiş çalışanların aylık medyan brüt kazancı 3.494 avro, göç geçmişi olmayanlarınki 4.165 avroydu. Destatis bu farkı yüzde 16 olarak hesapladı. Bu iki grubun gelir ortancasını karşılaştırır; aynı meslek, deneyim ve eğitim düzeyindeki iki kişiye farklı ücret ödendiğini kendi başına kanıtlamaz.",
+          "İş arayan veya kariyer planlayan okuyucular için göstergeler, ülke genelindeki eğilimi anlamaya yardımcı olur. Destatis’in Integration Dashboard sayfasında işgücü, eğitim ve toplumsal katılım gibi alanlardaki göstergeler izlenebilir. Mikrozensus sonuçlarının özel hanelerde yaşayan nüfusu kapsadığını, toplu konaklama tesislerindekileri içermediğini ve istihdam oranının işsizlik oranıyla aynı olmadığını göz önünde bulundurun."
+        ],
+        "category": "Göç ve vatandaşlık"
       },
       "en": {
-        "title": "Employment rate among immigrants in Germany reaches 70 percent",
-        "description": "Destatis reported on 11 November that 70 percent of immigrants aged 15–64 were employed in 2025, compared with 57 percent in 2005.",
-        "category": "Migration and citizenship",
-        "heading": "Progress and gaps in employment",
+        "title": "Employment among immigrants reaches 70 percent, but gender and earnings gaps remain",
+        "description": "Destatis reports that 70 percent of immigrants aged 15–64 were employed in 2025, up from 57 percent in 2005. The rate among people without an immigration history was 81 percent.",
+        "heading": "Two decades of progress do not mean disparities have disappeared",
         "paragraphs": [
-          "The Federal Statistical Office reported a two-decade increase in immigrants’ employment rate using the microcensus results. The increase between 2005 and 2025 was measured at 13 percentage points.",
-          "Among people in the same age group without an immigration history, the rate was 81 percent in 2025. A gap of 11 percentage points between the two groups therefore remained.",
-          "The figure is an employment indicator covering working-age people who immigrated themselves. It is not the same as the unemployment rate and does not in itself establish job quality, working hours or equal pay."
-        ]
+          "Microcensus results released by Germany’s Federal Statistical Office on 11 November 2026 show how the labour-market position of people aged 15–64 who immigrated themselves has changed. Their employment rate rose by 13 percentage points between 2005 and 2025. Among people without an immigration history, it rose from 68 to 81 percent over the same period.",
+          "Employment among descendants of two immigrant parents increased from 47 to 70 percent; among people with one immigrant parent it rose from 48 to 72 percent. Destatis notes that changing age structures also contributed to these increases. Converging rates alone do not demonstrate equal circumstances.",
+          "Breaking down the figures by sex reveals a wider disparity. In 2025, 76 percent of immigrant men and 62 percent of immigrant women were employed. Among people without an immigration history, the respective rates were 83 and 79 percent. The gap was 17 percentage points between women and 7 points between men.",
+          "Earnings also differed: median monthly gross earnings for immigrant full-time workers aged 17–64 were €3,494, compared with €4,165 for their counterparts without an immigration history. Destatis puts the difference at 16 percent. This compares group medians; it does not by itself establish that two people with the same occupation, experience and education receive unequal pay.",
+          "For readers seeking work or planning their careers, these indicators help explain national trends. Destatis’s Integration Dashboard provides data on employment, education and social participation, among other areas. Remember that these microcensus results cover people living in private households, not collective accommodation, and that employment rates are not unemployment rates."
+        ],
+        "category": "Migration and citizenship"
       },
       "de": {
-        "title": "Erwerbstätigenquote der Eingewanderten erreicht 70 Prozent",
-        "description": "Destatis meldete am 11. November: 2025 waren 70 Prozent der Eingewanderten zwischen 15 und 64 Jahren erwerbstätig; 2005 waren es 57 Prozent.",
-        "category": "Migration und Einbürgerung",
-        "heading": "Fortschritte und Unterschiede bei der Erwerbstätigkeit",
+        "title": "Erwerbstätigenquote Eingewanderter erreicht 70 Prozent – Lücken bei Frauen und Einkommen bleiben",
+        "description": "Laut Destatis waren 2025 70 Prozent der Eingewanderten zwischen 15 und 64 Jahren erwerbstätig, gegenüber 57 Prozent im Jahr 2005. Bei Menschen ohne Einwanderungsgeschichte waren es 81 Prozent.",
+        "heading": "Zwei Jahrzehnte Fortschritt bedeuten nicht das Ende der Unterschiede",
         "paragraphs": [
-          "Das Statistische Bundesamt veröffentlichte anhand des Mikrozensus die Entwicklung der Erwerbstätigenquote der Eingewanderten über zwei Jahrzehnte. Zwischen 2005 und 2025 stieg sie um 13 Prozentpunkte.",
-          "Bei Menschen ohne Einwanderungsgeschichte in der gleichen Altersgruppe lag die Quote 2025 bei 81 Prozent. Zwischen beiden Gruppen bestanden damit weiterhin 11 Prozentpunkte Unterschied.",
-          "Der Indikator bezieht sich auf Menschen im Erwerbsalter, die selbst eingewandert sind. Er entspricht nicht der Arbeitslosenquote und erlaubt für sich genommen keine Aussage über Arbeitsqualität, Arbeitszeiten oder gleiche Bezahlung."
-        ]
+          "Die am 11. November 2026 veröffentlichten Mikrozensus-Ergebnisse des Statistischen Bundesamts zeigen, wie sich die Erwerbsbeteiligung selbst eingewanderter Menschen zwischen 15 und 64 Jahren verändert hat. Ihre Erwerbstätigenquote stieg von 2005 bis 2025 um 13 Prozentpunkte. Bei Menschen ohne Einwanderungsgeschichte stieg sie im selben Zeitraum von 68 auf 81 Prozent.",
+          "Bei Nachkommen zweier eingewanderter Eltern stieg die Erwerbstätigenquote von 47 auf 70 Prozent, bei Menschen mit einem eingewanderten Elternteil von 48 auf 72 Prozent. Destatis weist darauf hin, dass Veränderungen der Altersstruktur ebenfalls zu diesen Anstiegen beitrugen. Ähnlichere Quoten allein belegen keine gleichen Rahmenbedingungen.",
+          "Nach Geschlecht aufgeschlüsselt werden größere Unterschiede sichtbar. 2025 waren 76 Prozent der eingewanderten Männer und 62 Prozent der eingewanderten Frauen erwerbstätig. Bei Menschen ohne Einwanderungsgeschichte betrugen die Quoten 83 beziehungsweise 79 Prozent. Der Abstand unter Frauen betrug 17, unter Männern 7 Prozentpunkte.",
+          "Auch beim Einkommen unterscheiden sich die Gruppen: Das mittlere monatliche Bruttoerwerbseinkommen vollzeitbeschäftigter Eingewanderter zwischen 17 und 64 Jahren betrug 3.494 Euro, gegenüber 4.165 Euro bei Menschen ohne Einwanderungsgeschichte. Destatis beziffert den Unterschied auf 16 Prozent. Der Vergleich der Gruppenmediane belegt für sich genommen keine ungleiche Bezahlung zweier Personen mit gleichem Beruf, gleicher Berufserfahrung und Ausbildung.",
+          "Für Menschen auf Jobsuche oder bei der Karriereplanung helfen diese Indikatoren, bundesweite Entwicklungen einzuordnen. Das Dashboard Integration von Destatis bietet unter anderem Daten zu Arbeitsmarkt, Bildung und gesellschaftlicher Teilhabe. Die Mikrozensus-Ergebnisse erfassen Menschen in Privathaushalten, nicht in Gemeinschaftsunterkünften; die Erwerbstätigenquote ist nicht mit der Erwerbslosenquote gleichzusetzen."
+        ],
+        "category": "Migration und Einbürgerung"
       },
       "additionalSources": [
         {
-          "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html",
+          "name": "Destatis – Dashboard Integration",
+          "url": "https://www.dashboard-integration.de/",
+          "date": "2026-11-30",
+          "dateType": "checked"
+        },
+        {
           "name": "Destatis – Migration und Integration",
-          "date": "2026-11-29",
+          "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html",
+          "date": "2026-11-30",
           "dateType": "checked"
         }
       ]
@@ -6571,6 +6602,72 @@
           "Für Familien ist diese Nachricht keine Rangliste von Schulen, sondern eine Sammlung unterschiedlicher Unterrichtsbeispiele. Die ausgezeichneten Projekte können einen Ausgangspunkt für Gespräche mit Lehrkräften der eigenen Schule über Projektlernen, individuelle Förderung und die Entwicklung grundlegender Kompetenzen bieten."
         ],
         "category": "Gute Nachrichten"
+      }
+    },
+    "saarland-kasim-enflasyon-heizoel-2026-11-30": {
+      "format": "report",
+      "published": "2026-11-30",
+      "sourceDate": "2026-11-30",
+      "source": "https://www.tagesschau.de/inland/regional/saarland/sr-heizoel-benzin-und-diesel-im-saarland-deutlich-teurer-als-vor-einem-jahr-102.html",
+      "sourceName": "SR / Tagesschau – Statistisches Amt Saarland",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-10",
+      "state": "Saarland",
+      "additionalSources": [
+        {
+          "name": "SR / Tagesschau – Meldung vom 30. November",
+          "url": "https://www.tagesschau.de/inland/regional/saarland/sr-heizoel-benzin-und-diesel-im-saarland-deutlich-teurer-als-vor-einem-jahr-100.html",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Destatis – Vorläufige Inflationsrate November 2026",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "vzbv – Stellungnahme zu Sprit und Heizöl",
+          "url": "https://www.vzbv.de/pressemitteilungen/verbraucherzentrale-fordert-margendeckel-fuer-sprit-und-heizoel",
+          "date": "2026-11-30"
+        }
+      ],
+      "tr": {
+        "title": "Saarland’da kasım enflasyonu yüzde 2,9; kalorifer yakıtı yüzde 71,3 pahalı",
+        "description": "SR’nin eyalet istatistik dairesinden aktardığı geçici verilere göre Saarland’da enflasyon ekimdeki yüzde 3,4’ten kasımda yüzde 2,9’a geriledi. Kalorifer yakıtında yıllık artış yüzde 71,3.",
+        "heading": "Saarland’daki enerji fiyatları aynı yönde hareket etmiyor",
+        "paragraphs": [
+          "30 Kasım’da Saarländischer Rundfunk, Saarland İstatistik Dairesinin kasım ayına ilişkin ilk tüketici fiyatı sonuçlarını aktardı. Yıllık enflasyon yüzde 2,9 olurken tüketici fiyat endeksi ekime kıyasla yüzde 0,6 gerileyerek 125,5 puana indi. Ekimde yıllık enflasyon yüzde 3,4’tü.",
+          "En belirgin yıllık artışlardan biri ısınmada kullanılan kalorifer yakıtında görüldü: Kasım 2025’e kıyasla yüzde 71,3. SR’nin haberine göre akaryakıt da yıllık karşılaştırmada belirgin biçimde pahalı kalırken son dönemde pompa fiyatları geriledi. Yıllık artış ile son haftalardaki düşüşün bir arada görülmesi çelişki değil; iki farklı karşılaştırma dönemidir.",
+          "Fiyat endeksi bütün bir tüketim sepetinin ortalama değişimini gösterir. Kalorifer yakıtı alan veya günlük ulaşımda otomobil kullanan haneler, bu kalemleri çok az tüketen hanelerden farklı bir maliyet artışı yaşayabilir. Eyaletin yüzde 2,9’luk genel enflasyon oranı, her bir enerji ürününün fiyatının aynı oranda arttığı anlamını taşımaz.",
+          "Gıda grubundaki ortalama artış yüzde 0,7 oldu. Sebzeler yıl öncesine göre yüzde 8 daha pahalıyken meyve yüzde 2, süt ürünleri ve yumurta yüzde 4,1 daha ucuzdu. Bir hane, bölgesel ortalamanın kendi alışveriş sepetiyle aynı olmadığını dikkate almalı. Destatis, aynı gün Almanya genelinde öncü yıllık enflasyonu yüzde 2,6 olarak açıkladı.",
+          "Kalorifer yakıtı alan okuyucular için güncel teslimat fiyatlarını, miktarı ve teslim koşullarını karşılaştırmak, kiracılar için ise ısınma gideri hesabını incelemek yararlı olabilir. Tüketici Merkezleri Federal Birliği aynı gün rafineri kâr marjlarına sınır getirilmesini istedi. Bu bir tüketici örgütünün talebidir; fiyatların otomatik olarak düşeceği veya talebin yasalaştığı anlamına gelmez."
+        ],
+        "category": "Yerel haberler"
+      },
+      "en": {
+        "title": "Saarland inflation falls to 2.9 percent, heating oil costs 71.3 percent more",
+        "description": "According to provisional state statistics reported by SR, annual inflation in Saarland declined from 3.4 percent in October to 2.9 percent in November. Heating oil was 71.3 percent more expensive year on year.",
+        "heading": "Energy prices in Saarland are moving in different directions",
+        "paragraphs": [
+          "On 30 November, Saarländischer Rundfunk reported the first November consumer price results from Saarland’s statistical office. Annual inflation stood at 2.9 percent, while the consumer price index declined by 0.6 percent compared with October to reach 125.5 points. Annual inflation had been 3.4 percent in October.",
+          "One of the most striking year-on-year increases was in heating oil, up 71.3 percent compared with November 2025. SR reported that motor fuel also remained markedly more expensive in annual terms, although pump prices had recently fallen. An annual increase and a decline in recent weeks are not contradictory: they measure different periods.",
+          "The price index measures the average change for an entire consumption basket. Households buying heating oil or relying on cars for daily travel may experience a different increase in costs from those with little expenditure on these items. Saarland’s overall inflation rate of 2.9 percent does not mean that each energy product increased by that amount.",
+          "Food prices increased by an average of 0.7 percent. Vegetables cost 8 percent more than a year earlier, while fruit was 2 percent cheaper and dairy products and eggs were 4.1 percent cheaper. Households should keep in mind that a regional average is not their own shopping basket. On the same day, Destatis reported provisional nationwide annual inflation of 2.6 percent.",
+          "Readers buying heating oil may find it useful to compare current delivered prices, quantities and delivery conditions; tenants can review their heating-cost statements. The German consumer federation also called for a cap on refinery margins that day. This is a demand from a consumer organisation, not a guarantee of automatic price reductions or a measure enacted into law."
+        ],
+        "category": "Local news"
+      },
+      "de": {
+        "title": "Inflation im Saarland sinkt auf 2,9 Prozent, Heizöl ist 71,3 Prozent teurer",
+        "description": "Nach vorläufigen Landesdaten, über die der SR berichtet, sank die Jahresteuerung im Saarland von 3,4 Prozent im Oktober auf 2,9 Prozent im November. Heizöl verteuerte sich binnen Jahresfrist um 71,3 Prozent.",
+        "heading": "Die Energiepreise im Saarland entwickeln sich unterschiedlich",
+        "paragraphs": [
+          "Am 30. November berichtete der Saarländische Rundfunk über die ersten November-Ergebnisse des Statistischen Amts des Saarlandes. Die Jahresteuerung betrug 2,9 Prozent, während der Verbraucherpreisindex gegenüber Oktober um 0,6 Prozent auf 125,5 Punkte sank. Im Oktober hatte die jährliche Inflationsrate 3,4 Prozent betragen.",
+          "Einer der auffälligsten Preisanstiege im Jahresvergleich betraf Heizöl: Gegenüber November 2025 lag der Preis um 71,3 Prozent höher. Nach Angaben des SR blieben auch Kraftstoffe gegenüber dem Vorjahr deutlich teurer, obwohl die Tankstellenpreise zuletzt gesunken waren. Ein Anstieg im Jahresvergleich und ein Rückgang in den vergangenen Wochen sind kein Widerspruch; es sind unterschiedliche Vergleichszeiträume.",
+          "Der Preisindex misst die durchschnittliche Veränderung eines gesamten Warenkorbs. Haushalte, die Heizöl kaufen oder im Alltag auf das Auto angewiesen sind, können eine andere Kostenentwicklung erleben als Haushalte mit geringen Ausgaben in diesen Bereichen. Die allgemeine Inflationsrate von 2,9 Prozent bedeutet nicht, dass sich jedes Energieprodukt im gleichen Umfang verteuert hat.",
+          "Nahrungsmittel verteuerten sich im Durchschnitt um 0,7 Prozent. Gemüse kostete 8 Prozent mehr als vor einem Jahr, Obst dagegen 2 Prozent weniger und Molkereiprodukte sowie Eier 4,1 Prozent weniger. Haushalte sollten bedenken, dass der regionale Durchschnitt nicht dem eigenen Warenkorb entspricht. Am selben Tag meldete Destatis bundesweit eine vorläufige Jahresteuerung von 2,6 Prozent.",
+          "Für Heizölkäufer kann es sinnvoll sein, aktuelle Lieferpreise, Mengen und Lieferbedingungen zu vergleichen; Mietende können ihre Heizkostenabrechnungen prüfen. Der Verbraucherzentrale Bundesverband forderte am selben Tag außerdem eine Begrenzung der Raffineriemargen. Das ist eine Forderung des Verbraucherschutzes, keine Garantie für automatisch sinkende Preise oder eine in Kraft getretene Regelung."
+        ],
+        "category": "Regionalnachrichten"
       }
     }
   },

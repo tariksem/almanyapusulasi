@@ -1233,10 +1233,11 @@
       "topic": "money",
       "sourceDate": "2026-11-19",
       "reviewBy": "2027-01-15",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "legalStatus": "reported_event",
       "priority": 16,
-      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N081_61_63.html"
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N081_61_63.html",
+      "editorialV4EnrichedOn": "2026-11-30"
     },
     "zoll-finanzkriminalitaet-bundestag-november-2026": {
       "state": "published",
@@ -1412,10 +1413,11 @@
       "topic": "migration",
       "sourceDate": "2026-11-11",
       "reviewBy": "2027-01-15",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "legalStatus": "reported_event",
       "priority": 17,
-      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N078_13.html"
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N078_13.html",
+      "editorialV4EnrichedOn": "2026-11-30"
     },
     "energie-monitoringbericht-november-2026": {
       "state": "published",
@@ -1825,6 +1827,19 @@
       "source": "https://www.presseportal.de/pm/74416/6400670",
       "city": "Berlin",
       "region": "Berlin",
+      "editorialV4EnrichedOn": "2026-11-30"
+    },
+    "saarland-kasim-enflasyon-heizoel-2026-11-30": {
+      "state": "published",
+      "category": "Yerel haberler",
+      "topic": "local",
+      "sourceDate": "2026-11-30",
+      "reviewBy": "2026-12-10",
+      "verifiedOn": "2026-11-30",
+      "legalStatus": "reported_event",
+      "priority": 16,
+      "source": "https://www.tagesschau.de/inland/regional/saarland/sr-heizoel-benzin-und-diesel-im-saarland-deutlich-teurer-als-vor-einem-jahr-102.html",
+      "region": "Saarland",
       "editorialV4EnrichedOn": "2026-11-30"
     }
   }
