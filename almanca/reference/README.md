@@ -236,3 +236,37 @@ assessment behavior requires an explicitly approved separate change.
 - [ ] Report content scope, mapping, instructional decisions, test results and
   unresolved risks in the unit PR. No real-learner pilot is required by the
   owner's 2026-11-30 approval; preserve automated checks and accessibility.
+
+## Approved pronunciation assistance (30 November 2026)
+
+This add-on is optional presentation data, not a new assessment or audio
+version. Do not change the D.3.2 layout, scoring, question IDs, choices,
+answers, audio files, hashes, storage records, or source texts.
+
+- Add a unit-level `turkishReadings` object: exact German first-win, vocabulary
+  (`lesson.vocab[].de`), and focus label (`lesson.blocks[].vocab[].de` /
+  German shared string) → manually reviewed Turkish-readable approximation.
+  For A1/A2, if present the map must cover the entire set; future A1/A2 units
+  must provide it. Repeated labels use a single value. B1/B2 can include only
+  difficult words; never produce phonetic guesses solely by substituting letters.
+- A1 initially on; A2/B1/B2 initially off; a deliberate choice is shared across
+  reference units on the device under `AP-REF-turkish-readings-v1`. The switch
+  and Turkish hints appear only in the TR locale. Guide links are localized.
+  No pronunciation hints in question controls, exams, review, project or
+  assessment records. No changes to completion, first attempts, or review dates.
+- `(ch₁)` means Ich-Laut [ç] (hard palate; **not Turkish ç**); `(ch₂)`
+  means Ach-Laut [x] (soft palate; not h/k). Render tokens as accessible links
+  to the appropriate guide section. Double vowel letters mark length, not
+  syllables. Weak e/ı and r are approximations; proper-name pronunciations may
+  vary. Keep IPA optional in the guide; no invented sound or fake isolated clip.
+- Shared guide `/almanca/telaffuz/` (TR/EN/DE) includes original schematic
+  diagrams, common sound patterns, vowel length/stress, verified links to
+  existing whole recordings and primary-source references. Links to recordings
+  must point only to actual transcripts containing the cited wording. Do not
+  generate or change audio without separate approval.
+- Validate complete/partial map policy, TR-only display, preference persistence,
+  CH anchors, no test hints, old content hashes, no overflow, native disclosure,
+  and the existing D.3.2 fold + progress/assessment QA. Reference guide: Goethe
+  Institut's *Lauter bitte!* (Ich-/Ach-Laut), Duden pronunciation guide and
+  optional regional variants; approximation is a training aid, not a
+  substitute for the German audio or an exact phonetic transcription.
