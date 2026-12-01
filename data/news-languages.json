@@ -474,38 +474,56 @@
       "city": "Paderborn",
       "state": "Nordrhein-Westfalen",
       "tr": {
-        "title": "Paderborn’dan Schalke’ye 8:1’lik tarihi galibiyet",
-        "description": "SC Paderborn, Bundesliga karşılaşmasında Schalke 04’ü 8:1 yendi. Stefano Marino üç gol attı.",
+        "title": "Paderborn’dan Schalke’ye 8:1: Marino’nun tarihi üç golü",
+        "description": "SC Paderborn, Bundesliga’nın 11. haftasında Schalke 04’ü 8:1 yendi. Stefano Marino, kulübün Bundesliga tarihinde bir maçta üç gol atan ilk oyuncu oldu.",
         "category": "Spor Arenası",
-        "heading": "Maç ve yaklaşan derbi",
+        "heading": "Karşılaşmanın nasıl koptuğu ve derbi öncesi tablo",
         "paragraphs": [
-          "28 Kasım’da Paderborn’da oynanan karşılaşma ev sahibi takımın olağanüstü skoruyla sonuçlandı. Paderborn ilk devreyi 3:0 önde bitirdi ve ikinci yarıda beş gol daha kaydetti.",
-          "Stefano Marino üç golle galibiyetin öne çıkan oyuncusu oldu. Schalke’nin tek golü Adil Aouchiche’den geldi. WDR’nin maç raporuna göre Schalke 11 maç sonunda yedi puanla baraj sırasındaydı.",
-          "Sonraki hafta Paderborn deplasmanda Bayern Münih ile karşılaşacak; Schalke ise Borussia Dortmund derbisine hazırlanıyor."
+          "28 Kasım’da Home Deluxe Arena’da oynanan maçta, DFB’nin resmî kaydına göre 15 bin seyirci önünde Paderborn 8:1 kazandı. İlk yarı 3:0 bitti. İki takım da yeni yükselmişti; bu sonuç özellikle Schalke’nin ligde kalma mücadelesi açısından dikkat çekici.",
+          "Maçın kırılma noktası ev sahibi ekibin duran toptan bulduğu ilk gol oldu. Ardından Stefano Marino iki kez ağları havalandırarak devre arasına geniş bir farkla gidilmesini sağladı. İkinci yarıda Marino üçüncü golünü attığında fark açılmıştı; Adil Aouchiche Schalke adına tek golü kaydetti.",
+          "Bundesliga’nın resmî maç raporuna göre Marino, dört şutla üç gol üretti ve kulübün üst ligdeki ilk hat-trick’ini yaptı. Paderborn’un beklenen gol değeri 5,03, Schalke’ninki 1,54 oldu. Beklenen gol (xG), şutların gol olma olasılıklarını toplayan istatistiksel bir ölçüdür; gerçek skoru değiştirmez.",
+          "WDR’nin güncellenen maç analizinde Schalke’nin 11 karşılaşmadan 7 puanla 16. sırada, yani baraj bölgesinde bulunduğu bildirildi. Bir maçta sekiz gol yenilmesi tek başına düşme anlamına gelmez; sezonun kalanındaki performans belirleyici olacak.",
+          "Paderborn’un sıradaki rakibi deplasmanda Bayern Münih, Schalke’nin ise Borussia Dortmund. Taraftarlar için yeni maçın saati, kadro ve sonuç bilgilerini Bundesliga'nın resmî maç merkezi veya DFB veri merkezinden kontrol etmek, maç sonu yorumlarını kesin fikstürden ayırmanın en güvenilir yolu."
         ]
       },
       "en": {
-        "title": "Paderborn crush Schalke 8–1 in a historic win",
-        "description": "SC Paderborn defeated Schalke 04 by 8:1 in the Bundesliga. Stefano Marino scored three goals.",
+        "title": "Paderborn beat Schalke 8:1: Marino’s historic hat-trick",
+        "description": "SC Paderborn beat Schalke 04 by 8:1 on Bundesliga matchday 11. Stefano Marino became the club’s first player to score three goals in a Bundesliga match.",
         "category": "Sports Arena",
-        "heading": "The match and the upcoming derby",
+        "heading": "How the match got away from Schalke, and the derby ahead",
         "paragraphs": [
-          "The 28 November match in Paderborn ended with an extraordinary scoreline for the hosts. Paderborn led 3:0 at half-time and scored five more goals after the break.",
-          "Stefano Marino stood out with a hat-trick, while Adil Aouchiche scored Schalke’s only goal. According to WDR’s match report, Schalke had seven points from 11 games and occupied the relegation play-off position.",
-          "Next week Paderborn travel to Bayern Munich, while Schalke prepare for their derby against Borussia Dortmund."
+          "According to the DFB’s official record, Paderborn won 8:1 in front of 15,000 spectators at the Home Deluxe Arena on 28 November. The half-time score was 3:0. Both teams had recently been promoted, making the result particularly significant for Schalke’s fight to stay in the division.",
+          "The turning point came with the hosts’ opening goal from a set piece. Stefano Marino then scored twice to establish a large half-time lead. His third goal after the break widened the gap further, with Adil Aouchiche netting Schalke’s only goal.",
+          "The official Bundesliga report says Marino scored three times from four shots, recording the club’s first top-flight hat-trick. Paderborn registered 5.03 expected goals against Schalke’s 1.54. Expected goals (xG) sum the estimated likelihood of shots becoming goals; the statistic does not change the actual score.",
+          "WDR’s updated match analysis put Schalke in 16th place, the relegation play-off position, with 7 points from 11 matches. Conceding eight goals in one match does not automatically mean relegation; performance over the rest of the season will determine the outcome.",
+          "Paderborn next visit Bayern Munich, while Schalke face Borussia Dortmund. Fans can consult the official Bundesliga match centre or the DFB data centre for kick-off times, line-ups and results rather than treating post-match commentary as confirmed fixture information."
         ]
       },
       "de": {
-        "title": "Paderborn feiert historisches 8:1 gegen Schalke",
-        "description": "Der SC Paderborn besiegte Schalke 04 in der Bundesliga mit 8:1. Stefano Marino erzielte drei Treffer.",
+        "title": "Paderborn schlägt Schalke 8:1: Marinos historischer Dreierpack",
+        "description": "Der SC Paderborn besiegte Schalke 04 am 11. Bundesliga-Spieltag mit 8:1. Stefano Marino erzielte als erster Spieler des Vereins drei Tore in einer Bundesliga-Partie.",
         "category": "Sportarena",
-        "heading": "Das Spiel und das bevorstehende Derby",
+        "heading": "Wie Schalke das Spiel entglitt und was vor dem Derby zählt",
         "paragraphs": [
-          "Die Partie am 28. November in Paderborn endete mit einem außergewöhnlichen Ergebnis für die Gastgeber. Zur Halbzeit stand es 3:0, nach der Pause legte Paderborn fünf weitere Treffer nach.",
-          "Stefano Marino ragte mit drei Toren heraus, für Schalke traf nur Adil Aouchiche. Laut WDR-Spielbericht stand Schalke mit sieben Punkten aus 11 Spielen auf dem Relegationsplatz.",
-          "Nächste Woche tritt Paderborn beim FC Bayern München an; Schalke bereitet sich auf das Derby gegen Borussia Dortmund vor."
+          "Laut offizieller DFB-Spielstatistik gewann Paderborn am 28. November vor 15.000 Zuschauern in der Home Deluxe Arena mit 8:1. Zur Pause stand es 3:0. Beide Mannschaften waren gerade aufgestiegen; besonders für Schalkes Kampf um den Klassenerhalt war das Ergebnis bemerkenswert.",
+          "Der erste Treffer der Gastgeber nach einem Standard leitete die Wende ein. Stefano Marino traf anschließend zweimal und sorgte für einen deutlichen Pausenvorsprung. Nach dem Seitenwechsel vergrößerte sein drittes Tor den Abstand; Adil Aouchiche erzielte den einzigen Schalker Treffer.",
+          "Dem offiziellen Bundesliga-Spielbericht zufolge gelangen Marino drei Treffer mit vier Torschüssen; es war der erste Dreierpack des Vereins in der höchsten Liga. Paderborn kam auf 5,03 erwartete Tore, Schalke auf 1,54. Expected Goals (xG) summieren die geschätzten Torwahrscheinlichkeiten von Abschlüssen; am tatsächlichen Ergebnis ändern sie nichts.",
+          "Die aktualisierte WDR-Analyse verortete Schalke nach 11 Spielen mit 7 Punkten auf dem 16. Rang, dem Relegationsplatz. Acht Gegentore in einer Partie bedeuten nicht automatisch den Abstieg; die Leistungen im weiteren Saisonverlauf entscheiden.",
+          "Paderborn tritt als Nächstes beim FC Bayern an, Schalke trifft auf Borussia Dortmund. Fans können Anstoßzeiten, Aufstellungen und Ergebnisse im offiziellen Bundesliga-Matchcenter oder DFB-Datencenter prüfen, statt Nachberichte mit verbindlichen Spielterminen zu verwechseln."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "DFB – Offizielles Datencenter",
+          "url": "https://datencenter.dfb.de/datencenter/bundesliga/2026-2027/11/sc-paderborn-07-fc-schalke-04-2419459",
+          "date": "2026-11-28"
+        },
+        {
+          "name": "Bundesliga – Offizieller Spielbericht",
+          "url": "https://www.bundesliga.com/de/bundesliga/news/sc-paderborn-07-fc-schalke-04-spieltag-11-spielbericht-highlights-40183",
+          "date": "2026-11-28"
+        }
+      ]
     },
     "berlin-rotes-rathaus-weihnachtsmarkt-2026": {
       "format": "report",
@@ -789,38 +807,57 @@
       "legalStatus": "official_report",
       "reviewBy": "2026-12-20",
       "tr": {
-        "title": "Entegrasyon raporu: Eğitimde ilerleme, iş hayatında eşitsizlikler sürüyor",
-        "description": "11 Kasım’da sunulan rapor, göçmenlerin çocuklarının eğitim ve istihdamda ilerleme kaydettiğini; bazı grupların hâlâ engellerle karşılaştığını gösteriyor.",
+        "title": "Almanya’nın entegrasyon raporu: Eğitimde ilerleme, işe erişimde engeller",
+        "description": "11 Kasım’da federal kabineye sunulan rapor, göçmenlerin çocuklarının eğitimde ilerlediğini; özellikle kendisi göç etmiş kadınların iş ve toplumsal yaşama katılımda hâlâ eşitsizliklerle karşılaştığını gösteriyor.",
         "category": "Göç ve vatandaşlık",
-        "heading": "Raporun iki yönü",
+        "heading": "Rapor neden önemli, göçmen aileler için ne ifade ediyor?",
         "paragraphs": [
-          "Federal hükümetin 15. entegrasyon raporu, eğitimden iş hayatına, barınmadan toplumsal katılıma kadar 14 alanı inceliyor. Göç edenlerin çocuklarının ebeveynlerine göre daha yüksek eğitim düzeylerine ulaştığı belirtiliyor.",
-          "Ancak özellikle göç etmiş kadınlar için eğitim, mesleki fırsatlar ve toplumsal yaşama katılımda eşitsizlikler devam ediyor. Rapor, iş yerindeki sosyal temasların ve mesleki dil kurslarının önemini vurguluyor.",
-          "2025 yılında Almanya’da 21,8 milyon göç geçmişine sahip kişi yaşıyordu. Bu nüfusun sağlık, bakım, ulaşım ve konaklama gibi sektörlerde iş gücünün korunmasına katkısı da raporda yer alıyor."
+          "Federal hükümetin göç ve entegrasyondan sorumlu temsilcisi Natalie Pawlik, 15. entegrasyon raporunu 11 Kasım’da kabineye sundu. İki yılda bir hazırlanan çalışma, eğitim, istihdam, gelir, sağlık, konut, dil ve ırkçılık gibi toplam 14 alanı değerlendiriyor. Bu belge yeni bir yasa değil; veriler üzerinden mevcut koşulları değerlendiren bir rapor.",
+          "Raporun önemli bulgularından biri kuşaklar arasındaki değişim. Almanya’ya göç edenlerin çocukları, ebeveynlerine kıyasla daha yüksek eğitim yeterliliklerine erişiyor; bu da iş hayatında fırsatları artırıyor. Ancak bu genel gelişme, tüm ailelerin aynı ilerlemeyi kaydettiği anlamına gelmiyor.",
+          "Kendisi göç etmiş kadınlar bakımından ise eğitim, mesleki fırsatlar ve toplumsal katılım alanlarında sorunlar devam ediyor. Hükümet, işe erişimde mesleki Almanca kurslarının ve çalışma ortamında kurulan sosyal ilişkilerin rolüne dikkat çekiyor. MY TURN gibi programlar, göç etmiş kadınların mesleki eğitim ve istihdama geçişini desteklemeyi amaçlıyor.",
+          "2025’te Almanya’da göç geçmişi bulunan 21,8 milyon kişi yaşıyordu; bu, ülke nüfusunun dörtte birinden fazlası. Rapor, bu kişilerin ve sonraki kuşakların sağlık, sosyal hizmet, bakım, konaklama, ulaşım ve lojistik gibi sektörlerde iş gücünün korunmasına katkısını da vurguluyor.",
+          "Okul kararı, mesleki gelişim veya iş arama sürecindeki aileler için raporun pratik değeri, genel istatistiklerle kişisel ihtiyacı ayırabilmek. Federal hükümetin kaynak sayfasından Destatis’in Dashboard Integration verilerine ve ilgili destek programlarına geçilebilir. Bir kursa veya programa uygunluk, bireysel başvuru koşulları üzerinden ayrıca kontrol edilmeli."
         ]
       },
       "en": {
-        "title": "Integration report: progress in education, barriers remain at work",
-        "description": "The report presented on 11 November identifies progress among immigrants’ children in education and employment, while some groups still face barriers.",
+        "title": "Germany’s integration report: educational progress, barriers to employment",
+        "description": "The report presented to the federal cabinet on 11 November shows educational progress among immigrants’ children, while women who themselves migrated still face unequal opportunities in work and society.",
         "category": "Migration and citizenship",
-        "heading": "Two sides of the report",
+        "heading": "Why the report matters and what it means for immigrant families",
         "paragraphs": [
-          "Germany’s 15th federal integration report examines 14 fields, ranging from education and employment to housing and participation. It finds that immigrants’ children achieve higher qualifications than their parents.",
-          "Barriers in education, career opportunities and participation remain, particularly for women who immigrated themselves. The report underlines the role of social contact in workplaces and vocational language courses.",
-          "In 2025, Germany had 21.8 million residents with an immigration history. The report also describes their contribution to maintaining the workforce in sectors such as health, care, transport and hospitality."
+          "On 11 November, the federal commissioner for migration and integration, Natalie Pawlik, presented the 15th integration report to the cabinet. Produced every two years, it assesses 14 areas including education, employment, income, health, housing, language and racism. It is not a new law but a data-based assessment of current conditions.",
+          "One important finding concerns change across generations. Children of people who immigrated to Germany attain higher educational qualifications than their parents, improving their opportunities at work. This overall progress does not mean that every family has experienced the same improvement.",
+          "Women who have migrated themselves continue to face obstacles in education, careers and participation. The government highlights vocational German courses and social contacts at work as important for access to employment. Programmes such as MY TURN aim to support immigrant women as they enter vocational training and employment.",
+          "In 2025, 21.8 million people with an immigration history lived in Germany, representing more than a quarter of the population. The report also emphasises their and their descendants’ contributions to sustaining the workforce in health, social services, care, hospitality, transport and logistics.",
+          "For families making decisions about school, training or job searches, the report’s practical value is in distinguishing aggregate statistics from individual needs. The government’s source page links to Destatis’s Integration Dashboard and relevant support programmes. Eligibility for a specific course or programme should be checked against its individual application criteria."
         ]
       },
       "de": {
-        "title": "Integrationsbericht: Fortschritte bei Bildung, Hürden im Beruf bleiben",
-        "description": "Der am 11. November vorgelegte Bericht zeigt Fortschritte bei Bildung und Beruf der Nachkommen Eingewanderter, aber auch fortbestehende Hürden für einige Gruppen.",
+        "title": "Integrationsbericht: Fortschritte bei Bildung, Hürden beim Berufseinstieg",
+        "description": "Der am 11. November dem Bundeskabinett vorgelegte Bericht zeigt Bildungsfortschritte bei Nachkommen Eingewanderter. Vor allem selbst eingewanderte Frauen haben weiterhin ungleiche Chancen in Beruf und Gesellschaft.",
         "category": "Migration und Einbürgerung",
-        "heading": "Zwei Seiten des Berichts",
+        "heading": "Warum der Bericht wichtig ist und was er für Einwandererfamilien bedeutet",
         "paragraphs": [
-          "Der 15. Integrationsbericht des Bundes betrachtet 14 Themenfelder von Bildung und Arbeit bis zu Wohnen und Teilhabe. Nachkommen Eingewanderter erreichen demnach höhere Bildungsabschlüsse als ihre Eltern.",
-          "Insbesondere für selbst eingewanderte Frauen bestehen weiterhin Hürden bei Bildung, Berufschancen und gesellschaftlicher Teilhabe. Der Bericht betont die Rolle von Kontakten am Arbeitsplatz und Berufssprachkursen.",
-          "2025 lebten 21,8 Millionen Menschen mit Einwanderungsgeschichte in Deutschland. Der Bericht beschreibt auch ihren Beitrag zur Fachkräftesicherung unter anderem in Gesundheit, Pflege, Verkehr und Gastgewerbe."
+          "Am 11. November legte die Integrationsbeauftragte des Bundes, Natalie Pawlik, dem Kabinett den 15. Integrationsbericht vor. Die alle zwei Jahre erstellte Untersuchung bewertet 14 Bereiche, darunter Bildung, Arbeit, Einkommen, Gesundheit, Wohnen, Sprache und Rassismus. Sie ist kein neues Gesetz, sondern eine datenbasierte Bestandsaufnahme.",
+          "Ein zentraler Befund betrifft den Wandel zwischen Generationen. Nachkommen von Menschen, die nach Deutschland eingewandert sind, erreichen höhere Bildungsabschlüsse als ihre Eltern und verbessern so ihre beruflichen Möglichkeiten. Diese allgemeine Entwicklung bedeutet jedoch nicht, dass alle Familien im gleichen Maß Fortschritte erfahren.",
+          "Selbst eingewanderte Frauen stoßen weiterhin auf Hürden in Bildung, Beruf und gesellschaftlicher Teilhabe. Die Bundesregierung hebt Berufssprachkurse und soziale Kontakte am Arbeitsplatz als wichtige Faktoren beim Zugang zu Arbeit hervor. Programme wie MY TURN sollen eingewanderte Frauen beim Übergang in Ausbildung und Beschäftigung unterstützen.",
+          "2025 lebten in Deutschland 21,8 Millionen Menschen mit Einwanderungsgeschichte, also mehr als ein Viertel der Bevölkerung. Der Bericht betont auch ihren und den Beitrag ihrer Nachkommen zur Sicherung von Arbeitskräften in Gesundheit, Sozialwesen, Pflege, Gastgewerbe, Verkehr und Logistik.",
+          "Für Familien bei Schulentscheidungen, beruflicher Weiterbildung oder Arbeitssuche liegt der praktische Nutzen darin, Gesamtstatistiken vom individuellen Bedarf zu unterscheiden. Die Quellenseite der Bundesregierung führt zum Dashboard Integration von Destatis und zu den Förderangeboten. Die persönliche Teilnahmeberechtigung an einem Kurs oder Programm sollte anhand der jeweiligen Antragsbedingungen geprüft werden."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "Bundesregierung – Regierungspressekonferenz",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-11-november-2026-2460578",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Destatis – Dashboard Integration",
+          "url": "https://www.dashboard-integration.de/integration",
+          "date": "2026-12-01",
+          "dateType": "checked"
+        }
+      ]
     },
     "verbraucherkredite-bnpl-november-2026": {
       "format": "report",
@@ -1202,44 +1239,55 @@
       "city": "Saarbrücken",
       "state": "Saarland",
       "tr": {
-        "title": "Saarland’da Advent cumartesileri toplu taşıma ücretsiz",
-        "description": "28 Kasım ile 5, 12 ve 19 Aralık günlerinde saarVV tarifesindeki otobüs ve bölgesel trenlerde ücret alınmıyor.",
+        "title": "Saarland’da üç Advent cumartesisi daha ücretsiz ulaşım",
+        "description": "5, 12 ve 19 Aralık’ta saarVV ağı içinde otobüs, Saarbahn ve bölgesel trenler ücretsiz. Bilet veya ön kayıt gerekmiyor; seferler önceden kontrol edilmeli.",
         "category": "İyi Haberler",
-        "heading": "Biletsiz yolculuk",
+        "heading": "Hangi günler ve hatlar ücretsiz, yolculuk nasıl planlanır?",
         "paragraphs": [
-          "SR’nin 27 Kasım tarihli haberine göre eyalet yönetimi, Noel öncesi alışveriş döneminde toplu ulaşımı desteklemek için Advent cumartesilerinde ücretsiz seyahat uygulamasını başlattı.",
-          "KVS ulaşım şirketinin açıklamasına göre uygulama saarVV tarife alanındaki otobüsleri, Saarbahn’ı ve 2. sınıf bölgesel trenleri kapsıyor. Önceden bilet almak veya kayıt yaptırmak gerekmiyor.",
-          "Uygulama yalnızca belirtilen dört cumartesi günü, seferler sona erene kadar geçerli. Diğer günler ve kapsam dışı yolculuklar için normal tarife koşulları geçerli."
+          "28 Kasım’da başlayan uygulama, 5, 12 ve 19 Aralık 2026 cumartesilerinde devam ediyor. Eyalet yönetimi Noel alışverişi döneminde hanelerin ulaşım masraflarını azaltmayı ve yerel esnafa destek olmayı amaçlıyor.",
+          "KVS’nin bilgilendirmesine göre saarVV tarifesinin geçerli olduğu otobüsler, Saarbahn ve RB, RE, S-Bahn türü bölgesel trenlerin 2. sınıfı kapsamda. Yolculuk için bilet satın almak veya önceden kayıt yaptırmak gerekmiyor. Ücretsiz seferler sadece belirlenen cumartesilerde, o günün işletme sonuna kadar geçerli.",
+          "Coğrafi sınır ile tarife sınırı aynı olmayabilir. SR’nin 28 Kasım tarihli ayrıntılı haberinde Saarbahn S1 hattının Sarreguemines’e uzanan bölümü ile belirli Fransa ve Rheinland-Pfalz bağlantılarının da kapsandığı bildiriliyor. Ancak bu durum Fransa veya Rheinland-Pfalz’daki bütün trenlerin ücretsiz olduğu anlamına gelmiyor.",
+          "Saarbrücken veya Saarlouis’te Noel pazarına gitmek, şehir merkezinde alışveriş yapmak ya da yakınlarını ziyaret etmek isteyenler için uygulama özellikle yararlı. Gideceğiniz hattın saarVV tarifesine dahil olup olmadığını ve dönüş seferini KVS veya saarVV seyahat planlayıcısından kontrol edin.",
+          "Ücretsiz olması her seferin mutlaka yapılacağı anlamına gelmez. SR’nin 28 Kasım haberinde Saarbahn’daki iş uyuşmazlığı nedeniyle olası sefer aksamalarına dikkat çekilmişti. Yola çıkmadan güncel ulaşım duyurularını kontrol etmek, özellikle akşam dönüşlerinde alternatif plan yapmak iyi olur."
         ]
       },
       "en": {
-        "title": "Free public transport on Advent Saturdays in Saarland",
-        "description": "Buses and regional trains within the saarVV fare area are free on 28 November and on 5, 12 and 19 December.",
+        "title": "Three more Advent Saturdays of free transport in Saarland",
+        "description": "On 5, 12 and 19 December, buses, Saarbahn and regional trains within the saarVV network are free. No ticket or advance registration is needed; check services before travelling.",
         "category": "Good news",
-        "heading": "Travel without a ticket",
+        "heading": "Which days and routes are free, and how to plan your journey",
         "paragraphs": [
-          "According to SR’s report on 27 November, the state government introduced free travel on Advent Saturdays to encourage public transport during the pre-Christmas shopping season.",
-          "The KVS transport operator says the offer covers buses, Saarbahn and second-class regional trains within the saarVV fare area. No advance ticket or registration is necessary.",
-          "The offer applies only on the four specified Saturdays until the end of services. Normal fare conditions apply on other days and to journeys outside the offer."
+          "The offer started on 28 November and continues on Saturdays 5, 12 and 19 December 2026. The state government aims to reduce households’ transport expenses and support local businesses during the Christmas shopping period.",
+          "According to KVS, the offer covers buses, Saarbahn and second-class regional trains (RB, RE and S-Bahn) within the saarVV fare area. Neither a ticket purchase nor advance registration is required. Free travel applies only on the specified Saturdays, until the end of services that day.",
+          "Geographical and fare-area boundaries are not always identical. In its detailed 28 November report, SR said that the S1 Saarbahn section to Sarreguemines and certain connections to France and Rhineland-Palatinate were included. This does not make all trains in France or Rhineland-Palatinate free.",
+          "The scheme is particularly useful for visits to Christmas markets in Saarbrücken or Saarlouis, local shopping or visiting relatives. Check whether your route is covered by the saarVV fare and look up your return connection using the KVS or saarVV journey planner.",
+          "Free travel does not guarantee that every scheduled service will run. SR’s 28 November report highlighted the possibility of disruption because of the Saarbahn labour dispute. Check current transport notices before setting out and consider an alternative, especially for evening journeys home."
         ]
       },
       "de": {
-        "title": "Kostenloser Nahverkehr an Adventssamstagen im Saarland",
-        "description": "Am 28. November sowie am 5., 12. und 19. Dezember sind Busse und Nahverkehrszüge im saarVV-Tarifgebiet kostenlos.",
+        "title": "Saarland: Noch drei kostenlose Adventssamstage im Nahverkehr",
+        "description": "Am 5., 12. und 19. Dezember fahren Busse, Saarbahn und Nahverkehrszüge im saarVV-Gebiet kostenlos. Fahrschein oder Anmeldung sind nicht nötig; Verbindungen vorher prüfen.",
         "category": "Gute Nachrichten",
-        "heading": "Fahren ohne Fahrschein",
+        "heading": "Welche Tage und Strecken kostenlos sind und wie man die Fahrt plant",
         "paragraphs": [
-          "Wie der SR am 27. November berichtete, hat die Landesregierung die kostenlose Fahrt an den Adventssamstagen eingeführt, um öffentliche Verkehrsmittel in der vorweihnachtlichen Einkaufszeit zu fördern.",
-          "Nach Angaben des Verkehrsunternehmens KVS umfasst das Angebot Busse, Saarbahn und Nahverkehrszüge in der zweiten Klasse im saarVV-Tarifgebiet. Ein vorheriger Ticketkauf oder eine Registrierung sind nicht erforderlich.",
-          "Die Aktion gilt nur an den vier genannten Samstagen jeweils bis Betriebsschluss. An anderen Tagen und für Fahrten außerhalb des Angebots gelten die normalen Tarifbedingungen."
+          "Die Aktion begann am 28. November und wird an den Samstagen 5., 12. und 19. Dezember 2026 fortgesetzt. Die Landesregierung möchte in der Weihnachtseinkaufszeit Haushalte bei Fahrtkosten entlasten und die örtlichen Geschäfte unterstützen.",
+          "Laut KVS gelten die kostenlosen Fahrten für Busse, Saarbahn und Nahverkehrszüge (RB, RE und S-Bahn) in der 2. Klasse im saarVV-Tarifgebiet. Weder ein Fahrscheinkauf noch eine vorherige Registrierung ist erforderlich. Das Angebot gilt ausschließlich an den genannten Samstagen bis zum jeweiligen Betriebsschluss.",
+          "Geografische Grenzen und Tarifgrenzen sind nicht immer identisch. Im ausführlichen Bericht vom 28. November nannte der SR auch den Saarbahnabschnitt der S1 bis Saargemünd sowie bestimmte Verbindungen nach Frankreich und Rheinland-Pfalz. Damit sind nicht sämtliche Züge in Frankreich oder Rheinland-Pfalz kostenlos.",
+          "Für Weihnachtsmarktbesuche in Saarbrücken oder Saarlouis, Einkäufe in der Innenstadt oder Besuche bei Verwandten ist die Aktion besonders nützlich. Prüfen Sie im Fahrplan von KVS oder saarVV, ob Ihre Strecke im Tarifgebiet liegt und wann die Rückfahrt möglich ist.",
+          "Kostenlos bedeutet nicht, dass jeder planmäßige Zug oder Bus garantiert fährt. Der SR wies am 28. November auf mögliche Einschränkungen wegen des Tarifkonflikts bei der Saarbahn hin. Vor der Abfahrt empfiehlt sich ein Blick auf aktuelle Verkehrsmeldungen und besonders für die abendliche Rückfahrt ein Alternativplan."
         ]
       },
       "additionalSources": [
         {
           "url": "https://www.kvs.de/de/news-gratis-zum-weihnachtsshopping-70",
           "name": "KVS GmbH – Gratis zum Weihnachtsshopping",
-          "date": "2026-11-29",
+          "date": "2026-12-01",
           "dateType": "checked"
+        },
+        {
+          "url": "https://www.tagesschau.de/inland/regional/saarland/sr-saarlaender-koennen-dieses-jahr-an-adventssamstagen-kostenlos-mit-bus-und-bahn-fahren-100.html",
+          "name": "SR / Tagesschau – Geltungsbereich und Verbindungen",
+          "date": "2026-11-28"
         }
       ]
     },
@@ -6668,6 +6716,56 @@
           "Für Heizölkäufer kann es sinnvoll sein, aktuelle Lieferpreise, Mengen und Lieferbedingungen zu vergleichen; Mietende können ihre Heizkostenabrechnungen prüfen. Der Verbraucherzentrale Bundesverband forderte am selben Tag außerdem eine Begrenzung der Raffineriemargen. Das ist eine Forderung des Verbraucherschutzes, keine Garantie für automatisch sinkende Preise oder eine in Kraft getretene Regelung."
         ],
         "category": "Regionalnachrichten"
+      }
+    },
+    "duesseldorf-e-scooter-pedelec-2026-12-01": {
+      "format": "report",
+      "published": "2026-12-01",
+      "sourceDate": "2026-11-26",
+      "source": "https://www.duesseldorf.de/aktuelles/news/detailansicht/newsdetail/e-scooter-und-pedelec-sharing-neu-geregelt-1",
+      "sourceName": "Landeshauptstadt Düsseldorf",
+      "legalStatus": "official_announcement",
+      "reviewBy": "2026-12-20",
+      "city": "Düsseldorf",
+      "state": "Nordrhein-Westfalen",
+      "tr": {
+        "title": "Düsseldorf’ta kiralık e-scooter ve elektrikli bisikletler için yeni dönem",
+        "description": "1 Aralık’tan itibaren Lime, Bolt ve Voi Düsseldorf’ta yeni belediye sözleşmeleriyle hizmet sunuyor. Park düzeni, güvenlik ve şehir genelinde erişim için yeni şartlar getiriliyor.",
+        "category": "Yerel haberler",
+        "heading": "Üç işletmeci, daha düzenli park ve daha geniş erişim",
+        "paragraphs": [
+          "Düsseldorf Belediyesi, 26 Kasım 2026’da şehirde paylaşımlı e-scooter ve pedal destekli elektrikli bisiklet (pedelec) hizmeti için işletme izinlerini üç şirkete verdiğini açıkladı. Yeni sistemin başlangıç tarihi 1 Aralık. İzinlerin ilk dönemi üç yıl olarak belirlendi.",
+          "Belediyenin açıklamasına göre yaya ve araç trafiğini tehlikeye sokacak şekilde bırakılan araçlar hızla kaldırılmalı veya başka bir yere taşınmalı. Operatörlerin ortak saha kontrolleriyle araçların düzenini ve kullanılabilirliğini takip etmesi de sözleşmenin bir parçası.",
+          "Yeni sistemin amacı hizmeti yalnızca yoğun merkezi bölgelerle sınırlamamak. Araç sayısı ve dağılımı için alt ve üst sınırlar öngörülüyor; her işletmecinin filosunun en az yüzde 15’inin pedelec olması gerekiyor. Dağılım düzenli değerlendirmeler ve ulaşım verileriyle uyarlanacak.",
+          "Teknoloji ve sürdürülebilirlik şartları da seçimin parçası. Belediye daha hassas konum bilgisi, park ve filo yönetiminde teknolojik denetim ile araçların operasyonel taşınmasında emisyonsuz araç kullanımını öngörüyor.",
+          "Kiralama yapacak yolcular, uygulamadaki güncel hizmet alanını, ücretini ve izinli park noktalarını kontrol etmeli. Belediye üç hizmeti Redy uygulamasına da entegre etmeyi ve hatalı park edilen araçların bildirimini kolaylaştırmayı planlıyor. Duyuruda yeni sabit yolculuk ücreti belirtilmiyor; fiyatlar için operatörün güncel koşulları esas."
+        ]
+      },
+      "en": {
+        "title": "Düsseldorf starts a new era for rental e-scooters and electric bicycles",
+        "description": "From 1 December, Lime, Bolt and Voi will serve Düsseldorf under new city concessions. The arrangements introduce requirements for parking, safety and citywide access.",
+        "category": "Local news",
+        "heading": "Three operators, tidier parking and broader access",
+        "paragraphs": [
+          "On 26 November 2026, the City of Düsseldorf announced that it had granted concessions for shared e-scooters and pedal-assisted electric bicycles (pedelecs) to three companies. The new arrangements start on 1 December. The initial concession period is three years.",
+          "According to the city, vehicles left in a way that endangers pedestrian or other traffic must be removed or relocated promptly. Joint inspections by the operators to monitor order and vehicle availability are also part of the arrangement.",
+          "The system aims to extend coverage beyond the busiest central areas. Minimum and maximum limits are planned for fleet size and distribution; at least 15 percent of each operator’s fleet must consist of pedelecs. Distribution will be adjusted using transport data and regular assessments.",
+          "Technology and sustainability are also part of the selection criteria. The city calls for more accurate location data, technological controls in parking and fleet management, and emission-free vehicles for operational transport of the rental vehicles.",
+          "Anyone renting should check the app for the current service area, price and permitted parking points. The city also plans integration of the three services into the Redy app and easier reporting of incorrectly parked vehicles. The announcement states no new fixed journey fare; consult the operator’s current conditions for prices."
+        ]
+      },
+      "de": {
+        "title": "Düsseldorf: Neue Regeln für Leih-E-Scooter und Pedelecs starten",
+        "description": "Ab 1. Dezember bieten Lime, Bolt und Voi ihre Dienste unter neuen städtischen Konzessionen an. Die Vorgaben betreffen Abstellen, Sicherheit und stadtweite Verfügbarkeit.",
+        "category": "Regionalnachrichten",
+        "heading": "Drei Anbieter, geordnetes Abstellen und breitere Verfügbarkeit",
+        "paragraphs": [
+          "Die Stadt Düsseldorf teilte am 26. November 2026 mit, dass sie drei Unternehmen Konzessionen für gemeinsam genutzte E-Scooter und Fahrräder mit elektrischer Tretunterstützung (Pedelecs) erteilt hat. Die neue Regelung beginnt am 1. Dezember. Die erste Konzessionslaufzeit beträgt drei Jahre.",
+          "Nach Angaben der Stadt müssen Fahrzeuge, die Fußgänger oder anderen Verkehr gefährden, zügig entfernt oder umgesetzt werden. Gemeinsame Kontrollen der Anbieter für Ordnung und Fahrzeugverfügbarkeit gehören ebenfalls zu den Vereinbarungen.",
+          "Das Angebot soll sich nicht auf besonders nachfragestarke Innenstadtbereiche beschränken. Für Größe und Verteilung der Flotten sind Mindest- und Höchstgrenzen vorgesehen; mindestens 15 Prozent jeder Anbieterflotte müssen Pedelecs sein. Die Verteilung soll anhand von Mobilitätsdaten und regelmäßigen Auswertungen angepasst werden.",
+          "Technik und Nachhaltigkeit sind ebenfalls Teil der Auswahlkriterien. Die Stadt sieht genauere Standortdaten, technische Kontrollen beim Abstellen und im Flottenmanagement sowie emissionsfreie Fahrzeuge für den betrieblichen Transport der Leihfahrzeuge vor.",
+          "Wer ein Fahrzeug ausleiht, sollte in der App das aktuelle Gebiet, den Preis und zulässige Abstellpunkte prüfen. Die Stadt plant außerdem die Aufnahme der drei Angebote in die Redy-App und eine einfachere Meldung falsch abgestellter Fahrzeuge. Die Mitteilung nennt keinen neuen festen Fahrpreis; für Preise gelten die aktuellen Bedingungen des Anbieters."
+        ]
       }
     }
   },
