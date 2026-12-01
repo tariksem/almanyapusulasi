@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 2,
+  "unitId": "A1-05",
+  "lesson": {
+    "id": "l02",
+    "title": {
+      "tr": "Ailede çoğul isimler",
+      "en": "Plural family nouns",
+      "de": "Familienwörter im Plural"
+    },
+    "goal": {
+      "tr": "Aile isimlerinin çoğul biçimlerini öğrenin ve ailedeki kişi sayılarını söyleyin.",
+      "en": "Learn plural forms of family nouns and state numbers of family members.",
+      "de": "Lernen Sie die Pluralformen der Familienwörter und nennen Sie die Anzahl der Familienmitglieder."
+    },
+    "minutes": 30,
+    "firstWin": "Das sind zwei Kinder.",
+    "firstWinMeaning": {
+      "tr": "Bunlar iki çocuk.",
+      "en": "These are two children.",
+      "de": "Zwei Kinder werden vorgestellt."
+    },
+    "recall": [
+      {
+        "tr": "L01: Bir kurgusal fotoğrafta anne, baba ve çocuğu doğru belirli artikelle tanıtın.",
+        "en": "L01: Introduce a mother, father and child in a fictional photo with the correct definite articles.",
+        "de": "L01: Stellen Sie Mutter, Vater und Kind auf einem erfundenen Foto mit dem richtigen bestimmten Artikel vor."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "plural-endungen",
+        "title": {
+          "tr": "Çoğul biçimler",
+          "en": "Plural forms",
+          "de": "Pluralformen"
+        },
+        "goal": {
+          "tr": "Çoğulda -er ve -n değişikliklerini tanıyın.",
+          "en": "Recognize common plural changes -er and -n.",
+          "de": "Erkennen Sie Pluralformen mit -er und -n."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "tr": "das Kind / die Kinder — çocuk / çocuklar",
+            "en": "das Kind / die Kinder — child / children",
+            "de": "das Kind / die Kinder"
+          },
+          {
+            "tr": "die Schwester / die Schwestern — kız kardeş / kız kardeşler",
+            "en": "die Schwester / die Schwestern — sister / sisters",
+            "de": "die Schwester / die Schwestern"
+          },
+          {
+            "tr": "der Bruder / die Brüder — erkek kardeş / erkek kardeşler",
+            "en": "der Bruder / die Brüder — brother / brothers",
+            "de": "der Bruder / die Brüder"
+          }
+        ],
+        "example": "Das sind zwei Kinder.",
+        "exampleMeaning": {
+          "tr": "Bunlar iki çocuk.",
+          "en": "These are two children.",
+          "de": "Zwei Kinder werden vorgestellt."
+        },
+        "rule": {
+          "tr": "Çoğul her kelimede aynı değildir: Kind → Kinder, Schwester → Schwestern, Bruder → Brüder. Tekil ve çoğulu birlikte öğrenin.",
+          "en": "Plural forms vary: Kind → Kinder, Schwester → Schwestern, Bruder → Brüder. Learn singular and plural together.",
+          "de": "Pluralformen sind unterschiedlich: Kind → Kinder, Schwester → Schwestern, Bruder → Brüder. Lernen Sie Singular und Plural zusammen."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l02-e01",
+          "l02-e02"
+        ]
+      },
+      {
+        "id": "plural-artikel",
+        "title": {
+          "tr": "Ailede kaç kişi var?",
+          "en": "How many family members?",
+          "de": "Wie viele Familienmitglieder?"
+        },
+        "goal": {
+          "tr": "Sayılarla çoğul isimleri kullanın.",
+          "en": "Use plural nouns with numbers.",
+          "de": "Verwenden Sie Pluralformen mit Zahlen."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "tr": "die Mutter / die Mütter — anne / anneler",
+            "en": "die Mutter / die Mütter — mother / mothers",
+            "de": "die Mutter / die Mütter"
+          },
+          {
+            "tr": "der Vater / die Väter — baba / babalar",
+            "en": "der Vater / die Väter — father / fathers",
+            "de": "der Vater / die Väter"
+          },
+          {
+            "tr": "die Oma / die Omas — büyükanne / büyükanneler",
+            "en": "die Oma / die Omas — grandma / grandmas",
+            "de": "die Oma / die Omas"
+          },
+          {
+            "tr": "der Opa / die Opas — büyükbaba / büyükbabalar",
+            "en": "der Opa / die Opas — grandpa / grandpas",
+            "de": "der Opa / die Opas"
+          }
+        ],
+        "example": "Das sind zwei Omas.",
+        "exampleMeaning": {
+          "tr": "Bunlar iki büyükanne.",
+          "en": "These are two grandmothers.",
+          "de": "Zwei Großmütter werden vorgestellt."
+        },
+        "rule": {
+          "tr": "Belirli çoğul artikel die olur; iki veya daha fazla kişiyi tanıtırken sayı + çoğul ve Das sind kullanın. Anne/baba isimlerinde ü/ä değişimine dikkat edin.",
+          "en": "The definite plural article is die. Introduce two or more people with a number, plural noun and Das sind. Note ü/ä in Mütter/Väter.",
+          "de": "Der bestimmte Pluralartikel lautet die. Stellen Sie mehrere Personen mit Zahl, Plural und Das sind vor. Achten Sie auf ü/ä in Mütter/Väter."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l02-e03",
+          "l02-e04",
+          "l02-e05"
+        ]
+      },
+      {
+        "id": "familienfest",
+        "title": {
+          "tr": "Aile kutlamasını dinleyin",
+          "en": "Listen to the family celebration",
+          "de": "Ein Familienfest hören"
+        },
+        "goal": {
+          "tr": "Kayıttan sayı, kişi adı ve bir nesneyi ayırt edin.",
+          "en": "Identify a number, name and object in the recording.",
+          "de": "Erkennen Sie eine Zahl, einen Namen und einen Gegenstand in der Aufnahme."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "tr": "das Familienfest / die Familienfeste — aile kutlaması / aile kutlamaları",
+            "en": "das Familienfest / die Familienfeste — family celebration / family celebrations",
+            "de": "das Familienfest / die Familienfeste"
+          },
+          {
+            "tr": "die Generation / die Generationen — nesil / nesiller",
+            "en": "die Generation / die Generationen — generation / generations",
+            "de": "die Generation / die Generationen"
+          },
+          {
+            "tr": "der Tisch / die Tische — masa / masalar",
+            "en": "der Tisch / die Tische — table / tables",
+            "de": "der Tisch / die Tische"
+          },
+          {
+            "tr": "der Enkel / die Enkel — torun (erkek) / torunlar (erkek)",
+            "en": "der Enkel / die Enkel — grandson / grandsons",
+            "de": "der Enkel / die Enkel"
+          },
+          {
+            "tr": "der Kuchen / die Kuchen — kek / kekler",
+            "en": "der Kuchen / die Kuchen — cake / cakes",
+            "de": "der Kuchen / die Kuchen"
+          }
+        ],
+        "example": "Vier Generationen sitzen am Tisch.",
+        "exampleMeaning": {
+          "tr": "Dört nesil masada oturuyor.",
+          "en": "Four generations are sitting at the table.",
+          "de": "Vier Altersgruppen einer Familie sitzen am Tisch."
+        },
+        "rule": {
+          "tr": "D02’yi önce genel anlam için, sonra vier, Paul ve getirilen yiyecek gibi ayrıntılar için dinleyin.",
+          "en": "Listen to D02 first for the general meaning, then for details such as the number, name and food brought.",
+          "de": "Hören Sie D02 zuerst global und dann gezielt auf Zahl, Name und mitgebrachtes Essen."
+        },
+        "audioIds": [
+          "old-d02"
+        ],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l02-e06",
+          "l02-e07",
+          "l02-e08"
+        ]
+      }
+    ],
+    "pattern": [
+      [
+        "ein Kind",
+        "zwei Kinder"
+      ],
+      [
+        "eine Schwester",
+        "zwei Schwestern"
+      ],
+      [
+        "Das ist eine Oma.",
+        "Das sind zwei Omas."
+      ]
+    ],
+    "explanation": {
+      "tr": "Çoğul için tek bir kural yoktur. Bazı sözcüklerin sonuna -er, -n ya da -s gelir; bazılarının ünlüsü değişir. Belirli çoğul artikel her zaman die'dır (Nominativ).",
+      "en": "There is no single plural rule. Some nouns take -er, -n or -s; others change a vowel. The definite plural article is always die in the nominative.",
+      "de": "Es gibt keine einzige Pluralregel. Manche Nomen erhalten -er, -n oder -s; andere ändern den Vokal. Der bestimmte Pluralartikel lautet im Nominativ immer die."
+    },
+    "why": {
+      "tr": "Fotoğrafta ya da aile tanıtımında bir ve birden fazla kişiyi ayırt edebilirsiniz.",
+      "en": "You can distinguish one person from several in a photo or family introduction.",
+      "de": "So können Sie eine Person von mehreren Personen auf einem Foto oder bei einer Vorstellung unterscheiden."
+    },
+    "pitfalls": {
+      "tr": "zwei Kind ✗, zwei Kinder ✓. Das ist zwei Kinder ✗, Das sind zwei Kinder ✓.",
+      "en": "Use zwei Kinder, not zwei Kind; Das sind zwei Kinder, not Das ist zwei Kinder.",
+      "de": "Es heißt zwei Kinder, nicht zwei Kind; Das sind zwei Kinder, nicht Das ist zwei Kinder."
+    },
+    "culture": {
+      "tr": "Oma ve Opa aile içinde yaygın samimi adlardır; Großmutter ve Großvater daha genel sözcüklerdir.",
+      "en": "Oma and Opa are common informal family names; Großmutter and Großvater are more general terms.",
+      "de": "Oma und Opa sind vertraute Familienwörter; Großmutter und Großvater sind allgemeinere Begriffe."
+    },
+    "pronunciation": {
+      "words": [
+        "Oma",
+        "Tisch",
+        "Kuchen"
+      ],
+      "audio": "old-d02",
+      "note": {
+        "tr": "D02’de Oma, Tisch, Kuchen sözcüklerini dinleyin. Tisch’te sch = ş; Kuchen'deki ch, (ch₂) sesidir.",
+        "en": "Listen for Oma, Tisch and Kuchen in D02. sch in Tisch sounds like sh; ch in Kuchen is the back ch sound.",
+        "de": "Hören Sie in D02 auf Oma, Tisch und Kuchen. sch in Tisch steht für [ʃ], ch in Kuchen für [x]."
+      }
+    },
+    "vocab": [
+      {
+        "de": "das Kind / die Kinder",
+        "tr": "çocuk / çocuklar",
+        "en": "child / children"
+      },
+      {
+        "de": "die Schwester / die Schwestern",
+        "tr": "kız kardeş / kız kardeşler",
+        "en": "sister / sisters"
+      },
+      {
+        "de": "der Bruder / die Brüder",
+        "tr": "erkek kardeş / erkek kardeşler",
+        "en": "brother / brothers"
+      },
+      {
+        "de": "die Mutter / die Mütter",
+        "tr": "anne / anneler",
+        "en": "mother / mothers"
+      },
+      {
+        "de": "der Vater / die Väter",
+        "tr": "baba / babalar",
+        "en": "father / fathers"
+      },
+      {
+        "de": "die Oma / die Omas",
+        "tr": "büyükanne / büyükanneler",
+        "en": "grandma / grandmas"
+      },
+      {
+        "de": "der Opa / die Opas",
+        "tr": "büyükbaba / büyükbabalar",
+        "en": "grandpa / grandpas"
+      },
+      {
+        "de": "das Familienfest / die Familienfeste",
+        "tr": "aile kutlaması / aile kutlamaları",
+        "en": "family celebration / family celebrations"
+      },
+      {
+        "de": "die Generation / die Generationen",
+        "tr": "nesil / nesiller",
+        "en": "generation / generations"
+      },
+      {
+        "de": "der Tisch / die Tische",
+        "tr": "masa / masalar",
+        "en": "table / tables"
+      },
+      {
+        "de": "der Enkel / die Enkel",
+        "tr": "torun (erkek) / torunlar (erkek)",
+        "en": "grandson / grandsons"
+      },
+      {
+        "de": "der Kuchen / die Kuchen",
+        "tr": "kek / kekler",
+        "en": "cake / cakes"
+      }
+    ],
+    "checklist": [
+      {
+        "tr": "En az dört aile ismini tekil ve çoğul söyledim.",
+        "en": "I said at least four family nouns in the singular and plural.",
+        "de": "Ich habe mindestens vier Familienwörter im Singular und Plural genannt."
+      },
+      {
+        "tr": "D02’de sayı, isim ve getirilen yiyeceği belirledim.",
+        "en": "I identified the number, name and food in D02.",
+        "de": "Ich habe Zahl, Name und mitgebrachtes Essen in D02 erkannt."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "l02-e01",
+        "type": "choice",
+        "prompt": {
+          "tr": "Kind sözcüğünün çoğulu hangisi?",
+          "en": "What is the plural of Kind?",
+          "de": "Wie lautet der Plural von Kind?"
+        },
+        "options": [
+          "Kinden",
+          "Kinder",
+          "Kinds"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Kinder",
+        "feedback": {
+          "tr": "Kind → Kinder; çoğul artikel die.",
+          "en": "Kind → Kinder; the plural article is die.",
+          "de": "Kind → Kinder; der Pluralartikel lautet die."
+        },
+        "errorTag": "plural"
+      },
+      {
+        "id": "l02-e02",
+        "type": "short",
+        "prompt": {
+          "tr": "“Zwei … (Schwester)” ifadesinde çoğul biçimi yazın.",
+          "en": "Complete “zwei … (Schwester)” with the plural form.",
+          "de": "Ergänzen Sie „zwei … (Schwester)“ im Plural."
+        },
+        "answer": [
+          "Schwestern"
+        ],
+        "feedback": {
+          "tr": "Schwester çoğulda Schwestern olur.",
+          "en": "Schwester becomes Schwestern in the plural.",
+          "de": "Schwester wird im Plural zu Schwestern."
+        },
+        "errorTag": "plural"
+      },
+      {
+        "id": "l02-e03",
+        "type": "choice",
+        "prompt": {
+          "tr": "Bruder kelimesi iki kardeş için nasıl değişir?",
+          "en": "Which form of Bruder refers to two brothers?",
+          "de": "Welche Form von Bruder bezeichnet zwei männliche Geschwister?"
+        },
+        "options": [
+          "Bruders",
+          "Bruder",
+          "Brüder"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Brüder",
+        "feedback": {
+          "tr": "Bruder → Brüder; u harfi ü olur.",
+          "en": "Bruder → Brüder; u changes to ü.",
+          "de": "Bruder → Brüder; u wird zu ü."
+        },
+        "errorTag": "plural"
+      },
+      {
+        "id": "l02-e04",
+        "type": "short",
+        "prompt": {
+          "tr": "“Drei … (Oma)” ifadesinde çoğulu yazın.",
+          "en": "Write the plural in “drei … (Oma)”.",
+          "de": "Ergänzen Sie „drei … (Oma)“ im Plural."
+        },
+        "answer": [
+          "Omas"
+        ],
+        "feedback": {
+          "tr": "Oma sözcüğü çoğulda -s alır.",
+          "en": "Oma takes -s in the plural.",
+          "de": "Oma erhält im Plural ein -s."
+        },
+        "errorTag": "plural"
+      },
+      {
+        "id": "l02-e05",
+        "type": "choice",
+        "prompt": {
+          "tr": "İki büyükanneyi tanıtan doğru cümleyi seçin.",
+          "en": "Choose the correct sentence introducing two grandmothers.",
+          "de": "Welcher Satz stellt zwei Großmütter korrekt vor?"
+        },
+        "options": [
+          "Das ist zwei Omas.",
+          "Das sind zwei Oma.",
+          "Das sind zwei Omas."
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Das sind zwei Omas.",
+        "feedback": {
+          "tr": "Çoğulda Das sind, tekilde Das ist kullanılır.",
+          "en": "Use Das sind for plural, Das ist for singular.",
+          "de": "Im Plural steht Das sind, im Singular Das ist."
+        },
+        "errorTag": "agreement"
+      },
+      {
+        "id": "l02-e06",
+        "type": "choice",
+        "prompt": {
+          "tr": "D02: Masada kaç nesil oturuyor?",
+          "en": "D02: How many generations are sitting at the table?",
+          "de": "D02: Wie viele Generationen sitzen am Tisch?"
+        },
+        "options": [
+          "drei",
+          "vier",
+          "fünf"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "vier",
+        "feedback": {
+          "tr": "Kayıtta vier Generationen deniyor.",
+          "en": "The recording says vier Generationen.",
+          "de": "In der Aufnahme heißt es vier Generationen."
+        },
+        "errorTag": "listening",
+        "audio": "old-d02"
+      },
+      {
+        "id": "l02-e07",
+        "type": "choice",
+        "prompt": {
+          "tr": "D02: Helga'nın torunu kim?",
+          "en": "D02: Who is Helga's grandson?",
+          "de": "D02: Wer ist Helgas Enkel?"
+        },
+        "options": [
+          "Tim",
+          "Paul",
+          "Mehmet"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Paul",
+        "feedback": {
+          "tr": "Helga'nın torunu Paul.",
+          "en": "Helga’s grandson is Paul.",
+          "de": "Helgas Enkel heißt Paul."
+        },
+        "errorTag": "listening",
+        "audio": "old-d02"
+      },
+      {
+        "id": "l02-e08",
+        "type": "choice",
+        "prompt": {
+          "tr": "D02: Paul ne getiriyor?",
+          "en": "D02: What does Paul bring?",
+          "de": "D02: Was bringt Paul mit?"
+        },
+        "options": [
+          "Brot",
+          "Wasser",
+          "Kuchen"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Kuchen",
+        "feedback": {
+          "tr": "Paul kek getiriyor; kayıtta Kuchen kelimesi geçer.",
+          "en": "Paul brings cake; listen for Kuchen.",
+          "de": "Paul bringt Kuchen; achten Sie auf das Wort Kuchen."
+        },
+        "errorTag": "listening",
+        "audio": "old-d02"
+      }
+    ],
+    "audio": [
+      "old-d02"
+    ],
+    "extra": [],
+    "integrationTask": {
+      "tr": "Kurgusal bir aile için üç kısa cümle yazın: Das sind … Birinde Kinder, diğerinde Schwestern veya Brüder, sonuncusunda Omas veya Opas kullanın.",
+      "en": "Write three short Das sind … sentences for a fictional family. Use Kinder in one, Schwestern or Brüder in another, and Omas or Opas in the last.",
+      "de": "Schreiben Sie drei kurze Das sind …-Sätze über eine erfundene Familie. Verwenden Sie Kinder, Schwestern oder Brüder und Omas oder Opas."
+    }
+  },
+  "audio": {
+    "id": "old-d02",
+    "title": {
+      "tr": "Dört nesil bir arada",
+      "en": "Four generations together",
+      "de": "Vier Generationen am Tisch"
+    },
+    "src": "/almanca-akademisi-demo/audio/A1-U05-D02.mp3",
+    "seconds": 14.78,
+    "sha256": "2e75dbfe2658375528f5615973b7d28e613a47e8055751720cb3b0949468d70b",
+    "de": "Bei einem Familienfest sitzen vier Generationen am Tisch. Oma Helga erzählt von früher. Ihr Enkel Paul bringt Kuchen. Alle freuen sich, weil sie sich lange nicht gesehen haben.",
+    "tr": "Bir aile kutlamasında dört nesil masada oturuyor. Büyükanne Helga geçmişten söz ediyor. Torunu Paul kek getiriyor. Herkes uzun zamandır görüşmediği için seviniyor.",
+    "en": "Four generations sit at the table at a family celebration. Grandma Helga talks about the past. Her grandson Paul brings cake. Everyone is happy because they have not seen each other for a long time.",
+    "original": true
+  },
+  "turkishReadings": {
+    "das Kind / die Kinder": "das kint / dii kindır",
+    "die Schwester / die Schwestern": "dii şvestır / dii şvestırn",
+    "der Bruder / die Brüder": "deer brudır / dii brüüdır",
+    "die Mutter / die Mütter": "dii muttır / dii müttır",
+    "der Vater / die Väter": "deer faatır / dii feetır",
+    "die Oma / die Omas": "dii ooma / dii oomas",
+    "der Opa / die Opas": "deer oopa / dii oopas",
+    "das Familienfest / die Familienfeste": "das familiyenfest / dii familiyenfeste",
+    "die Generation / die Generationen": "dii generaatsyoon / dii generaatsyoonın",
+    "der Tisch / die Tische": "deer tiş / dii tişe",
+    "der Enkel / die Enkel": "deer en-kıl / dii en-kıl",
+    "der Kuchen / die Kuchen": "deer kuu(ch₂)ın / dii kuu(ch₂)ın",
+    "Das sind zwei Kinder.": "das zint tsvay kindır.",
+    "Oma": "ooma",
+    "Tisch": "tiş",
+    "Kuchen": "kuu(ch₂)ın"
+  }
+}
