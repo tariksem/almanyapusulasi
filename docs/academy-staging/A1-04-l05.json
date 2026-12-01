@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 2,
+  "unitId": "A1-04",
+  "lesson": {
+    "id": "l05",
+    "title": {
+      "tr": "Haritada ülkeler ve diller",
+      "en": "Countries and languages on a map",
+      "de": "Länder und Sprachen auf der Karte"
+    },
+    "goal": {
+      "tr": "Ülkeleri ve konuşulan dilleri tanımlayın.",
+      "en": "Identify countries and languages spoken there.",
+      "de": "Benennen Sie Länder und dort gesprochene Sprachen."
+    },
+    "minutes": 30,
+    "firstWin": "Welche Sprache spricht man dort?",
+    "firstWinMeaning": {
+      "tr": "Orada hangi dil konuşulur?",
+      "en": "What language is spoken there?",
+      "de": "Frage nach einer Sprache an einem Ort."
+    },
+    "recall": [
+      {
+        "tr": "L04: Kibarca dil sorun.",
+        "en": "L04: Ask politely about languages.",
+        "de": "L04: Fragen Sie höflich nach Sprachen."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "countries",
+        "title": {
+          "tr": "Ülkeler",
+          "en": "Countries",
+          "de": "Länder"
+        },
+        "goal": {
+          "tr": "İki ülkeyi tanıyın.",
+          "en": "Recognise two countries.",
+          "de": "Erkennen Sie zwei Länder."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "de": "Österreich",
+            "tr": "Avusturya",
+            "en": "Austria"
+          },
+          {
+            "de": "die Schweiz",
+            "tr": "İsviçre",
+            "en": "Switzerland"
+          }
+        ],
+        "example": "die Schweiz",
+        "exampleMeaning": {
+          "tr": "İsviçre",
+          "en": "Switzerland",
+          "de": "Ein Land mit Artikel."
+        },
+        "rule": {
+          "tr": "Österreich artikelsiz, die Schweiz artikellidir.",
+          "en": "Österreich has no article; die Schweiz has one.",
+          "de": "Österreich steht ohne Artikel, die Schweiz mit Artikel."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l05-e01",
+          "l05-e02"
+        ]
+      },
+      {
+        "id": "general",
+        "title": {
+          "tr": "Genel sorular",
+          "en": "General questions",
+          "de": "Allgemeine Fragen"
+        },
+        "goal": {
+          "tr": "man ile soru kurun.",
+          "en": "Ask with man.",
+          "de": "Fragen Sie mit man."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "de": "dort",
+            "tr": "orada",
+            "en": "there"
+          },
+          {
+            "de": "Welche Sprache spricht man dort?",
+            "tr": "Orada hangi dil konuşulur?",
+            "en": "What language is spoken there?"
+          },
+          {
+            "de": "eine wichtige Sprache",
+            "tr": "önemli bir dil",
+            "en": "an important language"
+          }
+        ],
+        "example": "Welche Sprache spricht man dort?",
+        "exampleMeaning": {
+          "tr": "Orada hangi dil konuşulur?",
+          "en": "What language is spoken there?",
+          "de": "Allgemeine Frage nach einer Sprache."
+        },
+        "rule": {
+          "tr": "man ile spricht kullanılır.",
+          "en": "Use spricht with man.",
+          "de": "Bei man steht spricht."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l05-e03",
+          "l05-e07"
+        ]
+      },
+      {
+        "id": "listen",
+        "title": {
+          "tr": "Dinleme",
+          "en": "Listening",
+          "de": "Hören"
+        },
+        "goal": {
+          "tr": "Ülke ve dil bilgilerini ayırın.",
+          "en": "Distinguish country and language details.",
+          "de": "Unterscheiden Sie Länder und Sprachen."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "de": "auf einer Karte",
+            "tr": "bir haritada",
+            "en": "on a map"
+          },
+          {
+            "de": "eine wichtige Sprache",
+            "tr": "önemli bir dil",
+            "en": "an important language"
+          }
+        ],
+        "example": "eine wichtige Sprache",
+        "exampleMeaning": {
+          "tr": "önemli bir dil",
+          "en": "an important language",
+          "de": "Eine Sprache mit Bedeutung."
+        },
+        "rule": {
+          "tr": "İki kez dinleyin; önce ülkeleri, sonra dili not edin.",
+          "en": "Listen twice: note countries first, then the language.",
+          "de": "Hören Sie zweimal: zuerst Länder, dann die Sprache notieren."
+        },
+        "audioIds": [
+          "old-d04"
+        ],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l05-e04",
+          "l05-e05",
+          "l05-e06"
+        ]
+      }
+    ],
+    "pattern": [
+      [
+        "Welche Sprache spricht man dort?",
+        "Man spricht dort Deutsch."
+      ]
+    ],
+    "explanation": {
+      "tr": "man genel bir özneyi ifade eder.",
+      "en": "man expresses a general subject.",
+      "de": "man bezeichnet ein allgemeines Subjekt."
+    },
+    "why": {
+      "tr": "Ülkelerdeki dilleri sorabilirsiniz.",
+      "en": "You can ask about languages in countries.",
+      "de": "Sie können nach Sprachen in Ländern fragen."
+    },
+    "pitfalls": {
+      "tr": "man ile sprechen değil spricht kullanın.",
+      "en": "Use spricht, not sprechen, with man.",
+      "de": "Bei man steht spricht, nicht sprechen."
+    },
+    "culture": {
+      "tr": "İsviçre çok dillidir; Almanca tek dil değildir.",
+      "en": "Switzerland is multilingual; German is not its only language.",
+      "de": "Die Schweiz ist mehrsprachig; Deutsch ist nicht die einzige Sprache."
+    },
+    "pronunciation": {
+      "words": [
+        "Österreich",
+        "die Schweiz"
+      ],
+      "audio": "old-d04",
+      "note": {
+        "tr": "Schweiz kelimesinde sch sesini dinleyin.",
+        "en": "Listen to sch in Schweiz.",
+        "de": "Achten Sie auf sch in Schweiz."
+      }
+    },
+    "vocab": [
+      {
+        "de": "Österreich",
+        "tr": "Avusturya",
+        "en": "Austria"
+      },
+      {
+        "de": "die Schweiz",
+        "tr": "İsviçre",
+        "en": "Switzerland"
+      },
+      {
+        "de": "dort",
+        "tr": "orada",
+        "en": "there"
+      },
+      {
+        "de": "Welche Sprache spricht man dort?",
+        "tr": "Orada hangi dil konuşulur?",
+        "en": "What language is spoken there?"
+      },
+      {
+        "de": "eine wichtige Sprache",
+        "tr": "önemli bir dil",
+        "en": "an important language"
+      },
+      {
+        "de": "auf einer Karte",
+        "tr": "bir haritada",
+        "en": "on a map"
+      }
+    ],
+    "checklist": [
+      {
+        "tr": "İki ülke adı söyledim.",
+        "en": "I named two countries.",
+        "de": "Ich habe zwei Länder genannt."
+      },
+      {
+        "tr": "man ile soru sordum.",
+        "en": "I asked a question with man.",
+        "de": "Ich habe mit man gefragt."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "l05-e01",
+        "type": "choice",
+        "prompt": {
+          "tr": "Avusturya'nın Almanca adını seçin.",
+          "en": "Choose the German name for Austria.",
+          "de": "Welcher Landesname bezeichnet Austria auf Englisch?"
+        },
+        "options": [
+          "Australien",
+          "Österreich",
+          "Frankreich"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Österreich",
+        "feedback": {
+          "tr": "Österreich Avusturya'dır.",
+          "en": "Österreich means Austria.",
+          "de": "Österreich ist nicht Australien."
+        },
+        "errorTag": "grammar"
+      },
+      {
+        "id": "l05-e02",
+        "type": "choice",
+        "prompt": {
+          "tr": "Boşluğu tamamlayın: Ich komme ___ Schweiz.",
+          "en": "Complete: Ich komme ___ Schweiz.",
+          "de": "Ergänzen Sie: Ich komme ___ Schweiz."
+        },
+        "options": [
+          "aus der",
+          "aus dem",
+          "aus"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "aus der",
+        "feedback": {
+          "tr": "Schweiz dişil artikellidir; aus der kullanılır.",
+          "en": "Schweiz is feminine; use aus der.",
+          "de": "Schweiz ist feminin; nach aus steht der."
+        },
+        "errorTag": "grammar"
+      },
+      {
+        "id": "l05-e03",
+        "type": "choice",
+        "prompt": {
+          "tr": "Genel bir dil sorusu için doğru fiili seçin: Welche Sprache ___ man dort?",
+          "en": "Choose the verb.",
+          "de": "Wählen Sie das Verb: Welche Sprache ___ man dort?"
+        },
+        "options": [
+          "sprechen",
+          "sprichst",
+          "spricht"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "spricht",
+        "feedback": {
+          "tr": "man üçüncü tekil şahıstır.",
+          "en": "man takes third-person singular.",
+          "de": "man verlangt die dritte Person Singular."
+        },
+        "errorTag": "grammar"
+      },
+      {
+        "id": "l05-e04",
+        "type": "choice",
+        "prompt": {
+          "tr": "Kayıtta Ömer neye bakıyor?",
+          "en": "What is Ömer looking at in the recording?",
+          "de": "Was benutzt Ömer in der Aufnahme?"
+        },
+        "options": [
+          "eine Karte",
+          "ein Handy",
+          "ein Foto"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "eine Karte",
+        "feedback": {
+          "tr": "Ömer ülkeleri haritada öğreniyor.",
+          "en": "Ömer learns countries on a map.",
+          "de": "Ömer lernt Länder auf einer Karte."
+        },
+        "errorTag": "listening",
+        "audio": "old-d04"
+      },
+      {
+        "id": "l05-e05",
+        "type": "choice",
+        "prompt": {
+          "tr": "Kayıtta hangi iki ülke belirtiliyor?",
+          "en": "Which two countries are mentioned?",
+          "de": "Welche zwei Länder werden genannt?"
+        },
+        "options": [
+          "Deutschland und Polen",
+          "Österreich und die Schweiz",
+          "Spanien und Italien"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Österreich und die Schweiz",
+        "feedback": {
+          "tr": "Ömer bu iki ülkeyi gösteriyor.",
+          "en": "Ömer points to these two countries.",
+          "de": "Ömer zeigt auf diese beiden Länder."
+        },
+        "errorTag": "listening",
+        "audio": "old-d04"
+      },
+      {
+        "id": "l05-e06",
+        "type": "choice",
+        "prompt": {
+          "tr": "Ömer hangi dili önemli olarak tanımlıyor?",
+          "en": "Which language does Ömer describe as important?",
+          "de": "Welche Sprache bezeichnet Ömer als wichtig?"
+        },
+        "options": [
+          "Französisch",
+          "Englisch",
+          "Deutsch"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Deutsch",
+        "feedback": {
+          "tr": "Ömer Almancanın önemli olduğunu söylüyor.",
+          "en": "Ömer says German is important.",
+          "de": "Ömer nennt Deutsch als wichtige Sprache."
+        },
+        "errorTag": "listening",
+        "audio": "old-d04"
+      },
+      {
+        "id": "l05-e07",
+        "type": "choice",
+        "prompt": {
+          "tr": "Orada ifadesini seçin.",
+          "en": "Choose the word meaning there.",
+          "de": "Welches Wort verweist auf einen anderen Ort?"
+        },
+        "options": [
+          "hier",
+          "dort",
+          "heute"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "dort",
+        "feedback": {
+          "tr": "dort başka bir yeri gösterir.",
+          "en": "dort refers to another place.",
+          "de": "dort verweist auf einen anderen Ort."
+        },
+        "errorTag": "grammar"
+      }
+    ],
+    "audio": [
+      "old-d04"
+    ],
+    "extra": [],
+    "integrationTask": {
+      "tr": "İki ülke seçin. Her biri için bir dil sorusu ve doğru bir cevap yazın.",
+      "en": "Choose two countries. Write a language question and a factual answer for each.",
+      "de": "Wählen Sie zwei Länder. Schreiben Sie jeweils eine Sprachfrage und eine sachlich richtige Antwort."
+    }
+  },
+  "audio": {
+    "id": "old-d04",
+    "title": {
+      "tr": "Ömer ve harita",
+      "en": "Ömer and the map",
+      "de": "Ömer und die Karte"
+    },
+    "src": "/almanca-akademisi-demo/audio/A1-U04-D04.mp3",
+    "seconds": 16.92,
+    "sha256": "d170debef32371ca7a103c8aad41a80bd9504021d93eed2ad9a67a68878cc93e",
+    "de": "Ömer lernt neue Länder auf einer Karte. Er zeigt auf Österreich und die Schweiz. Seine Lehrerin fragt: „Welche Sprache spricht man dort?“ Ömer sagt: „Deutsch ist dort eine wichtige Sprache.“",
+    "tr": "Ömer bir haritada yeni ülkeler öğreniyor. Avusturya ve İsviçre'yi gösteriyor. Öğretmeni soruyor: “Orada hangi dil konuşulur?” Ömer diyor ki: “Almanca orada önemli bir dildir.”",
+    "en": "Ömer learns about new countries on a map. He points to Austria and Switzerland. His teacher asks: “What language is spoken there?” Ömer says: “German is an important language there.”",
+    "original": true
+  },
+  "turkishReadings": {
+    "Österreich": "österray(ch₁)",
+    "die Schweiz": "dii şvayts",
+    "dort": "dort",
+    "Welche Sprache spricht man dort?": "vel(ch₁)e şpraa(ch₂)e şpri(ch₁)t man dort",
+    "eine wichtige Sprache": "ayne vi(ch₁)tige şpraa(ch₂)e",
+    "auf einer Karte": "auf ayna karte"
+  }
+}
