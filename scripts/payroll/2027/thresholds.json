@@ -1,0 +1,146 @@
+{
+  "year": 2027,
+  "as_of": "2026-11-29",
+  "release_ready": false,
+  "final_pap": null,
+  "pap_draft_source": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/Steuerarten/Lohnsteuer/Programmablaufplan/2026-10-08-PAP-2027-Entwurf.html",
+  "official_comparison_count": 0,
+  "values": {
+    "minimum_wage_hourly": {
+      "previous_2026": 13.9,
+      "value": 14.6,
+      "status": "confirmed",
+      "source": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Rundschreiben/Geringfuegigkeitsrichtlinien-2026.pdf?__blob=publicationFile",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "minijob_monthly": {
+      "previous_2026": 603,
+      "value": 633,
+      "status": "confirmed",
+      "source": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Rundschreiben/Geringfuegigkeitsrichtlinien-2026.pdf?__blob=publicationFile",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "gkv_average_additional_rate_percent": {
+      "previous_2026": 2.9,
+      "value": 2.9,
+      "status": "confirmed",
+      "source": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "pension_point_eur": {
+      "previous_2026": 42.52,
+      "value": 42.52,
+      "status": "confirmed",
+      "source": "https://rvrecht.deutsche-rentenversicherung.de/SharedDocs/rvRecht/07_AktuelleWerte/A-C/awert_aktrtwt.html",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-06-30"
+    },
+    "health_care_bbg_monthly": {
+      "previous_2026": 5812.5,
+      "value": 6375,
+      "status": "pending_promulgation",
+      "source": "https://dserver.bundestag.de/brd/2026/0576-26B.pdf",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "pension_unemployment_bbg_monthly": {
+      "previous_2026": 8450,
+      "value": 8850,
+      "status": "pending_promulgation",
+      "source": "https://dserver.bundestag.de/brd/2026/0576-26B.pdf",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "gkv_mandatory_insurance_threshold_annual": {
+      "previous_2026": 77400,
+      "value": 84150,
+      "status": "pending_promulgation",
+      "source": "https://dserver.bundestag.de/brd/2026/0576-26B.pdf",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "grundfreibetrag_annual": {
+      "previous_2026": 12348,
+      "value": 12564,
+      "status": "draft",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-einkommensteuerreform-1217520",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "employee_standard_deduction_annual": {
+      "previous_2026": 1230,
+      "value": 1430,
+      "status": "draft",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-einkommensteuerreform-1217520",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "kindergeld_monthly": {
+      "previous_2026": 259,
+      "value": 267,
+      "status": "draft",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-einkommensteuerreform-1217520",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "care_employee_share_childless_percent": {
+      "previous_2026": 2.4,
+      "value": null,
+      "status": "unverified",
+      "source": "https://www.bundesgesundheitsministerium.de/",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "chancenkarte_finance_monthly": {
+      "previous_2026": 1091,
+      "value": null,
+      "status": "unverified",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "kinderzuschlag_max_monthly": {
+      "previous_2026": 297,
+      "value": null,
+      "status": "unverified",
+      "source": "https://www.arbeitsagentur.de/familie-und-kinder/kinderzuschlag-verstehen/kinderzuschlag-anspruch-hoehe-dauer",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "blue_card_general_annual": {
+      "previous_2026": 50700,
+      "value": null,
+      "status": "unverified",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "blue_card_reduced_annual": {
+      "previous_2026": 45934.2,
+      "value": null,
+      "status": "unverified",
+      "source": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/eu-blue-card",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "family_gkv_general_monthly": {
+      "previous_2026": 565,
+      "value": null,
+      "status": "unverified",
+      "source": "https://www.gesetze-im-internet.de/sgb_5/__10.html",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    },
+    "wohngeld_2027": {
+      "previous_2026": null,
+      "value": null,
+      "status": "unverified",
+      "source": "https://www.gesetze-im-internet.de/wogg/__43.html",
+      "effective_from": "2027-01-01",
+      "effective_until": "2027-12-31"
+    }
+  }
+}

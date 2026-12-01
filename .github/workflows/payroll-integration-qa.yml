@@ -19,7 +19,7 @@ jobs:
       - run: npm install --no-save --package-lock=false playwright@1.57.0
       - name: Generate localized source pages (local runner only)
         run: node scripts/generate-bulk-i18n.js
-      - run: node scripts/validate-brand-lock.js && node scripts/validate-worker.mjs && node --test scripts/payroll/test-net.mjs
+      - run: node scripts/validate-brand-lock.js && node scripts/validate-worker.mjs && node --test scripts/payroll/test-net.mjs scripts/payroll/2027/year-gate.test.mjs
       - name: Build and test candidate pages, never deploy
         env:
           AP_BROWSER_CHANNEL: chrome
