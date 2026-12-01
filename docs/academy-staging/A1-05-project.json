@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "unitId": "A1-05",
+  "project": {
+    "title": {
+      "tr": "Aile albümüm",
+      "en": "My family album",
+      "de": "Mein Familienalbum"
+    },
+    "prompt": {
+      "tr": "Kurgusal bir aile fotoğrafı çiz veya hayal et. En az dört kişiyi altı Almanca cümleyle tanıt. Bir belirli ve bir belirsiz artikel, bir çoğul isim, mein ve meine kullan. Bir arkadaşına dein veya deine ile soru sor. Metni sesli oku; gerçek kişisel bilgi paylaşma.",
+      "en": "Draw or imagine a fictional family photo. Introduce at least four people in six German sentences. Use a definite and an indefinite article, a plural noun, mein and meine. Ask a friend a question with dein or deine. Read aloud; do not share real personal information.",
+      "de": "Zeichnen Sie ein erfundenes Familienfoto oder stellen Sie es sich vor. Stellen Sie mindestens vier Personen in sechs deutschen Sätzen vor. Verwenden Sie einen bestimmten und einen unbestimmten Artikel, ein Nomen im Plural, mein und meine. Stellen Sie einer befreundeten Person eine Frage mit dein oder deine. Lesen Sie laut vor; teilen Sie keine echten persönlichen Daten."
+    },
+    "model": "Das ist ein Foto von meiner Familie. Links steht mein Vater. Rechts steht meine Mutter. In der Mitte stehen meine Geschwister. Das Mädchen heißt Mia. Die Eltern wohnen in Bonn.\nIst das auch deine Familie?",
+    "criteria": [
+      {
+        "tr": "Dört kişiyi en az altı cümleyle tanıttım.",
+        "en": "I introduced four people in at least six sentences.",
+        "de": "Ich habe vier Personen in mindestens sechs Sätzen vorgestellt."
+      },
+      {
+        "tr": "Belirli ve belirsiz artikel ile çoğul kullandım.",
+        "en": "I used definite and indefinite articles and a plural noun.",
+        "de": "Ich habe bestimmte und unbestimmte Artikel und einen Plural verwendet."
+      },
+      {
+        "tr": "Mein/meine ve dein/deine biçimlerini isme uygun kullandım.",
+        "en": "I matched mein/meine and dein/deine to their nouns.",
+        "de": "Ich habe mein/meine und dein/deine passend zum Nomen verwendet."
+      },
+      {
+        "tr": "Sesli okudum ve kurgusal bilgiler kullandım.",
+        "en": "I read aloud and used fictional details.",
+        "de": "Ich habe laut gelesen und erfundene Angaben verwendet."
+      }
+    ]
+  }
+}
