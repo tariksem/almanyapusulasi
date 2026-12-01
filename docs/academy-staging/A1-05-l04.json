@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 2,
+  "unitId": "A1-05",
+  "lesson": {
+    "id": "l04",
+    "title": {
+      "tr": "Aile fotoğrafı üzerine konuşma",
+      "en": "Talking about a family photo",
+      "de": "Über ein Familienfoto sprechen"
+    },
+    "goal": {
+      "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+      "en": "Ask and answer simple questions about a family photo.",
+      "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+    },
+    "minutes": 30,
+    "firstWin": "Wer ist das?",
+    "firstWinMeaning": {
+      "tr": "Bu kim?",
+      "en": "Who is that?",
+      "de": "Frage nach einer Person."
+    },
+    "recall": [
+      {
+        "tr": "Mein ve meine ile iki aile üyesini tanıtın.",
+        "en": "Introduce two family members using mein and meine.",
+        "de": "Stellen Sie zwei Familienmitglieder mit mein und meine vor."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "foto-fragen",
+        "title": {
+          "tr": "Fotoğrafı tanıtma",
+          "en": "Introducing a photo",
+          "de": "Ein Foto vorstellen"
+        },
+        "goal": {
+          "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+          "en": "Ask and answer simple questions about a family photo.",
+          "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "de": "Ist das deine Familie?",
+            "tr": "Ist das deine Familie? — Bu senin ailen mi?",
+            "en": "Ist das deine Familie? — Is that your family?"
+          },
+          {
+            "de": "Wer ist das?",
+            "tr": "Wer ist das? — Bu kim?",
+            "en": "Wer ist das? — Who is that?"
+          },
+          {
+            "de": "Das ist meine Schwester.",
+            "tr": "Das ist meine Schwester. — Bu benim kız kardeşim.",
+            "en": "Das ist meine Schwester. — This is my sister."
+          }
+        ],
+        "example": "Ist das deine Familie?",
+        "exampleMeaning": {
+          "tr": "Bu senin ailen mi?",
+          "en": "Is that your family?",
+          "de": "Frage nach der Familie."
+        },
+        "rule": {
+          "tr": "Wer kişi sorar; Das ist tek kişiyi tanıtır.",
+          "en": "Wer asks who; Das ist introduces one person.",
+          "de": "Wer fragt nach Personen; Das ist stellt eine Person vor."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l04-e01",
+          "l04-e02"
+        ]
+      },
+      {
+        "id": "geschwister-dialog",
+        "title": {
+          "tr": "Kardeşler hakkında konuşma",
+          "en": "Talking about siblings",
+          "de": "Über Geschwister sprechen"
+        },
+        "goal": {
+          "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+          "en": "Ask and answer simple questions about a family photo.",
+          "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "de": "Hast du Geschwister?",
+            "tr": "Hast du Geschwister? — Kardeşin var mı?",
+            "en": "Hast du Geschwister? — Do you have siblings?"
+          },
+          {
+            "de": "Ich habe zwei Brüder.",
+            "tr": "Ich habe zwei Brüder. — İki erkek kardeşim var.",
+            "en": "Ich habe zwei Brüder. — I have two brothers."
+          },
+          {
+            "de": "Und du?",
+            "tr": "Und du? — Ya sen?",
+            "en": "Und du? — And you?"
+          }
+        ],
+        "example": "Ich habe zwei Brüder.",
+        "exampleMeaning": {
+          "tr": "İki erkek kardeşim var.",
+          "en": "I have two brothers.",
+          "de": "Zwei männliche Geschwister."
+        },
+        "rule": {
+          "tr": "Hast du …? sorusuna Ich habe … ile cevap verin. Und du? ile soruyu geri yöneltin.",
+          "en": "Answer Hast du …? with Ich habe … and return the question with Und du?",
+          "de": "Antworten Sie auf Hast du …? mit Ich habe … und fragen Sie zurück: Und du?"
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l04-e03",
+          "l04-e04",
+          "l04-e05"
+        ]
+      },
+      {
+        "id": "foto-hoeren",
+        "title": {
+          "tr": "Diyaloğu dinleme",
+          "en": "Listening to the dialogue",
+          "de": "Den Dialog hören"
+        },
+        "goal": {
+          "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+          "en": "Ask and answer simple questions about a family photo.",
+          "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "de": "Wie alt ist sie?",
+            "tr": "Wie alt ist sie? — O kaç yaşında?",
+            "en": "Wie alt ist sie? — How old is she?"
+          },
+          {
+            "de": "Sie ist acht Jahre alt.",
+            "tr": "Sie ist acht Jahre alt. — O sekiz yaşında.",
+            "en": "Sie ist acht Jahre alt. — She is eight years old."
+          }
+        ],
+        "example": "Wie alt ist sie?",
+        "exampleMeaning": {
+          "tr": "O kaç yaşında?",
+          "en": "How old is she?",
+          "de": "Frage nach dem Alter."
+        },
+        "rule": {
+          "tr": "Önce genel anlamı, sonra isimleri, sayıları ve günleri dinleyin.",
+          "en": "Listen first for the gist, then for names, numbers and days.",
+          "de": "Hören Sie zuerst global, dann auf Namen, Zahlen und Wochentage."
+        },
+        "audioIds": [
+          "old-comm"
+        ],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l04-e06",
+          "l04-e07",
+          "l04-e08"
+        ]
+      }
+    ],
+    "pattern": [
+      [
+        "Wer ist das?",
+        "Das ist meine Schwester."
+      ],
+      [
+        "Hast du Geschwister?",
+        "Ich habe zwei Brüder."
+      ]
+    ],
+    "explanation": {
+      "tr": "Hast du …? sorusuna Ich habe … ile cevap verin. Und du? ile soruyu geri yöneltin.",
+      "en": "Answer Hast du …? with Ich habe … and return the question with Und du?",
+      "de": "Antworten Sie auf Hast du …? mit Ich habe … und fragen Sie zurück: Und du?"
+    },
+    "why": {
+      "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+      "en": "Ask and answer simple questions about a family photo.",
+      "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+    },
+    "pitfalls": {
+      "tr": "Mein Schwester değil, meine Schwester.",
+      "en": "Use meine Schwester, not mein Schwester.",
+      "de": "Meine Schwester, nicht mein Schwester."
+    },
+    "culture": {
+      "tr": "Tanımadığınız yetişkinlerle Sie kullanmak uygundur; bu diyalogda kişiler du kullanıyor.",
+      "en": "Sie is appropriate with unfamiliar adults; the speakers here use du.",
+      "de": "Bei fremden Erwachsenen ist Sie angemessen; hier verwenden die Gesprächspartner du."
+    },
+    "pronunciation": {
+      "words": [
+        "Ich habe zwei Brüder.",
+        "Sie ist acht Jahre alt."
+      ],
+      "audio": "old-comm",
+      "note": {
+        "tr": "Ich yumuşak (ch₁), acht art damak (ch₂) sesi içerir.",
+        "en": "Ich has the front ch sound; acht has the back ch sound.",
+        "de": "Ich enthält [ç], acht enthält [x]."
+      }
+    },
+    "vocab": [
+      {
+        "de": "Ist das deine Familie?",
+        "tr": "Bu senin ailen mi?",
+        "en": "Is that your family?"
+      },
+      {
+        "de": "Wer ist das?",
+        "tr": "Bu kim?",
+        "en": "Who is that?"
+      },
+      {
+        "de": "Das ist meine Schwester.",
+        "tr": "Bu benim kız kardeşim.",
+        "en": "This is my sister."
+      },
+      {
+        "de": "Hast du Geschwister?",
+        "tr": "Kardeşin var mı?",
+        "en": "Do you have siblings?"
+      },
+      {
+        "de": "Ich habe zwei Brüder.",
+        "tr": "İki erkek kardeşim var.",
+        "en": "I have two brothers."
+      },
+      {
+        "de": "Und du?",
+        "tr": "Ya sen?",
+        "en": "And you?"
+      },
+      {
+        "de": "Wie alt ist sie?",
+        "tr": "O kaç yaşında?",
+        "en": "How old is she?"
+      },
+      {
+        "de": "Sie ist acht Jahre alt.",
+        "tr": "O sekiz yaşında.",
+        "en": "She is eight years old."
+      }
+    ],
+    "checklist": [
+      {
+        "tr": "İki soru sorup cevapladım.",
+        "en": "I asked and answered two questions.",
+        "de": "Ich habe zwei Fragen gestellt und beantwortet."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "l04-e01",
+        "type": "choice",
+        "prompt": {
+          "tr": "Fotoğraftaki kişinin kim olduğunu nasıl sorarsın?",
+          "en": "How do you ask who a person in a photo is?",
+          "de": "Wie fragt man nach einer Person auf einem Foto?"
+        },
+        "options": [
+          "Wo wohnst du?",
+          "Wer ist das?",
+          "Wie spät ist es?"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Wer ist das?",
+        "feedback": {
+          "tr": "Wer kişi sorar.",
+          "en": "Wer asks about a person.",
+          "de": "Wer fragt nach einer Person."
+        },
+        "errorTag": "communication"
+      },
+      {
+        "id": "l04-e02",
+        "type": "choice",
+        "prompt": {
+          "tr": "Kız kardeşini tanıt.",
+          "en": "Introduce your sister.",
+          "de": "Stellen Sie Ihre Schwester vor."
+        },
+        "options": [
+          "Das ist mein Vater.",
+          "Das sind meine Eltern.",
+          "Das ist meine Schwester."
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Das ist meine Schwester.",
+        "feedback": {
+          "tr": "Schwester ile meine kullanılır.",
+          "en": "Use meine with Schwester.",
+          "de": "Bei Schwester steht meine."
+        },
+        "errorTag": "communication"
+      },
+      {
+        "id": "l04-e03",
+        "type": "choice",
+        "prompt": {
+          "tr": "Kardeşin olup olmadığını sor.",
+          "en": "Ask whether someone has siblings.",
+          "de": "Fragen Sie nach Geschwistern."
+        },
+        "options": [
+          "Hast du Geschwister?",
+          "Bist du müde?",
+          "Wo ist das Foto?"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Hast du Geschwister?",
+        "feedback": {
+          "tr": "Hast du …? sahiplik sorusudur.",
+          "en": "Hast du …? asks about possession.",
+          "de": "Hast du …? fragt nach Besitz."
+        },
+        "errorTag": "communication"
+      },
+      {
+        "id": "l04-e04",
+        "type": "choice",
+        "prompt": {
+          "tr": "İki erkek kardeşin olduğunu söyle.",
+          "en": "Say you have two brothers.",
+          "de": "Sagen Sie, dass Sie zwei männliche Geschwister haben."
+        },
+        "options": [
+          "Ich habe zwei Bruder.",
+          "Ich habe zwei Brüder.",
+          "Ich bin zwei Brüder."
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Ich habe zwei Brüder.",
+        "feedback": {
+          "tr": "Habe ve çoğul Brüder gerekir.",
+          "en": "Use habe and plural Brüder.",
+          "de": "Habe und der Plural Brüder sind richtig."
+        },
+        "errorTag": "communication"
+      },
+      {
+        "id": "l04-e05",
+        "type": "choice",
+        "prompt": {
+          "tr": "Karşındaki kişiye aynı soruyu yönelt.",
+          "en": "Return the question to your partner.",
+          "de": "Geben Sie die Frage an Ihr Gegenüber zurück."
+        },
+        "options": [
+          "Danke.",
+          "Guten Morgen.",
+          "Und du?"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Und du?",
+        "feedback": {
+          "tr": "Und du? konuşmayı sürdürür.",
+          "en": "Und du? keeps the conversation going.",
+          "de": "Und du? führt das Gespräch weiter."
+        },
+        "errorTag": "communication"
+      },
+      {
+        "id": "l04-e06",
+        "type": "choice",
+        "prompt": {
+          "tr": "Derya'nın kız kardeşinin adı ne?",
+          "en": "What is Derya's sister called?",
+          "de": "Wie heißt Deryas Schwester?"
+        },
+        "options": [
+          "Elif",
+          "Sara",
+          "Lea"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Elif",
+        "feedback": {
+          "tr": "Derya Elif adını söylüyor.",
+          "en": "Derya says Elif.",
+          "de": "Derya nennt Elif."
+        },
+        "errorTag": "listening",
+        "audio": "old-comm"
+      },
+      {
+        "id": "l04-e07",
+        "type": "choice",
+        "prompt": {
+          "tr": "Paul'un kaç erkek kardeşi var?",
+          "en": "How many brothers does Paul have?",
+          "de": "Wie viele Brüder hat Paul?"
+        },
+        "options": [
+          "drei",
+          "eins",
+          "zwei"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "zwei",
+        "feedback": {
+          "tr": "Paul iki erkek kardeşinden söz ediyor.",
+          "en": "Paul mentions two brothers.",
+          "de": "Paul nennt zwei Brüder."
+        },
+        "errorTag": "listening",
+        "audio": "old-comm"
+      },
+      {
+        "id": "l04-e08",
+        "type": "choice",
+        "prompt": {
+          "tr": "Paul ve kardeşleri ne zaman telefonlaşıyor?",
+          "en": "When do Paul and his brothers talk on the phone?",
+          "de": "Wann telefonieren Paul und seine Brüder?"
+        },
+        "options": [
+          "jeden Montag",
+          "jeden Sonntag",
+          "jeden Freitag"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "jeden Sonntag",
+        "feedback": {
+          "tr": "Kayıtta jeden Sonntag deniyor.",
+          "en": "The recording says jeden Sonntag.",
+          "de": "In der Aufnahme heißt es jeden Sonntag."
+        },
+        "errorTag": "listening",
+        "audio": "old-comm"
+      }
+    ],
+    "audio": [
+      "old-comm"
+    ],
+    "extra": [],
+    "integrationTask": {
+      "tr": "Kurgusal bir aile fotoğrafı için eşinizle altı repliklik diyalog kurun: kim, kardeş sayısı ve yaş. Sonunda rolleri değiştirin.",
+      "en": "With a partner, make a six-turn dialogue about a fictional family photo: identity, number of siblings and age. Then swap roles.",
+      "de": "Führen Sie zu zweit einen Dialog mit sechs Gesprächsbeiträgen über ein erfundenes Familienfoto: Person, Geschwisterzahl und Alter. Tauschen Sie dann die Rollen."
+    }
+  },
+  "audio": {
+    "id": "old-comm",
+    "title": {
+      "tr": "Aile fotoğrafı",
+      "en": "Family photo",
+      "de": "Familienfoto"
+    },
+    "src": "/almanca-akademisi-demo/audio_v14/A1-U05-COMM.mp3",
+    "seconds": 37.44,
+    "sha256": "4b6f25cc7917a7074c3b7bf50cbb4fefd6699fa62e974e5a2bb144d319c8f44b",
+    "de": "Paul: Ist das deine Familie auf dem Foto?\nDerya: Ja. Das ist meine Mutter und das ist mein Vater.\nPaul: Und wer ist das kleine Mädchen?\nDerya: Das ist meine Schwester Elif. Sie ist acht Jahre alt.\nPaul: Hast du auch einen Bruder?\nDerya: Nein, ich habe nur eine Schwester. Und du?\nPaul: Ich habe zwei Brüder. Einer wohnt in Berlin, der andere in Köln.\nDerya: Seht ihr euch oft?\nPaul: Nicht sehr oft, aber wir telefonieren jeden Sonntag.\nDerya: Das ist schön. Wir telefonieren auch gern mit unserer Familie.",
+    "tr": "Paul: Fotoğraftaki senin ailen mi?\nDerya: Evet. Bu annem, bu da babam.\nPaul: Peki küçük kız kim?\nDerya: Kız kardeşim Elif. Sekiz yaşında.\nPaul: Erkek kardeşin de var mı?\nDerya: Hayır, sadece bir kız kardeşim var. Ya sen?\nPaul: İki erkek kardeşim var. Biri Berlin'de, diğeri Köln'de oturuyor.\nDerya: Sık görüşüyor musunuz?\nPaul: Çok sık değil ama her pazar telefonlaşıyoruz.\nDerya: Ne güzel. Biz de ailemizle telefonlaşmayı seviyoruz.",
+    "en": "Paul: Is that your family in the photo?\nDerya: Yes. This is my mother and this is my father.\nPaul: And who is the little girl?\nDerya: This is my sister Elif. She is eight years old.\nPaul: Do you also have a brother?\nDerya: No, I only have one sister. And you?\nPaul: I have two brothers. One lives in Berlin, the other in Cologne.\nDerya: Do you see each other often?\nPaul: Not very often, but we talk on the phone every Sunday.\nDerya: That's nice. We also like talking to our family on the phone.",
+    "original": true
+  },
+  "turkishReadings": {
+    "Ist das deine Familie?": "ist das dayne familiye?",
+    "Wer ist das?": "veer ist das?",
+    "Das ist meine Schwester.": "das ist mayne şvestır.",
+    "Hast du Geschwister?": "hast du geşvistır?",
+    "Ich habe zwei Brüder.": "i(ch₁) haabe tsvay brüüdır.",
+    "Und du?": "unt duu?",
+    "Wie alt ist sie?": "vii alt ist zii?",
+    "Sie ist acht Jahre alt.": "zii ist a(ch₂)t yaare alt."
+  }
+}
