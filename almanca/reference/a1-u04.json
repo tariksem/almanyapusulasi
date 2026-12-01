@@ -1677,6 +1677,1044 @@
         "en": "Write country and language details for two fictional people. Start one sentence with Im Café and read it aloud.",
         "de": "Schreiben Sie Herkunft und Sprache für zwei erfundene Personen. Beginnen Sie einen Satz mit Im Café und lesen Sie ihn laut."
       }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Hangi dilleri konuşuyoruz?",
+        "en": "Which languages do we speak?",
+        "de": "Welche Sprachen sprechen wir?"
+      },
+      "goal": {
+        "tr": "Tanışın, dil öğrenme nedeninizi söyleyin ve buluşma planlayın.",
+        "en": "Introduce yourself, state why you learn a language and arrange a meeting.",
+        "de": "Stellen Sie sich vor, nennen Sie Ihren Lerngrund und vereinbaren Sie ein Treffen."
+      },
+      "minutes": 30,
+      "firstWin": "Welche Sprachen sprechen Sie?",
+      "firstWinMeaning": {
+        "tr": "Hangi dilleri konuşuyorsunuz?",
+        "en": "Which languages do you speak?",
+        "de": "Frage nach den Sprachkenntnissen."
+      },
+      "recall": [
+        {
+          "tr": "L03: Bir ülke ve bir dil adı söyleyin.",
+          "en": "L03: Name a country and a language.",
+          "de": "L03: Nennen Sie ein Land und eine Sprache."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "register",
+          "title": {
+            "tr": "Tanışma",
+            "en": "Introductions",
+            "de": "Kennenlernen"
+          },
+          "goal": {
+            "tr": "Hitap biçimini seçin.",
+            "en": "Choose the form of address.",
+            "de": "Wählen Sie die Anrede."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "Woher kommst du?",
+              "tr": "Woher kommst du? — Nereden geliyorsun?",
+              "en": "Woher kommst du? — Where are you from?"
+            },
+            {
+              "de": "Und du?",
+              "tr": "Und du? — Ya sen?",
+              "en": "Und du? — And you?"
+            },
+            {
+              "de": "Welche Sprachen sprechen Sie?",
+              "tr": "Welche Sprachen sprechen Sie? — Hangi dilleri konuşuyorsunuz?",
+              "en": "Welche Sprachen sprechen Sie? — Which languages do you speak?"
+            },
+            {
+              "de": "ein bisschen",
+              "tr": "ein bisschen — biraz",
+              "en": "ein bisschen — a little"
+            }
+          ],
+          "example": "Welche Sprachen sprechen Sie?",
+          "exampleMeaning": {
+            "tr": "Hangi dilleri konuşuyorsunuz?",
+            "en": "Which languages do you speak?",
+            "de": "Höfliche Frage nach Sprachen."
+          },
+          "rule": {
+            "tr": "Tanımadığınız yetişkinlerde Sie, samimi konuşmada du kullanın. Sie ile sprechen, du ile sprichst kullanılır.",
+            "en": "Use Sie with unfamiliar adults and du in informal conversation. Use sprechen with Sie and sprichst with du.",
+            "de": "Verwenden Sie bei fremden Erwachsenen Sie, im vertrauten Gespräch du. Zu Sie gehört sprechen, zu du sprichst."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": {
+            "tr": "Neden ve plan",
+            "en": "Reason and plan",
+            "de": "Grund und Plan"
+          },
+          "goal": {
+            "tr": "Bir öneriye yanıt verin ve gün belirtin.",
+            "en": "Respond to a suggestion and name a day.",
+            "de": "Antworten Sie auf einen Vorschlag und nennen Sie einen Tag."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "für die Arbeit",
+              "tr": "für die Arbeit — iş için",
+              "en": "für die Arbeit — for work"
+            },
+            {
+              "de": "für die Universität",
+              "tr": "für die Universität — üniversite için",
+              "en": "für die Universität — for university"
+            },
+            {
+              "de": "zusammen",
+              "tr": "zusammen — birlikte",
+              "en": "zusammen — together"
+            },
+            {
+              "de": "Gute Idee.",
+              "tr": "Gute Idee. — İyi fikir.",
+              "en": "Gute Idee. — Good idea."
+            },
+            {
+              "de": "am Dienstag",
+              "tr": "am Dienstag — salı günü",
+              "en": "am Dienstag — on Tuesday"
+            },
+            {
+              "de": "nach dem Kurs",
+              "tr": "nach dem Kurs — kurstan sonra",
+              "en": "nach dem Kurs — after class"
+            }
+          ],
+          "example": "Gute Idee.",
+          "exampleMeaning": {
+            "tr": "İyi fikir.",
+            "en": "Good idea.",
+            "de": "Zustimmung zu einem Vorschlag."
+          },
+          "rule": {
+            "tr": "für amaç, am gün, nach dem Kurs zaman sırası bildirir.",
+            "en": "für expresses purpose, am a day, nach dem Kurs a time sequence.",
+            "de": "für nennt den Zweck, am den Tag, nach dem Kurs die zeitliche Reihenfolge."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04"
+          ]
+        },
+        {
+          "id": "dialog",
+          "title": {
+            "tr": "Diyaloğu dinleyin",
+            "en": "Listen to the dialogue",
+            "de": "Dialog hören"
+          },
+          "goal": {
+            "tr": "Köken, amaç ve buluşma zamanını ayırın.",
+            "en": "Distinguish origin, purpose and meeting time.",
+            "de": "Unterscheiden Sie Herkunft, Zweck und Treffzeit."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "am Dienstag",
+              "tr": "am Dienstag — salı günü",
+              "en": "am Dienstag — on Tuesday"
+            },
+            {
+              "de": "nach dem Kurs",
+              "tr": "nach dem Kurs — kurstan sonra",
+              "en": "nach dem Kurs — after class"
+            },
+            {
+              "de": "Zeit haben",
+              "tr": "Zeit haben — vakti olmak",
+              "en": "Zeit haben — to have time"
+            },
+            {
+              "de": "Bis Dienstag!",
+              "tr": "Bis Dienstag! — Salı görüşürüz!",
+              "en": "Bis Dienstag! — See you Tuesday!"
+            }
+          ],
+          "example": "Bis Dienstag!",
+          "exampleMeaning": {
+            "tr": "Salı görüşürüz!",
+            "en": "See you Tuesday!",
+            "de": "Abschied bis zum nächsten Treffen."
+          },
+          "rule": {
+            "tr": "İlk dinlemede kişileri, ikinci dinlemede neden ve zamanı not edin.",
+            "en": "Listen first for the people, then for reasons and time.",
+            "de": "Notieren Sie zuerst die Personen, dann Gründe und Zeit."
+          },
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06",
+            "l04-e07",
+            "l04-e08"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Woher kommst du?",
+          "Ich komme aus …"
+        ],
+        [
+          "Welche Sprachen sprechen Sie?",
+          "Ich spreche …"
+        ],
+        [
+          "Wir können zusammen sprechen.",
+          "Gute Idee."
+        ]
+      ],
+      "explanation": {
+        "tr": "du ve Sie farklı hitap biçimleridir. Birlikte çalışma önerisine gün ekleyin.",
+        "en": "du and Sie are different forms of address. Add a day to a suggestion to practise together.",
+        "de": "du und Sie sind verschiedene Anredeformen. Ergänzen Sie einen Tag zum gemeinsamen Üben."
+      },
+      "why": {
+        "tr": "Dil kursunda yeni kişilerle konuşmayı sürdürmenizi sağlar.",
+        "en": "This helps you keep a conversation going in language class.",
+        "de": "So können Sie ein Gespräch im Sprachkurs fortsetzen."
+      },
+      "pitfalls": {
+        "tr": "Sie ile sprichst değil sprechen kullanılır.",
+        "en": "Use sprechen, not sprichst, with Sie.",
+        "de": "Bei Sie steht sprechen, nicht sprichst."
+      },
+      "culture": {
+        "tr": "Kayıttaki kurs arkadaşları du kullanır; resmî ortamda Sie uygundur.",
+        "en": "The classmates in the recording use du; Sie is appropriate in formal settings.",
+        "de": "Die Kursteilnehmer im Dialog duzen sich; im formellen Umfeld ist Sie passend."
+      },
+      "pronunciation": {
+        "words": [
+          "zusammen",
+          "Dienstag"
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "zusammen başındaki z sesini ts olarak dinleyin.",
+          "en": "Listen for the initial ts sound in zusammen.",
+          "de": "Achten Sie auf den ts-Laut am Anfang von zusammen."
+        }
+      },
+      "vocab": [
+        {
+          "de": "Woher kommst du?",
+          "tr": "Nereden geliyorsun?",
+          "en": "Where are you from?"
+        },
+        {
+          "de": "Und du?",
+          "tr": "Ya sen?",
+          "en": "And you?"
+        },
+        {
+          "de": "Welche Sprachen sprechen Sie?",
+          "tr": "Hangi dilleri konuşuyorsunuz?",
+          "en": "Which languages do you speak?"
+        },
+        {
+          "de": "ein bisschen",
+          "tr": "biraz",
+          "en": "a little"
+        },
+        {
+          "de": "für die Arbeit",
+          "tr": "iş için",
+          "en": "for work"
+        },
+        {
+          "de": "für die Universität",
+          "tr": "üniversite için",
+          "en": "for university"
+        },
+        {
+          "de": "zusammen",
+          "tr": "birlikte",
+          "en": "together"
+        },
+        {
+          "de": "Gute Idee.",
+          "tr": "İyi fikir.",
+          "en": "Good idea."
+        },
+        {
+          "de": "am Dienstag",
+          "tr": "salı günü",
+          "en": "on Tuesday"
+        },
+        {
+          "de": "nach dem Kurs",
+          "tr": "kurstan sonra",
+          "en": "after class"
+        },
+        {
+          "de": "Zeit haben",
+          "tr": "vakti olmak",
+          "en": "to have time"
+        },
+        {
+          "de": "Bis Dienstag!",
+          "tr": "Salı görüşürüz!",
+          "en": "See you Tuesday!"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Kibarca dil sordum.",
+          "en": "I asked politely about languages.",
+          "de": "Ich habe höflich nach Sprachen gefragt."
+        },
+        {
+          "tr": "Bir buluşma günü belirttim.",
+          "en": "I named a meeting day.",
+          "de": "Ich habe einen Trefftag genannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Bir yabancıya kibarca hangi dilleri konuştuğunu sorun.",
+            "en": "Ask a stranger politely which languages they speak.",
+            "de": "Fragen Sie eine fremde Person höflich nach ihren Sprachen."
+          },
+          "options": [
+            "Welche Sprachen sprichst du?",
+            "Welche Sprachen sprechen Sie?",
+            "Wo wohnen Sie?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Welche Sprachen sprechen Sie?",
+          "feedback": {
+            "tr": "Resmî hitapta Sie sprechen kullanılır.",
+            "en": "Use Sie sprechen in formal address.",
+            "de": "Bei höflicher Anrede steht Sie sprechen."
+          },
+          "errorTag": "communication"
+        },
+        {
+          "id": "l04-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Bir arkadaşınız kökenini söyledi. Aynı soruyu iki kelimeyle ona yöneltin.",
+            "en": "A friend states their origin. Return the same question in two words.",
+            "de": "Eine Freundin nennt ihre Herkunft. Geben Sie die Frage mit zwei Wörtern zurück."
+          },
+          "answer": [
+            "Und du?"
+          ],
+          "feedback": {
+            "tr": "Und du? samimi konuşmada karşı soru olabilir.",
+            "en": "Und du? returns the question informally.",
+            "de": "Und du? gibt die Frage informell zurück."
+          },
+          "errorTag": "communication"
+        },
+        {
+          "id": "l04-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Birlikte konuşma önerisine olumlu yanıt seçin.",
+            "en": "Choose a positive response to a suggestion to talk together.",
+            "de": "Wählen Sie eine positive Antwort auf den Vorschlag, zusammen zu sprechen."
+          },
+          "options": [
+            "Keine Zeit.",
+            "Woher?",
+            "Gute Idee."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Gute Idee.",
+          "feedback": {
+            "tr": "Gute Idee öneriyi kabul eder.",
+            "en": "Gute Idee accepts the suggestion.",
+            "de": "Gute Idee nimmt den Vorschlag an."
+          },
+          "errorTag": "communication"
+        },
+        {
+          "id": "l04-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Almanca “salı günü” ifadesini yazın (hafta pazartesiden başlar).",
+            "en": "Write “on Tuesday” in German (the week starts on Monday).",
+            "de": "Schreiben Sie eine Zeitangabe für den zweiten Wochentag (Montag ist der erste)."
+          },
+          "answer": [
+            "am Dienstag"
+          ],
+          "feedback": {
+            "tr": "Günlerde am kullanılır.",
+            "en": "Use am with weekdays.",
+            "de": "Bei Wochentagen steht am."
+          },
+          "errorTag": "communication"
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kayıt: Sofia nereden geliyor?",
+            "en": "Recording: Where is Sofia from?",
+            "de": "Aufnahme: Woher kommt Sofia?"
+          },
+          "options": [
+            "aus Spanien",
+            "aus Italien",
+            "aus der Türkei"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "aus Spanien",
+          "feedback": {
+            "tr": "Sofia İspanya’dan geldiğini söyler.",
+            "en": "Sofia says she comes from Spain.",
+            "de": "Sofia sagt, dass sie aus Spanien kommt."
+          },
+          "errorTag": "listening",
+          "audio": "old-comm"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kayıt: Emir nerede çalışıyor?",
+            "en": "Recording: Where does Emir work?",
+            "de": "Aufnahme: Wo arbeitet Emir?"
+          },
+          "options": [
+            "in einer Schule",
+            "in einer Bäckerei",
+            "in einem Café"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "in einer Bäckerei",
+          "feedback": {
+            "tr": "Emir Bäckerei kelimesini kullanır.",
+            "en": "Emir mentions a bakery.",
+            "de": "Emir nennt eine Bäckerei."
+          },
+          "errorTag": "listening",
+          "audio": "old-comm"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kayıt: Ne zaman birlikte konuşmak için vakitleri var?",
+            "en": "Recording: When do they have time to talk together?",
+            "de": "Aufnahme: Wann haben sie Zeit, zusammen zu sprechen?"
+          },
+          "options": [
+            "am Montag vor dem Kurs",
+            "am Dienstag vor dem Kurs",
+            "am Dienstag nach dem Kurs"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "am Dienstag nach dem Kurs",
+          "feedback": {
+            "tr": "Emir salı günü kurstan sonra vakitleri olduğunu söyler.",
+            "en": "Emir says they have time on Tuesday after class.",
+            "de": "Emir sagt, dass sie am Dienstag nach dem Kurs Zeit haben."
+          },
+          "errorTag": "listening",
+          "audio": "old-comm"
+        },
+        {
+          "id": "l04-e08",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kayıt: Sofia neden Almanca öğreniyor?",
+            "en": "Recording: Why is Sofia learning German?",
+            "de": "Aufnahme: Warum lernt Sofia Deutsch?"
+          },
+          "options": [
+            "für die Universität",
+            "für die Arbeit",
+            "für den Urlaub"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "für die Universität",
+          "feedback": {
+            "tr": "Sofia üniversite için öğreniyor; Emir iş için.",
+            "en": "Sofia learns for university; Emir for work.",
+            "de": "Sofia lernt für die Universität, Emir für die Arbeit."
+          },
+          "errorTag": "listening",
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir kurs arkadaşıyla altı repliklik kurgusal diyalog yazın: köken, dil, öğrenme nedeni ve buluşma günü. Aynı hitap biçimini koruyun.",
+        "en": "Write a fictional six-turn dialogue with a classmate: origin, language, reason for learning and meeting day. Keep the same form of address.",
+        "de": "Schreiben Sie einen erfundenen Dialog mit sechs Redebeiträgen: Herkunft, Sprache, Lerngrund und Trefftag. Bleiben Sie bei einer Anredeform."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "Haritada ülkeler ve diller",
+        "en": "Countries and languages on a map",
+        "de": "Länder und Sprachen auf der Karte"
+      },
+      "goal": {
+        "tr": "Ülkeleri ve konuşulan dilleri tanımlayın.",
+        "en": "Identify countries and languages spoken there.",
+        "de": "Benennen Sie Länder und dort gesprochene Sprachen."
+      },
+      "minutes": 30,
+      "firstWin": "Welche Sprache spricht man dort?",
+      "firstWinMeaning": {
+        "tr": "Orada hangi dil konuşulur?",
+        "en": "What language is spoken there?",
+        "de": "Frage nach einer Sprache an einem Ort."
+      },
+      "recall": [
+        {
+          "tr": "L04: Kibarca dil sorun.",
+          "en": "L04: Ask politely about languages.",
+          "de": "L04: Fragen Sie höflich nach Sprachen."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "countries",
+          "title": {
+            "tr": "Ülkeler",
+            "en": "Countries",
+            "de": "Länder"
+          },
+          "goal": {
+            "tr": "İki ülkeyi tanıyın.",
+            "en": "Recognise two countries.",
+            "de": "Erkennen Sie zwei Länder."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "Österreich",
+              "tr": "Avusturya",
+              "en": "Austria"
+            },
+            {
+              "de": "die Schweiz",
+              "tr": "İsviçre",
+              "en": "Switzerland"
+            }
+          ],
+          "example": "die Schweiz",
+          "exampleMeaning": {
+            "tr": "İsviçre",
+            "en": "Switzerland",
+            "de": "Ein Land mit Artikel."
+          },
+          "rule": {
+            "tr": "Österreich artikelsiz, die Schweiz artikellidir. Wien (Viyana), Österreich’in başkentidir.",
+            "en": "Österreich has no article, die Schweiz has one. Vienna (Wien) is the capital of Austria.",
+            "de": "Österreich steht ohne Artikel, die Schweiz mit Artikel. Wien ist die Hauptstadt von Österreich."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ]
+        },
+        {
+          "id": "general",
+          "title": {
+            "tr": "Genel sorular",
+            "en": "General questions",
+            "de": "Allgemeine Fragen"
+          },
+          "goal": {
+            "tr": "man ile soru kurun.",
+            "en": "Ask with man.",
+            "de": "Fragen Sie mit man."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "dort",
+              "tr": "orada",
+              "en": "there"
+            },
+            {
+              "de": "Welche Sprache spricht man dort?",
+              "tr": "Orada hangi dil konuşulur?",
+              "en": "What language is spoken there?"
+            },
+            {
+              "de": "eine wichtige Sprache",
+              "tr": "önemli bir dil",
+              "en": "an important language"
+            }
+          ],
+          "example": "Welche Sprache spricht man dort?",
+          "exampleMeaning": {
+            "tr": "Orada hangi dil konuşulur?",
+            "en": "What language is spoken there?",
+            "de": "Allgemeine Frage nach einer Sprache."
+          },
+          "rule": {
+            "tr": "man ile spricht kullanılır.",
+            "en": "Use spricht with man.",
+            "de": "Bei man steht spricht."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e07"
+          ]
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleme",
+            "en": "Listening",
+            "de": "Hören"
+          },
+          "goal": {
+            "tr": "Ülke ve dil bilgilerini ayırın.",
+            "en": "Distinguish country and language details.",
+            "de": "Unterscheiden Sie Länder und Sprachen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "auf einer Karte",
+              "tr": "bir haritada",
+              "en": "on a map"
+            },
+            {
+              "de": "eine wichtige Sprache",
+              "tr": "önemli bir dil",
+              "en": "an important language"
+            }
+          ],
+          "example": "eine wichtige Sprache",
+          "exampleMeaning": {
+            "tr": "önemli bir dil",
+            "en": "an important language",
+            "de": "Eine Sprache mit Bedeutung."
+          },
+          "rule": {
+            "tr": "İki kez dinleyin; önce ülkeleri, sonra dili not edin.",
+            "en": "Listen twice: note countries first, then the language.",
+            "de": "Hören Sie zweimal: zuerst Länder, dann die Sprache notieren."
+          },
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e04",
+            "l05-e05",
+            "l05-e06"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Welche Sprache spricht man dort?",
+          "Man spricht dort Deutsch."
+        ]
+      ],
+      "explanation": {
+        "tr": "man genel bir özneyi ifade eder.",
+        "en": "man expresses a general subject.",
+        "de": "man bezeichnet ein allgemeines Subjekt."
+      },
+      "why": {
+        "tr": "Ülkelerdeki dilleri sorabilirsiniz.",
+        "en": "You can ask about languages in countries.",
+        "de": "Sie können nach Sprachen in Ländern fragen."
+      },
+      "pitfalls": {
+        "tr": "man ile sprechen değil spricht kullanın.",
+        "en": "Use spricht, not sprechen, with man.",
+        "de": "Bei man steht spricht, nicht sprechen."
+      },
+      "culture": {
+        "tr": "İsviçre çok dillidir; Almanca tek dil değildir.",
+        "en": "Switzerland is multilingual; German is not its only language.",
+        "de": "Die Schweiz ist mehrsprachig; Deutsch ist nicht die einzige Sprache."
+      },
+      "pronunciation": {
+        "words": [
+          "Österreich",
+          "die Schweiz"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "Schweiz kelimesinde sch sesini dinleyin.",
+          "en": "Listen to sch in Schweiz.",
+          "de": "Achten Sie auf sch in Schweiz."
+        }
+      },
+      "vocab": [
+        {
+          "de": "Österreich",
+          "tr": "Avusturya",
+          "en": "Austria"
+        },
+        {
+          "de": "die Schweiz",
+          "tr": "İsviçre",
+          "en": "Switzerland"
+        },
+        {
+          "de": "dort",
+          "tr": "orada",
+          "en": "there"
+        },
+        {
+          "de": "Welche Sprache spricht man dort?",
+          "tr": "Orada hangi dil konuşulur?",
+          "en": "What language is spoken there?"
+        },
+        {
+          "de": "eine wichtige Sprache",
+          "tr": "önemli bir dil",
+          "en": "an important language"
+        },
+        {
+          "de": "auf einer Karte",
+          "tr": "bir haritada",
+          "en": "on a map"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki ülke adı söyledim.",
+          "en": "I named two countries.",
+          "de": "Ich habe zwei Länder genannt."
+        },
+        {
+          "tr": "man ile soru sordum.",
+          "en": "I asked a question with man.",
+          "de": "Ich habe mit man gefragt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Viyana hangi ülkededir?",
+            "en": "In which country is Vienna?",
+            "de": "In welchem Land liegt Wien?"
+          },
+          "options": [
+            "Australien",
+            "Österreich",
+            "Frankreich"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Österreich",
+          "feedback": {
+            "tr": "Viyana Avusturya’nın (Österreich) başkentidir. Australien Avustralya’dır.",
+            "en": "Vienna is the capital of Austria (Österreich). Australien is Australia.",
+            "de": "Wien ist die Hauptstadt von Österreich. Australien ist ein anderes Land."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Boşluğu tamamlayın: Ich komme ___ Schweiz.",
+            "en": "Complete: Ich komme ___ Schweiz.",
+            "de": "Ergänzen Sie: Ich komme ___ Schweiz."
+          },
+          "options": [
+            "aus der",
+            "aus dem",
+            "aus"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "aus der",
+          "feedback": {
+            "tr": "Schweiz dişil artikellidir; aus der kullanılır.",
+            "en": "Schweiz is feminine; use aus der.",
+            "de": "Schweiz ist feminin; nach aus steht der."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Genel bir dil sorusu için doğru fiili seçin: Welche Sprache ___ man dort?",
+            "en": "Choose the verb.",
+            "de": "Wählen Sie das Verb: Welche Sprache ___ man dort?"
+          },
+          "options": [
+            "sprechen",
+            "sprichst",
+            "spricht"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "spricht",
+          "feedback": {
+            "tr": "man üçüncü tekil şahıstır.",
+            "en": "man takes third-person singular.",
+            "de": "man verlangt die dritte Person Singular."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Orada ifadesini seçin.",
+            "en": "Choose the word meaning there.",
+            "de": "Welches Wort verweist auf einen anderen Ort?"
+          },
+          "options": [
+            "hier",
+            "dort",
+            "heute"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "dort",
+          "feedback": {
+            "tr": "dort başka bir yeri gösterir.",
+            "en": "dort refers to another place.",
+            "de": "dort verweist auf einen anderen Ort."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kayıtta Ömer neye bakıyor?",
+            "en": "What is Ömer looking at in the recording?",
+            "de": "Was benutzt Ömer in der Aufnahme?"
+          },
+          "options": [
+            "eine Karte",
+            "ein Handy",
+            "ein Foto"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "eine Karte",
+          "feedback": {
+            "tr": "Ömer ülkeleri haritada öğreniyor.",
+            "en": "Ömer learns countries on a map.",
+            "de": "Ömer lernt Länder auf einer Karte."
+          },
+          "errorTag": "listening",
+          "audio": "old-d04"
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kayıtta hangi iki ülke belirtiliyor?",
+            "en": "Which two countries are mentioned?",
+            "de": "Welche zwei Länder werden genannt?"
+          },
+          "options": [
+            "Deutschland und Polen",
+            "Österreich und die Schweiz",
+            "Spanien und Italien"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Österreich und die Schweiz",
+          "feedback": {
+            "tr": "Ömer bu iki ülkeyi gösteriyor.",
+            "en": "Ömer points to these two countries.",
+            "de": "Ömer zeigt auf diese beiden Länder."
+          },
+          "errorTag": "listening",
+          "audio": "old-d04"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ömer hangi dili önemli olarak tanımlıyor?",
+            "en": "Which language does Ömer describe as important?",
+            "de": "Welche Sprache bezeichnet Ömer als wichtig?"
+          },
+          "options": [
+            "Französisch",
+            "Englisch",
+            "Deutsch"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Deutsch",
+          "feedback": {
+            "tr": "Ömer Almancanın önemli olduğunu söylüyor.",
+            "en": "Ömer says German is important.",
+            "de": "Ömer nennt Deutsch als wichtige Sprache."
+          },
+          "errorTag": "listening",
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "İki ülke seçin. Her biri için bir dil sorusu ve doğru bir cevap yazın.",
+        "en": "Choose two countries. Write a language question and a factual answer for each.",
+        "de": "Wählen Sie zwei Länder. Schreiben Sie jeweils eine Sprachfrage und eine sachlich richtige Antwort."
+      }
     }
   ],
   "audio": [
@@ -1724,6 +2762,36 @@
       "tr": "Uluslararası kafede üç kişi oturuyor. Biri Fransa’dan, bir kadın Polonya’dan ve bir kişi Almanya’dan geliyor. Herkes Almanca sipariş veriyor. Zor bir kelimede birbirlerine yardım ediyorlar.",
       "en": "Three people are sitting in the international café. One comes from France, a woman from Poland and one person from Germany. Everyone orders in German. They help each other with a difficult word.",
       "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Sofia ve Emir",
+        "en": "Sofia and Emir",
+        "de": "Sofia und Emir"
+      },
+      "src": "/almanca-akademisi-demo/audio_v14/A1-U04-COMM.mp3",
+      "seconds": 35.93,
+      "sha256": "be233e87c6cc4ba82915368f7135920bb5a01396f59eb4a6f7a83ab38a985e88",
+      "de": "Sofia: Hallo, ich bin Sofia. Woher kommst du?\nEmir: Ich komme aus der Türkei. Und du?\nSofia: Ich komme aus Spanien. Ich spreche Spanisch und ein bisschen Deutsch.\nEmir: Ich spreche Türkisch, Englisch und etwas Deutsch.\nSofia: Lernst du Deutsch für deine Arbeit?\nEmir: Ja, ich arbeite in einer Bäckerei. Viele Kunden sprechen Deutsch.\nSofia: Ich lerne Deutsch für die Universität. Wir können zusammen sprechen.\nEmir: Gute Idee. Am Dienstag haben wir nach dem Kurs Zeit.\nSofia: Super, bis Dienstag!",
+      "tr": "Sofia: Merhaba, ben Sofia. Nereden geliyorsun?\nEmir: Türkiye’den geliyorum. Ya sen?\nSofia: İspanya’dan geliyorum. İspanyolca ve biraz Almanca konuşuyorum.\nEmir: Türkçe, İngilizce ve biraz Almanca konuşuyorum.\nSofia: İşin için mi Almanca öğreniyorsun?\nEmir: Evet, bir fırında çalışıyorum. Birçok müşteri Almanca konuşuyor.\nSofia: Üniversite için Almanca öğreniyorum. Birlikte konuşabiliriz.\nEmir: İyi fikir. Salı günü kurstan sonra vaktimiz var.\nSofia: Harika, salı görüşürüz!",
+      "en": "Sofia: Hello, I’m Sofia. Where are you from?\nEmir: I’m from Turkey. And you?\nSofia: I’m from Spain. I speak Spanish and a little German.\nEmir: I speak Turkish, English and some German.\nSofia: Are you learning German for your work?\nEmir: Yes, I work in a bakery. Many customers speak German.\nSofia: I’m learning German for university. We can talk together.\nEmir: Good idea. On Tuesday we have time after class.\nSofia: Great, see you Tuesday!",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Ömer ve harita",
+        "en": "Ömer and the map",
+        "de": "Ömer und die Karte"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U04-D04.mp3",
+      "seconds": 16.92,
+      "sha256": "d170debef32371ca7a103c8aad41a80bd9504021d93eed2ad9a67a68878cc93e",
+      "de": "Ömer lernt neue Länder auf einer Karte. Er zeigt auf Österreich und die Schweiz. Seine Lehrerin fragt: „Welche Sprache spricht man dort?“ Ömer sagt: „Deutsch ist dort eine wichtige Sprache.“",
+      "tr": "Ömer bir haritada yeni ülkeler öğreniyor. Avusturya ve İsviçre'yi gösteriyor. Öğretmeni soruyor: “Orada hangi dil konuşulur?” Ömer diyor ki: “Almanca orada önemli bir dildir.”",
+      "en": "Ömer learns about new countries on a map. He points to Austria and Switzerland. His teacher asks: “What language is spoken there?” Ömer says: “German is an important language there.”",
+      "original": true
     }
   ],
   "test": [
@@ -1757,14 +2825,725 @@
         "opt-02",
         "opt-03"
       ]
+    },
+    {
+      "id": "test-02",
+      "type": "pairs",
+      "prompt": {
+        "tr": "Ülke ve dil adlarını eşleştirin.",
+        "en": "Match countries to languages.",
+        "de": "Ordnen Sie den Ländern die Sprachbezeichnungen zu."
+      },
+      "answer": [
+        "Spanisch",
+        "Polnisch",
+        "Französisch"
+      ],
+      "feedback": {
+        "tr": "Spanien–Spanisch, Polen–Polnisch, Frankreich–Französisch.",
+        "en": "Spain–Spanish, Poland–Polish, France–French.",
+        "de": "Spanien–Spanisch, Polen–Polnisch, Frankreich–Französisch."
+      },
+      "errorTag": "language",
+      "options": [
+        "Polnisch",
+        "Französisch",
+        "Spanisch"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "pairs": [
+        {
+          "tr": "Spanien",
+          "en": "Spanien",
+          "de": "Spanien"
+        },
+        {
+          "tr": "Polen",
+          "en": "Polen",
+          "de": "Polen"
+        },
+        {
+          "tr": "Frankreich",
+          "en": "Frankreich",
+          "de": "Frankreich"
+        }
+      ]
+    },
+    {
+      "id": "test-03",
+      "type": "short",
+      "prompt": {
+        "tr": "“Ich komme … der Schweiz.” Boşluğu tamamlayın.",
+        "en": "Complete “Ich komme … der Schweiz.”",
+        "de": "Ergänzen Sie „Ich komme … der Schweiz.“"
+      },
+      "answer": [
+        "aus"
+      ],
+      "feedback": {
+        "tr": "Köken için aus; die Schweiz → aus der Schweiz.",
+        "en": "Use aus for origin; die Schweiz → aus der Schweiz.",
+        "de": "Bei Herkunft steht aus: die Schweiz → aus der Schweiz."
+      },
+      "errorTag": "origin"
+    },
+    {
+      "id": "test-04",
+      "type": "choice",
+      "prompt": {
+        "tr": "“Du … Französisch.” Hangisi doğru?",
+        "en": "“Du … Französisch.” Choose the correct form.",
+        "de": "„Du … Französisch.“ Wählen Sie die passende Form."
+      },
+      "answer": "sprichst",
+      "feedback": {
+        "tr": "du ile sprichst kullanılır, e → i.",
+        "en": "Use sprichst with du; e changes to i.",
+        "de": "Bei du steht sprichst, e wird zu i."
+      },
+      "errorTag": "verb-form",
+      "options": [
+        "sprechen",
+        "sprichst",
+        "spricht"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-05",
+      "type": "short",
+      "prompt": {
+        "tr": "“Ana … aus Spanien.” Eksik fiili yazın.",
+        "en": "Complete “Ana … aus Spanien.”",
+        "de": "Ergänzen Sie „Ana … aus Spanien.“"
+      },
+      "answer": [
+        "kommt"
+      ],
+      "feedback": {
+        "tr": "Ana = sie; kommen → sie kommt.",
+        "en": "Ana = she; kommen → sie kommt.",
+        "de": "Ana = sie; kommen → sie kommt."
+      },
+      "errorTag": "verb-form"
+    },
+    {
+      "id": "test-06",
+      "type": "order",
+      "prompt": {
+        "tr": "Yer ifadesiyle başlayın: Kafede Almanca konuşuyoruz.",
+        "en": "Build a sentence starting with the place: We speak German in the café.",
+        "de": "Bilden Sie einen Satz mit der Ortsangabe am Anfang: Wir sprechen im Café Deutsch."
+      },
+      "answer": "Im Café sprechen wir Deutsch.",
+      "feedback": {
+        "tr": "Im Café bir ögedir, sprechen ikinci ögede.",
+        "en": "Im Café is one constituent; sprechen is second.",
+        "de": "Im Café ist ein Satzglied; sprechen steht an zweiter Stelle."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "Deutsch.",
+        "wir",
+        "Café",
+        "sprechen",
+        "Im"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04",
+        "opt-05"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04",
+        "opt-05"
+      ]
+    },
+    {
+      "id": "test-07",
+      "type": "choice",
+      "prompt": {
+        "tr": "Bir yabancıya Almanca konuşup konuşmadığını sorun.",
+        "en": "Ask an unfamiliar adult whether they speak German.",
+        "de": "Fragen Sie eine fremde erwachsene Person, ob sie Deutsch spricht."
+      },
+      "answer": "Sprechen Sie Deutsch?",
+      "feedback": {
+        "tr": "Evet/hayır sorusu çekimli fiille başlar; Sie resmî hitaptır.",
+        "en": "Yes/no questions start with the finite verb; Sie is formal.",
+        "de": "Ja/Nein-Fragen beginnen mit dem finiten Verb; Sie ist die höfliche Anrede."
+      },
+      "errorTag": "question-order",
+      "options": [
+        "Sie sprechen Deutsch.",
+        "Sprechen Sie Deutsch?",
+        "Sprichst Sie Deutsch?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-08",
+      "type": "choice",
+      "prompt": {
+        "tr": "Buluşma önerisine uygun olumlu yanıtı seçin: Wir können zusammen sprechen.",
+        "en": "Choose a positive response to: Wir können zusammen sprechen.",
+        "de": "Wählen Sie eine positive Antwort auf: Wir können zusammen sprechen."
+      },
+      "answer": "Gute Idee.",
+      "feedback": {
+        "tr": "Gute Idee öneriyi kabul eder.",
+        "en": "Gute Idee accepts the suggestion.",
+        "de": "Gute Idee nimmt den Vorschlag an."
+      },
+      "errorTag": "communication",
+      "options": [
+        "Woher?",
+        "Gute Idee.",
+        "Aus der Türkei."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-09",
+      "type": "choice",
+      "prompt": {
+        "tr": "D01: Mina’nın komşusu ne öğreniyor?",
+        "en": "D01: What is Mina’s neighbour learning?",
+        "de": "D01: Was lernt Minas Nachbarin?"
+      },
+      "answer": "Deutsch",
+      "feedback": {
+        "tr": "Kayıtta lernt ebenfalls Deutsch deniyor.",
+        "en": "The recording says lernt ebenfalls Deutsch.",
+        "de": "In der Aufnahme heißt es lernt ebenfalls Deutsch."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Italienisch",
+        "Deutsch",
+        "Spanisch"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "test-10",
+      "type": "choice",
+      "prompt": {
+        "tr": "D02: Pierre Ana’ya hangi dili soruyor?",
+        "en": "D02: Which language does Pierre ask Ana about?",
+        "de": "D02: Nach welcher Sprache fragt Pierre Ana?"
+      },
+      "answer": "Deutsch",
+      "feedback": {
+        "tr": "Pierre: Sprichst du auch Deutsch?",
+        "en": "Pierre asks Sprichst du auch Deutsch?",
+        "de": "Pierre fragt: Sprichst du auch Deutsch?"
+      },
+      "errorTag": "listening",
+      "options": [
+        "Spanisch",
+        "Englisch",
+        "Deutsch"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "test-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "D03: Zor bir kelime olduğunda kişiler ne yapıyor?",
+        "en": "D03: What do the people do when a word is difficult?",
+        "de": "D03: Was machen die Personen bei einem schwierigen Wort?"
+      },
+      "answer": "Sie helfen einander.",
+      "feedback": {
+        "tr": "Kayıtta helfen sie einander, birbirlerine yardım ediyorlar.",
+        "en": "The recording says they help each other.",
+        "de": "In der Aufnahme heißt es helfen sie einander."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Sie helfen einander.",
+        "Sie gehen nach Hause.",
+        "Sie bestellen Kaffee."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "test-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "COMM: Emir neden Almanca öğreniyor?",
+        "en": "COMM: Why is Emir learning German?",
+        "de": "COMM: Warum lernt Emir Deutsch?"
+      },
+      "answer": "für die Arbeit",
+      "feedback": {
+        "tr": "Emir fırında çalışıyor; müşteriler Almanca konuşuyor.",
+        "en": "Emir works in a bakery; customers speak German.",
+        "de": "Emir arbeitet in einer Bäckerei; Kunden sprechen Deutsch."
+      },
+      "errorTag": "listening",
+      "options": [
+        "für die Universität",
+        "für die Arbeit",
+        "für den Urlaub"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "test-13",
+      "type": "choice",
+      "prompt": {
+        "tr": "D04: Öğretmen Ömer’e ne soruyor?",
+        "en": "D04: What does the teacher ask Ömer?",
+        "de": "D04: Was fragt die Lehrerin Ömer?"
+      },
+      "answer": "Welche Sprache spricht man dort?",
+      "feedback": {
+        "tr": "Öğretmen gösterilen ülkelerde konuşulan dili soruyor.",
+        "en": "The teacher asks about the language spoken in the countries shown.",
+        "de": "Die Lehrerin fragt nach der Sprache in den gezeigten Ländern."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Woher kommst du?",
+        "Welche Sprache spricht man dort?",
+        "Wo ist deine Karte?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    },
+    {
+      "id": "test-14",
+      "type": "choice",
+      "prompt": {
+        "tr": "Kişilerin dili, milliyeti ve ülke adı hakkında hangisi doğru?",
+        "en": "Which statement about a person’s language, nationality and country is true?",
+        "de": "Welche Aussage über Sprache, Nationalität und Land einer Person stimmt?"
+      },
+      "answer": "Eine Sprache allein zeigt nicht die Nationalität.",
+      "feedback": {
+        "tr": "Dil ve milliyet farklı bilgilerdir.",
+        "en": "Language and nationality are different information.",
+        "de": "Sprache und Nationalität sind verschiedene Angaben."
+      },
+      "errorTag": "language",
+      "options": [
+        "Eine Sprache allein zeigt nicht die Nationalität.",
+        "Alle Menschen in der Schweiz sprechen nur Deutsch.",
+        "Land und Sprache haben immer denselben Namen."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-15",
+      "type": "short",
+      "prompt": {
+        "tr": "“Welche Sprache … man dort?” Eksik fiili yazın.",
+        "en": "Complete “Welche Sprache … man dort?”",
+        "de": "Ergänzen Sie „Welche Sprache … man dort?“"
+      },
+      "answer": [
+        "spricht"
+      ],
+      "feedback": {
+        "tr": "man tekil üçüncü şahıs gibi çekilir: spricht.",
+        "en": "man takes the third-person singular form: spricht.",
+        "de": "man steht mit der dritten Person Singular: spricht."
+      },
+      "errorTag": "verb-form"
     }
   ],
-  "reviews": [],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Köken için doğru cümleyi seçin.",
+            "en": "Choose the correct statement of origin.",
+            "de": "Wählen Sie den richtigen Satz zur Herkunft."
+          },
+          "answer": "Ich komme aus der Türkei.",
+          "feedback": {
+            "tr": "die Türkei → aus der Türkei.",
+            "en": "die Türkei → aus der Türkei.",
+            "de": "die Türkei → aus der Türkei."
+          },
+          "errorTag": "origin",
+          "options": [
+            "Ich komme aus Türkei.",
+            "Ich komme aus der Türkei.",
+            "Ich spreche aus der Türkei."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r1-02",
+          "type": "short",
+          "prompt": {
+            "tr": "“Er … Englisch.” Fiili yazın.",
+            "en": "Complete “Er … Englisch.”",
+            "de": "Ergänzen Sie „Er … Englisch.“"
+          },
+          "answer": [
+            "spricht"
+          ],
+          "feedback": {
+            "tr": "er ile spricht.",
+            "en": "Use spricht with er.",
+            "de": "Bei er steht spricht."
+          },
+          "errorTag": "verb-form"
+        },
+        {
+          "id": "r1-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Arkadaşınıza bir dil sorusu sorun.",
+            "en": "Ask a friend a yes/no question about a language.",
+            "de": "Stellen Sie einem Freund eine Ja/Nein-Frage nach einer Sprache."
+          },
+          "answer": "Sprichst du Englisch?",
+          "feedback": {
+            "tr": "Soru başında sprichst, sonra du.",
+            "en": "Sprichst first, then du.",
+            "de": "Sprichst zuerst, dann du."
+          },
+          "errorTag": "question-order",
+          "options": [
+            "Du sprichst Englisch.",
+            "Sprichst du Englisch?",
+            "Sprechen du Englisch?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yer ifadesiyle başlayan doğru cümleyi seçin.",
+            "en": "Choose the correct sentence starting with a place phrase.",
+            "de": "Wählen Sie den richtigen Satz mit Ortsangabe am Anfang."
+          },
+          "answer": "Im Kurs sprechen wir Deutsch.",
+          "feedback": {
+            "tr": "Im Kurs birinci öge, sprechen ikinci öge.",
+            "en": "Im Kurs first constituent, sprechen second.",
+            "de": "Im Kurs erstes Satzglied, sprechen zweites."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "Im Kurs wir sprechen Deutsch.",
+            "Im Kurs sprechen wir Deutsch.",
+            "Im Kurs Deutsch wir sprechen."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r3-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "D01: Mina hangi ülkeden geliyor?",
+            "en": "D01: Which country does Mina come from?",
+            "de": "D01: Aus welchem Land kommt Mina?"
+          },
+          "answer": "aus der Türkei",
+          "feedback": {
+            "tr": "Mina kommt aus der Türkei.",
+            "en": "Mina comes from Turkey.",
+            "de": "Mina kommt aus der Türkei."
+          },
+          "errorTag": "listening",
+          "options": [
+            "aus Italien",
+            "aus Spanien",
+            "aus der Türkei"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "r3-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "“Zeit haben” ne bildirir?",
+            "en": "What does Zeit haben express?",
+            "de": "Was drückt Zeit haben aus?"
+          },
+          "answer": "Ich bin frei.",
+          "feedback": {
+            "tr": "Zeit haben, vaktinin olması demektir.",
+            "en": "Zeit haben means to have time.",
+            "de": "Zeit haben bedeutet, dass man Zeit zur Verfügung hat."
+          },
+          "errorTag": "communication",
+          "options": [
+            "Ich wohne hier.",
+            "Ich bin frei.",
+            "Ich spreche Deutsch."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "short",
+          "prompt": {
+            "tr": "“Wir … aus Italien.” Fiili yazın.",
+            "en": "Complete “Wir … aus Italien.”",
+            "de": "Ergänzen Sie „Wir … aus Italien.“"
+          },
+          "answer": [
+            "kommen"
+          ],
+          "feedback": {
+            "tr": "wir ile kommen kullanılır.",
+            "en": "Use kommen with wir.",
+            "de": "Bei wir steht kommen."
+          },
+          "errorTag": "verb-form"
+        },
+        {
+          "id": "r7-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "COMM: Görüşme günü hangisi?",
+            "en": "COMM: Which day is their meeting?",
+            "de": "COMM: An welchem Wochentag treffen sie sich?"
+          },
+          "answer": "Dienstag",
+          "feedback": {
+            "tr": "Salı kurstan sonra.",
+            "en": "Tuesday after class.",
+            "de": "Dienstag nach dem Kurs."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Montag",
+            "Dienstag",
+            "Freitag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "r7-03",
+          "type": "order",
+          "prompt": {
+            "tr": "Almanca kibar bir dil sorusu oluşturun.",
+            "en": "Build a polite question about languages.",
+            "de": "Bilden Sie eine höfliche Frage nach Sprachen."
+          },
+          "answer": "Welche Sprachen sprechen Sie?",
+          "feedback": {
+            "tr": "Soru ögesi Welche Sprachen, fiil sprechen, özne Sie.",
+            "en": "Question phrase Welche Sprachen, verb sprechen, subject Sie.",
+            "de": "Frageglied Welche Sprachen, Verb sprechen, Subjekt Sie."
+          },
+          "errorTag": "question-order",
+          "options": [
+            "Sie?",
+            "sprechen",
+            "Welche",
+            "Sprachen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        }
+      ]
+    }
+  ],
   "grammarTopics": [
     {
-      "tr": "kommen aus ve sprechen",
-      "en": "kommen aus and sprechen",
-      "de": "kommen aus und sprechen"
+      "tr": "Ülke, dil ve milliyet; kommen aus",
+      "en": "Country, language and nationality; kommen aus",
+      "de": "Land, Sprache und Nationalität; kommen aus"
+    },
+    {
+      "tr": "sprechen çekimi ve V2",
+      "en": "Forms of sprechen and V2",
+      "de": "Formen von sprechen und Verbzweitstellung"
+    },
+    {
+      "tr": "Evet/hayır soruları; du/Sie; man",
+      "en": "Yes/no questions; du/Sie; man",
+      "de": "Ja/Nein-Fragen; du/Sie; man"
     }
   ],
   "steps": [
@@ -1781,24 +3560,43 @@
       "type": "lesson"
     },
     {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
       "id": "test",
       "type": "test",
-      "minutes": 10
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
     },
     {
       "id": "errors",
       "type": "errors"
     }
   ],
-  "testPass": 1,
+  "testPass": 12,
   "estimatedHours": {
-    "min": 1,
-    "max": 2
+    "min": 3,
+    "max": 4
   },
   "aliases": {
     "d01": "l01",
     "d02": "l02",
-    "d03": "l03"
+    "d03": "l03",
+    "comm": "l04",
+    "d04": "l05"
   },
   "legacyStorageKeys": [
     "AP-V18-A1-04-progress",
@@ -1846,6 +3644,53 @@
     "auf Deutsch": "auf doyç",
     "bestellen": "beştelın",
     "einander": "aynandır",
-    "Im Café spreche ich Deutsch.": "im kafee şpre(ch₁)ı i(ch₁) doyç."
+    "Im Café spreche ich Deutsch.": "im kafee şpre(ch₁)ı i(ch₁) doyç.",
+    "Woher kommst du?": "voheer komst duu",
+    "Und du?": "unt duu?",
+    "Welche Sprachen sprechen Sie?": "vel(ch₁)ı şpraa(ch₂)ın şpre(ch₁)ın zii?",
+    "für die Arbeit": "für dii arbayt",
+    "für die Universität": "für dii univerziteet",
+    "zusammen": "tsuzamın",
+    "Gute Idee.": "guutı idee.",
+    "am Dienstag": "am diinstaak",
+    "nach dem Kurs": "naa(ch₂) deem kurs",
+    "Zeit haben": "tsayt haabın",
+    "Bis Dienstag!": "bis diinstaak!",
+    "Österreich": "österay(ch₁)",
+    "die Schweiz": "dii şvayts",
+    "dort": "dort",
+    "Welche Sprache spricht man dort?": "vel(ch₁)ı şpraa(ch₂)ı şpri(ch₁)t man dort?",
+    "eine wichtige Sprache": "aynı vi(ch₁)tigı şpraa(ch₂)ı",
+    "auf einer Karte": "auf ayna kartı"
+  },
+  "project": {
+    "title": {
+      "tr": "Dil kursunda tanışma ve buluşma",
+      "en": "Meet and arrange language practice",
+      "de": "Kennenlernen und Sprachpraxis vereinbaren"
+    },
+    "prompt": {
+      "tr": "Kurgusal iki kurs katılımcısı için sekiz repliklik bir Almanca diyalog yazın: selamlaşın; nereden geldiklerini ve hangi dilleri konuştuklarını sorun; öğrenme nedenini belirtin; birlikte konuşmak için bir gün ve zaman belirleyin. Sie veya du hitabını tutarlı kullanın. En az bir düz cümle, bir soru ve yer/zaman ifadesiyle başlayan bir cümle kurun. Sesli okuyun; gerçek kişisel bilgi girmeyin.",
+      "en": "Write an eight-turn German dialogue for two fictional course participants: greet, ask where they come from and which languages they speak, give a reason for learning, and arrange a day and time to practise together. Keep Sie or du consistent. Include a statement, a question and a sentence beginning with a place or time phrase. Read aloud; do not enter real personal data.",
+      "de": "Schreiben Sie einen Dialog mit acht Redebeiträgen für zwei erfundene Kursteilnehmende: Begrüßung, Herkunft und Sprachen erfragen, den Lerngrund nennen und Tag und Zeit zum gemeinsamen Üben vereinbaren. Verwenden Sie konsequent Sie oder du. Bilden Sie mindestens einen Aussagesatz, eine Frage und einen Satz mit Orts- oder Zeitangabe am Anfang. Lesen Sie laut vor; verwenden Sie keine echten persönlichen Daten."
+    },
+    "model": "A: Guten Tag! Woher kommen Sie?\nB: Ich komme aus Polen. Und Sie?\nA: Ich komme aus Spanien. Sprechen Sie auch Englisch?\nB: Ja, ich spreche Polnisch, Englisch und etwas Deutsch.\nA: Ich lerne Deutsch für die Arbeit. Wir können zusammen sprechen.\nB: Gute Idee! Haben Sie am Dienstag Zeit?\nA: Am Dienstag habe ich nach dem Kurs Zeit.\nB: Super, bis Dienstag!",
+    "criteria": [
+      {
+        "tr": "Köken ve dilleri doğru kalıplarla ifade ettim.",
+        "en": "I expressed origin and languages using appropriate phrases.",
+        "de": "Ich habe Herkunft und Sprachen mit passenden Wendungen genannt."
+      },
+      {
+        "tr": "Çekimli fiil düz cümlede ikinci, evet/hayır sorusunda ilk ögede; hitabım tutarlı.",
+        "en": "The finite verb is second in statements and first in yes/no questions; my form of address is consistent.",
+        "de": "Das finite Verb steht im Aussagesatz an zweiter und in Ja/Nein-Fragen an erster Stelle; die Anrede ist einheitlich."
+      },
+      {
+        "tr": "Öğrenme nedenini ve buluşma zamanını belirttim, kurgusal bilgiler kullandım.",
+        "en": "I stated a learning reason and meeting time, using fictional information.",
+        "de": "Ich habe Lerngrund und Treffzeit genannt und erfundene Angaben verwendet."
+      }
+    ]
   }
 }
