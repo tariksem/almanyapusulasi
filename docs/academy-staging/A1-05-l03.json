@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 2,
+  "unitId": "A1-05",
+  "lesson": {
+    "id": "l03",
+    "title": {
+      "tr": "Benim ailem, senin ailen",
+      "en": "My family, your family",
+      "de": "Meine Familie, deine Familie"
+    },
+    "goal": {
+      "tr": "Aile üyelerini mein/dein ile tanıtın.",
+      "en": "Introduce family members with mein/dein.",
+      "de": "Stellen Sie Familienmitglieder mit mein/dein vor."
+    },
+    "minutes": 30,
+    "firstWin": "Das ist mein Vater.",
+    "firstWinMeaning": {
+      "tr": "Bu benim babam.",
+      "en": "This is my father.",
+      "de": "Ich stelle meinen Vater vor."
+    },
+    "recall": [
+      {
+        "tr": "L02: Kind ve Bruder çoğullarını söyleyin.",
+        "en": "L02: Say the plurals of Kind and Bruder.",
+        "de": "L02: Nennen Sie die Pluralformen von Kind und Bruder."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "mein-dein",
+        "title": {
+          "tr": "Benim ve senin",
+          "en": "My and your",
+          "de": "Mein und dein"
+        },
+        "goal": {
+          "tr": "Nominativ: der/das ile mein/dein kullanılır.",
+          "en": "In the nominative use mein/dein with der/das.",
+          "de": "Im Nominativ steht mein/dein bei der/das."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "tr": "mein Vater — babam",
+            "en": "mein Vater — my father",
+            "de": "mein Vater"
+          },
+          {
+            "tr": "dein Vater — baban",
+            "en": "dein Vater — your father",
+            "de": "dein Vater"
+          },
+          {
+            "tr": "mein Kind — çocuğum",
+            "en": "mein Kind — my child",
+            "de": "mein Kind"
+          },
+          {
+            "tr": "dein Kind — çocuğun",
+            "en": "dein Kind — your child",
+            "de": "dein Kind"
+          }
+        ],
+        "example": "Das ist mein Vater.",
+        "exampleMeaning": {
+          "tr": "Bu benim babam.",
+          "en": "This is my father.",
+          "de": "Ich stelle meinen Vater vor."
+        },
+        "rule": {
+          "tr": "Nominativ: der/das ile mein/dein kullanılır.",
+          "en": "In the nominative use mein/dein with der/das.",
+          "de": "Im Nominativ steht mein/dein bei der/das."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l03-e01",
+          "l03-e02"
+        ]
+      },
+      {
+        "id": "meine-deine",
+        "title": {
+          "tr": "Dişil ve çoğul",
+          "en": "Feminine and plural",
+          "de": "Feminin und Plural"
+        },
+        "goal": {
+          "tr": "Dişil ve çoğulda meine/deine kullanılır.",
+          "en": "Use meine/deine for feminine and plural nouns.",
+          "de": "Bei femininen Nomen und im Plural steht meine/deine."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "tr": "meine Mutter — annem",
+            "en": "meine Mutter — my mother",
+            "de": "meine Mutter"
+          },
+          {
+            "tr": "deine Mutter — annen",
+            "en": "deine Mutter — your mother",
+            "de": "deine Mutter"
+          },
+          {
+            "tr": "meine Eltern — ebeveynlerim",
+            "en": "meine Eltern — my parents",
+            "de": "meine Eltern"
+          },
+          {
+            "tr": "deine Eltern — ebeveynlerin",
+            "en": "deine Eltern — your parents",
+            "de": "deine Eltern"
+          }
+        ],
+        "example": "Das sind meine Eltern.",
+        "exampleMeaning": {
+          "tr": "Bunlar benim ebeveynlerim.",
+          "en": "These are my parents.",
+          "de": "Ich stelle meine Eltern vor."
+        },
+        "rule": {
+          "tr": "Dişil ve çoğulda meine/deine kullanılır.",
+          "en": "Use meine/deine for feminine and plural nouns.",
+          "de": "Bei femininen Nomen und im Plural steht meine/deine."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l03-e03",
+          "l03-e04",
+          "l03-e05"
+        ]
+      },
+      {
+        "id": "familie-hoeren",
+        "title": {
+          "tr": "Mehmet'in ailesi",
+          "en": "Mehmet's family",
+          "de": "Mehmets Familie"
+        },
+        "goal": {
+          "tr": "Sein/seine burada Mehmet'e aittir. Önce genel anlamı, sonra ayrıntıları dinleyin.",
+          "en": "Sein/seine refers to Mehmet. Listen for gist, then details.",
+          "de": "Sein/seine bezieht sich auf Mehmet. Hören Sie zuerst global, dann auf Details."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "tr": "sein Bruder — onun erkek kardeşi",
+            "en": "sein Bruder — his brother",
+            "de": "sein Bruder"
+          },
+          {
+            "tr": "seine Eltern — onun ebeveynleri",
+            "en": "seine Eltern — his parents",
+            "de": "seine Eltern"
+          }
+        ],
+        "example": "Seine Eltern wohnen in Bremen.",
+        "exampleMeaning": {
+          "tr": "Onun ebeveynleri Bremen'de yaşıyor.",
+          "en": "His parents live in Bremen.",
+          "de": "Mehmets Eltern leben in Bremen."
+        },
+        "rule": {
+          "tr": "Sein/seine burada Mehmet'e aittir. Önce genel anlamı, sonra ayrıntıları dinleyin.",
+          "en": "Sein/seine refers to Mehmet. Listen for gist, then details.",
+          "de": "Sein/seine bezieht sich auf Mehmet. Hören Sie zuerst global, dann auf Details."
+        },
+        "audioIds": [
+          "old-d03"
+        ],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l03-e06",
+          "l03-e07",
+          "l03-e08"
+        ]
+      }
+    ],
+    "pattern": [
+      [
+        "der Vater",
+        "mein Vater",
+        "dein Vater"
+      ],
+      [
+        "die Mutter",
+        "meine Mutter",
+        "deine Mutter"
+      ],
+      [
+        "das Kind",
+        "mein Kind",
+        "dein Kind"
+      ],
+      [
+        "die Eltern",
+        "meine Eltern",
+        "deine Eltern"
+      ]
+    ],
+    "explanation": {
+      "tr": "Mein benim, dein senin demektir. Nominativde dişil ve çoğul isimlerle -e eklenir.",
+      "en": "Mein means my, dein means your. In the nominative add -e for feminine and plural nouns.",
+      "de": "Mein bezeichnet eigenen Besitz, dein den der angesprochenen Person. Im Nominativ steht -e bei femininen Nomen und im Plural."
+    },
+    "why": {
+      "tr": "Ailenizi tanıtabilirsiniz.",
+      "en": "You can introduce your family.",
+      "de": "Sie können Ihre Familie vorstellen."
+    },
+    "pitfalls": {
+      "tr": "mein Mutter değil, meine Mutter.",
+      "en": "Use meine Mutter, not mein Mutter.",
+      "de": "Es heißt meine Mutter, nicht mein Mutter."
+    },
+    "culture": {
+      "tr": "Dein samimi du hitabına aittir; resmî hitapta Ihr kullanılır.",
+      "en": "Dein is informal; formal address uses Ihr.",
+      "de": "Dein gehört zur vertrauten Anrede du; höflich verwendet man Ihr."
+    },
+    "pronunciation": {
+      "words": [
+        "mein",
+        "dein",
+        "seine Eltern"
+      ],
+      "audio": "old-d03",
+      "note": {
+        "tr": "ei ay gibi okunur; kayıtta seine sözcüğünü dinleyin.",
+        "en": "ei sounds like the vowel in eye; listen for seine.",
+        "de": "ei ist ein Diphthong; achten Sie auf seine."
+      }
+    },
+    "vocab": [
+      {
+        "de": "mein Vater",
+        "tr": "babam",
+        "en": "my father"
+      },
+      {
+        "de": "dein Vater",
+        "tr": "baban",
+        "en": "your father"
+      },
+      {
+        "de": "mein Kind",
+        "tr": "çocuğum",
+        "en": "my child"
+      },
+      {
+        "de": "dein Kind",
+        "tr": "çocuğun",
+        "en": "your child"
+      },
+      {
+        "de": "meine Mutter",
+        "tr": "annem",
+        "en": "my mother"
+      },
+      {
+        "de": "deine Mutter",
+        "tr": "annen",
+        "en": "your mother"
+      },
+      {
+        "de": "meine Eltern",
+        "tr": "ebeveynlerim",
+        "en": "my parents"
+      },
+      {
+        "de": "deine Eltern",
+        "tr": "ebeveynlerin",
+        "en": "your parents"
+      },
+      {
+        "de": "sein Bruder",
+        "tr": "onun erkek kardeşi",
+        "en": "his brother"
+      },
+      {
+        "de": "seine Eltern",
+        "tr": "onun ebeveynleri",
+        "en": "his parents"
+      }
+    ],
+    "checklist": [
+      {
+        "tr": "Mein ve meine ayrımını yapabiliyorum.",
+        "en": "I can distinguish mein and meine.",
+        "de": "Ich kann mein und meine unterscheiden."
+      },
+      {
+        "tr": "Dinlemede iki şehir ve bir gün buldum.",
+        "en": "I identified two cities and a day.",
+        "de": "Ich habe zwei Städte und einen Wochentag erkannt."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "l03-e01",
+        "type": "choice",
+        "prompt": {
+          "tr": "Babam hangisi?",
+          "en": "Which means my father?",
+          "de": "Welche Form bezeichnet den eigenen Vater?"
+        },
+        "options": [
+          "meine Vater",
+          "mein Vater",
+          "dein Vater"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "mein Vater",
+        "feedback": {
+          "tr": "Eril isimde mein kullanılır.",
+          "en": "Use mein with masculine nouns.",
+          "de": "Bei maskulinen Nomen steht mein."
+        },
+        "errorTag": "possessive"
+      },
+      {
+        "id": "l03-e02",
+        "type": "choice",
+        "prompt": {
+          "tr": "Çocuğun hangisi?",
+          "en": "Which means your child?",
+          "de": "Welche Form bezeichnet das Kind der angesprochenen Person?"
+        },
+        "options": [
+          "dein Kind",
+          "deine Kind",
+          "mein Kind"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "dein Kind",
+        "feedback": {
+          "tr": "Kind nötrdür.",
+          "en": "Kind is neuter.",
+          "de": "Kind ist neutral."
+        },
+        "errorTag": "possessive"
+      },
+      {
+        "id": "l03-e03",
+        "type": "choice",
+        "prompt": {
+          "tr": "Annem hangisi?",
+          "en": "Which means my mother?",
+          "de": "Welche Form bezeichnet die eigene Mutter?"
+        },
+        "options": [
+          "mein Mutter",
+          "deine Mutter",
+          "meine Mutter"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "meine Mutter",
+        "feedback": {
+          "tr": "Dişil isimde meine kullanılır.",
+          "en": "Use meine with feminine nouns.",
+          "de": "Bei femininen Nomen steht meine."
+        },
+        "errorTag": "possessive"
+      },
+      {
+        "id": "l03-e04",
+        "type": "choice",
+        "prompt": {
+          "tr": "Ebeveynlerin hangisi?",
+          "en": "Which means your parents?",
+          "de": "Welche Form bezeichnet die Eltern der angesprochenen Person?"
+        },
+        "options": [
+          "dein Eltern",
+          "deine Eltern",
+          "meine Eltern"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "deine Eltern",
+        "feedback": {
+          "tr": "Çoğulda deine kullanılır.",
+          "en": "Use deine in the plural.",
+          "de": "Im Plural steht deine."
+        },
+        "errorTag": "possessive"
+      },
+      {
+        "id": "l03-e05",
+        "type": "choice",
+        "prompt": {
+          "tr": "Kendi annenizi tanıtın.",
+          "en": "Introduce your own mother.",
+          "de": "Stellen Sie Ihre eigene Mutter vor."
+        },
+        "options": [
+          "Das ist meine Mutter.",
+          "Das ist mein Mutter.",
+          "Das ist deine Mutter."
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Das ist meine Mutter.",
+        "feedback": {
+          "tr": "Meine Mutter doğru biçimdir.",
+          "en": "Meine Mutter is correct.",
+          "de": "Meine Mutter ist richtig."
+        },
+        "errorTag": "possessive"
+      },
+      {
+        "id": "l03-e06",
+        "type": "choice",
+        "prompt": {
+          "tr": "Ebeveynleri nerede yaşıyor?",
+          "en": "Where do his parents live?",
+          "de": "Wo wohnen seine Eltern?"
+        },
+        "options": [
+          "Köln",
+          "Bremen",
+          "Berlin"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Bremen",
+        "feedback": {
+          "tr": "Bremen'de yaşıyorlar.",
+          "en": "They live in Bremen.",
+          "de": "Sie wohnen in Bremen."
+        },
+        "errorTag": "listening",
+        "audio": "old-d03"
+      },
+      {
+        "id": "l03-e07",
+        "type": "choice",
+        "prompt": {
+          "tr": "Kardeşi nerede çalışıyor?",
+          "en": "Where does his brother work?",
+          "de": "Wo arbeitet sein Bruder?"
+        },
+        "options": [
+          "Hamburg",
+          "Bremen",
+          "Köln"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Köln",
+        "feedback": {
+          "tr": "Köln'de çalışıyor.",
+          "en": "He works in Cologne.",
+          "de": "Er arbeitet in Köln."
+        },
+        "errorTag": "listening",
+        "audio": "old-d03"
+      },
+      {
+        "id": "l03-e08",
+        "type": "choice",
+        "prompt": {
+          "tr": "Hangi gün telefon ediyor?",
+          "en": "Which day does he call?",
+          "de": "An welchem Wochentag telefoniert er?"
+        },
+        "options": [
+          "Sonntag",
+          "Montag",
+          "Freitag"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Sonntag",
+        "feedback": {
+          "tr": "Her pazar telefon ediyor.",
+          "en": "He calls every Sunday.",
+          "de": "Er telefoniert jeden Sonntag."
+        },
+        "errorTag": "listening",
+        "audio": "old-d03"
+      }
+    ],
+    "audio": [
+      "old-d03"
+    ],
+    "extra": [],
+    "integrationTask": {
+      "tr": "Kurgusal aile fotoğrafı için mein Vater, meine Mutter, mein Kind ve meine Eltern ile dört cümle yazın. Dein/deine ile iki soru sorun.",
+      "en": "Write four sentences for a fictional family photo using mein Vater, meine Mutter, mein Kind and meine Eltern. Ask two questions with dein/deine.",
+      "de": "Schreiben Sie vier Sätze zu einem erfundenen Familienfoto mit mein Vater, meine Mutter, mein Kind und meine Eltern. Stellen Sie zwei Fragen mit dein/deine."
+    }
+  },
+  "audio": {
+    "id": "old-d03",
+    "title": {
+      "tr": "Mehmet'in ailesi",
+      "en": "Mehmet's family",
+      "de": "Mehmets Familie"
+    },
+    "src": "/almanca-akademisi-demo/audio/A1-U05-D03.mp3",
+    "seconds": 16.97,
+    "sha256": "b3ee998e8ad74dd09029dc5b40a1d193fd1c9a2553bb0b54fb6bb8b071a3f0f5",
+    "de": "Mehmet schreibt über seine Familie. Seine Eltern wohnen in Bremen. Sein Bruder arbeitet in Köln. Mehmet telefoniert jeden Sonntag mit seinen Eltern und besucht sie einmal im Monat.",
+    "tr": "Mehmet ailesi hakkında yazıyor. Ebeveynleri Bremen'de yaşıyor. Erkek kardeşi Köln'de çalışıyor. Mehmet her pazar ebeveynleriyle telefonlaşıyor ve onları ayda bir ziyaret ediyor.",
+    "en": "Mehmet writes about his family. His parents live in Bremen. His brother works in Cologne. Mehmet calls his parents every Sunday and visits them once a month.",
+    "original": true
+  },
+  "turkishReadings": {
+    "mein Vater": "mayn faatır",
+    "dein Vater": "dayn faatır",
+    "mein Kind": "mayn kint",
+    "dein Kind": "dayn kint",
+    "meine Mutter": "mayne muttır",
+    "deine Mutter": "dayne muttır",
+    "meine Eltern": "mayne elt ırn",
+    "deine Eltern": "dayne elt ırn",
+    "sein Bruder": "zayn brudır",
+    "seine Eltern": "zayne elt ırn",
+    "mein": "mayn",
+    "dein": "dayn",
+    "Das ist mein Vater.": "das ist mayn faatır.",
+    "Das sind meine Eltern.": "das zint mayne elt ırn.",
+    "Seine Eltern wohnen in Bremen.": "zayne elt ırn voonın in breemın."
+  }
+}
