@@ -1,3 +1,4 @@
+import '../../scripts/tests/academy/d3-visual-qa.mjs'; // Preview QA only; do not merge this branch.
 // Browser QA for the pilot; requires Node + Playwright with Chromium available.
 // Run from repository root: node almanca/tools/browser-test.mjs
 import {createRequire} from 'node:module';
