@@ -1,0 +1,74 @@
+{
+  "units": [
+    {
+      "id": "A1-01",
+      "blob_sha": "78bdb104e5969362228de5317b6475c2a4f09bff",
+      "canonical_sha256": "ccb8cca2962ee0fcb92f88a03aa3e396c7ac7461fa164c2570762a86d99e6413",
+      "result": "pass"
+    },
+    {
+      "id": "A1-02",
+      "blob_sha": "ad9e792ca2000239d9f1466796935a1edebacdbd",
+      "canonical_sha256": "6c4bd11f349186ef1ad17f6088f6342dd7a65e036c7f6e456de8c1a581b53257",
+      "result": "pass"
+    },
+    {
+      "id": "A1-03",
+      "blob_sha": "cd1a0c38f193b3c7cf09ba4a48288361df95b476",
+      "canonical_sha256": "2ec9d0d83622d94b6d117752ffe03e5cc38ab85b2526b0523b9fcbf5262b9654",
+      "result": "pass"
+    },
+    {
+      "id": "A1-04",
+      "blob_sha": "29ce0717a55a376a13de1632ae340f0ae78d628f",
+      "canonical_sha256": "c2193d1fae1d495ff258cc800a60cd1f8c51655803287681470627b4c12ebba6",
+      "result": "pass"
+    }
+  ],
+  "planned_level_total": 54,
+  "curriculum_plan": {
+    "level_counts": {
+      "a1": 12,
+      "a2": 12,
+      "b1": 15,
+      "b2": 15
+    },
+    "audio_paths": 270,
+    "source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339",
+    "source_status": "curriculum draft reference; not publication"
+  },
+  "catalog_roundtrip": "pass",
+  "counts": {
+    "levels": 4,
+    "units": 12,
+    "content_versions": 4,
+    "lessons": 21,
+    "learning_blocks": 67,
+    "vocabulary": 308,
+    "grammar_topics": 16,
+    "media_assets": 25,
+    "pronunciations": 334,
+    "exercises": 293,
+    "assessments": 4,
+    "reviews": 12,
+    "projects": 4,
+    "unit_steps": 37,
+    "quality_checks": 4,
+    "publications": 0,
+    "production_jobs": 0,
+    "curriculum_plan": 54,
+    "curriculum_audio_plan": 270
+  },
+  "integrity_check": "ok",
+  "foreign_key_check": "ok",
+  "production": "untouched",
+  "limitations": [
+    "SQLite local test; D1 remote execution untested",
+    "Existing asset metadata preserved; MP3 bytes not fetched or altered",
+    "Browser and full production QA not rerun",
+    "No staging or C1/C2 changes"
+  ],
+  "sql_seed_replay": "pass",
+  "source_commit": "1fe318147d98da650bd73b2b147a3466899e76f8",
+  "scope": "isolated local content migration; no deployment"
+}
