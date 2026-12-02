@@ -1,0 +1,18 @@
+{
+  "brief":{"tr":"Kısa gündem","de":"Kurzmeldung","shell":"article","blocks":["lead","context","sources"],"pilot":"candidate"},
+  "explain":{"tr":"Açıklayıcı dosya","de":"Erklärt","shell":"article","blocks":["lead","question","evidence","impact","uncertainty","sources"],"pilot":"candidate"},
+  "feature":{"tr":"Dergi dosyası","de":"Magazinbeitrag","shell":"article","blocks":["lead","section","media","sources"],"pilot":"candidate"},
+  "list":{"tr":"Liste","de":"Liste","shell":"article","blocks":["lead","list_items","sources"],"pilot":"candidate"},
+  "event":{"tr":"Etkinlik","de":"Veranstaltung","shell":"article","blocks":["lead","event_details","sources"],"pilot":"conditional"},
+  "social":{"tr":"Sosyal keşif","de":"Netzfund","shell":"article","blocks":["lead","original_post","context","rights","sources"],"pilot":"hold"},
+  "quiz":{"tr":"Bilgi quiz","de":"Wissensquiz","shell":"play","blocks":["intro","question_set","feedback","result","sources"],"pilot":"candidate"},
+  "personality":{"tr":"Eğlencelik kişilik testi","de":"Spaßtest","shell":"play","blocks":["entertainment_label","question_set","neutral_result"],"pilot":"conditional"},
+  "visual":{"tr":"Görsel anlatım","de":"Bildgeschichte","shell":"article","blocks":["lead","gallery","captions","sources"],"pilot":"conditional"},
+  "interview":{"tr":"Röportaj / gerçek hikâye","de":"Interview / wahre Geschichte","shell":"article","blocks":["lead","verified_quotes","permission","sources"],"pilot":"hold"},
+  "culture":{"tr":"Kültür önerisi / eleştiri","de":"Kulturtipp / Kritik","shell":"article","blocks":["lead","opinion_label","catalog_or_experience","sources"],"pilot":"conditional"},
+  "humor":{"tr":"Mizah / hiciv","de":"Humor / Satire","shell":"article","blocks":["fiction_label","original_text"],"pilot":"conditional"},
+  "poll":{"tr":"Anket","de":"Umfrage","shell":"play","blocks":["question","sample_disclaimer","privacy","real_results"],"pilot":"later"},
+  "game":{"tr":"Mini oyun","de":"Minispiel","shell":"play","blocks":["rules","accessible_controls","game_state","rights"],"pilot":"later"},
+  "offer":{"tr":"Fırsat","de":"Angebot","shell":"article","blocks":["merchant","price_currency","terms","valid_until","affiliate_label","sources"],"pilot":"hold"},
+  "astrology":{"tr":"Astroloji / fal","de":"Horoskop","shell":"article","blocks":["entertainment_label","date","original_text"],"pilot":"later"}
+}
