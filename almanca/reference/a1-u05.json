@@ -1,0 +1,3782 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-05",
+  "title": {
+    "tr": "Aile ve kişiler",
+    "en": "Family and people",
+    "de": "Familie und Personen"
+  },
+  "goal": {
+    "tr": "Aile üyelerini tanıtın, aile fotoğrafı hakkında soru sorun ve kısa aile anlatımlarını anlayın.",
+    "en": "Introduce family members, ask about family photos and understand short descriptions of families.",
+    "de": "Stellen Sie Familienmitglieder vor, fragen Sie nach Familienfotos und verstehen Sie kurze Familienbeschreibungen."
+  },
+  "shortGoal": {
+    "tr": "Ailenizi tanıtın.",
+    "en": "Introduce your family.",
+    "de": "Die Familie vorstellen."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Aile üyeleri ve artikeller",
+        "en": "Family members and articles",
+        "de": "Familienmitglieder und Artikel"
+      },
+      "goal": {
+        "tr": "Aile üyelerini tanıyın, doğru artikeli seçin ve fotoğraftaki kişilerin yerini belirtin.",
+        "en": "Identify family members, choose the correct article and describe where people are in a photo.",
+        "de": "Benennen Sie Familienmitglieder, wählen Sie passende Artikel und beschreiben Sie Positionen auf einem Foto."
+      },
+      "minutes": 30,
+      "firstWin": "Das ist eine Familie.",
+      "firstWinMeaning": {
+        "tr": "Bu bir aile.",
+        "en": "This is a family.",
+        "de": "Eine Familie wird vorgestellt."
+      },
+      "recall": [
+        {
+          "tr": "Ünite 04: Kurgusal bir kişi için adını ve yaşadığı şehri söyleyin.",
+          "en": "Unit 04: State a fictional person's name and city of residence.",
+          "de": "Einheit 04: Nennen Sie den Namen und Wohnort einer erfundenen Person."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "familie",
+          "title": {
+            "tr": "Aile üyeleri",
+            "en": "Family members",
+            "de": "Familienmitglieder"
+          },
+          "goal": {
+            "tr": "Aile üyelerinin belirli artikellerini öğrenin.",
+            "en": "Learn definite articles for family members.",
+            "de": "Lernen Sie die bestimmten Artikel von Familienwörtern."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Mutter — anne",
+              "en": "die Mutter — mother",
+              "de": "die Mutter"
+            },
+            {
+              "tr": "der Vater — baba",
+              "en": "der Vater — father",
+              "de": "der Vater"
+            },
+            {
+              "tr": "die Schwester — kız kardeş",
+              "en": "die Schwester — sister",
+              "de": "die Schwester"
+            },
+            {
+              "tr": "der Bruder — erkek kardeş",
+              "en": "der Bruder — brother",
+              "de": "der Bruder"
+            },
+            {
+              "tr": "die Familie — aile",
+              "en": "die Familie — family",
+              "de": "die Familie"
+            }
+          ],
+          "example": "Das ist die Mutter.",
+          "exampleMeaning": {
+            "tr": "Bu anne.",
+            "en": "This is the mother.",
+            "de": "Die Mutter wird gezeigt."
+          },
+          "rule": {
+            "tr": "İsimleri der, die, das ile birlikte öğrenin: der Vater, die Mutter, die Familie.",
+            "en": "Learn nouns with der, die, das: der Vater, die Mutter, die Familie.",
+            "de": "Lernen Sie Nomen mit der, die, das: der Vater, die Mutter, die Familie."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ]
+        },
+        {
+          "id": "artikel",
+          "title": {
+            "tr": "Bir kişiyi tanıtmak",
+            "en": "Introducing a person",
+            "de": "Eine Person vorstellen"
+          },
+          "goal": {
+            "tr": "Belirli ve belirsiz artikelleri ayırın.",
+            "en": "Distinguish definite and indefinite articles.",
+            "de": "Unterscheiden Sie bestimmte und unbestimmte Artikel."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Foto — fotoğraf",
+              "en": "das Foto — photo",
+              "de": "das Foto"
+            },
+            {
+              "tr": "die Eltern — anne ve baba",
+              "en": "die Eltern — parents",
+              "de": "die Eltern"
+            },
+            {
+              "tr": "das Kind — çocuk",
+              "en": "das Kind — child",
+              "de": "das Kind"
+            },
+            {
+              "tr": "die Person — kişi",
+              "en": "die Person — person",
+              "de": "die Person"
+            }
+          ],
+          "example": "Das ist ein Kind.",
+          "exampleMeaning": {
+            "tr": "Bu bir çocuk.",
+            "en": "This is a child.",
+            "de": "Ein Kind wird vorgestellt."
+          },
+          "rule": {
+            "tr": "Nominativ: der/das → ein, die → eine. Çoğulda die; belirsiz çoğulda artikel yoktur.",
+            "en": "Nominative: der/das → ein, die → eine. Plural uses die; indefinite plural has no article.",
+            "de": "Nominativ: der/das → ein, die → eine. Plural: die; unbestimmter Plural ohne Artikel."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ]
+        },
+        {
+          "id": "foto",
+          "title": {
+            "tr": "Aile fotoğrafını dinleyin",
+            "en": "Listen to the family photo description",
+            "de": "Ein Familienfoto hören"
+          },
+          "goal": {
+            "tr": "Fotoğrafta kişilerin yerini ve görünmeyen kişiyi belirleyin.",
+            "en": "Identify positions and who is absent from the photo.",
+            "de": "Erkennen Sie Positionen und die fehlende Person."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "links — solda",
+              "en": "links — on the left",
+              "de": "links"
+            },
+            {
+              "tr": "rechts — sağda",
+              "en": "rechts — on the right",
+              "de": "rechts"
+            },
+            {
+              "tr": "in der Mitte — ortada",
+              "en": "in der Mitte — in the middle",
+              "de": "in der Mitte"
+            },
+            {
+              "tr": "zeigen — göstermek",
+              "en": "zeigen — show",
+              "de": "zeigen"
+            }
+          ],
+          "example": "Der Vater steht rechts.",
+          "exampleMeaning": {
+            "tr": "Baba sağda duruyor.",
+            "en": "The father is standing on the right.",
+            "de": "Die Position des Vaters ist rechts."
+          },
+          "rule": {
+            "tr": "links, rechts ve in der Mitte yer belirtir. Önce konum kelimelerini, sonra aile üyelerini dinleyin.",
+            "en": "links, rechts and in der Mitte describe positions. Listen for position words, then family members.",
+            "de": "links, rechts und in der Mitte bezeichnen Positionen. Hören Sie zuerst auf Ortsangaben, dann auf Familienwörter."
+          },
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07",
+            "l01-e08"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Wer ist das?",
+          "Das ist die Mutter."
+        ],
+        [
+          "Was ist das?",
+          "Das ist ein Foto."
+        ],
+        [
+          "Wo steht der Vater?",
+          "Er steht rechts."
+        ]
+      ],
+      "explanation": {
+        "tr": "Belirli kişi veya nesne için der/die/das; ilk kez tanıttığınız kişi veya nesne için ein/eine kullanabilirsiniz.",
+        "en": "Use der/die/das for a specific person or object; ein/eine can introduce one for the first time.",
+        "de": "Für eine bestimmte Person oder Sache stehen der/die/das; beim ersten Vorstellen sind ein/eine möglich."
+      },
+      "why": {
+        "tr": "Fotoğraf veya aile tanıtımında kişileri kolayca ayırabilirsiniz.",
+        "en": "You can distinguish people when introducing a family or photo.",
+        "de": "So können Sie Personen auf einem Familienfoto unterscheiden."
+      },
+      "pitfalls": {
+        "tr": "das Kind → ein Kind, die Schwester → eine Schwester. Çoğul die Eltern için ein kullanılmaz.",
+        "en": "das Kind → ein Kind, die Schwester → eine Schwester. Do not use ein with plural die Eltern.",
+        "de": "das Kind → ein Kind, die Schwester → eine Schwester. Bei die Eltern steht kein ein."
+      },
+      "culture": {
+        "tr": "Aileler farklı yapılarda olabilir. Gerçek aile bilgileri yerine kurgusal fotoğraf kullanabilirsiniz.",
+        "en": "Families have different structures. Use a fictional photo instead of personal family information.",
+        "de": "Familien können unterschiedlich zusammengesetzt sein. Nutzen Sie ein erfundenes Foto statt privater Angaben."
+      },
+      "pronunciation": {
+        "words": [
+          "Mutter",
+          "Vater",
+          "Schwester"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "D01'de Mutter, Vater, Schwester kelimelerini dinleyin: Vater başındaki v, f gibi; Schwester başındaki sch, ş gibi duyulur.",
+          "en": "Listen for Mutter, Vater and Schwester in D01: v in Vater sounds like f; sch in Schwester sounds like sh.",
+          "de": "Hören Sie Mutter, Vater und Schwester in D01: v in Vater klingt wie f, sch in Schwester wie [ʃ]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "die Mutter",
+          "tr": "anne",
+          "en": "mother"
+        },
+        {
+          "de": "der Vater",
+          "tr": "baba",
+          "en": "father"
+        },
+        {
+          "de": "die Schwester",
+          "tr": "kız kardeş",
+          "en": "sister"
+        },
+        {
+          "de": "der Bruder",
+          "tr": "erkek kardeş",
+          "en": "brother"
+        },
+        {
+          "de": "die Familie",
+          "tr": "aile",
+          "en": "family"
+        },
+        {
+          "de": "das Foto",
+          "tr": "fotoğraf",
+          "en": "photo"
+        },
+        {
+          "de": "die Eltern",
+          "tr": "anne ve baba",
+          "en": "parents"
+        },
+        {
+          "de": "das Kind",
+          "tr": "çocuk",
+          "en": "child"
+        },
+        {
+          "de": "die Person",
+          "tr": "kişi",
+          "en": "person"
+        },
+        {
+          "de": "links",
+          "tr": "solda",
+          "en": "on the left"
+        },
+        {
+          "de": "rechts",
+          "tr": "sağda",
+          "en": "on the right"
+        },
+        {
+          "de": "in der Mitte",
+          "tr": "ortada",
+          "en": "in the middle"
+        },
+        {
+          "de": "zeigen",
+          "tr": "göstermek",
+          "en": "show"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Aile sözcüklerini artikelleriyle söyledim.",
+          "en": "I said family words with their articles.",
+          "de": "Ich habe Familienwörter mit Artikel genannt."
+        },
+        {
+          "tr": "Fotoğraftaki kişilerin yerini belirledim.",
+          "en": "I identified people's positions in the photo.",
+          "de": "Ich habe die Positionen der Personen erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Bir kız kardeşten söz ederken hangi belirli artikel doğrudur?",
+            "en": "Which definite article is correct when referring to a sister?",
+            "de": "Welcher bestimmte Artikel passt zu „Schwester“?"
+          },
+          "options": [
+            "der Schwester",
+            "die Schwester",
+            "das Schwester"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "die Schwester",
+          "feedback": {
+            "tr": "Schwester dişildir: die Schwester.",
+            "en": "Schwester is feminine: die Schwester.",
+            "de": "Schwester ist feminin: die Schwester."
+          },
+          "errorTag": "article"
+        },
+        {
+          "id": "l01-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Baba kelimesinin artikelli biçimi hangisi?",
+            "en": "Which form of father includes the correct article?",
+            "de": "Welches Wort für den männlichen Elternteil hat den richtigen Artikel?"
+          },
+          "options": [
+            "die Vater",
+            "das Vater",
+            "der Vater"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "der Vater",
+          "feedback": {
+            "tr": "Vater erildir: der Vater.",
+            "en": "Vater is masculine: der Vater.",
+            "de": "Vater ist maskulin: der Vater."
+          },
+          "errorTag": "article"
+        },
+        {
+          "id": "l01-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "“Das ist … Foto.” Belirsiz artikeli yazın.",
+            "en": "Complete “Das ist … Foto.” Write the indefinite article.",
+            "de": "Ergänzen Sie „Das ist … Foto.“ mit dem unbestimmten Artikel."
+          },
+          "answer": [
+            "ein"
+          ],
+          "feedback": {
+            "tr": "Foto nötrdür: das Foto, ein Foto.",
+            "en": "Foto is neuter: das Foto, ein Foto.",
+            "de": "Foto ist neutral: das Foto, ein Foto."
+          },
+          "errorTag": "article"
+        },
+        {
+          "id": "l01-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "“Bu bir çocuk.” için doğru Almanca cümleyi seçin.",
+            "en": "Choose the correct German sentence for “This is a child.”",
+            "de": "Ein Kind wird zum ersten Mal vorgestellt. Welcher Satz ist richtig?"
+          },
+          "options": [
+            "Das ist eine Kind.",
+            "Das ist ein Kind.",
+            "Das ist einen Kind."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Das ist ein Kind.",
+          "feedback": {
+            "tr": "Kind nötrdür. Belirsiz artikel ein kullanılır.",
+            "en": "Kind is neuter. Use the indefinite article ein.",
+            "de": "Kind ist neutral. Der unbestimmte Artikel lautet ein."
+          },
+          "errorTag": "article"
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fotoğrafta sağda duran bir kişiyi tarif etmek için hangi konum sözcüğünü kullanırsınız?",
+            "en": "Which location word describes someone on the right of a photo?",
+            "de": "Welches Wort ist das Gegenteil von links?"
+          },
+          "options": [
+            "links",
+            "in der Mitte",
+            "rechts"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "rechts",
+          "feedback": {
+            "tr": "rechts sağda, links solda anlamına gelir.",
+            "en": "rechts means on the right; links means on the left.",
+            "de": "rechts ist das Gegenteil von links."
+          },
+          "errorTag": "location"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "D01: Lea'nın annesi fotoğrafta nerede?",
+            "en": "D01: Where is Lea's mother in the photo?",
+            "de": "D01: Wo steht Leas Mutter auf dem Foto?"
+          },
+          "options": [
+            "rechts",
+            "links",
+            "in der Mitte"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "links",
+          "feedback": {
+            "tr": "Kayıtta annesinin solda durduğu söylenir.",
+            "en": "The recording says her mother is on the left.",
+            "de": "In der Aufnahme steht die Mutter links."
+          },
+          "errorTag": "listening",
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "D01: Ortada kim duruyor?",
+            "en": "D01: Who is standing in the middle?",
+            "de": "D01: Wer steht in der Mitte?"
+          },
+          "options": [
+            "Lea",
+            "Tim",
+            "Leas Vater"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Tim",
+          "feedback": {
+            "tr": "Lea'nın erkek kardeşi Tim ortada durur.",
+            "en": "Lea's brother Tim stands in the middle.",
+            "de": "Leas Bruder Tim steht in der Mitte."
+          },
+          "errorTag": "listening",
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e08",
+          "type": "choice",
+          "prompt": {
+            "tr": "D01: Fotoğrafta kim görünmüyor?",
+            "en": "D01: Who is not visible in the photo?",
+            "de": "D01: Wer ist auf dem Foto nicht zu sehen?"
+          },
+          "options": [
+            "Leas Mutter",
+            "Leas Bruder",
+            "Leas Schwester"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Leas Schwester",
+          "feedback": {
+            "tr": "Lea kız kardeşinin fotoğrafta görünmediğini söyler.",
+            "en": "Lea's sister is not visible in the photo.",
+            "de": "Leas Schwester ist auf dem Foto nicht zu sehen."
+          },
+          "errorTag": "listening",
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir aile fotoğrafı çizip üç kişiyi artikelleriyle tanıtın; birinin yerini de belirtin.",
+        "en": "Sketch a fictional family photo, introduce three people with articles and describe one person's position.",
+        "de": "Zeichnen Sie ein erfundenes Familienfoto, stellen Sie drei Personen mit Artikel vor und nennen Sie eine Position."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Ailede çoğul isimler",
+        "en": "Plural family nouns",
+        "de": "Familienwörter im Plural"
+      },
+      "goal": {
+        "tr": "Aile isimlerinin çoğul biçimlerini öğrenin ve ailedeki kişi sayılarını söyleyin.",
+        "en": "Learn plural forms of family nouns and state numbers of family members.",
+        "de": "Lernen Sie die Pluralformen der Familienwörter und nennen Sie die Anzahl der Familienmitglieder."
+      },
+      "minutes": 30,
+      "firstWin": "Das sind zwei Kinder.",
+      "firstWinMeaning": {
+        "tr": "Bunlar iki çocuk.",
+        "en": "These are two children.",
+        "de": "Zwei Kinder werden vorgestellt."
+      },
+      "recall": [
+        {
+          "tr": "L01: Bir kurgusal fotoğrafta anne, baba ve çocuğu doğru belirli artikelle tanıtın.",
+          "en": "L01: Introduce a mother, father and child in a fictional photo with the correct definite articles.",
+          "de": "L01: Stellen Sie Mutter, Vater und Kind auf einem erfundenen Foto mit dem richtigen bestimmten Artikel vor."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "plural-endungen",
+          "title": {
+            "tr": "Çoğul biçimler",
+            "en": "Plural forms",
+            "de": "Pluralformen"
+          },
+          "goal": {
+            "tr": "Çoğulda -er ve -n değişikliklerini tanıyın.",
+            "en": "Recognize common plural changes -er and -n.",
+            "de": "Erkennen Sie Pluralformen mit -er und -n."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Kind / die Kinder — çocuk / çocuklar",
+              "en": "das Kind / die Kinder — child / children",
+              "de": "das Kind / die Kinder"
+            },
+            {
+              "tr": "die Schwester / die Schwestern — kız kardeş / kız kardeşler",
+              "en": "die Schwester / die Schwestern — sister / sisters",
+              "de": "die Schwester / die Schwestern"
+            },
+            {
+              "tr": "der Bruder / die Brüder — erkek kardeş / erkek kardeşler",
+              "en": "der Bruder / die Brüder — brother / brothers",
+              "de": "der Bruder / die Brüder"
+            }
+          ],
+          "example": "Das sind zwei Kinder.",
+          "exampleMeaning": {
+            "tr": "Bunlar iki çocuk.",
+            "en": "These are two children.",
+            "de": "Zwei Kinder werden vorgestellt."
+          },
+          "rule": {
+            "tr": "Çoğul her kelimede aynı değildir: Kind → Kinder, Schwester → Schwestern, Bruder → Brüder. Tekil ve çoğulu birlikte öğrenin.",
+            "en": "Plural forms vary: Kind → Kinder, Schwester → Schwestern, Bruder → Brüder. Learn singular and plural together.",
+            "de": "Pluralformen sind unterschiedlich: Kind → Kinder, Schwester → Schwestern, Bruder → Brüder. Lernen Sie Singular und Plural zusammen."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ]
+        },
+        {
+          "id": "plural-artikel",
+          "title": {
+            "tr": "Ailede kaç kişi var?",
+            "en": "How many family members?",
+            "de": "Wie viele Familienmitglieder?"
+          },
+          "goal": {
+            "tr": "Sayılarla çoğul isimleri kullanın.",
+            "en": "Use plural nouns with numbers.",
+            "de": "Verwenden Sie Pluralformen mit Zahlen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Mutter / die Mütter — anne / anneler",
+              "en": "die Mutter / die Mütter — mother / mothers",
+              "de": "die Mutter / die Mütter"
+            },
+            {
+              "tr": "der Vater / die Väter — baba / babalar",
+              "en": "der Vater / die Väter — father / fathers",
+              "de": "der Vater / die Väter"
+            },
+            {
+              "tr": "die Oma / die Omas — büyükanne / büyükanneler",
+              "en": "die Oma / die Omas — grandma / grandmas",
+              "de": "die Oma / die Omas"
+            },
+            {
+              "tr": "der Opa / die Opas — büyükbaba / büyükbabalar",
+              "en": "der Opa / die Opas — grandpa / grandpas",
+              "de": "der Opa / die Opas"
+            }
+          ],
+          "example": "Das sind zwei Omas.",
+          "exampleMeaning": {
+            "tr": "Bunlar iki büyükanne.",
+            "en": "These are two grandmothers.",
+            "de": "Zwei Großmütter werden vorgestellt."
+          },
+          "rule": {
+            "tr": "Belirli çoğul artikel die olur; iki veya daha fazla kişiyi tanıtırken sayı + çoğul ve Das sind kullanın. Anne/baba isimlerinde ü/ä değişimine dikkat edin.",
+            "en": "The definite plural article is die. Introduce two or more people with a number, plural noun and Das sind. Note ü/ä in Mütter/Väter.",
+            "de": "Der bestimmte Pluralartikel lautet die. Stellen Sie mehrere Personen mit Zahl, Plural und Das sind vor. Achten Sie auf ü/ä in Mütter/Väter."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04",
+            "l02-e05"
+          ]
+        },
+        {
+          "id": "familienfest",
+          "title": {
+            "tr": "Aile kutlamasını dinleyin",
+            "en": "Listen to the family celebration",
+            "de": "Ein Familienfest hören"
+          },
+          "goal": {
+            "tr": "Kayıttan sayı, kişi adı ve bir nesneyi ayırt edin.",
+            "en": "Identify a number, name and object in the recording.",
+            "de": "Erkennen Sie eine Zahl, einen Namen und einen Gegenstand in der Aufnahme."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Familienfest / die Familienfeste — aile kutlaması / aile kutlamaları",
+              "en": "das Familienfest / die Familienfeste — family celebration / family celebrations",
+              "de": "das Familienfest / die Familienfeste"
+            },
+            {
+              "tr": "die Generation / die Generationen — nesil / nesiller",
+              "en": "die Generation / die Generationen — generation / generations",
+              "de": "die Generation / die Generationen"
+            },
+            {
+              "tr": "der Tisch / die Tische — masa / masalar",
+              "en": "der Tisch / die Tische — table / tables",
+              "de": "der Tisch / die Tische"
+            },
+            {
+              "tr": "der Enkel / die Enkel — torun (erkek) / torunlar (erkek)",
+              "en": "der Enkel / die Enkel — grandson / grandsons",
+              "de": "der Enkel / die Enkel"
+            },
+            {
+              "tr": "der Kuchen / die Kuchen — kek / kekler",
+              "en": "der Kuchen / die Kuchen — cake / cakes",
+              "de": "der Kuchen / die Kuchen"
+            }
+          ],
+          "example": "Vier Generationen sitzen am Tisch.",
+          "exampleMeaning": {
+            "tr": "Dört nesil masada oturuyor.",
+            "en": "Four generations are sitting at the table.",
+            "de": "Vier Altersgruppen einer Familie sitzen am Tisch."
+          },
+          "rule": {
+            "tr": "D02’yi önce genel anlam için, sonra vier, Paul ve getirilen yiyecek gibi ayrıntılar için dinleyin.",
+            "en": "Listen to D02 first for the general meaning, then for details such as the number, name and food brought.",
+            "de": "Hören Sie D02 zuerst global und dann gezielt auf Zahl, Name und mitgebrachtes Essen."
+          },
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l02-e06",
+            "l02-e07",
+            "l02-e08"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "ein Kind",
+          "zwei Kinder"
+        ],
+        [
+          "eine Schwester",
+          "zwei Schwestern"
+        ],
+        [
+          "Das ist eine Oma.",
+          "Das sind zwei Omas."
+        ]
+      ],
+      "explanation": {
+        "tr": "Çoğul için tek bir kural yoktur. Bazı sözcüklerin sonuna -er, -n ya da -s gelir; bazılarının ünlüsü değişir. Belirli çoğul artikel her zaman die'dır (Nominativ).",
+        "en": "There is no single plural rule. Some nouns take -er, -n or -s; others change a vowel. The definite plural article is always die in the nominative.",
+        "de": "Es gibt keine einzige Pluralregel. Manche Nomen erhalten -er, -n oder -s; andere ändern den Vokal. Der bestimmte Pluralartikel lautet im Nominativ immer die."
+      },
+      "why": {
+        "tr": "Fotoğrafta ya da aile tanıtımında bir ve birden fazla kişiyi ayırt edebilirsiniz.",
+        "en": "You can distinguish one person from several in a photo or family introduction.",
+        "de": "So können Sie eine Person von mehreren Personen auf einem Foto oder bei einer Vorstellung unterscheiden."
+      },
+      "pitfalls": {
+        "tr": "zwei Kind ✗, zwei Kinder ✓. Das ist zwei Kinder ✗, Das sind zwei Kinder ✓.",
+        "en": "Use zwei Kinder, not zwei Kind; Das sind zwei Kinder, not Das ist zwei Kinder.",
+        "de": "Es heißt zwei Kinder, nicht zwei Kind; Das sind zwei Kinder, nicht Das ist zwei Kinder."
+      },
+      "culture": {
+        "tr": "Oma ve Opa aile içinde yaygın samimi adlardır; Großmutter ve Großvater daha genel sözcüklerdir.",
+        "en": "Oma and Opa are common informal family names; Großmutter and Großvater are more general terms.",
+        "de": "Oma und Opa sind vertraute Familienwörter; Großmutter und Großvater sind allgemeinere Begriffe."
+      },
+      "pronunciation": {
+        "words": [
+          "Oma",
+          "Tisch",
+          "Kuchen"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "D02’de Oma, Tisch, Kuchen sözcüklerini dinleyin. Tisch’te sch = ş; Kuchen'deki ch, (ch₂) sesidir.",
+          "en": "Listen for Oma, Tisch and Kuchen in D02. sch in Tisch sounds like sh; ch in Kuchen is the back ch sound.",
+          "de": "Hören Sie in D02 auf Oma, Tisch und Kuchen. sch in Tisch steht für [ʃ], ch in Kuchen für [x]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "das Kind / die Kinder",
+          "tr": "çocuk / çocuklar",
+          "en": "child / children"
+        },
+        {
+          "de": "die Schwester / die Schwestern",
+          "tr": "kız kardeş / kız kardeşler",
+          "en": "sister / sisters"
+        },
+        {
+          "de": "der Bruder / die Brüder",
+          "tr": "erkek kardeş / erkek kardeşler",
+          "en": "brother / brothers"
+        },
+        {
+          "de": "die Mutter / die Mütter",
+          "tr": "anne / anneler",
+          "en": "mother / mothers"
+        },
+        {
+          "de": "der Vater / die Väter",
+          "tr": "baba / babalar",
+          "en": "father / fathers"
+        },
+        {
+          "de": "die Oma / die Omas",
+          "tr": "büyükanne / büyükanneler",
+          "en": "grandma / grandmas"
+        },
+        {
+          "de": "der Opa / die Opas",
+          "tr": "büyükbaba / büyükbabalar",
+          "en": "grandpa / grandpas"
+        },
+        {
+          "de": "das Familienfest / die Familienfeste",
+          "tr": "aile kutlaması / aile kutlamaları",
+          "en": "family celebration / family celebrations"
+        },
+        {
+          "de": "die Generation / die Generationen",
+          "tr": "nesil / nesiller",
+          "en": "generation / generations"
+        },
+        {
+          "de": "der Tisch / die Tische",
+          "tr": "masa / masalar",
+          "en": "table / tables"
+        },
+        {
+          "de": "der Enkel / die Enkel",
+          "tr": "torun (erkek) / torunlar (erkek)",
+          "en": "grandson / grandsons"
+        },
+        {
+          "de": "der Kuchen / die Kuchen",
+          "tr": "kek / kekler",
+          "en": "cake / cakes"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "En az dört aile ismini tekil ve çoğul söyledim.",
+          "en": "I said at least four family nouns in the singular and plural.",
+          "de": "Ich habe mindestens vier Familienwörter im Singular und Plural genannt."
+        },
+        {
+          "tr": "D02’de sayı, isim ve getirilen yiyeceği belirledim.",
+          "en": "I identified the number, name and food in D02.",
+          "de": "Ich habe Zahl, Name und mitgebrachtes Essen in D02 erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kind sözcüğünün çoğulu hangisi?",
+            "en": "What is the plural of Kind?",
+            "de": "Wie lautet der Plural von Kind?"
+          },
+          "options": [
+            "Kinden",
+            "Kinder",
+            "Kinds"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Kinder",
+          "feedback": {
+            "tr": "Kind → Kinder; çoğul artikel die.",
+            "en": "Kind → Kinder; the plural article is die.",
+            "de": "Kind → Kinder; der Pluralartikel lautet die."
+          },
+          "errorTag": "plural"
+        },
+        {
+          "id": "l02-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "“Zwei … (Schwester)” ifadesinde çoğul biçimi yazın.",
+            "en": "Complete “zwei … (Schwester)” with the plural form.",
+            "de": "Ergänzen Sie „zwei … (Schwester)“ im Plural."
+          },
+          "answer": [
+            "Schwestern"
+          ],
+          "feedback": {
+            "tr": "Schwester çoğulda Schwestern olur.",
+            "en": "Schwester becomes Schwestern in the plural.",
+            "de": "Schwester wird im Plural zu Schwestern."
+          },
+          "errorTag": "plural"
+        },
+        {
+          "id": "l02-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Bruder kelimesi iki kardeş için nasıl değişir?",
+            "en": "Which form of Bruder refers to two brothers?",
+            "de": "Welche Form von Bruder bezeichnet zwei männliche Geschwister?"
+          },
+          "options": [
+            "Bruders",
+            "Bruder",
+            "Brüder"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Brüder",
+          "feedback": {
+            "tr": "Bruder → Brüder; u harfi ü olur.",
+            "en": "Bruder → Brüder; u changes to ü.",
+            "de": "Bruder → Brüder; u wird zu ü."
+          },
+          "errorTag": "plural"
+        },
+        {
+          "id": "l02-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "“Drei … (Oma)” ifadesinde çoğulu yazın.",
+            "en": "Write the plural in “drei … (Oma)”.",
+            "de": "Ergänzen Sie „drei … (Oma)“ im Plural."
+          },
+          "answer": [
+            "Omas"
+          ],
+          "feedback": {
+            "tr": "Oma sözcüğü çoğulda -s alır.",
+            "en": "Oma takes -s in the plural.",
+            "de": "Oma erhält im Plural ein -s."
+          },
+          "errorTag": "plural"
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "İki büyükanneyi tanıtan doğru cümleyi seçin.",
+            "en": "Choose the correct sentence introducing two grandmothers.",
+            "de": "Welcher Satz stellt zwei Großmütter korrekt vor?"
+          },
+          "options": [
+            "Das ist zwei Omas.",
+            "Das sind zwei Oma.",
+            "Das sind zwei Omas."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Das sind zwei Omas.",
+          "feedback": {
+            "tr": "Çoğulda Das sind, tekilde Das ist kullanılır.",
+            "en": "Use Das sind for plural, Das ist for singular.",
+            "de": "Im Plural steht Das sind, im Singular Das ist."
+          },
+          "errorTag": "agreement"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Masada kaç nesil oturuyor?",
+            "en": "D02: How many generations are sitting at the table?",
+            "de": "D02: Wie viele Generationen sitzen am Tisch?"
+          },
+          "options": [
+            "drei",
+            "vier",
+            "fünf"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "vier",
+          "feedback": {
+            "tr": "Kayıtta vier Generationen deniyor.",
+            "en": "The recording says vier Generationen.",
+            "de": "In der Aufnahme heißt es vier Generationen."
+          },
+          "errorTag": "listening",
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Helga'nın torunu kim?",
+            "en": "D02: Who is Helga's grandson?",
+            "de": "D02: Wer ist Helgas Enkel?"
+          },
+          "options": [
+            "Tim",
+            "Paul",
+            "Mehmet"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Paul",
+          "feedback": {
+            "tr": "Helga'nın torunu Paul.",
+            "en": "Helga’s grandson is Paul.",
+            "de": "Helgas Enkel heißt Paul."
+          },
+          "errorTag": "listening",
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e08",
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Paul ne getiriyor?",
+            "en": "D02: What does Paul bring?",
+            "de": "D02: Was bringt Paul mit?"
+          },
+          "options": [
+            "Brot",
+            "Wasser",
+            "Kuchen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Kuchen",
+          "feedback": {
+            "tr": "Paul kek getiriyor; kayıtta Kuchen kelimesi geçer.",
+            "en": "Paul brings cake; listen for Kuchen.",
+            "de": "Paul bringt Kuchen; achten Sie auf das Wort Kuchen."
+          },
+          "errorTag": "listening",
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir aile için üç kısa cümle yazın: Das sind … Birinde Kinder, diğerinde Schwestern veya Brüder, sonuncusunda Omas veya Opas kullanın.",
+        "en": "Write three short Das sind … sentences for a fictional family. Use Kinder in one, Schwestern or Brüder in another, and Omas or Opas in the last.",
+        "de": "Schreiben Sie drei kurze Das sind …-Sätze über eine erfundene Familie. Verwenden Sie Kinder, Schwestern oder Brüder und Omas oder Opas."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Benim ailem, senin ailen",
+        "en": "My family, your family",
+        "de": "Meine Familie, deine Familie"
+      },
+      "goal": {
+        "tr": "Aile üyelerini mein/dein ile tanıtın.",
+        "en": "Introduce family members with mein/dein.",
+        "de": "Stellen Sie Familienmitglieder mit mein/dein vor."
+      },
+      "minutes": 30,
+      "firstWin": "Das ist mein Vater.",
+      "firstWinMeaning": {
+        "tr": "Bu benim babam.",
+        "en": "This is my father.",
+        "de": "Ich stelle meinen Vater vor."
+      },
+      "recall": [
+        {
+          "tr": "L02: Kind ve Bruder çoğullarını söyleyin.",
+          "en": "L02: Say the plurals of Kind and Bruder.",
+          "de": "L02: Nennen Sie die Pluralformen von Kind und Bruder."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "mein-dein",
+          "title": {
+            "tr": "Benim ve senin",
+            "en": "My and your",
+            "de": "Mein und dein"
+          },
+          "goal": {
+            "tr": "Nominativ: der/das ile mein/dein kullanılır.",
+            "en": "In the nominative use mein/dein with der/das.",
+            "de": "Im Nominativ steht mein/dein bei der/das."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "mein Vater — babam",
+              "en": "mein Vater — my father",
+              "de": "mein Vater"
+            },
+            {
+              "tr": "dein Vater — baban",
+              "en": "dein Vater — your father",
+              "de": "dein Vater"
+            },
+            {
+              "tr": "mein Kind — çocuğum",
+              "en": "mein Kind — my child",
+              "de": "mein Kind"
+            },
+            {
+              "tr": "dein Kind — çocuğun",
+              "en": "dein Kind — your child",
+              "de": "dein Kind"
+            }
+          ],
+          "example": "Das ist mein Vater.",
+          "exampleMeaning": {
+            "tr": "Bu benim babam.",
+            "en": "This is my father.",
+            "de": "Ich stelle meinen Vater vor."
+          },
+          "rule": {
+            "tr": "Nominativ: der/das ile mein/dein kullanılır.",
+            "en": "In the nominative use mein/dein with der/das.",
+            "de": "Im Nominativ steht mein/dein bei der/das."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ]
+        },
+        {
+          "id": "meine-deine",
+          "title": {
+            "tr": "Dişil ve çoğul",
+            "en": "Feminine and plural",
+            "de": "Feminin und Plural"
+          },
+          "goal": {
+            "tr": "Dişil ve çoğulda meine/deine kullanılır.",
+            "en": "Use meine/deine for feminine and plural nouns.",
+            "de": "Bei femininen Nomen und im Plural steht meine/deine."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "meine Mutter — annem",
+              "en": "meine Mutter — my mother",
+              "de": "meine Mutter"
+            },
+            {
+              "tr": "deine Mutter — annen",
+              "en": "deine Mutter — your mother",
+              "de": "deine Mutter"
+            },
+            {
+              "tr": "meine Eltern — ebeveynlerim",
+              "en": "meine Eltern — my parents",
+              "de": "meine Eltern"
+            },
+            {
+              "tr": "deine Eltern — ebeveynlerin",
+              "en": "deine Eltern — your parents",
+              "de": "deine Eltern"
+            }
+          ],
+          "example": "Das sind meine Eltern.",
+          "exampleMeaning": {
+            "tr": "Bunlar benim ebeveynlerim.",
+            "en": "These are my parents.",
+            "de": "Ich stelle meine Eltern vor."
+          },
+          "rule": {
+            "tr": "Dişil ve çoğulda meine/deine kullanılır.",
+            "en": "Use meine/deine for feminine and plural nouns.",
+            "de": "Bei femininen Nomen und im Plural steht meine/deine."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04",
+            "l03-e05"
+          ]
+        },
+        {
+          "id": "familie-hoeren",
+          "title": {
+            "tr": "Mehmet'in ailesi",
+            "en": "Mehmet's family",
+            "de": "Mehmets Familie"
+          },
+          "goal": {
+            "tr": "Sein/seine burada Mehmet'e aittir. Önce genel anlamı, sonra ayrıntıları dinleyin.",
+            "en": "Sein/seine refers to Mehmet. Listen for gist, then details.",
+            "de": "Sein/seine bezieht sich auf Mehmet. Hören Sie zuerst global, dann auf Details."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "sein Bruder — onun erkek kardeşi",
+              "en": "sein Bruder — his brother",
+              "de": "sein Bruder"
+            },
+            {
+              "tr": "seine Eltern — onun ebeveynleri",
+              "en": "seine Eltern — his parents",
+              "de": "seine Eltern"
+            }
+          ],
+          "example": "Seine Eltern wohnen in Bremen.",
+          "exampleMeaning": {
+            "tr": "Onun ebeveynleri Bremen'de yaşıyor.",
+            "en": "His parents live in Bremen.",
+            "de": "Mehmets Eltern leben in Bremen."
+          },
+          "rule": {
+            "tr": "Sein/seine burada Mehmet'e aittir. Önce genel anlamı, sonra ayrıntıları dinleyin.",
+            "en": "Sein/seine refers to Mehmet. Listen for gist, then details.",
+            "de": "Sein/seine bezieht sich auf Mehmet. Hören Sie zuerst global, dann auf Details."
+          },
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l03-e06",
+            "l03-e07",
+            "l03-e08"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "der Vater",
+          "mein Vater",
+          "dein Vater"
+        ],
+        [
+          "die Mutter",
+          "meine Mutter",
+          "deine Mutter"
+        ],
+        [
+          "das Kind",
+          "mein Kind",
+          "dein Kind"
+        ],
+        [
+          "die Eltern",
+          "meine Eltern",
+          "deine Eltern"
+        ]
+      ],
+      "explanation": {
+        "tr": "Mein benim, dein senin demektir. Nominativde dişil ve çoğul isimlerle -e eklenir.",
+        "en": "Mein means my, dein means your. In the nominative add -e for feminine and plural nouns.",
+        "de": "Mein bezeichnet eigenen Besitz, dein den der angesprochenen Person. Im Nominativ steht -e bei femininen Nomen und im Plural."
+      },
+      "why": {
+        "tr": "Ailenizi tanıtabilirsiniz.",
+        "en": "You can introduce your family.",
+        "de": "Sie können Ihre Familie vorstellen."
+      },
+      "pitfalls": {
+        "tr": "mein Mutter değil, meine Mutter.",
+        "en": "Use meine Mutter, not mein Mutter.",
+        "de": "Es heißt meine Mutter, nicht mein Mutter."
+      },
+      "culture": {
+        "tr": "Dein samimi du hitabına aittir; resmî hitapta Ihr kullanılır.",
+        "en": "Dein is informal; formal address uses Ihr.",
+        "de": "Dein gehört zur vertrauten Anrede du; höflich verwendet man Ihr."
+      },
+      "pronunciation": {
+        "words": [
+          "mein",
+          "dein",
+          "seine Eltern"
+        ],
+        "audio": "old-d03",
+        "note": {
+          "tr": "ei ay gibi okunur; kayıtta seine sözcüğünü dinleyin.",
+          "en": "ei sounds like the vowel in eye; listen for seine.",
+          "de": "ei ist ein Diphthong; achten Sie auf seine."
+        }
+      },
+      "vocab": [
+        {
+          "de": "mein Vater",
+          "tr": "babam",
+          "en": "my father"
+        },
+        {
+          "de": "dein Vater",
+          "tr": "baban",
+          "en": "your father"
+        },
+        {
+          "de": "mein Kind",
+          "tr": "çocuğum",
+          "en": "my child"
+        },
+        {
+          "de": "dein Kind",
+          "tr": "çocuğun",
+          "en": "your child"
+        },
+        {
+          "de": "meine Mutter",
+          "tr": "annem",
+          "en": "my mother"
+        },
+        {
+          "de": "deine Mutter",
+          "tr": "annen",
+          "en": "your mother"
+        },
+        {
+          "de": "meine Eltern",
+          "tr": "ebeveynlerim",
+          "en": "my parents"
+        },
+        {
+          "de": "deine Eltern",
+          "tr": "ebeveynlerin",
+          "en": "your parents"
+        },
+        {
+          "de": "sein Bruder",
+          "tr": "onun erkek kardeşi",
+          "en": "his brother"
+        },
+        {
+          "de": "seine Eltern",
+          "tr": "onun ebeveynleri",
+          "en": "his parents"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Mein ve meine ayrımını yapabiliyorum.",
+          "en": "I can distinguish mein and meine.",
+          "de": "Ich kann mein und meine unterscheiden."
+        },
+        {
+          "tr": "Dinlemede iki şehir ve bir gün buldum.",
+          "en": "I identified two cities and a day.",
+          "de": "Ich habe zwei Städte und einen Wochentag erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l03-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Babam hangisi?",
+            "en": "Which means my father?",
+            "de": "Welche Form bezeichnet den eigenen Vater?"
+          },
+          "options": [
+            "meine Vater",
+            "mein Vater",
+            "dein Vater"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "mein Vater",
+          "feedback": {
+            "tr": "Eril isimde mein kullanılır.",
+            "en": "Use mein with masculine nouns.",
+            "de": "Bei maskulinen Nomen steht mein."
+          },
+          "errorTag": "possessive"
+        },
+        {
+          "id": "l03-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Çocuğun hangisi?",
+            "en": "Which means your child?",
+            "de": "Welche Form bezeichnet das Kind der angesprochenen Person?"
+          },
+          "options": [
+            "dein Kind",
+            "deine Kind",
+            "mein Kind"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "dein Kind",
+          "feedback": {
+            "tr": "Kind nötrdür.",
+            "en": "Kind is neuter.",
+            "de": "Kind ist neutral."
+          },
+          "errorTag": "possessive"
+        },
+        {
+          "id": "l03-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Annem hangisi?",
+            "en": "Which means my mother?",
+            "de": "Welche Form bezeichnet die eigene Mutter?"
+          },
+          "options": [
+            "mein Mutter",
+            "deine Mutter",
+            "meine Mutter"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "meine Mutter",
+          "feedback": {
+            "tr": "Dişil isimde meine kullanılır.",
+            "en": "Use meine with feminine nouns.",
+            "de": "Bei femininen Nomen steht meine."
+          },
+          "errorTag": "possessive"
+        },
+        {
+          "id": "l03-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ebeveynlerin hangisi?",
+            "en": "Which means your parents?",
+            "de": "Welche Form bezeichnet die Eltern der angesprochenen Person?"
+          },
+          "options": [
+            "dein Eltern",
+            "deine Eltern",
+            "meine Eltern"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "deine Eltern",
+          "feedback": {
+            "tr": "Çoğulda deine kullanılır.",
+            "en": "Use deine in the plural.",
+            "de": "Im Plural steht deine."
+          },
+          "errorTag": "possessive"
+        },
+        {
+          "id": "l03-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kendi annenizi tanıtın.",
+            "en": "Introduce your own mother.",
+            "de": "Stellen Sie Ihre eigene Mutter vor."
+          },
+          "options": [
+            "Das ist meine Mutter.",
+            "Das ist mein Mutter.",
+            "Das ist deine Mutter."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Das ist meine Mutter.",
+          "feedback": {
+            "tr": "Meine Mutter doğru biçimdir.",
+            "en": "Meine Mutter is correct.",
+            "de": "Meine Mutter ist richtig."
+          },
+          "errorTag": "possessive"
+        },
+        {
+          "id": "l03-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ebeveynleri nerede yaşıyor?",
+            "en": "Where do his parents live?",
+            "de": "Wo wohnen seine Eltern?"
+          },
+          "options": [
+            "Köln",
+            "Bremen",
+            "Berlin"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Bremen",
+          "feedback": {
+            "tr": "Bremen'de yaşıyorlar.",
+            "en": "They live in Bremen.",
+            "de": "Sie wohnen in Bremen."
+          },
+          "errorTag": "listening",
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kardeşi nerede çalışıyor?",
+            "en": "Where does his brother work?",
+            "de": "Wo arbeitet sein Bruder?"
+          },
+          "options": [
+            "Hamburg",
+            "Bremen",
+            "Köln"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Köln",
+          "feedback": {
+            "tr": "Köln'de çalışıyor.",
+            "en": "He works in Cologne.",
+            "de": "Er arbeitet in Köln."
+          },
+          "errorTag": "listening",
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e08",
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi gün telefon ediyor?",
+            "en": "Which day does he call?",
+            "de": "An welchem Wochentag telefoniert er?"
+          },
+          "options": [
+            "Sonntag",
+            "Montag",
+            "Freitag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Sonntag",
+          "feedback": {
+            "tr": "Her pazar telefon ediyor.",
+            "en": "He calls every Sunday.",
+            "de": "Er telefoniert jeden Sonntag."
+          },
+          "errorTag": "listening",
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal aile fotoğrafı için mein Vater, meine Mutter, mein Kind ve meine Eltern ile dört cümle yazın. Dein/deine ile iki soru sorun.",
+        "en": "Write four sentences for a fictional family photo using mein Vater, meine Mutter, mein Kind and meine Eltern. Ask two questions with dein/deine.",
+        "de": "Schreiben Sie vier Sätze zu einem erfundenen Familienfoto mit mein Vater, meine Mutter, mein Kind und meine Eltern. Stellen Sie zwei Fragen mit dein/deine."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Aile fotoğrafı üzerine konuşma",
+        "en": "Talking about a family photo",
+        "de": "Über ein Familienfoto sprechen"
+      },
+      "goal": {
+        "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+        "en": "Ask and answer simple questions about a family photo.",
+        "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+      },
+      "minutes": 30,
+      "firstWin": "Wer ist das?",
+      "firstWinMeaning": {
+        "tr": "Bu kim?",
+        "en": "Who is that?",
+        "de": "Frage nach einer Person."
+      },
+      "recall": [
+        {
+          "tr": "Mein ve meine ile iki aile üyesini tanıtın.",
+          "en": "Introduce two family members using mein and meine.",
+          "de": "Stellen Sie zwei Familienmitglieder mit mein und meine vor."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "foto-fragen",
+          "title": {
+            "tr": "Fotoğrafı tanıtma",
+            "en": "Introducing a photo",
+            "de": "Ein Foto vorstellen"
+          },
+          "goal": {
+            "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+            "en": "Ask and answer simple questions about a family photo.",
+            "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "Ist das deine Familie?",
+              "tr": "Ist das deine Familie? — Bu senin ailen mi?",
+              "en": "Ist das deine Familie? — Is that your family?"
+            },
+            {
+              "de": "Wer ist das?",
+              "tr": "Wer ist das? — Bu kim?",
+              "en": "Wer ist das? — Who is that?"
+            },
+            {
+              "de": "Das ist meine Schwester.",
+              "tr": "Das ist meine Schwester. — Bu benim kız kardeşim.",
+              "en": "Das ist meine Schwester. — This is my sister."
+            }
+          ],
+          "example": "Ist das deine Familie?",
+          "exampleMeaning": {
+            "tr": "Bu senin ailen mi?",
+            "en": "Is that your family?",
+            "de": "Frage nach der Familie."
+          },
+          "rule": {
+            "tr": "Wer kişi sorar; Das ist tek kişiyi tanıtır.",
+            "en": "Wer asks who; Das ist introduces one person.",
+            "de": "Wer fragt nach Personen; Das ist stellt eine Person vor."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ]
+        },
+        {
+          "id": "geschwister-dialog",
+          "title": {
+            "tr": "Kardeşler hakkında konuşma",
+            "en": "Talking about siblings",
+            "de": "Über Geschwister sprechen"
+          },
+          "goal": {
+            "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+            "en": "Ask and answer simple questions about a family photo.",
+            "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "Hast du Geschwister?",
+              "tr": "Hast du Geschwister? — Kardeşin var mı?",
+              "en": "Hast du Geschwister? — Do you have siblings?"
+            },
+            {
+              "de": "Ich habe zwei Brüder.",
+              "tr": "Ich habe zwei Brüder. — İki erkek kardeşim var.",
+              "en": "Ich habe zwei Brüder. — I have two brothers."
+            },
+            {
+              "de": "Und du?",
+              "tr": "Und du? — Ya sen?",
+              "en": "Und du? — And you?"
+            }
+          ],
+          "example": "Ich habe zwei Brüder.",
+          "exampleMeaning": {
+            "tr": "İki erkek kardeşim var.",
+            "en": "I have two brothers.",
+            "de": "Zwei männliche Geschwister."
+          },
+          "rule": {
+            "tr": "Hast du …? sorusuna Ich habe … ile cevap verin. Und du? ile soruyu geri yöneltin.",
+            "en": "Answer Hast du …? with Ich habe … and return the question with Und du?",
+            "de": "Antworten Sie auf Hast du …? mit Ich habe … und fragen Sie zurück: Und du?"
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04",
+            "l04-e05"
+          ]
+        },
+        {
+          "id": "foto-hoeren",
+          "title": {
+            "tr": "Diyaloğu dinleme",
+            "en": "Listening to the dialogue",
+            "de": "Den Dialog hören"
+          },
+          "goal": {
+            "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+            "en": "Ask and answer simple questions about a family photo.",
+            "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "Wie alt ist sie?",
+              "tr": "Wie alt ist sie? — O kaç yaşında?",
+              "en": "Wie alt ist sie? — How old is she?"
+            },
+            {
+              "de": "Sie ist acht Jahre alt.",
+              "tr": "Sie ist acht Jahre alt. — O sekiz yaşında.",
+              "en": "Sie ist acht Jahre alt. — She is eight years old."
+            }
+          ],
+          "example": "Wie alt ist sie?",
+          "exampleMeaning": {
+            "tr": "O kaç yaşında?",
+            "en": "How old is she?",
+            "de": "Frage nach dem Alter."
+          },
+          "rule": {
+            "tr": "Önce genel anlamı, sonra isimleri, sayıları ve günleri dinleyin.",
+            "en": "Listen first for the gist, then for names, numbers and days.",
+            "de": "Hören Sie zuerst global, dann auf Namen, Zahlen und Wochentage."
+          },
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l04-e06",
+            "l04-e07",
+            "l04-e08"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Wer ist das?",
+          "Das ist meine Schwester."
+        ],
+        [
+          "Hast du Geschwister?",
+          "Ich habe zwei Brüder."
+        ]
+      ],
+      "explanation": {
+        "tr": "Hast du …? sorusuna Ich habe … ile cevap verin. Und du? ile soruyu geri yöneltin.",
+        "en": "Answer Hast du …? with Ich habe … and return the question with Und du?",
+        "de": "Antworten Sie auf Hast du …? mit Ich habe … und fragen Sie zurück: Und du?"
+      },
+      "why": {
+        "tr": "Aile fotoğrafı hakkında soru sorup kısa cevap verin.",
+        "en": "Ask and answer simple questions about a family photo.",
+        "de": "Stellen und beantworten Sie einfache Fragen zu einem Familienfoto."
+      },
+      "pitfalls": {
+        "tr": "Mein Schwester değil, meine Schwester.",
+        "en": "Use meine Schwester, not mein Schwester.",
+        "de": "Meine Schwester, nicht mein Schwester."
+      },
+      "culture": {
+        "tr": "Tanımadığınız yetişkinlerle Sie kullanmak uygundur; bu diyalogda kişiler du kullanıyor.",
+        "en": "Sie is appropriate with unfamiliar adults; the speakers here use du.",
+        "de": "Bei fremden Erwachsenen ist Sie angemessen; hier verwenden die Gesprächspartner du."
+      },
+      "pronunciation": {
+        "words": [
+          "Ich habe zwei Brüder.",
+          "Sie ist acht Jahre alt."
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "Ich yumuşak (ch₁), acht art damak (ch₂) sesi içerir.",
+          "en": "Ich has the front ch sound; acht has the back ch sound.",
+          "de": "Ich enthält [ç], acht enthält [x]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "Ist das deine Familie?",
+          "tr": "Bu senin ailen mi?",
+          "en": "Is that your family?"
+        },
+        {
+          "de": "Wer ist das?",
+          "tr": "Bu kim?",
+          "en": "Who is that?"
+        },
+        {
+          "de": "Das ist meine Schwester.",
+          "tr": "Bu benim kız kardeşim.",
+          "en": "This is my sister."
+        },
+        {
+          "de": "Hast du Geschwister?",
+          "tr": "Kardeşin var mı?",
+          "en": "Do you have siblings?"
+        },
+        {
+          "de": "Ich habe zwei Brüder.",
+          "tr": "İki erkek kardeşim var.",
+          "en": "I have two brothers."
+        },
+        {
+          "de": "Und du?",
+          "tr": "Ya sen?",
+          "en": "And you?"
+        },
+        {
+          "de": "Wie alt ist sie?",
+          "tr": "O kaç yaşında?",
+          "en": "How old is she?"
+        },
+        {
+          "de": "Sie ist acht Jahre alt.",
+          "tr": "O sekiz yaşında.",
+          "en": "She is eight years old."
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki soru sorup cevapladım.",
+          "en": "I asked and answered two questions.",
+          "de": "Ich habe zwei Fragen gestellt und beantwortet."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fotoğraftaki kişinin kim olduğunu nasıl sorarsın?",
+            "en": "How do you ask who a person in a photo is?",
+            "de": "Wie fragt man nach einer Person auf einem Foto?"
+          },
+          "options": [
+            "Wo wohnst du?",
+            "Wer ist das?",
+            "Wie spät ist es?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Wer ist das?",
+          "feedback": {
+            "tr": "Wer kişi sorar.",
+            "en": "Wer asks about a person.",
+            "de": "Wer fragt nach einer Person."
+          },
+          "errorTag": "communication"
+        },
+        {
+          "id": "l04-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kız kardeşini tanıt.",
+            "en": "Introduce your sister.",
+            "de": "Stellen Sie Ihre Schwester vor."
+          },
+          "options": [
+            "Das ist mein Vater.",
+            "Das sind meine Eltern.",
+            "Das ist meine Schwester."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Das ist meine Schwester.",
+          "feedback": {
+            "tr": "Schwester ile meine kullanılır.",
+            "en": "Use meine with Schwester.",
+            "de": "Bei Schwester steht meine."
+          },
+          "errorTag": "communication"
+        },
+        {
+          "id": "l04-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kardeşin olup olmadığını sor.",
+            "en": "Ask whether someone has siblings.",
+            "de": "Fragen Sie nach Geschwistern."
+          },
+          "options": [
+            "Hast du Geschwister?",
+            "Bist du müde?",
+            "Wo ist das Foto?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Hast du Geschwister?",
+          "feedback": {
+            "tr": "Hast du …? sahiplik sorusudur.",
+            "en": "Hast du …? asks about possession.",
+            "de": "Hast du …? fragt nach Besitz."
+          },
+          "errorTag": "communication"
+        },
+        {
+          "id": "l04-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "İki erkek kardeşin olduğunu söyle.",
+            "en": "Say you have two brothers.",
+            "de": "Sagen Sie, dass Sie zwei männliche Geschwister haben."
+          },
+          "options": [
+            "Ich habe zwei Bruder.",
+            "Ich habe zwei Brüder.",
+            "Ich bin zwei Brüder."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Ich habe zwei Brüder.",
+          "feedback": {
+            "tr": "Habe ve çoğul Brüder gerekir.",
+            "en": "Use habe and plural Brüder.",
+            "de": "Habe und der Plural Brüder sind richtig."
+          },
+          "errorTag": "communication"
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Karşındaki kişiye aynı soruyu yönelt.",
+            "en": "Return the question to your partner.",
+            "de": "Geben Sie die Frage an Ihr Gegenüber zurück."
+          },
+          "options": [
+            "Danke.",
+            "Guten Morgen.",
+            "Und du?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Und du?",
+          "feedback": {
+            "tr": "Und du? konuşmayı sürdürür.",
+            "en": "Und du? keeps the conversation going.",
+            "de": "Und du? führt das Gespräch weiter."
+          },
+          "errorTag": "communication"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Derya'nın kız kardeşinin adı ne?",
+            "en": "What is Derya's sister called?",
+            "de": "Wie heißt Deryas Schwester?"
+          },
+          "options": [
+            "Elif",
+            "Sara",
+            "Lea"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Elif",
+          "feedback": {
+            "tr": "Derya Elif adını söylüyor.",
+            "en": "Derya says Elif.",
+            "de": "Derya nennt Elif."
+          },
+          "errorTag": "listening",
+          "audio": "old-comm"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Paul'un kaç erkek kardeşi var?",
+            "en": "How many brothers does Paul have?",
+            "de": "Wie viele Brüder hat Paul?"
+          },
+          "options": [
+            "drei",
+            "eins",
+            "zwei"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "zwei",
+          "feedback": {
+            "tr": "Paul iki erkek kardeşinden söz ediyor.",
+            "en": "Paul mentions two brothers.",
+            "de": "Paul nennt zwei Brüder."
+          },
+          "errorTag": "listening",
+          "audio": "old-comm"
+        },
+        {
+          "id": "l04-e08",
+          "type": "choice",
+          "prompt": {
+            "tr": "Paul ve kardeşleri ne zaman telefonlaşıyor?",
+            "en": "When do Paul and his brothers talk on the phone?",
+            "de": "Wann telefonieren Paul und seine Brüder?"
+          },
+          "options": [
+            "jeden Montag",
+            "jeden Sonntag",
+            "jeden Freitag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "jeden Sonntag",
+          "feedback": {
+            "tr": "Kayıtta jeden Sonntag deniyor.",
+            "en": "The recording says jeden Sonntag.",
+            "de": "In der Aufnahme heißt es jeden Sonntag."
+          },
+          "errorTag": "listening",
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir aile fotoğrafı için eşinizle altı repliklik diyalog kurun: kim, kardeş sayısı ve yaş. Sonunda rolleri değiştirin.",
+        "en": "With a partner, make a six-turn dialogue about a fictional family photo: identity, number of siblings and age. Then swap roles.",
+        "de": "Führen Sie zu zweit einen Dialog mit sechs Gesprächsbeiträgen über ein erfundenes Familienfoto: Person, Geschwisterzahl und Alter. Tauschen Sie dann die Rollen."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "Soy ağacı ve aile tanıtımı",
+        "en": "Family tree and introductions",
+        "de": "Stammbaum und Familienvorstellung"
+      },
+      "goal": {
+        "tr": "Aile üyelerini artikeller, çoğul ve iyelik sözcükleriyle tanıtın.",
+        "en": "Introduce family members using articles, plurals and possessives.",
+        "de": "Stellen Sie Familienmitglieder mit Artikeln, Plural und Possessivartikeln vor."
+      },
+      "minutes": 30,
+      "firstWin": "Das sind meine Eltern.",
+      "firstWinMeaning": {
+        "tr": "Bunlar anne babam.",
+        "en": "These are my parents.",
+        "de": "Die eigenen Eltern werden vorgestellt."
+      },
+      "recall": [
+        {
+          "tr": "Mein Vater, meine Mutter ve zwei Kinder ifadelerini sesli söyleyin.",
+          "en": "Say mein Vater, meine Mutter and zwei Kinder aloud.",
+          "de": "Sprechen Sie mein Vater, meine Mutter und zwei Kinder laut."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "stammbaum",
+          "title": {
+            "tr": "Soy ağacını okuyun",
+            "en": "Read a family tree",
+            "de": "Einen Stammbaum lesen"
+          },
+          "goal": {
+            "tr": "Aile ilişkilerini adlandırın.",
+            "en": "Name family relationships.",
+            "de": "Benennen Sie Familienbeziehungen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "der Stammbaum",
+              "tr": "der Stammbaum — soy ağacı",
+              "en": "der Stammbaum — family tree"
+            },
+            {
+              "de": "die Eltern",
+              "tr": "die Eltern — anne baba",
+              "en": "die Eltern — parents"
+            },
+            {
+              "de": "die Großmutter",
+              "tr": "die Großmutter — büyükanne",
+              "en": "die Großmutter — grandmother"
+            },
+            {
+              "de": "das Kind",
+              "tr": "das Kind — çocuk",
+              "en": "das Kind — child"
+            },
+            {
+              "de": "die Kinder",
+              "tr": "die Kinder — çocuklar",
+              "en": "die Kinder — children"
+            }
+          ],
+          "example": "Das sind meine Eltern.",
+          "exampleMeaning": {
+            "tr": "Bunlar anne babam.",
+            "en": "These are my parents.",
+            "de": "Vorstellung der eigenen Eltern."
+          },
+          "rule": {
+            "tr": "Tek kişide ist, birden fazla kişide sind kullanılır.",
+            "en": "Use ist for one person and sind for several.",
+            "de": "Bei einer Person steht ist, bei mehreren sind."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e03"
+          ]
+        },
+        {
+          "id": "familie-vorstellen",
+          "title": {
+            "tr": "Aileyi tanıtın",
+            "en": "Introduce a family",
+            "de": "Eine Familie vorstellen"
+          },
+          "goal": {
+            "tr": "Mein ve dein biçimlerini doğru seçin.",
+            "en": "Choose the correct forms of mein and dein.",
+            "de": "Wählen Sie die richtigen Formen von mein und dein."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "mein Vater",
+              "tr": "mein Vater — babam",
+              "en": "mein Vater — my father"
+            },
+            {
+              "de": "meine Mutter",
+              "tr": "meine Mutter — annem",
+              "en": "meine Mutter — my mother"
+            },
+            {
+              "de": "meine Eltern",
+              "tr": "meine Eltern — anne babam",
+              "en": "meine Eltern — my parents"
+            },
+            {
+              "de": "deine Schwester",
+              "tr": "deine Schwester — kız kardeşin",
+              "en": "deine Schwester — your sister"
+            }
+          ],
+          "example": "Das ist mein Vater.",
+          "exampleMeaning": {
+            "tr": "Bu babam.",
+            "en": "This is my father.",
+            "de": "Vorstellung des eigenen Vaters."
+          },
+          "rule": {
+            "tr": "Nominativ: mein/dein + eril veya nötr; meine/deine + dişil veya çoğul.",
+            "en": "Nominative: mein/dein with masculine or neuter; meine/deine with feminine or plural.",
+            "de": "Nominativ: mein/dein bei Maskulinum und Neutrum; meine/deine bei Femininum und Plural."
+          },
+          "audioIds": [],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e02",
+            "l05-e04",
+            "l05-e05"
+          ]
+        },
+        {
+          "id": "stammbaum-hoeren",
+          "title": {
+            "tr": "Sara'yı dinleyin",
+            "en": "Listen to Sara",
+            "de": "Sara zuhören"
+          },
+          "goal": {
+            "tr": "Kayıttan üç ayrıntıyı belirleyin.",
+            "en": "Identify three details from the recording.",
+            "de": "Erkennen Sie drei Details in der Aufnahme."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "de": "der Stammbaum",
+              "tr": "der Stammbaum — soy ağacı",
+              "en": "der Stammbaum — family tree"
+            },
+            {
+              "de": "die Eltern",
+              "tr": "die Eltern — anne baba",
+              "en": "die Eltern — parents"
+            },
+            {
+              "de": "die Großmutter",
+              "tr": "die Großmutter — büyükanne",
+              "en": "die Großmutter — grandmother"
+            },
+            {
+              "de": "die Kinder",
+              "tr": "die Kinder — çocuklar",
+              "en": "die Kinder — children"
+            }
+          ],
+          "example": "Sara zeichnet einen Stammbaum.",
+          "exampleMeaning": {
+            "tr": "Sara bir soy ağacı çiziyor.",
+            "en": "Sara draws a family tree.",
+            "de": "Sara zeichnet die Beziehungen ihrer Familie."
+          },
+          "rule": {
+            "tr": "İlk dinlemede konuyu, ikinci dinlemede sayıları ve kişileri belirleyin.",
+            "en": "Listen first for the topic, then for numbers and people.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf Zahlen und Personen."
+          },
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": [],
+          "exerciseIds": [
+            "l05-e06",
+            "l05-e07",
+            "l05-e08"
+          ]
+        }
+      ],
+      "pattern": [
+        [
+          "Das ist mein Vater.",
+          "Das ist meine Mutter."
+        ],
+        [
+          "Das ist ein Kind.",
+          "Das sind drei Kinder."
+        ],
+        [
+          "mein Vater",
+          "dein Vater"
+        ]
+      ],
+      "explanation": {
+        "tr": "Aileyi tanıtırken isimleri artikelleriyle öğrenin. Mein/dein biçimleri ismin cinsiyetine ve sayısına bağlıdır.",
+        "en": "Learn family nouns with their articles. Mein/dein forms depend on gender and number.",
+        "de": "Lernen Sie Familienwörter mit Artikel. Die Formen von mein/dein hängen von Genus und Numerus ab."
+      },
+      "why": {
+        "tr": "Bir fotoğraf veya soy ağacı üzerinden kısa bir aile tanıtımı yapabilirsiniz.",
+        "en": "You can introduce a family using a photo or family tree.",
+        "de": "Sie können eine Familie anhand eines Fotos oder Stammbaums vorstellen."
+      },
+      "pitfalls": {
+        "tr": "Meine Vater değil, mein Vater; Das ist zwei Kinder değil, Das sind zwei Kinder.",
+        "en": "Use mein Vater, not meine Vater; Das sind zwei Kinder, not Das ist zwei Kinder.",
+        "de": "Es heißt mein Vater, nicht meine Vater; Das sind zwei Kinder, nicht Das ist zwei Kinder."
+      },
+      "culture": {
+        "tr": "Alıştırmada gerçek aile bilgilerinizi paylaşmanız gerekmez; kurgusal bir aile kullanabilirsiniz.",
+        "en": "You need not share real family information; use a fictional family.",
+        "de": "Sie müssen keine echten Familiendaten teilen; eine erfundene Familie genügt."
+      },
+      "pronunciation": {
+        "words": [
+          "der Stammbaum",
+          "die Großmutter",
+          "die Kinder"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "Stammbaum başındaki st, şt gibi; Großmutter içindeki ß, s gibi okunur.",
+          "en": "Initial st in Stammbaum sounds like sht; ß in Großmutter is voiceless s.",
+          "de": "St am Wortanfang in Stammbaum klingt wie [ʃt], ß in Großmutter wie [s]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Stammbaum",
+          "tr": "soy ağacı",
+          "en": "family tree"
+        },
+        {
+          "de": "die Eltern",
+          "tr": "anne baba",
+          "en": "parents"
+        },
+        {
+          "de": "die Großmutter",
+          "tr": "büyükanne",
+          "en": "grandmother"
+        },
+        {
+          "de": "das Kind",
+          "tr": "çocuk",
+          "en": "child"
+        },
+        {
+          "de": "die Kinder",
+          "tr": "çocuklar",
+          "en": "children"
+        },
+        {
+          "de": "mein Vater",
+          "tr": "babam",
+          "en": "my father"
+        },
+        {
+          "de": "meine Mutter",
+          "tr": "annem",
+          "en": "my mother"
+        },
+        {
+          "de": "meine Eltern",
+          "tr": "anne babam",
+          "en": "my parents"
+        },
+        {
+          "de": "deine Schwester",
+          "tr": "kız kardeşin",
+          "en": "your sister"
+        },
+        {
+          "de": "Das sind meine Eltern.",
+          "tr": "Bunlar anne babam.",
+          "en": "These are my parents."
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Beş kişiyi doğru biçimlerle tanıttım.",
+          "en": "I introduced five people using correct forms.",
+          "de": "Ich habe fünf Personen mit passenden Formen vorgestellt."
+        },
+        {
+          "tr": "Üç dinleme sorusunu cevapladım.",
+          "en": "I answered three listening questions.",
+          "de": "Ich habe drei Hörfragen beantwortet."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Soy ağacını ifade eden kelime hangisi?",
+            "en": "Which word means family tree?",
+            "de": "Welches Wort bezeichnet eine Zeichnung der Verwandtschaft?"
+          },
+          "options": [
+            "der Tisch",
+            "der Stammbaum",
+            "das Land"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "der Stammbaum",
+          "feedback": {
+            "tr": "Stammbaum aile ilişkilerini gösterir.",
+            "en": "A Stammbaum shows family relationships.",
+            "de": "Ein Stammbaum zeigt Familienbeziehungen."
+          },
+          "errorTag": "vocabulary"
+        },
+        {
+          "id": "l05-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Anne babanızı tanıtın.",
+            "en": "Introduce your parents.",
+            "de": "Stellen Sie Ihre Eltern vor."
+          },
+          "options": [
+            "Das sind meine Eltern.",
+            "Das ist meine Eltern.",
+            "Das sind mein Eltern."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Das sind meine Eltern.",
+          "feedback": {
+            "tr": "Çoğulda sind ve meine kullanılır.",
+            "en": "Use sind and meine in the plural.",
+            "de": "Im Plural stehen sind und meine."
+          },
+          "errorTag": "agreement"
+        },
+        {
+          "id": "l05-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Babam ifadesini seçin.",
+            "en": "Choose the expression for my father.",
+            "de": "Welche Form passt zu Vater, wenn ich von mir spreche?"
+          },
+          "options": [
+            "meine Vater",
+            "dein Vater",
+            "mein Vater"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "mein Vater",
+          "feedback": {
+            "tr": "Vater erildir: mein Vater.",
+            "en": "Vater is masculine: mein Vater.",
+            "de": "Vater ist maskulin: mein Vater."
+          },
+          "errorTag": "possessive"
+        },
+        {
+          "id": "l05-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Bir kız kardeşin olduğunu söyle.",
+            "en": "Say you have one sister.",
+            "de": "Sagen Sie, dass Sie eine Schwester haben."
+          },
+          "options": [
+            "Ich bin eine Schwester.",
+            "Ich habe ein Schwester.",
+            "Ich habe eine Schwester."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "Ich habe eine Schwester.",
+          "feedback": {
+            "tr": "haben ile sahiplik anlatılır; Schwester dişildir.",
+            "en": "haben expresses possession; Schwester is feminine.",
+            "de": "haben drückt Besitz aus; Schwester ist feminin."
+          },
+          "errorTag": "article"
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Karşındaki kişinin kız kardeşini belirt.",
+            "en": "Refer to the other person's sister.",
+            "de": "Welche Form passt zu Schwester, wenn du dein Gegenüber ansprichst?"
+          },
+          "options": [
+            "deine Schwester",
+            "dein Schwester",
+            "meine Schwester"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "deine Schwester",
+          "feedback": {
+            "tr": "Dişil isimle deine kullanılır.",
+            "en": "Use deine with feminine nouns.",
+            "de": "Bei femininen Nomen steht deine."
+          },
+          "errorTag": "possessive"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: Sara ne çiziyor?",
+            "en": "D04: What does Sara draw?",
+            "de": "D04: Was zeichnet Sara?"
+          },
+          "options": [
+            "eine Karte",
+            "einen Stammbaum",
+            "ein Haus"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "einen Stammbaum",
+          "feedback": {
+            "tr": "Sara bir soy ağacı çiziyor.",
+            "en": "Sara draws a family tree.",
+            "de": "Sara zeichnet einen Stammbaum."
+          },
+          "errorTag": "listening",
+          "audio": "old-d04"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: Kaç çocuk var?",
+            "en": "D04: How many children are there?",
+            "de": "D04: Wie viele Kinder gibt es?"
+          },
+          "options": [
+            "zwei",
+            "vier",
+            "drei"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "drei",
+          "feedback": {
+            "tr": "Kayıtta drei Kinder deniyor.",
+            "en": "The recording says drei Kinder.",
+            "de": "In der Aufnahme heißt es drei Kinder."
+          },
+          "errorTag": "listening",
+          "audio": "old-d04"
+        },
+        {
+          "id": "l05-e08",
+          "type": "choice",
+          "prompt": {
+            "tr": "D04: Sara resmi kime açıklıyor?",
+            "en": "D04: Who does Sara explain the picture to?",
+            "de": "D04: Wem erklärt Sara das Bild?"
+          },
+          "options": [
+            "ihrer Kursgruppe",
+            "ihrem Bruder",
+            "ihrer Mutter"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "answer": "ihrer Kursgruppe",
+          "feedback": {
+            "tr": "Sara kurs grubuna açıklıyor.",
+            "en": "Sara explains it to her course group.",
+            "de": "Sara erklärt es ihrer Kursgruppe."
+          },
+          "errorTag": "listening",
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir soy ağacı çizin. Beş kişiyi dört kısa Almanca cümleyle tanıtın; bir çoğul ve iki iyelik biçimi kullanın.",
+        "en": "Draw a fictional family tree. Introduce five people in four short German sentences; use one plural and two possessive forms.",
+        "de": "Zeichnen Sie einen erfundenen Stammbaum. Stellen Sie fünf Personen in vier kurzen deutschen Sätzen vor; verwenden Sie einen Plural und zwei Possessivformen."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Lea'nın aile fotoğrafı",
+        "en": "Lea's family photo",
+        "de": "Leas Familienfoto"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U05-D01.mp3",
+      "seconds": 17.42,
+      "sha256": "2e0c55336ff984ad5a036e05b2174bd0b11e09a5b5cee0eb684416e7d2ff447c",
+      "de": "Lea zeigt ein Familienfoto. Ihre Mutter steht links und ihr Vater rechts. In der Mitte steht ihr Bruder Tim. Lea hat auch eine Schwester, aber sie ist auf diesem Foto nicht zu sehen.",
+      "tr": "Lea bir aile fotoğrafı gösteriyor. Annesi solda, babası sağda duruyor. Ortada erkek kardeşi Tim var. Lea'nın bir de kız kardeşi var ama o bu fotoğrafta görünmüyor.",
+      "en": "Lea shows a family photo. Her mother stands on the left and her father on the right. Her brother Tim stands in the middle. Lea also has a sister, but she cannot be seen in this photo.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Dört nesil bir arada",
+        "en": "Four generations together",
+        "de": "Vier Generationen am Tisch"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U05-D02.mp3",
+      "seconds": 14.78,
+      "sha256": "2e75dbfe2658375528f5615973b7d28e613a47e8055751720cb3b0949468d70b",
+      "de": "Bei einem Familienfest sitzen vier Generationen am Tisch. Oma Helga erzählt von früher. Ihr Enkel Paul bringt Kuchen. Alle freuen sich, weil sie sich lange nicht gesehen haben.",
+      "tr": "Bir aile kutlamasında dört nesil masada oturuyor. Büyükanne Helga geçmişten söz ediyor. Torunu Paul kek getiriyor. Herkes uzun zamandır görüşmediği için seviniyor.",
+      "en": "Four generations sit at the table at a family celebration. Grandma Helga talks about the past. Her grandson Paul brings cake. Everyone is happy because they have not seen each other for a long time.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Mehmet'in ailesi",
+        "en": "Mehmet's family",
+        "de": "Mehmets Familie"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U05-D03.mp3",
+      "seconds": 16.97,
+      "sha256": "b3ee998e8ad74dd09029dc5b40a1d193fd1c9a2553bb0b54fb6bb8b071a3f0f5",
+      "de": "Mehmet schreibt über seine Familie. Seine Eltern wohnen in Bremen. Sein Bruder arbeitet in Köln. Mehmet telefoniert jeden Sonntag mit seinen Eltern und besucht sie einmal im Monat.",
+      "tr": "Mehmet ailesi hakkında yazıyor. Ebeveynleri Bremen'de yaşıyor. Erkek kardeşi Köln'de çalışıyor. Mehmet her pazar ebeveynleriyle telefonlaşıyor ve onları ayda bir ziyaret ediyor.",
+      "en": "Mehmet writes about his family. His parents live in Bremen. His brother works in Cologne. Mehmet calls his parents every Sunday and visits them once a month.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Aile fotoğrafı",
+        "en": "Family photo",
+        "de": "Familienfoto"
+      },
+      "src": "/almanca-akademisi-demo/audio_v14/A1-U05-COMM.mp3",
+      "seconds": 37.44,
+      "sha256": "4b6f25cc7917a7074c3b7bf50cbb4fefd6699fa62e974e5a2bb144d319c8f44b",
+      "de": "Paul: Ist das deine Familie auf dem Foto?\nDerya: Ja. Das ist meine Mutter und das ist mein Vater.\nPaul: Und wer ist das kleine Mädchen?\nDerya: Das ist meine Schwester Elif. Sie ist acht Jahre alt.\nPaul: Hast du auch einen Bruder?\nDerya: Nein, ich habe nur eine Schwester. Und du?\nPaul: Ich habe zwei Brüder. Einer wohnt in Berlin, der andere in Köln.\nDerya: Seht ihr euch oft?\nPaul: Nicht sehr oft, aber wir telefonieren jeden Sonntag.\nDerya: Das ist schön. Wir telefonieren auch gern mit unserer Familie.",
+      "tr": "Paul: Fotoğraftaki senin ailen mi?\nDerya: Evet. Bu annem, bu da babam.\nPaul: Peki küçük kız kim?\nDerya: Kız kardeşim Elif. Sekiz yaşında.\nPaul: Erkek kardeşin de var mı?\nDerya: Hayır, sadece bir kız kardeşim var. Ya sen?\nPaul: İki erkek kardeşim var. Biri Berlin'de, diğeri Köln'de oturuyor.\nDerya: Sık görüşüyor musunuz?\nPaul: Çok sık değil ama her pazar telefonlaşıyoruz.\nDerya: Ne güzel. Biz de ailemizle telefonlaşmayı seviyoruz.",
+      "en": "Paul: Is that your family in the photo?\nDerya: Yes. This is my mother and this is my father.\nPaul: And who is the little girl?\nDerya: This is my sister Elif. She is eight years old.\nPaul: Do you also have a brother?\nDerya: No, I only have one sister. And you?\nPaul: I have two brothers. One lives in Berlin, the other in Cologne.\nDerya: Do you see each other often?\nPaul: Not very often, but we talk on the phone every Sunday.\nDerya: That's nice. We also like talking to our family on the phone.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Sara'nın soy ağacı",
+        "en": "Sara's family tree",
+        "de": "Saras Stammbaum"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U05-D04.mp3",
+      "seconds": 14.95,
+      "sha256": "4ad5334b902ad02985e0668994a7fe6cbe2a9e2c3eedb73a0639b2d7744d39ac",
+      "de": "Sara lernt die Familienwörter. Sie zeichnet einen kleinen Stammbaum: zwei Eltern, drei Kinder und eine Großmutter. Danach erklärt sie ihrer Kursgruppe, wer auf dem Bild zu sehen ist.",
+      "tr": "Sara aileyle ilgili kelimeleri öğreniyor. Küçük bir soy ağacı çiziyor: iki ebeveyn, üç çocuk ve bir büyükanne. Ardından kurs grubuna resimde kimlerin görüldüğünü açıklıyor.",
+      "en": "Sara learns family words. She draws a small family tree: two parents, three children and a grandmother. Then she explains to her course group who can be seen in the picture.",
+      "original": true
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "type": "choice",
+      "prompt": {
+        "tr": "Annenizi tanıtan doğru cümleyi seçin.",
+        "en": "Choose the correct sentence introducing your mother.",
+        "de": "Wählen Sie den richtigen Satz, um Ihre Mutter vorzustellen."
+      },
+      "options": [
+        "Das ist mein Mutter.",
+        "Das ist meine Mutter.",
+        "Das ist meine Vater."
+      ],
+      "answer": "Das ist meine Mutter.",
+      "feedback": {
+        "tr": "Dişil isimlerde meine.",
+        "en": "Use meine with feminine nouns.",
+        "de": "Bei femininen Nomen steht meine."
+      },
+      "errorTag": "possessive",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-02",
+      "type": "choice",
+      "prompt": {
+        "tr": "Bruder sözcüğünün belirli artikelini seçin.",
+        "en": "Choose the definite article for Bruder.",
+        "de": "Wählen Sie den bestimmten Artikel zu Bruder."
+      },
+      "options": [
+        "die",
+        "das",
+        "der"
+      ],
+      "answer": "der",
+      "feedback": {
+        "tr": "der Bruder eril bir isimdir.",
+        "en": "Bruder is masculine.",
+        "de": "Bruder ist maskulin."
+      },
+      "errorTag": "article",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-03",
+      "type": "choice",
+      "prompt": {
+        "tr": "Bir kız kardeş için doğru isim grubunu seçin.",
+        "en": "Choose the correct noun phrase for one sister.",
+        "de": "Wählen Sie die richtige Wortgruppe für eine Schwester."
+      },
+      "options": [
+        "eine Schwester",
+        "ein Schwester",
+        "einen Schwester"
+      ],
+      "answer": "eine Schwester",
+      "feedback": {
+        "tr": "Dişil nominativ: eine.",
+        "en": "Feminine nominative: eine.",
+        "de": "Femininum im Nominativ: eine."
+      },
+      "errorTag": "article",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-04",
+      "type": "choice",
+      "prompt": {
+        "tr": "Kind sözcüğünün çoğulunu seçin.",
+        "en": "Choose the plural of Kind.",
+        "de": "Wählen Sie den Plural von Kind."
+      },
+      "options": [
+        "Kinds",
+        "Kinder",
+        "Kinde"
+      ],
+      "answer": "Kinder",
+      "feedback": {
+        "tr": "das Kind → die Kinder.",
+        "en": "das Kind → die Kinder.",
+        "de": "das Kind → die Kinder."
+      },
+      "errorTag": "plural",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-05",
+      "type": "choice",
+      "prompt": {
+        "tr": "Vater sözcüğünün çoğulunu seçin.",
+        "en": "Choose the plural of Vater.",
+        "de": "Wählen Sie den Plural von Vater."
+      },
+      "options": [
+        "Vaters",
+        "Vateren",
+        "Väter"
+      ],
+      "answer": "Väter",
+      "feedback": {
+        "tr": "Vater çoğulda Väter olur.",
+        "en": "The plural of Vater is Väter.",
+        "de": "Der Plural von Vater lautet Väter."
+      },
+      "errorTag": "plural",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-06",
+      "type": "choice",
+      "prompt": {
+        "tr": "Arkadaşınıza babasını sorun.",
+        "en": "Ask your friend about their father.",
+        "de": "Fragen Sie einen Freund nach seinem Vater."
+      },
+      "options": [
+        "Ist das dein Vater?",
+        "Ist das deine Vater?",
+        "Ist das mein Vater?"
+      ],
+      "answer": "Ist das dein Vater?",
+      "feedback": {
+        "tr": "Eril nominativ ve du için dein.",
+        "en": "Use dein for masculine nominative with du.",
+        "de": "Bei du und maskulinem Nominativ steht dein."
+      },
+      "errorTag": "possessive",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-07",
+      "type": "choice",
+      "prompt": {
+        "tr": "“Das sind … Eltern.” (benim)",
+        "en": "Complete “Das sind … Eltern.” (my)",
+        "de": "Ergänzen Sie „Das sind … Eltern.“ (Sprecher als Besitzer)"
+      },
+      "options": [
+        "mein",
+        "meine",
+        "dein"
+      ],
+      "answer": "meine",
+      "feedback": {
+        "tr": "Çoğulda meine kullanılır.",
+        "en": "Use meine in the plural.",
+        "de": "Im Plural steht meine."
+      },
+      "errorTag": "possessive",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-08",
+      "type": "choice",
+      "prompt": {
+        "tr": "“Wer ist das?” sorusuna uygun yanıtı seçin.",
+        "en": "Choose a suitable reply to “Wer ist das?”",
+        "de": "Wählen Sie eine passende Antwort auf „Wer ist das?“"
+      },
+      "options": [
+        "Am Sonntag.",
+        "In Köln.",
+        "Das ist mein Opa."
+      ],
+      "answer": "Das ist mein Opa.",
+      "feedback": {
+        "tr": "Wer kişi sorar.",
+        "en": "Wer asks about a person.",
+        "de": "Wer fragt nach einer Person."
+      },
+      "errorTag": "communication",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-09",
+      "type": "choice",
+      "prompt": {
+        "tr": "D01: Fotoğrafın ortasında kim var?",
+        "en": "D01: Who is in the middle of the photo?",
+        "de": "D01: Wer steht in der Mitte des Fotos?"
+      },
+      "options": [
+        "Tim",
+        "Leas Mutter",
+        "Leas Vater"
+      ],
+      "answer": "Tim",
+      "feedback": {
+        "tr": "Ortada erkek kardeşi Tim var.",
+        "en": "Her brother Tim is in the middle.",
+        "de": "In der Mitte steht ihr Bruder Tim."
+      },
+      "errorTag": "listening",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "test-10",
+      "type": "choice",
+      "prompt": {
+        "tr": "D02: Paul ne getiriyor?",
+        "en": "D02: What does Paul bring?",
+        "de": "D02: Was bringt Paul mit?"
+      },
+      "options": [
+        "Tee",
+        "Kuchen",
+        "Brot"
+      ],
+      "answer": "Kuchen",
+      "feedback": {
+        "tr": "Paul kek getiriyor.",
+        "en": "Paul brings cake.",
+        "de": "Paul bringt Kuchen."
+      },
+      "errorTag": "listening",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "test-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "D03: Mehmet'in ebeveynleri nerede yaşıyor?",
+        "en": "D03: Where do Mehmet’s parents live?",
+        "de": "D03: Wo wohnen Mehmets Eltern?"
+      },
+      "options": [
+        "Köln",
+        "Berlin",
+        "Bremen"
+      ],
+      "answer": "Bremen",
+      "feedback": {
+        "tr": "Ebeveynleri Bremen'de yaşıyor.",
+        "en": "His parents live in Bremen.",
+        "de": "Seine Eltern wohnen in Bremen."
+      },
+      "errorTag": "listening",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "test-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "COMM: Elif kaç yaşında?",
+        "en": "COMM: How old is Elif?",
+        "de": "COMM: Wie alt ist Elif?"
+      },
+      "options": [
+        "acht",
+        "sechs",
+        "zehn"
+      ],
+      "answer": "acht",
+      "feedback": {
+        "tr": "Elif sekiz yaşında.",
+        "en": "Elif is eight.",
+        "de": "Elif ist acht Jahre alt."
+      },
+      "errorTag": "listening",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "test-13",
+      "type": "choice",
+      "prompt": {
+        "tr": "D04: Sara soy ağacında kaç çocuk çiziyor?",
+        "en": "D04: How many children does Sara draw in her family tree?",
+        "de": "D04: Wie viele Kinder zeichnet Sara in ihrem Stammbaum?"
+      },
+      "options": [
+        "zwei",
+        "drei",
+        "vier"
+      ],
+      "answer": "drei",
+      "feedback": {
+        "tr": "Soy ağacında üç çocuk var.",
+        "en": "There are three children in the family tree.",
+        "de": "Im Stammbaum sind drei Kinder."
+      },
+      "errorTag": "listening",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    },
+    {
+      "id": "test-14",
+      "type": "choice",
+      "prompt": {
+        "tr": "Fotoğrafta iki erkek kardeşinizi tanıtın.",
+        "en": "Introduce your two brothers in a photo.",
+        "de": "Stellen Sie Ihre zwei Brüder auf einem Foto vor."
+      },
+      "options": [
+        "Das ist mein Bruder.",
+        "Das sind meine Schwester.",
+        "Das sind meine Brüder."
+      ],
+      "answer": "Das sind meine Brüder.",
+      "feedback": {
+        "tr": "Çoğul için sind, meine ve Brüder.",
+        "en": "Use sind, meine and Brüder for the plural.",
+        "de": "Im Plural: sind, meine und Brüder."
+      },
+      "errorTag": "plural",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-15",
+      "type": "choice",
+      "prompt": {
+        "tr": "Büyükanne için doğru belirli artikeli seçin.",
+        "en": "Choose the definite article for Großmutter.",
+        "de": "Wählen Sie den bestimmten Artikel zu Großmutter."
+      },
+      "options": [
+        "die",
+        "der",
+        "das"
+      ],
+      "answer": "die",
+      "feedback": {
+        "tr": "die Großmutter dişildir.",
+        "en": "Großmutter is feminine.",
+        "de": "Großmutter ist feminin."
+      },
+      "errorTag": "article",
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Büyükanne için doğru artikeli seçin.",
+            "en": "Choose the article for grandmother.",
+            "de": "Wählen Sie den Artikel zu Großmutter."
+          },
+          "answer": "die",
+          "feedback": {
+            "tr": "die Großmutter dişildir.",
+            "en": "Großmutter is feminine.",
+            "de": "Großmutter ist feminin."
+          },
+          "errorTag": "article",
+          "options": [
+            "der",
+            "die",
+            "das"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r1-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Bruder kelimesinin çoğulunu artikelsiz yazın.",
+            "en": "Write the plural of Bruder without an article.",
+            "de": "Schreiben Sie den Plural von Bruder ohne Artikel."
+          },
+          "answer": [
+            "Brüder"
+          ],
+          "feedback": {
+            "tr": "u harfi ü olur.",
+            "en": "The vowel u changes to ü.",
+            "de": "Aus u wird ü."
+          },
+          "errorTag": "plural"
+        },
+        {
+          "id": "r1-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kendi babanızı tanıtın.",
+            "en": "Introduce your own father.",
+            "de": "Stellen Sie Ihren eigenen Vater vor."
+          },
+          "answer": "Das ist mein Vater.",
+          "feedback": {
+            "tr": "Eril nominativde mein kullanılır.",
+            "en": "Use mein in masculine nominative.",
+            "de": "Im maskulinen Nominativ steht mein."
+          },
+          "errorTag": "possessive",
+          "options": [
+            "Das ist dein Vater.",
+            "Das ist meine Vater.",
+            "Das ist mein Vater."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "short",
+          "prompt": {
+            "tr": "Arkadaşınıza sorun: Ist das … Schwester? (senin)",
+            "en": "Ask a friend: Ist das … Schwester? (your)",
+            "de": "Fragen Sie einen Freund: Ist das … Schwester? (du)"
+          },
+          "answer": [
+            "deine"
+          ],
+          "feedback": {
+            "tr": "Schwester dişildir: deine.",
+            "en": "Schwester is feminine: deine.",
+            "de": "Schwester ist feminin: deine."
+          },
+          "errorTag": "possessive"
+        },
+        {
+          "id": "r3-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "D03: Mehmet'in anne ve babası nerede yaşıyor?",
+            "en": "D03: Where do Mehmet's parents live?",
+            "de": "D03: Wo wohnen Mehmets Eltern?"
+          },
+          "answer": "Bremen",
+          "feedback": {
+            "tr": "Anne ve babası Bremen'de yaşıyor.",
+            "en": "His parents live in Bremen.",
+            "de": "Seine Eltern wohnen in Bremen."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Köln",
+            "Bremen",
+            "Berlin"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "r3-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Bir fotoğraftaki kişinin kim olduğunu sorun.",
+            "en": "Ask who a person in a photo is.",
+            "de": "Fragen Sie, wer eine Person auf einem Foto ist."
+          },
+          "answer": "Wer ist das?",
+          "feedback": {
+            "tr": "Kişiyi sormak için wer kullanılır.",
+            "en": "Use wer to ask about a person.",
+            "de": "Mit wer fragt man nach einer Person."
+          },
+          "errorTag": "communication",
+          "options": [
+            "Wo ist das?",
+            "Wie alt bist du?",
+            "Wer ist das?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "order",
+          "prompt": {
+            "tr": "Almanca 'Bunlar benim çocuklarım' cümlesini kurun.",
+            "en": "Build the German sentence 'These are my children'.",
+            "de": "Bilden Sie einen Satz, um Ihre Kinder vorzustellen."
+          },
+          "answer": "Das sind meine Kinder.",
+          "feedback": {
+            "tr": "Çoğulda sind ve meine kullanılır.",
+            "en": "Use sind and meine for the plural.",
+            "de": "Im Plural stehen sind und meine."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "Kinder.",
+            "meine",
+            "Das",
+            "sind"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "r7-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "D02: Paul ne getiriyor?",
+            "en": "D02: What does Paul bring?",
+            "de": "D02: Was bringt Paul mit?"
+          },
+          "answer": "Kuchen",
+          "feedback": {
+            "tr": "Paul pasta getiriyor.",
+            "en": "Paul brings cake.",
+            "de": "Paul bringt Kuchen."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Brot",
+            "Kaffee",
+            "Kuchen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "r7-03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Das ist … Kind. (benim)",
+            "en": "Complete: Das ist … Kind. (my)",
+            "de": "Ergänzen Sie: Das ist … Kind. (ich)"
+          },
+          "answer": [
+            "mein"
+          ],
+          "feedback": {
+            "tr": "Kind nötrdür; nominativde mein.",
+            "en": "Kind is neuter; use mein in nominative.",
+            "de": "Kind ist neutral; im Nominativ steht mein."
+          },
+          "errorTag": "possessive"
+        }
+      ]
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "İsimlerin artikelleri ve çoğulları",
+      "en": "Noun articles and plurals",
+      "de": "Artikel und Plural der Nomen"
+    },
+    {
+      "tr": "mein/dein: nominativ",
+      "en": "mein/dein: nominative",
+      "de": "mein/dein im Nominativ"
+    },
+    {
+      "tr": "Wer ist das? ve aile soruları",
+      "en": "Wer ist das? and family questions",
+      "de": "Wer ist das? und Fragen zur Familie"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "comm": "l04",
+    "d04": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-05-progress",
+    "AP-V16-A1-U05-COMM-response",
+    "AP-V16-A1-U05-COMM-objective"
+  ],
+  "turkishReadings": {
+    "die Mutter": "dii muttır",
+    "der Vater": "deer faatır",
+    "die Schwester": "dii şvestır",
+    "der Bruder": "deer brudır",
+    "die Familie": "dii familiye",
+    "das Foto": "das footo",
+    "die Eltern": "dii eltərn",
+    "das Kind": "das kint",
+    "die Person": "dii perzoon",
+    "links": "links",
+    "rechts": "re(ch₁)ts",
+    "in der Mitte": "in deer mite",
+    "zeigen": "tsaygın",
+    "Das ist eine Familie.": "das ist ayne familiye.",
+    "Mutter": "muttır",
+    "Vater": "faatır",
+    "Schwester": "şvestır",
+    "das Kind / die Kinder": "das kint / dii kindır",
+    "die Schwester / die Schwestern": "dii şvestır / dii şvestırn",
+    "der Bruder / die Brüder": "deer brudır / dii brüüdır",
+    "die Mutter / die Mütter": "dii muttır / dii müttır",
+    "der Vater / die Väter": "deer faatır / dii feetır",
+    "die Oma / die Omas": "dii ooma / dii oomas",
+    "der Opa / die Opas": "deer oopa / dii oopas",
+    "das Familienfest / die Familienfeste": "das familiyenfest / dii familiyenfeste",
+    "die Generation / die Generationen": "dii generaatsyoon / dii generaatsyoonın",
+    "der Tisch / die Tische": "deer tiş / dii tişe",
+    "der Enkel / die Enkel": "deer en-kıl / dii en-kıl",
+    "der Kuchen / die Kuchen": "deer kuu(ch₂)ın / dii kuu(ch₂)ın",
+    "Das sind zwei Kinder.": "das zint tsvay kindır.",
+    "Oma": "ooma",
+    "Tisch": "tiş",
+    "Kuchen": "kuu(ch₂)ın",
+    "mein Vater": "mayn faatır",
+    "dein Vater": "dayn faatır",
+    "mein Kind": "mayn kint",
+    "dein Kind": "dayn kint",
+    "meine Mutter": "mayne muttır",
+    "deine Mutter": "dayne muttır",
+    "meine Eltern": "mayne eltərn",
+    "deine Eltern": "dayne elt ırn",
+    "sein Bruder": "zayn brudır",
+    "seine Eltern": "zayne elt ırn",
+    "mein": "mayn",
+    "dein": "dayn",
+    "Das ist mein Vater.": "das ist mayn faatır.",
+    "Das sind meine Eltern.": "das zint mayne eltərn.",
+    "Seine Eltern wohnen in Bremen.": "zayne elt ırn voonın in breemın.",
+    "Ist das deine Familie?": "ist das dayne familiye?",
+    "Wer ist das?": "veer ist das?",
+    "Das ist meine Schwester.": "das ist mayne şvestır.",
+    "Hast du Geschwister?": "hast du geşvistır?",
+    "Ich habe zwei Brüder.": "i(ch₁) haabe tsvay brüüdır.",
+    "Und du?": "unt duu?",
+    "Wie alt ist sie?": "vii alt ist zii?",
+    "Sie ist acht Jahre alt.": "zii ist a(ch₂)t yaare alt.",
+    "der Stammbaum": "deer ştambaum",
+    "die Großmutter": "dii groosmuttır",
+    "die Kinder": "dii kindır",
+    "deine Schwester": "dayne şvestır"
+  },
+  "project": {
+    "title": {
+      "tr": "Aile albümüm",
+      "en": "My family album",
+      "de": "Mein Familienalbum"
+    },
+    "prompt": {
+      "tr": "Kurgusal bir aile fotoğrafı çiz veya hayal et. En az dört kişiyi altı Almanca cümleyle tanıt. Bir belirli ve bir belirsiz artikel, bir çoğul isim, mein ve meine kullan. Bir arkadaşına dein veya deine ile soru sor. Metni sesli oku; gerçek kişisel bilgi paylaşma.",
+      "en": "Draw or imagine a fictional family photo. Introduce at least four people in six German sentences. Use a definite and an indefinite article, a plural noun, mein and meine. Ask a friend a question with dein or deine. Read aloud; do not share real personal information.",
+      "de": "Zeichnen Sie ein erfundenes Familienfoto oder stellen Sie es sich vor. Stellen Sie mindestens vier Personen in sechs deutschen Sätzen vor. Verwenden Sie einen bestimmten und einen unbestimmten Artikel, ein Nomen im Plural, mein und meine. Stellen Sie einer befreundeten Person eine Frage mit dein oder deine. Lesen Sie laut vor; teilen Sie keine echten persönlichen Daten."
+    },
+    "model": "Das ist ein Foto von meiner Familie. Links steht mein Vater. Rechts steht meine Mutter. In der Mitte stehen meine Geschwister. Das Mädchen heißt Mia. Die Eltern wohnen in Bonn.\nIst das auch deine Familie?",
+    "criteria": [
+      {
+        "tr": "Dört kişiyi en az altı cümleyle tanıttım.",
+        "en": "I introduced four people in at least six sentences.",
+        "de": "Ich habe vier Personen in mindestens sechs Sätzen vorgestellt."
+      },
+      {
+        "tr": "Belirli ve belirsiz artikel ile çoğul kullandım.",
+        "en": "I used definite and indefinite articles and a plural noun.",
+        "de": "Ich habe bestimmte und unbestimmte Artikel und einen Plural verwendet."
+      },
+      {
+        "tr": "Mein/meine ve dein/deine biçimlerini isme uygun kullandım.",
+        "en": "I matched mein/meine and dein/deine to their nouns.",
+        "de": "Ich habe mein/meine und dein/deine passend zum Nomen verwendet."
+      },
+      {
+        "tr": "Sesli okudum ve kurgusal bilgiler kullandım.",
+        "en": "I read aloud and used fictional details.",
+        "de": "Ich habe laut gelesen und erfundene Angaben verwendet."
+      }
+    ]
+  }
+}
