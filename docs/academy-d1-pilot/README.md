@@ -29,12 +29,27 @@ Program mevcut DB'yi ezmez.
 
 SQL tekrar oynatılarak tüm tablo satırları karşılaştırılır. 100 KB üzeri tek INSERT reddedilir. Üretilen veriler GitHub'a eklenmez; kaynaklar zaten depoda.
 
-## Sonraki uygulama aşaması (henüz yapılmadı)
-1. Ayrı GitHub taslak PR ve D1 test veritabanı için açık yetki.
-2. D1 üzerinde gerçek migration, parametreli toplu aktarım, eşdeğerlik ve izolasyon testleri; içerik parçaları için erişim katmanı.
+## Miniflare/workerd yerel D1 doğrulaması — 3 Aralık 2026
+
+Aynı kaynak dosyaları değiştirmeden, iki ayrı yerel D1 bağlayıcısında 68 kontrol başarıyla tamamlandı (`d1-local-test/report.json`). İlk bağlayıcı gerçek D1 `prepare`/`bind`/`batch` işlemleriyle, ikincisi hazırlanmış SQL seed'in doğrudan oynatılmasıyla dolduruldu. Her iki veritabanında 20 tablo, 1.470 satır, dört ünite ve katalog birebir karşılaştırıldı; D1 üzerinden Schema v2 yeniden üretildi. Yabancı anahtar, şema sürümü, atomik toplu işlem geri alma, bağlayıcı izolasyonu ve workerd yeniden başlatıldıktan sonra kalıcı satır eşitliği doğrulandı. Kullanılan sürümler sabitlenmiştir (Miniflare 4.20260730.0, workerd 1.20260730.1).
+
+Tekrarlamak için önce yukarıdaki `fixtures` dosyalarını hazırlayın (blob SHA doğrulaması otomatik). Node 22.16+ ve Python 3 gereklidir. `d1-local-test` içinde:
+
+```sh
+npm ci --ignore-scripts --no-audit --no-fund
+npm test
+# İsteğe bağlı: yalnız YENİ bir dizinde yerel D1 veritabanını kalıcı tut ve yeniden açmayı da test et:
+node test-d1.mjs ../fixtures report.json /tmp/academy-d1-local-new
+```
+
+Varsayılan test geçici veritabanları kullanır (66 kontrol); kalıcı seçenek 68 kontrol yapar ve var olan dizini reddeder. İşçi yalnız loopback üzerinde test için çalışır; gerçek Cloudflare bağları, ağdan CF meta verisi alma, kimlik bilgileri veya dağıtım yoktur. `worker.mjs` yalnız test içindir; canlıya yüklenmemelidir. `node_modules`, yerel veritabanı dosyaları, fixture kopyaları ve seed GitHub'a eklenmez. Bu aşama gerçek uzak D1 testinin yerine geçmez.
+
+## Sonraki uygulama aşaması
+1. Ayrı GitHub taslak PR #188 açıldı. Kullanıcı ayrı uzak test veritabanı açtığını bildirdi; erişim/aktarım henüz doğrulanmadı.
+2. D1 migration, parametreli toplu aktarım, eşdeğerlik ve izolasyon yerel Miniflare/workerd ortamında geçti. Uzak test D1 aktarımı ve üretim düzeyi erişim katmanı bekliyor.
 3. Üretim işleri için atomik lease, tekrar deneme, çakışma kontrolü ve yayın kalite kapıları. Tablolar pilotta mevcuttur ancak iş orkestrasyonu ve üretim yayınlama henüz uygulanmadı.
 4. D.3.2 build ve mevcut tüm kalite kapılarına entegrasyon; yayın öncesi yayın sürümü sabitleme/geri dönüş denemesi.
 5. Onaydan sonra kontrollü gerçek yayın; eski içerik kaynakları korunur. Otomasyonlar ayrı onay olmadan etkinleştirilmez.
 
-Bu paket yerel SQLite ile doğrulandı; gerçek Cloudflare D1 çalışması, tarayıcı regresyonu, tüm CI ve üretim yayını henüz test edilmedi.
+Bu paket yerel SQLite ve Miniflare/workerd D1 ile doğrulandı; uzak Cloudflare hesabındaki D1 çalışması, tarayıcı regresyonu, tüm CI ve üretim yayını henüz test edilmedi.
 D1 resmi belgeleri: https://developers.cloudflare.com/d1/sql-api/sql-statements/ ; https://developers.cloudflare.com/d1/sql-api/foreign-keys/ ; https://developers.cloudflare.com/d1/platform/limits/
