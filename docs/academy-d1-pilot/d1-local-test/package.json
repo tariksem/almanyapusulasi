@@ -1,1 +1,13 @@
-{"name":"pusulaakademi-d1-local-test","private":true,"type":"module","scripts":{"test":"node test-d1.mjs"},"devDependencies":{"miniflare":"4.20260730.0"}}
+{
+  "name": "pusulaakademi-d1-local-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test-d1.mjs",
+    "test:workflow": "node workflow/test.mjs",
+    "init:workflow": "node workflow/init-local.mjs"
+  },
+  "devDependencies": {
+    "miniflare": "4.20260730.0"
+  }
+}

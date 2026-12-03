@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "persistent_local": true,
+  "workerd_reopened": true,
+  "content_rows": 1470,
+  "plan_items": 54,
+  "required_gates": 16,
+  "queued_jobs": 0,
+  "stored_drafts": 0,
+  "approvals": 0,
+  "preview_events": 0,
+  "production_publications": 0,
+  "scope": "local only; no remote account or production deployment"
+}
