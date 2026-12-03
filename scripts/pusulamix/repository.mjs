@@ -30,6 +30,11 @@ WHERE role=? AND state='leased' AND lease_until<=? AND attempt>=3 RETURNING job_
     FROM answer_key a JOIN story s USING(story_id) JOIN story_revision r USING(story_id,revision)
     WHERE s.fixture=1 AND r.sealed=1 AND a.revision=(SELECT max(x.revision) FROM story_revision x WHERE x.story_id=a.story_id)
     ORDER BY a.story_id,a.question_id`,
+  fixtureConfig: 'SELECT config_json FROM fixture_ui_config WHERE singleton=1',
+  fixturePresentation: `SELECT p.story_id,p.revision,p.presentation_json
+    FROM fixture_story_ui p JOIN story s USING(story_id) JOIN story_revision r USING(story_id,revision)
+    WHERE s.fixture=1 AND r.sealed=1 AND p.revision=(SELECT max(x.revision) FROM story_revision x WHERE x.story_id=p.story_id)
+    ORDER BY p.story_id`,
   eligible: 'SELECT story_id,revision,digest,policy_version FROM structurally_eligible_revision ORDER BY story_id',
 });
 const roles = new Set(['scout','studio','editor','publisher','watchdog']);
@@ -40,6 +45,12 @@ function statement(db,sql,...params){const q=db.prepare(sql);return params.lengt
 function rows(res){if(!res||res.success!==true||!Array.isArray(res.results))throw new Error('D1 query failed');return res.results;}
 export function createRepository(db){
   if(typeof db?.prepare!=='function'||typeof db?.batch!=='function')throw new TypeError('D1 binding required');
+  const fixtureKeys=['stories','categories','subcategories','series','questions','options','answers'];
+  async function snapshot(keys){
+    const results=await db.batch(keys.map(k=>statement(db,SQL[k])));
+    if(!Array.isArray(results)||results.length!==keys.length)throw new Error('incomplete snapshot');
+    return Object.fromEntries(keys.map((k,i)=>[k,rows(results[i])]));
+  }
   return Object.freeze({
     async claimJob({role,owner,now,leaseSeconds=60}){
       roleCheck(role);token(owner,'owner');integer(now,'now');integer(leaseSeconds,'leaseSeconds');
@@ -56,10 +67,10 @@ export function createRepository(db){
     },
     async readFixturePreview(){
       // One D1-managed batch; never export non-fixture editorial rows or evidence.
-      const keys=['stories','categories','subcategories','series','questions','options','answers'];
-      const results=await db.batch(keys.map(k=>statement(db,SQL[k])));
-      if(!Array.isArray(results)||results.length!==keys.length)throw new Error('incomplete snapshot');
-      return Object.fromEntries(keys.map((k,i)=>[k,rows(results[i])]));
+      return snapshot(fixtureKeys);
+    },
+    async readFixtureV31Preview(){
+      return snapshot([...fixtureKeys,'fixtureConfig','fixturePresentation']);
     },
     async inspectStructuralEligibility(){
       // Diagnostic, not authorization or a publish function.

@@ -26,5 +26,5 @@ export function openLocalTestDB(path=':memory:'){
   }};
 }
 export function applyLocalMigrations(database){
-  for(const name of ['0001_editorial.sql','0002_release_guard.sql'])database.exec(readFileSync(new URL('./migrations/'+name,import.meta.url),'utf8'));
+  for(const name of ['0001_editorial.sql','0002_release_guard.sql','0003_fixture_presentation.sql'])database.exec(readFileSync(new URL('./migrations/'+name,import.meta.url),'utf8'));
 }

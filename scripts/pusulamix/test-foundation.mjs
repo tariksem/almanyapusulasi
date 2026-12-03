@@ -33,7 +33,7 @@ function adapter(t){
   return {db:database,repo:createRepository(binding)};
 }
 test('migration and foreign keys',t=>{
-  const {db}=adapter(t);assert.equal(db.prepare("SELECT count(*) n FROM sqlite_master WHERE type='table'").get().n,21);
+  const {db}=adapter(t);assert.equal(db.prepare("SELECT count(*) n FROM sqlite_master WHERE type='table'").get().n,23);
   assert.equal(db.prepare("PRAGMA integrity_check").get().integrity_check,'ok');assert.deepEqual(db.prepare("PRAGMA foreign_key_check").all(),[]);
 });
 test('fixture preview never exports non-fixture editorial rows',async t=>{
