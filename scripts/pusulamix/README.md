@@ -6,7 +6,7 @@ Approved architecture ADR-001: central D1, immutable TR/DE revisions, separate e
 
 From the repository root, Node.js 24 and Python 3 (standard libraries):
 ```sh
-node --test scripts/pusulamix/test-foundation.mjs
+node --test scripts/pusulamix/test-foundation.mjs scripts/pusulamix/test-static-v31.mjs
 python3 scripts/pusulamix/test_locale.py
 python3 scripts/test-normalize-hreflang.py
 python3 scripts/test-validate-release-quality.py
@@ -33,6 +33,24 @@ NODE_PATH="$qa/node_modules" node scripts/pusulamix/build-v31-local.mjs /path/to
 ```
 
 Local test uses Miniflare 4.20260730.0/workerd 1.20260730.1, a throwaway local binding on loopback with persistence disabled, and only synthetic test rows. The private full fixture run confirmed 21 stories / 42 locales / 16 questions / 49 options / 13 answers, 6 categories / 48 subcategories / 6 series, 28 pending-rights media usages, 21 test jobs and zero eligible releases; full JSON deep equality and exact non-data HTML parity. The output is written to a new OS temporary directory, never the tracked tree. This offline prototype deliberately retains the original hash navigation and localStorage and contains example quiz answers client-side; it is **not** a production application or publishable content. Static production templates, canonical public links, production SEO/SSG asset pipeline, all 16 renderers and verified editorial inputs are still open. No real D1 database or Cloudflare service has been created.
+
+## Static-first V3.1 route preview and artifact audit (stage 5E)
+
+The new private build reads the sealed fixture snapshot, uses the trusted V3.1 design CSS/font licence and referenced concept images from the existing offline design, and emits **real HTML files**, hashed shared assets, native TR/DE route links and optional progressive client JS. The source template/fixtures/art/fonts are not committed. All article text, headlines, categories, series and quiz questions exist in HTML without JS. Search, bookmarks, category filters/sort, quiz progression, hints and language continuity use local browser state only. The locale switch is a normal anchor to the corresponding document, not a hash router. The 16 format contracts retain their policy status: the static preview uses common article/play shells for brief/explain/feature/list/event/social/quiz/personality; the eight remaining formats are explicitly held. These are fixture shell modes, not 8 production-complete editorial implementations. The optional search/saved utility paths are separate proposed noindex routes, not public canonical entries. Design adaptations are limited to native route navigation and progressive enhancement.
+
+Example private build (use the pinned ephemeral Miniflare command above):
+```sh
+NODE_PATH="$qa/node_modules" node scripts/pusulamix/build-static-v31-local.mjs \
+  /path/to/private-v31.html /path/to/private-edition-slots.json /path/to/current-legacy-inventory.json
+# Serve only the returned private artifact locally for QA, never publicly:
+python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/returned-private-artifact
+```
+
+The slots file has **only** curated story IDs: hero, sides, digest, game, breakStory, event, discover. Existing approved example placements were retained in the private full test. Inventory must be reconciled with the current main SHA before each build. Fixture builder emits only /pusulamix/ + /de/pusulamix/ static routes and shared /pusulamix/assets/ files in a new OS temporary directory; audit/manifest stays outside the artifact. No canonical/hreflang signals to the live site on these private pages; all emit noindex/nofollow and explicit fixture metadata, isolated local CSP, and no outbound fetch. Private noindex is not a privacy control; never deploy this artifact.
+
+`artifact-guard.mjs` requires exactly listed paths and SHA-256 digests, no symlinks, unlisted dirs/files, private extensions, unsupported language/path, data islands or unverified locale pairs in the public structural check. The separate public mode requires a **trusted independently authorized** release allowlist (release ID, repo SHA, public visibility, non-fixture, indexability, TR/DE exact reciprocal canonical/hreflang), rejects the fixture package even with relabelled metadata, and initially disallows public utility routes and SVG. The test synthetic public pair proves structural checks only; it is **not** release authorization, asset rights/evidence validation, a secret scanner or an actual public builder. No signing/ledger integration and no workflow changes. A future release must verify the independently approved immutable manifest and copy only audited public assets into isolated outputs; checkout-root upload is unsafe.
+
+The local full run: 72 pages (68 content/navigation + 4 utility), 23 deduplicated local assets, 2,750 HTML references checked; 805 existing route/redirect entries (zero collisions); 56 technical checks (including 11 static/artifact checks), 48 responsive Chromium screens, 9 no-JS route/read checks and 7 interaction scenarios. Under tested screens: no horizontal overflow, broken images, JS/console errors or external HTTP requests. Proof remains private and outside Git. Existing workflow/Academy/main/production not changed.
 
 ## Mandatory pre-merge gates
 

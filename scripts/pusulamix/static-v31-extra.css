@@ -1,0 +1,30 @@
+/* V3.1 static route adaptations only; original stylesheet and type remain unchanged. */
+[hidden]{display:none!important}
+.tools a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.locale-btn{font-weight:700;color:var(--accent)}
+.small-banner .tag{color:white;display:block}
+.category-nav .nav-inner{flex-wrap:wrap}
+.quiz-shell .game-question{margin:24px 0}
+.quiz-shell .game-question h2{font-size:clamp(2rem,4vw,3rem);line-height:1.13}
+.quiz-shell .game-question .answers button:disabled{opacity:1;cursor:default}
+.quiz-shell .game-question .photo-caption{display:block}
+.pm-enhanced .game-question:not([data-answered]) .photo-answers:not(.preference-answers) .photo-caption{display:none}
+.quiz-shell .game-question .photo-choice img{display:block}
+.quiz-shell .game-question .hint-box{margin:10px 0}
+.quiz-shell .game-question .hint-box summary,.quiz-shell .game-question .feedback summary{cursor:pointer;min-height:44px;padding-block:9px}
+.quiz-shell .game-question .feedback[data-feedback]{color:var(--ink);font-weight:700;background:var(--cream)}
+.quiz-shell .game-result{padding:24px 0}
+.quiz-shell .game-result .score{font:700 clamp(2.5rem,7vw,4.5rem)/1.1 var(--display);color:var(--accent);margin:14px 0}
+[data-quiz-start],[data-restart]{margin:12px 0}
+[data-count]:empty{display:none}
+[data-utility] .card-grid{margin-top:20px}
+@media(max-width:760px){
+ .category-nav .nav-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0}
+ .category-nav .nav-inner a{padding:3px 4px;line-height:1.18}
+ .quiz-shell .game-question h2{font-size:clamp(1.9rem,8vw,2.7rem)}
+}
+@media(max-width:359px){
+ .category-nav .nav-inner a .nav-full{display:none}
+ .category-nav .nav-inner a .nav-short{display:inline}
+ .category-nav .nav-inner{flex-wrap:wrap;width:calc(100% - 32px)}
+}
