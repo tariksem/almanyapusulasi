@@ -28,3 +28,6 @@
  .category-nav .nav-inner a .nav-short{display:inline}
  .category-nav .nav-inner{flex-wrap:wrap;width:calc(100% - 32px)}
 }
+
+/* A sparse private pilot has real articles, never filler or fabricated events. */
+@media (min-width:761px){[data-pm-pilot="1"] .mix-break.pilot-two-slots{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}

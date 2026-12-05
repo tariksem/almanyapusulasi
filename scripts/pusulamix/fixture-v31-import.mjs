@@ -2,14 +2,16 @@
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {route,LOCALES} from './routes.mjs';
+import {validatePilotEvidence,pilotStatements,pilotDigest} from './pilot-evidence.mjs';
 const formats=JSON.parse(readFileSync(new URL('./formats.json',import.meta.url),'utf8'));
 const json=JSON.stringify;
 const digest=s=>createHash('sha256').update(json(s)).digest('hex');
 const key=s=>/^[a-z0-9][a-z0-9/-]*$/.test(s??'');
 const bilingual=o=>o&&LOCALES.every(l=>typeof o[l]==='string'&&o[l].trim());
 function need(ok,msg){if(!ok)throw new Error(msg);}
-export async function importV31Fixture(db,data){
+export async function importV31Fixture(db,data,{pilotEvidence=null}={}){
   need(data?.stories?.length&&data.stories.every(s=>s.prototype===true),'fixture only');
+  if(pilotEvidence!==null)validatePilotEvidence(data,pilotEvidence);
   // Explicit presentation allowlist. No title, teaser, blocks, question, option or answer duplication.
   const config={
     categories:data.categories.map(({id,number,bg,text,contrast,subs})=>({id,number,bg,text,contrast,subs:subs.map(s=>s.id)})),
@@ -31,14 +33,14 @@ export async function importV31Fixture(db,data){
   for(const [position,s] of data.stories.entries()){
     need(key(s.id)&&bilingual(s.title)&&bilingual(s.teaser)&&s.blocks.every(b=>bilingual(b.heading)&&bilingual(b.text)),'story data');
     need(key(s.art)&&Number.isSafeInteger(s.minutes)&&s.minutes>0,'story presentation');
-    const fmt=s.kind==='preference'?'personality':s.format, sid=s.id, rev=1;
+    const fmt=s.kind==='preference'?'personality':s.format, sid=s.id, rev=1,pilot=pilotEvidence?.[sid]??null;
     need(Object.hasOwn(formats,fmt),'format');
     const qset=s.questions??[];
     need((fmt==='quiz'||fmt==='personality')===Boolean(qset.length),'activity format');
     const hints={},optionOrder={};
     const stmts=[
       make('INSERT INTO story VALUES(?,?,?,?,?,?,?,?,?,?)',sid,'fixture:'+sid,s.category,s.sub,fmt,s.series??null,s.geo,'low',1,'tr-de'),
-      make('INSERT INTO story_revision VALUES(?,?,?,?,?,?,?)',sid,rev,digest(s),'fixture-v31',0,null,0)
+      make('INSERT INTO story_revision VALUES(?,?,?,?,?,?,?)',sid,rev,pilot?pilotDigest(s,pilot):digest(s),pilot?'private-pilot-v31':'fixture-v31',pilot?Math.floor(Date.parse(pilot.checkedAt)/1000):0,pilot?.expiresAt?Math.floor(Date.parse(pilot.expiresAt)/1000):null,0)
     ];
     for(const l of LOCALES){
       const path=route(l,'story',sid);
@@ -62,7 +64,8 @@ export async function importV31Fixture(db,data){
       }
       if(kind==='scored')stmts.push(make('INSERT INTO answer_key VALUES(?,?,?,?)',sid,rev,qid,q.correct));
     }
-    for(const art of arts)stmts.push(make('INSERT INTO media_usage VALUES(?,?,?,?,?,?,?,?,?)',sid,rev,art,'fixture:'+art,'pending',null,null,'Temsili görsel','Beispielbild'));
+    for(const art of arts)stmts.push(make('INSERT INTO media_usage VALUES(?,?,?,?,?,?,?,?,?)',sid,rev,art,pilot?'pusulamix/assets/image-'+pilot.asset.sha256.slice(0,16)+'.webp':'fixture:'+art,'pending',null,null,pilot?pilot.asset.alt.tr:'Temsili görsel',pilot?pilot.asset.alt.de:'Beispielbild'));
+    if(pilot)stmts.push(...pilotStatements(make,s,pilot,rev));
     stmts.push(make('INSERT INTO fixture_story_ui VALUES(?,?,?)',sid,rev,json({position,art:s.art,minutes:s.minutes,kind:s.kind??null,hints,optionOrder})));
     stmts.push(make('UPDATE story_revision SET sealed=1 WHERE story_id=? AND revision=?',sid,rev));
     stmts.push(make('INSERT INTO editorial_job(job_id,story_id,revision,role,state,idempotency_key,next_attempt) VALUES(?,?,?,?,?,?,?)','fixture-job-'+sid,sid,rev,'editor','queued','fixture-editor:'+sid+':1',0));
