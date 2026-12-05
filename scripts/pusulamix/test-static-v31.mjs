@@ -6,7 +6,7 @@ import {join,dirname} from 'node:path';
 import {createRepository} from './repository.mjs';
 import {openLocalTestDB,applyLocalMigrations} from './local-test-binding.mjs';
 import {importV31Fixture} from './fixture-v31-import.mjs';
-import {buildStaticFixture,formatCoverage,formatContract} from './static-v31.mjs';
+import {buildStaticFixture,formatCoverage,formatContract,selectCategoryLatest} from './static-v31.mjs';
 import {auditArtifact,sha256} from './artifact-guard.mjs';
 const bi=(tr,de)=>({tr,de});
 const sample={
@@ -95,4 +95,42 @@ test('guard rejects duplicate canonical and extra EN alternate, and comment-only
     base.replace('</head>','<link rel="alternate" hreflang="en" href="https://almanyapusulasi.de/en/pusulamix/"></head>'),
     base.replace('<head>','<head><!--').replace('</head>','--></head>')
   ]){const {root,allowlist}=await publicPair(t,{tr:html});await assert.rejects(auditArtifact(root,allowlist,{purpose:'verified-public-release'}),/canonical/);}
+});
+
+test('latest category selection is timestamp-descending, stable and at most ten',()=>{
+  const stories=Array.from({length:13},(_,i)=>({id:'s-'+String(i).padStart(2,'0'),category:'gundem'})).concat({id:'foreign',category:'other'});
+  const dates=new Map(stories.map(s=>[s.id,s.id==='foreign'?9999:Number(s.id.slice(2))]));
+  dates.set('s-11',12);
+  const latest=selectCategoryLatest(stories,'gundem',dates);
+  assert.deepEqual(latest.map(x=>x.id),['s-11','s-12','s-10','s-09','s-08','s-07','s-06','s-05','s-04','s-03']);
+  assert.equal(stories[0].id,'s-00');assert.deepEqual(selectCategoryLatest(stories,'empty',dates),[]);
+  assert.deepEqual(selectCategoryLatest(stories,'other',dates).map(s=>s.id),['foreign']);
+  assert.throws(()=>selectCategoryLatest(stories,'gundem',new Map()),/missing category order timestamp/);
+  assert.throws(()=>selectCategoryLatest([...stories,stories[0]],'gundem',dates),/duplicate/);
+});
+test('category only, exact ten newest native links, locale parity and zero/one control behavior',async t=>{
+  const {database,binding}=openLocalTestDB();applyLocalMigrations(database);t.after(()=>database.close());
+  const data=structuredClone(sample);
+  for(const [id,n] of [['other','02'],['empty','03']])data.categories.push({...structuredClone(data.categories[0]),id,number:n,tr:id,de:id,subs:[{...structuredClone(data.categories[0].subs[0]),id:id+'/de'}]});
+  data.stories=Array.from({length:13},(_,i)=>({...structuredClone(sample.stories[0]),id:'s-'+String(i).padStart(2,'0')})).concat({...structuredClone(sample.stories[0]),id:'single',category:'other',sub:'other/de'});
+  await importV31Fixture(binding,data);const snapshot=await createRepository(binding).readFixtureV31Preview();
+  // Synthetic authoritative creation timestamps, not fabricated publication dates.
+  for(const row of snapshot.stories){assert.equal(row.created_at,0);row.created_at=row.story_id==='single'?9999:Number(row.story_id.slice(2));}
+  const r=await buildStaticFixture(snapshot,template);t.after(()=>rm(r.parent,{recursive:true,force:true}));
+  const read=path=>readFile(join(r.output,path,'index.html'),'utf8');
+  for(const [lang,prefix,catPath,storyPath] of [['tr','','kategori','yazi'],['de','de/','rubrik','artikel']]){
+    const html=await read(prefix+'pusulamix/'+catPath+'/gundem'),slides=[...html.matchAll(/data-slider-slide data-slide-index="(\d+)" data-slide-story="([^"]+)" href="([^"]+)"/g)];
+    assert.equal(slides.length,10);
+    assert.deepEqual(slides.map(m=>m[2]),Array.from({length:10},(_,i)=>'s-'+String(12-i).padStart(2,'0')));
+    assert(slides.every((m,i)=>Number(m[1])===i&&m[3]==='/'+prefix+'pusulamix/'+storyPath+'/'+m[2]+'/'));
+    assert.equal([...html.matchAll(/data-slider-go="\d+"/g)].length,10);
+    assert(html.includes('data-slider-pause'));assert(html.indexOf('data-category-slider')<html.indexOf('class="filter-panel"'));
+    assert.equal([...html.matchAll(/data-card data-story=/g)].length,13);
+    const single=await read(prefix+'pusulamix/'+catPath+'/other');assert.equal([...single.matchAll(/data-slider-slide data-slide-index=/g)].length,1);assert(!single.includes('data-slider-next'));
+    const empty=await read(prefix+'pusulamix/'+catPath+'/empty');assert(!empty.includes('data-category-slider'));
+    const home=await read(prefix+'pusulamix');assert(!home.includes('data-category-slider'));
+    const series=await read(prefix+'pusulamix/'+(lang==='tr'?'seri':'serie')+'/brief');assert(!series.includes('data-category-slider'));
+  }
+  snapshot.stories.find(row=>row.locale==='de').created_at+=1;
+  await assert.rejects(buildStaticFixture(snapshot,template),/fixture time locale mismatch/);
 });

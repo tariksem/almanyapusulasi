@@ -10,7 +10,7 @@ ORDER BY next_attempt,job_id LIMIT 1) RETURNING job_id,story_id,revision,fencing
 WHERE job_id=? AND state='leased' AND owner=? AND fencing_token=? AND lease_until>? RETURNING job_id`,
   exhaust: `UPDATE editorial_job SET state='dead_letter',owner=NULL,lease_until=NULL
 WHERE role=? AND state='leased' AND lease_until<=? AND attempt>=3 RETURNING job_id`,
-  stories: `SELECT s.story_id,s.category_id,s.sub_id,s.format_id,s.series_id,s.geography,s.fixture,r.revision,r.digest,
+  stories: `SELECT s.story_id,s.category_id,s.sub_id,s.format_id,s.series_id,s.geography,s.fixture,r.revision,r.digest,r.created_at,
     l.locale,l.title,l.teaser,l.blocks_json,l.path
     FROM story s JOIN story_revision r USING(story_id) JOIN story_locale l USING(story_id,revision)
     WHERE s.fixture=1 AND r.sealed=1 AND r.revision=(SELECT max(x.revision) FROM story_revision x WHERE x.story_id=s.story_id)

@@ -57,7 +57,16 @@ export function extractTrustedDesign(template,data){
   }
   return {files,refs,css:add('mix','css',Buffer.from(css)),js:add('mix','js',readFileSync(new URL('./static-v31-client.js',import.meta.url)))};
 }
-export function renderStaticPage(data,page,design,layout,pilotReview=null){
+/** Category-local top 10. Pass authoritative publication timestamps from an
+ * already eligible public snapshot in the future; private rendering uses draft
+ * creation timestamps only. Never substitutes source dates or update times. */
+export function selectCategoryLatest(stories,categoryId,timeById){
+  const found=stories.filter(s=>s.category===categoryId);
+  need(new Set(found.map(s=>s.id)).size===found.length,'duplicate category story');
+  for(const s of found)need(Number.isSafeInteger(timeById.get(s.id))&&timeById.get(s.id)>=0,'missing category order timestamp');
+  return found.sort((a,b)=>timeById.get(b.id)-timeById.get(a.id)||(a.id<b.id?-1:a.id>b.id?1:0)).slice(0,10);
+}
+export function renderStaticPage(data,page,design,layout,pilotReview=null,fixtureTimeById=new Map()){
   const l=page.locale, tr=l==='tr',t=(a,b)=>enc(tr?a:b),x=o=>enc(o?.[l]);
   // Use real routes ending in /; assets use hashed root-relative paths. Only local HTTP preview, not file://.
   const a=(href,text,cls='')=>'<a'+(cls?' class="'+cls+'"':'')+' href="'+enc(href)+'">'+text+'</a>';
@@ -71,6 +80,11 @@ export function renderStaticPage(data,page,design,layout,pilotReview=null){
   const titles={search:bi('Ara','Suchen'),saved:bi('Kaydedilenler','Merkliste')};
   const linkTitle=(s)=>a(spath(s.id),x(s.title));
   const card=s=>'<article class="story-card" data-card data-story="'+enc(s.id)+'" data-sub="'+enc(s.sub)+'" data-format="'+enc(s.format)+'" data-geo="'+enc(s.geo)+'"><a class="card-media" aria-hidden="true" tabindex="-1" href="'+spath(s.id)+'">'+img(s)+'</a><div class="card-content">'+tag(s)+'<h3>'+linkTitle(s)+'</h3><p>'+x(s.teaser)+'</p>'+meta(s)+'</div></article>';
+  const categorySlider=ss=>{
+    if(!ss.length)return '';
+    const n=ss.length,heading=t('En yeni içerikler','Neueste Beiträge'),filterNote=pilotReview?t('Özel pilot taslakları','Private Pilotentwürfe'):t('Tasarım örnekleri','Designbeispiele');
+    return '<section class="pm-category-slider" data-category-slider aria-labelledby="latest-slider-heading"><div class="pm-slider-head"><div><h2 id="latest-slider-heading">'+heading+'</h2><p>'+filterNote+'</p></div><div class="pm-slider-status"'+(n>1?' data-enhanced hidden':'')+'><span data-slider-count aria-live="off">1 / '+n+'</span>'+(n>1?'<button type="button" class="pm-slider-toggle" data-slider-pause aria-label="'+t('Otomatik geçişi duraklat','Automatischen Wechsel pausieren')+'" aria-pressed="false" data-playing="true"></button>':'')+'</div></div><div class="pm-slider-stage" data-slider-stage>'+ss.map((s,i)=>'<a class="pm-slider-slide" data-slider-slide data-slide-index="'+i+'" data-slide-story="'+enc(s.id)+'" href="'+spath(s.id)+'">'+img(s,i===0?'eager':'lazy')+'<div class="pm-slider-copy">'+tag(s)+'<h3>'+x(s.title)+'</h3><p>'+x(s.teaser)+'</p><span class="pm-slider-read">'+t('İçeriği keşfet','Beitrag entdecken')+'</span></div></a>').join('')+(n>1?'<button type="button" class="pm-slider-arrow pm-slider-prev" data-slider-prev data-enhanced hidden aria-label="'+t('Önceki içerik','Vorheriger Beitrag')+'">‹</button><button type="button" class="pm-slider-arrow pm-slider-next" data-slider-next data-enhanced hidden aria-label="'+t('Sonraki içerik','Nächster Beitrag')+'">›</button>':'')+'</div>'+(n>1?'<div class="pm-slider-controls" data-enhanced hidden>'+ss.map((s,i)=>'<button type="button" data-slider-go="'+i+'" aria-label="'+t('İçerik','Beitrag')+' '+(i+1)+': '+x(s.title)+'"'+(i===0?' aria-current="true"':'')+'>'+(i+1)+'</button>').join('')+'</div>':'')+'</section>';
+  };
   const grid=ss=>'<div class="card-grid">'+ss.map(card).join('')+'</div>';
   const section=(title,body,sub='')=>'<section class="section"><div class="section-head"><div><h2>'+title+'</h2>'+(sub?'<p>'+sub+'</p>':'')+'</div></div>'+body+'</section>';
   const crumb=(items=[])=>'<nav class="breadcrumb" aria-label="'+t('İçerik yolu','Brotkrumennavigation')+'">'+a(home,'PusulaMix')+items.map(i=>'<span aria-hidden="true">›</span>'+(i.url?a(i.url,i.text):'<span aria-current="page">'+i.text+'</span>')).join('')+'</nav>';
@@ -102,6 +116,7 @@ export function renderStaticPage(data,page,design,layout,pilotReview=null){
     const ss=data.stories.filter(s=>(isCat?s.category:s.series)===page.id);
     body=crumb([{text:title}])+'<section class="category-hero"><div><div class="eyebrow">'+(isCat?t('Kategori','Kategorie'):t('İmza seri','Serie'))+'</div><h1>'+title+'</h1><p>'+desc+'</p></div>'+(isCat?'<span class="cat-num" aria-hidden="true">'+enc(c.number)+'</span>':'')+'</section>';
     if(isCat&&ss.length){
+      body+=categorySlider(selectCategoryLatest(data.stories,page.id,fixtureTimeById));
       const select=(key,label,values)=>'<label>'+label+'<select data-filter="'+key+'"><option value="">'+t('Tümü','Alle')+'</option>'+values.map(([id,text])=>'<option value="'+enc(id)+'">'+text+'</option>').join('')+'</select></label>';
       body+='<details class="filter-panel" data-enhanced hidden><summary>'+t('Filtrele','Filtern')+'</summary><div class="filters">'+select('sub',t('Alt kategori','Unterkategorie'),c.subs.filter(sc=>ss.some(s=>s.sub===sc.id)).map(sc=>[sc.id,x(sc)]))+select('format',t('Format','Format'),[...new Set(ss.map(s=>s.format))].map(id=>[id,x(data.formats[id])]))+select('geo',t('Bölge','Region'),[...new Set(ss.map(s=>s.geo))].map(id=>[id,x(data.geo[id])]))+'<label>'+t('Sıralama','Sortierung')+'<select data-sort><option value="editorial">'+t('Editör seçkisi','Redaktionell')+'</option><option value="alpha">'+t('Başlığa göre','Nach Titel')+'</option></select></label><button class="chip" type="button" data-reset-filters>'+t('Temizle','Zurücksetzen')+'</button></div></details>';
     }
@@ -136,10 +151,13 @@ export async function buildStaticFixture(snapshot,template,{layout,occupied=[],p
   const selected=chooseLayout(data,layout),design=extractTrustedDesign(template,data);
   if(pilotReview)for(const s of data.stories){const path=design.refs.get(s.art)?.slice(1);need(path&&design.files.has(path)&&sha256(design.files.get(path))===pilotReview[s.id].asset.sha256,'pilot media bytes differ');}
   const revisions=new Map(snapshot.stories.filter(r=>r.locale==='tr').map(r=>[r.story_id,r.revision]));
+  const fixtureTimeById=new Map(snapshot.stories.filter(r=>r.locale==='tr').map(r=>[r.story_id,r.created_at]));
+  for(const r of snapshot.stories)need(fixtureTimeById.get(r.story_id)===r.created_at,'fixture time locale mismatch');
+
   const parent=await mkdtemp(join(tmpdir(),'pusulamix-ssg-private-')),output=join(parent,'artifact');
   await mkdir(output);
   const all=new Map(design.files);
-  for(const page of pages)all.set(page.path.slice(1)+'index.html',Buffer.from(renderStaticPage(data,{...page,revision:revisions.get(page.id)},design,selected,pilotReview)));
+  for(const page of pages)all.set(page.path.slice(1)+'index.html',Buffer.from(renderStaticPage(data,{...page,revision:revisions.get(page.id)},design,selected,pilotReview,fixtureTimeById)));
   const allowlist={purpose:'private-fixture',files:[...all].map(([path,bytes])=>({path,sha256:sha256(bytes),fixture:true}))};
   for(const [rel,bytes] of all){
     const target=join(output,rel);await mkdir(posix.dirname(target),{recursive:true});await writeFile(target,bytes,{flag:'wx'});

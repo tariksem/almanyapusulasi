@@ -26,6 +26,44 @@
     const n=cards.filter(c=>!c.hidden).length,count=$('[data-count]');if(count)count.textContent=t(n+' örnek içerik',n+' Beispielbeiträge');
   }
   search?.addEventListener('input',filterCards);filters.forEach(f=>f.addEventListener('change',filterCards));sort?.addEventListener('change',filterCards);$('[data-reset-filters]')?.addEventListener('click',()=>{filters.forEach(f=>f.value='');if(sort)sort.value='editorial';filterCards();});
+  // Main category only. Native anchors stay in the document; without JS all
+  // latest articles remain readable. The slider is independent of grid filters.
+  for(const slider of $$('[data-category-slider]')){
+    const slides=$$('[data-slider-slide]',slider),dots=$$('[data-slider-go]',slider);
+    if(slides.length<2)continue;
+    const stage=$('[data-slider-stage]',slider),count=$('[data-slider-count]',slider),pause=$('[data-slider-pause]',slider);
+    const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+    let index=0,playing=!reduced.matches,hover=false,focus=false,touch=null,preference=reduced.matches;
+    const setPlaying=value=>{playing=value;pause.dataset.playing=String(value);pause.setAttribute('aria-label',value?t('Otomatik geçişi duraklat','Automatischen Wechsel pausieren'):t('Otomatik geçişi başlat','Automatischen Wechsel starten'));pause.setAttribute('aria-pressed',String(!value));};
+    const show=(i,manual=false)=>{
+      index=(i+slides.length)%slides.length;
+      slides.forEach((s,n)=>s.hidden=n!==index);
+      dots.forEach((d,n)=>{if(n===index)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current');});
+      count.setAttribute('aria-live',manual?'polite':'off');count.textContent=(index+1)+' / '+slides.length;
+    };
+    const manual=i=>{
+      const active=document.activeElement,wasLink=slides[index].contains(active);
+      setPlaying(false);show(i,true);
+      if(wasLink)slides[index].focus({preventScroll:true});
+    };
+    stage.classList.add('pm-slider-ready');setPlaying(playing);show(0);
+    $('[data-slider-prev]',slider).addEventListener('click',()=>manual(index-1));
+    $('[data-slider-next]',slider).addEventListener('click',()=>manual(index+1));
+    dots.forEach((d,i)=>d.addEventListener('click',()=>manual(i)));
+    pause.addEventListener('click',()=>setPlaying(!playing));
+    slider.addEventListener('mouseenter',()=>hover=true);slider.addEventListener('mouseleave',()=>hover=false);
+    slider.addEventListener('focusin',()=>focus=true);slider.addEventListener('focusout',e=>{if(!slider.contains(e.relatedTarget))focus=false;});
+    slider.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();manual(index+(e.key==='ArrowRight'?1:-1));}});
+    stage.addEventListener('touchstart',e=>{const p=e.changedTouches[0];touch=p?{x:p.clientX,y:p.clientY}:null;},{passive:true});
+    stage.addEventListener('touchend',e=>{if(!touch)return;const p=e.changedTouches[0],dx=p.clientX-touch.x,dy=p.clientY-touch.y;touch=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3)manual(index+(dx<0?1:-1));},{passive:true});
+    stage.addEventListener('touchcancel',()=>touch=null,{passive:true});
+    // Detached single-file preview routes must not keep timers alive.
+    const timer=setInterval(()=>{
+      if(!slider.isConnected){clearInterval(timer);return;}
+      if(reduced.matches!==preference){preference=reduced.matches;if(preference)setPlaying(false);}
+      if(playing&&!hover&&!focus&&!slider.hidden&&!document.hidden)show(index+1);
+    },6000);
+  }
   const quiz=$('[data-quiz]');if(!quiz)return;
   const key='quiz-'+quiz.dataset.quiz+'-'+quiz.dataset.revision;
   const questions=$$('[data-question]',quiz),start=$('[data-quiz-start]',quiz),result=$('[data-result]',quiz),cover=$('.quiz-cover',quiz);
