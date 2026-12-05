@@ -87,6 +87,12 @@ async function openDisclosure(locator){
 async function clickRefStep(page,id){
  await openDisclosure(page.locator('.ref-route-details'));
  await page.locator('[data-ref-step="'+id+'"]').click();
+ // Hash navigation dispatches asynchronously. Wait for actual activation and
+ // the mobile disclosure to close before another test opens it.
+ await page.waitForFunction(step=>{
+  const link=document.querySelector('[data-ref-step="'+step+'"]'),panel=document.querySelector('[data-ref-panel="'+step+'"]'),details=document.querySelector('.ref-route-details');
+  return location.hash===link?.hash&&link?.getAttribute('aria-current')==='step'&&panel?.hidden===false&&(!details||matchMedia('(min-width: 1024px)').matches||!details.open);
+ },id);
 }
 async function clickUnitStart(page,unit){
  if(unit.data)await clickRefStep(page,unit.steps[0]);
