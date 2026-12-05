@@ -18,7 +18,19 @@ for(const route of turkishOnlyRoutes){
   assert.ok(sourceInventory.has(route),'Turkish-only route is missing from the Turkish sitemap: '+route);
   assert.ok(!publishedRouteSet.has(route),'Turkish-only route appears in the translation catalog: '+route);
 }
-const expected=sourcePaths({translationsOnly:true}).filter(path=>path!=='/'&&!curated.has(routeFromPath(path))).map(routeFromPath).sort();
+const newsCatalog=JSON.parse(fs.readFileSync('data/news-languages.json','utf8'));
+const editorial=JSON.parse(fs.readFileSync('data/news-editorial.json','utf8')).items;
+const asOf=process.env.NEWS_AS_OF||new Date().toISOString().slice(0,10);
+const expectedRoutes=new Set(sourcePaths({translationsOnly:true}).filter(path=>path!=='/'&&!curated.has(routeFromPath(path))).map(routeFromPath));
+// Non-featured legacy news can remain directly accessible and still requires
+// every existing translation to pass the full structural/content checks.
+for(const [slug,story] of Object.entries(newsCatalog.items)){
+  const route='haberler/'+slug,entry=editorial[slug];
+  if(story.format!=='catalog'||curated.has(route)||!entry||!fs.existsSync(route+'/index.html'))continue;
+  const excluded=entry.state!=='published'||(entry.expiresOn&&entry.expiresOn<asOf)||(entry.reviewBy&&entry.reviewBy<asOf);
+  if(excluded)expectedRoutes.add(route);
+}
+const expected=[...expectedRoutes].sort();
 const actual=Object.keys(pages).sort();
 assert.deepEqual(actual,expected,'Bulk catalog must exactly cover the source inventory left after curated translations');
 assert.equal(actual.length,185-require('./news-retirements.js').routes.length-catalog.promotedNewsRoutes.length,'The verified backlog changed; review inventory instead of silently changing the denominator');
@@ -43,7 +55,7 @@ const sourceLikelyTurkish=value=>/[çğıİşÇĞŞ]/.test(String(value))||suspi
 const digits=value=>(String(value).match(/\d+/g)||[]).sort();
 
 // Only the news archive and explicitly source-reviewed corrections are dynamic.
-const newsCatalog=JSON.parse(fs.readFileSync('data/news-languages.json','utf8'));
+
 const revisedNews=new Set([...Object.keys(newsCatalog.revisions||{}),...Object.entries(newsCatalog.items).filter(([,v])=>v.format==='catalog').map(([k])=>k)].map(slug=>'haberler/'+slug));
 const legacyMetadata={};
 for(const story of Object.values(newsCatalog.items).filter(v=>v.format==='catalog'))for(const field of ['title','description','category']){
