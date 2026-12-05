@@ -1,0 +1,3558 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-07",
+  "title": {
+    "tr": "Günler, saatler ve randevular",
+    "en": "Days, times and appointments",
+    "de": "Tage, Uhrzeiten und Termine"
+  },
+  "goal": {
+    "tr": "Haftanın günlerini ve tam/buçuk saatleri anlayın; am ve um ile gün ve saat belirtin, Sie ile randevu isteyin ve kesinleşen zamanı doğrulayın.",
+    "en": "Understand weekdays and full/half hours; use am and um, request appointments with Sie and confirm the final time.",
+    "de": "Verstehen Sie Wochentage sowie volle und halbe Stunden, verwenden Sie am und um, bitten Sie mit Sie um Termine und bestätigen Sie die Uhrzeit."
+  },
+  "shortGoal": {
+    "tr": "Gün ve saat söyleyip randevu alın.",
+    "en": "State days and times and book an appointment.",
+    "de": "Tage und Uhrzeiten nennen und Termine vereinbaren."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Günleri ve tarihleri konuşun",
+        "en": "Talk about days",
+        "de": "Wochentage nennen"
+      },
+      "goal": {
+        "tr": "Günü ve randevu gününü am ile söyleyin.",
+        "en": "Name days and appointment days with am.",
+        "de": "Nennen Sie Wochentage und Termine mit am."
+      },
+      "minutes": 30,
+      "firstWin": "Ich habe am Dienstag einen Termin.",
+      "firstWinMeaning": {
+        "tr": "Salı günü bir randevum var.",
+        "en": "I have an appointment on Tuesday.",
+        "de": "Mein Termin ist am Dienstag."
+      },
+      "recall": [
+        {
+          "tr": "A1-06: Ich arbeite als … ile bir meslek söyleyin.",
+          "en": "A1-06: name a job using Ich arbeite als …",
+          "de": "A1-06: Nennen Sie einen Beruf mit Ich arbeite als …"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "tage",
+          "title": {
+            "tr": "Haftanın günleri",
+            "en": "Days of the week",
+            "de": "Wochentage"
+          },
+          "goal": {
+            "tr": "Günlerin adını tanıyın.",
+            "en": "Recognise weekdays.",
+            "de": "Erkennen Sie die Wochentage."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Montag — pazartesi",
+              "en": "Montag — Monday",
+              "de": "Montag"
+            },
+            {
+              "tr": "Dienstag — salı",
+              "en": "Dienstag — Tuesday",
+              "de": "Dienstag"
+            },
+            {
+              "tr": "Mittwoch — çarşamba",
+              "en": "Mittwoch — Wednesday",
+              "de": "Mittwoch"
+            }
+          ],
+          "example": "Heute ist Montag.",
+          "exampleMeaning": {
+            "tr": "Bugün pazartesi.",
+            "en": "Today is Monday.",
+            "de": "Heute: Montag."
+          },
+          "rule": {
+            "tr": "Almancada gün adları büyük harfle yazılır: Montag, Dienstag, Mittwoch.",
+            "en": "German weekday names start with a capital letter.",
+            "de": "Wochentage schreibt man groß."
+          },
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "am",
+          "title": {
+            "tr": "Gün için am",
+            "en": "Use am for a day",
+            "de": "am + Wochentag"
+          },
+          "goal": {
+            "tr": "Randevunun gününü söyleyin.",
+            "en": "Say the appointment day.",
+            "de": "Nennen Sie den Termintag."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "Freitag — cuma",
+              "en": "Freitag — Friday",
+              "de": "Freitag"
+            },
+            {
+              "tr": "am — gün için edat",
+              "en": "am — on (a day)",
+              "de": "am"
+            },
+            {
+              "tr": "Zeit — vakit",
+              "en": "Zeit — time",
+              "de": "Zeit"
+            }
+          ],
+          "example": "Am Freitag habe ich Zeit.",
+          "exampleMeaning": {
+            "tr": "Cuma günü vaktim var.",
+            "en": "I have time on Friday.",
+            "de": "Freitag passt mir."
+          },
+          "rule": {
+            "tr": "am + gün; zaman ifadesi başta ise fiil ikinci sırada: Am Freitag habe ich Zeit.",
+            "en": "Use am + day. When time comes first the verb is second.",
+            "de": "am + Tag; steht die Zeit zuerst, folgt das finite Verb."
+          },
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "kalender",
+          "title": {
+            "tr": "Leyla’nın takvimi",
+            "en": "Leyla’s calendar",
+            "de": "Leylas Kalender"
+          },
+          "goal": {
+            "tr": "Gün ve saat bilgisini ayırın.",
+            "en": "Distinguish day and time.",
+            "de": "Unterscheiden Sie Tag und Uhrzeit."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Kalender / die Kalender — takvim",
+              "en": "der Kalender / die Kalender — calendar",
+              "de": "der Kalender / die Kalender"
+            },
+            {
+              "tr": "die Uhrzeit / die Uhrzeiten — saat bilgisi",
+              "en": "die Uhrzeit / die Uhrzeiten — time of day",
+              "de": "die Uhrzeit / die Uhrzeiten"
+            },
+            {
+              "tr": "der Arzttermin / die Arzttermine — doktor randevusu",
+              "en": "der Arzttermin / die Arzttermine — doctor’s appointment",
+              "de": "der Arzttermin / die Arzttermine"
+            }
+          ],
+          "example": "Leyla hat am Dienstag einen Arzttermin.",
+          "exampleMeaning": {
+            "tr": "Leyla’nın salı bir doktor randevusu var.",
+            "en": "Leyla has a doctor’s appointment on Tuesday.",
+            "de": "Leylas Arzttermin ist am Dienstag."
+          },
+          "rule": {
+            "tr": "Önce am, sonra um ifadelerini dinleyin.",
+            "en": "Listen for am and then um.",
+            "de": "Achten Sie auf am und dann auf um."
+          },
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ],
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Heute ist Montag.",
+          "Morgen ist Dienstag."
+        ],
+        [
+          "Ich habe am Freitag Zeit.",
+          "Am Freitag habe ich Zeit."
+        ]
+      ],
+      "explanation": {
+        "tr": "am gün, um saat bildirir; bugün için heute, yarın için morgen.",
+        "en": "am indicates the day, um the time; heute today, morgen tomorrow.",
+        "de": "am bezeichnet den Tag, um die Uhrzeit; heute und morgen nennen den relativen Tag."
+      },
+      "why": {
+        "tr": "Randevuyu yanlış güne yazmamak için gün ve saati birlikte not edin.",
+        "en": "Record the day and time together to avoid mistakes.",
+        "de": "Notieren Sie Tag und Uhrzeit zusammen."
+      },
+      "pitfalls": {
+        "tr": "in Dienstag ✗; am Dienstag ✓.",
+        "en": "Say am Dienstag, not in Dienstag.",
+        "de": "Es heißt am Dienstag, nicht in Dienstag."
+      },
+      "culture": {
+        "tr": "Takvimde haftanın günlerini Almanca göstererek pratik yapın.",
+        "en": "Practise with German weekday names in a calendar.",
+        "de": "Üben Sie mit deutschen Wochentagen im Kalender."
+      },
+      "pronunciation": {
+        "words": [
+          "Dienstag",
+          "Kalender",
+          "Uhrzeit"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "Dienstag sonunda g k gibi duyulur; Uhr uzun u ile söylenir.",
+          "en": "Final g in Dienstag sounds like k; Uhr has a long u.",
+          "de": "Das g am Ende von Dienstag klingt wie k; Uhr hat langes u."
+        }
+      },
+      "vocab": [
+        {
+          "de": "Montag",
+          "tr": "pazartesi",
+          "en": "Monday"
+        },
+        {
+          "de": "Dienstag",
+          "tr": "salı",
+          "en": "Tuesday"
+        },
+        {
+          "de": "Mittwoch",
+          "tr": "çarşamba",
+          "en": "Wednesday"
+        },
+        {
+          "de": "Freitag",
+          "tr": "cuma",
+          "en": "Friday"
+        },
+        {
+          "de": "am",
+          "tr": "gün için edat",
+          "en": "on (a day)"
+        },
+        {
+          "de": "Zeit",
+          "tr": "vakit",
+          "en": "time"
+        },
+        {
+          "de": "der Kalender / die Kalender",
+          "tr": "takvim",
+          "en": "calendar"
+        },
+        {
+          "de": "die Uhrzeit / die Uhrzeiten",
+          "tr": "saat bilgisi",
+          "en": "time of day"
+        },
+        {
+          "de": "der Arzttermin / die Arzttermine",
+          "tr": "doktor randevusu",
+          "en": "doctor’s appointment"
+        },
+        {
+          "de": "Sonntag",
+          "tr": "pazar",
+          "en": "Sunday"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Gün adlarını ve am kalıbını kullandım.",
+          "en": "I used weekdays and am.",
+          "de": "Ich habe Wochentage und am verwendet."
+        },
+        {
+          "tr": "Kayıttan gün ve saati buldum.",
+          "en": "I found day and time in the audio.",
+          "de": "Ich habe Tag und Uhrzeit im Hörtext gefunden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Pazartesiden sonraki gün hangisi?",
+            "en": "Which day follows Monday?",
+            "de": "Welcher Tag folgt auf Montag?"
+          },
+          "answer": "Dienstag",
+          "feedback": {
+            "tr": "Montag → Dienstag → Mittwoch.",
+            "en": "Monday → Tuesday → Wednesday.",
+            "de": "Montag → Dienstag → Mittwoch."
+          },
+          "errorTag": "days",
+          "options": [
+            "Mittwoch",
+            "Dienstag",
+            "Freitag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e02",
+          "type": "pairs",
+          "prompt": {
+            "tr": "Pazartesiyle başlayan takvimde günleri sırayla eşleştirin.",
+            "en": "Match days in a Monday-first calendar.",
+            "de": "Ordnen Sie die Tage einer Woche mit Montag als erstem Tag zu."
+          },
+          "answer": [
+            "Montag",
+            "Mittwoch",
+            "Freitag"
+          ],
+          "feedback": {
+            "tr": "Montag = pazartesi, Mittwoch = çarşamba, Freitag = cuma.",
+            "en": "Montag = Monday, Mittwoch = Wednesday, Freitag = Friday.",
+            "de": "Das ist die Reihenfolge der genannten Tage."
+          },
+          "errorTag": "days",
+          "options": [
+            "Mittwoch",
+            "Montag",
+            "Freitag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "pairs": [
+            {
+              "tr": "1. gün",
+              "en": "Day 1",
+              "de": "1. Wochentag"
+            },
+            {
+              "tr": "3. gün",
+              "en": "Day 3",
+              "de": "3. Wochentag"
+            },
+            {
+              "tr": "5. gün",
+              "en": "Day 5",
+              "de": "5. Wochentag"
+            }
+          ]
+        },
+        {
+          "id": "l01-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Salı günü: … Dienstag.",
+            "en": "On Tuesday: … Dienstag.",
+            "de": "Ergänzen Sie: … Dienstag."
+          },
+          "answer": [
+            "am"
+          ],
+          "feedback": {
+            "tr": "Günlerle am kullanılır.",
+            "en": "Use am with days.",
+            "de": "Bei Wochentagen steht am."
+          },
+          "errorTag": "am"
+        },
+        {
+          "id": "l01-e04",
+          "type": "order",
+          "prompt": {
+            "tr": "Cuma günü vaktim var. Sıralayın.",
+            "en": "Build: I have time on Friday.",
+            "de": "Bilden Sie den Satz mit Zeitangabe zuerst."
+          },
+          "answer": "Am Freitag habe ich Zeit.",
+          "feedback": {
+            "tr": "Am Freitag ilk öge; habe ikinci öge.",
+            "en": "Am Freitag first, habe second.",
+            "de": "Am Freitag ist das erste Satzglied, habe folgt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "Freitag",
+            "Zeit.",
+            "Am",
+            "habe"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Leyla’nın randevusu hangi gün?",
+            "en": "Which day is Leyla’s appointment?",
+            "de": "An welchem Tag hat Leyla ihren Termin?"
+          },
+          "answer": "am Dienstag",
+          "feedback": {
+            "tr": "Kayıt am Dienstag diyor.",
+            "en": "The recording says am Dienstag.",
+            "de": "Im Hörtext: am Dienstag."
+          },
+          "errorTag": "listening",
+          "options": [
+            "am Montag",
+            "am Dienstag",
+            "am Donnerstag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Randevu saat kaçta?",
+            "en": "What time is the appointment?",
+            "de": "Um wie viel Uhr ist der Termin?"
+          },
+          "answer": "14 Uhr",
+          "feedback": {
+            "tr": "Kayıt um 14 Uhr diyor.",
+            "en": "The recording says um 14 Uhr.",
+            "de": "Im Hörtext: um 14 Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "14 Uhr",
+            "16 Uhr",
+            "9 Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Leyla saati nereye yazıyor?",
+            "en": "Where does Leyla enter the time?",
+            "de": "Wo trägt Leyla die Uhrzeit ein?"
+          },
+          "answer": "in den Kalender",
+          "feedback": {
+            "tr": "Kalender, takvim demektir.",
+            "en": "Kalender means calendar.",
+            "de": "Sie trägt die Uhrzeit in ihren Kalender ein."
+          },
+          "errorTag": "listening",
+          "options": [
+            "in den Kalender",
+            "auf ein Ticket",
+            "in ein Buch"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal iki randevuyu Almanca gün ve saatle not edin; ikisini de sesli okuyun.",
+        "en": "Note two fictional appointments in German with day and time; read them aloud.",
+        "de": "Notieren Sie zwei erfundene Termine mit Tag und Uhrzeit und lesen Sie sie laut vor."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Saat kaçta?",
+        "en": "What time?",
+        "de": "Um wie viel Uhr?"
+      },
+      "goal": {
+        "tr": "Tam ve buçuk saatleri anlayın.",
+        "en": "Understand full and half hours.",
+        "de": "Verstehen Sie volle und halbe Stunden."
+      },
+      "minutes": 30,
+      "firstWin": "Der Kurs beginnt um halb zehn.",
+      "firstWinMeaning": {
+        "tr": "Kurs dokuz buçukta başlıyor.",
+        "en": "Class starts at half past nine.",
+        "de": "Der Kurs beginnt um 9:30 Uhr."
+      },
+      "recall": [
+        {
+          "tr": "Bir randevu gününü am ile söyleyin.",
+          "en": "Say an appointment day with am.",
+          "de": "Nennen Sie einen Termintag mit am."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "voll",
+          "title": {
+            "tr": "Tam saat ve um",
+            "en": "Full hours with um",
+            "de": "Volle Stunden mit um"
+          },
+          "goal": {
+            "tr": "Saati um ile belirtin.",
+            "en": "State a time using um.",
+            "de": "Nennen Sie die Uhrzeit mit um."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Uhr / die Uhren — saat",
+              "en": "die Uhr / die Uhren — clock",
+              "de": "die Uhr / die Uhren"
+            },
+            {
+              "tr": "neun — dokuz",
+              "en": "neun — nine",
+              "de": "neun"
+            },
+            {
+              "tr": "vierzehn — on dört",
+              "en": "vierzehn — fourteen",
+              "de": "vierzehn"
+            }
+          ],
+          "example": "Der Kurs beginnt um neun Uhr.",
+          "exampleMeaning": {
+            "tr": "Kurs saat dokuzda başlıyor.",
+            "en": "Class starts at nine.",
+            "de": "Der Kursstart ist um 9 Uhr."
+          },
+          "rule": {
+            "tr": "um + saat; Uhr saat birimini belirtir.",
+            "en": "Use um + time; Uhr marks the hour.",
+            "de": "um + Uhrzeit; Uhr bezeichnet die Stunde."
+          },
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "halb",
+          "title": {
+            "tr": "Almanca buçuk saat",
+            "en": "German half hours",
+            "de": "Halbe Stunden"
+          },
+          "goal": {
+            "tr": "halb ile bir sonraki saati ilişkilendirin.",
+            "en": "Relate halb to the next hour.",
+            "de": "Beziehen Sie halb auf die nächste Stunde."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "halb — buçuk (sonraki saat)",
+              "en": "halb — half (before next hour)",
+              "de": "halb"
+            },
+            {
+              "tr": "acht — sekiz",
+              "en": "acht — eight",
+              "de": "acht"
+            },
+            {
+              "tr": "zehn — on",
+              "en": "zehn — ten",
+              "de": "zehn"
+            }
+          ],
+          "example": "Es ist halb zehn.",
+          "exampleMeaning": {
+            "tr": "Saat dokuz buçuk.",
+            "en": "It is half past nine.",
+            "de": "Es ist 9:30 Uhr."
+          },
+          "rule": {
+            "tr": "halb zehn = 9:30; bir sonraki tam saate yarım saat var.",
+            "en": "halb zehn = 9:30; half an hour before ten.",
+            "de": "halb zehn = 9:30; eine halbe Stunde vor zehn."
+          },
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "kurs",
+          "title": {
+            "tr": "Kurs kaydını dinleyin",
+            "en": "Listen to the class recording",
+            "de": "Den Kurstext hören"
+          },
+          "goal": {
+            "tr": "Başlama ve varış saatlerini ayırın.",
+            "en": "Distinguish arrival and start times.",
+            "de": "Unterscheiden Sie Ankunft und Beginn."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Deutschkurs / die Deutschkurse — Almanca kursu",
+              "en": "der Deutschkurs / die Deutschkurse — German course",
+              "de": "der Deutschkurs / die Deutschkurse"
+            },
+            {
+              "tr": "beginnen — başlamak",
+              "en": "beginnen — to begin",
+              "de": "beginnen"
+            },
+            {
+              "tr": "ankommen — varmak",
+              "en": "ankommen — to arrive",
+              "de": "ankommen"
+            }
+          ],
+          "example": "Jonas kommt um neun Uhr an.",
+          "exampleMeaning": {
+            "tr": "Jonas saat dokuzda varıyor.",
+            "en": "Jonas arrives at nine.",
+            "de": "Jonas ist um neun Uhr da."
+          },
+          "rule": {
+            "tr": "beginnt başlangıç, kommt … an varış demektir.",
+            "en": "beginnt means starts; kommt … an means arrives.",
+            "de": "beginnt bezeichnet den Start, kommt … an die Ankunft."
+          },
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ],
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Wie spät ist es?",
+          "Es ist halb zehn."
+        ],
+        [
+          "Um wie viel Uhr beginnt der Kurs?",
+          "Um neun Uhr."
+        ]
+      ],
+      "explanation": {
+        "tr": "Saat sorarken Wie spät ist es?, bir etkinliğin saatini sorarken Um wie viel Uhr? kullanın.",
+        "en": "Ask Wie spät ist es? for the current time; Um wie viel Uhr? for an event.",
+        "de": "Wie spät ist es? fragt nach der aktuellen Zeit; Um wie viel Uhr? nach dem Zeitpunkt."
+      },
+      "why": {
+        "tr": "Duyduğunuz buçuk ifadelerini sayısal saate dönüştürün.",
+        "en": "Convert spoken half hours to digital times.",
+        "de": "Wandeln Sie halbe Stunden in digitale Zeiten um."
+      },
+      "pitfalls": {
+        "tr": "halb zehn, 10:30 değil 9:30 demektir.",
+        "en": "halb zehn means 9:30, not 10:30.",
+        "de": "halb zehn heißt 9:30, nicht 10:30."
+      },
+      "culture": {
+        "tr": "Resmî saatlerde 24 saatlik format kullanmak belirsizliği azaltabilir.",
+        "en": "A 24-hour time can avoid ambiguity for appointments.",
+        "de": "Eine 24-Stunden-Angabe kann Missverständnisse vermeiden."
+      },
+      "pronunciation": {
+        "words": [
+          "Mittwoch",
+          "halb",
+          "zehn"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "halb kelimesinin sonundaki b p gibi, zehn uzun e ile duyulur.",
+          "en": "Final b in halb sounds like p; zehn has a long e.",
+          "de": "Das b in halb klingt wie p; zehn hat ein langes e."
+        }
+      },
+      "vocab": [
+        {
+          "de": "die Uhr / die Uhren",
+          "tr": "saat",
+          "en": "clock"
+        },
+        {
+          "de": "neun",
+          "tr": "dokuz",
+          "en": "nine"
+        },
+        {
+          "de": "vierzehn",
+          "tr": "on dört",
+          "en": "fourteen"
+        },
+        {
+          "de": "halb",
+          "tr": "buçuk (sonraki saat)",
+          "en": "half (before next hour)"
+        },
+        {
+          "de": "acht",
+          "tr": "sekiz",
+          "en": "eight"
+        },
+        {
+          "de": "zehn",
+          "tr": "on",
+          "en": "ten"
+        },
+        {
+          "de": "der Deutschkurs / die Deutschkurse",
+          "tr": "Almanca kursu",
+          "en": "German course"
+        },
+        {
+          "de": "beginnen",
+          "tr": "başlamak",
+          "en": "to begin"
+        },
+        {
+          "de": "ankommen",
+          "tr": "varmak",
+          "en": "to arrive"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "halb zehn ifadesini 9:30 olarak anladım.",
+          "en": "I understood halb zehn as 9:30.",
+          "de": "Ich habe halb zehn als 9:30 verstanden."
+        },
+        {
+          "tr": "Başlama ve varış zamanını ayırdım.",
+          "en": "I distinguished the start and arrival.",
+          "de": "Ich habe Beginn und Ankunft unterschieden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Saat sekizde: … acht Uhr.",
+            "en": "At eight: … acht Uhr.",
+            "de": "Ergänzen Sie: … acht Uhr."
+          },
+          "answer": [
+            "um"
+          ],
+          "feedback": {
+            "tr": "Saat için um kullanılır.",
+            "en": "Use um for a time.",
+            "de": "Für die Uhrzeit steht um."
+          },
+          "errorTag": "um"
+        },
+        {
+          "id": "l02-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "14:00 için doğru ifade?",
+            "en": "Which expresses 14:00?",
+            "de": "Welche Angabe bedeutet 14:00?"
+          },
+          "answer": "um vierzehn Uhr",
+          "feedback": {
+            "tr": "14 = vierzehn.",
+            "en": "14 is vierzehn.",
+            "de": "14 heißt vierzehn."
+          },
+          "errorTag": "clock",
+          "options": [
+            "um vierzehn Uhr",
+            "um vier Uhr",
+            "um vierzig Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "halb acht kaçtır?",
+            "en": "What time is halb acht?",
+            "de": "Wie viel Uhr ist halb acht?"
+          },
+          "answer": "7:30",
+          "feedback": {
+            "tr": "halb acht, sekize yarım saat kala.",
+            "en": "halb acht means half an hour before eight.",
+            "de": "halb acht bedeutet eine halbe Stunde vor acht."
+          },
+          "errorTag": "halb",
+          "options": [
+            "8:30",
+            "7:30",
+            "8:00"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e04",
+          "type": "pairs",
+          "prompt": {
+            "tr": "Saatleri eşleştirin.",
+            "en": "Match the times.",
+            "de": "Ordnen Sie die Uhrzeiten zu."
+          },
+          "answer": [
+            "halb neun",
+            "halb zehn",
+            "halb elf"
+          ],
+          "feedback": {
+            "tr": "Bir sonraki saat söylenir: halb neun = 8:30.",
+            "en": "Name the next hour: halb neun = 8:30.",
+            "de": "Man nennt die folgende Stunde: halb neun = 8:30."
+          },
+          "errorTag": "halb",
+          "options": [
+            "halb neun",
+            "halb elf",
+            "halb zehn"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "pairs": [
+            {
+              "tr": "8:30",
+              "en": "8:30",
+              "de": "8:30"
+            },
+            {
+              "tr": "9:30",
+              "en": "9:30",
+              "de": "9:30"
+            },
+            {
+              "tr": "10:30",
+              "en": "10:30",
+              "de": "10:30"
+            }
+          ]
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kurs hangi gün?",
+            "en": "Which day is the class?",
+            "de": "An welchem Tag ist der Kurs?"
+          },
+          "answer": "am Mittwoch",
+          "feedback": {
+            "tr": "Kayıt am Mittwoch diyor.",
+            "en": "The recording says am Mittwoch.",
+            "de": "Der Hörtext nennt Mittwoch."
+          },
+          "errorTag": "listening",
+          "options": [
+            "am Mittwoch",
+            "am Montag",
+            "am Freitag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kurs ne zaman başlıyor?",
+            "en": "When does class begin?",
+            "de": "Wann beginnt der Kurs?"
+          },
+          "answer": "9:30",
+          "feedback": {
+            "tr": "halb zehn = 9:30.",
+            "en": "halb zehn = 9:30.",
+            "de": "halb zehn = 9:30."
+          },
+          "errorTag": "listening",
+          "options": [
+            "9:00",
+            "9:30",
+            "10:30"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Jonas kahve içmeye vakit buluyor mu?",
+            "en": "Does Jonas have time for a coffee?",
+            "de": "Hat Jonas Zeit für einen Kaffee?"
+          },
+          "answer": "Ja",
+          "feedback": {
+            "tr": "Er hat noch Zeit für einen Kaffee.",
+            "en": "He still has time for a coffee.",
+            "de": "Er hat noch Zeit für einen Kaffee."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Ja",
+            "Nein"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02"
+          ],
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Saat 8:30, 12:00 ve 17:00 için üç Almanca saat ifadesi yazın; birini kurs başlangıcı cümlesinde kullanın.",
+        "en": "Write three German time phrases for 8:30, 12:00 and 17:00; use one in a class start sentence.",
+        "de": "Schreiben Sie Zeitangaben für 8:30, 12:00 und 17:00 und verwenden Sie eine für den Kursbeginn."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Randevu isteyin ve saati değiştirin",
+        "en": "Request an appointment and change the time",
+        "de": "Einen Termin erfragen und ändern"
+      },
+      "goal": {
+        "tr": "Kibarca randevu isteyin ve başka saat sorun.",
+        "en": "Ask politely for an appointment and another time.",
+        "de": "Bitten Sie höflich um einen Termin und fragen Sie nach einer anderen Uhrzeit."
+      },
+      "minutes": 30,
+      "firstWin": "Haben Sie am Freitag Zeit?",
+      "firstWinMeaning": {
+        "tr": "Cuma günü vaktiniz var mı?",
+        "en": "Are you free on Friday?",
+        "de": "Ich frage nach Ihrer Zeit am Freitag."
+      },
+      "recall": [
+        {
+          "tr": "halb acht kaçtır? Almanca söyleyin.",
+          "en": "Say what halb acht means.",
+          "de": "Nennen Sie die Uhrzeit für halb acht."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "fragen",
+          "title": {
+            "tr": "Kibar soru",
+            "en": "Polite question",
+            "de": "Höflich fragen"
+          },
+          "goal": {
+            "tr": "Sie ile randevu sorun.",
+            "en": "Ask for an appointment using Sie.",
+            "de": "Fragen Sie mit Sie nach einem Termin."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Termin / die Termine — randevu",
+              "en": "der Termin / die Termine — appointment",
+              "de": "der Termin / die Termine"
+            },
+            {
+              "tr": "möchte — istiyorum",
+              "en": "möchte — would like",
+              "de": "möchte"
+            },
+            {
+              "tr": "machen — yapmak",
+              "en": "machen — to make",
+              "de": "machen"
+            }
+          ],
+          "example": "Ich möchte einen Termin machen.",
+          "exampleMeaning": {
+            "tr": "Bir randevu almak istiyorum.",
+            "en": "I would like to make an appointment.",
+            "de": "Ich bitte um einen Termin."
+          },
+          "rule": {
+            "tr": "Ich möchte + isim ve fiil, kibar istekte kullanılır.",
+            "en": "Use Ich möchte + noun and verb for a polite request.",
+            "de": "Ich möchte + Nomen und Verb ist eine höfliche Bitte."
+          },
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "andere",
+          "title": {
+            "tr": "Başka bir saat",
+            "en": "Another time",
+            "de": "Eine andere Uhrzeit"
+          },
+          "goal": {
+            "tr": "Bir öneriyi kibarca değerlendirin.",
+            "en": "Respond politely to a suggested time.",
+            "de": "Reagieren Sie höflich auf einen Vorschlag."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "erst — ancak",
+              "en": "erst — not until",
+              "de": "erst"
+            },
+            {
+              "tr": "können — yapabilmek",
+              "en": "können — can",
+              "de": "können"
+            },
+            {
+              "tr": "andere — başka",
+              "en": "andere — other",
+              "de": "andere"
+            }
+          ],
+          "example": "Ich kann erst um siebzehn Uhr.",
+          "exampleMeaning": {
+            "tr": "Ancak saat 17’de gelebilirim.",
+            "en": "I can only make it from 5 pm.",
+            "de": "Vor 17 Uhr habe ich keine Zeit."
+          },
+          "rule": {
+            "tr": "erst um … = ancak … saatinde; Geht …? ile alternatif sorun.",
+            "en": "erst um … means not until …; ask Geht …? for alternatives.",
+            "de": "erst um … nennt den frühesten Zeitpunkt; Geht …? fragt nach einer Alternative."
+          },
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "friseur",
+          "title": {
+            "tr": "Mina’nın telefon görüşmesi",
+            "en": "Mina’s phone call",
+            "de": "Minas Anruf"
+          },
+          "goal": {
+            "tr": "İlk teklif ve alternatif saati bulun.",
+            "en": "Find the offer and alternative time.",
+            "de": "Finden Sie Angebot und alternative Uhrzeit."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Friseur / die Friseure — kuaför",
+              "en": "der Friseur / die Friseure — hairdresser",
+              "de": "der Friseur / die Friseure"
+            },
+            {
+              "tr": "anrufen — telefon etmek",
+              "en": "anrufen — to call",
+              "de": "anrufen"
+            },
+            {
+              "tr": "anbieten — teklif etmek",
+              "en": "anbieten — to offer",
+              "de": "anbieten"
+            }
+          ],
+          "example": "Mina fragt nach einer anderen Uhrzeit.",
+          "exampleMeaning": {
+            "tr": "Mina başka bir saat soruyor.",
+            "en": "Mina asks for another time.",
+            "de": "Mina fragt nach einem anderen Zeitpunkt."
+          },
+          "rule": {
+            "tr": "Teklif edilen saat ile uygun olan saati ayırın.",
+            "en": "Distinguish the offered time from the available time.",
+            "de": "Unterscheiden Sie angebotene und mögliche Uhrzeit."
+          },
+          "exerciseIds": [
+            "l03-e05",
+            "l03-e06",
+            "l03-e07"
+          ],
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich möchte einen Termin machen.",
+          "Haben Sie am Freitag Zeit?"
+        ],
+        [
+          "Ich kann erst um fünf Uhr.",
+          "Geht sechs Uhr?"
+        ]
+      ],
+      "explanation": {
+        "tr": "möchte ve Sie ile kibar bir istek kurun; kann + zaman ifadesiyle uygunluğu belirtin.",
+        "en": "Use möchte and Sie for a polite request; kann with a time states availability.",
+        "de": "Mit möchte und Sie bitten Sie höflich; kann mit Zeitangabe nennt die Verfügbarkeit."
+      },
+      "why": {
+        "tr": "Bir saati anlamadıysanız tekrar sormak normaldir.",
+        "en": "It is fine to ask again if you did not understand a time.",
+        "de": "Fragen Sie nach, wenn Sie die Uhrzeit nicht verstanden haben."
+      },
+      "pitfalls": {
+        "tr": "Ich möchte Termin machen yerine einen Termin kullanın.",
+        "en": "Use einen Termin, not bare Termin in this sentence.",
+        "de": "Verwenden Sie hier einen Termin."
+      },
+      "culture": {
+        "tr": "Uygun değilse kısa ve kibar bir alternatif önerin.",
+        "en": "Suggest an alternative politely if the time does not work.",
+        "de": "Schlagen Sie höflich eine Alternative vor."
+      },
+      "pronunciation": {
+        "words": [
+          "Friseur",
+          "Freitag",
+          "Mitarbeiterin"
+        ],
+        "audio": "old-d03",
+        "note": {
+          "tr": "Friseur kelimesinin sonundaki ö uzun, Freitag içindeki ei ay gibi duyulur.",
+          "en": "Friseur ends with a long ö vowel; ei in Freitag sounds like eye.",
+          "de": "Friseur hat einen langen ö-Laut, ei in Freitag einen Diphthong."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Termin / die Termine",
+          "tr": "randevu",
+          "en": "appointment"
+        },
+        {
+          "de": "möchte",
+          "tr": "istiyorum",
+          "en": "would like"
+        },
+        {
+          "de": "machen",
+          "tr": "yapmak",
+          "en": "to make"
+        },
+        {
+          "de": "erst",
+          "tr": "ancak",
+          "en": "not until"
+        },
+        {
+          "de": "können",
+          "tr": "yapabilmek",
+          "en": "can"
+        },
+        {
+          "de": "andere",
+          "tr": "başka",
+          "en": "other"
+        },
+        {
+          "de": "der Friseur / die Friseure",
+          "tr": "kuaför",
+          "en": "hairdresser"
+        },
+        {
+          "de": "anrufen",
+          "tr": "telefon etmek",
+          "en": "to call"
+        },
+        {
+          "de": "anbieten",
+          "tr": "teklif etmek",
+          "en": "to offer"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Sie ile randevu istedim.",
+          "en": "I requested an appointment using Sie.",
+          "de": "Ich habe mit Sie nach einem Termin gefragt."
+        },
+        {
+          "tr": "Teklifi ve Mina’nın uygun olduğu saati ayırdım.",
+          "en": "I distinguished the offer and Mina’s availability.",
+          "de": "Ich habe Angebot und Minas verfügbare Zeit unterschieden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l03-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Randevu almak istiyorum. Hangisi doğru?",
+            "en": "Which asks to make an appointment?",
+            "de": "Welcher Satz bittet um einen Termin?"
+          },
+          "answer": "Ich möchte einen Termin machen.",
+          "feedback": {
+            "tr": "möchte kibar istek bildirir.",
+            "en": "möchte expresses a polite wish.",
+            "de": "möchte drückt einen höflichen Wunsch aus."
+          },
+          "errorTag": "request",
+          "options": [
+            "Ich bin einen Termin.",
+            "Ich möchte einen Termin machen.",
+            "Ich habe einen Freitag."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cuma günü vaktiniz var mı? Sıralayın.",
+            "en": "Build: Are you free on Friday?",
+            "de": "Bilden Sie die höfliche Frage."
+          },
+          "answer": "Haben Sie am Freitag Zeit?",
+          "feedback": {
+            "tr": "Evet/hayır sorusunda fiil baştadır.",
+            "en": "A yes/no question starts with the verb.",
+            "de": "Die Ja/Nein-Frage beginnt mit dem Verb."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "am",
+            "Zeit?",
+            "Haben",
+            "Freitag",
+            "Sie"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "l03-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Ancak saat beşte: Ich kann … um fünf Uhr.",
+            "en": "Not until five: Ich kann … um fünf Uhr.",
+            "de": "Ergänzen Sie: Ich kann … um fünf Uhr."
+          },
+          "answer": [
+            "erst"
+          ],
+          "feedback": {
+            "tr": "erst daha erken olamayacağını bildirir.",
+            "en": "erst means not until.",
+            "de": "erst bedeutet: nicht früher."
+          },
+          "errorTag": "erst"
+        },
+        {
+          "id": "l03-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Saat dört size uymuyor; beşi önerin.",
+            "en": "Four does not work; suggest five.",
+            "de": "Vier Uhr passt nicht; schlagen Sie fünf vor."
+          },
+          "answer": "Geht fünf Uhr?",
+          "feedback": {
+            "tr": "Geht …? uygun olup olmadığını sorar.",
+            "en": "Geht …? asks if a time works.",
+            "de": "Geht …? fragt, ob es passt."
+          },
+          "errorTag": "request",
+          "options": [
+            "Ich bin fünf.",
+            "Geht fünf Uhr?",
+            "Wo ist fünf?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Mina nereyi arıyor?",
+            "en": "Whom does Mina call?",
+            "de": "Wo ruft Mina an?"
+          },
+          "answer": "beim Friseur",
+          "feedback": {
+            "tr": "beim Friseur kuaförde demektir.",
+            "en": "beim Friseur means at the hairdresser’s.",
+            "de": "Sie ruft beim Friseur an."
+          },
+          "errorTag": "listening",
+          "options": [
+            "beim Arzt",
+            "beim Friseur",
+            "in der Schule"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Çalışan saat kaçı öneriyor?",
+            "en": "What time does the employee offer?",
+            "de": "Welche Uhrzeit bietet die Mitarbeiterin an?"
+          },
+          "answer": "16 Uhr",
+          "feedback": {
+            "tr": "Çalışan 16 Uhr öneriyor.",
+            "en": "The employee offers 16:00.",
+            "de": "Sie bietet 16 Uhr an."
+          },
+          "errorTag": "listening",
+          "options": [
+            "15 Uhr",
+            "16 Uhr",
+            "17 Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Mina en erken ne zaman gelebilir?",
+            "en": "When can Mina make it at the earliest?",
+            "de": "Wann kann Mina frühestens?"
+          },
+          "answer": "17 Uhr",
+          "feedback": {
+            "tr": "Sie kann erst um 17 Uhr.",
+            "en": "She can make it only at 17:00.",
+            "de": "Sie kann erst um 17 Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "15 Uhr",
+            "16 Uhr",
+            "17 Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir kuaför için dört repliklik kurgusal görüşme yazın: gün, teklif edilen saat, alternatif saat, teşekkür.",
+        "en": "Write four fictional turns for a hairdresser appointment: day, proposed time, alternate time, thanks.",
+        "de": "Schreiben Sie vier erfundene Redebeiträge: Tag, vorgeschlagene Uhrzeit, Alternative, Dank."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Haftalık planı okuyun",
+        "en": "Read a weekly schedule",
+        "de": "Einen Wochenplan lesen"
+      },
+      "goal": {
+        "tr": "Hafta içindeki iki etkinliği günlere yerleştirin.",
+        "en": "Place two activities in a weekly schedule.",
+        "de": "Ordnen Sie zwei Termine den Wochentagen zu."
+      },
+      "minutes": 30,
+      "firstWin": "Am Donnerstag gibt es eine Schulung.",
+      "firstWinMeaning": {
+        "tr": "Perşembe günü bir eğitim var.",
+        "en": "There is a training session on Thursday.",
+        "de": "Die Schulung ist am Donnerstag."
+      },
+      "recall": [
+        {
+          "tr": "Bir randevu için başka saat sorun: Geht …?",
+          "en": "Ask for an alternative time: Geht …?",
+          "de": "Fragen Sie nach einer anderen Uhrzeit: Geht …?"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "plan",
+          "title": {
+            "tr": "Haftayı düzenleyin",
+            "en": "Organise the week",
+            "de": "Die Woche planen"
+          },
+          "goal": {
+            "tr": "Gün ve etkinliği eşleştirin.",
+            "en": "Match days and events.",
+            "de": "Ordnen Sie Tage und Aktivitäten zu."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Wochenplan / die Wochenpläne — haftalık plan",
+              "en": "der Wochenplan / die Wochenpläne — weekly schedule",
+              "de": "der Wochenplan / die Wochenpläne"
+            },
+            {
+              "tr": "die Besprechung / die Besprechungen — toplantı",
+              "en": "die Besprechung / die Besprechungen — meeting",
+              "de": "die Besprechung / die Besprechungen"
+            },
+            {
+              "tr": "stattfinden — gerçekleşmek",
+              "en": "stattfinden — to take place",
+              "de": "stattfinden"
+            }
+          ],
+          "example": "Am Montag findet eine Besprechung statt.",
+          "exampleMeaning": {
+            "tr": "Pazartesi bir toplantı yapılıyor.",
+            "en": "A meeting takes place on Monday.",
+            "de": "Die Besprechung ist am Montag."
+          },
+          "rule": {
+            "tr": "stattfinden kalıbı etkinliğin gerçekleşmesini belirtir; findet … statt.",
+            "en": "stattfinden means take place; findet … statt.",
+            "de": "stattfinden bedeutet: findet … statt."
+          },
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "gibtes",
+          "title": {
+            "tr": "Bir etkinlik var",
+            "en": "There is an event",
+            "de": "Es gibt einen Termin"
+          },
+          "goal": {
+            "tr": "es gibt ile etkinlik belirtin.",
+            "en": "State an event using es gibt.",
+            "de": "Nennen Sie einen Termin mit es gibt."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Schulung / die Schulungen — eğitim",
+              "en": "die Schulung / die Schulungen — training session",
+              "de": "die Schulung / die Schulungen"
+            },
+            {
+              "tr": "Donnerstag — perşembe",
+              "en": "Donnerstag — Thursday",
+              "de": "Donnerstag"
+            },
+            {
+              "tr": "Samstag — cumartesi",
+              "en": "Samstag — Saturday",
+              "de": "Samstag"
+            }
+          ],
+          "example": "Am Samstag gibt es einen Kurs.",
+          "exampleMeaning": {
+            "tr": "Cumartesi bir kurs var.",
+            "en": "There is a class on Saturday.",
+            "de": "Der Kurs findet am Samstag statt."
+          },
+          "rule": {
+            "tr": "es gibt + Akkusativ; der Kurs → einen Kurs, die Schulung → eine Schulung.",
+            "en": "es gibt + accusative: einen Kurs, eine Schulung.",
+            "de": "es gibt + Akkusativ: einen Kurs, eine Schulung."
+          },
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "buero",
+          "title": {
+            "tr": "Bürodaki haftalık plan",
+            "en": "The office schedule",
+            "de": "Wochenplan im Büro"
+          },
+          "goal": {
+            "tr": "İki etkinliği ve hatırlatmayı anlayın.",
+            "en": "Understand two events and the reminder.",
+            "de": "Verstehen Sie zwei Termine und die Erinnerung."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "markieren — işaretlemek",
+              "en": "markieren — to mark",
+              "de": "markieren"
+            },
+            {
+              "tr": "die Erinnerung / die Erinnerungen — hatırlatma",
+              "en": "die Erinnerung / die Erinnerungen — reminder",
+              "de": "die Erinnerung / die Erinnerungen"
+            },
+            {
+              "tr": "der Stift / die Stifte — kalem",
+              "en": "der Stift / die Stifte — pen",
+              "de": "der Stift / die Stifte"
+            }
+          ],
+          "example": "Tim markiert beide Termine.",
+          "exampleMeaning": {
+            "tr": "Tim her iki randevuyu işaretliyor.",
+            "en": "Tim marks both appointments.",
+            "de": "Tim markiert die zwei Termine."
+          },
+          "rule": {
+            "tr": "Gün ve etkinlik adlarını bir listeye yazın.",
+            "en": "Write the days and events in a list.",
+            "de": "Notieren Sie Tage und Termine in einer Liste."
+          },
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06",
+            "l04-e07"
+          ],
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Am Montag findet eine Besprechung statt.",
+          "Am Donnerstag gibt es eine Schulung."
+        ],
+        [
+          "Am Samstag habe ich frei.",
+          "Am Sonntag arbeite ich nicht."
+        ]
+      ],
+      "explanation": {
+        "tr": "stattfinden ve es gibt ile basit takvim bilgilerini aktarın.",
+        "en": "Use stattfinden and es gibt to report simple schedule details.",
+        "de": "Mit stattfinden und es gibt nennen Sie einfache Planangaben."
+      },
+      "why": {
+        "tr": "Birden fazla randevuyu günlere ayırmak karışıklığı azaltır.",
+        "en": "Distinguishing days reduces scheduling confusion.",
+        "de": "Verschiedene Tage helfen, Termine auseinanderzuhalten."
+      },
+      "pitfalls": {
+        "tr": "Am Donnerstag gibt eine Schulung ✗; es gereklidir.",
+        "en": "Include es in Am Donnerstag gibt es eine Schulung.",
+        "de": "In Am Donnerstag gibt es eine Schulung ist es nötig."
+      },
+      "culture": {
+        "tr": "Haftalık çalışma planını kurgusal etkinliklerle doldurun.",
+        "en": "Fill a weekly schedule with fictional events.",
+        "de": "Füllen Sie einen Wochenplan mit erfundenen Terminen."
+      },
+      "pronunciation": {
+        "words": [
+          "Wochenplan",
+          "Besprechung",
+          "Schulung"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "Wochenplan ve Besprechung içinde ch iki farklı sestir; Wochenplan (ch₂), Besprechung (ch₁).",
+          "en": "Wochenplan has the ach sound, Besprechung the ich sound.",
+          "de": "Wochenplan hat den Ach-Laut, Besprechung den Ich-Laut."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Wochenplan / die Wochenpläne",
+          "tr": "haftalık plan",
+          "en": "weekly schedule"
+        },
+        {
+          "de": "die Besprechung / die Besprechungen",
+          "tr": "toplantı",
+          "en": "meeting"
+        },
+        {
+          "de": "stattfinden",
+          "tr": "gerçekleşmek",
+          "en": "to take place"
+        },
+        {
+          "de": "die Schulung / die Schulungen",
+          "tr": "eğitim",
+          "en": "training session"
+        },
+        {
+          "de": "Donnerstag",
+          "tr": "perşembe",
+          "en": "Thursday"
+        },
+        {
+          "de": "Samstag",
+          "tr": "cumartesi",
+          "en": "Saturday"
+        },
+        {
+          "de": "markieren",
+          "tr": "işaretlemek",
+          "en": "to mark"
+        },
+        {
+          "de": "die Erinnerung / die Erinnerungen",
+          "tr": "hatırlatma",
+          "en": "reminder"
+        },
+        {
+          "de": "der Stift / die Stifte",
+          "tr": "kalem",
+          "en": "pen"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki etkinliği doğru günlere yazdım.",
+          "en": "I put two events on the correct days.",
+          "de": "Ich habe zwei Termine den richtigen Tagen zugeordnet."
+        },
+        {
+          "tr": "es gibt ile bir etkinlik söyledim.",
+          "en": "I stated an event using es gibt.",
+          "de": "Ich habe einen Termin mit es gibt genannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Besprechung ne demektir?",
+            "en": "What does Besprechung mean?",
+            "de": "Was bedeutet Besprechung?"
+          },
+          "answer": "ein Treffen im Büro",
+          "feedback": {
+            "tr": "Besprechung = toplantı.",
+            "en": "Besprechung means meeting.",
+            "de": "Eine Besprechung ist ein Treffen zur Abstimmung."
+          },
+          "errorTag": "calendar",
+          "options": [
+            "ein Treffen im Büro",
+            "eine Fahrt",
+            "ein Urlaub"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Toplantı pazartesi: … Montag findet die Besprechung statt.",
+            "en": "The meeting is Monday: … Montag findet die Besprechung statt.",
+            "de": "Ergänzen Sie: … Montag findet die Besprechung statt."
+          },
+          "answer": [
+            "am"
+          ],
+          "feedback": {
+            "tr": "Cümle başında Am yazılır.",
+            "en": "At the beginning write Am.",
+            "de": "Am Satzanfang schreibt man Am."
+          },
+          "errorTag": "am"
+        },
+        {
+          "id": "l04-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Cumartesi bir kurs var. Hangisi doğru?",
+            "en": "Which says there is a class on Saturday?",
+            "de": "Welcher Satz nennt einen Kurs am Samstag?"
+          },
+          "answer": "Am Samstag gibt es einen Kurs.",
+          "feedback": {
+            "tr": "der Kurs → einen Kurs; gün için am.",
+            "en": "der Kurs → einen Kurs; use am for days.",
+            "de": "der Kurs → einen Kurs; am beim Wochentag."
+          },
+          "errorTag": "gibt-es",
+          "options": [
+            "Am Samstag gibt es ein Kurs.",
+            "Am Samstag gibt es einen Kurs.",
+            "Um Samstag gibt es einen Kurs."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Am Donnerstag gibt es … Schulung.",
+            "en": "Complete: Am Donnerstag gibt es … Schulung.",
+            "de": "Ergänzen Sie: Am Donnerstag gibt es … Schulung."
+          },
+          "answer": [
+            "eine"
+          ],
+          "feedback": {
+            "tr": "die Schulung → eine Schulung.",
+            "en": "die Schulung → eine Schulung.",
+            "de": "die Schulung → eine Schulung."
+          },
+          "errorTag": "gibt-es"
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Toplantı hangi gün?",
+            "en": "Which day is the meeting?",
+            "de": "Wann ist die Besprechung?"
+          },
+          "answer": "Montag",
+          "feedback": {
+            "tr": "Am Montag findet eine Besprechung statt.",
+            "en": "The meeting is Monday.",
+            "de": "Am Montag findet eine Besprechung statt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Montag",
+            "Donnerstag",
+            "Samstag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Perşembe günü ne var?",
+            "en": "What is on Thursday?",
+            "de": "Was gibt es am Donnerstag?"
+          },
+          "answer": "eine Schulung",
+          "feedback": {
+            "tr": "Am Donnerstag gibt es eine Schulung.",
+            "en": "There is a training session on Thursday.",
+            "de": "Am Donnerstag gibt es eine Schulung."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine Schulung",
+            "einen Arzttermin",
+            "einen Deutschkurs"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Tim ne ayarlıyor?",
+            "en": "What does Tim set up?",
+            "de": "Was stellt Tim ein?"
+          },
+          "answer": "eine Erinnerung",
+          "feedback": {
+            "tr": "Er stellt eine Erinnerung ein.",
+            "en": "He sets a reminder.",
+            "de": "Er stellt eine Erinnerung ein."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine Erinnerung",
+            "einen Drucker",
+            "eine Heizung"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal haftanız için üç günlük plan hazırlayın; bir toplantı, bir kurs ve bir boş gün yazın.",
+        "en": "Create a three-day fictional plan with a meeting, a class and a day off.",
+        "de": "Erstellen Sie einen erfundenen Drei-Tage-Plan mit Besprechung, Kurs und freiem Tag."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "Randevuyu telefonda kesinleştirin",
+        "en": "Confirm an appointment by phone",
+        "de": "Einen Termin telefonisch vereinbaren"
+      },
+      "goal": {
+        "tr": "Günü ve saati tekrar edip görüşmeyi bitirin.",
+        "en": "Repeat the day and time and close the call.",
+        "de": "Wiederholen Sie Tag und Uhrzeit und beenden Sie das Gespräch."
+      },
+      "minutes": 30,
+      "firstWin": "Mittwoch um zehn Uhr passt.",
+      "firstWinMeaning": {
+        "tr": "Çarşamba saat on uygun.",
+        "en": "Wednesday at ten works.",
+        "de": "Mittwoch um 10 Uhr ist für mich in Ordnung."
+      },
+      "recall": [
+        {
+          "tr": "Perşembe günü bir etkinlik söyleyin.",
+          "en": "Say one event on Thursday.",
+          "de": "Nennen Sie eine Aktivität am Donnerstag."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "frei",
+          "title": {
+            "tr": "Boş randevu",
+            "en": "Available appointment",
+            "de": "Freier Termin"
+          },
+          "goal": {
+            "tr": "Randevu teklifini anlayın.",
+            "en": "Understand an appointment offer.",
+            "de": "Verstehen Sie einen Terminvorschlag."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "frei — boş, müsait",
+              "en": "frei — available",
+              "de": "frei"
+            },
+            {
+              "tr": "der Termin / die Termine — randevu",
+              "en": "der Termin / die Termine — appointment",
+              "de": "der Termin / die Termine"
+            },
+            {
+              "tr": "Guten Morgen — günaydın",
+              "en": "Guten Morgen — good morning",
+              "de": "Guten Morgen"
+            }
+          ],
+          "example": "Am Mittwoch ist ein Termin frei.",
+          "exampleMeaning": {
+            "tr": "Çarşamba bir boş randevu var.",
+            "en": "An appointment is available on Wednesday.",
+            "de": "Mittwoch gibt es einen freien Termin."
+          },
+          "rule": {
+            "tr": "frei = boş veya müsait; ist … frei? ile uygunluğu sorun.",
+            "en": "frei means available; use ist … frei? to ask about availability.",
+            "de": "frei bezeichnet einen verfügbaren Termin; fragen Sie mit ist … frei?"
+          },
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "bestaetigen",
+          "title": {
+            "tr": "Günü ve saati doğrulayın",
+            "en": "Confirm the day and time",
+            "de": "Tag und Uhrzeit bestätigen"
+          },
+          "goal": {
+            "tr": "passt ile randevuyu kabul edin.",
+            "en": "Accept with passt.",
+            "de": "Bestätigen Sie den Termin mit passt."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "passen — uygun olmak",
+              "en": "passen — to work (a time)",
+              "de": "passen"
+            },
+            {
+              "tr": "früher — daha erken",
+              "en": "früher — earlier",
+              "de": "früher"
+            },
+            {
+              "tr": "später — daha geç",
+              "en": "später — later",
+              "de": "später"
+            }
+          ],
+          "example": "Ja, Mittwoch um zehn Uhr passt.",
+          "exampleMeaning": {
+            "tr": "Evet, çarşamba saat on uygun.",
+            "en": "Yes, Wednesday at ten works.",
+            "de": "Ich bestätige Mittwoch um zehn Uhr."
+          },
+          "rule": {
+            "tr": "Gün ve saati tekrar edin; passt ile kabul edin. Bitte kommen Sie … kibar talimattır.",
+            "en": "Repeat the day and time; accept with passt. Bitte kommen Sie … is a polite instruction.",
+            "de": "Wiederholen Sie Tag und Uhrzeit; bestätigen Sie mit passt. Bitte kommen Sie … ist eine höfliche Aufforderung."
+          },
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "gespraech",
+          "title": {
+            "tr": "Ben’in randevusu",
+            "en": "Ben’s appointment",
+            "de": "Bens Termin"
+          },
+          "goal": {
+            "tr": "Teklif, alternatif ve kesin saati bulun.",
+            "en": "Find the offer, alternative and confirmed time.",
+            "de": "Finden Sie Vorschlag, Alternative und bestätigte Zeit."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Minute / die Minuten — dakika",
+              "en": "die Minute / die Minuten — minute",
+              "de": "die Minute / die Minuten"
+            },
+            {
+              "tr": "kommen — gelmek",
+              "en": "kommen — to come",
+              "de": "kommen"
+            },
+            {
+              "tr": "bitte — lütfen",
+              "en": "bitte — please",
+              "de": "bitte"
+            }
+          ],
+          "example": "Am Dienstag arbeite ich.",
+          "exampleMeaning": {
+            "tr": "Salı günü çalışıyorum.",
+            "en": "I work on Tuesday.",
+            "de": "Dienstag habe ich Arbeit."
+          },
+          "rule": {
+            "tr": "İlk teklifi değil, son kabul edilen gün ve saati not edin.",
+            "en": "Record the final accepted day and time, not the initial offer.",
+            "de": "Notieren Sie den bestätigten Termin, nicht nur den ersten Vorschlag."
+          },
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ],
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich möchte einen Termin machen.",
+          "Mittwoch um zehn Uhr passt."
+        ],
+        [
+          "Geht Donnerstag?",
+          "Bitte kommen Sie zehn Minuten früher."
+        ]
+      ],
+      "explanation": {
+        "tr": "Öneri → alternatif → onay sırasını kullanın; gün ve saati son kez sesli tekrar edin.",
+        "en": "Use offer → alternative → confirmation; repeat the final day and time aloud.",
+        "de": "Nutzen Sie Vorschlag → Alternative → Bestätigung; wiederholen Sie Tag und Uhrzeit laut."
+      },
+      "why": {
+        "tr": "Son kabul edilen saati tekrar etmek telefon görüşmesindeki yanlış anlaşılmaları azaltır.",
+        "en": "Repeating the final time reduces misunderstandings on the phone.",
+        "de": "Die Wiederholung der bestätigten Uhrzeit vermindert Missverständnisse am Telefon."
+      },
+      "pitfalls": {
+        "tr": "passt ile kabul edilir; Geht Mittwoch? henüz kesin onay değildir.",
+        "en": "passt accepts the time; Geht Mittwoch? is not final confirmation.",
+        "de": "passt bestätigt; Geht Mittwoch? ist noch keine Bestätigung."
+      },
+      "culture": {
+        "tr": "Randevu onayı veya erken gelme talimatı varsa onu takvime not edin.",
+        "en": "Record confirmations and early-arrival instructions if given.",
+        "de": "Notieren Sie die Bestätigung und eine mögliche Bitte, früher zu kommen."
+      },
+      "pronunciation": {
+        "words": [
+          "Mittwoch",
+          "zehn",
+          "früher"
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "Mittwoch son sesi (ch₂), früher uzun ü ile söylenir.",
+          "en": "Mittwoch ends in the ach sound; früher has long ü.",
+          "de": "Mittwoch endet mit dem Ach-Laut; früher hat langes ü."
+        }
+      },
+      "vocab": [
+        {
+          "de": "frei",
+          "tr": "boş, müsait",
+          "en": "available"
+        },
+        {
+          "de": "der Termin / die Termine",
+          "tr": "randevu",
+          "en": "appointment"
+        },
+        {
+          "de": "Guten Morgen",
+          "tr": "günaydın",
+          "en": "good morning"
+        },
+        {
+          "de": "passen",
+          "tr": "uygun olmak",
+          "en": "to work (a time)"
+        },
+        {
+          "de": "früher",
+          "tr": "daha erken",
+          "en": "earlier"
+        },
+        {
+          "de": "später",
+          "tr": "daha geç",
+          "en": "later"
+        },
+        {
+          "de": "die Minute / die Minuten",
+          "tr": "dakika",
+          "en": "minute"
+        },
+        {
+          "de": "kommen",
+          "tr": "gelmek",
+          "en": "to come"
+        },
+        {
+          "de": "bitte",
+          "tr": "lütfen",
+          "en": "please"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Son kabul edilen gün ve saati söyledim.",
+          "en": "I stated the final confirmed day and time.",
+          "de": "Ich habe den bestätigten Tag und die Uhrzeit genannt."
+        },
+        {
+          "tr": "Erken gelme talimatını doğru anladım.",
+          "en": "I understood the early-arrival instruction.",
+          "de": "Ich habe die Bitte, früher zu kommen, verstanden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Boş randevu hangisi?",
+            "en": "Which means available appointment?",
+            "de": "Welche Wendung bezeichnet einen verfügbaren Termin?"
+          },
+          "answer": "ein freier Termin",
+          "feedback": {
+            "tr": "frei burada boş/müsait demektir.",
+            "en": "frei here means available.",
+            "de": "frei bedeutet hier verfügbar."
+          },
+          "errorTag": "availability",
+          "options": [
+            "ein freier Termin",
+            "ein voller Kalender",
+            "eine lange Woche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Çarşamba boş yer var: Am Mittwoch ist ein Termin … .",
+            "en": "Wednesday has an open slot: Am Mittwoch ist ein Termin … .",
+            "de": "Ergänzen Sie: Am Mittwoch ist ein Termin … ."
+          },
+          "answer": [
+            "frei"
+          ],
+          "feedback": {
+            "tr": "frei, müsait demektir.",
+            "en": "frei means available.",
+            "de": "frei bedeutet verfügbar."
+          },
+          "errorTag": "availability"
+        },
+        {
+          "id": "l05-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Çarşamba saat on uygun. Sıralayın.",
+            "en": "Build: Wednesday at ten works.",
+            "de": "Bilden Sie die Bestätigung."
+          },
+          "answer": "Mittwoch um zehn Uhr passt.",
+          "feedback": {
+            "tr": "Gün + um + saat + passt.",
+            "en": "Day + um + time + passt.",
+            "de": "Tag + um + Uhrzeit + passt."
+          },
+          "errorTag": "confirmation",
+          "options": [
+            "passt.",
+            "zehn",
+            "Mittwoch",
+            "Uhr",
+            "um"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "l05-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "On dakika erken gelin. Hangisi doğru?",
+            "en": "Which asks you to arrive ten minutes early?",
+            "de": "Welche Bitte bedeutet zehn Minuten vor dem Termin?"
+          },
+          "answer": "Bitte kommen Sie zehn Minuten früher.",
+          "feedback": {
+            "tr": "früher = daha erken; später = daha geç.",
+            "en": "früher = earlier; später = later.",
+            "de": "früher heißt vor dem Zeitpunkt, später danach."
+          },
+          "errorTag": "early",
+          "options": [
+            "Bitte kommen Sie zehn Minuten später.",
+            "Bitte kommen Sie zehn Minuten früher.",
+            "Bitte kommen Sie morgen."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "İlk öneri ne?",
+            "en": "What is the first offer?",
+            "de": "Wie lautet der erste Vorschlag?"
+          },
+          "answer": "Dienstag um neun Uhr",
+          "feedback": {
+            "tr": "Çalışan salı saat dokuzu öneriyor.",
+            "en": "The employee offers Tuesday at nine.",
+            "de": "Die Mitarbeiterin bietet Dienstag um neun Uhr an."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Dienstag um neun Uhr",
+            "Mittwoch um zehn Uhr",
+            "Freitag um acht Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ben hangi randevuyu kabul ediyor?",
+            "en": "Which appointment does Ben accept?",
+            "de": "Welchen Termin nimmt Ben an?"
+          },
+          "answer": "Mittwoch um zehn Uhr",
+          "feedback": {
+            "tr": "Ben Mittwoch um zehn Uhr passt diyor.",
+            "en": "Ben says Wednesday at ten works.",
+            "de": "Ben sagt: Mittwoch um zehn Uhr passt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Dienstag um neun Uhr",
+            "Mittwoch um zehn Uhr",
+            "Mittwoch um neun Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ben ne kadar erken gelmeli?",
+            "en": "How early should Ben arrive?",
+            "de": "Wie viel früher soll Ben kommen?"
+          },
+          "answer": "zehn Minuten",
+          "feedback": {
+            "tr": "Bitte kommen Sie zehn Minuten früher.",
+            "en": "The employee asks for ten minutes early.",
+            "de": "Bitte kommen Sie zehn Minuten früher."
+          },
+          "errorTag": "listening",
+          "options": [
+            "fünf Minuten",
+            "zehn Minuten",
+            "zwanzig Minuten"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Altı repliklik kurgusal telefon konuşması yazın. Bir saati reddedin, alternatif bir gün ve saat isteyin, son teklifi tekrar ederek onaylayın.",
+        "en": "Write six fictional phone turns. Decline a time, request an alternative day and time, then repeat and accept the final offer.",
+        "de": "Schreiben Sie sechs erfundene Telefonbeiträge. Lehnen Sie einen Zeitpunkt ab, fragen Sie nach einer Alternative und bestätigen Sie den letzten Vorschlag."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Leyla’nın randevusu",
+        "en": "Leyla’s appointment",
+        "de": "Leylas Termin"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U07-D01.mp3",
+      "seconds": 16.7,
+      "sha256": "e1391de6a55500e1923d464761d82f413ab0bfea3671bfa08e0e974193d41b96",
+      "de": "Leyla hat am Dienstag um 14 Uhr einen Arzttermin. Sie trägt die Uhrzeit in ihren Kalender ein. Am Montag schaut sie noch einmal auf die Bestätigung und plant die Fahrt zur Praxis.",
+      "tr": "Leyla’nın salı günü saat 14’te doktor randevusu var. Saati takvimine yazıyor. Pazartesi günü onaya tekrar bakıyor ve muayenehaneye gidişini planlıyor.",
+      "en": "Leyla has a doctor’s appointment on Tuesday at 2 pm. She enters the time in her calendar. On Monday she checks the confirmation again and plans the journey to the practice.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Almanca kursunun saati",
+        "en": "German class time",
+        "de": "Uhrzeit des Deutschkurses"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U07-D02.mp3",
+      "seconds": 13.34,
+      "sha256": "e9bd1ce1b322c85f539a5dfbd26ad028af3ee747fd894ead0e5ab3390006b9bd",
+      "de": "Der Deutschkurs beginnt am Mittwoch um halb zehn. Jonas kommt um neun Uhr an. Er hat noch Zeit für einen Kaffee. Um neun Uhr dreißig betritt er den Kursraum.",
+      "tr": "Almanca kursu çarşamba günü saat dokuz buçukta başlıyor. Jonas saat dokuzda varıyor. Kahve içmek için hâlâ vakti var. Saat dokuz otuzda dersliğe giriyor.",
+      "en": "The German class starts on Wednesday at half past nine. Jonas arrives at nine. He still has time for a coffee. At nine thirty he enters the classroom.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Kuaför randevusu",
+        "en": "Hairdresser appointment",
+        "de": "Termin beim Friseur"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U07-D03.mp3",
+      "seconds": 18.24,
+      "sha256": "990050fbc6bd092c6ef9d305fa63212e5cd11bf02bee427d15b194f7d6717ac5",
+      "de": "Mina ruft beim Friseur an. Sie fragt nach einem Termin am Freitag. Die Mitarbeiterin bietet 16 Uhr an. Mina kann erst um 17 Uhr und fragt deshalb nach einer anderen Uhrzeit.",
+      "tr": "Mina kuaförü arıyor. Cuma günü için bir randevu soruyor. Çalışan saat 16’yı öneriyor. Mina ancak saat 17’de gelebiliyor ve bu nedenle başka bir saat soruyor.",
+      "en": "Mina calls the hairdresser. She asks for an appointment on Friday. The employee offers 4 pm. Mina can only make it at 5 pm and therefore asks for another time.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Haftalık plan",
+        "en": "Weekly schedule",
+        "de": "Wochenplan"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U07-D04.mp3",
+      "seconds": 14.02,
+      "sha256": "c3ad6d101ca0dd6284ade38f45249e89dc8bafbc1f6f6f6cef67ab0bb650a0cc",
+      "de": "Im Büro hängt ein Wochenplan. Am Montag findet eine Besprechung statt, am Donnerstag gibt es eine Schulung. Tim markiert beide Termine mit einem Stift und stellt eine Erinnerung ein.",
+      "tr": "Büroda haftalık bir plan asılı. Pazartesi bir toplantı, perşembe bir eğitim var. Tim iki randevuyu da kalemle işaretliyor ve hatırlatma ayarlıyor.",
+      "en": "A weekly schedule hangs in the office. On Monday there is a meeting and on Thursday there is a training session. Tim marks both appointments with a pen and sets a reminder.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Çarşamba randevusu",
+        "en": "Wednesday appointment",
+        "de": "Termin am Mittwoch"
+      },
+      "src": "/almanca-akademisi-demo/audio_new/A1-U07-COMM.mp3",
+      "seconds": 23.9,
+      "sha256": "31e94a07c2b3a2a2b962f5832bf2bce09d7d3a62799740fdc54c2be29409204f",
+      "de": "Ben: Guten Morgen. Ich möchte einen Termin machen.\nMitarbeiterin: Gerne. Haben Sie am Dienstag um neun Uhr Zeit?\nBen: Am Dienstag arbeite ich. Geht Mittwoch?\nMitarbeiterin: Am Mittwoch ist um zehn Uhr noch ein Termin frei.\nBen: Ja, Mittwoch um zehn Uhr passt.\nMitarbeiterin: Gut. Bitte kommen Sie zehn Minuten früher.",
+      "tr": "Ben: Günaydın. Randevu almak istiyorum.\nÇalışan: Memnuniyetle. Salı saat dokuzda vaktiniz var mı?\nBen: Salı çalışıyorum. Çarşamba olur mu?\nÇalışan: Çarşamba saat onda boş bir randevu var.\nBen: Evet, çarşamba saat on uygun.\nÇalışan: Tamam. Lütfen on dakika erken gelin.",
+      "en": "Ben: Good morning. I’d like to make an appointment.\nEmployee: Certainly. Are you free on Tuesday at nine?\nBen: I work on Tuesday. Would Wednesday work?\nEmployee: There is an appointment available at ten on Wednesday.\nBen: Yes, Wednesday at ten works.\nEmployee: Good. Please arrive ten minutes early.",
+      "original": true
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "type": "choice",
+      "prompt": {
+        "tr": "Salıdan sonra hangi gün gelir?",
+        "en": "Which day follows Tuesday?",
+        "de": "Welcher Tag folgt auf Dienstag?"
+      },
+      "answer": "Mittwoch",
+      "feedback": {
+        "tr": "Dienstag → Mittwoch.",
+        "en": "Tuesday → Wednesday.",
+        "de": "Dienstag → Mittwoch."
+      },
+      "errorTag": "days",
+      "options": [
+        "Montag",
+        "Donnerstag",
+        "Mittwoch"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-02",
+      "type": "short",
+      "prompt": {
+        "tr": "Perşembe günü: … Donnerstag.",
+        "en": "On Thursday: … Donnerstag.",
+        "de": "Ergänzen Sie: … Donnerstag."
+      },
+      "answer": [
+        "am"
+      ],
+      "feedback": {
+        "tr": "Günlerde am.",
+        "en": "Use am with days.",
+        "de": "Bei Tagen steht am."
+      },
+      "errorTag": "am"
+    },
+    {
+      "id": "test-03",
+      "type": "short",
+      "prompt": {
+        "tr": "Saat 11’de: … elf Uhr.",
+        "en": "At eleven: … elf Uhr.",
+        "de": "Ergänzen Sie: … elf Uhr."
+      },
+      "answer": [
+        "um"
+      ],
+      "feedback": {
+        "tr": "Saatlerde um.",
+        "en": "Use um for times.",
+        "de": "Bei Uhrzeiten steht um."
+      },
+      "errorTag": "um"
+    },
+    {
+      "id": "test-04",
+      "type": "choice",
+      "prompt": {
+        "tr": "halb elf kaçtır?",
+        "en": "What time is halb elf?",
+        "de": "Wie spät ist halb elf?"
+      },
+      "answer": "10:30",
+      "feedback": {
+        "tr": "halb elf = on buçuk.",
+        "en": "halb elf = half past ten.",
+        "de": "halb elf = 10:30."
+      },
+      "errorTag": "halb",
+      "options": [
+        "11:30",
+        "10:30",
+        "11:00"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-05",
+      "type": "order",
+      "prompt": {
+        "tr": "Pazartesi günü çalışıyorum. Gün başta olsun.",
+        "en": "Build: I work on Monday. Start with the day.",
+        "de": "Bilden Sie den Satz mit Zeitangabe zuerst."
+      },
+      "answer": "Am Montag arbeite ich.",
+      "feedback": {
+        "tr": "Zaman ögesinden sonra çekimli fiil.",
+        "en": "The conjugated verb follows the time phrase.",
+        "de": "Nach der Zeitangabe folgt das finite Verb."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "ich.",
+        "Montag",
+        "arbeite",
+        "Am"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ]
+    },
+    {
+      "id": "test-06",
+      "type": "choice",
+      "prompt": {
+        "tr": "Randevu istemenin kibar yolu?",
+        "en": "Which is a polite appointment request?",
+        "de": "Welche Bitte um einen Termin ist höflich?"
+      },
+      "answer": "Ich möchte einen Termin.",
+      "feedback": {
+        "tr": "möchte kibar bir istek belirtir.",
+        "en": "möchte expresses a polite wish.",
+        "de": "möchte drückt einen höflichen Wunsch aus."
+      },
+      "errorTag": "request",
+      "options": [
+        "Ich möchte einen Termin.",
+        "Ich bin ein Termin.",
+        "Ich habe eine Uhr."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-07",
+      "type": "order",
+      "prompt": {
+        "tr": "Resmî soru: Perşembe vaktiniz var mı?",
+        "en": "Formal question: Are you free Thursday?",
+        "de": "Bilden Sie die höfliche Frage."
+      },
+      "answer": "Haben Sie am Donnerstag Zeit?",
+      "feedback": {
+        "tr": "Fiil ve Sie başta.",
+        "en": "Verb followed by Sie.",
+        "de": "Verb und Sie stehen zuerst."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "Zeit?",
+        "Donnerstag",
+        "Sie",
+        "am",
+        "Haben"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04",
+        "opt-05"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04",
+        "opt-05"
+      ]
+    },
+    {
+      "id": "test-08",
+      "type": "choice",
+      "prompt": {
+        "tr": "Saat 18’den önce müsait değilsiniz. Hangisi doğru?",
+        "en": "You cannot make it before 6 pm. Which fits?",
+        "de": "Sie können nicht vor 18 Uhr. Welcher Satz passt?"
+      },
+      "answer": "Ich kann erst um 18 Uhr.",
+      "feedback": {
+        "tr": "erst um 18 Uhr = ancak 18’de.",
+        "en": "erst um 18 Uhr means not until 18:00.",
+        "de": "erst um 18 Uhr nennt den frühesten Zeitpunkt."
+      },
+      "errorTag": "erst",
+      "options": [
+        "Ich kann erst um 18 Uhr.",
+        "Ich kann um acht Uhr.",
+        "Ich habe am Donnerstag frei."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-09",
+      "type": "choice",
+      "prompt": {
+        "tr": "Cuma bir toplantı var. Hangisi doğru?",
+        "en": "Which says there is a meeting Friday?",
+        "de": "Welcher Satz nennt eine Besprechung am Freitag?"
+      },
+      "answer": "Am Freitag gibt es eine Besprechung.",
+      "feedback": {
+        "tr": "es gibt + eine Besprechung (dişil).",
+        "en": "es gibt + eine Besprechung (feminine).",
+        "de": "es gibt + eine Besprechung (feminin)."
+      },
+      "errorTag": "gibt-es",
+      "options": [
+        "Am Freitag gibt es einen Besprechung.",
+        "Am Freitag gibt es eine Besprechung.",
+        "Am Freitag gibt eine Besprechung."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-10",
+      "type": "choice",
+      "prompt": {
+        "tr": "Saat dokuz uygun. Hangisi kabul bildirir?",
+        "en": "Nine works. Which confirms it?",
+        "de": "Welche Aussage bestätigt den Termin um neun Uhr?"
+      },
+      "answer": "Neun Uhr passt.",
+      "feedback": {
+        "tr": "passt = uygun.",
+        "en": "passt means works.",
+        "de": "passt bestätigt die Uhrzeit."
+      },
+      "errorTag": "confirmation",
+      "options": [
+        "Neun Uhr passt.",
+        "Neun Uhr geht nicht.",
+        "Wie spät ist es?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "Leyla onaya ne zaman tekrar bakıyor?",
+        "en": "When does Leyla recheck the confirmation?",
+        "de": "Wann schaut Leyla noch einmal auf die Bestätigung?"
+      },
+      "answer": "am Montag",
+      "feedback": {
+        "tr": "Am Montag schaut sie noch einmal auf die Bestätigung.",
+        "en": "On Monday she checks it again.",
+        "de": "Am Montag schaut sie noch einmal auf die Bestätigung."
+      },
+      "errorTag": "listening",
+      "options": [
+        "am Montag",
+        "am Dienstag",
+        "am Sonntag"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "test-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "Jonas saat kaçta varıyor?",
+        "en": "When does Jonas arrive?",
+        "de": "Um wie viel Uhr kommt Jonas an?"
+      },
+      "answer": "neun Uhr",
+      "feedback": {
+        "tr": "Jonas kommt um neun Uhr an.",
+        "en": "Jonas arrives at nine.",
+        "de": "Jonas kommt um neun Uhr an."
+      },
+      "errorTag": "listening",
+      "options": [
+        "neun Uhr",
+        "halb zehn",
+        "zehn Uhr"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "test-13",
+      "type": "choice",
+      "prompt": {
+        "tr": "Mina hangi gün için randevu soruyor?",
+        "en": "Which day does Mina request?",
+        "de": "Für welchen Tag fragt Mina nach einem Termin?"
+      },
+      "answer": "Freitag",
+      "feedback": {
+        "tr": "Sie fragt nach einem Termin am Freitag.",
+        "en": "She asks for Friday.",
+        "de": "Sie fragt nach einem Termin am Freitag."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Dienstag",
+        "Freitag",
+        "Montag"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "test-14",
+      "type": "choice",
+      "prompt": {
+        "tr": "Haftalık plan nerede asılı?",
+        "en": "Where is the weekly plan hanging?",
+        "de": "Wo hängt der Wochenplan?"
+      },
+      "answer": "im Büro",
+      "feedback": {
+        "tr": "Im Büro hängt ein Wochenplan.",
+        "en": "The weekly plan is in the office.",
+        "de": "Im Büro hängt ein Wochenplan."
+      },
+      "errorTag": "listening",
+      "options": [
+        "im Büro",
+        "in der Schule",
+        "in der Praxis"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    },
+    {
+      "id": "test-15",
+      "type": "choice",
+      "prompt": {
+        "tr": "Ben salı neden gelemiyor?",
+        "en": "Why can Ben not come on Tuesday?",
+        "de": "Warum kann Ben am Dienstag nicht kommen?"
+      },
+      "answer": "Er arbeitet.",
+      "feedback": {
+        "tr": "Ben sagt: Am Dienstag arbeite ich.",
+        "en": "Ben says he works on Tuesday.",
+        "de": "Ben sagt: Am Dienstag arbeite ich."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Er arbeitet.",
+        "Er hat einen Deutschkurs.",
+        "Er fährt nach Köln."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "test-16",
+      "type": "choice",
+      "prompt": {
+        "tr": "Saat 10:00’daki randevuya on dakika erken gelmeniz isteniyor. Kaçta orada olmalısınız?",
+        "en": "Your appointment is at 10:00 and you should arrive ten minutes early. When should you arrive?",
+        "de": "Ihr Termin ist um 10:00 Uhr. Sie sollen zehn Minuten früher kommen. Wann sollen Sie da sein?"
+      },
+      "answer": "9:50",
+      "feedback": {
+        "tr": "früher = önce; 10:00 eksi 10 dakika.",
+        "en": "früher means earlier; 10:00 minus ten minutes.",
+        "de": "früher = vorher; 10:00 minus zehn Minuten."
+      },
+      "errorTag": "early",
+      "options": [
+        "10:10",
+        "9:50",
+        "10:00"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "short",
+          "prompt": {
+            "tr": "Cuma günü: … Freitag.",
+            "en": "On Friday: … Freitag.",
+            "de": "Ergänzen Sie: … Freitag."
+          },
+          "answer": [
+            "am"
+          ],
+          "feedback": {
+            "tr": "am + gün.",
+            "en": "am + day.",
+            "de": "am + Wochentag."
+          },
+          "errorTag": "am"
+        },
+        {
+          "id": "r1-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "halb sieben kaçtır?",
+            "en": "What time is halb sieben?",
+            "de": "Wie spät ist halb sieben?"
+          },
+          "answer": "6:30",
+          "feedback": {
+            "tr": "Yediye yarım saat var.",
+            "en": "Half an hour before seven.",
+            "de": "Eine halbe Stunde vor sieben."
+          },
+          "errorTag": "halb",
+          "options": [
+            "7:30",
+            "6:30",
+            "7:00"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r1-03",
+          "type": "short",
+          "prompt": {
+            "tr": "Saat dokuzda: … neun Uhr.",
+            "en": "At nine: … neun Uhr.",
+            "de": "Ergänzen Sie: … neun Uhr."
+          },
+          "answer": [
+            "um"
+          ],
+          "feedback": {
+            "tr": "um + saat.",
+            "en": "um + time.",
+            "de": "um + Uhrzeit."
+          },
+          "errorTag": "um"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "order",
+          "prompt": {
+            "tr": "Perşembe günü vaktim var.",
+            "en": "Build: I have time Thursday.",
+            "de": "Bilden Sie den Satz mit Zeitangabe zuerst."
+          },
+          "answer": "Am Donnerstag habe ich Zeit.",
+          "feedback": {
+            "tr": "Am Donnerstag ilk öge, habe ikinci.",
+            "en": "Time phrase first, habe second.",
+            "de": "Zeitangabe zuerst, habe danach."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "Donnerstag",
+            "habe",
+            "Zeit.",
+            "Am"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "r3-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Başka gün önerin.",
+            "en": "Suggest a different day.",
+            "de": "Schlagen Sie einen anderen Tag vor."
+          },
+          "answer": "Geht Montag?",
+          "feedback": {
+            "tr": "Geht …? uygunluğu sorar.",
+            "en": "Geht …? asks if it works.",
+            "de": "Geht …? fragt, ob es passt."
+          },
+          "errorTag": "request",
+          "options": [
+            "Geht Montag?",
+            "Ich bin Montag.",
+            "Wie spät ist Montag?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r3-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Mina neden başka saat soruyor?",
+            "en": "Why does Mina ask for another time?",
+            "de": "Warum fragt Mina nach einer anderen Uhrzeit?"
+          },
+          "answer": "Sie kann erst um 17 Uhr.",
+          "feedback": {
+            "tr": "Kayıt erst um 17 Uhr diyor.",
+            "en": "The recording says not until 17:00.",
+            "de": "Im Hörtext: erst um 17 Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Sie kann erst um 17 Uhr.",
+            "Sie hat keinen Friseur.",
+            "Sie kann nur um 14 Uhr."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Pazartesi bir eğitim var.",
+            "en": "There is training on Monday. Choose.",
+            "de": "Wählen Sie den Satz für eine Schulung am Montag."
+          },
+          "answer": "Am Montag gibt es eine Schulung.",
+          "feedback": {
+            "tr": "am + gün; es gibt + eine Schulung.",
+            "en": "am + day; es gibt + eine Schulung.",
+            "de": "am + Wochentag; es gibt + eine Schulung."
+          },
+          "errorTag": "gibt-es",
+          "options": [
+            "Am Montag gibt es eine Schulung.",
+            "Um Montag gibt es eine Schulung.",
+            "Am Montag ist einen Schulung."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r7-02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cuma saat üç uygun.",
+            "en": "Build: Friday at three works.",
+            "de": "Bilden Sie die Terminbestätigung."
+          },
+          "answer": "Freitag um drei Uhr passt.",
+          "feedback": {
+            "tr": "Gün, um + saat, passt.",
+            "en": "Day, um + time, passt.",
+            "de": "Tag, um + Uhrzeit, passt."
+          },
+          "errorTag": "confirmation",
+          "options": [
+            "drei",
+            "Freitag",
+            "passt.",
+            "um",
+            "Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "r7-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Çalışan Ben’den ne istiyor?",
+            "en": "What does the employee ask Ben to do?",
+            "de": "Worum bittet die Mitarbeiterin Ben?"
+          },
+          "answer": "zehn Minuten früher kommen",
+          "feedback": {
+            "tr": "Bitte kommen Sie zehn Minuten früher.",
+            "en": "Please arrive ten minutes early.",
+            "de": "Bitte kommen Sie zehn Minuten früher."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zehn Minuten früher kommen",
+            "zehn Minuten später kommen",
+            "am Dienstag kommen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ]
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "am + gün, um + saat",
+      "en": "am + day, um + time",
+      "de": "am + Tag, um + Uhrzeit"
+    },
+    {
+      "tr": "Tam ve buçuk saatler",
+      "en": "Full and half hours",
+      "de": "Volle und halbe Stunden"
+    },
+    {
+      "tr": "Kibar istek, soru ve onay",
+      "en": "Polite request, question and confirmation",
+      "de": "Höfliche Bitte, Frage und Bestätigung"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "d04": "l04",
+    "comm": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-07-progress",
+    "AP-V16-A1-U07-COMM-response",
+    "AP-V16-A1-U07-COMM-objective"
+  ],
+  "turkishReadings": {
+    "Montag": "moontaak",
+    "Dienstag": "diinstaak",
+    "Mittwoch": "mitvo(ch₂)",
+    "Freitag": "fraytaak",
+    "am": "am",
+    "Zeit": "tsayt",
+    "der Kalender / die Kalender": "dea kalenda / di kalenda",
+    "die Uhrzeit / die Uhrzeiten": "di uurtsayt / di uurtsayten",
+    "der Arzttermin / die Arzttermine": "dea artsttermiin / di artsttermiine",
+    "Ich habe am Dienstag einen Termin.": "i(ch₁) haabe am diinstaak aynen termiin.",
+    "die Uhr / die Uhren": "di uur / di uuren",
+    "neun": "noyn",
+    "vierzehn": "fiirtseen",
+    "halb": "halp",
+    "acht": "a(ch₂)t",
+    "zehn": "tseen",
+    "der Deutschkurs / die Deutschkurse": "dea doyçkurs / di doyçkurse",
+    "beginnen": "beginen",
+    "ankommen": "ankomen",
+    "Der Kurs beginnt um halb zehn.": "dea kurs begint um halp tseen.",
+    "der Termin / die Termine": "dea termiin / di termiine",
+    "möchte": "mö(ch₁)te",
+    "machen": "ma(ch₂)en",
+    "erst": "erst",
+    "können": "könen",
+    "andere": "andere",
+    "der Friseur / die Friseure": "dea frizöa / di frizööre",
+    "anrufen": "anruufen",
+    "anbieten": "anbiiten",
+    "Haben Sie am Freitag Zeit?": "haaben zii am fraytaak tsayt?",
+    "der Wochenplan / die Wochenpläne": "dea vo(ch₂)enplaan / di vo(ch₂)enpleene",
+    "die Besprechung / die Besprechungen": "di beşpre(ch₁)ung / di beşpre(ch₁)ungen",
+    "stattfinden": "ştatfinden",
+    "die Schulung / die Schulungen": "di şuulung / di şuulungen",
+    "Donnerstag": "donerstaak",
+    "Samstag": "zamstaak",
+    "markieren": "markiiren",
+    "die Erinnerung / die Erinnerungen": "di erinnerung / di erinnerungen",
+    "der Stift / die Stifte": "dea ştift / di ştifte",
+    "Am Donnerstag gibt es eine Schulung.": "am donerstaak gipt es ayne şuulung.",
+    "frei": "fray",
+    "Guten Morgen": "guuten morgen",
+    "passen": "pasen",
+    "früher": "früüa",
+    "später": "şpeeta",
+    "die Minute / die Minuten": "di minuute / di minuuten",
+    "kommen": "komen",
+    "bitte": "bite",
+    "Mittwoch um zehn Uhr passt.": "mitvo(ch₂) um tseen uur past.",
+    "Sonntag": "zontaak"
+  },
+  "project": {
+    "title": {
+      "tr": "Randevu alma görüşmesi",
+      "en": "Appointment booking dialogue",
+      "de": "Einen Termin vereinbaren"
+    },
+    "prompt": {
+      "tr": "Kurgusal iki kişinin sekiz repliklik bir telefon diyaloğunu yazın. Selamlaşın, randevu isteyin, iki farklı gün ve saat önerin, uygun olmayanı kibarca reddedin ve seçtiğiniz randevuyu tekrar ederek onaylayın. Erken gelme bilgisini yazın. Sie kullanın; gerçek kişisel bilgi girmeyin.",
+      "en": "Write eight fictional phone turns. Greet, request an appointment, offer two different days and times, politely decline one and repeat the accepted appointment. Record an early-arrival instruction. Use Sie; do not enter real personal data.",
+      "de": "Schreiben Sie acht erfundene Telefonbeiträge. Begrüßen Sie sich, bitten Sie um einen Termin, schlagen Sie zwei verschiedene Tage und Uhrzeiten vor, lehnen Sie einen höflich ab und bestätigen Sie den gewählten Termin. Notieren Sie die Bitte, früher zu kommen. Verwenden Sie Sie und keine echten persönlichen Daten."
+    },
+    "model": "A: Guten Tag. Ich möchte einen Termin machen.\nB: Haben Sie am Montag um elf Uhr Zeit?\nA: Leider nicht. Am Montag arbeite ich.\nB: Geht Donnerstag um halb zehn?\nA: Ja, Donnerstag um halb zehn passt.\nB: Gut. Bitte kommen Sie fünf Minuten früher.\nA: Donnerstag um neun Uhr fünfundzwanzig. Vielen Dank!\nB: Gerne. Auf Wiederhören.",
+    "criteria": [
+      {
+        "tr": "Sie ile kibar bir istek kullandım.",
+        "en": "I used a polite request with Sie.",
+        "de": "Ich habe mit Sie höflich gefragt."
+      },
+      {
+        "tr": "İki farklı gün ve saat ifade ettim.",
+        "en": "I stated two different days and times.",
+        "de": "Ich habe zwei Tage und Uhrzeiten genannt."
+      },
+      {
+        "tr": "Bir saati reddedip diğerini onayladım.",
+        "en": "I declined one time and accepted another.",
+        "de": "Ich habe eine Uhrzeit abgelehnt und eine andere bestätigt."
+      },
+      {
+        "tr": "Kabul edilen randevu ve erken gelme saatini doğru kaydettim.",
+        "en": "I recorded the accepted appointment and early arrival correctly.",
+        "de": "Ich habe den bestätigten Termin und die frühe Ankunft richtig notiert."
+      }
+    ]
+  }
+}
