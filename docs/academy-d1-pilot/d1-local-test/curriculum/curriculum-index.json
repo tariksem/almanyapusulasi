@@ -1,0 +1,2738 @@
+{
+  "source_commit": "1fe318147d98da650bd73b2b147a3466899e76f8",
+  "specs": [
+    {
+      "unit_id": "A2-01",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 12,
+      "slug": "unite-01-gecmis-deneyimler-perfekt",
+      "catalog_json": "{\"id\":\"A2-01\",\"level\":\"a2\",\"number\":\"01\",\"slug\":\"unite-01-gecmis-deneyimler-perfekt\",\"status\":\"planned\",\"title\":{\"de\":\"Vergangene Erlebnisse: Perfekt\",\"en\":\"Past experiences: the perfect tense\",\"tr\":\"Geçmiş deneyimler: Perfekt\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-02",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 13,
+      "slug": "unite-02-saglik-doktor-ve-eczane",
+      "catalog_json": "{\"id\":\"A2-02\",\"level\":\"a2\",\"number\":\"02\",\"slug\":\"unite-02-saglik-doktor-ve-eczane\",\"status\":\"planned\",\"title\":{\"de\":\"Gesundheit, Arzt und Apotheke\",\"en\":\"Health, doctors and pharmacies\",\"tr\":\"Sağlık, doktor ve eczane\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-03",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 14,
+      "slug": "unite-03-ev-arama-ve-kira-iletisimi",
+      "catalog_json": "{\"id\":\"A2-03\",\"level\":\"a2\",\"number\":\"03\",\"slug\":\"unite-03-ev-arama-ve-kira-iletisimi\",\"status\":\"planned\",\"title\":{\"de\":\"Wohnungssuche und Kommunikation zur Miete\",\"en\":\"Finding a home and discussing rent\",\"tr\":\"Ev arama ve kira iletişimi\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-04",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 15,
+      "slug": "unite-04-alisveris-iade-ve-sikayet",
+      "catalog_json": "{\"id\":\"A2-04\",\"level\":\"a2\",\"number\":\"04\",\"slug\":\"unite-04-alisveris-iade-ve-sikayet\",\"status\":\"planned\",\"title\":{\"de\":\"Einkaufen, Rückgabe und Reklamation\",\"en\":\"Shopping, returns and complaints\",\"tr\":\"Alışveriş, iade ve şikâyet\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-05",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 16,
+      "slug": "unite-05-is-yerinde-gorevler-ve-talimatlar",
+      "catalog_json": "{\"id\":\"A2-05\",\"level\":\"a2\",\"number\":\"05\",\"slug\":\"unite-05-is-yerinde-gorevler-ve-talimatlar\",\"status\":\"planned\",\"title\":{\"de\":\"Aufgaben und Anweisungen am Arbeitsplatz\",\"en\":\"Tasks and instructions at work\",\"tr\":\"İş yerinde görevler ve talimatlar\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-06",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 17,
+      "slug": "unite-06-resmi-randevu-ve-form-doldurma",
+      "catalog_json": "{\"id\":\"A2-06\",\"level\":\"a2\",\"number\":\"06\",\"slug\":\"unite-06-resmi-randevu-ve-form-doldurma\",\"status\":\"planned\",\"title\":{\"de\":\"Behördentermine und Formulare ausfüllen\",\"en\":\"Official appointments and filling in forms\",\"tr\":\"Resmî randevu ve form doldurma\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-07",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 18,
+      "slug": "unite-07-yolculuk-tatil-ve-konaklama",
+      "catalog_json": "{\"id\":\"A2-07\",\"level\":\"a2\",\"number\":\"07\",\"slug\":\"unite-07-yolculuk-tatil-ve-konaklama\",\"status\":\"planned\",\"title\":{\"de\":\"Reisen, Urlaub und Unterkunft\",\"en\":\"Travel, holidays and accommodation\",\"tr\":\"Yolculuk, tatil ve konaklama\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-08",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 19,
+      "slug": "unite-08-arkadaslik-davet-ve-sosyal-yasam",
+      "catalog_json": "{\"id\":\"A2-08\",\"level\":\"a2\",\"number\":\"08\",\"slug\":\"unite-08-arkadaslik-davet-ve-sosyal-yasam\",\"status\":\"planned\",\"title\":{\"de\":\"Freundschaft, Einladungen und soziales Leben\",\"en\":\"Friendship, invitations and social life\",\"tr\":\"Arkadaşlık, davet ve sosyal yaşam\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-09",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 20,
+      "slug": "unite-09-karsilastirmalar-ve-tercihler",
+      "catalog_json": "{\"id\":\"A2-09\",\"level\":\"a2\",\"number\":\"09\",\"slug\":\"unite-09-karsilastirmalar-ve-tercihler\",\"status\":\"planned\",\"title\":{\"de\":\"Vergleiche und Vorlieben\",\"en\":\"Comparisons and preferences\",\"tr\":\"Karşılaştırmalar ve tercihler\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-10",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 21,
+      "slug": "unite-10-gelecek-planlari-ve-neden-belirtme",
+      "catalog_json": "{\"id\":\"A2-10\",\"level\":\"a2\",\"number\":\"10\",\"slug\":\"unite-10-gelecek-planlari-ve-neden-belirtme\",\"status\":\"planned\",\"title\":{\"de\":\"Zukunftspläne und Begründungen\",\"en\":\"Future plans and giving reasons\",\"tr\":\"Gelecek planları ve neden belirtme\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-11",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 22,
+      "slug": "unite-11-kisa-e-postalar-ve-mesajlar",
+      "catalog_json": "{\"id\":\"A2-11\",\"level\":\"a2\",\"number\":\"11\",\"slug\":\"unite-11-kisa-e-postalar-ve-mesajlar\",\"status\":\"planned\",\"title\":{\"de\":\"Kurze E-Mails und Nachrichten\",\"en\":\"Short emails and messages\",\"tr\":\"Kısa e-postalar ve mesajlar\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "A2-12",
+      "program_id": "german",
+      "level_id": "a2",
+      "position": 23,
+      "slug": "unite-12-a2-yasam-senaryolari-ve-degerlendirme",
+      "catalog_json": "{\"id\":\"A2-12\",\"level\":\"a2\",\"number\":\"12\",\"slug\":\"unite-12-a2-yasam-senaryolari-ve-degerlendirme\",\"status\":\"planned\",\"title\":{\"de\":\"A2-Alltagsszenarien und Lernkontrolle\",\"en\":\"A2 everyday scenarios and assessment\",\"tr\":\"A2 yaşam senaryoları ve değerlendirme\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-01",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 24,
+      "slug": "unite-01-gecmis-olaylari-anlatma",
+      "catalog_json": "{\"id\":\"B1-01\",\"level\":\"b1\",\"number\":\"01\",\"slug\":\"unite-01-gecmis-olaylari-anlatma\",\"status\":\"planned\",\"title\":{\"de\":\"Vergangene Ereignisse erzählen\",\"en\":\"Narrating past events\",\"tr\":\"Geçmiş olayları anlatma\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-02",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 25,
+      "slug": "unite-02-gerekcelendirme-ve-yan-cumleler",
+      "catalog_json": "{\"id\":\"B1-02\",\"level\":\"b1\",\"number\":\"02\",\"slug\":\"unite-02-gerekcelendirme-ve-yan-cumleler\",\"status\":\"planned\",\"title\":{\"de\":\"Begründungen und Nebensätze\",\"en\":\"Giving reasons and subordinate clauses\",\"tr\":\"Gerekçelendirme ve yan cümleler\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-03",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 26,
+      "slug": "unite-03-is-basvurusu-ve-ozgecmis",
+      "catalog_json": "{\"id\":\"B1-03\",\"level\":\"b1\",\"number\":\"03\",\"slug\":\"unite-03-is-basvurusu-ve-ozgecmis\",\"status\":\"planned\",\"title\":{\"de\":\"Bewerbung und Lebenslauf\",\"en\":\"Job applications and CVs\",\"tr\":\"İş başvurusu ve özgeçmiş\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-04",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 27,
+      "slug": "unite-04-is-gorusmesi-ve-profesyonel-tanisma",
+      "catalog_json": "{\"id\":\"B1-04\",\"level\":\"b1\",\"number\":\"04\",\"slug\":\"unite-04-is-gorusmesi-ve-profesyonel-tanisma\",\"status\":\"planned\",\"title\":{\"de\":\"Vorstellungsgespräche und berufliche Vorstellung\",\"en\":\"Job interviews and professional introductions\",\"tr\":\"İş görüşmesi ve profesyonel tanışma\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-05",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 28,
+      "slug": "unite-05-is-yerinde-sorun-cozme",
+      "catalog_json": "{\"id\":\"B1-05\",\"level\":\"b1\",\"number\":\"05\",\"slug\":\"unite-05-is-yerinde-sorun-cozme\",\"status\":\"planned\",\"title\":{\"de\":\"Probleme am Arbeitsplatz lösen\",\"en\":\"Solving problems at work\",\"tr\":\"İş yerinde sorun çözme\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-06",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 29,
+      "slug": "unite-06-konut-komsuluk-ve-yonetim",
+      "catalog_json": "{\"id\":\"B1-06\",\"level\":\"b1\",\"number\":\"06\",\"slug\":\"unite-06-konut-komsuluk-ve-yonetim\",\"status\":\"planned\",\"title\":{\"de\":\"Wohnen, Nachbarschaft und Hausverwaltung\",\"en\":\"Housing, neighbours and property management\",\"tr\":\"Konut, komşuluk ve yönetim\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-07",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 30,
+      "slug": "unite-07-saglik-sigortasi-ve-tedavi-gorusmeleri",
+      "catalog_json": "{\"id\":\"B1-07\",\"level\":\"b1\",\"number\":\"07\",\"slug\":\"unite-07-saglik-sigortasi-ve-tedavi-gorusmeleri\",\"status\":\"planned\",\"title\":{\"de\":\"Krankenversicherung und Behandlungsgespräche\",\"en\":\"Health insurance and discussing treatment\",\"tr\":\"Sağlık sigortası ve tedavi görüşmeleri\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-08",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 31,
+      "slug": "unite-08-okul-ve-veli-toplantilari",
+      "catalog_json": "{\"id\":\"B1-08\",\"level\":\"b1\",\"number\":\"08\",\"slug\":\"unite-08-okul-ve-veli-toplantilari\",\"status\":\"planned\",\"title\":{\"de\":\"Schule und Elterngespräche\",\"en\":\"School and parent-teacher meetings\",\"tr\":\"Okul ve veli toplantıları\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-09",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 32,
+      "slug": "unite-09-banka-sozlesme-ve-tuketici-haklari",
+      "catalog_json": "{\"id\":\"B1-09\",\"level\":\"b1\",\"number\":\"09\",\"slug\":\"unite-09-banka-sozlesme-ve-tuketici-haklari\",\"status\":\"planned\",\"title\":{\"de\":\"Bank, Verträge und Verbraucherrechte\",\"en\":\"Banking, contracts and consumer rights\",\"tr\":\"Banka, sözleşme ve tüketici hakları\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-10",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 33,
+      "slug": "unite-10-goc-oturum-ve-resmi-yazismalar",
+      "catalog_json": "{\"id\":\"B1-10\",\"level\":\"b1\",\"number\":\"10\",\"slug\":\"unite-10-goc-oturum-ve-resmi-yazismalar\",\"status\":\"planned\",\"title\":{\"de\":\"Migration, Aufenthalt und Behördenkorrespondenz\",\"en\":\"Migration, residence and official correspondence\",\"tr\":\"Göç, oturum ve resmî yazışmalar\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-11",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 34,
+      "slug": "unite-11-haber-okuma-ve-fikir-aciklama",
+      "catalog_json": "{\"id\":\"B1-11\",\"level\":\"b1\",\"number\":\"11\",\"slug\":\"unite-11-haber-okuma-ve-fikir-aciklama\",\"status\":\"planned\",\"title\":{\"de\":\"Nachrichten lesen und Meinungen äußern\",\"en\":\"Reading news and expressing opinions\",\"tr\":\"Haber okuma ve fikir açıklama\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-12",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 35,
+      "slug": "unite-12-seyahat-ve-beklenmedik-durumlar",
+      "catalog_json": "{\"id\":\"B1-12\",\"level\":\"b1\",\"number\":\"12\",\"slug\":\"unite-12-seyahat-ve-beklenmedik-durumlar\",\"status\":\"planned\",\"title\":{\"de\":\"Reisen und unerwartete Situationen\",\"en\":\"Travel and unexpected situations\",\"tr\":\"Seyahat ve beklenmedik durumlar\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-13",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 36,
+      "slug": "unite-13-sunum-yapma-ve-tartismaya-katilma",
+      "catalog_json": "{\"id\":\"B1-13\",\"level\":\"b1\",\"number\":\"13\",\"slug\":\"unite-13-sunum-yapma-ve-tartismaya-katilma\",\"status\":\"planned\",\"title\":{\"de\":\"Präsentieren und an Diskussionen teilnehmen\",\"en\":\"Giving presentations and joining discussions\",\"tr\":\"Sunum yapma ve tartışmaya katılma\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-14",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 37,
+      "slug": "unite-14-b1-sinav-becerileri-dinleme-okuma-yazma-konusma",
+      "catalog_json": "{\"id\":\"B1-14\",\"level\":\"b1\",\"number\":\"14\",\"slug\":\"unite-14-b1-sinav-becerileri-dinleme-okuma-yazma-konusma\",\"status\":\"planned\",\"title\":{\"de\":\"B1-Prüfungsfertigkeiten: Hören, Lesen, Schreiben und Sprechen\",\"en\":\"B1 exam skills: listening, reading, writing and speaking\",\"tr\":\"B1 sınav becerileri: dinleme/okuma/yazma/konuşma\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B1-15",
+      "program_id": "german",
+      "level_id": "b1",
+      "position": 38,
+      "slug": "unite-15-b1-genel-degerlendirme",
+      "catalog_json": "{\"id\":\"B1-15\",\"level\":\"b1\",\"number\":\"15\",\"slug\":\"unite-15-b1-genel-degerlendirme\",\"status\":\"planned\",\"title\":{\"de\":\"B1-Gesamtlernkontrolle\",\"en\":\"B1 overall assessment\",\"tr\":\"B1 genel değerlendirme\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-01",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 39,
+      "slug": "unite-01-karmasik-yan-cumleler-ve-baglaclar",
+      "catalog_json": "{\"id\":\"B2-01\",\"level\":\"b2\",\"number\":\"01\",\"slug\":\"unite-01-karmasik-yan-cumleler-ve-baglaclar\",\"status\":\"planned\",\"title\":{\"de\":\"Komplexe Nebensätze und Konnektoren\",\"en\":\"Complex subordinate clauses and conjunctions\",\"tr\":\"Karmaşık yan cümleler ve bağlaçlar\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-02",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 40,
+      "slug": "unite-02-konjunktiv-ii-ve-varsayimlar",
+      "catalog_json": "{\"id\":\"B2-02\",\"level\":\"b2\",\"number\":\"02\",\"slug\":\"unite-02-konjunktiv-ii-ve-varsayimlar\",\"status\":\"planned\",\"title\":{\"de\":\"Konjunktiv II und hypothetische Situationen\",\"en\":\"Subjunctive II and hypothetical situations\",\"tr\":\"Konjunktiv II ve varsayımlar\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-03",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 41,
+      "slug": "unite-03-passiv-ve-surec-anlatimi",
+      "catalog_json": "{\"id\":\"B2-03\",\"level\":\"b2\",\"number\":\"03\",\"slug\":\"unite-03-passiv-ve-surec-anlatimi\",\"status\":\"planned\",\"title\":{\"de\":\"Passiv und Prozessbeschreibung\",\"en\":\"The passive voice and describing processes\",\"tr\":\"Passiv ve süreç anlatımı\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-04",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 42,
+      "slug": "unite-04-dolayli-anlatim-ve-aktarma",
+      "catalog_json": "{\"id\":\"B2-04\",\"level\":\"b2\",\"number\":\"04\",\"slug\":\"unite-04-dolayli-anlatim-ve-aktarma\",\"status\":\"planned\",\"title\":{\"de\":\"Indirekte Rede und Wiedergabe von Aussagen\",\"en\":\"Indirect speech and reporting\",\"tr\":\"Dolaylı anlatım ve aktarma\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-05",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 43,
+      "slug": "unite-05-uzun-metinlerde-arguman-yapisi",
+      "catalog_json": "{\"id\":\"B2-05\",\"level\":\"b2\",\"number\":\"05\",\"slug\":\"unite-05-uzun-metinlerde-arguman-yapisi\",\"status\":\"planned\",\"title\":{\"de\":\"Argumentationsstruktur in längeren Texten\",\"en\":\"Argument structure in longer texts\",\"tr\":\"Uzun metinlerde argüman yapısı\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-06",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 44,
+      "slug": "unite-06-toplanti-yonetimi-ve-geri-bildirim",
+      "catalog_json": "{\"id\":\"B2-06\",\"level\":\"b2\",\"number\":\"06\",\"slug\":\"unite-06-toplanti-yonetimi-ve-geri-bildirim\",\"status\":\"planned\",\"title\":{\"de\":\"Besprechungen leiten und Feedback geben\",\"en\":\"Leading meetings and giving feedback\",\"tr\":\"Toplantı yönetimi ve geri bildirim\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-07",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 45,
+      "slug": "unite-07-muzakere-itiraz-ve-cozum-onerisi",
+      "catalog_json": "{\"id\":\"B2-07\",\"level\":\"b2\",\"number\":\"07\",\"slug\":\"unite-07-muzakere-itiraz-ve-cozum-onerisi\",\"status\":\"planned\",\"title\":{\"de\":\"Verhandeln, Einwände und Lösungsvorschläge\",\"en\":\"Negotiation, objections and proposing solutions\",\"tr\":\"Müzakere, itiraz ve çözüm önerisi\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-08",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 46,
+      "slug": "unite-08-mesleki-yazismalar-ve-raporlar",
+      "catalog_json": "{\"id\":\"B2-08\",\"level\":\"b2\",\"number\":\"08\",\"slug\":\"unite-08-mesleki-yazismalar-ve-raporlar\",\"status\":\"planned\",\"title\":{\"de\":\"Berufliche Korrespondenz und Berichte\",\"en\":\"Professional correspondence and reports\",\"tr\":\"Mesleki yazışmalar ve raporlar\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-09",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 47,
+      "slug": "unite-09-is-ve-ekonomi-haberleri",
+      "catalog_json": "{\"id\":\"B2-09\",\"level\":\"b2\",\"number\":\"09\",\"slug\":\"unite-09-is-ve-ekonomi-haberleri\",\"status\":\"planned\",\"title\":{\"de\":\"Wirtschafts- und Berufsnachrichten\",\"en\":\"Business and economic news\",\"tr\":\"İş ve ekonomi haberleri\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-10",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 48,
+      "slug": "unite-10-saglik-ve-toplumsal-politikalar",
+      "catalog_json": "{\"id\":\"B2-10\",\"level\":\"b2\",\"number\":\"10\",\"slug\":\"unite-10-saglik-ve-toplumsal-politikalar\",\"status\":\"planned\",\"title\":{\"de\":\"Gesundheit und Sozialpolitik\",\"en\":\"Health and social policy\",\"tr\":\"Sağlık ve toplumsal politikalar\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-11",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 49,
+      "slug": "unite-11-cevre-teknoloji-ve-dijital-hayat",
+      "catalog_json": "{\"id\":\"B2-11\",\"level\":\"b2\",\"number\":\"11\",\"slug\":\"unite-11-cevre-teknoloji-ve-dijital-hayat\",\"status\":\"planned\",\"title\":{\"de\":\"Umwelt, Technologie und digitales Leben\",\"en\":\"Environment, technology and digital life\",\"tr\":\"Çevre, teknoloji ve dijital hayat\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-12",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 50,
+      "slug": "unite-12-kulturlerarasi-iletisim",
+      "catalog_json": "{\"id\":\"B2-12\",\"level\":\"b2\",\"number\":\"12\",\"slug\":\"unite-12-kulturlerarasi-iletisim\",\"status\":\"planned\",\"title\":{\"de\":\"Interkulturelle Kommunikation\",\"en\":\"Intercultural communication\",\"tr\":\"Kültürlerarası iletişim\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-13",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 51,
+      "slug": "unite-13-veri-ve-grafik-yorumlama",
+      "catalog_json": "{\"id\":\"B2-13\",\"level\":\"b2\",\"number\":\"13\",\"slug\":\"unite-13-veri-ve-grafik-yorumlama\",\"status\":\"planned\",\"title\":{\"de\":\"Daten und Grafiken interpretieren\",\"en\":\"Interpreting data and charts\",\"tr\":\"Veri ve grafik yorumlama\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-14",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 52,
+      "slug": "unite-14-b2-sinav-becerileri-ve-ornek-uygulamalar",
+      "catalog_json": "{\"id\":\"B2-14\",\"level\":\"b2\",\"number\":\"14\",\"slug\":\"unite-14-b2-sinav-becerileri-ve-ornek-uygulamalar\",\"status\":\"planned\",\"title\":{\"de\":\"B2-Prüfungsfertigkeiten und Übungsaufgaben\",\"en\":\"B2 exam skills and practice tasks\",\"tr\":\"B2 sınav becerileri ve örnek uygulamalar\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    },
+    {
+      "unit_id": "B2-15",
+      "program_id": "german",
+      "level_id": "b2",
+      "position": 53,
+      "slug": "unite-15-b2-kapsamli-degerlendirme",
+      "catalog_json": "{\"id\":\"B2-15\",\"level\":\"b2\",\"number\":\"15\",\"slug\":\"unite-15-b2-kapsamli-degerlendirme\",\"status\":\"planned\",\"title\":{\"de\":\"B2-Umfassende Lernkontrolle\",\"en\":\"B2 comprehensive assessment\",\"tr\":\"B2 kapsamlı değerlendirme\"}}",
+      "plan_source_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    }
+  ],
+  "briefs": [
+    {
+      "unit_id": "A1-06",
+      "title": {
+        "tr": "Meslekler ve çalışma hayatına giriş",
+        "en": "Jobs and the world of work",
+        "de": "Berufe und Arbeitswelt"
+      },
+      "grammar_focus": "Meslek isimleri (dişil -in), nicht/kein, arbeiten als",
+      "dialogue": "Was machen Sie beruflich?",
+      "brief_sha256": "5cca9d1ecac57bf574d02e723052b26d2448224b005dc4de5301dfa29c059038",
+      "audio": [
+        {
+          "path": "audio/A1-U06-D01.mp3",
+          "sha256": "77a8080b57434411f4048d8f71f0ff6c43754592bc7eafd8432d03564a1ea6bc",
+          "seconds": 15.24,
+          "transcript_sha256": "264f87fac1d871589172b45105ce25bd15e3775d3039ecc166b1f6a936dbd7fd",
+          "original_metadata_id": "A1-U06-D01"
+        },
+        {
+          "path": "audio/A1-U06-D02.mp3",
+          "sha256": "e8fa4d096d0fae8d56fae577aa48429ea8c102a61ffdb46acc89e723fb705773",
+          "seconds": 15.6,
+          "transcript_sha256": "6e996cf1fb49a656088b5a2a9abbbdb173d348d0d862f8516236e926a4e22887",
+          "original_metadata_id": "A1-U06-D02"
+        },
+        {
+          "path": "audio/A1-U06-D03.mp3",
+          "sha256": "e1b7161840cb5f784c484e913d437fb3d7bf08f45c8d01acfc10cceede6a82c4",
+          "seconds": 15.12,
+          "transcript_sha256": "d9b9ffeb42bcc97260c9833501b13b9b29a3719942887a436017f987209fabe3",
+          "original_metadata_id": "A1-U06-D03"
+        },
+        {
+          "path": "audio/A1-U06-D04.mp3",
+          "sha256": "061e7c3e2207fec51b287b0dafaffda2025be63f1dc86dcbeafbd094521b3588",
+          "seconds": 18.26,
+          "transcript_sha256": "44ce1f2495cbe4150d4f0be7cf1c79c1b8704f93c1a1104a88f926dea1f6bdea",
+          "original_metadata_id": "A1-U06-D04"
+        },
+        {
+          "path": "audio_v14/A1-U06-COMM.mp3",
+          "sha256": "d3b3cd47c2e18eee8ee005e4bd5e0914cdbc8ab170b07609ae5666d33ac59835",
+          "seconds": 36.62,
+          "transcript_sha256": "b030f2dfdd9c8f5356ed7443875807ea277960872bf1b95d5d2de94e6eb63775",
+          "original_metadata_id": "A1-U06-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A1-07",
+      "title": {
+        "tr": "Günler, saatler ve randevular",
+        "en": "Days, times and appointments",
+        "de": "Tage, Uhrzeiten und Termine"
+      },
+      "grammar_focus": "Saat, günler, am/um, randevu kalıpları",
+      "dialogue": "Ein Termin am Mittwoch",
+      "brief_sha256": "8cc0b4ab436075f716bf75e8bcd033d5817547cf84ad26646bdc3c7a1ab4e74b",
+      "audio": [
+        {
+          "path": "audio/A1-U07-D01.mp3",
+          "sha256": "e1391de6a55500e1923d464761d82f413ab0bfea3671bfa08e0e974193d41b96",
+          "seconds": 16.7,
+          "transcript_sha256": "77a6093d0af7d7d31f4e1debe69e69e83957c6f9ddc792c16624c245bbabaf42",
+          "original_metadata_id": "A1-U07-D01"
+        },
+        {
+          "path": "audio/A1-U07-D02.mp3",
+          "sha256": "e9bd1ce1b322c85f539a5dfbd26ad028af3ee747fd894ead0e5ab3390006b9bd",
+          "seconds": 13.34,
+          "transcript_sha256": "3d6df44af5c87c9e0c6ac9b9f202ef45e48a2345d9104a46f3a2eb3549aeb1c9",
+          "original_metadata_id": "A1-U07-D02"
+        },
+        {
+          "path": "audio/A1-U07-D03.mp3",
+          "sha256": "990050fbc6bd092c6ef9d305fa63212e5cd11bf02bee427d15b194f7d6717ac5",
+          "seconds": 18.24,
+          "transcript_sha256": "60eaaae74a25ff9312de50d1f36f4c9d8eed4dbd1306fd68ff72149efe480884",
+          "original_metadata_id": "A1-U07-D03"
+        },
+        {
+          "path": "audio/A1-U07-D04.mp3",
+          "sha256": "c3ad6d101ca0dd6284ade38f45249e89dc8bafbc1f6f6f6cef67ab0bb650a0cc",
+          "seconds": 14.02,
+          "transcript_sha256": "189cb80952eace6b12595bd97b69b551cb1ae7f283dc61e539fd920eef362e54",
+          "original_metadata_id": "A1-U07-D04"
+        },
+        {
+          "path": "audio_new/A1-U07-COMM.mp3",
+          "sha256": "31e94a07c2b3a2a2b962f5832bf2bce09d7d3a62799740fdc54c2be29409204f",
+          "seconds": 23.9,
+          "transcript_sha256": "876088e4210d15e921542fd2f295c411758c42bf5dfcf93cd25eeb59fd26af88",
+          "original_metadata_id": "A1-U07-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A1-08",
+      "title": {
+        "tr": "Günlük rutin ve zaman",
+        "en": "Daily routine and time",
+        "de": "Tagesablauf und Zeit"
+      },
+      "grammar_focus": "Ayrılabilen fiiller (aufstehen), zaman zarfları, fiil çekimi",
+      "dialogue": "Mein Tag beginnt früh",
+      "brief_sha256": "ecac6e62f4944b7626b8177ad1a6384f423a94db7c8a3cce7e523e5caa4b72f8",
+      "audio": [
+        {
+          "path": "audio/A1-U08-D01.mp3",
+          "sha256": "08a0dd180de56586a59c5a4be3cd95f789740678a11b69c7f39bb7a05416980b",
+          "seconds": 13.32,
+          "transcript_sha256": "74c2d7eeb4a927dd8518d403db602db18a014f85a5f88f8f9677d6972a572958",
+          "original_metadata_id": "A1-U08-D01"
+        },
+        {
+          "path": "audio/A1-U08-D02.mp3",
+          "sha256": "dc5d5bdb743a8556041ef5f41e5a919a6e92c09b0813d9033c98c9d3269f24e2",
+          "seconds": 16.61,
+          "transcript_sha256": "503cac97051d40fb8230a4498eeeccb2ae8ce50b26b1ea5a3941d7e608453563",
+          "original_metadata_id": "A1-U08-D02"
+        },
+        {
+          "path": "audio/A1-U08-D03.mp3",
+          "sha256": "92ef2967f09cb97d8f708a67bb7c9e3b912fad9f533e89ec43289694824a1dfe",
+          "seconds": 13.97,
+          "transcript_sha256": "e7215b8a865bf15cbfc94c6701924957b60b0d72ef495bab5d183208129a12f5",
+          "original_metadata_id": "A1-U08-D03"
+        },
+        {
+          "path": "audio/A1-U08-D04.mp3",
+          "sha256": "65324b7bc105aa0dce2af4a505a177fec1fd3a69ad5bfb646a67420b223fe546",
+          "seconds": 17.47,
+          "transcript_sha256": "91412e6244650770e1d91ba3ae1549135512951ff260ba0d8b7d70c655ae53eb",
+          "original_metadata_id": "A1-U08-D04"
+        },
+        {
+          "path": "audio_v14/A1-U08-COMM.mp3",
+          "sha256": "32c6812cd953c73400d62fb8f2b9fcf318eafabc49743ff31091833be32670b5",
+          "seconds": 31.58,
+          "transcript_sha256": "96c12ee7c4b97484d7cfc32e244d8c9c64ede503af1e149e4f4f264317d3947b",
+          "original_metadata_id": "A1-U08-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A1-09",
+      "title": {
+        "tr": "Yiyecekler ve market alışverişi",
+        "en": "Food and grocery shopping",
+        "de": "Lebensmittel und Einkaufen"
+      },
+      "grammar_focus": "Akkusativ, möchten, miktar sözcükleri",
+      "dialogue": "Einkaufen auf dem Markt",
+      "brief_sha256": "39537eeb7cdbcb902e9962d81a07a4cdf822371064f2d313503a97f7587fe39d",
+      "audio": [
+        {
+          "path": "audio/A1-U09-D01.mp3",
+          "sha256": "a9bde76769ce85316322081cb9fdc9a18dacb47b1c255729c217d13de9bb5400",
+          "seconds": 15.05,
+          "transcript_sha256": "a9c50f6c4172d8c3c166ae5725da11dd335bb00c87e522a5bcc02464af3096df",
+          "original_metadata_id": "A1-U09-D01"
+        },
+        {
+          "path": "audio/A1-U09-D02.mp3",
+          "sha256": "4c017c04f3f6fdf648bacbb14590793930f4b7289bd22a2f2daf2122d7945877",
+          "seconds": 14.64,
+          "transcript_sha256": "f53c5d59904299e20166e725050218d618cff0eddb5379bf70678660609f4a9d",
+          "original_metadata_id": "A1-U09-D02"
+        },
+        {
+          "path": "audio/A1-U09-D03.mp3",
+          "sha256": "d99305a0258fb0c2fae43c037fc0d386e1739f50ae2eb04c63e77f54120259f1",
+          "seconds": 16.97,
+          "transcript_sha256": "da8098e71554ca8e1a1b7fb7da09e993d77325470cffe680bd5a6706012da8ee",
+          "original_metadata_id": "A1-U09-D03"
+        },
+        {
+          "path": "audio/A1-U09-D04.mp3",
+          "sha256": "099ad851ad90af2e5ad5d11517fdd2f83aec737c7da251d3e025b2d81da14225",
+          "seconds": 14.16,
+          "transcript_sha256": "ef18ba103c816b9c17eb6cb7cced799e70eb9388cbd45be585a983be6d5f046b",
+          "original_metadata_id": "A1-U09-D04"
+        },
+        {
+          "path": "audio_new/A1-U09-COMM.mp3",
+          "sha256": "3af18c3392b49579d55e7adfe2c6bb8fdbd260f5dd146e569c3d7eda4442d414",
+          "seconds": 24.31,
+          "transcript_sha256": "9729636ea0f7c56d953784dfddf1407df039637365a93c8bf08e4c883994a115",
+          "original_metadata_id": "A1-U09-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A1-10",
+      "title": {
+        "tr": "Ev, odalar ve eşyalar",
+        "en": "Home, rooms and furniture",
+        "de": "Wohnung, Räume und Möbel"
+      },
+      "grammar_focus": "Mekân ifadeleri (stehen/liegen, auf/in/neben), Nominativ-Akkusativ tekrarı",
+      "dialogue": "Wo steht der Tisch?",
+      "brief_sha256": "756ed0107d4929249134d8a47c72fdc51931fbc89e2fa2f326730b675f4b1561",
+      "audio": [
+        {
+          "path": "audio/A1-U10-D01.mp3",
+          "sha256": "72c2bf94a393629f6d0e08acd0a1d4bbd77881b99b2aa498ce0a6991914849e7",
+          "seconds": 15.26,
+          "transcript_sha256": "dcf3b83911b553614984d422da6f325e35d5b2d59e8f5abc3765a8da71ff7e4b",
+          "original_metadata_id": "A1-U10-D01"
+        },
+        {
+          "path": "audio/A1-U10-D02.mp3",
+          "sha256": "79b0273818938654da8ef6560877f535b4526fdd4256fcc333eb72452037f4a0",
+          "seconds": 13.92,
+          "transcript_sha256": "17bcc6824fdc50295ebcff20a77a77f1fc40ac4c7409bbfacb10decc06373205",
+          "original_metadata_id": "A1-U10-D02"
+        },
+        {
+          "path": "audio/A1-U10-D03.mp3",
+          "sha256": "9e3291da01c21a60b3edc92aec144992cd8f254a3a0b158ed18f491f78dd7d8c",
+          "seconds": 16.39,
+          "transcript_sha256": "968e8904b54ace58927b24a1f517b71b12b7680dac6a60aa9bab2303739ce75e",
+          "original_metadata_id": "A1-U10-D03"
+        },
+        {
+          "path": "audio/A1-U10-D04.mp3",
+          "sha256": "c460fae0fbb2c5df52bc48a4cc56ba18a9f73c2a9ded1523c5478e1a57bb6e0d",
+          "seconds": 14.23,
+          "transcript_sha256": "b023d0708719e0c92c593e655ada9f3eea88f010e630205278c18725c7787705",
+          "original_metadata_id": "A1-U10-D04"
+        },
+        {
+          "path": "audio_v14/A1-U10-COMM.mp3",
+          "sha256": "fc5b6fd6c71c0e7f38217cee0fb9ff11e36b6f80a7222e062bcf751944975aa1",
+          "seconds": 35.38,
+          "transcript_sha256": "10ac9d03575c9b062dd3d80f32c9cc97d64bc343deefb112702a1f7c79158b2a",
+          "original_metadata_id": "A1-U10-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A1-11",
+      "title": {
+        "tr": "Şehirde yol bulma ve ulaşım",
+        "en": "Finding your way and transport",
+        "de": "Orientierung und Verkehr"
+      },
+      "grammar_focus": "Emir kipi, zu/nach/mit + Dativ (sabit kalıp), ulaşım",
+      "dialogue": "Zum Bahnhof",
+      "brief_sha256": "34f050b755ada4c9a02765fe27399296b71866ab5704863be0f55f62f5992332",
+      "audio": [
+        {
+          "path": "audio/A1-U11-D01.mp3",
+          "sha256": "75c71a58e542f55b18c9f1cd31adc2643ab2ffbe4b329472bead710b68c9e8c0",
+          "seconds": 13.25,
+          "transcript_sha256": "3b03369da8ec1d65ced7790f334f0e50aebf8ab99378c5807349f8759fd5fd42",
+          "original_metadata_id": "A1-U11-D01"
+        },
+        {
+          "path": "audio/A1-U11-D02.mp3",
+          "sha256": "448b3792299251759055fdf5593ad8d6aa7da5b4105f12b7318cb28920b0d725",
+          "seconds": 15.1,
+          "transcript_sha256": "1d79c9af64ca0c44c5daaa7f4f9bf1d92b341095f9bd3738408f7ef0295bfec7",
+          "original_metadata_id": "A1-U11-D02"
+        },
+        {
+          "path": "audio/A1-U11-D03.mp3",
+          "sha256": "e1438f5a7dbc7e4321a5d3140d3ffee4529fa3ea7e02ebbb195f0de60e010d86",
+          "seconds": 13.99,
+          "transcript_sha256": "f9168a00a44e402fba3bccaeb7098aa233172671a633e105eae9d35d2610e949",
+          "original_metadata_id": "A1-U11-D03"
+        },
+        {
+          "path": "audio/A1-U11-D04.mp3",
+          "sha256": "13fa525a73ceed7528c279075f53ebd7283ba0f20061f7fd26ad4885ca2cca9d",
+          "seconds": 17.26,
+          "transcript_sha256": "3904bce1858ef4a7cb5bf0745f728c5de9bd951b8e842dbcd1e096be1c76c1c4",
+          "original_metadata_id": "A1-U11-D04"
+        },
+        {
+          "path": "audio_new/A1-U11-COMM.mp3",
+          "sha256": "3db17c0ce96b7d95fe80c4c36ccc9ff140eea072f134827a908275a672843d6c",
+          "seconds": 18.98,
+          "transcript_sha256": "58629fa87aab18499deec7d72c35a8b392387eb1592eb8d8abf47aafb3a59200",
+          "original_metadata_id": "A1-U11-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A1-12",
+      "title": {
+        "tr": "A1 günlük yaşam tekrarı ve değerlendirme",
+        "en": "A1 everyday review and assessment",
+        "de": "A1-Alltagswiederholung und Lernkontrolle"
+      },
+      "grammar_focus": "A1 genel tekrar + mini sınav",
+      "dialogue": "Ein Samstag in Münster",
+      "brief_sha256": "eb2f39ed4916199165cd72f5e3e138bdd5e5df56deba24e257c7c9c1bec056ee",
+      "audio": [
+        {
+          "path": "audio/A1-U12-D01.mp3",
+          "sha256": "ae98307d6a6eb5e237c94b1e75698df002ef66496198c64703406ec11b691269",
+          "seconds": 17.35,
+          "transcript_sha256": "b2e704e7d4272729150b50f1fd15230ab65ac562e62d9fdfdac583796b2b8333",
+          "original_metadata_id": "A1-U12-D01"
+        },
+        {
+          "path": "audio/A1-U12-D02.mp3",
+          "sha256": "f2bd921e54a7cd1aafc5b2eb7edcf132fb105e2da68022d6b96feae6bc9b654e",
+          "seconds": 13.39,
+          "transcript_sha256": "2821cfb1478c9129c80b21fa8746cfdc69def26619008b79a28371bdc7c84c6f",
+          "original_metadata_id": "A1-U12-D02"
+        },
+        {
+          "path": "audio/A1-U12-D03.mp3",
+          "sha256": "e96363e804df4a88f02d9d647154208d583ba609c0ee6c96f8e390583941a24e",
+          "seconds": 15.41,
+          "transcript_sha256": "5c505226f63dc9d14b23bed6ed68aa5b996c5eb898347e43ac2fa89bf3776e0a",
+          "original_metadata_id": "A1-U12-D03"
+        },
+        {
+          "path": "audio/A1-U12-D04.mp3",
+          "sha256": "07a554baea7b64ba96b8649308d68ba8b216980bc618355db174cd88fbc50132",
+          "seconds": 14.09,
+          "transcript_sha256": "d287a8661868b898e5f35dbb05699229cd1123cfa80a9b17dfec968bfe874206",
+          "original_metadata_id": "A1-U12-D04"
+        },
+        {
+          "path": "audio_v14/A1-U12-COMM.mp3",
+          "sha256": "093d6ee9e1127058dc113a4562bae44c985a8e1e8d5e3817723b4ef8b1aeb24b",
+          "seconds": 40.99,
+          "transcript_sha256": "9e5d488dd7daf86d66134f4af804f71a4e3817e122383d0e72e82e0420277495",
+          "original_metadata_id": "A1-U12-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-01",
+      "title": {
+        "tr": "Geçmiş deneyimler: Perfekt",
+        "en": "Past experiences: the perfect tense",
+        "de": "Vergangene Erlebnisse: Perfekt"
+      },
+      "grammar_focus": "Perfekt (haben/sein), Partizip II",
+      "dialogue": "Was hast du gestern gemacht?",
+      "brief_sha256": "15eada65c5ed76056221e5dd98f022d182806e9570ecb101008dd3ca58cac868",
+      "audio": [
+        {
+          "path": "audio/A2-U01-D01.mp3",
+          "sha256": "dd82c45e524442fa3a684366156e767bfe576ccdd7af23f5c456995a684a491b",
+          "seconds": 14.81,
+          "transcript_sha256": "9f54176be148c28bdf5d5ed9917f472db0599fe0e9a299ae7507c99a72260191",
+          "original_metadata_id": "A2-U01-D01"
+        },
+        {
+          "path": "audio/A2-U01-D02.mp3",
+          "sha256": "af83fbf8d3d256dd63e9ebad08deb3cd29eda20dd06ee8cf5584387908521f40",
+          "seconds": 16.15,
+          "transcript_sha256": "f35e41c32b054d06a329d96ad4742ace5a8fbe685ce0d058f30171802ab995df",
+          "original_metadata_id": "A2-U01-D02"
+        },
+        {
+          "path": "audio/A2-U01-D03.mp3",
+          "sha256": "28420d07ed8e8f62d7d4b5fee93fabe046fd4cb873e47bad8fc48a0ce9203e09",
+          "seconds": 12.58,
+          "transcript_sha256": "8fef98ba89412c9230b5b8cfd0cb5e23ec197bd0bbff8c0cac7623f12a98961c",
+          "original_metadata_id": "A2-U01-D03"
+        },
+        {
+          "path": "audio/A2-U01-D04.mp3",
+          "sha256": "7e05e3982c4bad2c82cf995e42eddc172d1e267bf4825dd51ce092d48356c01a",
+          "seconds": 13.3,
+          "transcript_sha256": "a0ff298679f82af08bbd8418dba33cbb55585302208335d7b3d22fe0a9fe5dce",
+          "original_metadata_id": "A2-U01-D04"
+        },
+        {
+          "path": "audio_v14/A2-U01-COMM.mp3",
+          "sha256": "7e68adb8f8cce2e470f80f560d2a47777f37ffa89402d7161acfe3104f4b7dff",
+          "seconds": 47.64,
+          "transcript_sha256": "7ef9d9f950af53b4880bbfecd00ee5047b36d4b68c67d65e98dcad9c5b2ac1e1",
+          "original_metadata_id": "A2-U01-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-02",
+      "title": {
+        "tr": "Sağlık, doktor ve eczane",
+        "en": "Health, doctors and pharmacies",
+        "de": "Gesundheit, Arzt und Apotheke"
+      },
+      "grammar_focus": "Modalverben (müssen/sollen/dürfen), beden bölümleri, seit + Dativ",
+      "dialogue": "Ein Termin mit Rückfrage",
+      "brief_sha256": "ec7fa1ae2ad264baf911bdda076dfe77664434d56bc1ae462351ac48a7d55bc2",
+      "audio": [
+        {
+          "path": "audio/A2-U02-D01.mp3",
+          "sha256": "f057e3200b4e39ec94d3aacc1815f560808aba0589f42451d7f22fa2f38eb4b5",
+          "seconds": 15.55,
+          "transcript_sha256": "3bc32f8f36e038c6e05dc41cc79f99bfc2d0429d7870de0a821b24e46345b836",
+          "original_metadata_id": "A2-U02-D01"
+        },
+        {
+          "path": "audio/A2-U02-D02.mp3",
+          "sha256": "c11b9068ed6f908f7d441874b80e9fbe0b5afa6f6665f01905a976792a71f0fb",
+          "seconds": 11.9,
+          "transcript_sha256": "f64c4d38863d761997cf2837dcbc22b9ea325021fb6dfa9715d2abd24c7daedd",
+          "original_metadata_id": "A2-U02-D02"
+        },
+        {
+          "path": "audio/A2-U02-D03.mp3",
+          "sha256": "bf9abc6838be141a4d4e0e21b92c46a6549c5af810057333831ae62d92f8842d",
+          "seconds": 15.91,
+          "transcript_sha256": "6b570004d6db5ef43b20b054850123a5c8aa6744442d8fa762761f5d269842c0",
+          "original_metadata_id": "A2-U02-D03"
+        },
+        {
+          "path": "audio/A2-U02-D04.mp3",
+          "sha256": "5860d3fbfb2f477a61f65f918481f182c81cb6e75e75e55cef4dc1cc97ba586d",
+          "seconds": 11.38,
+          "transcript_sha256": "536feb1681385fb290a1a4ec6251e7a14a5b1224db2c4c9e43ac48b167b9ef66",
+          "original_metadata_id": "A2-U02-D04"
+        },
+        {
+          "path": "audio_new/A2-U02-COMM.mp3",
+          "sha256": "35be52b7c360d153e87d198c9e0e531fda9e42fa346d7200be6fe96af45ed7ba",
+          "seconds": 35.09,
+          "transcript_sha256": "92f78812d76d435065bae20e7164ef4779c614f3cfb3edb16fbe86b7a236b8ae",
+          "original_metadata_id": "A2-U02-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-03",
+      "title": {
+        "tr": "Ev arama ve kira iletişimi",
+        "en": "Finding a home and discussing rent",
+        "de": "Wohnungssuche und Kommunikation zur Miete"
+      },
+      "grammar_focus": "Dativ, Nebenkosten/kira sözcükleri, sıfat çekiminin girişi",
+      "dialogue": "Eine Wohnung mit Nebenkosten",
+      "brief_sha256": "2c3f3b580f9940a78b115a9ca5588fb1fb4cd2046a99ac6a7fdff915f82d9e11",
+      "audio": [
+        {
+          "path": "audio/A2-U03-D01.mp3",
+          "sha256": "e4a074f8e651076d9e4a1d059dcd7612daf6c50c5c56e988ba3e12c784e9d26a",
+          "seconds": 13.42,
+          "transcript_sha256": "327088d5583ce0250123fe4b47cd3c9a800bb130de57281f21d0a42484b0f6c5",
+          "original_metadata_id": "A2-U03-D01"
+        },
+        {
+          "path": "audio/A2-U03-D02.mp3",
+          "sha256": "dd250d23cba9d3a94c29c3be5591ebd963f5f5c9b09937bc190188a94f1e4ea3",
+          "seconds": 13.63,
+          "transcript_sha256": "22156252e845f444a82ac105b8865849879c2f99ae7e861a3210ea201672e8a9",
+          "original_metadata_id": "A2-U03-D02"
+        },
+        {
+          "path": "audio/A2-U03-D03.mp3",
+          "sha256": "309533ef15ecbbf9efd10ebfc6f6b0f9ff0b1c4795acbf6a4b3f38dadfdd8b4b",
+          "seconds": 12.84,
+          "transcript_sha256": "2ca35a6ce3aa0ec4a7c7cbc4a77dfe96c5a3de60a1149c569f26e7c432f92115",
+          "original_metadata_id": "A2-U03-D03"
+        },
+        {
+          "path": "audio/A2-U03-D04.mp3",
+          "sha256": "5ffc5c67dc7f2ac1545541001c59af085a98ab5ff952938329fafb02ccd456e1",
+          "seconds": 15.67,
+          "transcript_sha256": "98d4797c21d050a3d1d454a2ab13a5e51fa59ff604bcd779080fa09802727310",
+          "original_metadata_id": "A2-U03-D04"
+        },
+        {
+          "path": "audio_new/A2-U03-COMM.mp3",
+          "sha256": "76b257c18dc194db70f9535296616dfb0da2c95c526f8bdaf09310ec9f800db6",
+          "seconds": 31.63,
+          "transcript_sha256": "c1acc979ade96ad549fa683123b579c90fdb44f49b896c6af2eb1f833deb3983",
+          "original_metadata_id": "A2-U03-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-04",
+      "title": {
+        "tr": "Alışveriş, iade ve şikâyet",
+        "en": "Shopping, returns and complaints",
+        "de": "Einkaufen, Rückgabe und Reklamation"
+      },
+      "grammar_focus": "Sıfat çekimi, Komparativ girişi, şikâyet kalıpları",
+      "dialogue": "Die Jacke ist beschädigt",
+      "brief_sha256": "2de1971063ff3d80345825f67548ce2747db9cff3134284dc116c7b47d2dbf48",
+      "audio": [
+        {
+          "path": "audio/A2-U04-D01.mp3",
+          "sha256": "9ee316fb31ada2a90353e53d2a4e722bbcfbd1dbde67b209c0f80a2d3ed85bab",
+          "seconds": 13.92,
+          "transcript_sha256": "1cd8e882a91929cb89a71eea938e2812e183f1e9f4d885d2100a1078a39a8d3d",
+          "original_metadata_id": "A2-U04-D01"
+        },
+        {
+          "path": "audio/A2-U04-D02.mp3",
+          "sha256": "04f8292803f7145c18b285fb960439b1101ed155e21c410d1f01a27445b3ffd6",
+          "seconds": 12.84,
+          "transcript_sha256": "309901a5405c3fb19518ba934e8decb792efbeb9573fe506b46a7acb1526fdb1",
+          "original_metadata_id": "A2-U04-D02"
+        },
+        {
+          "path": "audio/A2-U04-D03.mp3",
+          "sha256": "09c627908dac5c02d3883af2068741d4b9b01abdc350a761ef05c842fc861c32",
+          "seconds": 15.02,
+          "transcript_sha256": "019b1df62fe00879a09b4e8b30bc70137054e557777568798e7fb06c0e02bb24",
+          "original_metadata_id": "A2-U04-D03"
+        },
+        {
+          "path": "audio/A2-U04-D04.mp3",
+          "sha256": "34ac02cf34fb1188970957dc83239effccd8361698b103a2ca6b7ca6fc9b1d1c",
+          "seconds": 12.67,
+          "transcript_sha256": "479048681ef39ca5ffef165b0e7feb09049613e75ca963174cc2dda460b83a63",
+          "original_metadata_id": "A2-U04-D04"
+        },
+        {
+          "path": "audio_new/A2-U04-COMM.mp3",
+          "sha256": "97d4c7c9ea0373930696dbfc32c4e9479f78e2b986a1e2483fba826b5cfb9cd2",
+          "seconds": 34.06,
+          "transcript_sha256": "988d68811353cd77ca6833dc4d8018f29b92a5198aabbfaec17e418cc1cdd0df",
+          "original_metadata_id": "A2-U04-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-05",
+      "title": {
+        "tr": "İş yerinde görevler ve talimatlar",
+        "en": "Tasks and instructions at work",
+        "de": "Aufgaben und Anweisungen am Arbeitsplatz"
+      },
+      "grammar_focus": "Emir kipi + Modalverben (görev/talimat), Präteritum von sein/haben",
+      "dialogue": "Die Lieferung kommt später",
+      "brief_sha256": "642b024ff20fb2076197080d21f026583a1018795dea48b2993887dfb94262ac",
+      "audio": [
+        {
+          "path": "audio/A2-U05-D01.mp3",
+          "sha256": "a2adde0ccb7eaaebfdbe460c1f87964ef6cd175df098361c8d3a89beb0345e92",
+          "seconds": 12.82,
+          "transcript_sha256": "13dd209dcb488a00577ea1ae33702e54dda3e221c344a75317a5f7304a1cec8f",
+          "original_metadata_id": "A2-U05-D01"
+        },
+        {
+          "path": "audio/A2-U05-D02.mp3",
+          "sha256": "bf460ba3d8f5d0f8dbf54d0b513f57a91f813a5603b7ff8dd6f94708211d434a",
+          "seconds": 14.4,
+          "transcript_sha256": "8e68bed3f50b596e56c4abd84092502fb75d728503680387fee1ccb8757153a2",
+          "original_metadata_id": "A2-U05-D02"
+        },
+        {
+          "path": "audio/A2-U05-D03.mp3",
+          "sha256": "b44f09b7d9901cb889a3745ed7ee029ff0f95b092f88056d24d64035fc5ac980",
+          "seconds": 12.22,
+          "transcript_sha256": "d0ee9af49af79be1fddee4f419d3a8b0593312030a154410995d607aef090471",
+          "original_metadata_id": "A2-U05-D03"
+        },
+        {
+          "path": "audio/A2-U05-D04.mp3",
+          "sha256": "cb4323bad8b2e0d793d3b985bab4ae54a46a58f0a59e2ca4dc3573835b5455f1",
+          "seconds": 13.03,
+          "transcript_sha256": "a7ab0aac05ab911372c5816a8da42c36a52827e2f545b136a4259502a4d91c62",
+          "original_metadata_id": "A2-U05-D04"
+        },
+        {
+          "path": "audio_v14/A2-U05-COMM.mp3",
+          "sha256": "ee2885996f98dae9f3be2f9fdbb11dbebf502760a761c0352012f6e873184dec",
+          "seconds": 43.92,
+          "transcript_sha256": "e128d52da964f1967f7a7ff6117dd380f424f00ba3db6e1e82d15868a5843f42",
+          "original_metadata_id": "A2-U05-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-06",
+      "title": {
+        "tr": "Resmî randevu ve form doldurma",
+        "en": "Official appointments and filling in forms",
+        "de": "Behördentermine und Formulare ausfüllen"
+      },
+      "grammar_focus": "Resmî kibarlık, könnte/würde (kalıp), form doldurma",
+      "dialogue": "Unterlagen für den Termin",
+      "brief_sha256": "73a5bca902911325667054c323f07cdcbdda39ad54ed50ddbdb3f095d560c2e4",
+      "audio": [
+        {
+          "path": "audio/A2-U06-D01.mp3",
+          "sha256": "a46a0fce497ac4c8b82ac0a27b55ed2e6daebf51719906c2a6a1bd659185bde7",
+          "seconds": 16.06,
+          "transcript_sha256": "ca7e68f45a7ab9447853a3cf6ac43e9c9173413ba2e74d21b869c45b60d82759",
+          "original_metadata_id": "A2-U06-D01"
+        },
+        {
+          "path": "audio/A2-U06-D02.mp3",
+          "sha256": "c16a7d51665619d676530200e3c90731f6e223bb8657705b8c8eb4feedaa46da",
+          "seconds": 11.95,
+          "transcript_sha256": "82093de7f4429e63d699239217770cbcebb5ec691fd9098bdcbdc804c779cf92",
+          "original_metadata_id": "A2-U06-D02"
+        },
+        {
+          "path": "audio/A2-U06-D03.mp3",
+          "sha256": "b19f3a0464dfd16f5bfa4259ae3ab2fbf4301cdfdf8e2f8924654fb81dd258b3",
+          "seconds": 16.27,
+          "transcript_sha256": "53b2a3e600c13049c5364d8e9e264918a2dc08ef92d02da4473a0fdb09fb52a7",
+          "original_metadata_id": "A2-U06-D03"
+        },
+        {
+          "path": "audio/A2-U06-D04.mp3",
+          "sha256": "b8b3ed8be4ef016dd0e01ffb369240dee32c380f41d6d3a2e00a2e14e86000b2",
+          "seconds": 14.74,
+          "transcript_sha256": "90b77d1d91d679834b4ab82683f150bfe1ee559297722d43e0cb9cf014a69338",
+          "original_metadata_id": "A2-U06-D04"
+        },
+        {
+          "path": "audio_new/A2-U06-COMM.mp3",
+          "sha256": "dc53a01573d0b59ec754e5bbd9a84a8ac5bed142642f91fede7330d2ae595e5a",
+          "seconds": 30.29,
+          "transcript_sha256": "67d6e1956dd3e5df125ad50127f61e7f1285c945a1dd42ea04cf6ceb95c24afc",
+          "original_metadata_id": "A2-U06-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-07",
+      "title": {
+        "tr": "Yolculuk, tatil ve konaklama",
+        "en": "Travel, holidays and accommodation",
+        "de": "Reisen, Urlaub und Unterkunft"
+      },
+      "grammar_focus": "Wechselpräpositionen (Wo?/Wohin?), Präteritum von sein/haben, konaklama",
+      "dialogue": "Ein ruhigeres Zimmer finden",
+      "brief_sha256": "ec8fb92d3ce43bd558b8cd9b6e509c72c3b70b34f44eb060e088eb2e9d9d6cbd",
+      "audio": [
+        {
+          "path": "audio/A2-U07-D01.mp3",
+          "sha256": "9e6166d6a647d14de15f2defff7cdb4af718005d95012b207f819c789f1e6a5f",
+          "seconds": 12.65,
+          "transcript_sha256": "58b0fced840d96329163efee71adc8289878f2f2de7bcf9827f5080706b1e7f1",
+          "original_metadata_id": "A2-U07-D01"
+        },
+        {
+          "path": "audio/A2-U07-D02.mp3",
+          "sha256": "2d06b7e5b66654f4377829b7acc1f75769cb5d70a88efab16e918b5207d635b6",
+          "seconds": 13.9,
+          "transcript_sha256": "6cd1c5ab94c9f949b63d777976ed85e5028ee3cc154743a4b96f38a1f0b0bfe6",
+          "original_metadata_id": "A2-U07-D02"
+        },
+        {
+          "path": "audio/A2-U07-D03.mp3",
+          "sha256": "026b75624ce4cadf1ba2701dffc68e662b5e933d7a55f6eeb990436ec09df37f",
+          "seconds": 12.43,
+          "transcript_sha256": "dad4d7f8290ac7ab33025bb3abf22ad0715bcde32c9ddb43782bff21b7019509",
+          "original_metadata_id": "A2-U07-D03"
+        },
+        {
+          "path": "audio/A2-U07-D04.mp3",
+          "sha256": "fad5bc88d30fc6ece217d781a111bb020ddb37f6cdda3ce2c25def5a43c12466",
+          "seconds": 15.26,
+          "transcript_sha256": "563ca0ebc65ebd476baf152be8fddd8eeaaecbd0e6f00c0ca416b94d298406f0",
+          "original_metadata_id": "A2-U07-D04"
+        },
+        {
+          "path": "audio_v14/A2-U07-COMM.mp3",
+          "sha256": "42716d7f20cfa86d0e5029016bc3d2dd669347a16105884b936c5524fe0c85eb",
+          "seconds": 49.58,
+          "transcript_sha256": "bd93133f366800b4fa09490bb8e3852cf0c76ad34c2d6d65db1ab1707624c76a",
+          "original_metadata_id": "A2-U07-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-08",
+      "title": {
+        "tr": "Arkadaşlık, davet ve sosyal yaşam",
+        "en": "Friendship, invitations and social life",
+        "de": "Freundschaft, Einladungen und soziales Leben"
+      },
+      "grammar_focus": "weil/dass (Nebensatz giriş), Dativ-Pronomen, davet/ret",
+      "dialogue": "Kommst du am Freitag?",
+      "brief_sha256": "ed00b6299e6f747ea890515b56e372825d0246edd8a053361e147319dbfa880b",
+      "audio": [
+        {
+          "path": "audio/A2-U08-D01.mp3",
+          "sha256": "d09743c2086ac737504e99bbd0a31e7c6ded91354739cab75440ef109f521328",
+          "seconds": 14.52,
+          "transcript_sha256": "cce33788cb8082d80d7882edc1214b516b9ee7dda30fbf28830c9c4d11c1bbdf",
+          "original_metadata_id": "A2-U08-D01"
+        },
+        {
+          "path": "audio/A2-U08-D02.mp3",
+          "sha256": "5d7fd70dfcb051ad661becf4473187def1fd93f4572da9e04d7e79b654a62095",
+          "seconds": 10.54,
+          "transcript_sha256": "fdd7ba2d9e674efac1a432b711fcf8af9e75c1f5441911625cc030cfa724df06",
+          "original_metadata_id": "A2-U08-D02"
+        },
+        {
+          "path": "audio/A2-U08-D03.mp3",
+          "sha256": "50939be6df9d132be45eade292acf45ccfa34c691393b7e22003d2d518d30a04",
+          "seconds": 13.7,
+          "transcript_sha256": "4ff15b22854cb41425e68deba8823fd3374fe79aa040d7793f32c1ab578660f5",
+          "original_metadata_id": "A2-U08-D03"
+        },
+        {
+          "path": "audio/A2-U08-D04.mp3",
+          "sha256": "0295648fefea3260f153a0efbf9c14b85af9d55eebdf4937b15f55f934ccfde6",
+          "seconds": 11.64,
+          "transcript_sha256": "0252bbd88647d4546965079202eba36a5cb215f82a5629118608a3e46ece4cc1",
+          "original_metadata_id": "A2-U08-D04"
+        },
+        {
+          "path": "audio_v14/A2-U08-COMM.mp3",
+          "sha256": "8c519fdbd6478ea45a6e410a58ec34e02ea77e5a25c5ded90dc18a7ba7617cfd",
+          "seconds": 45.94,
+          "transcript_sha256": "d9ec0dc3bb238970784f3335349fec7404fd6b141576198eacd8d07f45e36e75",
+          "original_metadata_id": "A2-U08-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-09",
+      "title": {
+        "tr": "Karşılaştırmalar ve tercihler",
+        "en": "Comparisons and preferences",
+        "de": "Vergleiche und Vorlieben"
+      },
+      "grammar_focus": "Komparativ/Superlativ, tercih ve karşılaştırma",
+      "dialogue": "Bus oder Fahrrad?",
+      "brief_sha256": "aee239aed625c5ba1cb6208e049aba7255126a158f401c80287f769065247ce1",
+      "audio": [
+        {
+          "path": "audio/A2-U09-D01.mp3",
+          "sha256": "117962490fd553285549707ccc4b7ffee555ee7bd2e81dfd0802f07e306e307f",
+          "seconds": 12.41,
+          "transcript_sha256": "8217da69301bee710df4204bd14ff3be4c16cfc552771fcd785333a33820b2c8",
+          "original_metadata_id": "A2-U09-D01"
+        },
+        {
+          "path": "audio/A2-U09-D02.mp3",
+          "sha256": "312e88042d284370c099d14a81a65fa6523049f51ac093ad1519fedf1ba1b68e",
+          "seconds": 15.07,
+          "transcript_sha256": "f3db16fe0217c99c0a7082645f54154a540236e478a5d3a2aa680b6cda5f1d95",
+          "original_metadata_id": "A2-U09-D02"
+        },
+        {
+          "path": "audio/A2-U09-D03.mp3",
+          "sha256": "c888b6eae11c7164949fb62c81a44c3c147e04a4e94429babfd9ca4dfaaa8741",
+          "seconds": 13.66,
+          "transcript_sha256": "4d67a1768662994d97cf87c53984bbfeacad84ac8b41dca75c230641d5a67561",
+          "original_metadata_id": "A2-U09-D03"
+        },
+        {
+          "path": "audio/A2-U09-D04.mp3",
+          "sha256": "257a5815829cd86d32e6eff1ed69a951fdfa382cfb05bfd2b857f3774c53c997",
+          "seconds": 15.96,
+          "transcript_sha256": "6d0e676cb2ec68a6c4fac3bb68e7bc4c452d90bfa205ef25700486b9eb1fe3c9",
+          "original_metadata_id": "A2-U09-D04"
+        },
+        {
+          "path": "audio_v14/A2-U09-COMM.mp3",
+          "sha256": "9b27c3ea37fc84a667239d2ad39c227a8716cc979f7f8d2146f7bbe20273361f",
+          "seconds": 38.98,
+          "transcript_sha256": "aa4dba91a66ef19870203c91506afe4b7bf38d34583d00a665d04fa439a5956c",
+          "original_metadata_id": "A2-U09-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-10",
+      "title": {
+        "tr": "Gelecek planları ve neden belirtme",
+        "en": "Future plans and giving reasons",
+        "de": "Zukunftspläne und Begründungen"
+      },
+      "grammar_focus": "werden + Infinitiv, weil/denn/deshalb",
+      "dialogue": "Wir lernen zusammen weiter",
+      "brief_sha256": "9593b4fbba4a183632503f0dc8e658f9c00e2d1b1152ebd00b053597b8d5f36d",
+      "audio": [
+        {
+          "path": "audio/A2-U10-D01.mp3",
+          "sha256": "0c77e0f52fe1d2a1fe5138b1412b84fb1f2925bf3ac5830d74a09ba5a60d0fec",
+          "seconds": 12.86,
+          "transcript_sha256": "27ff672fc31cc440b9a452cadec7a1b535f44a3d37e3997d6c74c1857117fce1",
+          "original_metadata_id": "A2-U10-D01"
+        },
+        {
+          "path": "audio/A2-U10-D02.mp3",
+          "sha256": "09cf59408644adea20823ceed240ef994dde300ee5ef28b38bf9da2dffbf650f",
+          "seconds": 11.02,
+          "transcript_sha256": "9b4cf9bf79952a636c6af14084e5eea83e010ab0e89affca42e33a2a5a0efbc1",
+          "original_metadata_id": "A2-U10-D02"
+        },
+        {
+          "path": "audio/A2-U10-D03.mp3",
+          "sha256": "d954ede6be24e128f010abb4e388383e928919d0284c35947930ec72449ca242",
+          "seconds": 11.28,
+          "transcript_sha256": "84165b2485736ec2af7d95df4df0e062c6ed762b3b60ee3390658d5e737031b1",
+          "original_metadata_id": "A2-U10-D03"
+        },
+        {
+          "path": "audio/A2-U10-D04.mp3",
+          "sha256": "0aa986b1ae80b385bc6abd9f81d8c9828029e4f07dec5bd57d919a00bf20a7ec",
+          "seconds": 11.71,
+          "transcript_sha256": "fc931611b0d9e5bb3cc3b4a1369c6ec06a2c4164eceb8c9936b6004ddea2b4f7",
+          "original_metadata_id": "A2-U10-D04"
+        },
+        {
+          "path": "audio_v14/A2-U10-COMM.mp3",
+          "sha256": "729f340bc3380901898f413573acc2c4f0abdc48f5f251e1e8beabfbbca4ee82",
+          "seconds": 42.79,
+          "transcript_sha256": "f00215b4ede8fe9041a97877a6b6fce78178dfe8a0def1c74103ae3e341c7aab",
+          "original_metadata_id": "A2-U10-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-11",
+      "title": {
+        "tr": "Kısa e-postalar ve mesajlar",
+        "en": "Short emails and messages",
+        "de": "Kurze E-Mails und Nachrichten"
+      },
+      "grammar_focus": "E-posta yapısı, bağlaçlar (und/aber/oder/denn), kibar hitap",
+      "dialogue": "Eine Nachricht höflich schreiben",
+      "brief_sha256": "d5bb21ae04e5b685b93c7914773b93b3f5b84950d6d712a7c57db4d6c0329fbf",
+      "audio": [
+        {
+          "path": "audio/A2-U11-D01.mp3",
+          "sha256": "e6df86157890c6663e7b8d4b8abe22df32a655d3094d9a2634133d254f67f308",
+          "seconds": 12.86,
+          "transcript_sha256": "900a5d87483a14bdd7870b93584ec90bc0167171e7fe4c7aae1754a07ad0e07c",
+          "original_metadata_id": "A2-U11-D01"
+        },
+        {
+          "path": "audio/A2-U11-D02.mp3",
+          "sha256": "2b996844c5a5f37cb918a969e3d4e643c5ca77181ed4baefee85d461d19d226b",
+          "seconds": 10.99,
+          "transcript_sha256": "63df289411aa9d325b2187a0591cd858368aa72668000e7e2605e0eef36c115c",
+          "original_metadata_id": "A2-U11-D02"
+        },
+        {
+          "path": "audio/A2-U11-D03.mp3",
+          "sha256": "e055d7c3ef1fdacdd3671f1c7ebc66b7fc38932d2aab91e9a7d445e077c52142",
+          "seconds": 14.81,
+          "transcript_sha256": "89872c4a0867b5772b9f3410ace9986a4eed90a5a4d4be5de75e8cef52f7f61c",
+          "original_metadata_id": "A2-U11-D03"
+        },
+        {
+          "path": "audio/A2-U11-D04.mp3",
+          "sha256": "d1ef635859b14b71f95d00246ce65d4c9766118b26b60003576661141a35e206",
+          "seconds": 12.29,
+          "transcript_sha256": "431592b66e2d04fbe6fbb3bcc882dbc593e6abf659ea070665c424a36833839b",
+          "original_metadata_id": "A2-U11-D04"
+        },
+        {
+          "path": "audio_v14/A2-U11-COMM.mp3",
+          "sha256": "74c5e1aed2572103cc45d588ff1ac789c391b64878095c3fb3daf98584e6e763",
+          "seconds": 43.7,
+          "transcript_sha256": "b5cdb1c794241156666ef9191bc78605351d87b6deafc09ba0ded1980c0996eb",
+          "original_metadata_id": "A2-U11-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "A2-12",
+      "title": {
+        "tr": "A2 yaşam senaryoları ve değerlendirme",
+        "en": "A2 everyday scenarios and assessment",
+        "de": "A2-Alltagsszenarien und Lernkontrolle"
+      },
+      "grammar_focus": "A2 genel tekrar + senaryo sınavı",
+      "dialogue": "Drei Termine an einem Tag",
+      "brief_sha256": "66fe78040cf69dca90281b39c4b8dbd9f531e72640a24e1f152f4b6ca52a8b2e",
+      "audio": [
+        {
+          "path": "audio/A2-U12-D01.mp3",
+          "sha256": "848777a8ee0e57d77d212ab803dd92994b6f0e4ecb4c91289c1bc55c1b5ce073",
+          "seconds": 12.02,
+          "transcript_sha256": "c5ad96cccb75c402c063d174af539209a62241f507dd05dcfec8a07cf7102d85",
+          "original_metadata_id": "A2-U12-D01"
+        },
+        {
+          "path": "audio/A2-U12-D02.mp3",
+          "sha256": "359d4be5e789b8a3d9ae23de1b480426ee3aed6256d24dbb2800b023fbb5d5c7",
+          "seconds": 15.77,
+          "transcript_sha256": "7de2d49423dc80929818969ef744900951274450ae924c44a2d6219bcd1e1c57",
+          "original_metadata_id": "A2-U12-D02"
+        },
+        {
+          "path": "audio/A2-U12-D03.mp3",
+          "sha256": "a518a03b84d0077d58da22ad0a6441b84ee09584138449b587f992db049519df",
+          "seconds": 13.2,
+          "transcript_sha256": "40574000a79e59ce769213bd34f22f9be4ff5188ddcde5e807a1dfc56762a75a",
+          "original_metadata_id": "A2-U12-D03"
+        },
+        {
+          "path": "audio/A2-U12-D04.mp3",
+          "sha256": "c697599b562e9a815fcebb879b15971f476d7d106900424d1cc94a8f188cbe52",
+          "seconds": 16.54,
+          "transcript_sha256": "2c3103c478148f20a5521c46c95aaf0dcedd1046d3ae95d648d9a7c93c0ca521",
+          "original_metadata_id": "A2-U12-D04"
+        },
+        {
+          "path": "audio_v14/A2-U12-COMM.mp3",
+          "sha256": "c95106657552ba67b1b33b8a858ab756e39f7c5ea2709a5bc6824ae1737892ec",
+          "seconds": 45.79,
+          "transcript_sha256": "e981ff6bd03fa05b02c5bd2324ff600747cfbd4474f6e226554bf3b3219324ce",
+          "original_metadata_id": "A2-U12-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-01",
+      "title": {
+        "tr": "Geçmiş olayları anlatma",
+        "en": "Narrating past events",
+        "de": "Vergangene Ereignisse erzählen"
+      },
+      "grammar_focus": "Präteritum, Plusquamperfekt, anlatı bağlaçları (als/nachdem)",
+      "dialogue": "Ein Missverständnis beim Umzug",
+      "brief_sha256": "54165d6733a70a0c81094ef1fd254b85f9013a1dca479cb30ea067a5f642cd20",
+      "audio": [
+        {
+          "path": "audio/B1-U01-D01.mp3",
+          "sha256": "f5260ad93bb910e9cf9b73e1a36c12922dae12a1dbc13c380dd0a72bff2d0b8f",
+          "seconds": 28.22,
+          "transcript_sha256": "3c3c5c8aeb60f05b40da0d7e8c8b31047c5db3963526f4e3ac214586646d72a4",
+          "original_metadata_id": "B1-U01-D01"
+        },
+        {
+          "path": "audio/B1-U01-D02.mp3",
+          "sha256": "be99a821a14b719ec8be2cf8775c1582108abab4b5f34bcc239b884ac73898e7",
+          "seconds": 32.98,
+          "transcript_sha256": "88b63e8e581967b5612d5466c399b58adfa27849873f4afb5d33bbc1770fe62d",
+          "original_metadata_id": "B1-U01-D02"
+        },
+        {
+          "path": "audio/B1-U01-D03.mp3",
+          "sha256": "66b847687d835f14b9528db54999026fc784f2e27d79e2a0104334080950b030",
+          "seconds": 25.13,
+          "transcript_sha256": "f54049575895abfeca5e041a2968d088072667dcc01f6dd60adb9a3af8d64f4c",
+          "original_metadata_id": "B1-U01-D03"
+        },
+        {
+          "path": "audio/B1-U01-D04.mp3",
+          "sha256": "dedb6b10578033b3bc423b8ad0985bba169872a84847d94fe6cb066f780f5607",
+          "seconds": 29.02,
+          "transcript_sha256": "95b37408bec5b069e60b5ab85fcf08f63eec559bb99c17337050ed29b14a8d15",
+          "original_metadata_id": "B1-U01-D04"
+        },
+        {
+          "path": "audio_v14/B1-U01-COMM.mp3",
+          "sha256": "ce7be9767654a446d2a28c0409775500ebddf0f25db1ba5adc15c84a1a2b1364",
+          "seconds": 65.02,
+          "transcript_sha256": "34f658c2dfa6da336378d4830c95d75e91cca5b5543811c77991eddede43ecd6",
+          "original_metadata_id": "B1-U01-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-02",
+      "title": {
+        "tr": "Gerekçelendirme ve yan cümleler",
+        "en": "Giving reasons and subordinate clauses",
+        "de": "Begründungen und Nebensätze"
+      },
+      "grammar_focus": "weil/obwohl/damit/wenn/als, Nebensatz sözcük sırası",
+      "dialogue": "Warum lernen wir lieber morgens?",
+      "brief_sha256": "ab6871ab37fca22f9aa387487a87ef2c038eac1011e671379a48ac4db8c2bd7e",
+      "audio": [
+        {
+          "path": "audio/B1-U02-D01.mp3",
+          "sha256": "9cbd94ece8aa4c691930f47874474eaa946eadba6307df4690025ac729d6874a",
+          "seconds": 38.45,
+          "transcript_sha256": "3d6b15d008017fa3e9e63fd9ece4472050a55fcb19da47d8ba188454e36c8b2b",
+          "original_metadata_id": "B1-U02-D01"
+        },
+        {
+          "path": "audio/B1-U02-D02.mp3",
+          "sha256": "74aeaf9366629aa91e1e8cc575fabc35855c4e4607286550a71548ff0a6b0027",
+          "seconds": 32.5,
+          "transcript_sha256": "5478f464a5859cf70837e5cdc5b13cdc7716c7cec715532d407ccdad3e7f908a",
+          "original_metadata_id": "B1-U02-D02"
+        },
+        {
+          "path": "audio/B1-U02-D03.mp3",
+          "sha256": "06c26812589ff408a292525181accdce67916a1cbe4a48946ebbd16cc05f15fb",
+          "seconds": 42.12,
+          "transcript_sha256": "7e5f3948548d5ed69454cb3019d0e5603c813479da73f80c99a95e8ee60367cc",
+          "original_metadata_id": "B1-U02-D03"
+        },
+        {
+          "path": "audio/B1-U02-D04.mp3",
+          "sha256": "173b6d029b7bdef84aafc9632f75f4919c039ae3de5796e9194e5118b26c1a19",
+          "seconds": 32.38,
+          "transcript_sha256": "ceab57ae84aa9f941bfb41684d93c419cd6d7a2eaa8f444705c14c88a0ea0017",
+          "original_metadata_id": "B1-U02-D04"
+        },
+        {
+          "path": "audio_v14/B1-U02-COMM.mp3",
+          "sha256": "e97bfbeef46b8faed6e27566dd807febb73ec4cee35014903847d0de417be9f3",
+          "seconds": 71.9,
+          "transcript_sha256": "42c16c5b86d96beab58a8a6434d93d6aa27438039615914d0c8e5944dab416f9",
+          "original_metadata_id": "B1-U02-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-03",
+      "title": {
+        "tr": "İş başvurusu ve özgeçmiş",
+        "en": "Job applications and CVs",
+        "de": "Bewerbung und Lebenslauf"
+      },
+      "grammar_focus": "Relativsätze, Lebenslauf dili, özgeçmiş sözcükleri",
+      "dialogue": "Wie eine Bewerbung konkret wird",
+      "brief_sha256": "e4a83a35c34c18f60a31e3e1ca2a36ff9deb76d63b5ebf98540bbba6cab30c33",
+      "audio": [
+        {
+          "path": "audio/B1-U03-D01.mp3",
+          "sha256": "fc12606362089cb80274777d4de15656dc0bebd4fe4a7b98052bfebcdd9bbab1",
+          "seconds": 39.84,
+          "transcript_sha256": "6095122c889d550306e4231e50be234cbecc0ebb69912d4a074f39c2e1cb3a8d",
+          "original_metadata_id": "B1-U03-D01"
+        },
+        {
+          "path": "audio/B1-U03-D02.mp3",
+          "sha256": "1caa7458711a52a95846acf0d86bd036d099839065bc3c20bb5a0d0993ca52f1",
+          "seconds": 39.98,
+          "transcript_sha256": "577929199d3e536ddff7ff79b21225773207b0dd199828a62ff647f23ee2a566",
+          "original_metadata_id": "B1-U03-D02"
+        },
+        {
+          "path": "audio/B1-U03-D03.mp3",
+          "sha256": "a97915c8fb2e68cd1c3479357496056e40ffbca86921ac34d6d1c08694e9fc22",
+          "seconds": 33.5,
+          "transcript_sha256": "b61d68ebee6d616c2fa2268d231f12f3902b0ff5c64fec811d60e3cc700602c9",
+          "original_metadata_id": "B1-U03-D03"
+        },
+        {
+          "path": "audio/B1-U03-D04.mp3",
+          "sha256": "f41587bb1f41b251a4d00ef8415c816cf678f04b2bf826a0a094f07cc5b9032d",
+          "seconds": 36.24,
+          "transcript_sha256": "5ec263210fe64336798107ac4e026693101c3f3962e6f9590006f283fb7f84ff",
+          "original_metadata_id": "B1-U03-D04"
+        },
+        {
+          "path": "audio_new/B1-U03-COMM.mp3",
+          "sha256": "fd14ed504a643ecb89e71fccc404a42bfa1e708ce0a03d8533f32191b7ed1685",
+          "seconds": 71.18,
+          "transcript_sha256": "f9d8443580e01bd16cfaf8fa07ee98950d57bd11981e115b18f28136ab29789a",
+          "original_metadata_id": "B1-U03-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-04",
+      "title": {
+        "tr": "İş görüşmesi ve profesyonel tanışma",
+        "en": "Job interviews and professional introductions",
+        "de": "Vorstellungsgespräche und berufliche Vorstellung"
+      },
+      "grammar_focus": "Konjunktiv II (kibar), dolaylı sorular, mülakat kalıpları",
+      "dialogue": "Ein Beispiel statt einer Floskel",
+      "brief_sha256": "56a37cbe17e06d1cb1a24e86cb2ff39d35f4c96f8bd9286c53ddb10a3718661f",
+      "audio": [
+        {
+          "path": "audio/B1-U04-D01.mp3",
+          "sha256": "7a46fc51dada8aa5e4ec1964ca2e3bae0de2285f63d92c40fc1f11d79c75bb50",
+          "seconds": 27.1,
+          "transcript_sha256": "e7b646863a5dda648269885eceeef2dfbde51abf4ab5050c2b40687605211139",
+          "original_metadata_id": "B1-U04-D01"
+        },
+        {
+          "path": "audio/B1-U04-D02.mp3",
+          "sha256": "0886632e0c27b622b081b23f687c28338d171c51670916c5bc4404493feeeb83",
+          "seconds": 22.92,
+          "transcript_sha256": "569e2d5bf741aae6986e67d762a037b94f6d0e9b41687da7ef10b12330d8a59d",
+          "original_metadata_id": "B1-U04-D02"
+        },
+        {
+          "path": "audio/B1-U04-D03.mp3",
+          "sha256": "bf9573d9bbeb9d6f05ce217293de86ee6bfe302717ff596a1733681debab936c",
+          "seconds": 22.01,
+          "transcript_sha256": "009d080cb029ef7f8a9a3e40b7a38dc9650bcfefa4cc345548d8d477a717100d",
+          "original_metadata_id": "B1-U04-D03"
+        },
+        {
+          "path": "audio/B1-U04-D04.mp3",
+          "sha256": "4042fd2ce89fcbee49a8ed7694fc916728d00842688991b194dc3f4ce15b3535",
+          "seconds": 28.78,
+          "transcript_sha256": "08cea0230becc55f77d7008ae59234e1f6d5adb2c4620d156cdb5463b44dbd79",
+          "original_metadata_id": "B1-U04-D04"
+        },
+        {
+          "path": "audio_v14/B1-U04-COMM.mp3",
+          "sha256": "5db7246871c8efa0f4786be9ccb8676b773f9a3c306d6228f4411cade90e711c",
+          "seconds": 66.26,
+          "transcript_sha256": "5f1fc49ddab07e0f8a6c8bde7da3438dca02c3f93c88e8afd0bdf22fd7b14140",
+          "original_metadata_id": "B1-U04-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-05",
+      "title": {
+        "tr": "İş yerinde sorun çözme",
+        "en": "Solving problems at work",
+        "de": "Probleme am Arbeitsplatz lösen"
+      },
+      "grammar_focus": "Passiv Präsens, sorun tanımlama/çözüm önerisi",
+      "dialogue": "Ein Fehler im Ablauf",
+      "brief_sha256": "bf3a11680ca96bc26c7e365329fc0ceaa26bc3f70ee3dbc1f3d0c26f9a733ad4",
+      "audio": [
+        {
+          "path": "audio/B1-U05-D01.mp3",
+          "sha256": "08a5a4f2756a5cb87d8f84830d418c95fb7afb95269e9cd92e05b1f2d06f35d9",
+          "seconds": 20.18,
+          "transcript_sha256": "749d11f06e4bf8ece9c69225d633166fb071cf10b67270be081e2d6620b76442",
+          "original_metadata_id": "B1-U05-D01"
+        },
+        {
+          "path": "audio/B1-U05-D02.mp3",
+          "sha256": "ebcf6b891c3aa29bc1fc14acc856085f4f59ac7f335815a40d92406f245a4ffe",
+          "seconds": 26.52,
+          "transcript_sha256": "fd237f89c97e5f363ce57ffc84f27a7784173d8c50ef521e6a3d0135a1065d21",
+          "original_metadata_id": "B1-U05-D02"
+        },
+        {
+          "path": "audio/B1-U05-D03.mp3",
+          "sha256": "b842ca18fe7cbd5b5924d410a7bf2575fbac0e3accd7b844c0eceea708a94ac9",
+          "seconds": 20.06,
+          "transcript_sha256": "25d4400e84ea46d299a15f5b22d9cca8262704f94d0d561793a6e6fb0b25d8a6",
+          "original_metadata_id": "B1-U05-D03"
+        },
+        {
+          "path": "audio/B1-U05-D04.mp3",
+          "sha256": "ab2802863ee170cc6a9cfda2f9919554a81da7645d00ea8ddd91bf4a32dfa146",
+          "seconds": 26.98,
+          "transcript_sha256": "a26619c7018d60296d8ea92c802916f8fa83445a8f367c252153244e9ccf05b5",
+          "original_metadata_id": "B1-U05-D04"
+        },
+        {
+          "path": "audio_new/B1-U05-COMM.mp3",
+          "sha256": "f3104416f5454aee0239c821bcee5399dc0b5e63d71be1cbffc73da63292f0f1",
+          "seconds": 52.2,
+          "transcript_sha256": "74fc5e426e985caa11f675cec092bcce6e219d54d9be469780a5efde1334a6f6",
+          "original_metadata_id": "B1-U05-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-06",
+      "title": {
+        "tr": "Konut, komşuluk ve yönetim",
+        "en": "Housing, neighbours and property management",
+        "de": "Wohnen, Nachbarschaft und Hausverwaltung"
+      },
+      "grammar_focus": "Genitiv, Relativsätze devamı, komşuluk/Hausordnung dili",
+      "dialogue": "Lärm im Treppenhaus",
+      "brief_sha256": "93239119369b61aa511b36c0ab0a390d6ea28ccedb47aebad05464278606abeb",
+      "audio": [
+        {
+          "path": "audio/B1-U06-D01.mp3",
+          "sha256": "9d5a515f64786281416fa0a6801486fc4f5b040e39e2793bb0bb3463f8574177",
+          "seconds": 26.86,
+          "transcript_sha256": "2054f7239039a61fd4024a5ba7f222e9178c31519d8141d1708f3454af160f92",
+          "original_metadata_id": "B1-U06-D01"
+        },
+        {
+          "path": "audio/B1-U06-D02.mp3",
+          "sha256": "91563eeca8eee03b3132f2c0cc43e5beed5d2b061a7c95d783e26fa64c6b7679",
+          "seconds": 26.33,
+          "transcript_sha256": "4dfda815eb5239c3494e8d757d9e2565b9b6194fc4fa139eeafeeecb1ad6f574",
+          "original_metadata_id": "B1-U06-D02"
+        },
+        {
+          "path": "audio/B1-U06-D03.mp3",
+          "sha256": "19b1ffc25036887b529bd6214eb1e568b28aa421c72332c4af7077c401d26fc5",
+          "seconds": 27.12,
+          "transcript_sha256": "779fe058b1d531ae665e04e0a7451e6beaa7480d7e9bec01298d6e0da890b1f6",
+          "original_metadata_id": "B1-U06-D03"
+        },
+        {
+          "path": "audio/B1-U06-D04.mp3",
+          "sha256": "d9d051c976517a7643d2780fb54e1cfae3ecbecf98842c039995971ebe211806",
+          "seconds": 14.09,
+          "transcript_sha256": "8a4ed44e17b9bc4dc5957619f56a075e901d12798a496427a27e88b5a2b25020",
+          "original_metadata_id": "B1-U06-D04"
+        },
+        {
+          "path": "audio_v14/B1-U06-COMM.mp3",
+          "sha256": "abc6912263c94bef43b2130a861a4b293dc8b00ad4dac5be296562b171208c6f",
+          "seconds": 65.69,
+          "transcript_sha256": "505959183074b54e04b6c24d63ba240e598a0a6cdbf784653200d81e26b6b3e2",
+          "original_metadata_id": "B1-U06-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-07",
+      "title": {
+        "tr": "Sağlık sigortası ve tedavi görüşmeleri",
+        "en": "Health insurance and discussing treatment",
+        "de": "Krankenversicherung und Behandlungsgespräche"
+      },
+      "grammar_focus": "Infinitiv mit zu, sigorta/tedavi sözcükleri",
+      "dialogue": "Welche Behandlung übernimmt die Kasse?",
+      "brief_sha256": "9e529b238c0f9999bbe0b90a3cf153a82b439fc27daca8c5155fde937a9c2dbb",
+      "audio": [
+        {
+          "path": "audio/B1-U07-D01.mp3",
+          "sha256": "5f991769b483f98f0a662eec425ff65c53e85e9b96f78a1984d2c41feb24a41b",
+          "seconds": 19.44,
+          "transcript_sha256": "0be8acd99462f69e99d01d58a04ecc2a7117e1b53844e3ee82bc1befdfdbf8a7",
+          "original_metadata_id": "B1-U07-D01"
+        },
+        {
+          "path": "audio/B1-U07-D02.mp3",
+          "sha256": "5b548c2fe0f874b0908c7bd8a67e344bdbfc3889a9f5dfcb3543fae998990159",
+          "seconds": 28.46,
+          "transcript_sha256": "74c2824b5d5df6579cf319e86e3d485bbacf5685f94e750c9933f72cc2fe6b62",
+          "original_metadata_id": "B1-U07-D02"
+        },
+        {
+          "path": "audio/B1-U07-D03.mp3",
+          "sha256": "34191a48a2db105515f6b2f01315187148ab3b738d48b6047bf234748229772e",
+          "seconds": 18.74,
+          "transcript_sha256": "c6881159795fc01bd3e6d758c15a9c0035778da4cc1a0d79a54656b7a75bc858",
+          "original_metadata_id": "B1-U07-D03"
+        },
+        {
+          "path": "audio/B1-U07-D04.mp3",
+          "sha256": "c570459035beda4600b510b5bbfe41db8efbd8a9f2ac173abb13e290c8b9e33c",
+          "seconds": 31.63,
+          "transcript_sha256": "494557f49190eeeedb056423b1836a3191b482243a765fcd3e88fdd7565c293e",
+          "original_metadata_id": "B1-U07-D04"
+        },
+        {
+          "path": "audio_v14/B1-U07-COMM.mp3",
+          "sha256": "74001d14f22f9aee550051c13eb83fce7578f36d467cae9e1246ed6b020d4fe8",
+          "seconds": 70.2,
+          "transcript_sha256": "2d6118a9d8327754f0b9b15fb562ea0674ca171ee79c36eb4e3825501adfe75b",
+          "original_metadata_id": "B1-U07-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-08",
+      "title": {
+        "tr": "Okul ve veli toplantıları",
+        "en": "School and parent-teacher meetings",
+        "de": "Schule und Elterngespräche"
+      },
+      "grammar_focus": "falls/sodass, okul ve veli iletişimi, plan kurma",
+      "dialogue": "Gemeinsam Lernschritte planen",
+      "brief_sha256": "620258cd18d22708559470668cedd26cb33c6734788e1a84ee616d39a7c42dd4",
+      "audio": [
+        {
+          "path": "audio/B1-U08-D01.mp3",
+          "sha256": "912e30785e5c63eaf2347983ecbd273882870be747c40b43821b3c7cce97a1b8",
+          "seconds": 21.7,
+          "transcript_sha256": "445acb6a4637b2679c47875cd52d5ff2b3f4a215538f8b44f0e9733fb9470a28",
+          "original_metadata_id": "B1-U08-D01"
+        },
+        {
+          "path": "audio/B1-U08-D02.mp3",
+          "sha256": "ef33a6441f96bca2c3c353cafb654af66774a79f51d53423475959db7e474d8a",
+          "seconds": 23.66,
+          "transcript_sha256": "65308e5bfe40c8f8b7c517babf6175083a7b514ca4d5e68a9b0fa40aab9421e4",
+          "original_metadata_id": "B1-U08-D02"
+        },
+        {
+          "path": "audio/B1-U08-D03.mp3",
+          "sha256": "bb68f3bb81e38c3d663f53cdd9a37efd2aae8e7c5c7e34af13e86bae47b09eb9",
+          "seconds": 25.39,
+          "transcript_sha256": "1e62c68c17cd0d19ad731681fe2278eea283786574c8cd644fe2fec79b571f1a",
+          "original_metadata_id": "B1-U08-D03"
+        },
+        {
+          "path": "audio/B1-U08-D04.mp3",
+          "sha256": "c698e65fc731629a4248669f40ef5abc0528d9648ca9afa86295056f02bfaa1e",
+          "seconds": 19.9,
+          "transcript_sha256": "c4948d5a8ff1b73ec980aa03d90cbf4eaa56d8db053e1b378d3244fb73d249ca",
+          "original_metadata_id": "B1-U08-D04"
+        },
+        {
+          "path": "audio_new/B1-U08-COMM.mp3",
+          "sha256": "8f966ba9011d7626602338fa1bcf950d1e7d2fc340a96da168cbc5d0c818cfd8",
+          "seconds": 57.91,
+          "transcript_sha256": "2688f930a6a1d561964ea0d5650556be9b15fbc9839b308d3dccba7ef0e17fde",
+          "original_metadata_id": "B1-U08-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-09",
+      "title": {
+        "tr": "Banka, sözleşme ve tüketici hakları",
+        "en": "Banking, contracts and consumer rights",
+        "de": "Bank, Verträge und Verbraucherrechte"
+      },
+      "grammar_focus": "Nomen-Verb-Verbindungen, sözleşme/ücret dili",
+      "dialogue": "Ein Vertrag, zwei Gebühren",
+      "brief_sha256": "f9d1705f43d2340c5bd8ef119b3f42569e9d1cec1e09499b96f72f17f4b400c5",
+      "audio": [
+        {
+          "path": "audio/B1-U09-D01.mp3",
+          "sha256": "1bf1a8b017424cf3db3854d5ed2e2405179f9f8fe6c1e1d90c0a1b0aa22afca1",
+          "seconds": 16.87,
+          "transcript_sha256": "3a33b5b0ef6c04b0a62eac1473e33a658c5226dd849046ca0cf86d8ef36051ca",
+          "original_metadata_id": "B1-U09-D01"
+        },
+        {
+          "path": "audio/B1-U09-D02.mp3",
+          "sha256": "a1cb28b82f74263d688235523f230a7b42d484008715b5b45ca5222315a7bb0f",
+          "seconds": 23.95,
+          "transcript_sha256": "8de3cc9779dda0f24df14f7defa86ed542e35cf434ce3447f0b06f1166f6d095",
+          "original_metadata_id": "B1-U09-D02"
+        },
+        {
+          "path": "audio/B1-U09-D03.mp3",
+          "sha256": "49b7edb11a45e89d89442959a77c83b905fd449a49a2f6256e6afa52a6652df0",
+          "seconds": 24.14,
+          "transcript_sha256": "92889b983117deccb651265ecf0ebaee82f88ef321b8a12a1780c3c09a5e8d7d",
+          "original_metadata_id": "B1-U09-D03"
+        },
+        {
+          "path": "audio/B1-U09-D04.mp3",
+          "sha256": "6305e152afc0f5e5023312d34546bd27831cd4c874f7620a27a0f9b9e00475c1",
+          "seconds": 27,
+          "transcript_sha256": "49c117bf46c2870e82e9ae11396538c886673f8bd4bd79edadc2da3b730c31de",
+          "original_metadata_id": "B1-U09-D04"
+        },
+        {
+          "path": "audio_v14/B1-U09-COMM.mp3",
+          "sha256": "1398eb9b01af93034d50911ec1114aea558c1ebc1578b7b1e35bf3598c133e5d",
+          "seconds": 68.3,
+          "transcript_sha256": "d945f1f74da367fb68d4cf59df60128ea45ae7457b2e325d1d3e75fd76e0abe4",
+          "original_metadata_id": "B1-U09-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-10",
+      "title": {
+        "tr": "Göç, oturum ve resmî yazışmalar",
+        "en": "Migration, residence and official correspondence",
+        "de": "Migration, Aufenthalt und Behördenkorrespondenz"
+      },
+      "grammar_focus": "Passiv Präteritum, Amtsdeutsch, resmî yazışma",
+      "dialogue": "Welche Unterlagen fehlen?",
+      "brief_sha256": "eee9a18baec6c7fe7ceea8be5d18ede443e543a22f5cab0076f24f2c9ba06327",
+      "audio": [
+        {
+          "path": "audio/B1-U10-D01.mp3",
+          "sha256": "616df99d0705891cc80f21a3f5eb788bd38caeacb168aa63069949b86df6ea0e",
+          "seconds": 24.02,
+          "transcript_sha256": "ab2c9ded0831483ee365cb567add89085ce8b14bee44053467517bc2d973bf60",
+          "original_metadata_id": "B1-U10-D01"
+        },
+        {
+          "path": "audio/B1-U10-D02.mp3",
+          "sha256": "2e07f6302630cfc5784639425029674b60727248fabd42c711e031aa4d562d9a",
+          "seconds": 24.7,
+          "transcript_sha256": "129634dd5eef6c2dfd6e111fe1e8eea86f1d1a42d553518d339853af65b0e5a6",
+          "original_metadata_id": "B1-U10-D02"
+        },
+        {
+          "path": "audio/B1-U10-D03.mp3",
+          "sha256": "fcb83bb7b9ac6b9a1f6d0cd47d5264418454260465f5982e8582beeb7c95954c",
+          "seconds": 21.17,
+          "transcript_sha256": "45e03e2afe30a8c741a2265358ee11707ad762042c386b327aeb6f0b2827ce5b",
+          "original_metadata_id": "B1-U10-D03"
+        },
+        {
+          "path": "audio/B1-U10-D04.mp3",
+          "sha256": "1bddbfc930851986e12b75f54ea582671b589bae5c6fc78a913db67bcbdf45ea",
+          "seconds": 25.51,
+          "transcript_sha256": "693dcd27ca32a109feb7d0d5ffa2f1d96162867b794071fa2233ddbf6fb5ed6c",
+          "original_metadata_id": "B1-U10-D04"
+        },
+        {
+          "path": "audio_v14/B1-U10-COMM.mp3",
+          "sha256": "502f1517907d3c4897892b1ffad4bcce46edc02a32b8144d020ba6151e0cfb07",
+          "seconds": 65.78,
+          "transcript_sha256": "69301a1881e2376c720d2e585da4ba71ee3f42e4be5df95a4337ccc65e7e2d2f",
+          "original_metadata_id": "B1-U10-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-11",
+      "title": {
+        "tr": "Haber okuma ve fikir açıklama",
+        "en": "Reading news and expressing opinions",
+        "de": "Nachrichten lesen und Meinungen äußern"
+      },
+      "grammar_focus": "Meinungsäußerung, Konnektoren (einerseits/andererseits), haber dili",
+      "dialogue": "Was steht wirklich in der Meldung?",
+      "brief_sha256": "adf3757d784b7ae0197924ac8c13cab450de924e1e98b969e8fa75eb845dace0",
+      "audio": [
+        {
+          "path": "audio/B1-U11-D01.mp3",
+          "sha256": "dcc10986b79a801584fa936c352ae0b2d02a5fcda26b8dd55f0ae9a0c43719d1",
+          "seconds": 24.74,
+          "transcript_sha256": "2c175507a7e88dc2da26fe21a59aeb9b935095cdbcf9f60a8eb7fde77c73abbc",
+          "original_metadata_id": "B1-U11-D01"
+        },
+        {
+          "path": "audio/B1-U11-D02.mp3",
+          "sha256": "fedf6d851f9bfb257ab9148dcf7ebc5c58131d839eec961ce56e7890d9a624d7",
+          "seconds": 21.77,
+          "transcript_sha256": "71c43731b4827cff86bd9adbb854aed2c7eca12f02688e0d1a82fe9cb58354eb",
+          "original_metadata_id": "B1-U11-D02"
+        },
+        {
+          "path": "audio/B1-U11-D03.mp3",
+          "sha256": "cf39107a68cfbe5008eed1a9f7478aa26be61ff52b9bef4892043672745dc6e7",
+          "seconds": 21.67,
+          "transcript_sha256": "8f65bea539248ee7c6f483765012d9367acf063db59341193d0ef9e3b952428d",
+          "original_metadata_id": "B1-U11-D03"
+        },
+        {
+          "path": "audio/B1-U11-D04.mp3",
+          "sha256": "4e383ab6f1148f2834c4498035023c13a09ad4b5e68d8c02d6e6f73306b2e0cc",
+          "seconds": 24.58,
+          "transcript_sha256": "bcb83e96b83bf92730a5468e0ccdb38c8f0f4447cd0e47f026e8c7246774a3ea",
+          "original_metadata_id": "B1-U11-D04"
+        },
+        {
+          "path": "audio_v14/B1-U11-COMM.mp3",
+          "sha256": "59116e476dd9503ed1f95ed974fe0a36f0ca385453154ac9cb4a95ff5c5737cd",
+          "seconds": 60.98,
+          "transcript_sha256": "2df3318ca6472f8a6f9953c8cedbb98827bdfbb5be6381a66ff4a34bcd7bb520",
+          "original_metadata_id": "B1-U11-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-12",
+      "title": {
+        "tr": "Seyahat ve beklenmedik durumlar",
+        "en": "Travel and unexpected situations",
+        "de": "Reisen und unerwartete Situationen"
+      },
+      "grammar_focus": "Konjunktiv II Vergangenheit (giriş), beklenmedik durum kalıpları",
+      "dialogue": "Verspätung und Anschluss",
+      "brief_sha256": "1d4728d9d9bd6aa55596a31c18049c23a0f266995a165a770bda195ed474ff53",
+      "audio": [
+        {
+          "path": "audio/B1-U12-D01.mp3",
+          "sha256": "1c9eb036b0ee881c1958c1bd20b4ed857ffa956af7ee3fb41f5db2d5d11a09af",
+          "seconds": 22.51,
+          "transcript_sha256": "c3c27afd23d16f356e85e838d0593f000acd0889fb856a4d6bcfb05c7d872ad2",
+          "original_metadata_id": "B1-U12-D01"
+        },
+        {
+          "path": "audio/B1-U12-D02.mp3",
+          "sha256": "e4b1205737a97e5a844b0ea7500637c8d273d50005a534d5da90b4d16d51070b",
+          "seconds": 19.03,
+          "transcript_sha256": "e2fe8ced8594798990cb5967bf021c6aa1d7d268b914857cc93ea4d139d153e6",
+          "original_metadata_id": "B1-U12-D02"
+        },
+        {
+          "path": "audio/B1-U12-D03.mp3",
+          "sha256": "07e90265a170652efe8082a61cfe7ce2f2ddad0c590214c29e13e54512f2cee4",
+          "seconds": 18.72,
+          "transcript_sha256": "8741ed3c23b29ef0eddf6eba4bb3c8df744bb3da188754a7ed150f6a4437813e",
+          "original_metadata_id": "B1-U12-D03"
+        },
+        {
+          "path": "audio/B1-U12-D04.mp3",
+          "sha256": "f1b050c2f23935e044bb4fbb9c3a79bb2439bc25ba51a71180d9c0bf7acd59d1",
+          "seconds": 30.79,
+          "transcript_sha256": "7f4d6d73ce8606e126c01f5d6ba8e64aa26f7caa19b52e34f6277d8640bfeff8",
+          "original_metadata_id": "B1-U12-D04"
+        },
+        {
+          "path": "audio_new/B1-U12-COMM.mp3",
+          "sha256": "766a584c5c849377dac63f167d2da21d9de899050b5c5329fa2448df5c7a2b6c",
+          "seconds": 58.37,
+          "transcript_sha256": "101c78a9d6f12a1f7a4f28ae5319e36d42f1e318a106260b8cfde4e6e3db348a",
+          "original_metadata_id": "B1-U12-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-13",
+      "title": {
+        "tr": "Sunum yapma ve tartışmaya katılma",
+        "en": "Giving presentations and joining discussions",
+        "de": "Präsentieren und an Diskussionen teilnehmen"
+      },
+      "grammar_focus": "Sunum yapısı, tartışma kalıpları",
+      "dialogue": "Ein Thema verständlich erklären",
+      "brief_sha256": "c2c7be62908b5304cb04a5fb331261119cd05bc3b2f6dbe4b47bf31f7414fba8",
+      "audio": [
+        {
+          "path": "audio/B1-U13-D01.mp3",
+          "sha256": "ad806ad6fafe40e9cb1e18f3aad8724a1ce3309eb1ecf825d3667c8191ce0ab1",
+          "seconds": 24.89,
+          "transcript_sha256": "fb6847d5a3514594d6f750356631607aeee9ba8636bb849ed6d1094a6dadca1d",
+          "original_metadata_id": "B1-U13-D01"
+        },
+        {
+          "path": "audio/B1-U13-D02.mp3",
+          "sha256": "4cbfb1fe6f0d1e939d8f10c46e3fbed4f1905e6e823e4e62e326d0d518d4b36c",
+          "seconds": 23.35,
+          "transcript_sha256": "e77bfad556623ac3fcbee8c0787eee1bec4516ec536b75b5b569349d97c363a1",
+          "original_metadata_id": "B1-U13-D02"
+        },
+        {
+          "path": "audio/B1-U13-D03.mp3",
+          "sha256": "347b89c98c7d4d032306c95ae15d72060021cd55d416e7a0274dd89c3c9f1c6f",
+          "seconds": 21.86,
+          "transcript_sha256": "434d22d889dda8688c65e78a1effc65c73e45851060452a3c8ce71d9bb116ebf",
+          "original_metadata_id": "B1-U13-D03"
+        },
+        {
+          "path": "audio/B1-U13-D04.mp3",
+          "sha256": "fdd64a94b0e61b1f36fecca7f9c636b1c0f878b69c1417195bc0392b05083df1",
+          "seconds": 18.26,
+          "transcript_sha256": "515851550339c634ac1c4bd27b0381f092ca8f8b63633eee4b962973cdb1a489",
+          "original_metadata_id": "B1-U13-D04"
+        },
+        {
+          "path": "audio_v14/B1-U13-COMM.mp3",
+          "sha256": "edbf8e855da691f9ef8c438b9de7d4e61b513353dc0043fcb888430970cfb751",
+          "seconds": 63.02,
+          "transcript_sha256": "11fc567783c7c01fac4a562b37ac075d978786bd82d84beb0770fe4c2c8d0af8",
+          "original_metadata_id": "B1-U13-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-14",
+      "title": {
+        "tr": "B1 sınav becerileri: dinleme/okuma/yazma/konuşma",
+        "en": "B1 exam skills: listening, reading, writing and speaking",
+        "de": "B1-Prüfungsfertigkeiten: Hören, Lesen, Schreiben und Sprechen"
+      },
+      "grammar_focus": "Sınav stratejileri (dinleme/okuma/yazma/konuşma)",
+      "dialogue": "Wie fasse ich das Gehörte zusammen?",
+      "brief_sha256": "8485c94035e2d5990b89f94f89b49c0ecc5645ae52ffc492ddc7d688d2b971ce",
+      "audio": [
+        {
+          "path": "audio/B1-U14-D01.mp3",
+          "sha256": "f0ebaf81ba3d7865dd6c8968c36dd0338d556b9924cab46990412129f1636efe",
+          "seconds": 21.79,
+          "transcript_sha256": "906d9b1cadaec530cfe880a4d7949f7f91bc6660540eb59de56f81560f37e638",
+          "original_metadata_id": "B1-U14-D01"
+        },
+        {
+          "path": "audio/B1-U14-D02.mp3",
+          "sha256": "3018e393da681e3e9529fd719aa63fb0d443641453c99ca1e5cd1bd419247f00",
+          "seconds": 23.26,
+          "transcript_sha256": "b058773f99fcff44541e497881d6be6e5155e57d9e69ae3cc6fe9a168b5280b1",
+          "original_metadata_id": "B1-U14-D02"
+        },
+        {
+          "path": "audio/B1-U14-D03.mp3",
+          "sha256": "b0b979758dbebdfc631a6880814516e086be275f7d9758741e7681b337af1bbf",
+          "seconds": 24.62,
+          "transcript_sha256": "d31e21f776605a421506aa214a50dd4e6caa78fbfcca81a069a182eb77f5ed7d",
+          "original_metadata_id": "B1-U14-D03"
+        },
+        {
+          "path": "audio/B1-U14-D04.mp3",
+          "sha256": "8b4c83025c9109564505beb96b85463d255008e05ba2602b54ef4d1da3227578",
+          "seconds": 21.43,
+          "transcript_sha256": "12505afa5bd9e7d9cccb938dd44095db85b726f0a898da3b2c105d0643df8e1a",
+          "original_metadata_id": "B1-U14-D04"
+        },
+        {
+          "path": "audio_v14/B1-U14-COMM.mp3",
+          "sha256": "5fd25c50535003c1d62e8df33e307c545bbe652094ba4043866d9a7c07181ca1",
+          "seconds": 59.81,
+          "transcript_sha256": "4b844faa4cd71c9a8f5e06f52d192e38d6e617f13446c688228180b7903a8ac6",
+          "original_metadata_id": "B1-U14-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B1-15",
+      "title": {
+        "tr": "B1 genel değerlendirme",
+        "en": "B1 overall assessment",
+        "de": "B1-Gesamtlernkontrolle"
+      },
+      "grammar_focus": "B1 genel değerlendirme (model sınav)",
+      "dialogue": "Was hat sich verbessert?",
+      "brief_sha256": "4ccd76fe6992397156ecdd0e49b79f0140bf213b7c2b1b18eb0ac93a7069c8b6",
+      "audio": [
+        {
+          "path": "audio/B1-U15-D01.mp3",
+          "sha256": "1b972cd4d0c5b3b00761e6443379cf90ceea5088b1d506f8727925015fc9fd6a",
+          "seconds": 22.92,
+          "transcript_sha256": "ea19f875fc30c0b154c3692bc9f880c9e3b95ae416487ec90d0da93d083f872e",
+          "original_metadata_id": "B1-U15-D01"
+        },
+        {
+          "path": "audio/B1-U15-D02.mp3",
+          "sha256": "15191bf365063a695e71314d4855d8a836835b59ff89826b8bef90f8a1ea9212",
+          "seconds": 17.78,
+          "transcript_sha256": "67e5431cf9631bb4a58e472d91a1f39f334228135d95aa0711e10fed3d929846",
+          "original_metadata_id": "B1-U15-D02"
+        },
+        {
+          "path": "audio/B1-U15-D03.mp3",
+          "sha256": "510a58b8f2b4d36ad63ed5f1f1f692a25e014dec16c59f7fb59b3d5e06eb5da7",
+          "seconds": 22.73,
+          "transcript_sha256": "495ef2773618a81711f4deeac6e513b56f14215a25127589e026b729273648a4",
+          "original_metadata_id": "B1-U15-D03"
+        },
+        {
+          "path": "audio/B1-U15-D04.mp3",
+          "sha256": "ae4950be6db8fcb2f4e376f244b2c3aa1fd88fee2f26faab1748f6854dd0b1b5",
+          "seconds": 24.84,
+          "transcript_sha256": "b7c63fd558efea52cfe826ac1cd9528ef574c5961af33f59541bc0e12031a0de",
+          "original_metadata_id": "B1-U15-D04"
+        },
+        {
+          "path": "audio_v14/B1-U15-COMM.mp3",
+          "sha256": "170aec6733bcad699c2cd5e1d20a41f5bdb4035c7f79292e62129713aa475a6c",
+          "seconds": 58.25,
+          "transcript_sha256": "f3face90b25151ea07979c6a54ccbc4d9ead883b80ef3223001e31c620fb27f0",
+          "original_metadata_id": "B1-U15-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-01",
+      "title": {
+        "tr": "Karmaşık yan cümleler ve bağlaçlar",
+        "en": "Complex subordinate clauses and conjunctions",
+        "de": "Komplexe Nebensätze und Konnektoren"
+      },
+      "grammar_focus": "Zweiteilige Konnektoren (nicht nur… sondern auch), Nebensatz zinciri",
+      "dialogue": "Was bewirken die neuen Regeln?",
+      "brief_sha256": "f348023006612d3c4751cb768d23eb9ecba9a44ff0dbfb929d02915a5e6b19c7",
+      "audio": [
+        {
+          "path": "audio/B2-U01-D01.mp3",
+          "sha256": "7e3e45c815b193ce94991130f71173b86a718d97d5c323d32863418f6176d0b9",
+          "seconds": 45.19,
+          "transcript_sha256": "1b575a32ea2d2f86e881066d1314980305f7ea9840bcace342b046ecebea3528",
+          "original_metadata_id": "B2-U01-D01"
+        },
+        {
+          "path": "audio/B2-U01-D02.mp3",
+          "sha256": "b6565b99b2cdd46b63bf2ac1b7751b3b0a98238a2841d0e077d9cf611f785498",
+          "seconds": 37.9,
+          "transcript_sha256": "c469ed36de519ae97346f65bf661eb3a68903ff44b4936bca1eec6620c9ef199",
+          "original_metadata_id": "B2-U01-D02"
+        },
+        {
+          "path": "audio/B2-U01-D03.mp3",
+          "sha256": "0b1d02572008a747df173a51a710717d96ce15f014a50735b3e33b44d1922f68",
+          "seconds": 41.86,
+          "transcript_sha256": "b44ca91c6e0d602d7d6e7b99147c26fa4921a8e324736137cb51fbb167fa2aa6",
+          "original_metadata_id": "B2-U01-D03"
+        },
+        {
+          "path": "audio/B2-U01-D04.mp3",
+          "sha256": "50edd6b81fdec5d321c8b39dcf89f1266a3f8b52f0d40ddf1161e03a7d5b8bbc",
+          "seconds": 39.05,
+          "transcript_sha256": "ded7be985e484683bc755d412cc370b2cf1df3af08a9d737357535bb6849667d",
+          "original_metadata_id": "B2-U01-D04"
+        },
+        {
+          "path": "audio_v14/B2-U01-COMM.mp3",
+          "sha256": "27ff39bee233d547016683f92c8dbf1d74e941bddf956778dcd629cdcfe6bae0",
+          "seconds": 83.45,
+          "transcript_sha256": "6dbc83dba036f353203b694dd032ec61e3b6799a08ef53d09c328252c566b2a0",
+          "original_metadata_id": "B2-U01-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-02",
+      "title": {
+        "tr": "Konjunktiv II ve varsayımlar",
+        "en": "Subjunctive II and hypothetical situations",
+        "de": "Konjunktiv II und hypothetische Situationen"
+      },
+      "grammar_focus": "Konjunktiv II (Gegenwart/Vergangenheit), irreale Bedingungen",
+      "dialogue": "Was wäre ohne die Förderung?",
+      "brief_sha256": "81b0d04827c82d10573ac5effc3a4118c5a9647fd487189c8e861cda229794ba",
+      "audio": [
+        {
+          "path": "audio/B2-U02-D01.mp3",
+          "sha256": "d01211aa59fc9be3dc8e7cbd39d7d975283d9ca9f6b4e9ceaa0ffa6144c98688",
+          "seconds": 43.32,
+          "transcript_sha256": "21bf2cf4e41db601112c709971a7b41ec26a8fc50d8f8fb17bd4a06f9fe5eda6",
+          "original_metadata_id": "B2-U02-D01"
+        },
+        {
+          "path": "audio/B2-U02-D02.mp3",
+          "sha256": "77faee988e33e2f757e57dfa991a2025804a09205ad372b67bb29533254e857d",
+          "seconds": 47.47,
+          "transcript_sha256": "02f56a2485e02e8b33213b13b1c1f638ca219c0c60e447011982065de35c8111",
+          "original_metadata_id": "B2-U02-D02"
+        },
+        {
+          "path": "audio/B2-U02-D03.mp3",
+          "sha256": "db059c0efa0d1bcec684090507ee1de0ca7aa440932a692e996b422e02011bd7",
+          "seconds": 39.84,
+          "transcript_sha256": "b4ac2168e6754f37aee51736da0de4bb8eaedf547fda413173b5b59abdb34772",
+          "original_metadata_id": "B2-U02-D03"
+        },
+        {
+          "path": "audio/B2-U02-D04.mp3",
+          "sha256": "814325e46c322fbd06d3c009821aed9a44625d3a91acc5cc78e80e34f4425d05",
+          "seconds": 43.32,
+          "transcript_sha256": "106e898a9afcdef055e0d4155b727d967c323c97c7036113152883abe87d9282",
+          "original_metadata_id": "B2-U02-D04"
+        },
+        {
+          "path": "audio_v14/B2-U02-COMM.mp3",
+          "sha256": "0593f30b2825beefe0f77465f7437e464536cd04881525588960d27cf2c83a52",
+          "seconds": 68.64,
+          "transcript_sha256": "23d5947942be8d17cbca411aec7300076d676c77f350454fb0326470fc3faa0b",
+          "original_metadata_id": "B2-U02-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-03",
+      "title": {
+        "tr": "Passiv ve süreç anlatımı",
+        "en": "The passive voice and describing processes",
+        "de": "Passiv und Prozessbeschreibung"
+      },
+      "grammar_focus": "Passiv mit Modalverben, Vorgangs-/Zustandspassiv, süreç anlatımı",
+      "dialogue": "Wer prüft den Antrag?",
+      "brief_sha256": "7eb1a3232e2f72aff557bcd102a6bcec7cb8095bd8a81ee1a2cb20be1aefe067",
+      "audio": [
+        {
+          "path": "audio/B2-U03-D01.mp3",
+          "sha256": "4a6b703b4992f9e3abb16c57b6f08904989923db897becbe8bb04595e209068d",
+          "seconds": 44.66,
+          "transcript_sha256": "759829266675d483ab8a172eff6b868c997c09c9c3769b363b7c24f5a5a63ac1",
+          "original_metadata_id": "B2-U03-D01"
+        },
+        {
+          "path": "audio/B2-U03-D02.mp3",
+          "sha256": "43691aeb5ce598ebe1bbcd53690f96f06e7e82b2b3dafdaa2dc13a9bda4d3621",
+          "seconds": 36.41,
+          "transcript_sha256": "9faace3dd02e34db4f3fb2b9879c3244d287fe4791e6fb7226db4ea1c3f7130c",
+          "original_metadata_id": "B2-U03-D02"
+        },
+        {
+          "path": "audio/B2-U03-D03.mp3",
+          "sha256": "b0c039078e2c1cf9c1a326c8ce072cd224b79db65727468505cfabb1de466b74",
+          "seconds": 45.43,
+          "transcript_sha256": "594b7d3f13f8173f5a829dbe2532713ce4ac437a6bca7691099c1ed85833e17d",
+          "original_metadata_id": "B2-U03-D03"
+        },
+        {
+          "path": "audio/B2-U03-D04.mp3",
+          "sha256": "16ec9b5395ec111fe46d9fb1fe4c2cf1b6d07676bf9b5c4f603e282c4b5d3225",
+          "seconds": 50.06,
+          "transcript_sha256": "8af5da12bf2b454f31a302d6a6aa8f8284c78d89555113c4560158b8ab6054f1",
+          "original_metadata_id": "B2-U03-D04"
+        },
+        {
+          "path": "audio_v14/B2-U03-COMM.mp3",
+          "sha256": "7795c7ffa7bdc02b8703ce9f4deaa39ce1bd226532b03cd0df71fd046300c1e5",
+          "seconds": 68.69,
+          "transcript_sha256": "4c57c99b7857738f4e92c3f7375d0d5923239bd9934ea3bb60cc20ffdcc162d6",
+          "original_metadata_id": "B2-U03-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-04",
+      "title": {
+        "tr": "Dolaylı anlatım ve aktarma",
+        "en": "Indirect speech and reporting",
+        "de": "Indirekte Rede und Wiedergabe von Aussagen"
+      },
+      "grammar_focus": "Konjunktiv I, dolaylı anlatım, aktarma fiilleri",
+      "dialogue": "Wie geben wir die Aussage wieder?",
+      "brief_sha256": "ae5200b5e04d487f1cbd7780d3f25fa4109c01ede4fe3824874bd7d710a845ac",
+      "audio": [
+        {
+          "path": "audio/B2-U04-D01.mp3",
+          "sha256": "2d02417660402e26dbd3a053ce0528987d5f6fd90d54d1f01c45f2c89542204c",
+          "seconds": 24.65,
+          "transcript_sha256": "8bf829083767b0a406c1d80c3fa3cfefec170c83a20182e19b877a5c61cd9112",
+          "original_metadata_id": "B2-U04-D01"
+        },
+        {
+          "path": "audio/B2-U04-D02.mp3",
+          "sha256": "9a67038db21fc352073f94a3adb56e5e256532fac378bef3de53a3120d5dff06",
+          "seconds": 27.98,
+          "transcript_sha256": "dbe327d803479bf09eaed90879827cd264ea4aa2cb1d3e01c85b5eb43d6b2f62",
+          "original_metadata_id": "B2-U04-D02"
+        },
+        {
+          "path": "audio/B2-U04-D03.mp3",
+          "sha256": "220f414943f316c053444601a5474d81f53962b014ae6236ea052d9a94da2be7",
+          "seconds": 28.49,
+          "transcript_sha256": "559c7fe5a1a98c65a28261d6a53b4ab4c4efdfd101e92eff6faef46bffeb7333",
+          "original_metadata_id": "B2-U04-D03"
+        },
+        {
+          "path": "audio/B2-U04-D04.mp3",
+          "sha256": "19a8b1dec430ad877de48e4a64ed793b17559e24cd304cde784bede3b514466b",
+          "seconds": 32.14,
+          "transcript_sha256": "f28cf1b7bfe7984ee5897ddcfa34e0064a6e267efa21cd3b5a1c1a923ad697e8",
+          "original_metadata_id": "B2-U04-D04"
+        },
+        {
+          "path": "audio_v14/B2-U04-COMM.mp3",
+          "sha256": "b7da740a028260068b0197e7f0cdf063b9de1d8128946b7705e615dfb32d4bc7",
+          "seconds": 66.26,
+          "transcript_sha256": "ff716b27c7eaedc8abf6b74a8f32ee5f8848e5aea0cab88e4431e2b9494d26c5",
+          "original_metadata_id": "B2-U04-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-05",
+      "title": {
+        "tr": "Uzun metinlerde argüman yapısı",
+        "en": "Argument structure in longer texts",
+        "de": "Argumentationsstruktur in längeren Texten"
+      },
+      "grammar_focus": "Argüman yapısı, Nominalisierung girişi",
+      "dialogue": "Eine gute Zahl beweist noch wenig",
+      "brief_sha256": "f5211f9935b4d4900678a004bdbb565309ab802c36c3f4ed7dc95b4326d72fd5",
+      "audio": [
+        {
+          "path": "audio/B2-U05-D01.mp3",
+          "sha256": "453cda2741a851bbc0201d1bef275ef88878f0bf75d3d5f15ec7f630e3b60e94",
+          "seconds": 33.65,
+          "transcript_sha256": "9151735b566f3ce47a2316aa1f841fd93d7d3e93e2b52a552f2e9c8117813a0d",
+          "original_metadata_id": "B2-U05-D01"
+        },
+        {
+          "path": "audio/B2-U05-D02.mp3",
+          "sha256": "8e9f16dc80812e1bed6e7e25c992c7b2ef60349367ad0fadf323f463f2a80534",
+          "seconds": 27.74,
+          "transcript_sha256": "6ffc6509c476791135b2857524efba0383c1f0ae013db2bcbd2dcd68bbe482fa",
+          "original_metadata_id": "B2-U05-D02"
+        },
+        {
+          "path": "audio/B2-U05-D03.mp3",
+          "sha256": "cbb76798d254519697a9839d164813f59e157e3ceed4507978f4302e67acb582",
+          "seconds": 28.56,
+          "transcript_sha256": "0bf6fd7978fa8c7ccba1fa1617d4689342536c51c5053df133df681f4af48e9d",
+          "original_metadata_id": "B2-U05-D03"
+        },
+        {
+          "path": "audio/B2-U05-D04.mp3",
+          "sha256": "a8419f32038535af8adcc96a736a91ef462715167b071e32cd7890d1a6eed260",
+          "seconds": 26.57,
+          "transcript_sha256": "6e05903c5f2b5fbed5582edb0a7863dff03dc758af88e6f674119086ae53e330",
+          "original_metadata_id": "B2-U05-D04"
+        },
+        {
+          "path": "audio_v14/B2-U05-COMM.mp3",
+          "sha256": "8a1cd3aeafd0a245dd0a94330f987a78ce87118878b3ba0cfce7b6f094e00630",
+          "seconds": 64.61,
+          "transcript_sha256": "38395645357b49cae523fcf3bd7f9fa942f29561cf544733d498da6ffdffb982",
+          "original_metadata_id": "B2-U05-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-06",
+      "title": {
+        "tr": "Toplantı yönetimi ve geri bildirim",
+        "en": "Leading meetings and giving feedback",
+        "de": "Besprechungen leiten und Feedback geben"
+      },
+      "grammar_focus": "Toplantı yönetimi, geri bildirim kalıpları, Partizipialattribute girişi",
+      "dialogue": "Wessen Vorschlag ist umsetzbar?",
+      "brief_sha256": "aff78911bc2a9a6ad773e6a207a34ed42de67e464b26acde03e0ab67452e8866",
+      "audio": [
+        {
+          "path": "audio/B2-U06-D01.mp3",
+          "sha256": "eccd7c69c9c8996f1e30e68b2db6bfd47b01fe51bf513532ecee088820e821cc",
+          "seconds": 27.29,
+          "transcript_sha256": "bc212f63efd823dfc366e7d4ad9cdb1c0892174ef6d6d411e098f21624d8cceb",
+          "original_metadata_id": "B2-U06-D01"
+        },
+        {
+          "path": "audio/B2-U06-D02.mp3",
+          "sha256": "04f394192050544f828ebba13fb5c90b914b6b377daf1ee99580e3ddfe2d6282",
+          "seconds": 29.86,
+          "transcript_sha256": "69cbe190e6053474df1145e82223d55cce8ed01617d07ef8f524e553e886e905",
+          "original_metadata_id": "B2-U06-D02"
+        },
+        {
+          "path": "audio/B2-U06-D03.mp3",
+          "sha256": "e941060212e4cd5a3d345904952aabf1f6c6b3941518666fe06fa78d52e1b691",
+          "seconds": 22.32,
+          "transcript_sha256": "5691973345c29adf11cc6da904e562e6d7887eafa3b436af143597df55557e8d",
+          "original_metadata_id": "B2-U06-D03"
+        },
+        {
+          "path": "audio/B2-U06-D04.mp3",
+          "sha256": "ffe43597322af6e2eecc3752295de1bb5edb7c90fba326fdfd89abb75410e6e6",
+          "seconds": 30.14,
+          "transcript_sha256": "9ed6164ca929a32f5337549d480d33770ba0f7234354ac0b1cf03770713c0652",
+          "original_metadata_id": "B2-U06-D04"
+        },
+        {
+          "path": "audio_new/B2-U06-COMM.mp3",
+          "sha256": "4053ce0b2215572e24dad40277f3ae8fd73f4e23cb76559b49a6de23b1be13f9",
+          "seconds": 74.74,
+          "transcript_sha256": "45e97fdff63eae311ef54b221bea88c7a4b5b0317e8d3ec12cc3b03ad0a493b2",
+          "original_metadata_id": "B2-U06-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-07",
+      "title": {
+        "tr": "Müzakere, itiraz ve çözüm önerisi",
+        "en": "Negotiation, objections and proposing solutions",
+        "de": "Verhandeln, Einwände und Lösungsvorschläge"
+      },
+      "grammar_focus": "Müzakere, itiraz, koşullu teklif (vorausgesetzt, sofern)",
+      "dialogue": "Ein Liefertermin unter Bedingungen",
+      "brief_sha256": "5812c0411aa40447c84ceb981a93b7778fb48bec9dc29f7c0ce1d3f265194a52",
+      "audio": [
+        {
+          "path": "audio/B2-U07-D01.mp3",
+          "sha256": "f5b04efc782d514755554339dfe4ccca3175784784b7771f68b21429e8e443c9",
+          "seconds": 27.05,
+          "transcript_sha256": "5622fa9ccae147fa5142bc7f385a57e71965b2d521ddaa2806c7a78df486fc37",
+          "original_metadata_id": "B2-U07-D01"
+        },
+        {
+          "path": "audio/B2-U07-D02.mp3",
+          "sha256": "4e0661d2d929902f34102278a0b8b5fb9c8ef2351fb2306858de93b3cda1e830",
+          "seconds": 25.9,
+          "transcript_sha256": "0d18cf24bd62e6b0652ac74b4ec7cd10e9d1ee0c425855294f85381c3a7bfa96",
+          "original_metadata_id": "B2-U07-D02"
+        },
+        {
+          "path": "audio/B2-U07-D03.mp3",
+          "sha256": "2314d44e331a0ad552de02d464c30e71c933b9eb5736880655e3c7eb1a875fcb",
+          "seconds": 33.41,
+          "transcript_sha256": "acf736a0be6684b01a0e52d5109667272068769414049d5234f201b903784aed",
+          "original_metadata_id": "B2-U07-D03"
+        },
+        {
+          "path": "audio/B2-U07-D04.mp3",
+          "sha256": "5d28fd9c56cbe83c3dde3c527a78808080092c83ffc292767c6c20c72379b398",
+          "seconds": 26.62,
+          "transcript_sha256": "05876d25ea8ff1df389a825c3bceb51dc35eddef28dd1f728114fdc29f76654b",
+          "original_metadata_id": "B2-U07-D04"
+        },
+        {
+          "path": "audio_new/B2-U07-COMM.mp3",
+          "sha256": "6450cf8cf7f08abbccbbdf4001cf4547ae416744c3019284f09d55aac93708f8",
+          "seconds": 74.3,
+          "transcript_sha256": "ff79c705bcba7496b21b4ddd687895360f6637b00a9216d593456fdf94334b28",
+          "original_metadata_id": "B2-U07-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-08",
+      "title": {
+        "tr": "Mesleki yazışmalar ve raporlar",
+        "en": "Professional correspondence and reports",
+        "de": "Berufliche Korrespondenz und Berichte"
+      },
+      "grammar_focus": "Nominalstil, mesleki yazışma/rapor",
+      "dialogue": "Warum fehlt der Fortschrittsbericht?",
+      "brief_sha256": "2154dd4711fafc0113b1bb2df629622895de543b3868f08b5570dad3e2168782",
+      "audio": [
+        {
+          "path": "audio/B2-U08-D01.mp3",
+          "sha256": "fa0e9fd7690ed851b6d1246a4ff7b87b612a525d58b65587279c6654a54d671c",
+          "seconds": 23.95,
+          "transcript_sha256": "87b06817303185e4fb8b6e7b1b5483137dc4c76f9325368b1f36a24cafcb1bd1",
+          "original_metadata_id": "B2-U08-D01"
+        },
+        {
+          "path": "audio/B2-U08-D02.mp3",
+          "sha256": "eadfb285e77e5fb45c0ade8f32855f7ff98206e99b9724bef0fdd8edd3fbde87",
+          "seconds": 27.34,
+          "transcript_sha256": "05680d49aaebd9d89ced2afd0541f8d21592980542e5a439e33432b41d52d115",
+          "original_metadata_id": "B2-U08-D02"
+        },
+        {
+          "path": "audio/B2-U08-D03.mp3",
+          "sha256": "86c7bb3a87036128ec627426de8d69d2a52c968dad7a329032887134ffd037f2",
+          "seconds": 18.48,
+          "transcript_sha256": "81625f78bfd3acfd610757e5f46a0c6c4661ad9cd5022fc9aee7a677cbe4e176",
+          "original_metadata_id": "B2-U08-D03"
+        },
+        {
+          "path": "audio/B2-U08-D04.mp3",
+          "sha256": "b938987be983cde000e149bf60d6ec5b2fb75b9aefad70193dd870a58852ff3d",
+          "seconds": 35.35,
+          "transcript_sha256": "cf256558c8255de10aa12619ed529ee8d852a6c19a5a0c31c9ed6bc2f06d4061",
+          "original_metadata_id": "B2-U08-D04"
+        },
+        {
+          "path": "audio_v14/B2-U08-COMM.mp3",
+          "sha256": "817e0a5dd17b825e2764dc4cebb0ce4af57a91fddb1a75679ac96e07d998e1d2",
+          "seconds": 66.98,
+          "transcript_sha256": "0f5a99aee8c133063ef0a2c6b36626674cd0eb026494f23d2b00b668c8d65ccd",
+          "original_metadata_id": "B2-U08-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-09",
+      "title": {
+        "tr": "İş ve ekonomi haberleri",
+        "en": "Business and economic news",
+        "de": "Wirtschafts- und Berufsnachrichten"
+      },
+      "grammar_focus": "Ekonomi haberi dili, rakam/oran ifadeleri",
+      "dialogue": "Was sagen regionale Wirtschaftszahlen?",
+      "brief_sha256": "9528c5fd88e28a12dd2abe42b0c6487677baea452704047df8880dfda2e26926",
+      "audio": [
+        {
+          "path": "audio/B2-U09-D01.mp3",
+          "sha256": "0c14e9312191c260fd9c915616ae37d23bab401cb3697b532a355b5a6ecd92fc",
+          "seconds": 32.11,
+          "transcript_sha256": "b2036e4c288977e4a0ccbda4e7a2d31b5446c0b48936f3a26c0e8d48ce8682d4",
+          "original_metadata_id": "B2-U09-D01"
+        },
+        {
+          "path": "audio/B2-U09-D02.mp3",
+          "sha256": "76de83e9e47e91abccd2fb4143826d4694dd0c1f7b161e4254209f9409cca8f2",
+          "seconds": 27.22,
+          "transcript_sha256": "c66473789997027bd7a00b50799318b28cc492d13109c871671d53d486ff3e3c",
+          "original_metadata_id": "B2-U09-D02"
+        },
+        {
+          "path": "audio/B2-U09-D03.mp3",
+          "sha256": "5fc988b40e3be4c49f76dfdec7fadba5784590d9f9ea3cba77a6f4bc74fabe4a",
+          "seconds": 22.97,
+          "transcript_sha256": "f99e970880e28263a68e77695b48b85805850b266e5ed1cf47fdea95c8c9775f",
+          "original_metadata_id": "B2-U09-D03"
+        },
+        {
+          "path": "audio/B2-U09-D04.mp3",
+          "sha256": "998772e924ce8ebbcdd93f73bd0213dbe99f9f41b774370403dbea7d79c6773c",
+          "seconds": 30.43,
+          "transcript_sha256": "2b293298d264a719395222191ca3463e6e5d8f8fb620829a54e6ce646f2432c9",
+          "original_metadata_id": "B2-U09-D04"
+        },
+        {
+          "path": "audio_new/B2-U09-COMM.mp3",
+          "sha256": "8b6987cddabbff4d7089ae7ab3300614cd31d54e1ef2048f465001abcc35c451",
+          "seconds": 85.32,
+          "transcript_sha256": "945d687087f61571a7a4dd7d41023c18847a2b500f708fd268f3bf1aaa54603d",
+          "original_metadata_id": "B2-U09-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-10",
+      "title": {
+        "tr": "Sağlık ve toplumsal politikalar",
+        "en": "Health and social policy",
+        "de": "Gesundheit und Sozialpolitik"
+      },
+      "grammar_focus": "Politika/sağlık tartışması, Nominalisierung",
+      "dialogue": "Wo beginnt eine faire Priorität?",
+      "brief_sha256": "389ca4dcc995ef5705904eb8d47fd9aacb84c8def6428201650cbef224e6bf52",
+      "audio": [
+        {
+          "path": "audio/B2-U10-D01.mp3",
+          "sha256": "dcca65f6b376b1bcc837f1509a287476f9c0e05977313e34a6e6be72c62ce573",
+          "seconds": 29.59,
+          "transcript_sha256": "8414d3b50a4531c4a5029f1585f47eeb75b947b2b56a5e6a8f95da7a6cd79e33",
+          "original_metadata_id": "B2-U10-D01"
+        },
+        {
+          "path": "audio/B2-U10-D02.mp3",
+          "sha256": "9872d77cac9fb77b7930133bd250d9c532e7774c18765bd9de92e0438a5a3039",
+          "seconds": 28.51,
+          "transcript_sha256": "ec9b53a31c6be81ea38169b825f6e598257009fad9cf4f91dd0ead8d109e11b3",
+          "original_metadata_id": "B2-U10-D02"
+        },
+        {
+          "path": "audio/B2-U10-D03.mp3",
+          "sha256": "52335d3cde669fb024f3438e251289144db24a516ce56b50cf9972ad321d8d8d",
+          "seconds": 28.15,
+          "transcript_sha256": "f4de25617a80ccdc056251eefb11f02ecf33c771535d624cfe5da5721b835948",
+          "original_metadata_id": "B2-U10-D03"
+        },
+        {
+          "path": "audio/B2-U10-D04.mp3",
+          "sha256": "be2c57d4e7eea7f6af0824070b6d2569a37417b61dedaeed9edd614e376101e6",
+          "seconds": 27.7,
+          "transcript_sha256": "e4a94be2b582e9ec8bf60b8a1ef825d766d8cd15415bb11a18dda6fdac32923d",
+          "original_metadata_id": "B2-U10-D04"
+        },
+        {
+          "path": "audio_v14/B2-U10-COMM.mp3",
+          "sha256": "683b014885689214ef7de9c5f8cabd75be5033bae11dc43b39c928fe5454b077",
+          "seconds": 74.42,
+          "transcript_sha256": "0c0ae2f6e555d2385626c10230ce790fc6f370b721f26d12320509937f9b9e3f",
+          "original_metadata_id": "B2-U10-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-11",
+      "title": {
+        "tr": "Çevre, teknoloji ve dijital hayat",
+        "en": "Environment, technology and digital life",
+        "de": "Umwelt, Technologie und digitales Leben"
+      },
+      "grammar_focus": "Çevre/teknoloji, Partizipialkonstruktionen",
+      "dialogue": "Digitalisierung mit Nebenfolgen",
+      "brief_sha256": "8f40e5f46db2ddf96e2ebb7bb17d22c8730fc45f52ce14c8d398195046bf2f99",
+      "audio": [
+        {
+          "path": "audio/B2-U11-D01.mp3",
+          "sha256": "ba68d7113bf1c2d17cbdf2a57439d162d069fcb5d99261219e944c3fab530a4c",
+          "seconds": 22.97,
+          "transcript_sha256": "6d44b7f63b4c0d89b3acbb4b47670473932a5fbbd9e31d3fa489fb1fce699574",
+          "original_metadata_id": "B2-U11-D01"
+        },
+        {
+          "path": "audio/B2-U11-D02.mp3",
+          "sha256": "f1cacd1030555268661f0003c5d3043f40ac25e0592a94edc0e1a0d8d94cd039",
+          "seconds": 24.94,
+          "transcript_sha256": "467dbcac55ccc21d1ccb35e1862b88c37c90cb6facd4b75e3913234b8b4b7b4d",
+          "original_metadata_id": "B2-U11-D02"
+        },
+        {
+          "path": "audio/B2-U11-D03.mp3",
+          "sha256": "ad80201e5a070d29c765e2b2cb34ea840b5ae918289f9cf11c0940837a0c7cd5",
+          "seconds": 25.68,
+          "transcript_sha256": "a428d7111c10a1d97e61f2902a0e86d921336c6203dcbb84fa263801014df2e5",
+          "original_metadata_id": "B2-U11-D03"
+        },
+        {
+          "path": "audio/B2-U11-D04.mp3",
+          "sha256": "684229f6a4949d008fd5cb185709be4b7aaaf2cc203790af78e60abdb682571d",
+          "seconds": 36.31,
+          "transcript_sha256": "f383d64ecf444ef9a207fd7bcde698b4421f4c27b4d48690ff3e36bb607d6728",
+          "original_metadata_id": "B2-U11-D04"
+        },
+        {
+          "path": "audio_new/B2-U11-COMM.mp3",
+          "sha256": "43d499ef62ad37b219c5801aab42cc0e6ec1c52e098f655604652fe72294861c",
+          "seconds": 83.28,
+          "transcript_sha256": "a0ddf6690de0ba5d45bcadbfd53d660a8f48a4b2af08605247fd90ca3a5476d3",
+          "original_metadata_id": "B2-U11-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-12",
+      "title": {
+        "tr": "Kültürlerarası iletişim",
+        "en": "Intercultural communication",
+        "de": "Interkulturelle Kommunikation"
+      },
+      "grammar_focus": "Kültürlerarası iletişim, örtük anlam, kibarlık",
+      "dialogue": "Was bedeutet eine direkte Rückmeldung?",
+      "brief_sha256": "d82a16915cf13cce2f29ef6569937e5f0f61aea67702bd8d1cf0dedbc705d4d3",
+      "audio": [
+        {
+          "path": "audio/B2-U12-D01.mp3",
+          "sha256": "aefda12c669c751d166efdfc248ea6070213f302bda56124e0aa808eb26f3a28",
+          "seconds": 31.06,
+          "transcript_sha256": "514c927b07901a0fe922f9deef93dbc7a543a27dfa1e2cfc1478aa3c0a05b494",
+          "original_metadata_id": "B2-U12-D01"
+        },
+        {
+          "path": "audio/B2-U12-D02.mp3",
+          "sha256": "a63905d0ee0d1b9eb3d28258a5ef4aa52be2e185baa7566d56460dd6c81efdf7",
+          "seconds": 27.46,
+          "transcript_sha256": "67c2c53a0a24fe2945e0b404d70f73e5a9f0ec5159d2494505a02df154178be7",
+          "original_metadata_id": "B2-U12-D02"
+        },
+        {
+          "path": "audio/B2-U12-D03.mp3",
+          "sha256": "e962873bdf3278f5f578813dfd9a239b053b560aa5fde4782a07eeb1f662ea5e",
+          "seconds": 31.51,
+          "transcript_sha256": "45f63637050b522316067652d5e449ae870fa036a90c0e7cb18639f5b9861f1d",
+          "original_metadata_id": "B2-U12-D03"
+        },
+        {
+          "path": "audio/B2-U12-D04.mp3",
+          "sha256": "a55c11ecff59c9f40e9c0e150b6bd2547e48af6e51396fda085203bed910a055",
+          "seconds": 18.31,
+          "transcript_sha256": "e540ea2fbc77631908dedb12aa2afafe21ce5787f0cd3f20b9e1eff0de175913",
+          "original_metadata_id": "B2-U12-D04"
+        },
+        {
+          "path": "audio_v14/B2-U12-COMM.mp3",
+          "sha256": "22b4419adf11bcadd0ebfa0bfa76b1ab268d9ecd217f39ba4da09ac39fc16c49",
+          "seconds": 68.74,
+          "transcript_sha256": "74faff8a79c945e30eef83b2ef4f34d79d15bddb781870298c9b5d79021dd3ab",
+          "original_metadata_id": "B2-U12-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-13",
+      "title": {
+        "tr": "Veri ve grafik yorumlama",
+        "en": "Interpreting data and charts",
+        "de": "Daten und Grafiken interpretieren"
+      },
+      "grammar_focus": "Grafik/veri betimleme, Vergleich/Trend ifadeleri",
+      "dialogue": "Warum steigt die Kurve?",
+      "brief_sha256": "e288eeba3465be4ef738f116b2fdc53de3ecff7c90e589365eaaaa9fa8ac8665",
+      "audio": [
+        {
+          "path": "audio/B2-U13-D01.mp3",
+          "sha256": "21de0c407c33fae3870a578e837f7aa7fd229931419748eabd0cccd4861c85ff",
+          "seconds": 28.08,
+          "transcript_sha256": "7875afaa6a2fd7e32c59e1a0bdc7963987e2530de5c1e1e1d20429735c7aca1a",
+          "original_metadata_id": "B2-U13-D01"
+        },
+        {
+          "path": "audio/B2-U13-D02.mp3",
+          "sha256": "4ef093299db8f448c6853eeec9225e749a3d0d553f34e14b0025e9251d286ab3",
+          "seconds": 27.24,
+          "transcript_sha256": "5a003127a1f4107a5b27e1412baf0dda0a649482085c87a704e12e3f0728c6b2",
+          "original_metadata_id": "B2-U13-D02"
+        },
+        {
+          "path": "audio/B2-U13-D03.mp3",
+          "sha256": "25cf1c5e47c8cd8ff954e3d92053da482568d2b247d208cc2ec825e19eaf76c7",
+          "seconds": 21.17,
+          "transcript_sha256": "f5580973b0a4f50cc0fe16c04f650cff089c0756c35bca67df5ae89e36d6abee",
+          "original_metadata_id": "B2-U13-D03"
+        },
+        {
+          "path": "audio/B2-U13-D04.mp3",
+          "sha256": "f7131dca3b91d3eb11d921f86347a12f56b5a28dbb88df5db923a78ecc8aefda",
+          "seconds": 25.7,
+          "transcript_sha256": "55f8cdce21a2f76492dbda455d0a70aee57e009756406c492f0901f4b2bec3a9",
+          "original_metadata_id": "B2-U13-D04"
+        },
+        {
+          "path": "audio_v14/B2-U13-COMM.mp3",
+          "sha256": "865e7d8aad99acc07d60ff9bab7fd33acc5c267d5c5d461a55a3266d74566f44",
+          "seconds": 69.22,
+          "transcript_sha256": "6a4a0f31a3a1adaf0ec500a79e0f2f20eb446da95c67720d5781ec9c1b4c8ae3",
+          "original_metadata_id": "B2-U13-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-14",
+      "title": {
+        "tr": "B2 sınav becerileri ve örnek uygulamalar",
+        "en": "B2 exam skills and practice tasks",
+        "de": "B2-Prüfungsfertigkeiten und Übungsaufgaben"
+      },
+      "grammar_focus": "B2 sınav stratejileri (telc/Goethe formatı)",
+      "dialogue": "Eine Position differenziert vertreten",
+      "brief_sha256": "05c35e1f1885b41382bea3e9dd8299eee937d3a97756b2b7d50bf0ef0d108619",
+      "audio": [
+        {
+          "path": "audio/B2-U14-D01.mp3",
+          "sha256": "f94e64263f801bd0d704ed589f11652984b050a3c12fe1106efd7c0b7862a157",
+          "seconds": 29.71,
+          "transcript_sha256": "9151aa171166e41b9b41d1f3e3dd2b60eca4bc699906a0d4b46984a561da20af",
+          "original_metadata_id": "B2-U14-D01"
+        },
+        {
+          "path": "audio/B2-U14-D02.mp3",
+          "sha256": "4f05d61a08aa4cae28e5ad191b06f399049ccb11972283be7a3faeef0eedf34d",
+          "seconds": 20.42,
+          "transcript_sha256": "33c60fe0b6095d7d4720ad81ad64fb48f2c0b6ea7e3c5a974378f1f88b06199b",
+          "original_metadata_id": "B2-U14-D02"
+        },
+        {
+          "path": "audio/B2-U14-D03.mp3",
+          "sha256": "e5b714159c6cf714ce25126b6e4c4ed024683cd119c90a96dabafdeccf145fb3",
+          "seconds": 26.26,
+          "transcript_sha256": "c497966ac342f5358b61088586cb68e8fd71901eeced660573b2e961a128b301",
+          "original_metadata_id": "B2-U14-D03"
+        },
+        {
+          "path": "audio/B2-U14-D04.mp3",
+          "sha256": "c677121c95369c67e52237a12f7df6d635d6d3f8c5324de856f0ecf6fd4527bc",
+          "seconds": 31.27,
+          "transcript_sha256": "d1a740de907de5c6e5bdec26b4bb57803425794240adf343b8611d806a8d8647",
+          "original_metadata_id": "B2-U14-D04"
+        },
+        {
+          "path": "audio_v14/B2-U14-COMM.mp3",
+          "sha256": "ed300c96fab86b039ab76536c65e01fb712049e6830a768c6c8badee2e94208c",
+          "seconds": 63.86,
+          "transcript_sha256": "4c041bb8a2fa938a4b65aae5a17e066973905756eca21603780ef11146a44167",
+          "original_metadata_id": "B2-U14-COMM"
+        }
+      ]
+    },
+    {
+      "unit_id": "B2-15",
+      "title": {
+        "tr": "B2 kapsamlı değerlendirme",
+        "en": "B2 comprehensive assessment",
+        "de": "B2-Umfassende Lernkontrolle"
+      },
+      "grammar_focus": "B2 kapsamlı değerlendirme",
+      "dialogue": "Wem nützt die digitale Verwaltung?",
+      "brief_sha256": "5e01021c61f28c1d59d1bd5a370b2475696a899c615019bdeffdfb9e9b498990",
+      "audio": [
+        {
+          "path": "audio/B2-U15-D01.mp3",
+          "sha256": "3fe3ab2938b27c390f815e4964dedb2d8d4b4ddea84d919087e981a36d0c1be0",
+          "seconds": 26.69,
+          "transcript_sha256": "e59f045678855780493a1b94683e332702489f54fe983e12d8aefd6481a9802a",
+          "original_metadata_id": "B2-U15-D01"
+        },
+        {
+          "path": "audio/B2-U15-D02.mp3",
+          "sha256": "9261b5d184b459836c2dee2d0f30e10597eac4ff25ec0c028ab9383a66297d89",
+          "seconds": 35.83,
+          "transcript_sha256": "73c003092a46d12552a6d8adc0b42643f8701d1be6d755ae2d60fcf7ed9f4594",
+          "original_metadata_id": "B2-U15-D02"
+        },
+        {
+          "path": "audio/B2-U15-D03.mp3",
+          "sha256": "416101b9bac351320b6872461f33a8272b6453a4a61b40b683775af2f6a70e7c",
+          "seconds": 28.18,
+          "transcript_sha256": "74700654f4314af68fc7ed3065027896969c18fb817ef62ea59b693d80df0ea2",
+          "original_metadata_id": "B2-U15-D03"
+        },
+        {
+          "path": "audio/B2-U15-D04.mp3",
+          "sha256": "a294c1cabff63783d4b5a71dbda4ac9cf9f3c8980d66699a6588fd9ed8989d22",
+          "seconds": 27.62,
+          "transcript_sha256": "a386d2d0596e7dc63b5996f34ca6cae0cfd4ab2751321a410dd17a61c90af373",
+          "original_metadata_id": "B2-U15-D04"
+        },
+        {
+          "path": "audio_v14/B2-U15-COMM.mp3",
+          "sha256": "b8451f97bc9bc834968f5c236a1e98ff4df16adf0a5bcf2f6b588f4610780327",
+          "seconds": 73.08,
+          "transcript_sha256": "fa55d9b1c7d6bb5d06eb37cd22152833b5277daf4a6c9734f76880902abf030b",
+          "original_metadata_id": "B2-U15-COMM"
+        }
+      ]
+    }
+  ],
+  "all_audio_reference_count": 270
+}

@@ -1,0 +1,25 @@
+{
+  "commit": "1fe318147d98da650bd73b2b147a3466899e76f8",
+  "files": [
+    {
+      "path": "almanca-akademisi-demo/audio/A2-U01-D01.mp3",
+      "blob_sha": "64dfe3d338c7f96d177e2836d0a34b8934225cf5"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A2-U01-D02.mp3",
+      "blob_sha": "8f5b903e42cc0c845c4b1fb60659d3cae5bd91db"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A2-U01-D03.mp3",
+      "blob_sha": "443be8d2f105ed484d26ae7617d024b316b89e97"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A2-U01-D04.mp3",
+      "blob_sha": "3c8119b5346d7de4a2c048765edc6558e4ec4c9b"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio_v14/A2-U01-COMM.mp3",
+      "blob_sha": "e964d38928177b7cfa557eeef3de2f72b1c17a50"
+    }
+  ]
+}

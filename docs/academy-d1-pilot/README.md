@@ -85,14 +85,37 @@ node pipeline/run.mjs /path/to/pinned-source /tmp/a1-06-new.json /tmp/academy-ca
 ACADEMY_BROWSER_UNAVAILABLE=1 node pipeline/run.mjs /path/to/pinned-source pipeline/drafts/a1-u06.json /tmp/academy-candidate-partial-new
 ```
 
-Çıktı dizini yeni olmalıdır ve kaynak/pilot klasörlerinin dışında olmalıdır. Bu komutlar hiçbir uzak D1, yayın, CI veya zamanlayıcı işlemi yapmaz. Yerel DB, kaynak kopyaları, HTML sayfaları ve MP3'ler Git'e eklenmez; tekrar üretilebilir manifest ve taslak kaynağı saklanır. Ham SQL test adaptörü sadece lokal ve güvenilir çağrılarda kullanılmalıdır. `run.mjs` bu aşamada katalogda mevcut planlı yuvaları (A1-06 gibi) destekler; A2/B1/B2 plan yuvalarının açık katalog materyalizasyonu ayrıca tamamlanmalıdır.
+Çıktı dizini yeni olmalıdır ve kaynak/pilot klasörlerinin dışında olmalıdır. Bu komutlar hiçbir uzak D1, yayın, CI veya zamanlayıcı işlemi yapmaz. Yerel DB, kaynak kopyaları, HTML sayfaları ve MP3'ler Git'e eklenmez; tekrar üretilebilir manifest ve taslak kaynağı saklanır. Ham SQL test adaptörü sadece lokal ve güvenilir çağrılarda kullanılmalıdır. `run.mjs` bu aşamada katalogda mevcut planlı yuvaları (A1-06 gibi) destekler; A2/B1/B2 plan yuvalarının açık katalog materyalizasyonu aşağıdaki 5 Aralık seri üretim aşamasında eklendi.
+
+## A1–B2 yerel katalog rezervasyonu ve seri taslak aktarımı — 5 Aralık 2026
+
+**54 yerel ünite kaydı**: A1 12 (4 mevcut, A1-05 beklemede, 7 planlı), A2 12, B1 15, B2 15. `004_planned_slots.sql` yalnız A2/B1/B2 için 42 yeni yerel *planned* yuvayı açık işlemle rezerv eder. TR başlıklar müfredat taslağından aynen alınmış; EN/DE başlıklar ve Türkçe slug'lar bu pilot için hazırlanmıştır (yayın onayı değildir). Orijinal 12 katalog satırı değişmedi; `academy_source_catalog_units` orijinal kaynak kataloğunu ayırır. Yeni rezervasyonlar ve ilişkili ünite satırları değişmez; doğrudan ekleme, kaynak SHA/kimlik/başlık/durum/konum hatası ve yayın alanları reddedilir. Tek atomik batch, aynı içerikle tekrar güvenli; hatalı son kayıt bütün batch'i geri alır. Orijinal katalog yükleyicisi 54 kayıttan yalnız 4 mevcut üniteyi render edilebilir görür. Yeni slotlar otomatik iş/sürüm/rota üretmez.
+
+- `curriculum/prepare.py` / `title-translations.json`: SHA doğrulamalı müfredat ve sabit ses kaynağından 42 rezervasyon spec'i, 49 yazılabilir ünitenin (4 mevcut ve A1-05 hariç) tekrar üretilebilir brief'i, 270 benzersiz ses yolu doğrulaması. `curriculum-index.json` tüm spec ve brief hash/index kanıtıdır; 245 uygun brief ses yolu. Tek ünite brief'i mevcut Almanca transkriptlerin tamamını, gerçek dosya yolu, süre, SHA-256, kaynak kimliği, dilbilgisi odağı, üç dilli başlık ve kilitli kuralların kaynak referansını içerir. Meta veriler 270 dosyanın bayt testinin yerine geçmez; eğitim taslağını bir model API'sinden otomatik istemez.
+- `curriculum/test.mjs`: 11 yeni D1 kontrolü; aynı 42 kayıt idempotent, geçersiz batch geri alındı, yayınlık durum değişimi reddedildi, kaynak katalog ve 1.470 satır aynen korundu, restart başarılı.
+- `author-a2-u01.py` / `drafts/a2-u01.json`: A2-01 Geçmiş deneyimler: Perfekt. 5 ders, 15 blok, 35 pratik + 16 sınav + 9 tekrar sorusu, 35 TR okunuş, bir proje. 5 mevcut MP3 bayt ve süre, transkript ve SHA eşleşmesi. Yeni ses oluşturulmadı. 169 normalize içerik satırı; yerel D1'dan geri okuma, orijinal Schema v2/assessment/Brand Guard ve üç dilde noindex HTML (12 fixture sayfası toplam) başarılı. `pipeline/evidence-a2-01/` 17 başarılı kısmi pipeline kontrolü, 3/16 tam kalite grubu geçildi, 13 beklemede. Tarayıcı 0 ölçüm, Chromium yerel çalıştırıcısı yok; bağımsız pedagojik/telaffuz ve tam CI henüz yok. Önizleme onayı/yayın yok.
+- `curriculum/series.mjs`: yalnız açıkça verilen özgün JSON belgelerini önce sabit kurallar/cevaplar/gerçek MP3 ile doğrular, aynı tek kalıcı izole D1 içinde fenced author işine alır, atomik normalize eder ve bağımsız geri okur. İki taslak (A1-06 + A2-01) birlikte 363 normalize satır, 42 rezervasyon, 1.470 orijinal satır değişmedi; aynı belgenin yeniden işlenmesi yeni iş/taslak/sürüm oluşturmadı; restart sonrası iki belge eşit. 7 seri kontrolü. Henüz yalnız yeni, yerel, boş hedefi kabul eder; dış hizmet, yayın veya üretim QA geçişi yok. Her belge kendi atomik insert'ine sahiptir; tüm müfredat için tek işlem vaadi yok.
+- Eski 68 D1 + 38 workflow + 15 A1-06 pipeline kontrolü yeniden başarılı. A1-06 artifact hash önceki testle aynı. 35 yeni kontrol (11 + 17 + 7) toplam 156 teknik kontrolün başarılı olduğunu gösterir; bu sayılar eğitimsel onay veya yayın QA sayısı değildir. Her iki yeni ders taslağı da planlı statüdedir.
+
+Tekrar üretmek için `d1-local-test` içinde, önceki sabit fixture / kaynak klasörleri ile (A2-01 MP3'leri ayrıca `curriculum/a2-01-audio-pins.json` dosyasındaki commit ve Git blob SHA ile alınmalıdır):
+
+```sh
+python3 curriculum/prepare.py /path/to/pinned-source ../fixtures /tmp/new-index.json
+python3 curriculum/prepare.py /path/to/pinned-source ../fixtures /tmp/a2-01-brief.json --unit A2-01
+node curriculum/test.mjs /path/to/pinned-source /tmp/academy-slots-new
+python3 pipeline/author-a2-u01.py /path/to/pinned-source /tmp/a2-01-new.json
+node pipeline/run.mjs /path/to/pinned-source /tmp/a2-01-new.json /tmp/academy-a2-new
+# Chromium eksikliğinde önceki açık kısmi test seçeneği kullanılabilir; kalite kapısı geçmez.
+node curriculum/series.mjs /path/to/pinned-source ../fixtures /tmp/academy-series-new pipeline/drafts/a1-u06.json pipeline/drafts/a2-u01.json
+```
+
+Her çıktı yolu yeni olmalıdır. Tüm yollar yalnız pilot içindir; C1/C2, ayrı A1-05 PR #187, canlı katalog, ses varlıkları, zamanlayıcılar ve deployment değişmedi. Uzak D1 hesabına bağlantı doğrulanmadı.
 
 ## Sonraki uygulama aşaması
-1. Ayrı GitHub taslak PR #188 açıldı. Kullanıcı ayrı uzak test veritabanı açtığını bildirdi; erişim/aktarım henüz doğrulanmadı.
-2. D1 migration, lease/staging/kalite/önizleme kontrol düzlemi ve gerçek A1-06 taslak normalizasyonu yerelde doğrulandı. Uzak test D1 aktarımı ve üretim düzeyi yetkilendirilmiş erişim katmanı bekliyor.
-3. Mevcut planlı A1 yuvalarından sonra A2/B1/B2 için güvenli katalog materyalizasyonu; gerçek içerik üreticisine bağlantı ve seri üretim doğrulamaları.
-4. Eksik gerçek tarayıcı, pedagojik/telaffuz, tüm depo CI ve kalite kapıları; yalnız tamamlandığında yetkili onay/önizleme ve yayın adaptörü.
-5. Ayrı onaydan sonra kontrollü gerçek yayın; eski içerik kaynakları korunur. Otomasyonlar ayrı onay olmadan etkinleştirilmez.
+1. Ayrı GitHub taslak PR #188: 54 ünite planı, 42 future slot, 49 üretim brief'i ve iki gerçek ders taslağı yerel D1'de doğrulandı. 47 planlı ünite için henüz ders taslağı yok.
+2. Gerçek içerik üreticisi adaptörü, artımlı kalıcı işlem ve hata sonrası güvenli devam; mevcut onaylı kurallar değişmeden seri üretim. Kullanıcı otomasyonları durdurmuş olduğundan kendiliğinden zamanlayıcı etkinleştirilmez.
+3. Uzak test D1 aktarımı ve üretim düzeyi yetkilendirilmiş erişim katmanı; eksik tarayıcı, pedagojik/telaffuz, tüm depo CI ve kalite kapıları.
+4. Ayrı onaydan sonra kontrollü gerçek yayın; eski içerik kaynakları korunur. Otomasyonlar ayrı onay olmadan etkinleştirilmez.
 
 Bu paket SQLite ve Miniflare/workerd D1 ile doğrulandı; uzak Cloudflare hesabındaki D1, tarayıcı regresyonu, tüm CI ve üretim yayını henüz test edilmedi.
 D1 resmi belgeleri: https://developers.cloudflare.com/d1/sql-api/sql-statements/ ; https://developers.cloudflare.com/d1/sql-api/foreign-keys/ ; https://developers.cloudflare.com/d1/platform/limits/
