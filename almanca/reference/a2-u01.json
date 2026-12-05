@@ -1,0 +1,3275 @@
+{
+  "schemaVersion": 2,
+  "id": "A2-01",
+  "title": {
+    "tr": "Geçmiş deneyimler: Perfekt",
+    "en": "Past experiences: the perfect tense",
+    "de": "Vergangene Erlebnisse: Perfekt"
+  },
+  "goal": {
+    "tr": "Günlük geçmiş deneyimleri haben/sein ve Partizip II ile anlatın, soru sorun, bir geziyi zaman sırasıyla aktarın ve gecikme nedenini açıklayın.",
+    "en": "Describe everyday past experiences using haben/sein and participles, ask questions, recount a trip chronologically and explain a delay.",
+    "de": "Erzählen Sie Alltagserlebnisse mit haben/sein und Partizip II, stellen Sie Fragen, schildern Sie eine Reise chronologisch und erklären Sie eine Verspätung."
+  },
+  "shortGoal": {
+    "tr": "Dünkü deneyimleri anlatın ve sorun.",
+    "en": "Talk and ask about yesterday.",
+    "de": "Von gestern erzählen und nachfragen."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Bir geziden söz edin",
+        "en": "Talk about a trip",
+        "de": "Von einem Ausflug erzählen"
+      },
+      "goal": {
+        "tr": "Geçmişte yapılan bir hareketi ve etkinliği Perfekt ile anlatın.",
+        "en": "Describe past movement and activities in the perfect tense.",
+        "de": "Beschreiben Sie vergangene Bewegungen und Aktivitäten im Perfekt."
+      },
+      "minutes": 30,
+      "firstWin": "Ich bin nach Köln gefahren.",
+      "firstWinMeaning": {
+        "tr": "Köln’e gittim.",
+        "en": "I went to Cologne.",
+        "de": "Ich erzähle von meiner Fahrt nach Köln."
+      },
+      "recall": [
+        {
+          "tr": "A1: Bugün nereye gidiyorsunuz? Ich fahre nach … cümlesini kurun.",
+          "en": "A1: Where are you going today? Say Ich fahre nach …",
+          "de": "A1: Wohin fahren Sie heute? Sagen Sie Ich fahre nach …."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "sein",
+          "title": {
+            "tr": "Hareket ve sein",
+            "en": "Movement and sein",
+            "de": "Bewegung und sein"
+          },
+          "goal": {
+            "tr": "fahren ve kommen için sein seçin.",
+            "en": "Choose sein with fahren and kommen.",
+            "de": "Wählen Sie sein bei fahren und kommen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "gefahren — gitmiş",
+              "en": "gefahren — travelled",
+              "de": "gefahren"
+            },
+            {
+              "tr": "gekommen — gelmiş",
+              "en": "gekommen — arrived",
+              "de": "gekommen"
+            }
+          ],
+          "example": "Ich bin gestern nach Hause gekommen.",
+          "exampleMeaning": {
+            "tr": "Dün eve geldim.",
+            "en": "I came home yesterday.",
+            "de": "Ankunft gestern zu Hause."
+          },
+          "rule": {
+            "tr": "Bir yerden bir yere hareket bildiren fahren/kommen/gehen çoğunlukla sein ile kurulur.",
+            "en": "Movement to a destination with fahren/kommen/gehen usually takes sein.",
+            "de": "Fahren, kommen und gehen mit Ortswechsel bilden das Perfekt meist mit sein."
+          },
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "haben",
+          "title": {
+            "tr": "Etkinlikler ve haben",
+            "en": "Activities and haben",
+            "de": "Aktivitäten und haben"
+          },
+          "goal": {
+            "tr": "Ziyaret ve fotoğraf çekmeyi anlatın.",
+            "en": "Describe visiting and taking photos.",
+            "de": "Beschreiben Sie Besuche und Fotografieren."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "besucht — ziyaret etmiş",
+              "en": "besucht — visited",
+              "de": "besucht"
+            },
+            {
+              "tr": "gemacht — yapmış",
+              "en": "gemacht — made",
+              "de": "gemacht"
+            }
+          ],
+          "example": "Ich habe ein Museum besucht.",
+          "exampleMeaning": {
+            "tr": "Bir müzeyi ziyaret ettim.",
+            "en": "I visited a museum.",
+            "de": "Ein Museumsbesuch liegt in der Vergangenheit."
+          },
+          "rule": {
+            "tr": "Çoğu fiil, özellikle nesne alanlar, haben ile kullanılır. besuchen: besucht, ge- yok.",
+            "en": "Most verbs, especially those with an object, take haben. besuchen → besucht, no ge-.",
+            "de": "Die meisten Verben, besonders mit Objekt, bilden das Perfekt mit haben. besuchen → besucht, ohne ge-."
+          },
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Jonas’ın gezi sırası",
+            "en": "Jonas’s trip sequence",
+            "de": "Jonas’ Reiseverlauf"
+          },
+          "goal": {
+            "tr": "Kayıttan yer, etkinlik ve dönüşü bulun.",
+            "en": "Identify place, activity and return in the recording.",
+            "de": "Erkennen Sie Ort, Aktivität und Rückfahrt."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "getroffen — buluşmuş",
+              "en": "getroffen — met",
+              "de": "getroffen"
+            },
+            {
+              "tr": "zurückgefahren — geri dönmüş",
+              "en": "zurückgefahren — travelled back",
+              "de": "zurückgefahren"
+            }
+          ],
+          "example": "Danach hat er seine Freundin getroffen.",
+          "exampleMeaning": {
+            "tr": "Sonra kız arkadaşıyla buluştu.",
+            "en": "Then he met his female friend.",
+            "de": "Danach traf er seine Freundin."
+          },
+          "rule": {
+            "tr": "Sonra anlamındaki danach baştaysa çekimli fiil hemen sonra gelir.",
+            "en": "When afterwards (danach) comes first, the finite verb follows.",
+            "de": "Steht danach am Satzanfang, folgt das finite Verb."
+          },
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ],
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich fahre nach Köln.",
+          "Ich bin nach Köln gefahren."
+        ],
+        [
+          "Ich besuche ein Museum.",
+          "Ich habe ein Museum besucht."
+        ],
+        [
+          "Danach trifft er sie.",
+          "Danach hat er sie getroffen."
+        ]
+      ],
+      "explanation": {
+        "tr": "Perfekt: özne + çekimli haben/sein + diğer bilgiler + Partizip II. Yardımcı fiilin çekimini özneye göre yapın.",
+        "en": "Perfect: subject + finite haben/sein + other information + participle. Conjugate the auxiliary to the subject.",
+        "de": "Perfekt: Subjekt + finites haben/sein + weitere Angaben + Partizip II. Passen Sie das Hilfsverb an das Subjekt an."
+      },
+      "why": {
+        "tr": "Günlük konuşmada bitmiş deneyimlerinizi doğal biçimde anlatmanızı sağlar.",
+        "en": "This lets you talk naturally about completed experiences in everyday conversation.",
+        "de": "So können Sie im Alltag natürlich über abgeschlossene Erlebnisse sprechen."
+      },
+      "pitfalls": {
+        "tr": "Ich bin Fotos gemacht ✗; Ich habe Fotos gemacht ✓. Hareket fiilleri için kuralı her fiile yaymayın.",
+        "en": "Ich habe Fotos gemacht, not Ich bin Fotos gemacht. Do not extend the movement rule to every verb.",
+        "de": "Ich habe Fotos gemacht, nicht Ich bin Fotos gemacht. Übertragen Sie die Bewegungsregel nicht auf jedes Verb."
+      },
+      "culture": {
+        "tr": "Bir geziyi anlatırken küçük ayrıntılar ve zaman sırası dinleyicinin sizi izlemesine yardımcı olur.",
+        "en": "Small details and chronological order help listeners follow a travel story.",
+        "de": "Kleine Details und eine zeitliche Reihenfolge helfen beim Zuhören."
+      },
+      "pronunciation": {
+        "words": [
+          "gefahren",
+          "besucht",
+          "getroffen"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "gefahren’da uzun a; besucht sonunda ch ve t ayrı duyulur.",
+          "en": "Long a in gefahren; distinguish ch and t at the end of besucht.",
+          "de": "Langes a in gefahren; ch und t in besucht unterscheiden."
+        }
+      },
+      "vocab": [
+        {
+          "de": "gefahren",
+          "tr": "gitmiş",
+          "en": "travelled"
+        },
+        {
+          "de": "gekommen",
+          "tr": "gelmiş",
+          "en": "arrived"
+        },
+        {
+          "de": "besucht",
+          "tr": "ziyaret etmiş",
+          "en": "visited"
+        },
+        {
+          "de": "gemacht",
+          "tr": "yapmış",
+          "en": "made"
+        },
+        {
+          "de": "getroffen",
+          "tr": "buluşmuş",
+          "en": "met"
+        },
+        {
+          "de": "zurückgefahren",
+          "tr": "geri dönmüş",
+          "en": "travelled back"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "haben ve sein’i iki örnekte ayırabiliyorum.",
+          "en": "I can distinguish haben and sein in two examples.",
+          "de": "Ich kann haben und sein in zwei Beispielen unterscheiden."
+        },
+        {
+          "tr": "Üç olaylık bir gezi anlatabiliyorum.",
+          "en": "I can recount a trip in three events.",
+          "de": "Ich kann eine Reise in drei Ereignissen schildern."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Dün Köln’e gittim: hangisi doğru?",
+            "en": "Which means I went to Cologne yesterday?",
+            "de": "Welcher Satz beschreibt eine Fahrt nach Köln gestern?"
+          },
+          "answer": "Ich bin gestern nach Köln gefahren.",
+          "feedback": {
+            "tr": "fahren burada yön değişimi bildirir: bin + gefahren.",
+            "en": "fahren expresses a change of place here: bin + gefahren.",
+            "de": "Fahren drückt hier einen Ortswechsel aus: bin + gefahren."
+          },
+          "errorTag": "auxiliary",
+          "options": [
+            "Ich habe gestern nach Köln gefahren.",
+            "Ich bin gestern nach Köln gefahren.",
+            "Ich bin gestern nach Köln fahren."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Er … nach Münster gekommen. Yardımcı fiili yazın.",
+            "en": "Enter the auxiliary: Er … nach Münster gekommen.",
+            "de": "Ergänzen Sie das Hilfsverb: Er … nach Münster gekommen."
+          },
+          "answer": [
+            "ist"
+          ],
+          "feedback": {
+            "tr": "er → ist; gekommen sonda.",
+            "en": "er → ist; gekommen at the end.",
+            "de": "er → ist; gekommen am Ende."
+          },
+          "errorTag": "auxiliary"
+        },
+        {
+          "id": "l01-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "besuchen fiilinin Partizip II biçimi nedir?",
+            "en": "What is the participle of besuchen?",
+            "de": "Wie lautet das Partizip II von besuchen?"
+          },
+          "answer": "besucht",
+          "feedback": {
+            "tr": "be- ayrılmayan ön ektir; ge- eklenmez.",
+            "en": "be- is inseparable; no ge- is added.",
+            "de": "be- ist untrennbar; kein ge-."
+          },
+          "errorTag": "participle",
+          "options": [
+            "gebesucht",
+            "besuchen",
+            "besucht"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e04",
+          "type": "order",
+          "prompt": {
+            "tr": "Kelimeleri geçmiş cümlesine dizin.",
+            "en": "Put the words into a past-tense sentence.",
+            "de": "Ordnen Sie zum Perfektsatz."
+          },
+          "answer": "Jonas hat Fotos gemacht.",
+          "feedback": {
+            "tr": "hat ikinci konumda; gemacht sonda.",
+            "en": "hat is second; gemacht at the end.",
+            "de": "hat steht an zweiter Stelle; gemacht am Ende."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "Fotos",
+            "gemacht.",
+            "hat",
+            "Jonas"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Jonas hangi şehre gitti?",
+            "en": "Which city did Jonas visit?",
+            "de": "In welche Stadt fuhr Jonas?"
+          },
+          "answer": "Köln",
+          "feedback": {
+            "tr": "Kayıt Köln diyor.",
+            "en": "The recording names Cologne.",
+            "de": "Der Hörtext nennt Köln."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Köln",
+            "Bonn",
+            "Düsseldorf"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Müzede ne yaptı?",
+            "en": "What did he do at the museum?",
+            "de": "Was machte er im Museum?"
+          },
+          "answer": "Er hat Fotos gemacht.",
+          "feedback": {
+            "tr": "Metinde mehrere Fotos gemacht deniyor.",
+            "en": "The text says mehrere Fotos gemacht.",
+            "de": "Im Hörtext heißt es mehrere Fotos gemacht."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Er hat gekocht.",
+            "Er hat Fotos gemacht.",
+            "Er hat gearbeitet."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nasıl geri döndü?",
+            "en": "How did he return?",
+            "de": "Wie kam er zurück?"
+          },
+          "answer": "mit dem Zug",
+          "feedback": {
+            "tr": "Akşam trenle döndü.",
+            "en": "He returned by train in the evening.",
+            "de": "Am Abend fuhr er mit dem Zug zurück."
+          },
+          "errorTag": "listening",
+          "options": [
+            "mit dem Bus",
+            "mit dem Auto",
+            "mit dem Zug"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir geziden üç cümle yazın: bir hareket, bir etkinlik, bir dönüş.",
+        "en": "Write three sentences about an imaginary trip: movement, activity, return.",
+        "de": "Schreiben Sie drei Sätze über eine erfundene Reise: Fahrt, Aktivität, Rückkehr."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Dünkü işleri anlatın",
+        "en": "Describe yesterday’s tasks",
+        "de": "Gestrige Aufgaben erzählen"
+      },
+      "goal": {
+        "tr": "Düzenli ve ayrılabilen fiillerin Partizip II biçimlerini kullanın.",
+        "en": "Use participles of regular and separable verbs.",
+        "de": "Verwenden Sie Partizip-II-Formen regelmäßiger und trennbarer Verben."
+      },
+      "minutes": 30,
+      "firstWin": "Ich habe die Küche aufgeräumt.",
+      "firstWinMeaning": {
+        "tr": "Mutfağı topladım.",
+        "en": "I tidied the kitchen.",
+        "de": "Ich habe in der Küche Ordnung gemacht."
+      },
+      "recall": [
+        {
+          "tr": "Dün yapılan bir ziyareti hat + besucht ile anlatın.",
+          "en": "Describe yesterday’s visit using hat + besucht.",
+          "de": "Beschreiben Sie einen gestrigen Besuch mit hat + besucht."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "regular",
+          "title": {
+            "tr": "Düzenli fiiller",
+            "en": "Regular verbs",
+            "de": "Regelmäßige Verben"
+          },
+          "goal": {
+            "tr": "ge- + kök + -t modelini kullanın.",
+            "en": "Use ge- + stem + -t.",
+            "de": "Verwenden Sie ge- + Stamm + -t."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "gekocht — pişirmiş",
+              "en": "gekocht — cooked",
+              "de": "gekocht"
+            },
+            {
+              "tr": "geputzt — temizlemiş",
+              "en": "geputzt — cleaned",
+              "de": "geputzt"
+            }
+          ],
+          "example": "Sie hat eine Suppe gekocht.",
+          "exampleMeaning": {
+            "tr": "Çorba pişirdi.",
+            "en": "She cooked soup.",
+            "de": "Sie kochte eine Suppe."
+          },
+          "rule": {
+            "tr": "kochen → gekocht; putzen → geputzt. Yardımcı fiil haben.",
+            "en": "kochen → gekocht; putzen → geputzt. Use haben.",
+            "de": "kochen → gekocht; putzen → geputzt. Hilfsverb haben."
+          },
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "separable",
+          "title": {
+            "tr": "Ayrılabilen fiiller",
+            "en": "Separable verbs",
+            "de": "Trennbare Verben"
+          },
+          "goal": {
+            "tr": "ge- yerini öğrenin.",
+            "en": "Place ge- correctly.",
+            "de": "Setzen Sie ge- richtig ein."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "aufgeräumt — toplamış",
+              "en": "aufgeräumt — tidied",
+              "de": "aufgeräumt"
+            },
+            {
+              "tr": "eingekauft — alışveriş yapmış",
+              "en": "eingekauft — shopped",
+              "de": "eingekauft"
+            }
+          ],
+          "example": "Lea hat eingekauft.",
+          "exampleMeaning": {
+            "tr": "Lea alışveriş yaptı.",
+            "en": "Lea went shopping.",
+            "de": "Lea kaufte ein."
+          },
+          "rule": {
+            "tr": "einkaufen → ein-ge-kauft; aufräumen → auf-ge-räumt.",
+            "en": "einkaufen → ein-ge-kauft; aufräumen → auf-ge-räumt.",
+            "de": "einkaufen → ein-ge-kauft; aufräumen → auf-ge-räumt."
+          },
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "routine",
+          "title": {
+            "tr": "Lea’nın iş sırası",
+            "en": "Lea’s sequence of tasks",
+            "de": "Leas Reihenfolge"
+          },
+          "goal": {
+            "tr": "Kayıttaki sırayı takip edin.",
+            "en": "Follow the sequence in the recording.",
+            "de": "Verfolgen Sie die Reihenfolge im Hörtext."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "telefoniert — telefon etmiş",
+              "en": "telefoniert — phoned",
+              "de": "telefoniert"
+            },
+            {
+              "tr": "die Suppe — çorba",
+              "en": "die Suppe — soup",
+              "de": "die Suppe"
+            }
+          ],
+          "example": "Am Abend hat sie telefoniert.",
+          "exampleMeaning": {
+            "tr": "Akşam telefonla konuştu.",
+            "en": "She talked on the phone in the evening.",
+            "de": "Abends führte sie ein Telefonat."
+          },
+          "rule": {
+            "tr": "-ieren ile biten telefonieren → telefoniert; ge- almaz.",
+            "en": "telefonieren ends in -ieren → telefoniert; no ge-.",
+            "de": "telefonieren endet auf -ieren → telefoniert, ohne ge-."
+          },
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ],
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "kochen",
+          "gekocht"
+        ],
+        [
+          "einkaufen",
+          "eingekauft"
+        ],
+        [
+          "telefonieren",
+          "telefoniert"
+        ]
+      ],
+      "explanation": {
+        "tr": "Düzenli fiil modeli ge-…-t; ayrılabilen önek ge- önüne, be-/ver- ve -ieren ise ge- almaz.",
+        "en": "Regular verbs use ge-…-t; separable prefixes precede ge-, while be-/ver- and -ieren verbs have no ge-.",
+        "de": "Regelmäßige Verben: ge-…-t; bei trennbaren Präfixen steht ge- dahinter, bei be-/ver- und -ieren entfällt ge-."
+      },
+      "why": {
+        "tr": "Günlük işleri anlatırken her fiilde aynı ge- kuralını uygulamak yerine öneki tanıyın.",
+        "en": "Recognising prefixes helps you avoid applying ge- everywhere when describing routines.",
+        "de": "Wer Präfixe erkennt, vermeidet überflüssiges ge- beim Erzählen von Alltagsaufgaben."
+      },
+      "pitfalls": {
+        "tr": "getelefoniert ✗; telefoniert ✓. geaufräumt ✗; aufgeräumt ✓.",
+        "en": "Use telefoniert and aufgeräumt, not getelefoniert or geaufräumt.",
+        "de": "Richtig: telefoniert und aufgeräumt; falsch: getelefoniert und geaufräumt."
+      },
+      "culture": {
+        "tr": "Dünkü ev işlerini anlatırken zuerst, danach ve am Abend çok doğal bağlayıcılardır.",
+        "en": "Zuerst, danach and am Abend are natural links for yesterday’s household tasks.",
+        "de": "Zuerst, danach und am Abend verbinden gestrige Alltagstätigkeiten."
+      },
+      "pronunciation": {
+        "words": [
+          "aufgeräumt",
+          "eingekauft",
+          "telefoniert"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "auf ve ein vurgulu ayrılabilen öneklerdir; telefoniert son heceye vurgu alır.",
+          "en": "Stress separable auf and ein; stress the final syllable of telefoniert.",
+          "de": "Betonen Sie auf und ein; bei telefoniert liegt die Betonung auf der letzten Silbe."
+        }
+      },
+      "vocab": [
+        {
+          "de": "gekocht",
+          "tr": "pişirmiş",
+          "en": "cooked"
+        },
+        {
+          "de": "geputzt",
+          "tr": "temizlemiş",
+          "en": "cleaned"
+        },
+        {
+          "de": "aufgeräumt",
+          "tr": "toplamış",
+          "en": "tidied"
+        },
+        {
+          "de": "eingekauft",
+          "tr": "alışveriş yapmış",
+          "en": "shopped"
+        },
+        {
+          "de": "telefoniert",
+          "tr": "telefon etmiş",
+          "en": "phoned"
+        },
+        {
+          "de": "die Suppe",
+          "tr": "çorba",
+          "en": "soup"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Üç farklı Partizip II biçimini üretebiliyorum.",
+          "en": "I can form three types of participle.",
+          "de": "Ich kann drei Partizip-II-Typen bilden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "kochen: Partizip II biçimini yazın.",
+            "en": "Enter the participle of kochen.",
+            "de": "Schreiben Sie das Partizip II von kochen."
+          },
+          "answer": [
+            "gekocht"
+          ],
+          "feedback": {
+            "tr": "ge + koch + t.",
+            "en": "ge + koch + t.",
+            "de": "ge + koch + t."
+          },
+          "errorTag": "participle"
+        },
+        {
+          "id": "l02-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangisi doğru?",
+            "en": "Which is correct?",
+            "de": "Was ist richtig?"
+          },
+          "answer": "Sie hat geputzt.",
+          "feedback": {
+            "tr": "putzen burada haben + geputzt.",
+            "en": "putzen takes haben + geputzt here.",
+            "de": "putzen steht hier mit haben + geputzt."
+          },
+          "errorTag": "auxiliary",
+          "options": [
+            "Sie hat geputzt.",
+            "Sie ist geputzt.",
+            "Sie hat putzen."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "aufräumen fiilinin Partizip II biçimi?",
+            "en": "What is the participle of aufräumen?",
+            "de": "Wie lautet das Partizip II von aufräumen?"
+          },
+          "answer": "aufgeräumt",
+          "feedback": {
+            "tr": "ge ayrılabilen önekten sonra gelir.",
+            "en": "ge follows the separable prefix.",
+            "de": "ge folgt dem trennbaren Präfix."
+          },
+          "errorTag": "separable",
+          "options": [
+            "geaufräumt",
+            "aufgeräumt",
+            "aufräumt"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e04",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi dizin.",
+            "en": "Put the sentence in order.",
+            "de": "Ordnen Sie den Satz."
+          },
+          "answer": "Lea hat gestern eingekauft.",
+          "feedback": {
+            "tr": "hat çekilir; eingekauft sonda.",
+            "en": "hat is finite; eingekauft at the end.",
+            "de": "hat ist finit; eingekauft steht am Ende."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "eingekauft.",
+            "gestern",
+            "hat",
+            "Lea"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Lea önce ne yaptı?",
+            "en": "What did Lea do first?",
+            "de": "Was machte Lea zuerst?"
+          },
+          "answer": "die Schränke geputzt",
+          "feedback": {
+            "tr": "Zuerst hat sie die Schränke geputzt.",
+            "en": "First she cleaned the cupboards.",
+            "de": "Zuerst putzte sie die Schränke."
+          },
+          "errorTag": "listening",
+          "options": [
+            "die Schränke geputzt",
+            "einen Film gesehen",
+            "einen Brief geschrieben"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ne pişirdi?",
+            "en": "What did Lea cook?",
+            "de": "Was kochte Lea?"
+          },
+          "answer": "eine Suppe",
+          "feedback": {
+            "tr": "Kayıtta eine Suppe gekocht deniyor.",
+            "en": "The text says eine Suppe gekocht.",
+            "de": "Im Text heißt es eine Suppe gekocht."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Brot",
+            "eine Suppe",
+            "Nudeln"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Akşam kiminle konuştu?",
+            "en": "Who did she talk to in the evening?",
+            "de": "Mit wem telefonierte sie am Abend?"
+          },
+          "answer": "mit ihrer Schwester",
+          "feedback": {
+            "tr": "Kayıt kız kardeşini belirtiyor.",
+            "en": "The recording mentions her sister.",
+            "de": "Der Hörtext nennt ihre Schwester."
+          },
+          "errorTag": "listening",
+          "options": [
+            "mit ihrem Bruder",
+            "mit ihrer Kollegin",
+            "mit ihrer Schwester"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir günün üç ev işini önce/sonra/akşam sırasıyla anlatın.",
+        "en": "Describe three household tasks in an imaginary day in chronological order.",
+        "de": "Erzählen Sie drei Haushaltstätigkeiten eines erfundenen Tages in zeitlicher Reihenfolge."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Hafta sonunu sıraya koyun",
+        "en": "Sequence a weekend",
+        "de": "Das Wochenende zeitlich ordnen"
+      },
+      "goal": {
+        "tr": "Düzensiz Partizip II biçimlerini ve zaman bağlayıcılarını kullanın.",
+        "en": "Use irregular participles and time connectors.",
+        "de": "Verwenden Sie unregelmäßige Partizipien und Zeitangaben."
+      },
+      "minutes": 30,
+      "firstWin": "Ich bin früh aufgestanden.",
+      "firstWinMeaning": {
+        "tr": "Erken kalktım.",
+        "en": "I got up early.",
+        "de": "Ich stand früh auf."
+      },
+      "recall": [
+        {
+          "tr": "einkaufen → eingekauft biçimini kullanarak bir önceki günün işini söyleyin.",
+          "en": "Use einkaufen → eingekauft to describe yesterday.",
+          "de": "Nennen Sie mit einkaufen → eingekauft eine gestrige Tätigkeit."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "irregular",
+          "title": {
+            "tr": "Düzensiz biçimler",
+            "en": "Irregular forms",
+            "de": "Unregelmäßige Formen"
+          },
+          "goal": {
+            "tr": "stehen, sehen, lesen biçimlerini ayırın.",
+            "en": "Distinguish the forms of stehen, sehen and lesen.",
+            "de": "Unterscheiden Sie die Formen von stehen, sehen und lesen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "aufgestanden — kalkmış",
+              "en": "aufgestanden — got up",
+              "de": "aufgestanden"
+            },
+            {
+              "tr": "gelesen — okumuş",
+              "en": "gelesen — read",
+              "de": "gelesen"
+            }
+          ],
+          "example": "Sie hat ein Buch gelesen.",
+          "exampleMeaning": {
+            "tr": "Bir kitap okudu.",
+            "en": "She read a book.",
+            "de": "Sie las ein Buch."
+          },
+          "rule": {
+            "tr": "Düzensiz fiiller sıklıkla kök değiştirir: lesen → gelesen; sehen → gesehen; aufstehen → aufgestanden.",
+            "en": "Irregular verbs often change stem: lesen → gelesen; sehen → gesehen; aufstehen → aufgestanden.",
+            "de": "Unregelmäßige Verben ändern oft den Stamm: lesen → gelesen; sehen → gesehen; aufstehen → aufgestanden."
+          },
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "connect",
+          "title": {
+            "tr": "Zaman sözcüğü ilk sırada",
+            "en": "Time word first",
+            "de": "Zeitangabe am Anfang"
+          },
+          "goal": {
+            "tr": "Danach ile doğru fiil sırasını kurun.",
+            "en": "Build the correct order with danach.",
+            "de": "Bilden Sie die richtige Wortstellung mit danach."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "gesehen — görmüş",
+              "en": "gesehen — seen",
+              "de": "gesehen"
+            },
+            {
+              "tr": "geregnet — yağmur yağmış",
+              "en": "geregnet — rained",
+              "de": "geregnet"
+            }
+          ],
+          "example": "Danach hat sie einen Ausflug gemacht.",
+          "exampleMeaning": {
+            "tr": "Sonra bir geziye çıktı.",
+            "en": "Then she went on an outing.",
+            "de": "Danach machte sie einen Ausflug."
+          },
+          "rule": {
+            "tr": "Danach + çekimli fiil + özne + ... + Partizip II.",
+            "en": "Danach + finite verb + subject + ... + participle.",
+            "de": "Danach + finites Verb + Subjekt + ... + Partizip II."
+          },
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "story",
+          "title": {
+            "tr": "Deniz’in hafta sonu",
+            "en": "Deniz’s weekend",
+            "de": "Deniz’ Wochenende"
+          },
+          "goal": {
+            "tr": "Dinlemede kişi, olay ve duyguyu ayırın.",
+            "en": "Identify people, events and mood in the listening.",
+            "de": "Erkennen Sie Personen, Ereignisse und Stimmung."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Ausflug — gezi",
+              "en": "der Ausflug — outing",
+              "de": "der Ausflug"
+            },
+            {
+              "tr": "gute Laune — iyi ruh hâli",
+              "en": "gute Laune — good spirits",
+              "de": "gute Laune"
+            }
+          ],
+          "example": "Unterwegs hat es geregnet, aber alle hatten gute Laune.",
+          "exampleMeaning": {
+            "tr": "Yolda yağmur yağdı ama herkesin keyfi yerindeydi.",
+            "en": "It rained on the way, but everyone was in good spirits.",
+            "de": "Es regnete unterwegs, doch alle waren gut gelaunt."
+          },
+          "rule": {
+            "tr": "aber karşıtlık bildirir; iki ana cümleyi birleştirebilir.",
+            "en": "aber signals contrast and can join two main clauses.",
+            "de": "aber drückt einen Gegensatz aus und kann zwei Hauptsätze verbinden."
+          },
+          "exerciseIds": [
+            "l03-e05",
+            "l03-e06",
+            "l03-e07"
+          ],
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "aufstehen",
+          "ist aufgestanden"
+        ],
+        [
+          "lesen",
+          "hat gelesen"
+        ],
+        [
+          "regnen",
+          "hat geregnet"
+        ]
+      ],
+      "explanation": {
+        "tr": "Düzensiz biçimleri yardımcı fiilleriyle birlikte öğrenin. Zaman sözcükleri cümle başına geldiğinde V2 korunur.",
+        "en": "Learn irregular forms together with their auxiliaries. Time phrases at the beginning retain verb-second order.",
+        "de": "Lernen Sie unregelmäßige Formen mit dem Hilfsverb. Auch bei Zeitangaben am Anfang gilt Verbzweitstellung."
+      },
+      "why": {
+        "tr": "Hafta sonu anlatırken sırayı aktarmak ve karşıtlık bildirmek birden fazla cümleyi bağlar.",
+        "en": "Sequence and contrast help connect several sentences when talking about the weekend.",
+        "de": "Zeitliche Reihenfolge und Gegensatz verbinden mehrere Sätze über das Wochenende."
+      },
+      "pitfalls": {
+        "tr": "Danach sie hat … ✗; Danach hat sie … ✓.",
+        "en": "Danach hat sie …, not Danach sie hat …",
+        "de": "Danach hat sie … ist richtig, nicht Danach sie hat …"
+      },
+      "culture": {
+        "tr": "Bir aksiliği aber ile anlattığınızda olumlu sonucu da belirtebilirsiniz.",
+        "en": "You can add a positive outcome after a setback with aber.",
+        "de": "Mit aber können Sie nach einem Missgeschick auch das Positive nennen."
+      },
+      "pronunciation": {
+        "words": [
+          "aufgestanden",
+          "geregnet",
+          "Laune"
+        ],
+        "audio": "old-d03",
+        "note": {
+          "tr": "aufgestanden sözcüğünde st, şt gibi duyulur; geregnet içindeki regn- bölümünün e sesi uzun, Laune içindeki au ise tek bir çift seslidir.",
+          "en": "In aufgestanden, st sounds like sht; the e in the stem of geregnet is long, and au in Laune is a diphthong.",
+          "de": "In aufgestanden klingt st wie scht; im Stamm von geregnet ist e lang, und au in Laune ist ein Diphthong."
+        }
+      },
+      "vocab": [
+        {
+          "de": "aufgestanden",
+          "tr": "kalkmış",
+          "en": "got up"
+        },
+        {
+          "de": "gelesen",
+          "tr": "okumuş",
+          "en": "read"
+        },
+        {
+          "de": "gesehen",
+          "tr": "görmüş",
+          "en": "seen"
+        },
+        {
+          "de": "geregnet",
+          "tr": "yağmur yağmış",
+          "en": "rained"
+        },
+        {
+          "de": "der Ausflug",
+          "tr": "gezi",
+          "en": "outing"
+        },
+        {
+          "de": "gute Laune",
+          "tr": "iyi ruh hâli",
+          "en": "good spirits"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Zaman sözcüğüyle başlayan geçmiş olay kurabiliyorum.",
+          "en": "I can form a past-tense sentence with a time word first.",
+          "de": "Ich kann einen vergangenen Vorgang mit einer Zeitangabe am Anfang ausdrücken."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l03-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "aufstehen fiilinin Partizip II biçimi?",
+            "en": "Enter the participle of aufstehen.",
+            "de": "Wie lautet das Partizip II von aufstehen?"
+          },
+          "answer": [
+            "aufgestanden"
+          ],
+          "feedback": {
+            "tr": "auf + ge + standen.",
+            "en": "auf + ge + standen.",
+            "de": "auf + ge + standen."
+          },
+          "errorTag": "participle"
+        },
+        {
+          "id": "l03-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Dün film izledim.",
+            "en": "Which says I watched a film yesterday?",
+            "de": "Welcher Satz bedeutet: Ich sah gestern einen Film?"
+          },
+          "answer": "Ich habe gestern einen Film gesehen.",
+          "feedback": {
+            "tr": "sehen → gesehen, haben ile.",
+            "en": "sehen → gesehen with haben.",
+            "de": "sehen → gesehen mit haben."
+          },
+          "errorTag": "participle",
+          "options": [
+            "Ich habe gestern einen Film gesehen.",
+            "Ich habe gestern einen Film geseht.",
+            "Ich bin gestern einen Film gesehen."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Danach ile cümle kurun.",
+            "en": "Order the sentence beginning with Danach.",
+            "de": "Ordnen Sie mit Danach am Anfang."
+          },
+          "answer": "Danach hat sie einen Ausflug gemacht.",
+          "feedback": {
+            "tr": "Danach ilk öge; hat ikinci.",
+            "en": "Danach first constituent; hat second.",
+            "de": "Danach erstes Satzglied; hat an zweiter Stelle."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "sie",
+            "Danach",
+            "gemacht.",
+            "hat",
+            "einen",
+            "Ausflug"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05",
+            "opt-06"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05",
+            "opt-06"
+          ]
+        },
+        {
+          "id": "l03-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yağmur yağdı: hangisi doğru?",
+            "en": "Which means it rained?",
+            "de": "Welcher Satz beschreibt Regen in der Vergangenheit?"
+          },
+          "answer": "Es hat geregnet.",
+          "feedback": {
+            "tr": "regnen → hat geregnet.",
+            "en": "regnen → hat geregnet.",
+            "de": "regnen → hat geregnet."
+          },
+          "errorTag": "auxiliary",
+          "options": [
+            "Es ist geregnet.",
+            "Es hat geregnet.",
+            "Es hat regnen."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Deniz ne zaman kalktı?",
+            "en": "When did Deniz get up?",
+            "de": "Wann stand Deniz auf?"
+          },
+          "answer": "früh",
+          "feedback": {
+            "tr": "Kayıtta früh aufgestanden deniyor.",
+            "en": "The recording says früh aufgestanden.",
+            "de": "Im Hörtext heißt es früh aufgestanden."
+          },
+          "errorTag": "listening",
+          "options": [
+            "früh",
+            "mittags",
+            "spät"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kiminle geziye çıktı?",
+            "en": "Who went on the outing with Deniz?",
+            "de": "Mit wem machte Deniz einen Ausflug?"
+          },
+          "answer": "mit Freunden",
+          "feedback": {
+            "tr": "Metin mit Freunden diyor.",
+            "en": "The text says mit Freunden.",
+            "de": "Der Text sagt mit Freunden."
+          },
+          "errorTag": "listening",
+          "options": [
+            "mit Kollegen",
+            "mit Freunden",
+            "allein"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yağmura rağmen herkesin keyfi nasıldı?",
+            "en": "Despite the rain, how did everyone feel?",
+            "de": "Wie war trotz Regen die Stimmung?"
+          },
+          "answer": "Alle hatten gute Laune.",
+          "feedback": {
+            "tr": "aber sonrasında gute Laune belirtiliyor.",
+            "en": "After aber the text mentions good spirits.",
+            "de": "Nach aber nennt der Text gute Laune."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Alle waren wütend.",
+            "Alle hatten gute Laune.",
+            "Alle waren ängstlich."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Sırayla üç hafta sonu olayı anlatın; bir aksilik ve aber ile sonucu ekleyin.",
+        "en": "Describe three weekend events in order; add a setback and outcome using aber.",
+        "de": "Erzählen Sie drei Wochenendereignisse; ergänzen Sie ein Missgeschick und das Ergebnis mit aber."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Dünkü deneyimleri sorun",
+        "en": "Ask about yesterday’s experiences",
+        "de": "Nach gestrigen Erlebnissen fragen"
+      },
+      "goal": {
+        "tr": "Perfekt ile soru sorun ve konuşmacıların cevaplarını ayırın.",
+        "en": "Ask perfect-tense questions and distinguish speakers’ answers.",
+        "de": "Stellen Sie Perfektfragen und unterscheiden Sie die Antworten der Sprecher."
+      },
+      "minutes": 30,
+      "firstWin": "Was hast du gestern gemacht?",
+      "firstWinMeaning": {
+        "tr": "Dün ne yaptın?",
+        "en": "What did you do yesterday?",
+        "de": "Frage nach gestrigen Aktivitäten."
+      },
+      "recall": [
+        {
+          "tr": "Dün ile bir hareket ve bir etkinlik cümlesi söyleyin.",
+          "en": "Say one movement sentence and one activity sentence about yesterday.",
+          "de": "Sagen Sie einen Bewegungs- und einen Aktivitätssatz über gestern."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "questions",
+          "title": {
+            "tr": "Geçmiş soru düzeni",
+            "en": "Past-tense question order",
+            "de": "Fragen im Perfekt"
+          },
+          "goal": {
+            "tr": "W-Frage ve evet/hayır sorusunu ayırın.",
+            "en": "Distinguish W-questions and yes/no questions.",
+            "de": "Unterscheiden Sie W-Fragen und Ja/Nein-Fragen."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "gearbeitet — çalışmış",
+              "en": "gearbeitet — worked",
+              "de": "gearbeitet"
+            },
+            {
+              "tr": "zusammen — birlikte",
+              "en": "zusammen — together",
+              "de": "zusammen"
+            }
+          ],
+          "example": "Hast du gestern lange gearbeitet?",
+          "exampleMeaning": {
+            "tr": "Dün uzun süre çalıştın mı?",
+            "en": "Did you work for a long time yesterday?",
+            "de": "Frage nach der gestrigen Arbeitsdauer."
+          },
+          "rule": {
+            "tr": "W-sorusu: Was + hast + du + …? Evet/hayır: Hast + du + …?",
+            "en": "W-question: Was + hast + du + …? Yes/no: Hast + du + …?",
+            "de": "W-Frage: Was + hast + du + …? Ja/Nein: Hast + du + …?"
+          },
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "we",
+          "title": {
+            "tr": "Birlikte yapılanlar",
+            "en": "Shared activities",
+            "de": "Gemeinsame Aktivitäten"
+          },
+          "goal": {
+            "tr": "wir/ihr yardımcı fiillerini doğru çekin.",
+            "en": "Conjugate auxiliaries for wir and ihr.",
+            "de": "Konjugieren Sie Hilfsverben für wir und ihr."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "spazieren gegangen — yürüyüşe çıkmış",
+              "en": "spazieren gegangen — went for a walk",
+              "de": "spazieren gegangen"
+            },
+            {
+              "tr": "vergessen — unutmuş",
+              "en": "vergessen — forgotten",
+              "de": "vergessen"
+            }
+          ],
+          "example": "Wir haben zusammen gekocht.",
+          "exampleMeaning": {
+            "tr": "Birlikte yemek yaptık.",
+            "en": "We cooked together.",
+            "de": "Wir kochten gemeinsam."
+          },
+          "rule": {
+            "tr": "wir haben, ihr habt; wir sind, ihr seid.",
+            "en": "wir haben, ihr habt; wir sind, ihr seid.",
+            "de": "wir haben, ihr habt; wir sind, ihr seid."
+          },
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "conversation",
+          "title": {
+            "tr": "Selin ve Tom",
+            "en": "Selin and Tom",
+            "de": "Selin und Tom"
+          },
+          "goal": {
+            "tr": "Konuşmacıyı ve olayı eşleştirin.",
+            "en": "Match the speaker to the event.",
+            "de": "Ordnen Sie Sprecher und Geschehen zu."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Buch — kitap",
+              "en": "das Buch — book",
+              "de": "das Buch"
+            },
+            {
+              "tr": "ausleihen — ödünç vermek",
+              "en": "ausleihen — lend",
+              "de": "ausleihen"
+            }
+          ],
+          "example": "Ich habe mein Buch zu Hause vergessen.",
+          "exampleMeaning": {
+            "tr": "Kitabımı evde unuttum.",
+            "en": "I forgot my book at home.",
+            "de": "Mein Buch blieb zu Hause."
+          },
+          "rule": {
+            "tr": "vergessen ayrılmayan ver- öneki taşır; Partizip II de vergessen.",
+            "en": "vergessen has inseparable ver-; its participle is vergessen.",
+            "de": "vergessen hat das untrennbare ver-; Partizip II ebenfalls vergessen."
+          },
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06",
+            "l04-e07"
+          ],
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Was hast du gemacht?",
+          "Ich habe gekocht."
+        ],
+        [
+          "Wohin bist du gefahren?",
+          "Zu meiner Schwester."
+        ],
+        [
+          "Was habt ihr gekocht?",
+          "Wir haben eine Suppe gemacht."
+        ]
+      ],
+      "explanation": {
+        "tr": "Soru kurarken önce soru türünü seçin, sonra doğru yardımcı fiili çekin. Partizip II en sona kalır.",
+        "en": "Choose the question type, then conjugate the correct auxiliary. The participle stays at the end.",
+        "de": "Wählen Sie zuerst den Fragetyp, konjugieren Sie das passende Hilfsverb. Das Partizip II steht am Ende."
+      },
+      "why": {
+        "tr": "Dün hakkında karşılıklı soru sormak konuşmayı tek yönlü anlatımdan diyaloğa dönüştürür.",
+        "en": "Asking each other about yesterday turns a monologue into a dialogue.",
+        "de": "Gegenseitige Fragen über gestern machen aus einem Monolog einen Dialog."
+      },
+      "pitfalls": {
+        "tr": "Was du hast gemacht? ✗; Was hast du gemacht? ✓.",
+        "en": "Was hast du gemacht? not Was du hast gemacht?",
+        "de": "Was hast du gemacht? ist richtig, nicht Was du hast gemacht?"
+      },
+      "culture": {
+        "tr": "Selin ve Tom birbirine du diyor; bu tanıdıklar arasındaki samimi hitaptır.",
+        "en": "Selin and Tom use du, the informal form between acquaintances.",
+        "de": "Selin und Tom duzen sich; das ist die vertraute Anrede."
+      },
+      "pronunciation": {
+        "words": [
+          "gearbeitet",
+          "spazieren gegangen",
+          "vergessen"
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "gearbeitet’te ikinci hece vurgulu; vergessen’de ver- vurgusuz.",
+          "en": "Stress the second syllable of gearbeitet; ver- is unstressed in vergessen.",
+          "de": "Betonen Sie die zweite Silbe in gearbeitet; ver- bleibt in vergessen unbetont."
+        }
+      },
+      "vocab": [
+        {
+          "de": "gearbeitet",
+          "tr": "çalışmış",
+          "en": "worked"
+        },
+        {
+          "de": "zusammen",
+          "tr": "birlikte",
+          "en": "together"
+        },
+        {
+          "de": "spazieren gegangen",
+          "tr": "yürüyüşe çıkmış",
+          "en": "went for a walk"
+        },
+        {
+          "de": "vergessen",
+          "tr": "unutmuş",
+          "en": "forgotten"
+        },
+        {
+          "de": "das Buch",
+          "tr": "kitap",
+          "en": "book"
+        },
+        {
+          "de": "ausleihen",
+          "tr": "ödünç vermek",
+          "en": "lend"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Perfekt ile iki farklı soru sorabiliyorum.",
+          "en": "I can ask two different perfect-tense questions.",
+          "de": "Ich kann zwei verschiedene Perfektfragen stellen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "order",
+          "prompt": {
+            "tr": "Nereye gittin? sorusunu dizin.",
+            "en": "Order the question Where did you go?",
+            "de": "Ordnen Sie die Frage nach dem Ziel."
+          },
+          "answer": "Wohin bist du gefahren?",
+          "feedback": {
+            "tr": "Wohin, bist, özne, Partizip II.",
+            "en": "Wohin, bist, subject, participle.",
+            "de": "Wohin, bist, Subjekt, Partizip II."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "du",
+            "Wohin",
+            "gefahren?",
+            "bist"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l04-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Standart evet/hayır soru düzeniyle: Dün çalıştın mı?",
+            "en": "Which uses standard yes/no question order for Did you work yesterday?",
+            "de": "Welche Frage hat die Standard-Ja/Nein-Fragestellung?"
+          },
+          "answer": "Hast du gestern gearbeitet?",
+          "feedback": {
+            "tr": "Standart evet/hayır sorusunda yardımcı fiil baştadır.",
+            "en": "In a standard yes/no question the auxiliary comes first.",
+            "de": "In der Standard-Ja/Nein-Frage steht das Hilfsverb zuerst."
+          },
+          "errorTag": "questions",
+          "options": [
+            "Du hast gestern gearbeitet?",
+            "Hast du gestern gearbeitet?",
+            "Bist du gestern gearbeitet?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Was … ihr gekocht? Yardımcı fiili yazın.",
+            "en": "Fill in the auxiliary: Was … ihr gekocht?",
+            "de": "Ergänzen Sie: Was … ihr gekocht?"
+          },
+          "answer": [
+            "habt"
+          ],
+          "feedback": {
+            "tr": "ihr → habt.",
+            "en": "ihr → habt.",
+            "de": "ihr → habt."
+          },
+          "errorTag": "auxiliary"
+        },
+        {
+          "id": "l04-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Wir … spazieren gegangen.",
+            "en": "Complete: Wir … spazieren gegangen.",
+            "de": "Ergänzen Sie: Wir … spazieren gegangen."
+          },
+          "answer": [
+            "sind"
+          ],
+          "feedback": {
+            "tr": "gehen → sein; wir sind.",
+            "en": "gehen → sein; wir sind.",
+            "de": "gehen → sein; wir sind."
+          },
+          "errorTag": "auxiliary"
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Tom işten sonra nereye gitti?",
+            "en": "Where did Tom go after work?",
+            "de": "Wohin fuhr Tom nach der Arbeit?"
+          },
+          "answer": "zu seiner Schwester",
+          "feedback": {
+            "tr": "Tom kız kardeşine gittiğini söylüyor.",
+            "en": "Tom says he went to his sister’s.",
+            "de": "Tom sagt, dass er zu seiner Schwester fuhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zu seiner Schwester",
+            "zum Kurs",
+            "zum Bahnhof"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Selin ne kadar yürüdü?",
+            "en": "How long did Selin walk?",
+            "de": "Wie lange ging Selin spazieren?"
+          },
+          "answer": "eine Stunde",
+          "feedback": {
+            "tr": "Selin eine Stunde diyor.",
+            "en": "Selin says eine Stunde.",
+            "de": "Selin sagt eine Stunde."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine halbe Stunde",
+            "eine Stunde",
+            "zwei Stunden"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Selin yarın kursa ne getirecek?",
+            "en": "What will Selin bring to class tomorrow?",
+            "de": "Was bringt Selin morgen zum Kurs mit?"
+          },
+          "answer": "ein Buch",
+          "feedback": {
+            "tr": "Tom kitabını unutmuştur; Selin kitabını ödünç verecek.",
+            "en": "Tom forgot his book; Selin will lend him hers.",
+            "de": "Tom vergaß sein Buch; Selin leiht ihm ihres."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ein Buch",
+            "Gemüse",
+            "eine Suppe"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir arkadaşınıza kurgusal dünkü günü hakkında iki soru sorun; iki cevap da yazın.",
+        "en": "Ask a fictional friend two questions about yesterday and write two answers.",
+        "de": "Stellen Sie einem erfundenen Freund zwei Fragen über gestern und schreiben Sie zwei Antworten."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "Bir aksiliği mesajla açıklayın",
+        "en": "Explain a setback in a message",
+        "de": "Ein Missgeschick per Nachricht erklären"
+      },
+      "goal": {
+        "tr": "Geç kalma nedenini Perfekt ve deshalb ile kısa bir mesajda belirtin.",
+        "en": "Explain a delay in a short message using the perfect and deshalb.",
+        "de": "Erklären Sie eine Verspätung in einer kurzen Nachricht mit Perfekt und deshalb."
+      },
+      "minutes": 30,
+      "firstWin": "Ich habe den Bus verpasst.",
+      "firstWinMeaning": {
+        "tr": "Otobüsü kaçırdım.",
+        "en": "I missed the bus.",
+        "de": "Ich erreichte den Bus nicht."
+      },
+      "recall": [
+        {
+          "tr": "Was hast du gestern gemacht? sorusuna bir cevap verin.",
+          "en": "Answer Was hast du gestern gemacht?",
+          "de": "Antworten Sie auf Was hast du gestern gemacht?"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "missed",
+          "title": {
+            "tr": "Nedeni belirtin",
+            "en": "State the reason",
+            "de": "Den Grund nennen"
+          },
+          "goal": {
+            "tr": "verpassen ve kommen biçimlerini birlikte kullanın.",
+            "en": "Use verpassen and kommen in the same context.",
+            "de": "Verwenden Sie verpassen und kommen im selben Kontext."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "verpasst — kaçırmış",
+              "en": "verpasst — missed",
+              "de": "verpasst"
+            },
+            {
+              "tr": "zu spät — geç",
+              "en": "zu spät — late",
+              "de": "zu spät"
+            }
+          ],
+          "example": "Ich bin zu spät gekommen.",
+          "exampleMeaning": {
+            "tr": "Geç geldim.",
+            "en": "I arrived late.",
+            "de": "Ich kam zu spät."
+          },
+          "rule": {
+            "tr": "verpassen → hat verpasst; kommen → ist gekommen.",
+            "en": "verpassen → hat verpasst; kommen → ist gekommen.",
+            "de": "verpassen → hat verpasst; kommen → ist gekommen."
+          },
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "result",
+          "title": {
+            "tr": "deshalb ile sonuç",
+            "en": "Results with deshalb",
+            "de": "Folgen mit deshalb"
+          },
+          "goal": {
+            "tr": "Neden ve sonuç cümlelerini bağlayın.",
+            "en": "Link a reason and a result.",
+            "de": "Verbinden Sie Grund und Folge."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "deshalb — bu yüzden",
+              "en": "deshalb — therefore",
+              "de": "deshalb"
+            },
+            {
+              "tr": "begonnen — başlamış",
+              "en": "begonnen — started",
+              "de": "begonnen"
+            }
+          ],
+          "example": "Ich habe den Bus verpasst. Deshalb bin ich zu spät gekommen.",
+          "exampleMeaning": {
+            "tr": "Otobüsü kaçırdım. Bu yüzden geç geldim.",
+            "en": "I missed the bus. Therefore I arrived late.",
+            "de": "Ich verpasste den Bus. Deshalb kam ich zu spät."
+          },
+          "rule": {
+            "tr": "deshalb başta: deshalb + fiil + özne. Neden değil, sonuç bildirir.",
+            "en": "At the start: deshalb + verb + subject. It introduces the result.",
+            "de": "Am Anfang: deshalb + Verb + Subjekt. Deshalb bezeichnet die Folge."
+          },
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "message",
+          "title": {
+            "tr": "Samir’in mesajı",
+            "en": "Samir’s message",
+            "de": "Samirs Nachricht"
+          },
+          "goal": {
+            "tr": "Kısa mesajda neden ve yanıtı bulun.",
+            "en": "Find the reason and response in a short message.",
+            "de": "Erkennen Sie Grund und Antwort in einer kurzen Nachricht."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Besprechung — toplantı",
+              "en": "die Besprechung — meeting",
+              "de": "die Besprechung"
+            },
+            {
+              "tr": "noch nicht — henüz değil",
+              "en": "noch nicht — not yet",
+              "de": "noch nicht"
+            }
+          ],
+          "example": "Die Besprechung hat noch nicht begonnen.",
+          "exampleMeaning": {
+            "tr": "Toplantı henüz başlamadı.",
+            "en": "The meeting has not started yet.",
+            "de": "Die Besprechung hat bisher nicht angefangen."
+          },
+          "rule": {
+            "tr": "noch nicht, beklenen olayın şu anda gerçekleşmediğini söyler.",
+            "en": "noch nicht says an expected event has not happened yet.",
+            "de": "noch nicht sagt, dass ein erwartetes Ereignis bisher nicht eingetreten ist."
+          },
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ],
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich habe den Bus verpasst.",
+          "Deshalb bin ich zu spät gekommen."
+        ],
+        [
+          "Die Besprechung beginnt.",
+          "Die Besprechung hat begonnen."
+        ]
+      ],
+      "explanation": {
+        "tr": "Geçmişteki nedeni Perfekt ile, sonucunu deshalb + V2 ile belirtin. noch nicht, olayın henüz gerçekleşmediğini anlatır.",
+        "en": "Give the past reason in the perfect, its result with deshalb + verb-second. noch nicht marks an event that has not happened yet.",
+        "de": "Nennen Sie den vergangenen Grund im Perfekt, die Folge mit deshalb + Verbzweitstellung. noch nicht zeigt ein bisher nicht eingetretenes Ereignis."
+      },
+      "why": {
+        "tr": "Kısa ve açık bir gecikme mesajı iş yerinde anlaşılmayı kolaylaştırır.",
+        "en": "A short, clear message about being late helps colleagues understand the situation.",
+        "de": "Eine kurze, klare Verspätungsnachricht erleichtert die Verständigung am Arbeitsplatz."
+      },
+      "pitfalls": {
+        "tr": "Deshalb ich bin … ✗; Deshalb bin ich … ✓. verpasst biçimini ge- ile kurmayın.",
+        "en": "Deshalb bin ich …, not Deshalb ich bin … Do not add ge- to verpasst.",
+        "de": "Richtig: Deshalb bin ich …; kein ge- bei verpasst."
+      },
+      "culture": {
+        "tr": "İş mesajı yazarken neden ve olası varış saatini belirtmek yararlıdır; gereksiz özel ayrıntılar vermeyin.",
+        "en": "In a work message, state the reason and estimated arrival time if relevant; avoid unnecessary private details.",
+        "de": "Nennen Sie in einer Arbeitsnachricht Grund und voraussichtliche Ankunft, wenn relevant; vermeiden Sie private Details."
+      },
+      "pronunciation": {
+        "words": [
+          "verpasst",
+          "gekommen",
+          "begonnen"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "ver- ve be- vurgusuz; gekommen ve begonnen’da ilk kök hecesini vurgulayın.",
+          "en": "ver- and be- are unstressed; stress the first stem syllable in gekommen and begonnen.",
+          "de": "ver- und be- sind unbetont; betonen Sie die erste Stammsilbe in gekommen und begonnen."
+        }
+      },
+      "vocab": [
+        {
+          "de": "verpasst",
+          "tr": "kaçırmış",
+          "en": "missed"
+        },
+        {
+          "de": "zu spät",
+          "tr": "geç",
+          "en": "late"
+        },
+        {
+          "de": "deshalb",
+          "tr": "bu yüzden",
+          "en": "therefore"
+        },
+        {
+          "de": "begonnen",
+          "tr": "başlamış",
+          "en": "started"
+        },
+        {
+          "de": "die Besprechung",
+          "tr": "toplantı",
+          "en": "meeting"
+        },
+        {
+          "de": "noch nicht",
+          "tr": "henüz değil",
+          "en": "not yet"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Bir nedenden sonra deshalb ile doğru sonuç cümlesi kurabiliyorum.",
+          "en": "I can link a reason to a result with deshalb.",
+          "de": "Ich kann einen Grund mit einem Folgesatz mit deshalb verbinden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "verpassen: Partizip II yazın.",
+            "en": "Enter the participle of verpassen.",
+            "de": "Schreiben Sie das Partizip II von verpassen."
+          },
+          "answer": [
+            "verpasst"
+          ],
+          "feedback": {
+            "tr": "ver- ayrılmayan önek; ge- almaz.",
+            "en": "ver- is inseparable; no ge-.",
+            "de": "ver- ist untrennbar; kein ge-."
+          },
+          "errorTag": "participle"
+        },
+        {
+          "id": "l05-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Geç geldim.",
+            "en": "Which says I arrived late?",
+            "de": "Welcher Satz bedeutet eine verspätete Ankunft?"
+          },
+          "answer": "Ich bin zu spät gekommen.",
+          "feedback": {
+            "tr": "kommen → bin gekommen.",
+            "en": "kommen → bin gekommen.",
+            "de": "kommen → bin gekommen."
+          },
+          "errorTag": "auxiliary",
+          "options": [
+            "Ich habe zu spät gekommen.",
+            "Ich bin zu spät gekommen.",
+            "Ich bin spät kommen."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Sonuç cümlesini dizin.",
+            "en": "Order the result sentence.",
+            "de": "Ordnen Sie den Folgesatz."
+          },
+          "answer": "Deshalb bin ich zu spät gekommen.",
+          "feedback": {
+            "tr": "V2: Deshalb bin ich …",
+            "en": "Verb-second: Deshalb bin ich …",
+            "de": "Verbzweit: Deshalb bin ich …"
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "Deshalb",
+            "gekommen.",
+            "bin",
+            "zu",
+            "spät"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05",
+            "opt-06"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05",
+            "opt-06"
+          ]
+        },
+        {
+          "id": "l05-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Die Besprechung hat noch nicht … . (beginnen)",
+            "en": "Complete the participle of beginnen.",
+            "de": "Ergänzen Sie das Partizip II von beginnen."
+          },
+          "answer": [
+            "begonnen"
+          ],
+          "feedback": {
+            "tr": "beginnen → begonnen; noch nicht henüz değil.",
+            "en": "beginnen → begonnen; noch nicht means not yet.",
+            "de": "beginnen → begonnen; noch nicht bedeutet bisher nicht."
+          },
+          "errorTag": "participle"
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Samir neyi kaçırdı?",
+            "en": "What did Samir miss?",
+            "de": "Was hat Samir verpasst?"
+          },
+          "answer": "den Bus",
+          "feedback": {
+            "tr": "Samir den Bus verpasst diyor.",
+            "en": "Samir says den Bus verpasst.",
+            "de": "Samir sagt den Bus verpasst."
+          },
+          "errorTag": "listening",
+          "options": [
+            "den Zug",
+            "den Bus",
+            "die Besprechung"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Samir’in iş arkadaşı ne diyor?",
+            "en": "What does Samir’s colleague say?",
+            "de": "Was sagt Samirs Kollegin?"
+          },
+          "answer": "Kein Problem.",
+          "feedback": {
+            "tr": "Mesajın cevabı Kein Problem.",
+            "en": "The reply begins Kein Problem.",
+            "de": "Die Antwort beginnt mit Kein Problem."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Kein Problem.",
+            "Kommen Sie morgen.",
+            "Die Besprechung ist vorbei."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Toplantı ne durumda?",
+            "en": "What is the status of the meeting?",
+            "de": "Wie ist der Stand der Besprechung?"
+          },
+          "answer": "Sie hat noch nicht begonnen.",
+          "feedback": {
+            "tr": "Kayıtta henüz başlamadığı belirtiliyor.",
+            "en": "The recording says it has not started yet.",
+            "de": "Der Hörtext sagt, sie hat noch nicht begonnen."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Sie hat schon begonnen.",
+            "Sie hat noch nicht begonnen.",
+            "Sie wurde abgesagt."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir otobüs gecikmesi hakkında üç cümlelik kurgusal mesaj yazın: selam, neden ve sonuç/varış.",
+        "en": "Write a fictional three-sentence delay message: greeting, reason and result/arrival.",
+        "de": "Schreiben Sie eine erfundene Nachricht zur Verspätung in drei Sätzen: Gruß, Grund und Folge/Ankunft."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Jonas Köln’de",
+        "en": "Jonas in Cologne",
+        "de": "Jonas in Köln"
+      },
+      "src": "/almanca-akademisi-demo/audio/A2-U01-D01.mp3",
+      "seconds": 14.81,
+      "sha256": "dd82c45e524442fa3a684366156e767bfe576ccdd7af23f5c456995a684a491b",
+      "de": "Am Samstag ist Jonas nach Köln gefahren. Dort hat er ein Museum besucht und mehrere Fotos gemacht. Danach hat er seine Freundin getroffen. Am Abend ist er mit dem Zug zurückgefahren.",
+      "tr": "Cumartesi Jonas Köln’e gitti. Orada bir müzeyi ziyaret etti ve birkaç fotoğraf çekti. Sonra kız arkadaşıyla buluştu. Akşam trenle geri döndü.",
+      "en": "On Saturday Jonas went to Cologne. There he visited a museum and took several photos. Afterwards he met his female friend. In the evening he returned by train.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Lea’nın dünü",
+        "en": "Lea’s day yesterday",
+        "de": "Leas gestriger Tag"
+      },
+      "src": "/almanca-akademisi-demo/audio/A2-U01-D02.mp3",
+      "seconds": 16.15,
+      "sha256": "af83fbf8d3d256dd63e9ebad08deb3cd29eda20dd06ee8cf5584387908521f40",
+      "de": "Lea hat gestern ihre Küche aufgeräumt. Zuerst hat sie die Schränke geputzt. Danach hat sie eingekauft und eine Suppe gekocht. Am Abend hat sie mit ihrer Schwester telefoniert.",
+      "tr": "Lea dün mutfağını topladı. Önce dolapları temizledi. Ardından alışveriş yaptı ve çorba pişirdi. Akşam kız kardeşiyle telefonda konuştu.",
+      "en": "Yesterday Lea tidied her kitchen. First she cleaned the cupboards. Then she went shopping and cooked a soup. In the evening she talked to her sister on the phone.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Deniz’in gezisi",
+        "en": "Deniz’s outing",
+        "de": "Deniz’ Ausflug"
+      },
+      "src": "/almanca-akademisi-demo/audio/A2-U01-D03.mp3",
+      "seconds": 12.58,
+      "sha256": "28420d07ed8e8f62d7d4b5fee93fabe046fd4cb873e47bad8fc48a0ce9203e09",
+      "de": "Im Kurs erzählt Deniz vom Wochenende. Sie ist früh aufgestanden und hat mit Freunden einen Ausflug gemacht. Unterwegs hat es geregnet, aber alle hatten gute Laune.",
+      "tr": "Kursta Deniz hafta sonunu anlatıyor. Erken kalktı ve arkadaşlarıyla bir geziye çıktı. Yolda yağmur yağdı ama herkesin keyfi yerindeydi.",
+      "en": "In class Deniz talks about the weekend. She got up early and went on an outing with friends. It rained on the way, but everyone was in good spirits.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Dün ne yaptın?",
+        "en": "What did you do yesterday?",
+        "de": "Was hast du gestern gemacht?"
+      },
+      "src": "/almanca-akademisi-demo/audio_v14/A2-U01-COMM.mp3",
+      "seconds": 47.64,
+      "sha256": "7e68adb8f8cce2e470f80f560d2a47777f37ffa89402d7161acfe3104f4b7dff",
+      "de": "Selin: Du siehst müde aus. Hast du gestern lange gearbeitet?\nTom: Nein, ich bin nach der Arbeit zu meiner Schwester gefahren. Wir haben zusammen gekocht.\nSelin: Was habt ihr gekocht?\nTom: Erst haben wir Gemüse gekauft. Dann haben wir eine Suppe gemacht und einen Film gesehen.\nSelin: Klingt gemütlich. Ich habe gestern meine Wohnung aufgeräumt.\nTom: Warst du danach noch draußen?\nSelin: Ja, ich bin eine Stunde spazieren gegangen. Danach habe ich noch ein Buch gelesen.\nTom: Ich habe mein Buch zu Hause vergessen. Kannst du mir deins ausleihen?\nSelin: Natürlich. Ich bringe es morgen zum Kurs mit.\nTom: Danke. Und am Wochenende machen wir etwas gemeinsam.",
+      "tr": "Selin: Yorgun görünüyorsun. Dün uzun süre çalıştın mı?\nTom: Hayır, işten sonra kız kardeşime gittim. Birlikte yemek yaptık.\nSelin: Ne yaptınız?\nTom: Önce sebze aldık. Sonra çorba yaptık ve film izledik.\nSelin: Kulağa keyifli geliyor. Dün evimi topladım.\nTom: Sonra dışarı çıktın mı?\nSelin: Evet, bir saat yürüyüşe çıktım. Sonra bir de kitap okudum.\nTom: Kitabımı evde unutmuşum. Seninkini bana ödünç verebilir misin?\nSelin: Elbette. Yarın kursa getiririm.\nTom: Teşekkürler. Hafta sonu da birlikte bir şey yaparız.",
+      "en": "Selin: You look tired. Did you work for a long time yesterday?\nTom: No, I went to my sister’s after work. We cooked together.\nSelin: What did you cook?\nTom: First we bought vegetables. Then we made soup and watched a film.\nSelin: Sounds cosy. I tidied my flat yesterday.\nTom: Did you go out afterwards?\nSelin: Yes, I went for a one-hour walk. Then I also read a book.\nTom: I forgot my book at home. Can you lend me yours?\nSelin: Of course. I will bring it to class tomorrow.\nTom: Thanks. And at the weekend we will do something together.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Geç kalma mesajı",
+        "en": "A message about being late",
+        "de": "Eine Nachricht zur Verspätung"
+      },
+      "src": "/almanca-akademisi-demo/audio/A2-U01-D04.mp3",
+      "seconds": 13.3,
+      "sha256": "7e05e3982c4bad2c82cf995e42eddc172d1e267bf4825dd51ce092d48356c01a",
+      "de": "Samir schreibt eine Nachricht: „Ich habe den Bus verpasst und bin deshalb zu spät gekommen.“ Seine Kollegin antwortet: „Kein Problem. Die Besprechung hat noch nicht begonnen.“",
+      "tr": "Samir bir mesaj yazıyor: “Otobüsü kaçırdım ve bu yüzden geç geldim.” İş arkadaşı cevap veriyor: “Sorun değil. Toplantı henüz başlamadı.”",
+      "en": "Samir writes a message: “I missed the bus and therefore arrived late.” His colleague replies: “No problem. The meeting has not started yet.”",
+      "original": true
+    }
+  ],
+  "test": [
+    {
+      "id": "t-01",
+      "type": "choice",
+      "prompt": {
+        "tr": "Hangisi doğru Perfekt cümlesi?",
+        "en": "Which is a correct perfect-tense sentence?",
+        "de": "Welcher Perfektsatz ist richtig?"
+      },
+      "answer": "Wir sind nach Bonn gefahren.",
+      "feedback": {
+        "tr": "Ortswechsel: sein + gefahren.",
+        "en": "Change of place: sein + gefahren.",
+        "de": "Ortswechsel: sein + gefahren."
+      },
+      "errorTag": "auxiliary",
+      "options": [
+        "Wir sind nach Bonn gefahren.",
+        "Wir haben nach Bonn gefahren.",
+        "Wir sind nach Bonn fahren."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "t-02",
+      "type": "short",
+      "prompt": {
+        "tr": "Ich … gestern ein Buch gelesen. Yardımcı fiili yazın.",
+        "en": "Enter the auxiliary: Ich … gestern ein Buch gelesen.",
+        "de": "Ergänzen Sie: Ich … gestern ein Buch gelesen."
+      },
+      "answer": [
+        "habe"
+      ],
+      "feedback": {
+        "tr": "lesen → haben.",
+        "en": "lesen → haben.",
+        "de": "lesen → haben."
+      },
+      "errorTag": "auxiliary"
+    },
+    {
+      "id": "t-03",
+      "type": "short",
+      "prompt": {
+        "tr": "einkaufen: Partizip II yazın.",
+        "en": "Enter its participle.",
+        "de": "Schreiben Sie das Partizip II von einkaufen."
+      },
+      "answer": [
+        "eingekauft"
+      ],
+      "feedback": {
+        "tr": "ein + ge + kauft.",
+        "en": "ein + ge + kauft.",
+        "de": "ein + ge + kauft."
+      },
+      "errorTag": "separable"
+    },
+    {
+      "id": "t-04",
+      "type": "short",
+      "prompt": {
+        "tr": "arbeiten: Partizip II yazın.",
+        "en": "Enter its participle.",
+        "de": "Schreiben Sie das Partizip II von arbeiten."
+      },
+      "answer": [
+        "gearbeitet"
+      ],
+      "feedback": {
+        "tr": "gearbeitet, ek -et.",
+        "en": "gearbeitet with -et.",
+        "de": "gearbeitet mit -et."
+      },
+      "errorTag": "participle"
+    },
+    {
+      "id": "t-05",
+      "type": "short",
+      "prompt": {
+        "tr": "besuchen: Partizip II yazın.",
+        "en": "Enter its participle.",
+        "de": "Schreiben Sie das Partizip II von besuchen."
+      },
+      "answer": [
+        "besucht"
+      ],
+      "feedback": {
+        "tr": "be-: ge- yok.",
+        "en": "be-: no ge-.",
+        "de": "be-: kein ge-."
+      },
+      "errorTag": "participle"
+    },
+    {
+      "id": "t-06",
+      "type": "choice",
+      "prompt": {
+        "tr": "Telefon ettik.",
+        "en": "Which is We phoned?",
+        "de": "Welcher Satz bedeutet Wir telefonierten?"
+      },
+      "answer": "Wir haben telefoniert.",
+      "feedback": {
+        "tr": "-ieren → telefoniert.",
+        "en": "-ieren → telefoniert.",
+        "de": "-ieren → telefoniert."
+      },
+      "errorTag": "participle",
+      "options": [
+        "Wir haben getelefoniert.",
+        "Wir sind telefoniert.",
+        "Wir haben telefoniert."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "t-07",
+      "type": "order",
+      "prompt": {
+        "tr": "Zaman ifadesiyle başlayan cümle.",
+        "en": "Order the sentence starting with Gestern.",
+        "de": "Ordnen Sie mit Gestern am Anfang."
+      },
+      "answer": "Gestern habe ich gekocht.",
+      "feedback": {
+        "tr": "Gestern + habe + ich.",
+        "en": "Gestern + habe + ich.",
+        "de": "Gestern + habe + ich."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "ich",
+        "gekocht.",
+        "Gestern",
+        "habe"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ]
+    },
+    {
+      "id": "t-08",
+      "type": "choice",
+      "prompt": {
+        "tr": "Hangisi W-sorusu?",
+        "en": "Which is the standard W-question?",
+        "de": "Welche W-Frage ist korrekt?"
+      },
+      "answer": "Was hast du gesehen?",
+      "feedback": {
+        "tr": "Was + hast + du + Partizip.",
+        "en": "Was + hast + du + participle.",
+        "de": "Was + hast + du + Partizip."
+      },
+      "errorTag": "questions",
+      "options": [
+        "Was du hast gesehen?",
+        "Was hast du gesehen?",
+        "Was bist du gesehen?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "t-09",
+      "type": "order",
+      "prompt": {
+        "tr": "Geri geldiler mi? sorusunu dizin.",
+        "en": "Order the question Did they come back?",
+        "de": "Ordnen Sie die Frage nach der Rückkehr."
+      },
+      "answer": "Sind sie zurückgekommen?",
+      "feedback": {
+        "tr": "Evet/hayır: yardımcı fiil başta.",
+        "en": "Yes/no: auxiliary first.",
+        "de": "Ja/Nein: Hilfsverb zuerst."
+      },
+      "errorTag": "questions",
+      "options": [
+        "sie",
+        "Sind",
+        "zurückgekommen?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "t-10",
+      "type": "short",
+      "prompt": {
+        "tr": "ihr ile yardımcı fiil: Ihr … Gemüse gekauft.",
+        "en": "Enter the auxiliary: Ihr … Gemüse gekauft.",
+        "de": "Ergänzen Sie: Ihr … Gemüse gekauft."
+      },
+      "answer": [
+        "habt"
+      ],
+      "feedback": {
+        "tr": "ihr → habt.",
+        "en": "ihr → habt.",
+        "de": "ihr → habt."
+      },
+      "errorTag": "auxiliary"
+    },
+    {
+      "id": "t-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "Bir sonuç bildirin.",
+        "en": "Choose the correct result sentence.",
+        "de": "Wählen Sie den korrekten Folgesatz."
+      },
+      "answer": "Deshalb bin ich spät gekommen.",
+      "feedback": {
+        "tr": "deshalb + V2.",
+        "en": "deshalb + V2.",
+        "de": "deshalb + Verbzweit."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "Deshalb ich bin spät gekommen.",
+        "Deshalb bin ich spät gekommen.",
+        "Deshalb ich spät bin gekommen."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "t-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "Jonas Köln’den nasıl döndü?",
+        "en": "How did Jonas return from Cologne?",
+        "de": "Wie fuhr Jonas aus Köln zurück?"
+      },
+      "answer": "mit dem Zug",
+      "feedback": {
+        "tr": "Trenle döndü.",
+        "en": "He returned by train.",
+        "de": "Er fuhr mit dem Zug zurück."
+      },
+      "errorTag": "listening",
+      "options": [
+        "mit dem Zug",
+        "mit dem Fahrrad",
+        "mit dem Auto"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "t-13",
+      "type": "choice",
+      "prompt": {
+        "tr": "Lea önce ne temizledi?",
+        "en": "What did Lea clean first?",
+        "de": "Was putzte Lea zuerst?"
+      },
+      "answer": "die Schränke",
+      "feedback": {
+        "tr": "Metin dolapları belirtiyor.",
+        "en": "The text names the cupboards.",
+        "de": "Der Text nennt die Schränke."
+      },
+      "errorTag": "listening",
+      "options": [
+        "die Fenster",
+        "die Schränke",
+        "den Boden"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "t-14",
+      "type": "choice",
+      "prompt": {
+        "tr": "Deniz’in gezisinde ne oldu?",
+        "en": "What happened on Deniz’s outing?",
+        "de": "Was geschah auf Deniz’ Ausflug?"
+      },
+      "answer": "Es hat geregnet.",
+      "feedback": {
+        "tr": "Kayıtta yağmur geçiyor.",
+        "en": "The recording mentions rain.",
+        "de": "Im Hörtext wird Regen genannt."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Es hat geschneit.",
+        "Es hat geregnet.",
+        "Sie hat den Bus verpasst."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "t-15",
+      "type": "choice",
+      "prompt": {
+        "tr": "Tom ile kız kardeşi ne izledi?",
+        "en": "What did Tom and his sister watch?",
+        "de": "Was sahen Tom und seine Schwester?"
+      },
+      "answer": "einen Film",
+      "feedback": {
+        "tr": "einen Film gesehen.",
+        "en": "They watched a film.",
+        "de": "Sie sahen einen Film."
+      },
+      "errorTag": "listening",
+      "options": [
+        "einen Film",
+        "ein Fußballspiel",
+        "die Nachrichten"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "t-16",
+      "type": "choice",
+      "prompt": {
+        "tr": "Samir’in toplantısı başladı mı?",
+        "en": "Has Samir’s meeting started?",
+        "de": "Hat Samirs Besprechung begonnen?"
+      },
+      "answer": "Nein, noch nicht.",
+      "feedback": {
+        "tr": "Henüz başlamadı.",
+        "en": "It has not started yet.",
+        "de": "Sie hat noch nicht begonnen."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Ja, schon lange.",
+        "Nein, noch nicht.",
+        "Sie ist abgesagt."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "short",
+          "prompt": {
+            "tr": "Lea … nach Hause gegangen. (sein)",
+            "en": "Complete the auxiliary (sein): Lea … nach Hause gegangen.",
+            "de": "Ergänzen Sie das Hilfsverb (sein): Lea … nach Hause gegangen."
+          },
+          "answer": [
+            "ist"
+          ],
+          "feedback": {
+            "tr": "gehen → sein.",
+            "en": "gehen → sein.",
+            "de": "gehen → sein."
+          },
+          "errorTag": "auxiliary"
+        },
+        {
+          "id": "r1-02",
+          "type": "short",
+          "prompt": {
+            "tr": "aufräumen: Partizip II?",
+            "en": "Enter its participle.",
+            "de": "Partizip II?"
+          },
+          "answer": [
+            "aufgeräumt"
+          ],
+          "feedback": {
+            "tr": "auf + ge + räumt.",
+            "en": "auf + ge + räumt.",
+            "de": "auf + ge + räumt."
+          },
+          "errorTag": "separable"
+        },
+        {
+          "id": "r1-03",
+          "type": "order",
+          "prompt": {
+            "tr": "Sonra kitap okudu.",
+            "en": "Order Then she read a book.",
+            "de": "Ordnen Sie: Danach las sie ein Buch."
+          },
+          "answer": "Danach hat sie ein Buch gelesen.",
+          "feedback": {
+            "tr": "Danach + hat + sie.",
+            "en": "Danach + hat + sie.",
+            "de": "Danach + hat + sie."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "sie",
+            "hat",
+            "gelesen.",
+            "Danach",
+            "ein",
+            "Buch"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05",
+            "opt-06"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05",
+            "opt-06"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "short",
+          "prompt": {
+            "tr": "Wir … gestern gearbeitet.",
+            "en": "Complete the auxiliary.",
+            "de": "Ergänzen Sie das Hilfsverb."
+          },
+          "answer": [
+            "haben"
+          ],
+          "feedback": {
+            "tr": "wir haben.",
+            "en": "wir haben.",
+            "de": "wir haben."
+          },
+          "errorTag": "auxiliary"
+        },
+        {
+          "id": "r3-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "vergessen: Partizip II?",
+            "en": "Choose its participle.",
+            "de": "Wählen Sie das Partizip II."
+          },
+          "answer": "vergessen",
+          "feedback": {
+            "tr": "ver- ayrılmayan önek.",
+            "en": "ver- is inseparable.",
+            "de": "ver- ist untrennbar."
+          },
+          "errorTag": "participle",
+          "options": [
+            "vergesst",
+            "vergessen",
+            "gevergesst"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r3-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Selin dünkü yürüyüşte ne kadar zaman geçirdi?",
+            "en": "How long did Selin walk yesterday?",
+            "de": "Wie lange ging Selin gestern spazieren?"
+          },
+          "answer": "eine Stunde",
+          "feedback": {
+            "tr": "Selin eine Stunde diyor.",
+            "en": "Selin says eine Stunde.",
+            "de": "Selin sagt eine Stunde."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine Stunde",
+            "drei Stunden",
+            "zehn Minuten"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "order",
+          "prompt": {
+            "tr": "Nereye gittiniz? (ihr)",
+            "en": "Order Where did you go? (ihr)",
+            "de": "Ordnen Sie die Frage mit ihr."
+          },
+          "answer": "Wohin seid ihr gefahren?",
+          "feedback": {
+            "tr": "ihr → seid.",
+            "en": "ihr → seid.",
+            "de": "ihr → seid."
+          },
+          "errorTag": "questions",
+          "options": [
+            "ihr",
+            "gefahren?",
+            "seid",
+            "Wohin"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "r7-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Ich habe den Bus … . (verpassen)",
+            "en": "Complete the participle.",
+            "de": "Ergänzen Sie das Partizip II."
+          },
+          "answer": [
+            "verpasst"
+          ],
+          "feedback": {
+            "tr": "ver- ile ge- kullanılmaz.",
+            "en": "No ge- with ver-.",
+            "de": "Kein ge- bei ver-."
+          },
+          "errorTag": "participle"
+        },
+        {
+          "id": "r7-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Jonas gezi sonunda neyle döndü?",
+            "en": "How did Jonas return at the end of the trip?",
+            "de": "Womit fuhr Jonas am Ende zurück?"
+          },
+          "answer": "mit dem Zug",
+          "feedback": {
+            "tr": "Kayıtta mit dem Zug deniyor.",
+            "en": "The recording says mit dem Zug.",
+            "de": "Im Hörtext heißt es mit dem Zug."
+          },
+          "errorTag": "listening",
+          "options": [
+            "mit dem Zug",
+            "mit dem Bus",
+            "zu Fuß"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ]
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "Perfekt: haben/sein",
+      "en": "Perfect: haben/sein",
+      "de": "Perfekt: haben/sein"
+    },
+    {
+      "tr": "Partizip II: düzenli ve düzensiz",
+      "en": "Regular and irregular participles",
+      "de": "Regelmäßige und unregelmäßige Partizipien"
+    },
+    {
+      "tr": "Ayrılabilen/ayrılmayan ön ekler",
+      "en": "Separable/inseparable prefixes",
+      "de": "Trennbare/untrennbare Präfixe"
+    },
+    {
+      "tr": "Soru düzeni ve bağlayıcılar",
+      "en": "Question order and connectors",
+      "de": "Fragesatzstellung und Konnektoren"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "comm": "l04",
+    "d04": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A2-01-progress",
+    "AP-V16-A2-U01-COMM-response",
+    "AP-V16-A2-U01-COMM-objective"
+  ],
+  "turkishReadings": {
+    "gefahren": "gefaarın",
+    "gekommen": "gekomın",
+    "besucht": "bezuu(ch₂)t",
+    "gemacht": "gema(ch₂)t",
+    "getroffen": "getrofın",
+    "zurückgefahren": "tsürükgefaarın",
+    "Ich bin nach Köln gefahren.": "i(ch₁) bin naa(ch₂) köln gefaarın.",
+    "gekocht": "geko(ch₂)t",
+    "geputzt": "geputst",
+    "aufgeräumt": "aufgeroymt",
+    "eingekauft": "ayngekauft",
+    "telefoniert": "telefoniiat",
+    "die Suppe": "dii zupe",
+    "Ich habe die Küche aufgeräumt.": "i(ch₁) haabe dii kü(ch₁)e aufgeroymt.",
+    "aufgestanden": "aufgeştandın",
+    "gelesen": "geleezen",
+    "gesehen": "gezeeın",
+    "geregnet": "gereegnıt",
+    "der Ausflug": "dea ausfluuk",
+    "gute Laune": "guute laune",
+    "Ich bin früh aufgestanden.": "i(ch₁) bin früü aufgeştandın.",
+    "gearbeitet": "ge-arbaytıt",
+    "zusammen": "tsuzamın",
+    "spazieren gegangen": "şpatsiirın gegangın",
+    "vergessen": "fergesın",
+    "das Buch": "das buu(ch₂)",
+    "ausleihen": "auslayın",
+    "Was hast du gestern gemacht?": "vas hast duu gestern gema(ch₂)t?",
+    "verpasst": "ferpast",
+    "zu spät": "tsuu şpeet",
+    "deshalb": "deshalp",
+    "begonnen": "begonın",
+    "die Besprechung": "dii beşpre(ch₁)ung",
+    "noch nicht": "no(ch₂) ni(ch₁)t",
+    "Ich habe den Bus verpasst.": "i(ch₁) haabe deen bus ferpast."
+  },
+  "project": {
+    "title": {
+      "tr": "Hafta sonundan haberler",
+      "en": "Weekend news",
+      "de": "Neuigkeiten vom Wochenende"
+    },
+    "prompt": {
+      "tr": "Kurgusal bir hafta sonunu 6–8 Almanca cümlede bir arkadaşınıza anlatın. En az iki haben ve iki sein fiili, iki zaman bağlayıcısı, bir soru ve bir aksiliğin sonucunu kullanın. Gerçek kişisel bilgi girmeyin.",
+      "en": "Tell a friend about an imaginary weekend in 6–8 German sentences. Use at least two haben and two sein verbs, two time connectors, one question and the result of a setback. Do not enter real personal data.",
+      "de": "Erzählen Sie einem Freund in 6–8 deutschen Sätzen von einem erfundenen Wochenende. Verwenden Sie mindestens zwei haben- und zwei sein-Verben, zwei Zeitverknüpfungen, eine Frage und die Folge eines Missgeschicks. Keine echten personenbezogenen Daten."
+    },
+    "model": "Am Samstag bin ich früh aufgestanden. Danach bin ich nach Münster gefahren. Ich habe ein Museum besucht. Am Nachmittag habe ich ein Buch gekauft. Ich habe den Bus verpasst. Deshalb bin ich erst spät nach Hause gekommen. Was hast du am Wochenende gemacht?",
+    "criteria": [
+      {
+        "tr": "haben ve sein’i doğru seçtim.",
+        "en": "I chose haben and sein correctly.",
+        "de": "Ich habe haben und sein richtig gewählt."
+      },
+      {
+        "tr": "Partizip II ve V2 düzenini korudum.",
+        "en": "I used the correct participles and verb-second order.",
+        "de": "Ich habe Partizip II und Verbzweitstellung richtig verwendet."
+      },
+      {
+        "tr": "En az iki zaman bağlayıcısı ve bir sonuç kullandım.",
+        "en": "I used two time links and one result.",
+        "de": "Ich habe zwei Zeitverknüpfungen und eine Folge verwendet."
+      },
+      {
+        "tr": "Perfekt ile bir soru sordum.",
+        "en": "I asked one question in the perfect.",
+        "de": "Ich habe eine Frage im Perfekt gestellt."
+      }
+    ]
+  }
+}
