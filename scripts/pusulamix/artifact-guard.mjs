@@ -35,9 +35,11 @@ async function scan(root,directories,dir=''){
 const fixtureMarker=/data-pm-fixture=["']1["']|\bnoindex\b|\bnofollow\b|fixture-route-manifest|"prototype"\s*:\s*true/i;
 const expectedHash=/^[a-f0-9]{64}$/;
 export async function auditArtifact(root,allowlist,{purpose='private-fixture'}={}){
-  check(purpose==='private-fixture'||purpose==='verified-public-release','unknown artifact purpose');
+  check(['private-fixture','verified-public-release','simulated-public-release'].includes(purpose),'unknown artifact purpose');
   check(allowlist?.purpose===purpose&&Array.isArray(allowlist.files)&&allowlist.files.length>0,'wrong allowlist purpose');
-  const isPublic=purpose==='verified-public-release';
+  const simulation=purpose==='simulated-public-release';
+  const isPublic=purpose!=='private-fixture';
+  if(simulation)check(allowlist.mode==='simulation','simulation mode required');
   if(isPublic){
     check(typeof allowlist.releaseId==='string'&&/^[a-z0-9-]+$/.test(allowlist.releaseId)&&/^[a-f0-9]{40}$/.test(allowlist.repoSha??''),'release identity missing');
     check(allowlist.indexable===true,'public indexability missing');
@@ -67,7 +69,10 @@ export async function auditArtifact(root,allowlist,{purpose='private-fixture'}={
       const h=bytes.toString('utf8');
       if(isPublic){
         // Noindex alone never secures private material; fixture marker and private paths also block release.
-        check(!fixtureMarker.test(h),'private fixture leakage: '+path);
+        const simMarker=/data-pm-simulation=["']1["']|SIMULATION ONLY/i;
+        const robots='<meta name="robots" content="noindex,nofollow">';
+        check(simulation?simMarker.test(h)&&h.includes(robots):!simMarker.test(h),'simulation artifact isolation: '+path);
+        check(!fixtureMarker.test(simulation?h.replace(robots,''):h),'private fixture leakage: '+path);
         const p=pair(path),other=p.locale==='tr'?'de':'tr';
         // Strict canonical tag form for future reviewed static templates: path-specific and reciprocal.
         const head=h.match(/<head(?:\s[^>]*)?>([\s\S]*?)<\/head>/i)?.[1]?.replace(/<!--[\s\S]*?-->/g,'')??'';

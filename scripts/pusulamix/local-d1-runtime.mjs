@@ -11,7 +11,7 @@ export async function freshLocalD1(){
   });
   try{
     const db=await mf.getD1Database('DB');
-    for(const f of ['0001_editorial.sql','0002_release_guard.sql','0003_fixture_presentation.sql']){
+    for(const f of ['0001_editorial.sql','0002_release_guard.sql','0003_fixture_presentation.sql','0004_release_simulation.sql']){
       // sqlite3.complete_statement recognizes trigger BEGIN/END, quoted semicolons and comments.
       // Execute statements through the real local D1 batch API, not a Node SQLite mock.
       const sql=readFileSync(new URL('./migrations/'+f,import.meta.url),'utf8');

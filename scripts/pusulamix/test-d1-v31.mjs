@@ -20,7 +20,7 @@ try{await importV31Fixture(db,sample);}catch(e){await local.dispose();throw e;}
 test.after(()=>local.dispose());
 const snapshot=()=>repo.readFixtureV31Preview();
 test('actual local D1: migrations, schema, publication disabled',async()=>{
-  assert.equal((await db.prepare("SELECT count(*) n FROM sqlite_master WHERE type='table' AND name NOT LIKE '_cf_%'").first()).n,23);
+  assert.equal((await db.prepare("SELECT count(*) n FROM sqlite_master WHERE type='table' AND name NOT LIKE '_cf_%'").first()).n,27);
   assert.equal((await db.prepare('select enabled from publishing_control').first()).enabled,0);
   assert.deepEqual(await repo.inspectStructuralEligibility(),[]);
 });
