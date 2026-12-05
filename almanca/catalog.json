@@ -215,6 +215,511 @@
       },
       "level": "a1",
       "status": "planned"
+    },
+    {
+      "id": "A2-01",
+      "level": "a2",
+      "number": "01",
+      "slug": "unite-01-gecmis-deneyimler-perfekt",
+      "status": "available",
+      "title": {
+        "de": "Vergangene Erlebnisse: Perfekt",
+        "en": "Past experiences: the perfect tense",
+        "tr": "Geçmiş deneyimler: Perfekt"
+      },
+      "json": "reference/a2-u01.json"
+    },
+    {
+      "id": "A2-02",
+      "level": "a2",
+      "number": "02",
+      "slug": "unite-02-saglik-doktor-ve-eczane",
+      "status": "planned",
+      "title": {
+        "de": "Gesundheit, Arzt und Apotheke",
+        "en": "Health, doctors and pharmacies",
+        "tr": "Sağlık, doktor ve eczane"
+      }
+    },
+    {
+      "id": "A2-03",
+      "level": "a2",
+      "number": "03",
+      "slug": "unite-03-ev-arama-ve-kira-iletisimi",
+      "status": "planned",
+      "title": {
+        "de": "Wohnungssuche und Kommunikation zur Miete",
+        "en": "Finding a home and discussing rent",
+        "tr": "Ev arama ve kira iletişimi"
+      }
+    },
+    {
+      "id": "A2-04",
+      "level": "a2",
+      "number": "04",
+      "slug": "unite-04-alisveris-iade-ve-sikayet",
+      "status": "planned",
+      "title": {
+        "de": "Einkaufen, Rückgabe und Reklamation",
+        "en": "Shopping, returns and complaints",
+        "tr": "Alışveriş, iade ve şikâyet"
+      }
+    },
+    {
+      "id": "A2-05",
+      "level": "a2",
+      "number": "05",
+      "slug": "unite-05-is-yerinde-gorevler-ve-talimatlar",
+      "status": "planned",
+      "title": {
+        "de": "Aufgaben und Anweisungen am Arbeitsplatz",
+        "en": "Tasks and instructions at work",
+        "tr": "İş yerinde görevler ve talimatlar"
+      }
+    },
+    {
+      "id": "A2-06",
+      "level": "a2",
+      "number": "06",
+      "slug": "unite-06-resmi-randevu-ve-form-doldurma",
+      "status": "planned",
+      "title": {
+        "de": "Behördentermine und Formulare ausfüllen",
+        "en": "Official appointments and filling in forms",
+        "tr": "Resmî randevu ve form doldurma"
+      }
+    },
+    {
+      "id": "A2-07",
+      "level": "a2",
+      "number": "07",
+      "slug": "unite-07-yolculuk-tatil-ve-konaklama",
+      "status": "planned",
+      "title": {
+        "de": "Reisen, Urlaub und Unterkunft",
+        "en": "Travel, holidays and accommodation",
+        "tr": "Yolculuk, tatil ve konaklama"
+      }
+    },
+    {
+      "id": "A2-08",
+      "level": "a2",
+      "number": "08",
+      "slug": "unite-08-arkadaslik-davet-ve-sosyal-yasam",
+      "status": "planned",
+      "title": {
+        "de": "Freundschaft, Einladungen und soziales Leben",
+        "en": "Friendship, invitations and social life",
+        "tr": "Arkadaşlık, davet ve sosyal yaşam"
+      }
+    },
+    {
+      "id": "A2-09",
+      "level": "a2",
+      "number": "09",
+      "slug": "unite-09-karsilastirmalar-ve-tercihler",
+      "status": "planned",
+      "title": {
+        "de": "Vergleiche und Vorlieben",
+        "en": "Comparisons and preferences",
+        "tr": "Karşılaştırmalar ve tercihler"
+      }
+    },
+    {
+      "id": "A2-10",
+      "level": "a2",
+      "number": "10",
+      "slug": "unite-10-gelecek-planlari-ve-neden-belirtme",
+      "status": "planned",
+      "title": {
+        "de": "Zukunftspläne und Begründungen",
+        "en": "Future plans and giving reasons",
+        "tr": "Gelecek planları ve neden belirtme"
+      }
+    },
+    {
+      "id": "A2-11",
+      "level": "a2",
+      "number": "11",
+      "slug": "unite-11-kisa-e-postalar-ve-mesajlar",
+      "status": "planned",
+      "title": {
+        "de": "Kurze E-Mails und Nachrichten",
+        "en": "Short emails and messages",
+        "tr": "Kısa e-postalar ve mesajlar"
+      }
+    },
+    {
+      "id": "A2-12",
+      "level": "a2",
+      "number": "12",
+      "slug": "unite-12-a2-yasam-senaryolari-ve-degerlendirme",
+      "status": "planned",
+      "title": {
+        "de": "A2-Alltagsszenarien und Lernkontrolle",
+        "en": "A2 everyday scenarios and assessment",
+        "tr": "A2 yaşam senaryoları ve değerlendirme"
+      }
+    },
+    {
+      "id": "B1-01",
+      "level": "b1",
+      "number": "01",
+      "slug": "unite-01-gecmis-olaylari-anlatma",
+      "status": "planned",
+      "title": {
+        "de": "Vergangene Ereignisse erzählen",
+        "en": "Narrating past events",
+        "tr": "Geçmiş olayları anlatma"
+      }
+    },
+    {
+      "id": "B1-02",
+      "level": "b1",
+      "number": "02",
+      "slug": "unite-02-gerekcelendirme-ve-yan-cumleler",
+      "status": "planned",
+      "title": {
+        "de": "Begründungen und Nebensätze",
+        "en": "Giving reasons and subordinate clauses",
+        "tr": "Gerekçelendirme ve yan cümleler"
+      }
+    },
+    {
+      "id": "B1-03",
+      "level": "b1",
+      "number": "03",
+      "slug": "unite-03-is-basvurusu-ve-ozgecmis",
+      "status": "planned",
+      "title": {
+        "de": "Bewerbung und Lebenslauf",
+        "en": "Job applications and CVs",
+        "tr": "İş başvurusu ve özgeçmiş"
+      }
+    },
+    {
+      "id": "B1-04",
+      "level": "b1",
+      "number": "04",
+      "slug": "unite-04-is-gorusmesi-ve-profesyonel-tanisma",
+      "status": "planned",
+      "title": {
+        "de": "Vorstellungsgespräche und berufliche Vorstellung",
+        "en": "Job interviews and professional introductions",
+        "tr": "İş görüşmesi ve profesyonel tanışma"
+      }
+    },
+    {
+      "id": "B1-05",
+      "level": "b1",
+      "number": "05",
+      "slug": "unite-05-is-yerinde-sorun-cozme",
+      "status": "planned",
+      "title": {
+        "de": "Probleme am Arbeitsplatz lösen",
+        "en": "Solving problems at work",
+        "tr": "İş yerinde sorun çözme"
+      }
+    },
+    {
+      "id": "B1-06",
+      "level": "b1",
+      "number": "06",
+      "slug": "unite-06-konut-komsuluk-ve-yonetim",
+      "status": "planned",
+      "title": {
+        "de": "Wohnen, Nachbarschaft und Hausverwaltung",
+        "en": "Housing, neighbours and property management",
+        "tr": "Konut, komşuluk ve yönetim"
+      }
+    },
+    {
+      "id": "B1-07",
+      "level": "b1",
+      "number": "07",
+      "slug": "unite-07-saglik-sigortasi-ve-tedavi-gorusmeleri",
+      "status": "planned",
+      "title": {
+        "de": "Krankenversicherung und Behandlungsgespräche",
+        "en": "Health insurance and discussing treatment",
+        "tr": "Sağlık sigortası ve tedavi görüşmeleri"
+      }
+    },
+    {
+      "id": "B1-08",
+      "level": "b1",
+      "number": "08",
+      "slug": "unite-08-okul-ve-veli-toplantilari",
+      "status": "planned",
+      "title": {
+        "de": "Schule und Elterngespräche",
+        "en": "School and parent-teacher meetings",
+        "tr": "Okul ve veli toplantıları"
+      }
+    },
+    {
+      "id": "B1-09",
+      "level": "b1",
+      "number": "09",
+      "slug": "unite-09-banka-sozlesme-ve-tuketici-haklari",
+      "status": "planned",
+      "title": {
+        "de": "Bank, Verträge und Verbraucherrechte",
+        "en": "Banking, contracts and consumer rights",
+        "tr": "Banka, sözleşme ve tüketici hakları"
+      }
+    },
+    {
+      "id": "B1-10",
+      "level": "b1",
+      "number": "10",
+      "slug": "unite-10-goc-oturum-ve-resmi-yazismalar",
+      "status": "planned",
+      "title": {
+        "de": "Migration, Aufenthalt und Behördenkorrespondenz",
+        "en": "Migration, residence and official correspondence",
+        "tr": "Göç, oturum ve resmî yazışmalar"
+      }
+    },
+    {
+      "id": "B1-11",
+      "level": "b1",
+      "number": "11",
+      "slug": "unite-11-haber-okuma-ve-fikir-aciklama",
+      "status": "planned",
+      "title": {
+        "de": "Nachrichten lesen und Meinungen äußern",
+        "en": "Reading news and expressing opinions",
+        "tr": "Haber okuma ve fikir açıklama"
+      }
+    },
+    {
+      "id": "B1-12",
+      "level": "b1",
+      "number": "12",
+      "slug": "unite-12-seyahat-ve-beklenmedik-durumlar",
+      "status": "planned",
+      "title": {
+        "de": "Reisen und unerwartete Situationen",
+        "en": "Travel and unexpected situations",
+        "tr": "Seyahat ve beklenmedik durumlar"
+      }
+    },
+    {
+      "id": "B1-13",
+      "level": "b1",
+      "number": "13",
+      "slug": "unite-13-sunum-yapma-ve-tartismaya-katilma",
+      "status": "planned",
+      "title": {
+        "de": "Präsentieren und an Diskussionen teilnehmen",
+        "en": "Giving presentations and joining discussions",
+        "tr": "Sunum yapma ve tartışmaya katılma"
+      }
+    },
+    {
+      "id": "B1-14",
+      "level": "b1",
+      "number": "14",
+      "slug": "unite-14-b1-sinav-becerileri-dinleme-okuma-yazma-konusma",
+      "status": "planned",
+      "title": {
+        "de": "B1-Prüfungsfertigkeiten: Hören, Lesen, Schreiben und Sprechen",
+        "en": "B1 exam skills: listening, reading, writing and speaking",
+        "tr": "B1 sınav becerileri: dinleme/okuma/yazma/konuşma"
+      }
+    },
+    {
+      "id": "B1-15",
+      "level": "b1",
+      "number": "15",
+      "slug": "unite-15-b1-genel-degerlendirme",
+      "status": "planned",
+      "title": {
+        "de": "B1-Gesamtlernkontrolle",
+        "en": "B1 overall assessment",
+        "tr": "B1 genel değerlendirme"
+      }
+    },
+    {
+      "id": "B2-01",
+      "level": "b2",
+      "number": "01",
+      "slug": "unite-01-karmasik-yan-cumleler-ve-baglaclar",
+      "status": "planned",
+      "title": {
+        "de": "Komplexe Nebensätze und Konnektoren",
+        "en": "Complex subordinate clauses and conjunctions",
+        "tr": "Karmaşık yan cümleler ve bağlaçlar"
+      }
+    },
+    {
+      "id": "B2-02",
+      "level": "b2",
+      "number": "02",
+      "slug": "unite-02-konjunktiv-ii-ve-varsayimlar",
+      "status": "planned",
+      "title": {
+        "de": "Konjunktiv II und hypothetische Situationen",
+        "en": "Subjunctive II and hypothetical situations",
+        "tr": "Konjunktiv II ve varsayımlar"
+      }
+    },
+    {
+      "id": "B2-03",
+      "level": "b2",
+      "number": "03",
+      "slug": "unite-03-passiv-ve-surec-anlatimi",
+      "status": "planned",
+      "title": {
+        "de": "Passiv und Prozessbeschreibung",
+        "en": "The passive voice and describing processes",
+        "tr": "Passiv ve süreç anlatımı"
+      }
+    },
+    {
+      "id": "B2-04",
+      "level": "b2",
+      "number": "04",
+      "slug": "unite-04-dolayli-anlatim-ve-aktarma",
+      "status": "planned",
+      "title": {
+        "de": "Indirekte Rede und Wiedergabe von Aussagen",
+        "en": "Indirect speech and reporting",
+        "tr": "Dolaylı anlatım ve aktarma"
+      }
+    },
+    {
+      "id": "B2-05",
+      "level": "b2",
+      "number": "05",
+      "slug": "unite-05-uzun-metinlerde-arguman-yapisi",
+      "status": "planned",
+      "title": {
+        "de": "Argumentationsstruktur in längeren Texten",
+        "en": "Argument structure in longer texts",
+        "tr": "Uzun metinlerde argüman yapısı"
+      }
+    },
+    {
+      "id": "B2-06",
+      "level": "b2",
+      "number": "06",
+      "slug": "unite-06-toplanti-yonetimi-ve-geri-bildirim",
+      "status": "planned",
+      "title": {
+        "de": "Besprechungen leiten und Feedback geben",
+        "en": "Leading meetings and giving feedback",
+        "tr": "Toplantı yönetimi ve geri bildirim"
+      }
+    },
+    {
+      "id": "B2-07",
+      "level": "b2",
+      "number": "07",
+      "slug": "unite-07-muzakere-itiraz-ve-cozum-onerisi",
+      "status": "planned",
+      "title": {
+        "de": "Verhandeln, Einwände und Lösungsvorschläge",
+        "en": "Negotiation, objections and proposing solutions",
+        "tr": "Müzakere, itiraz ve çözüm önerisi"
+      }
+    },
+    {
+      "id": "B2-08",
+      "level": "b2",
+      "number": "08",
+      "slug": "unite-08-mesleki-yazismalar-ve-raporlar",
+      "status": "planned",
+      "title": {
+        "de": "Berufliche Korrespondenz und Berichte",
+        "en": "Professional correspondence and reports",
+        "tr": "Mesleki yazışmalar ve raporlar"
+      }
+    },
+    {
+      "id": "B2-09",
+      "level": "b2",
+      "number": "09",
+      "slug": "unite-09-is-ve-ekonomi-haberleri",
+      "status": "planned",
+      "title": {
+        "de": "Wirtschafts- und Berufsnachrichten",
+        "en": "Business and economic news",
+        "tr": "İş ve ekonomi haberleri"
+      }
+    },
+    {
+      "id": "B2-10",
+      "level": "b2",
+      "number": "10",
+      "slug": "unite-10-saglik-ve-toplumsal-politikalar",
+      "status": "planned",
+      "title": {
+        "de": "Gesundheit und Sozialpolitik",
+        "en": "Health and social policy",
+        "tr": "Sağlık ve toplumsal politikalar"
+      }
+    },
+    {
+      "id": "B2-11",
+      "level": "b2",
+      "number": "11",
+      "slug": "unite-11-cevre-teknoloji-ve-dijital-hayat",
+      "status": "planned",
+      "title": {
+        "de": "Umwelt, Technologie und digitales Leben",
+        "en": "Environment, technology and digital life",
+        "tr": "Çevre, teknoloji ve dijital hayat"
+      }
+    },
+    {
+      "id": "B2-12",
+      "level": "b2",
+      "number": "12",
+      "slug": "unite-12-kulturlerarasi-iletisim",
+      "status": "planned",
+      "title": {
+        "de": "Interkulturelle Kommunikation",
+        "en": "Intercultural communication",
+        "tr": "Kültürlerarası iletişim"
+      }
+    },
+    {
+      "id": "B2-13",
+      "level": "b2",
+      "number": "13",
+      "slug": "unite-13-veri-ve-grafik-yorumlama",
+      "status": "planned",
+      "title": {
+        "de": "Daten und Grafiken interpretieren",
+        "en": "Interpreting data and charts",
+        "tr": "Veri ve grafik yorumlama"
+      }
+    },
+    {
+      "id": "B2-14",
+      "level": "b2",
+      "number": "14",
+      "slug": "unite-14-b2-sinav-becerileri-ve-ornek-uygulamalar",
+      "status": "planned",
+      "title": {
+        "de": "B2-Prüfungsfertigkeiten und Übungsaufgaben",
+        "en": "B2 exam skills and practice tasks",
+        "tr": "B2 sınav becerileri ve örnek uygulamalar"
+      }
+    },
+    {
+      "id": "B2-15",
+      "level": "b2",
+      "number": "15",
+      "slug": "unite-15-b2-kapsamli-degerlendirme",
+      "status": "planned",
+      "title": {
+        "de": "B2-Umfassende Lernkontrolle",
+        "en": "B2 comprehensive assessment",
+        "tr": "B2 kapsamlı değerlendirme"
+      }
     }
   ]
 }
