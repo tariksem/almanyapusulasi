@@ -2,6 +2,7 @@
  * No cloud binding, publish endpoint or live URL declaration. Public data adapters remain gated.
  */
 import {buildManifest,route,other} from './routes.mjs';
+import {projectLegacyNews,renderLegacyNews} from './legacy-news.mjs';
 import {buildV31Data} from './v31-bridge.mjs';
 import {sha256,auditArtifact} from './artifact-guard.mjs';
 import {validatePilotProjection,safeSourceUrl} from './pilot-evidence.mjs';
@@ -66,7 +67,7 @@ export function selectCategoryLatest(stories,categoryId,timeById){
   for(const s of found)need(Number.isSafeInteger(timeById.get(s.id))&&timeById.get(s.id)>=0,'missing category order timestamp');
   return found.sort((a,b)=>timeById.get(b.id)-timeById.get(a.id)||(a.id<b.id?-1:a.id>b.id?1:0)).slice(0,10);
 }
-export function renderStaticPage(data,page,design,layout,pilotReview=null,fixtureTimeById=new Map()){
+export function renderStaticPage(data,page,design,layout,pilotReview=null,fixtureTimeById=new Map(),legacyNews=null){
   const l=page.locale, tr=l==='tr',t=(a,b)=>enc(tr?a:b),x=o=>enc(o?.[l]);
   // Use real routes ending in /; assets use hashed root-relative paths. Only local HTTP preview, not file://.
   const a=(href,text,cls='')=>'<a'+(cls?' class="'+cls+'"':'')+' href="'+enc(href)+'">'+text+'</a>';
@@ -106,6 +107,9 @@ export function renderStaticPage(data,page,design,layout,pilotReview=null,fixtur
     const headline=(s,cl='')=>'<article class="mix-story '+cl+'"><a href="'+spath(s.id)+'" class="mix-photo" tabindex="-1" aria-hidden="true">'+img(s)+'</a><div class="mix-copy">'+tag(s)+'<h3>'+linkTitle(s)+'</h3>'+meta(s)+'</div></article>';
     const gameSpot=compact=>game?'<a class="game-spot'+(compact?' compact':'')+'" href="'+spath(game.id)+'"><div><div class="game-kicker">MIX '+t('OYUN','SPIEL')+' · '+game.questions.length+' '+t('SORU','FRAGEN')+'</div><strong>'+x(game.title)+'</strong><span class="game-cta">'+t('Haydi oyna','Jetzt spielen')+' →</span></div>'+img(game)+'</a>':'';
     body='<section class="mix-home"><div class="mix-edition"><h1>'+t('EDITÖRÜN SEÇKİSİ','AUSWAHL DER REDAKTION')+'</h1><span>'+t('Almanya · Türkiye · İki kültür','Deutschland · Türkei · Zwei Kulturen')+'</span></div><div class="mix-grid"><article class="mix-hero"><a class="hero-photo" href="'+spath(h.id)+'" aria-hidden="true" tabindex="-1">'+img(h,'eager')+'<span class="small-banner">'+tag(h)+'</span></a><h2>'+linkTitle(h)+'</h2><p>'+x(h.teaser)+'</p>'+a(spath(h.id),t('Hikâyeyi oku','Geschichte lesen')+' →','read-link')+'</article><div class="mix-sides">'+sides.map((s,i)=>headline(s,i===0?'first':'second')).join('')+'</div><aside class="mix-digest"><span class="digest-badge">'+t('60 SANİYE','60 SEKUNDEN')+'</span><h2>'+t('Gündemi yakala','Kurz & aktuell')+'</h2><p class="digest-note">'+(pilotReview?t('Pilot seçkisi · gündem ve keşif','Pilotauswahl · Aktuelles und Entdecken'):t('Örnek gündem seçkisi','Beispielauswahl'))+'</p><div class="digest-items">'+digest.map((s,i)=>'<a class="digest-story" href="'+spath(s.id)+'"><span class="digest-num">'+String(i+1).padStart(2,'0')+'</span><span><small>'+x(data.geo[s.geo])+'</small><strong>'+x(s.title)+'</strong></span></a>').join('')+'</div>'+(cat('gundem')?a(cpath('gundem'),t('Gündem sayfası','Alles Aktuelle')+' →','all-btn'):'')+'</aside><div class="mix-mobile-game">'+gameSpot(true)+'</div></div></section>';
+    if(legacyNews?.latest.length){
+      body=renderLegacyNews(legacyNews,l,'home',cpath('gundem'))+body.replace('<h1>','<h2>').replace('</h1>','</h2>');
+    }
     const b=story(layout.breakStory),ev=story(layout.event);
     if(game||b||ev)body+='<section class="section mix-mola"><div class="mix-sectionhead"><h2>'+t('Bir mola ver.','Zeit für eine Pause.')+'</h2><span>'+t('Keşfet, oyna, paylaş.','Entdecken, spielen, teilen.')+'</span></div><div class="mix-break'+(pilotReview&&!ev?' pilot-two-slots':'')+'">'+gameSpot(false)+(b?headline(b):'')+(ev?'<a href="'+spath(ev.id)+'" class="event-spot"><div class="game-kicker">PUSULA '+t('TAKVİM','KALENDER')+'</div><h3>'+x(ev.title)+'</h3><p>'+x(ev.teaser)+'</p><span>'+t('Keşfet','Entdecken')+' →</span></a>':'')+'</div></section>';
     if(layout.discover.length)body+=section(t('Keşfetmeye devam et','Weiter entdecken'),grid(layout.discover.map(story)),t('Kültür, hayat, magazin ve eğlence.','Kultur, Leben, Stars und Unterhaltung.'));
@@ -115,8 +119,10 @@ export function renderStaticPage(data,page,design,layout,pilotReview=null,fixtur
     title=isCat?x(c):x(c.title);desc=isCat?t('İlgini çeken konuları ve formatları keşfet.','Entdecke Themen und Formate, die dich interessieren.'):x(c.description);
     const ss=data.stories.filter(s=>(isCat?s.category:s.series)===page.id);
     body=crumb([{text:title}])+'<section class="category-hero"><div><div class="eyebrow">'+(isCat?t('Kategori','Kategorie'):t('İmza seri','Serie'))+'</div><h1>'+title+'</h1><p>'+desc+'</p></div>'+(isCat?'<span class="cat-num" aria-hidden="true">'+enc(c.number)+'</span>':'')+'</section>';
+    const existingNews=isCat&&page.id==='gundem'&&legacyNews?.latest.length;
+    if(existingNews)body+=renderLegacyNews(legacyNews,l,'category',cpath('gundem'));
     if(isCat&&ss.length){
-      body+=categorySlider(selectCategoryLatest(data.stories,page.id,fixtureTimeById));
+      if(!existingNews)body+=categorySlider(selectCategoryLatest(data.stories,page.id,fixtureTimeById));
       const select=(key,label,values)=>'<label>'+label+'<select data-filter="'+key+'"><option value="">'+t('Tümü','Alle')+'</option>'+values.map(([id,text])=>'<option value="'+enc(id)+'">'+text+'</option>').join('')+'</select></label>';
       body+='<details class="filter-panel" data-enhanced hidden><summary>'+t('Filtrele','Filtern')+'</summary><div class="filters">'+select('sub',t('Alt kategori','Unterkategorie'),c.subs.filter(sc=>ss.some(s=>s.sub===sc.id)).map(sc=>[sc.id,x(sc)]))+select('format',t('Format','Format'),[...new Set(ss.map(s=>s.format))].map(id=>[id,x(data.formats[id])]))+select('geo',t('Bölge','Region'),[...new Set(ss.map(s=>s.geo))].map(id=>[id,x(data.geo[id])]))+'<label>'+t('Sıralama','Sortierung')+'<select data-sort><option value="editorial">'+t('Editör seçkisi','Redaktionell')+'</option><option value="alpha">'+t('Başlığa göre','Nach Titel')+'</option></select></label><button class="chip" type="button" data-reset-filters>'+t('Temizle','Zurücksetzen')+'</button></div></details>';
     }
@@ -139,8 +145,9 @@ export function renderStaticPage(data,page,design,layout,pilotReview=null,fixtur
   }else throw new Error('unknown page kind');
   return '<!doctype html><html lang="'+l+'" data-pm-fixture="1"'+(pilotReview?' data-pm-pilot="1"':'')+'><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'self\'; script-src \'self\'; img-src \'self\'; font-src data:; connect-src \'none\'; base-uri \'none\'; form-action \'none\'"><meta name="description" content="'+desc+'"><title>'+title+' — PusulaMix</title><link rel="stylesheet" href="'+design.css+'"><script defer src="'+design.js+'"></script></head><body><a class="skip" href="#main">'+t('Ana içeriğe geç','Zum Hauptinhalt')+'</a>'+header+'<main id="main" class="wrap" tabindex="-1">'+body+'</main>'+footer+'</body></html>';
 }
-export async function buildStaticFixture(snapshot,template,{layout,occupied=[],pilotReview=null}={}){
+export async function buildStaticFixture(snapshot,template,{layout,occupied=[],pilotReview=null,legacyNewsSnapshot=null}={}){
   const data=buildV31Data(snapshot);
+  const legacyNews=legacyNewsSnapshot===null?null:projectLegacyNews(legacyNewsSnapshot);
   if(pilotReview!==null)validatePilotProjection(data,pilotReview);
   const pages=buildManifest(snapshot).concat(utilityPages());
   const paths=new Set(pages.map(p=>p.path));
@@ -157,7 +164,7 @@ export async function buildStaticFixture(snapshot,template,{layout,occupied=[],p
   const parent=await mkdtemp(join(tmpdir(),'pusulamix-ssg-private-')),output=join(parent,'artifact');
   await mkdir(output);
   const all=new Map(design.files);
-  for(const page of pages)all.set(page.path.slice(1)+'index.html',Buffer.from(renderStaticPage(data,{...page,revision:revisions.get(page.id)},design,selected,pilotReview,fixtureTimeById)));
+  for(const page of pages)all.set(page.path.slice(1)+'index.html',Buffer.from(renderStaticPage(data,{...page,revision:revisions.get(page.id)},design,selected,pilotReview,fixtureTimeById,legacyNews)));
   const allowlist={purpose:'private-fixture',files:[...all].map(([path,bytes])=>({path,sha256:sha256(bytes),fixture:true}))};
   for(const [rel,bytes] of all){
     const target=join(output,rel);await mkdir(posix.dirname(target),{recursive:true});await writeFile(target,bytes,{flag:'wx'});
