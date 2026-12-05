@@ -154,7 +154,8 @@
         "de": "Tage, Uhrzeiten und Termine"
       },
       "level": "a1",
-      "status": "planned"
+      "status": "available",
+      "json": "reference/a1-u07.json"
     },
     {
       "id": "A1-08",
