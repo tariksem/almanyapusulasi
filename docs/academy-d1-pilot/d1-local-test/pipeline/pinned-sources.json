@@ -1,0 +1,214 @@
+{
+  "repository": "tariksem/almanyapusulasi",
+  "commit": "1fe318147d98da650bd73b2b147a3466899e76f8",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "blob_sha": "7cd94ebe3ec124fc23d37a868adbbd5221537884"
+    },
+    {
+      "path": "BRAND-IDENTITY.md",
+      "blob_sha": "5c176fcbafec266e7a1d31312dcddea6b77fadb8"
+    },
+    {
+      "path": "BRAND-PRODUCTION-GUARD.md",
+      "blob_sha": "678af97aa31b7f42b84d3cdba2948c70d35ade6a"
+    },
+    {
+      "path": "almanca/tools/build.mjs",
+      "blob_sha": "81747d1cc3122b79cefa0578f7f52a4c6e212826"
+    },
+    {
+      "path": "almanca/tools/verify.mjs",
+      "blob_sha": "dcd63c9691b20410ef681e462d2fc69747929f31"
+    },
+    {
+      "path": "almanca/tools/browser-test.mjs",
+      "blob_sha": "3e1c32f964c3ded4ed0b1bed7732d3b88d37b1f7"
+    },
+    {
+      "path": "almanca/reference/schema.mjs",
+      "blob_sha": "6e9d5c85b2eb1cd2ad772120062ffcdb83205b7d"
+    },
+    {
+      "path": "almanca/reference/README.md",
+      "blob_sha": "ab0c2c4010487d15e2262e59d69d269b3e01ae99"
+    },
+    {
+      "path": "almanca/reference/render.mjs",
+      "blob_sha": "7324736ee6b95a7a5146d8d53984a41dccc685f8"
+    },
+    {
+      "path": "almanca/reference/pronunciation-guide.mjs",
+      "blob_sha": "49fe19860dfb3adaf0984dc6ae62b96d036d4c5d"
+    },
+    {
+      "path": "almanca/reference/assessment.mjs",
+      "blob_sha": "cb0451ae9b5d7c80ff98e9cb2614d8a5dfd6a3c0"
+    },
+    {
+      "path": "almanca/tools/catalog.mjs",
+      "blob_sha": "8d6896bdf4568375ce715c1974e6848d5b1b368a"
+    },
+    {
+      "path": "almanca/content.mjs",
+      "blob_sha": "829914bdf0ffd8c32a33dbc9750b2318f75e6e91"
+    },
+    {
+      "path": "almanca-akademisi-demo/dinleme-v15-kaynak.json",
+      "blob_sha": "6936948b8ee938ec12bef28db3a681845623e425"
+    },
+    {
+      "path": "almanca-akademisi-demo/dinleme-v17-kalite.json",
+      "blob_sha": "7f93a2a364a7b2325b191ab5ef5eed1be002e912"
+    },
+    {
+      "path": "almanca-akademisi-demo/MP3_SHA256.json",
+      "blob_sha": "06396a9bf53ca3a4f5b40268ad899baa7f29628f"
+    },
+    {
+      "path": "scripts/tests/academy/catalog.json",
+      "blob_sha": "ce277cdbea25ba50ab33c323390e2edd5a3c4547"
+    },
+    {
+      "path": "scripts/validate-brand-lock.js",
+      "blob_sha": "7ade169441d077d180827e45fa9e07a79935a860"
+    },
+    {
+      "path": "scripts/validate-academy-demo.mjs",
+      "blob_sha": "df24ecbec2d547b5d74e57b5402133a695732297"
+    },
+    {
+      "path": "almanca-akademisi-demo/qa-v17.mjs",
+      "blob_sha": "1b1210c4a50645ea5f916028c5b03ce6e1a09e1e"
+    },
+    {
+      "path": "almanca/reference/reference.css",
+      "blob_sha": "6a87d3baf21784564a509a34091ef1d1ce6a8af4"
+    },
+    {
+      "path": "almanca/reference/runtime.mjs",
+      "blob_sha": "51646acd9d62b8b0c0777904a58ee4277adb7013"
+    },
+    {
+      "path": "almanca/academy.css",
+      "blob_sha": "633ca96df358ac6ee368c42d961057922fd08f7a"
+    },
+    {
+      "path": "almanca/academy.mjs",
+      "blob_sha": "3691491140679e667086549a987d62c6371d6730"
+    },
+    {
+      "path": "assets/style.css",
+      "blob_sha": "76eb15500ee3fd83755c89ae6077a0567844cc64"
+    },
+    {
+      "path": "assets/fonts/news-v4/fonts.css",
+      "blob_sha": "dc1a3828856e0e11bafa0592ae2dfd239a90d299"
+    },
+    {
+      "path": "assets/js/analytics-consent.js",
+      "blob_sha": "d4d9fd0d90c02b68044fadfb65865fc166abd694"
+    },
+    {
+      "path": "assets/font-rendering.css",
+      "blob_sha": "5273a6a4665d48f46714924c38bcf7e7193a978d"
+    },
+    {
+      "path": "assets/site-shell.css",
+      "blob_sha": "d9369e2235716309b01f2984fc60b6c6de2308ee"
+    },
+    {
+      "path": "assets/v42-unified.css",
+      "blob_sha": "17278a10924e174b298ac06bbe324654010e47b9"
+    },
+    {
+      "path": "assets/i18n.css",
+      "blob_sha": "e760ed7c52bec566f6dbc9b4f0593dc4f04c3294"
+    },
+    {
+      "path": "assets/js/i18n-core.js",
+      "blob_sha": "ca720afdadf1000186c89459c2d02b8af0a088cd"
+    },
+    {
+      "path": "assets/js/i18n-ui.js",
+      "blob_sha": "680167e1f4cfc92cbe9d9316cb5fbe967ec6953c"
+    },
+    {
+      "path": "assets/js/share.js",
+      "blob_sha": "ce8d9e822eb06dc83b1865f672814155c22ed15c"
+    },
+    {
+      "path": "assets/brand/almanya-pusulasi-logo.png",
+      "blob_sha": "ad998019449bf77682eb5eca32a0ad8680c3d4f5"
+    },
+    {
+      "path": "assets/brand/almanya-pusulasi-logo-64.png",
+      "blob_sha": "a1a27141e242dd455de51544856e022512553080"
+    },
+    {
+      "path": "assets/fonts/news-v4/inter-latin-ext.woff2",
+      "blob_sha": "479d010d2902fa3a5b48e84a973db1978b2e9949"
+    },
+    {
+      "path": "assets/fonts/news-v4/inter-latin.woff2",
+      "blob_sha": "d15208de03cd1ad7c5199f0a0ce915fe841e4722"
+    },
+    {
+      "path": "assets/fonts/news-v4/source-sans-3-latin-ext.woff2",
+      "blob_sha": "7f78ca99b433c5e3ef9a72779397c30efa5c3169"
+    },
+    {
+      "path": "assets/fonts/news-v4/source-sans-3-latin.woff2",
+      "blob_sha": "2622b1332b25c5a6f41264d563c43498b19c1c0d"
+    },
+    {
+      "path": "favicon.ico",
+      "blob_sha": "db11f6a3cc7146a7f3fc558e589fd5bf066101c4"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio_v14/A1-U06-COMM.mp3",
+      "blob_sha": "1e5b3d88e89fd83f41f6e72e60752baddfc70d17"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A1-U06-D01.mp3",
+      "blob_sha": "23e645d56a2bf3b69b44574fa092d565c8fcf0ad"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A1-U06-D02.mp3",
+      "blob_sha": "bf05d80660b53582efbd6bc228d62aeb9ca3a793"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A1-U06-D03.mp3",
+      "blob_sha": "c210616c2c92259c816843c4eab0c78429fd5ce6"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A1-U06-D04.mp3",
+      "blob_sha": "3420ff985f989fa9c83c9b714267e89eb8eb8203"
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "blob_sha": "35b8fbefb618975945b6cb0ca946c0cf0606cdb6"
+    },
+    {
+      "path": "assets/brand/almanya-pusulasi-logo-256.png",
+      "blob_sha": "9c4a4788a718ed61025049c8f258dc85c5e70659"
+    },
+    {
+      "path": "scripts/generate-social-preview.py",
+      "blob_sha": "77a35d85516660b7041623d8eb02cf62528027de"
+    },
+    {
+      "path": "scripts/render-social-card.py",
+      "blob_sha": "cd5540b1906abfd37760e57a856e742395228127"
+    },
+    {
+      "path": ".github/workflows/deploy-cloudflare.yml",
+      "blob_sha": "88c59e3a4292ebe6042d3fd93c2c6e8bff00e9a9"
+    },
+    {
+      "path": ".github/workflows/deploy-pages.yml",
+      "blob_sha": "e45389ae1391a3522040ca65b4158a9ff8be6b57"
+    }
+  ]
+}

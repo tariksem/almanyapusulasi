@@ -1,0 +1,41 @@
+{
+  "repository": "tariksem/almanyapusulasi",
+  "files": [
+    {
+      "fixture": "a1-u01.json",
+      "repo_path": "almanca/reference/a1-u01.json",
+      "ref": "1fe318147d98da650bd73b2b147a3466899e76f8",
+      "blob_sha": "78bdb104e5969362228de5317b6475c2a4f09bff"
+    },
+    {
+      "fixture": "a1-u02.json",
+      "repo_path": "almanca/reference/a1-u02.json",
+      "ref": "1fe318147d98da650bd73b2b147a3466899e76f8",
+      "blob_sha": "ad9e792ca2000239d9f1466796935a1edebacdbd"
+    },
+    {
+      "fixture": "a1-u03.json",
+      "repo_path": "almanca/reference/a1-u03.json",
+      "ref": "1fe318147d98da650bd73b2b147a3466899e76f8",
+      "blob_sha": "cd1a0c38f193b3c7cf09ba4a48288361df95b476"
+    },
+    {
+      "fixture": "a1-u04.json",
+      "repo_path": "almanca/reference/a1-u04.json",
+      "ref": "1fe318147d98da650bd73b2b147a3466899e76f8",
+      "blob_sha": "29ce0717a55a376a13de1632ae340f0ae78d628f"
+    },
+    {
+      "fixture": "catalog.json",
+      "repo_path": "almanca/catalog.json",
+      "ref": "1fe318147d98da650bd73b2b147a3466899e76f8",
+      "blob_sha": "5f86afe06c63f1c97b09fdd788a75751fe1ee101"
+    },
+    {
+      "fixture": "curriculum.md",
+      "repo_path": "docs/almanca-a1-b2-mufredat.md",
+      "ref": "docs/akademi-v18-a1-b2-mufredat",
+      "blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339"
+    }
+  ]
+}

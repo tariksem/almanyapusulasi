@@ -1,0 +1,5 @@
+{
+  "status": "blocked",
+  "scope": "candidate browser checks not executed: local Chromium executable unavailable",
+  "checks": 0
+}
