@@ -1,0 +1,3522 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-06",
+  "title": {
+    "tr": "Meslekler ve çalışma hayatına giriş",
+    "en": "Jobs and the world of work",
+    "de": "Berufe und Arbeitswelt"
+  },
+  "goal": {
+    "tr": "Mesleğinizi ve iş yerinizi söyleyin, resmî sorularla tanışın, temel iş ilanı bilgilerini anlayın; meslek biçimleri ve nicht/kein ile olumsuz cümleler kurun.",
+    "en": "State your job and workplace, introduce yourself politely, understand basic job advertisements, and use job forms and nicht/kein negatives.",
+    "de": "Nennen Sie Beruf und Arbeitsort, stellen Sie sich höflich vor, verstehen Sie einfache Stellenanzeigen und verwenden Sie Berufsformen sowie nicht/kein."
+  },
+  "shortGoal": {
+    "tr": "Meslek ve iş yeri hakkında konuşun.",
+    "en": "Talk about jobs and workplaces.",
+    "de": "Über Beruf und Arbeitsort sprechen."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Mesleğinizi söyleyin",
+        "en": "Say what you do",
+        "de": "Den Beruf nennen"
+      },
+      "goal": {
+        "tr": "Meslek adını ve çalıştığınız yeri basitçe söyleyin.",
+        "en": "State your occupation and workplace simply.",
+        "de": "Nennen Sie einfach Ihren Beruf und Arbeitsort."
+      },
+      "minutes": 30,
+      "firstWin": "Ich arbeite als Koch.",
+      "firstWinMeaning": {
+        "tr": "Aşçı olarak çalışıyorum.",
+        "en": "I work as a cook.",
+        "de": "Ich nenne meinen Beruf."
+      },
+      "recall": [
+        {
+          "tr": "Ünite 04: Ich wohne in … kalıbıyla kurgusal bir şehir söyleyin.",
+          "en": "Unit 04: use Ich wohne in … with a fictional city.",
+          "de": "Einheit 04: Nennen Sie mit Ich wohne in … einen erfundenen Wohnort."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "beruf",
+          "title": {
+            "tr": "Meslek adları",
+            "en": "Job names",
+            "de": "Berufsbezeichnungen"
+          },
+          "goal": {
+            "tr": "Bir mesleği tanıyın.",
+            "en": "Recognise a job name.",
+            "de": "Erkennen Sie einen Beruf."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Koch / die Köche — aşçı",
+              "en": "der Koch / die Köche — cook",
+              "de": "der Koch / die Köche"
+            },
+            {
+              "tr": "die Köchin / die Köchinnen — kadın aşçı",
+              "en": "die Köchin / die Köchinnen — female cook",
+              "de": "die Köchin / die Köchinnen"
+            },
+            {
+              "tr": "der Lehrer / die Lehrer — öğretmen",
+              "en": "der Lehrer / die Lehrer — teacher",
+              "de": "der Lehrer / die Lehrer"
+            }
+          ],
+          "example": "Ali ist Koch.",
+          "exampleMeaning": {
+            "tr": "Ali aşçıdır.",
+            "en": "Ali is a cook.",
+            "de": "Ali hat den Beruf Koch."
+          },
+          "rule": {
+            "tr": "Meslek adı yüklemde genellikle artikelsizdir: Ali ist Koch.",
+            "en": "A job after sein normally has no article: Ali ist Koch.",
+            "de": "Berufe stehen nach sein meist ohne Artikel: Ali ist Koch."
+          },
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "als",
+          "title": {
+            "tr": "arbeiten als",
+            "en": "arbeiten als",
+            "de": "arbeiten als"
+          },
+          "goal": {
+            "tr": "Mesleği als ile belirtin.",
+            "en": "State a job with als.",
+            "de": "Nennen Sie einen Beruf mit als."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "arbeiten — çalışmak",
+              "en": "arbeiten — to work",
+              "de": "arbeiten"
+            },
+            {
+              "tr": "als — olarak",
+              "en": "als — as",
+              "de": "als"
+            },
+            {
+              "tr": "der Fahrer / die Fahrer — şoför",
+              "en": "der Fahrer / die Fahrer — driver",
+              "de": "der Fahrer / die Fahrer"
+            }
+          ],
+          "example": "Ich arbeite als Lehrer.",
+          "exampleMeaning": {
+            "tr": "Öğretmen olarak çalışıyorum.",
+            "en": "I work as a teacher.",
+            "de": "Ich bin Lehrer von Beruf."
+          },
+          "rule": {
+            "tr": "Ich arbeite als + meslek; nerede çalıştığınızı in ile söyleyin.",
+            "en": "Use Ich arbeite als + occupation; in gives your workplace.",
+            "de": "Ich arbeite als + Beruf; in nennt den Arbeitsort."
+          },
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "hoeren",
+          "title": {
+            "tr": "Ali’nin vardiyası",
+            "en": "Ali’s shift",
+            "de": "Alis Schicht"
+          },
+          "goal": {
+            "tr": "Kayıttan meslek, yer ve saati bulun.",
+            "en": "Find the job, place and time in the recording.",
+            "de": "Finden Sie Beruf, Ort und Uhrzeit im Hörtext."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Restaurant / die Restaurants — restoran",
+              "en": "das Restaurant / die Restaurants — restaurant",
+              "de": "das Restaurant / die Restaurants"
+            },
+            {
+              "tr": "die Schicht / die Schichten — vardiya",
+              "en": "die Schicht / die Schichten — shift",
+              "de": "die Schicht / die Schichten"
+            },
+            {
+              "tr": "die Kasse / die Kassen — kasa",
+              "en": "die Kasse / die Kassen — till",
+              "de": "die Kasse / die Kassen"
+            }
+          ],
+          "example": "Ali arbeitet als Koch in einem Restaurant.",
+          "exampleMeaning": {
+            "tr": "Ali bir restoranda aşçı olarak çalışıyor.",
+            "en": "Ali works as a cook in a restaurant.",
+            "de": "Ali nennt Beruf und Arbeitsort."
+          },
+          "rule": {
+            "tr": "Önce meslek ve yer ifadelerini, sonra um + saati dinleyin.",
+            "en": "Listen for job and workplace first, then um + time.",
+            "de": "Hören Sie zuerst auf Beruf und Arbeitsort, dann auf um + Uhrzeit."
+          },
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ],
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Was machen Sie beruflich?",
+          "Ich bin Koch."
+        ],
+        [
+          "Ich arbeite als …",
+          "Ich arbeite in …"
+        ],
+        [
+          "Er arbeitet als Koch.",
+          "Sie arbeitet an der Kasse."
+        ]
+      ],
+      "explanation": {
+        "tr": "sein ve arbeiten als mesleği, in veya an yer bildirir.",
+        "en": "sein and arbeiten als give the job; in or an gives the place.",
+        "de": "sein und arbeiten als nennen den Beruf; in oder an den Ort."
+      },
+      "why": {
+        "tr": "İş görüşmesi ve kursta kısa tanışma için bu ayrım yararlıdır.",
+        "en": "This distinction helps in short introductions at work or in class.",
+        "de": "Die Unterscheidung hilft bei kurzen Vorstellungen am Arbeitsplatz oder im Kurs."
+      },
+      "pitfalls": {
+        "tr": "Ich bin als Koch ✗; Ich bin Koch veya Ich arbeite als Koch ✓.",
+        "en": "Say Ich bin Koch or Ich arbeite als Koch, not Ich bin als Koch.",
+        "de": "Es heißt Ich bin Koch oder Ich arbeite als Koch, nicht Ich bin als Koch."
+      },
+      "culture": {
+        "tr": "Yeni tanıştığınız kişiye Sie ile hitap edin. Gerçek iş bilgisi paylaşmanız gerekmez.",
+        "en": "Use Sie when meeting someone new. You need not share real job details.",
+        "de": "Verwenden Sie bei neuen Kontakten Sie. Echte Berufsangaben sind nicht nötig."
+      },
+      "pronunciation": {
+        "words": [
+          "arbeitet",
+          "Koch",
+          "Schicht"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "Koch kelimesindeki ch, (ch₂) sesidir; Schicht içindeki sch ş ve ch (ch₁) olur.",
+          "en": "Koch has the ach sound; Schicht starts with sch and has the ich sound.",
+          "de": "Koch enthält den Ach-Laut; Schicht hat Sch und den Ich-Laut."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Koch / die Köche",
+          "tr": "aşçı",
+          "en": "cook"
+        },
+        {
+          "de": "die Köchin / die Köchinnen",
+          "tr": "kadın aşçı",
+          "en": "female cook"
+        },
+        {
+          "de": "der Lehrer / die Lehrer",
+          "tr": "öğretmen",
+          "en": "teacher"
+        },
+        {
+          "de": "arbeiten",
+          "tr": "çalışmak",
+          "en": "to work"
+        },
+        {
+          "de": "als",
+          "tr": "olarak",
+          "en": "as"
+        },
+        {
+          "de": "der Fahrer / die Fahrer",
+          "tr": "şoför",
+          "en": "driver"
+        },
+        {
+          "de": "das Restaurant / die Restaurants",
+          "tr": "restoran",
+          "en": "restaurant"
+        },
+        {
+          "de": "die Schicht / die Schichten",
+          "tr": "vardiya",
+          "en": "shift"
+        },
+        {
+          "de": "die Kasse / die Kassen",
+          "tr": "kasa",
+          "en": "till"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Meslek için sein veya arbeiten als kullandım.",
+          "en": "I used sein or arbeiten als for a job.",
+          "de": "Ich habe sein oder arbeiten als für den Beruf verwendet."
+        },
+        {
+          "tr": "Kayıtta meslek ve yeri ayırdım.",
+          "en": "I distinguished job and workplace in the audio.",
+          "de": "Ich habe Beruf und Arbeitsort im Hörtext unterschieden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yemek hazırlayan Ali hangi meslekte?",
+            "en": "Which job does Ali, who prepares food, have?",
+            "de": "Welchen Beruf hat Ali, der Essen zubereitet?"
+          },
+          "answer": "Koch",
+          "feedback": {
+            "tr": "Koch aşçı demektir.",
+            "en": "Koch means cook.",
+            "de": "Ein Koch bereitet Essen zu."
+          },
+          "errorTag": "job-names",
+          "options": [
+            "Koch",
+            "Fahrer",
+            "Lehrer"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "“Jana … Ärztin.” Eksik fiili yazın.",
+            "en": "Complete Jana … Ärztin.",
+            "de": "Ergänzen Sie Jana … Ärztin."
+          },
+          "answer": [
+            "ist"
+          ],
+          "feedback": {
+            "tr": "Jana üçüncü tekil kişidir; sein → ist.",
+            "en": "Jana is third person singular: sein → ist.",
+            "de": "Jana ist dritte Person Singular: sein → ist."
+          },
+          "errorTag": "sein"
+        },
+        {
+          "id": "l01-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Şoför olarak çalışıyorum. Hangisi doğru?",
+            "en": "Which says I work as a driver?",
+            "de": "Welcher Satz nennt Fahrer als Beruf?"
+          },
+          "answer": "Ich arbeite als Fahrer.",
+          "feedback": {
+            "tr": "als mesleği belirtir; in yer bildirir.",
+            "en": "als gives the job; in gives a place.",
+            "de": "als nennt den Beruf; in den Ort."
+          },
+          "errorTag": "arbeiten-als",
+          "options": [
+            "Ich arbeite in Fahrer.",
+            "Ich arbeite als Fahrer.",
+            "Ich bin als Fahrer."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Er … als Koch. Fiili yazın.",
+            "en": "Fill in the verb: Er … als Koch.",
+            "de": "Ergänzen Sie das Verb: Er … als Koch."
+          },
+          "answer": [
+            "arbeitet"
+          ],
+          "feedback": {
+            "tr": "er ile arbeitet kullanılır.",
+            "en": "Use arbeitet with er.",
+            "de": "Zu er gehört arbeitet."
+          },
+          "errorTag": "verb"
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ali nerede çalışıyor?",
+            "en": "Where does Ali work?",
+            "de": "Wo arbeitet Ali?"
+          },
+          "answer": "in einem Restaurant",
+          "feedback": {
+            "tr": "Kayıtta in einem Restaurant deniyor.",
+            "en": "The recording says in einem Restaurant.",
+            "de": "Im Hörtext heißt es in einem Restaurant."
+          },
+          "errorTag": "listening",
+          "options": [
+            "in einer Schule",
+            "in einem Restaurant",
+            "in einer Praxis"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ali’nin vardiyası ne zaman başlıyor?",
+            "en": "When does Ali’s shift begin?",
+            "de": "Wann beginnt Alis Schicht?"
+          },
+          "answer": "um zehn Uhr",
+          "feedback": {
+            "tr": "Metin açıkça um zehn Uhr diyor.",
+            "en": "The text explicitly says um zehn Uhr.",
+            "de": "Der Text nennt um zehn Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "um acht Uhr",
+            "um neun Uhr",
+            "um zehn Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Lara nerede çalışıyor?",
+            "en": "Where does Lara work?",
+            "de": "Wo arbeitet Lara?"
+          },
+          "answer": "an der Kasse",
+          "feedback": {
+            "tr": "Kayıtta Lara kasada çalışıyor: an der Kasse.",
+            "en": "Lara works at the till: an der Kasse.",
+            "de": "Lara arbeitet an der Kasse."
+          },
+          "errorTag": "listening",
+          "options": [
+            "an der Kasse",
+            "in der Küche",
+            "im Büro"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir kişi için üç cümle yazın: adı, mesleği, çalıştığı yer. Sesli okuyun.",
+        "en": "Write three sentences about a fictional person: name, job, workplace. Read them aloud.",
+        "de": "Schreiben Sie drei Sätze über eine erfundene Person: Name, Beruf, Arbeitsort. Lesen Sie laut vor."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Mesleklerin dişil biçimleri",
+        "en": "Feminine job titles",
+        "de": "Weibliche Berufsbezeichnungen"
+      },
+      "goal": {
+        "tr": "Mesleklerin kadın/erkek biçimlerini ayırın ve basit olumsuz cümle kurun.",
+        "en": "Distinguish feminine and masculine job forms and make simple negatives.",
+        "de": "Unterscheiden Sie weibliche und männliche Berufsformen und bilden Sie einfache Verneinungen."
+      },
+      "minutes": 30,
+      "firstWin": "Ich bin Lehrerin.",
+      "firstWinMeaning": {
+        "tr": "Öğretmenim (kadın).",
+        "en": "I am a teacher (female).",
+        "de": "Ich nenne meinen Beruf in der weiblichen Form."
+      },
+      "recall": [
+        {
+          "tr": "Ali’nin mesleğini er ist … ile söyleyin.",
+          "en": "State Ali’s job using er ist …",
+          "de": "Nennen Sie Alis Beruf mit er ist …"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "formen",
+          "title": {
+            "tr": "Meslek ve -in",
+            "en": "Jobs and -in",
+            "de": "Beruf und -in"
+          },
+          "goal": {
+            "tr": "Dişil meslek biçimini tanıyın.",
+            "en": "Recognise the feminine job form.",
+            "de": "Erkennen Sie die weibliche Berufsform."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Arzt / die Ärzte — doktor",
+              "en": "der Arzt / die Ärzte — doctor",
+              "de": "der Arzt / die Ärzte"
+            },
+            {
+              "tr": "die Ärztin / die Ärztinnen — kadın doktor",
+              "en": "die Ärztin / die Ärztinnen — female doctor",
+              "de": "die Ärztin / die Ärztinnen"
+            },
+            {
+              "tr": "die Lehrerin / die Lehrerinnen — kadın öğretmen",
+              "en": "die Lehrerin / die Lehrerinnen — female teacher",
+              "de": "die Lehrerin / die Lehrerinnen"
+            },
+            {
+              "tr": "die Verkäuferin / die Verkäuferinnen — kadın satış görevlisi",
+              "en": "die Verkäuferin / die Verkäuferinnen — female shop assistant",
+              "de": "die Verkäuferin / die Verkäuferinnen"
+            }
+          ],
+          "example": "Jana ist Ärztin.",
+          "exampleMeaning": {
+            "tr": "Jana doktordur (kadın).",
+            "en": "Jana is a doctor.",
+            "de": "Jana ist von Beruf Ärztin."
+          },
+          "rule": {
+            "tr": "Çoğu meslekte -in eklenir; Arzt → Ärztin gibi ünlü değişimleri olabilir.",
+            "en": "Many jobs add -in; some change the vowel, as Arzt → Ärztin.",
+            "de": "Viele Berufe erhalten -in; bei Arzt → Ärztin ändert sich auch der Vokal."
+          },
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "negation",
+          "title": {
+            "tr": "kein / keine",
+            "en": "kein / keine",
+            "de": "kein / keine"
+          },
+          "goal": {
+            "tr": "Bir mesleği olumsuzlayın.",
+            "en": "Negate a job.",
+            "de": "Verneinen Sie eine Berufsangabe."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "kein — eril olumsuz artikel",
+              "en": "kein — no (masculine)",
+              "de": "kein"
+            },
+            {
+              "tr": "keine — dişil olumsuz artikel",
+              "en": "keine — no (feminine)",
+              "de": "keine"
+            }
+          ],
+          "example": "Ich bin keine Ärztin.",
+          "exampleMeaning": {
+            "tr": "Doktor değilim (kadın).",
+            "en": "I am not a doctor (female).",
+            "de": "Ich verneine die Berufsbezeichnung Ärztin."
+          },
+          "rule": {
+            "tr": "Meslek isimleriyle kein (eril), keine (dişil) kullanın.",
+            "en": "With job nouns use kein (masculine), keine (feminine).",
+            "de": "Bei Berufsbezeichnungen: kein (maskulin), keine (feminin)."
+          },
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "praxis",
+          "title": {
+            "tr": "Jana ve eşi",
+            "en": "Jana and her husband",
+            "de": "Jana und ihr Mann"
+          },
+          "goal": {
+            "tr": "Bir kayıttan meslekleri ve iş yerini bulun.",
+            "en": "Identify jobs and a workplace in a recording.",
+            "de": "Erkennen Sie Berufe und Arbeitsort im Hörtext."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Praxis / die Praxen — muayenehane",
+              "en": "die Praxis / die Praxen — medical practice",
+              "de": "die Praxis / die Praxen"
+            },
+            {
+              "tr": "die Schule / die Schulen — okul",
+              "en": "die Schule / die Schulen — school",
+              "de": "die Schule / die Schulen"
+            },
+            {
+              "tr": "der Mann / die Männer — erkek, eş",
+              "en": "der Mann / die Männer — man, husband",
+              "de": "der Mann / die Männer"
+            }
+          ],
+          "example": "Sie arbeitet in einer Praxis.",
+          "exampleMeaning": {
+            "tr": "Bir muayenehanede çalışıyor.",
+            "en": "She works at a medical practice.",
+            "de": "Die Praxis ist ihr Arbeitsort."
+          },
+          "rule": {
+            "tr": "Meslek (Ärztin) ve yer (Praxis) farklı bilgilerdir.",
+            "en": "Job (Ärztin) and place (Praxis) are different details.",
+            "de": "Beruf (Ärztin) und Ort (Praxis) sind verschieden."
+          },
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ],
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "der Arzt",
+          "die Ärztin"
+        ],
+        [
+          "der Lehrer",
+          "die Lehrerin"
+        ],
+        [
+          "Ich bin kein Lehrer.",
+          "Ich bin keine Lehrerin."
+        ]
+      ],
+      "explanation": {
+        "tr": "Dişil meslek adı çoğunlukla -in alır. Olumsuz sein + isimde kein/keine kullanılır.",
+        "en": "Feminine job titles usually add -in. Negate sein + job noun with kein/keine.",
+        "de": "Weibliche Berufsbezeichnungen enden oft auf -in. Verneinung bei sein + Nomen: kein/keine."
+      },
+      "why": {
+        "tr": "Formlarda doğru meslek ifadesini tanımak ve düzeltmek önemlidir.",
+        "en": "It helps you recognise and correct job titles on forms.",
+        "de": "So können Sie Berufsangaben in Formularen erkennen und korrigieren."
+      },
+      "pitfalls": {
+        "tr": "die Ärztin, die Ärztinnen (çoğul); Arztin yazmayın.",
+        "en": "Use Ärztin, plural Ärztinnen, not Arztin.",
+        "de": "Ärztin, Plural Ärztinnen; nicht Arztin."
+      },
+      "culture": {
+        "tr": "Alıştırmalardaki kişiler kurgusaldır; mesleğe göre kişinin cinsiyeti hakkında varsayım yapmayın.",
+        "en": "The people are fictional; do not infer someone’s gender from their occupation.",
+        "de": "Die Personen sind erfunden; schließen Sie nicht vom Beruf auf das Geschlecht."
+      },
+      "pronunciation": {
+        "words": [
+          "Ärztin",
+          "Lehrer",
+          "Praxis"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "Ärztin: ä sesi e’ye yakındır; Praxis’te x = ks.",
+          "en": "Ärztin has an open e-like vowel; x in Praxis sounds ks.",
+          "de": "Ärztin beginnt mit einem ä-Laut; x in Praxis klingt [ks]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Arzt / die Ärzte",
+          "tr": "doktor",
+          "en": "doctor"
+        },
+        {
+          "de": "die Ärztin / die Ärztinnen",
+          "tr": "kadın doktor",
+          "en": "female doctor"
+        },
+        {
+          "de": "die Lehrerin / die Lehrerinnen",
+          "tr": "kadın öğretmen",
+          "en": "female teacher"
+        },
+        {
+          "de": "die Verkäuferin / die Verkäuferinnen",
+          "tr": "kadın satış görevlisi",
+          "en": "female shop assistant"
+        },
+        {
+          "de": "kein",
+          "tr": "eril olumsuz artikel",
+          "en": "no (masculine)"
+        },
+        {
+          "de": "keine",
+          "tr": "dişil olumsuz artikel",
+          "en": "no (feminine)"
+        },
+        {
+          "de": "die Praxis / die Praxen",
+          "tr": "muayenehane",
+          "en": "medical practice"
+        },
+        {
+          "de": "die Schule / die Schulen",
+          "tr": "okul",
+          "en": "school"
+        },
+        {
+          "de": "der Mann / die Männer",
+          "tr": "erkek, eş",
+          "en": "man, husband"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Dişil meslek biçimini seçtim.",
+          "en": "I chose the feminine job title.",
+          "de": "Ich habe die weibliche Berufsform gewählt."
+        },
+        {
+          "tr": "kein ve keine ayrımını kullandım.",
+          "en": "I distinguished kein and keine.",
+          "de": "Ich habe kein und keine unterschieden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Lehrer’in dişil biçimi hangisi?",
+            "en": "Which is the feminine form of Lehrer?",
+            "de": "Wie lautet die weibliche Form von Lehrer?"
+          },
+          "answer": "Lehrerin",
+          "feedback": {
+            "tr": "Tekil dişil Lehrerin; çoğul Lehrerinnen.",
+            "en": "Singular feminine Lehrerin; plural Lehrerinnen.",
+            "de": "Singular Lehrerin, Plural Lehrerinnen."
+          },
+          "errorTag": "feminine",
+          "options": [
+            "Lehrerin",
+            "Lehrers",
+            "Lehrerinnen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e02",
+          "type": "pairs",
+          "prompt": {
+            "tr": "Meslekleri dişil biçimleriyle eşleştirin.",
+            "en": "Match jobs with feminine forms.",
+            "de": "Ordnen Sie die weiblichen Berufsformen zu."
+          },
+          "answer": [
+            "Ärztin",
+            "Lehrerin",
+            "Verkäuferin"
+          ],
+          "feedback": {
+            "tr": "Arzt–Ärztin; Lehrer–Lehrerin; Verkäufer–Verkäuferin.",
+            "en": "These are the feminine forms.",
+            "de": "Das sind die weiblichen Berufsformen."
+          },
+          "errorTag": "feminine",
+          "options": [
+            "Verkäuferin",
+            "Ärztin",
+            "Lehrerin"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "pairs": [
+            {
+              "tr": "Arzt",
+              "en": "Arzt",
+              "de": "Arzt"
+            },
+            {
+              "tr": "Lehrer",
+              "en": "Lehrer",
+              "de": "Lehrer"
+            },
+            {
+              "tr": "Verkäufer",
+              "en": "Verkäufer",
+              "de": "Verkäufer"
+            }
+          ]
+        },
+        {
+          "id": "l02-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ben şoför değilim. Bir erkek için hangisi doğru?",
+            "en": "Which says a male speaker is not a driver?",
+            "de": "Welcher Satz verneint Fahrer bei einem Mann?"
+          },
+          "answer": "Ich bin kein Fahrer.",
+          "feedback": {
+            "tr": "Fahrer eril isimdir; kein Fahrer.",
+            "en": "Fahrer is masculine: kein Fahrer.",
+            "de": "Fahrer ist maskulin: kein Fahrer."
+          },
+          "errorTag": "kein",
+          "options": [
+            "Ich bin keine Fahrer.",
+            "Ich habe kein Fahrer.",
+            "Ich bin kein Fahrer."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Sie ist … Verkäuferin. (Satış görevlisi değil.)",
+            "en": "She is not a shop assistant: Sie ist … Verkäuferin.",
+            "de": "Ergänzen Sie die Verneinung: Sie ist … Verkäuferin."
+          },
+          "answer": [
+            "keine"
+          ],
+          "feedback": {
+            "tr": "Verkäuferin dişil isim; keine kullanılır.",
+            "en": "Verkäuferin is feminine; use keine.",
+            "de": "Verkäuferin ist feminin; deshalb keine."
+          },
+          "errorTag": "kein"
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Jana nerede çalışıyor?",
+            "en": "Where does Jana work?",
+            "de": "Wo arbeitet Jana?"
+          },
+          "answer": "in einer Praxis",
+          "feedback": {
+            "tr": "Metinde in einer Praxis in Münster geçer.",
+            "en": "The text says in einer Praxis in Münster.",
+            "de": "Der Text sagt in einer Praxis in Münster."
+          },
+          "errorTag": "listening",
+          "options": [
+            "in einer Schule",
+            "in einer Praxis",
+            "in einem Café"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Jana’nın eşinin mesleği nedir?",
+            "en": "What is Jana’s husband’s job?",
+            "de": "Was ist Janas Mann von Beruf?"
+          },
+          "answer": "Lehrer",
+          "feedback": {
+            "tr": "Kayıt Ihr Mann ist Lehrer diyor.",
+            "en": "The recording says Ihr Mann ist Lehrer.",
+            "de": "Im Text heißt es Ihr Mann ist Lehrer."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Lehrer",
+            "Arzt",
+            "Fahrer"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Jana pazartesi saat kaçta işe başlıyor?",
+            "en": "What time does Jana start on Monday?",
+            "de": "Wann beginnt Jana am Montag?"
+          },
+          "answer": "um acht Uhr",
+          "feedback": {
+            "tr": "Am Montag beginnt sie um acht Uhr.",
+            "en": "She starts at eight on Monday.",
+            "de": "Am Montag beginnt sie um acht Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "um zehn Uhr",
+            "um acht Uhr",
+            "um neun Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "İki kurgusal kişinin mesleğini belirtin; her biri için doğru bir olumsuz cümle de kurun.",
+        "en": "Name two fictional people’s jobs and add a correct negative sentence for each.",
+        "de": "Nennen Sie die Berufe zweier erfundener Personen und bilden Sie je einen richtigen Negativsatz."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Nerede çalışıyorsunuz?",
+        "en": "Where do you work?",
+        "de": "Wo arbeiten Sie?"
+      },
+      "goal": {
+        "tr": "İş yeri sorusunu anlayın ve kısa yanıt verin.",
+        "en": "Understand a workplace question and give a brief answer.",
+        "de": "Verstehen Sie eine Frage zum Arbeitsort und antworten Sie kurz."
+      },
+      "minutes": 30,
+      "firstWin": "Ich arbeite im Büro.",
+      "firstWinMeaning": {
+        "tr": "Büroda çalışıyorum.",
+        "en": "I work in an office.",
+        "de": "Ich nenne meinen Arbeitsort."
+      },
+      "recall": [
+        {
+          "tr": "Ich bin … ve Ich arbeite als … kalıplarıyla aynı mesleği söyleyin.",
+          "en": "Say the same job with Ich bin … and Ich arbeite als …",
+          "de": "Nennen Sie denselben Beruf mit Ich bin … und Ich arbeite als …"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "orte",
+          "title": {
+            "tr": "İş yerleri",
+            "en": "Workplaces",
+            "de": "Arbeitsorte"
+          },
+          "goal": {
+            "tr": "Yaygın iş yerlerini tanıyın.",
+            "en": "Recognise common workplaces.",
+            "de": "Erkennen Sie häufige Arbeitsorte."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Büro / die Büros — büro",
+              "en": "das Büro / die Büros — office",
+              "de": "das Büro / die Büros"
+            },
+            {
+              "tr": "das Geschäft / die Geschäfte — mağaza",
+              "en": "das Geschäft / die Geschäfte — shop",
+              "de": "das Geschäft / die Geschäfte"
+            },
+            {
+              "tr": "das Café / die Cafés — kafe",
+              "en": "das Café / die Cafés — café",
+              "de": "das Café / die Cafés"
+            }
+          ],
+          "example": "Eva arbeitet im Geschäft.",
+          "exampleMeaning": {
+            "tr": "Eva mağazada çalışıyor.",
+            "en": "Eva works in the shop.",
+            "de": "Eva nennt ihren Arbeitsort."
+          },
+          "rule": {
+            "tr": "Wo? sorusuna yerle cevap verin: im Büro = in dem Büro; im Geschäft = in dem Geschäft.",
+            "en": "Answer Wo? with a place. im = in dem.",
+            "de": "Auf Wo? antwortet man mit einem Ort. im = in dem."
+          },
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "fragen",
+          "title": {
+            "tr": "Wo? + Sie",
+            "en": "Wo? + Sie",
+            "de": "Wo? + Sie"
+          },
+          "goal": {
+            "tr": "Resmî bir iş yeri sorusu kurun.",
+            "en": "Ask a polite workplace question.",
+            "de": "Stellen Sie eine höfliche Frage zum Arbeitsort."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "wo — nerede",
+              "en": "wo — where",
+              "de": "wo"
+            },
+            {
+              "tr": "Sie — siz (resmî)",
+              "en": "Sie — you (formal)",
+              "de": "Sie"
+            },
+            {
+              "tr": "im — in dem, -de/-da",
+              "en": "im — in the",
+              "de": "im"
+            }
+          ],
+          "example": "Wo arbeiten Sie?",
+          "exampleMeaning": {
+            "tr": "Nerede çalışıyorsunuz?",
+            "en": "Where do you work?",
+            "de": "Die höfliche Frage nach dem Arbeitsort."
+          },
+          "rule": {
+            "tr": "Wo + arbeiten + Sie? Cümlede fiil ikinci ögededir.",
+            "en": "Wo + arbeiten + Sie? The verb is the second element.",
+            "de": "Wo + arbeiten + Sie? Das Verb steht an zweiter Stelle."
+          },
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "kurs",
+          "title": {
+            "tr": "Kursta meslekler",
+            "en": "Jobs in class",
+            "de": "Berufe im Kurs"
+          },
+          "goal": {
+            "tr": "Kayıttaki üç kişinin bilgilerini ayırın.",
+            "en": "Distinguish the three people in the recording.",
+            "de": "Unterscheiden Sie die drei Personen im Hörtext."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Beruf / die Berufe — meslek",
+              "en": "der Beruf / die Berufe — occupation",
+              "de": "der Beruf / die Berufe"
+            },
+            {
+              "tr": "die Antwort / die Antworten — cevap",
+              "en": "die Antwort / die Antworten — answer",
+              "de": "die Antwort / die Antworten"
+            }
+          ],
+          "example": "Amir ist Fahrer, Eva ist Verkäuferin.",
+          "exampleMeaning": {
+            "tr": "Amir şoför, Eva satış görevlisidir.",
+            "en": "Amir is a driver, Eva a shop assistant.",
+            "de": "Zwei Personen nennen ihre Berufe."
+          },
+          "rule": {
+            "tr": "Her kişi için mesleği veya iş yerini ayrı not edin.",
+            "en": "Note the job or workplace separately for each person.",
+            "de": "Notieren Sie Beruf oder Arbeitsort für jede Person getrennt."
+          },
+          "exerciseIds": [
+            "l03-e05",
+            "l03-e06",
+            "l03-e07"
+          ],
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Wo arbeiten Sie?",
+          "Ich arbeite im Büro."
+        ],
+        [
+          "Sind Sie Lehrer?",
+          "Nein, ich bin Fahrer."
+        ],
+        [
+          "Wo arbeitet Nina?",
+          "Sie arbeitet im Büro."
+        ]
+      ],
+      "explanation": {
+        "tr": "Wo iş yerini, Was machen Sie beruflich? mesleği sorar. Im, in dem birleşimidir.",
+        "en": "Wo asks for the workplace; Was machen Sie beruflich? asks for the job. Im contracts in dem.",
+        "de": "Wo fragt nach dem Arbeitsort; Was machen Sie beruflich? nach dem Beruf. Im ist in dem."
+      },
+      "why": {
+        "tr": "Kısa tanışma konuşmalarında soru doğru bilgiye yöneltir.",
+        "en": "In short introductions, the question guides you to the right information.",
+        "de": "Bei kurzen Vorstellungen führt die Frage zur richtigen Information."
+      },
+      "pitfalls": {
+        "tr": "Wo Sie arbeiten? ✗; Wo arbeiten Sie? ✓.",
+        "en": "Use Wo arbeiten Sie?, not Wo Sie arbeiten?",
+        "de": "Es heißt Wo arbeiten Sie?, nicht Wo Sie arbeiten?"
+      },
+      "culture": {
+        "tr": "Almanya’da bir kişiye ilk tanışmada Sie diyebilirsiniz; du kullanımını karşılıklı belirleyin.",
+        "en": "At a first meeting use Sie; switch to du by mutual agreement.",
+        "de": "Bei einer ersten Begegnung können Sie Sie verwenden; du nach gegenseitiger Absprache."
+      },
+      "pronunciation": {
+        "words": [
+          "Büro",
+          "Fahrer",
+          "Verkäuferin"
+        ],
+        "audio": "old-d03",
+        "note": {
+          "tr": "Büro’daki ü ve Verkäuferin’deki äu (oy) sesine dikkat edin.",
+          "en": "Notice ü in Büro and äu in Verkäuferin (like oy).",
+          "de": "Achten Sie auf ü in Büro und äu in Verkäuferin."
+        }
+      },
+      "vocab": [
+        {
+          "de": "das Büro / die Büros",
+          "tr": "büro",
+          "en": "office"
+        },
+        {
+          "de": "das Geschäft / die Geschäfte",
+          "tr": "mağaza",
+          "en": "shop"
+        },
+        {
+          "de": "das Café / die Cafés",
+          "tr": "kafe",
+          "en": "café"
+        },
+        {
+          "de": "wo",
+          "tr": "nerede",
+          "en": "where"
+        },
+        {
+          "de": "Sie",
+          "tr": "siz (resmî)",
+          "en": "you (formal)"
+        },
+        {
+          "de": "im",
+          "tr": "in dem, -de/-da",
+          "en": "in the"
+        },
+        {
+          "de": "der Beruf / die Berufe",
+          "tr": "meslek",
+          "en": "occupation"
+        },
+        {
+          "de": "die Antwort / die Antworten",
+          "tr": "cevap",
+          "en": "answer"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Wo sorusuna yerle cevap verdim.",
+          "en": "I answered Wo with a location.",
+          "de": "Ich habe Wo mit einem Ort beantwortet."
+        },
+        {
+          "tr": "Sie ile fiili doğru sırada kullandım.",
+          "en": "I used the correct verb position with Sie.",
+          "de": "Ich habe das Verb mit Sie richtig gestellt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l03-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Büroda çalışıyorum. Hangisi doğru?",
+            "en": "Which says I work in an office?",
+            "de": "Welcher Satz nennt das Büro als Arbeitsort?"
+          },
+          "answer": "Ich arbeite im Büro.",
+          "feedback": {
+            "tr": "im Büro bir yer ifadesidir.",
+            "en": "im Büro expresses a location.",
+            "de": "im Büro ist eine Ortsangabe."
+          },
+          "errorTag": "workplace",
+          "options": [
+            "Ich arbeite als Büro.",
+            "Ich arbeite im Büro.",
+            "Ich bin Büro."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Ich arbeite … Geschäft. (Mağazada.)",
+            "en": "Fill in: Ich arbeite … Geschäft (in the shop).",
+            "de": "Ergänzen Sie: Ich arbeite … Geschäft."
+          },
+          "answer": [
+            "im",
+            "in dem"
+          ],
+          "feedback": {
+            "tr": "das Geschäft → in dem Geschäft = im Geschäft.",
+            "en": "das Geschäft → in dem Geschäft = im Geschäft.",
+            "de": "das Geschäft → in dem Geschäft = im Geschäft."
+          },
+          "errorTag": "workplace"
+        },
+        {
+          "id": "l03-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Resmî soruyu oluşturun: Nerede çalışıyorsunuz?",
+            "en": "Build the polite question: Where do you work?",
+            "de": "Bilden Sie die höfliche Frage nach dem Arbeitsort."
+          },
+          "answer": "Wo arbeiten Sie?",
+          "feedback": {
+            "tr": "Wo soru sözcüğü; arbeiten fiil; Sie özne.",
+            "en": "Wo is the question word, arbeiten the verb, Sie the subject.",
+            "de": "Wo ist das Fragewort, arbeiten das Verb, Sie das Subjekt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "Sie?",
+            "Wo",
+            "arbeiten"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Wo arbeiten Sie? sorusuna uygun yanıt hangisi?",
+            "en": "Which answers Wo arbeiten Sie?",
+            "de": "Welche Antwort passt zu Wo arbeiten Sie?"
+          },
+          "answer": "Ich arbeite in einer Schule.",
+          "feedback": {
+            "tr": "Wo? iş yerini sorar, yaş veya kökeni değil.",
+            "en": "Wo? asks about place, not age or origin.",
+            "de": "Wo? fragt nach einem Ort, nicht nach Alter oder Herkunft."
+          },
+          "errorTag": "workplace",
+          "options": [
+            "Ich bin 25 Jahre alt.",
+            "Ich komme aus Polen.",
+            "Ich arbeite in einer Schule."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Amir’in mesleği nedir?",
+            "en": "What is Amir’s job?",
+            "de": "Was ist Amir von Beruf?"
+          },
+          "answer": "Fahrer",
+          "feedback": {
+            "tr": "Metin Amir ist Fahrer diyor.",
+            "en": "The text says Amir ist Fahrer.",
+            "de": "Im Text steht Amir ist Fahrer."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Koch",
+            "Fahrer",
+            "Lehrer"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Eva hangi meslekte?",
+            "en": "What is Eva’s job?",
+            "de": "Was ist Eva von Beruf?"
+          },
+          "answer": "Verkäuferin",
+          "feedback": {
+            "tr": "Kayıtta Eva ist Verkäuferin geçer.",
+            "en": "The recording says Eva ist Verkäuferin.",
+            "de": "Im Hörtext heißt es Eva ist Verkäuferin."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Verkäuferin",
+            "Ärztin",
+            "Lehrerin"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nina nerede çalışıyor?",
+            "en": "Where does Nina work?",
+            "de": "Wo arbeitet Nina?"
+          },
+          "answer": "im Büro",
+          "feedback": {
+            "tr": "Nina arbeitet im Büro.",
+            "en": "Nina works in an office.",
+            "de": "Nina arbeitet im Büro."
+          },
+          "errorTag": "listening",
+          "options": [
+            "in einer Praxis",
+            "im Restaurant",
+            "im Büro"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir sınıf arkadaşıyla iki soru-cevap yazın: meslek ve iş yeri.",
+        "en": "Write two question-answer pairs with a fictional classmate: occupation and workplace.",
+        "de": "Schreiben Sie zwei Frage-Antwort-Paare mit einer erfundenen Person: Beruf und Arbeitsort."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "İlk iş gününde konuşma",
+        "en": "Talk on your first day",
+        "de": "Gespräch am ersten Arbeitstag"
+      },
+      "goal": {
+        "tr": "Resmî hitapla tanışın, yeni olup olmadığınızı söyleyin ve yer sorun.",
+        "en": "Introduce yourself politely, say if you are new and ask for a location.",
+        "de": "Stellen Sie sich höflich vor, sagen Sie, ob Sie neu sind, und fragen Sie nach einem Ort."
+      },
+      "minutes": 30,
+      "firstWin": "Guten Tag, ich bin neu.",
+      "firstWinMeaning": {
+        "tr": "İyi günler, yeniyim.",
+        "en": "Good day, I am new.",
+        "de": "Ich begrüße jemanden und sage, dass ich neu bin."
+      },
+      "recall": [
+        {
+          "tr": "Wo arbeiten Sie? sorusuna kısa bir yanıt verin.",
+          "en": "Give a short answer to Wo arbeiten Sie?",
+          "de": "Antworten Sie kurz auf Wo arbeiten Sie?"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "intro",
+          "title": {
+            "tr": "İlk karşılaşma",
+            "en": "First meeting",
+            "de": "Erste Begegnung"
+          },
+          "goal": {
+            "tr": "Kendinizi resmî şekilde tanıtın.",
+            "en": "Introduce yourself politely.",
+            "de": "Stellen Sie sich höflich vor."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "neu — yeni",
+              "en": "neu — new",
+              "de": "neu"
+            },
+            {
+              "tr": "hier — burada",
+              "en": "hier — here",
+              "de": "hier"
+            },
+            {
+              "tr": "die IT — bilgi teknolojileri",
+              "en": "die IT — IT",
+              "de": "die IT"
+            }
+          ],
+          "example": "Ja, ich arbeite in der IT.",
+          "exampleMeaning": {
+            "tr": "Evet, bilgi teknolojilerinde çalışıyorum.",
+            "en": "Yes, I work in IT.",
+            "de": "Ich nenne meine Abteilung."
+          },
+          "rule": {
+            "tr": "Evet/hayır sorusunda fiil başa gelir: Arbeiten Sie hier?",
+            "en": "A yes/no question starts with the verb: Arbeiten Sie hier?",
+            "de": "Eine Ja/Nein-Frage beginnt mit dem Verb: Arbeiten Sie hier?"
+          },
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "raum",
+          "title": {
+            "tr": "Yer sorun",
+            "en": "Ask for a place",
+            "de": "Nach einem Ort fragen"
+          },
+          "goal": {
+            "tr": "Toplantı odası gibi bir yeri sorun.",
+            "en": "Ask where a place such as the meeting room is.",
+            "de": "Fragen Sie nach einem Ort, etwa dem Besprechungsraum."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Besprechungsraum / die Besprechungsräume — toplantı odası",
+              "en": "der Besprechungsraum / die Besprechungsräume — meeting room",
+              "de": "der Besprechungsraum / die Besprechungsräume"
+            },
+            {
+              "tr": "Vielen Dank — çok teşekkürler",
+              "en": "Vielen Dank — thank you very much",
+              "de": "Vielen Dank"
+            },
+            {
+              "tr": "der Stock / die Stockwerke — kat",
+              "en": "der Stock / die Stockwerke — floor",
+              "de": "der Stock / die Stockwerke"
+            }
+          ],
+          "example": "Wo ist der Besprechungsraum?",
+          "exampleMeaning": {
+            "tr": "Toplantı odası nerede?",
+            "en": "Where is the meeting room?",
+            "de": "Ich frage nach dem Raum."
+          },
+          "rule": {
+            "tr": "Wo ist + isim? Resmî teşekkür: Vielen Dank.",
+            "en": "Wo ist + noun? Polite thanks: Vielen Dank.",
+            "de": "Wo ist + Nomen? Höflicher Dank: Vielen Dank."
+          },
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "dialog",
+          "title": {
+            "tr": "Nina ve Rashid",
+            "en": "Nina and Rashid",
+            "de": "Nina und Rashid"
+          },
+          "goal": {
+            "tr": "İlk gün konuşmasındaki ayrıntıları bulun.",
+            "en": "Identify details in the first-day dialogue.",
+            "de": "Finden Sie Einzelheiten im Gespräch vom ersten Arbeitstag."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Rezeption / die Rezeptionen — resepsiyon",
+              "en": "die Rezeption / die Rezeptionen — reception",
+              "de": "die Rezeption / die Rezeptionen"
+            },
+            {
+              "tr": "die Besprechung / die Besprechungen — toplantı",
+              "en": "die Besprechung / die Besprechungen — meeting",
+              "de": "die Besprechung / die Besprechungen"
+            },
+            {
+              "tr": "die Minute / die Minuten — dakika",
+              "en": "die Minute / die Minuten — minute",
+              "de": "die Minute / die Minuten"
+            }
+          ],
+          "example": "Sie haben noch zwanzig Minuten.",
+          "exampleMeaning": {
+            "tr": "Daha yirmi dakikanız var.",
+            "en": "You still have twenty minutes.",
+            "de": "Es bleiben zwanzig Minuten Zeit."
+          },
+          "rule": {
+            "tr": "Önce kim nerede çalışıyor, sonra toplantının zamanını dinleyin.",
+            "en": "Listen first for the workplaces, then for the meeting time.",
+            "de": "Hören Sie zuerst auf die Arbeitsorte, dann auf die Zeit."
+          },
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06",
+            "l04-e07"
+          ],
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Arbeiten Sie hier?",
+          "Ja, ich arbeite in der IT."
+        ],
+        [
+          "Sind Sie neu?",
+          "Ja, heute ist mein erster Tag."
+        ],
+        [
+          "Wo ist …?",
+          "Im ersten Stock."
+        ]
+      ],
+      "explanation": {
+        "tr": "Resmî soruda Sie büyük harfle yazılır ve fiil arbeiten/sind olur.",
+        "en": "Formal Sie is capitalised and uses arbeiten/sind.",
+        "de": "Das höfliche Sie wird großgeschrieben und verlangt arbeiten/sind."
+      },
+      "why": {
+        "tr": "İlk iş gününde kısa doğru sorular daha uzun cümlelerden yararlıdır.",
+        "en": "Short accurate questions help more than long sentences on the first day.",
+        "de": "Am ersten Arbeitstag helfen kurze richtige Fragen mehr als lange Sätze."
+      },
+      "pitfalls": {
+        "tr": "Sind du neu? ✗; Sind Sie neu? veya Bist du neu? ✓.",
+        "en": "Use Sind Sie neu? or Bist du neu?, not Sind du neu?",
+        "de": "Es heißt Sind Sie neu? oder Bist du neu?, nicht Sind du neu?"
+      },
+      "culture": {
+        "tr": "İlk gün bilmiyorsanız kibarca sorun; bir kişiye gerçek kimlik veya iş bilgisi vermeden de rol yapabilirsiniz.",
+        "en": "Ask politely if you do not know; practise with fictional details.",
+        "de": "Fragen Sie höflich nach; üben Sie mit erfundenen Angaben."
+      },
+      "pronunciation": {
+        "words": [
+          "Rezeption",
+          "Besprechungsraum",
+          "zehn"
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "Rezeption kelimesinde z = ts; zehn uzun e ile söylenir.",
+          "en": "z in Rezeption sounds ts; zehn has a long e.",
+          "de": "z in Rezeption klingt [ts]; zehn hat ein langes e."
+        }
+      },
+      "vocab": [
+        {
+          "de": "neu",
+          "tr": "yeni",
+          "en": "new"
+        },
+        {
+          "de": "hier",
+          "tr": "burada",
+          "en": "here"
+        },
+        {
+          "de": "die IT",
+          "tr": "bilgi teknolojileri",
+          "en": "IT"
+        },
+        {
+          "de": "der Besprechungsraum / die Besprechungsräume",
+          "tr": "toplantı odası",
+          "en": "meeting room"
+        },
+        {
+          "de": "Vielen Dank",
+          "tr": "çok teşekkürler",
+          "en": "thank you very much"
+        },
+        {
+          "de": "der Stock / die Stockwerke",
+          "tr": "kat",
+          "en": "floor"
+        },
+        {
+          "de": "die Rezeption / die Rezeptionen",
+          "tr": "resepsiyon",
+          "en": "reception"
+        },
+        {
+          "de": "die Besprechung / die Besprechungen",
+          "tr": "toplantı",
+          "en": "meeting"
+        },
+        {
+          "de": "die Minute / die Minuten",
+          "tr": "dakika",
+          "en": "minute"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "Sie ile tanıştım ve soru sordum.",
+          "en": "I introduced myself and asked a question using Sie.",
+          "de": "Ich habe mich vorgestellt und mit Sie gefragt."
+        },
+        {
+          "tr": "Kaydı dinleyip yer ve zaman bilgisini ayırdım.",
+          "en": "I identified place and time in the recording.",
+          "de": "Ich habe Ort und Zeit im Hörtext unterschieden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "İlk gününüz, biri Sind Sie neu? diye soruyor. Uygun cevap?",
+            "en": "It is your first day. How do you answer Sind Sie neu?",
+            "de": "Es ist Ihr erster Tag. Was antworten Sie auf Sind Sie neu?"
+          },
+          "answer": "Ja, ich bin neu.",
+          "feedback": {
+            "tr": "neu sıfattır; sein ile ich bin neu.",
+            "en": "neu is an adjective: ich bin neu.",
+            "de": "neu ist ein Adjektiv: ich bin neu."
+          },
+          "errorTag": "first-day",
+          "options": [
+            "Ja, ich bin neu.",
+            "Ja, ich arbeite als neu.",
+            "Nein, ich bin Uhr."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e02",
+          "type": "order",
+          "prompt": {
+            "tr": "Burada mı çalışıyorsunuz? Resmî soru oluşturun.",
+            "en": "Build the polite question: Do you work here?",
+            "de": "Bilden Sie: Arbeiten Sie hier?"
+          },
+          "answer": "Arbeiten Sie hier?",
+          "feedback": {
+            "tr": "Evet/hayır sorusunda arbeiten ilk sıradadır.",
+            "en": "The verb comes first in a yes/no question.",
+            "de": "Das Verb steht in Ja/Nein-Fragen zuerst."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "hier?",
+            "Sie",
+            "Arbeiten"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Toplantı odasını sormak için hangisini söyleyin?",
+            "en": "How do you ask for the meeting room?",
+            "de": "Wie fragen Sie nach dem Besprechungsraum?"
+          },
+          "answer": "Wo ist der Besprechungsraum?",
+          "feedback": {
+            "tr": "Wo yer sorusudur; wann zaman sorusudur.",
+            "en": "Wo asks for a place; wann asks for a time.",
+            "de": "Wo fragt nach dem Ort; wann nach der Zeit."
+          },
+          "errorTag": "workplace",
+          "options": [
+            "Wann ist der Besprechungsraum?",
+            "Wo ist der Besprechungsraum?",
+            "Was arbeiten Sie?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "“Çok teşekkürler.” Kalıbını Almanca yazın.",
+            "en": "Write the German phrase for Thank you very much.",
+            "de": "Schreiben Sie die passende Dankesformel."
+          },
+          "answer": [
+            "Vielen Dank",
+            "Danke schön",
+            "Dankeschön",
+            "Danke sehr"
+          ],
+          "feedback": {
+            "tr": "Vielen Dank gibi kibar teşekkür kalıpları uygundur.",
+            "en": "Polite thanks such as Vielen Dank are appropriate.",
+            "de": "Höfliche Dankesformeln wie Vielen Dank passen."
+          },
+          "errorTag": "polite"
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Rashid hangi bölümde çalışıyor?",
+            "en": "Which department does Rashid work in?",
+            "de": "In welcher Abteilung arbeitet Rashid?"
+          },
+          "answer": "in der IT",
+          "feedback": {
+            "tr": "Rashid sagt ich arbeite in der IT.",
+            "en": "Rashid says ich arbeite in der IT.",
+            "de": "Rashid sagt: ich arbeite in der IT."
+          },
+          "errorTag": "listening",
+          "options": [
+            "in der IT",
+            "an der Rezeption",
+            "in der Küche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Toplantı odası nerede?",
+            "en": "Where is the meeting room?",
+            "de": "Wo ist der Besprechungsraum?"
+          },
+          "answer": "im ersten Stock",
+          "feedback": {
+            "tr": "Nina im ersten Stock, rechts neben der Küche diyor.",
+            "en": "Nina says im ersten Stock, rechts neben der Küche.",
+            "de": "Nina sagt: im ersten Stock, rechts neben der Küche."
+          },
+          "errorTag": "listening",
+          "options": [
+            "im Erdgeschoss",
+            "im ersten Stock",
+            "im zweiten Stock"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Toplantı ne zaman başlıyor?",
+            "en": "When does the meeting begin?",
+            "de": "Wann beginnt die Besprechung?"
+          },
+          "answer": "um zehn Uhr",
+          "feedback": {
+            "tr": "Nina um zehn Uhr diyor; daha yirmi dakika var.",
+            "en": "Nina says um zehn Uhr; there are twenty minutes left.",
+            "de": "Nina sagt um zehn Uhr; es bleiben zwanzig Minuten."
+          },
+          "errorTag": "listening",
+          "options": [
+            "um neun Uhr",
+            "um elf Uhr",
+            "um zehn Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "İlk gün kurgusal bir çalışanla dört repliklik diyalog yazın: selam, tanışma, bir yer sorusu ve teşekkür.",
+        "en": "Write a four-turn dialogue on a fictional first day: greeting, introduction, location question and thanks.",
+        "de": "Schreiben Sie vier Redebeiträge für einen erfundenen ersten Arbeitstag: Begrüßung, Vorstellung, Ortsfrage und Dank."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "İş ilanı ve olumsuz cümle",
+        "en": "Job advertisements and negatives",
+        "de": "Stellenanzeige und Verneinung"
+      },
+      "goal": {
+        "tr": "Basit bir iş ilanını anlayın; nicht ve kein ile temel cümle kurun.",
+        "en": "Understand a simple job advertisement and use nicht and kein.",
+        "de": "Verstehen Sie eine einfache Stellenanzeige und verwenden Sie nicht und kein."
+      },
+      "minutes": 30,
+      "firstWin": "Ich suche einen Job.",
+      "firstWinMeaning": {
+        "tr": "İş arıyorum.",
+        "en": "I am looking for a job.",
+        "de": "Ich sage, dass ich Arbeit suche."
+      },
+      "recall": [
+        {
+          "tr": "Bir meslek ve yer sorusunu Sie ile söyleyin.",
+          "en": "Ask politely about a job and workplace.",
+          "de": "Fragen Sie höflich nach Beruf und Arbeitsort."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "anzeige",
+          "title": {
+            "tr": "İlanı okuyun",
+            "en": "Read an advertisement",
+            "de": "Eine Anzeige lesen"
+          },
+          "goal": {
+            "tr": "İş arama ve çalışma zamanı ifadelerini ayırt edin.",
+            "en": "Distinguish job search and working-time phrases.",
+            "de": "Unterscheiden Sie Ausdrücke zur Arbeitssuche und Arbeitszeit."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Job / die Jobs — iş",
+              "en": "der Job / die Jobs — job",
+              "de": "der Job / die Jobs"
+            },
+            {
+              "tr": "suchen — aramak",
+              "en": "suchen — to look for",
+              "de": "suchen"
+            },
+            {
+              "tr": "die Stellenanzeige / die Stellenanzeigen — iş ilanı",
+              "en": "die Stellenanzeige / die Stellenanzeigen — job advertisement",
+              "de": "die Stellenanzeige / die Stellenanzeigen"
+            }
+          ],
+          "example": "Fatih sucht einen Job.",
+          "exampleMeaning": {
+            "tr": "Fatih iş arıyor.",
+            "en": "Fatih is looking for a job.",
+            "de": "Fatih sucht Arbeit."
+          },
+          "rule": {
+            "tr": "suchen + einen Job (der Job) bir iş aramak; ab dokuzdan itibaren gibi başlangıcı belirtir.",
+            "en": "suchen + einen Job means look for a job; ab gives a starting time.",
+            "de": "suchen + einen Job; ab bezeichnet einen Beginn."
+          },
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "nicht",
+          "title": {
+            "tr": "nicht veya kein?",
+            "en": "nicht or kein?",
+            "de": "nicht oder kein?"
+          },
+          "goal": {
+            "tr": "Meslek ve yer olumsuzlamasını ayırın.",
+            "en": "Distinguish negating a job from a workplace.",
+            "de": "Unterscheiden Sie die Verneinung von Beruf und Arbeitsort."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "nicht — değil",
+              "en": "nicht — not",
+              "de": "nicht"
+            },
+            {
+              "tr": "kein — eril olumsuz artikel",
+              "en": "kein — no (masculine)",
+              "de": "kein"
+            },
+            {
+              "tr": "keine — dişil olumsuz artikel",
+              "en": "keine — no (feminine)",
+              "de": "keine"
+            }
+          ],
+          "example": "Ich arbeite nicht im Büro.",
+          "exampleMeaning": {
+            "tr": "Büroda çalışmıyorum.",
+            "en": "I do not work in an office.",
+            "de": "Ich verneine den Arbeitsort."
+          },
+          "rule": {
+            "tr": "kein/keine isimle; nicht burada yer ifadesini olumsuzlar: nicht im Büro.",
+            "en": "kein/keine negates a noun; nicht here negates the place: nicht im Büro.",
+            "de": "kein/keine verneint ein Nomen; nicht hier die Ortsangabe: nicht im Büro."
+          },
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "termin",
+          "title": {
+            "tr": "İlan ve telefon",
+            "en": "Advertisement and call",
+            "de": "Anzeige und Anruf"
+          },
+          "goal": {
+            "tr": "Kayıttaki ilan koşullarını anlayın.",
+            "en": "Understand the job advertisement details in the recording.",
+            "de": "Verstehen Sie die Angaben der Stellenanzeige im Hörtext."
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Arbeitszeit / die Arbeitszeiten — çalışma zamanı",
+              "en": "die Arbeitszeit / die Arbeitszeiten — working time",
+              "de": "die Arbeitszeit / die Arbeitszeiten"
+            },
+            {
+              "tr": "ab — itibaren",
+              "en": "ab — from",
+              "de": "ab"
+            },
+            {
+              "tr": "der Vorstellungstermin / die Vorstellungstermine — iş görüşmesi randevusu",
+              "en": "der Vorstellungstermin / die Vorstellungstermine — interview appointment",
+              "de": "der Vorstellungstermin / die Vorstellungstermine"
+            }
+          ],
+          "example": "Montag bis Freitag, ab neun Uhr.",
+          "exampleMeaning": {
+            "tr": "Pazartesiden cumaya, dokuzdan itibaren.",
+            "en": "Monday to Friday, from nine o’clock.",
+            "de": "Die Arbeitszeit beginnt um neun Uhr."
+          },
+          "rule": {
+            "tr": "İlandan gün aralığını ve başlama saatini ayırın. Vorstellungstermin iş görüşmesi randevusudur.",
+            "en": "Find the days and starting time. Vorstellungstermin is an interview appointment.",
+            "de": "Unterscheiden Sie Wochentage und Beginn. Vorstellungstermin bedeutet Termin zum Vorstellungsgespräch."
+          },
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ],
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich suche einen Job.",
+          "Ich arbeite als Koch."
+        ],
+        [
+          "Ich bin kein Lehrer.",
+          "Ich bin keine Ärztin."
+        ],
+        [
+          "Ich arbeite nicht im Büro.",
+          "Ich arbeite im Café."
+        ]
+      ],
+      "explanation": {
+        "tr": "nicht yer/eylem gibi bir ifadeyi olumsuzlayabilir; kein/keine meslek ismiyle kullanılır. Burada nicht im Büro kalıbına odaklanın.",
+        "en": "nicht can negate a place or action; kein/keine goes with a job noun. Focus on nicht im Büro.",
+        "de": "nicht kann Ort oder Handlung verneinen; kein/keine steht beim Berufsnomen. Üben Sie nicht im Büro."
+      },
+      "why": {
+        "tr": "Yanlış bilgiyi kibarca düzeltmek ve ilandaki koşulları ayırmak günlük iş hayatında yararlıdır.",
+        "en": "Polite corrections and recognising information in advertisements help in everyday work.",
+        "de": "Höfliche Korrekturen und das Erkennen von Anzeigenangaben helfen im Arbeitsalltag."
+      },
+      "pitfalls": {
+        "tr": "Ich bin nicht ein Koch yerine bu bağlamda Ich bin kein Koch doğal olur. Nicht farklı vurgu bağlamlarında da kullanılabilir.",
+        "en": "In this context Ich bin kein Koch is natural; nicht has other uses in different emphasis contexts.",
+        "de": "Hier ist Ich bin kein Koch natürlich; nicht hat in anderen Betonungskontexten weitere Verwendungen."
+      },
+      "culture": {
+        "tr": "İş ilanını anlamak, başvuru hakkı veya iş garantisi değildir; alıştırmada kurgusal ilan kullanın.",
+        "en": "Understanding an advertisement is not a guarantee of work; use a fictional advertisement in practice.",
+        "de": "Eine Anzeige zu verstehen garantiert keine Arbeit; üben Sie mit einer erfundenen Anzeige."
+      },
+      "pronunciation": {
+        "words": [
+          "sucht",
+          "Job",
+          "Arbeitszeit"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "sucht içindeki ch (ch₂); Job sözcüğünde j “c”ye, sondaki b p’ye yaklaşır.",
+          "en": "sucht has the ach sound; Job begins like English j and ends with a p-like sound.",
+          "de": "sucht enthält den Ach-Laut; Job beginnt mit [dʒ] und endet mit [p]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Job / die Jobs",
+          "tr": "iş",
+          "en": "job"
+        },
+        {
+          "de": "suchen",
+          "tr": "aramak",
+          "en": "to look for"
+        },
+        {
+          "de": "die Stellenanzeige / die Stellenanzeigen",
+          "tr": "iş ilanı",
+          "en": "job advertisement"
+        },
+        {
+          "de": "nicht",
+          "tr": "değil",
+          "en": "not"
+        },
+        {
+          "de": "kein",
+          "tr": "eril olumsuz artikel",
+          "en": "no (masculine)"
+        },
+        {
+          "de": "keine",
+          "tr": "dişil olumsuz artikel",
+          "en": "no (feminine)"
+        },
+        {
+          "de": "die Arbeitszeit / die Arbeitszeiten",
+          "tr": "çalışma zamanı",
+          "en": "working time"
+        },
+        {
+          "de": "ab",
+          "tr": "itibaren",
+          "en": "from"
+        },
+        {
+          "de": "der Vorstellungstermin / die Vorstellungstermine",
+          "tr": "iş görüşmesi randevusu",
+          "en": "interview appointment"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "nicht ve kein/keine ayrımını kullandım.",
+          "en": "I distinguished nicht and kein/keine.",
+          "de": "Ich habe nicht und kein/keine unterschieden."
+        },
+        {
+          "tr": "İlandaki gün ve başlangıç saatini buldum.",
+          "en": "I found days and starting time in the ad.",
+          "de": "Ich habe Tage und Beginn in der Anzeige gefunden."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Bir iş arıyorum. Hangisi doğru?",
+            "en": "Which says I am looking for a job?",
+            "de": "Welcher Satz sagt, dass Sie Arbeit suchen?"
+          },
+          "answer": "Ich suche einen Job.",
+          "feedback": {
+            "tr": "suchen aramak; der Job → einen Job.",
+            "en": "suchen means look for; der Job → einen Job.",
+            "de": "suchen + einen Job (Akkusativ)."
+          },
+          "errorTag": "job-search",
+          "options": [
+            "Ich suche einen Job.",
+            "Ich arbeite einen Job.",
+            "Ich bin einen Job."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "“Saat dokuzdan itibaren” için ab … Uhr yazın.",
+            "en": "Complete ab … Uhr for from nine o’clock.",
+            "de": "Ergänzen Sie ab … Uhr für 9:00."
+          },
+          "answer": [
+            "neun",
+            "9"
+          ],
+          "feedback": {
+            "tr": "ab neun Uhr = saat dokuzdan itibaren.",
+            "en": "ab neun Uhr means from nine o’clock.",
+            "de": "ab neun Uhr bezeichnet den Beginn."
+          },
+          "errorTag": "time"
+        },
+        {
+          "id": "l05-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Büroda çalışmıyorum. Doğru cümleyi seçin.",
+            "en": "Choose: I do not work in an office.",
+            "de": "Wählen Sie den Satz: Der Arbeitsort ist nicht das Büro."
+          },
+          "answer": "Ich arbeite nicht im Büro.",
+          "feedback": {
+            "tr": "Yer ifadesi im Büro önünde nicht kullanılır.",
+            "en": "Use nicht before the place phrase im Büro.",
+            "de": "Vor der Ortsangabe im Büro steht nicht."
+          },
+          "errorTag": "nicht",
+          "options": [
+            "Ich arbeite kein im Büro.",
+            "Ich bin nicht Büro.",
+            "Ich arbeite nicht im Büro."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Er ist … Koch. (Aşçı değil.)",
+            "en": "He is not a cook: Er ist … Koch.",
+            "de": "Ergänzen Sie: Er ist … Koch."
+          },
+          "answer": [
+            "kein"
+          ],
+          "feedback": {
+            "tr": "Meslek ismi Koch eril olduğu için kein kullanılır.",
+            "en": "Koch is masculine; use kein.",
+            "de": "Koch ist maskulin; deshalb kein."
+          },
+          "errorTag": "kein"
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fatih ne için iş ilanı okuyor?",
+            "en": "What kind of workplace is the ad for?",
+            "de": "Für welchen Betrieb ist die Anzeige?"
+          },
+          "answer": "ein Café",
+          "feedback": {
+            "tr": "Metinde Stellenanzeige für ein Café geçer.",
+            "en": "The text says Stellenanzeige für ein Café.",
+            "de": "Der Text nennt eine Stellenanzeige für ein Café."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine Praxis",
+            "ein Café",
+            "eine Schule"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "İlanda çalışma günleri ne?",
+            "en": "Which days are listed in the advertisement?",
+            "de": "Welche Arbeitstage stehen in der Anzeige?"
+          },
+          "answer": "Montag bis Freitag",
+          "feedback": {
+            "tr": "İlanda Montag bis Freitag yazıyor.",
+            "en": "The advertisement says Montag bis Freitag.",
+            "de": "In der Anzeige steht Montag bis Freitag."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Montag bis Freitag",
+            "Samstag und Sonntag",
+            "nur Mittwoch"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fatih telefonda neyi soruyor?",
+            "en": "What does Fatih ask about on the phone?",
+            "de": "Wonach fragt Fatih am Telefon?"
+          },
+          "answer": "den Vorstellungstermin",
+          "feedback": {
+            "tr": "Fatih fragt nach dem nächsten Vorstellungstermin.",
+            "en": "Fatih asks about the next interview appointment.",
+            "de": "Fatih fragt nach dem nächsten Vorstellungstermin."
+          },
+          "errorTag": "listening",
+          "options": [
+            "den Preis",
+            "die Öffnungszeiten",
+            "den Vorstellungstermin"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir kafe ilanına iki Almanca cümle yazın: bir iş aradığınızı söyleyin, ardından bir çalışma yeri bilgisini nicht ile düzeltin.",
+        "en": "Write two German sentences for a fictional café advertisement: say you seek a job, then correct a workplace detail using nicht.",
+        "de": "Schreiben Sie zwei Sätze zu einer erfundenen Café-Anzeige: Sagen Sie, dass Sie einen Job suchen, und korrigieren Sie eine Ortsangabe mit nicht."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Ali restoranda",
+        "en": "Ali at the restaurant",
+        "de": "Ali im Restaurant"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U06-D01.mp3",
+      "seconds": 15.24,
+      "sha256": "77a8080b57434411f4048d8f71f0ff6c43754592bc7eafd8432d03564a1ea6bc",
+      "de": "Ali arbeitet als Koch in einem Restaurant. Seine Schicht beginnt um zehn Uhr. Am Vormittag bereitet er Gemüse vor. Seine Kollegin Lara arbeitet an der Kasse und begrüßt die Gäste.",
+      "tr": "Ali bir restoranda aşçı olarak çalışıyor. Vardiyası saat onda başlıyor. Öğleden önce sebzeleri hazırlıyor. İş arkadaşı Lara kasada çalışıyor ve misafirleri karşılıyor.",
+      "en": "Ali works as a cook in a restaurant. His shift starts at ten. In the morning he prepares vegetables. His colleague Lara works at the till and greets the guests.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Jana muayenehanede",
+        "en": "Jana at a medical practice",
+        "de": "Jana in der Praxis"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U06-D02.mp3",
+      "seconds": 15.6,
+      "sha256": "e8fa4d096d0fae8d56fae577aa48429ea8c102a61ffdb46acc89e723fb705773",
+      "de": "Jana ist Ärztin. Sie arbeitet in einer Praxis in Münster. Am Montag beginnt sie um acht Uhr. Ihr Mann ist Lehrer und fährt mit dem Fahrrad zur Schule.",
+      "tr": "Jana doktordur. Münster’de bir muayenehanede çalışıyor. Pazartesi saat sekizde işe başlıyor. Eşi öğretmendir ve okula bisikletle gidiyor.",
+      "en": "Jana is a doctor. She works at a medical practice in Münster. On Monday she starts at eight. Her husband is a teacher and cycles to school.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Kursta meslekler",
+        "en": "Jobs in class",
+        "de": "Berufe im Deutschkurs"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U06-D03.mp3",
+      "seconds": 15.12,
+      "sha256": "e1b7161840cb5f784c484e913d437fb3d7bf08f45c8d01acfc10cceede6a82c4",
+      "de": "Im Deutschkurs sprechen alle über ihre Berufe. Amir ist Fahrer, Eva ist Verkäuferin und Nina arbeitet im Büro. Der Lehrer fragt: „Wo arbeiten Sie?“ Die Antworten sind verschieden.",
+      "tr": "Almanca kursunda herkes meslekleri hakkında konuşuyor. Amir şoför, Eva satış görevlisi, Nina ise büroda çalışıyor. Öğretmen “Nerede çalışıyorsunuz?” diye soruyor. Cevaplar farklı.",
+      "en": "In the German course everyone talks about their jobs. Amir is a driver, Eva is a shop assistant and Nina works in an office. The teacher asks: “Where do you work?” The answers vary.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "İlk iş günü",
+        "en": "First day at work",
+        "de": "Der erste Arbeitstag"
+      },
+      "src": "/almanca-akademisi-demo/audio_v14/A1-U06-COMM.mp3",
+      "seconds": 36.62,
+      "sha256": "d3b3cd47c2e18eee8ee005e4bd5e0914cdbc8ab170b07609ae5666d33ac59835",
+      "de": "Nina: Guten Tag. Arbeiten Sie hier im Büro?\nRashid: Ja, ich arbeite in der IT. Ich heiße Rashid.\nNina: Ich bin Nina. Ich arbeite an der Rezeption. Sind Sie neu?\nRashid: Ja, heute ist mein erster Tag. Wo ist der Besprechungsraum?\nNina: Er ist im ersten Stock, rechts neben der Küche.\nRashid: Vielen Dank. Wann beginnt die Besprechung?\nNina: Um zehn Uhr. Sie haben noch zwanzig Minuten.\nRashid: Prima. Ich hole zuerst meinen Computer.\nNina: Gut, bis gleich.",
+      "tr": "Nina: İyi günler. Burada büroda mı çalışıyorsunuz?\nRashid: Evet, bilgi teknolojilerinde çalışıyorum. Benim adım Rashid.\nNina: Ben Nina. Resepsiyonda çalışıyorum. Yeni misiniz?\nRashid: Evet, bugün ilk günüm. Toplantı odası nerede?\nNina: Birinci katta, mutfağın sağ yanında.\nRashid: Çok teşekkürler. Toplantı ne zaman başlıyor?\nNina: Saat onda. Daha yirmi dakikanız var.\nRashid: Harika. Önce bilgisayarımı alıyorum.\nNina: Tamam, birazdan görüşürüz.",
+      "en": "Nina: Good afternoon. Do you work here in the office?\nRashid: Yes, I work in IT. My name is Rashid.\nNina: I’m Nina. I work at reception. Are you new?\nRashid: Yes, today is my first day. Where is the meeting room?\nNina: It is on the first floor, to the right of the kitchen.\nRashid: Thank you. When does the meeting start?\nNina: At ten. You still have twenty minutes.\nRashid: Great. I’ll get my computer first.\nNina: OK, see you shortly.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Fatih iş arıyor",
+        "en": "Fatih is looking for a job",
+        "de": "Fatih sucht einen Job"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U06-D04.mp3",
+      "seconds": 18.26,
+      "sha256": "061e7c3e2207fec51b287b0dafaffda2025be63f1dc86dcbeafbd094521b3588",
+      "de": "Fatih sucht einen Job. Er liest eine Stellenanzeige für ein Café. Dort steht: „Arbeitszeit: Montag bis Freitag, ab neun Uhr.“ Fatih ruft an und fragt nach dem nächsten Vorstellungstermin.",
+      "tr": "Fatih iş arıyor. Bir kafe için iş ilanı okuyor. İlanda “Çalışma saatleri: pazartesiden cumaya, saat dokuzdan itibaren” yazıyor. Fatih telefon edip bir sonraki iş görüşmesi randevusunu soruyor.",
+      "en": "Fatih is looking for a job. He reads a job advertisement for a café. It says: “Working hours: Monday to Friday, from nine o’clock.” Fatih calls and asks about the next interview appointment.",
+      "original": true
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "type": "choice",
+      "prompt": {
+        "tr": "Bir erkek öğretmendir. Hangisi doğru?",
+        "en": "Which says a man is a teacher?",
+        "de": "Welcher Satz nennt einen Mann als Lehrer?"
+      },
+      "answer": "Er ist Lehrer.",
+      "feedback": {
+        "tr": "Lehrer eril meslek adıdır; sein ile artikelsiz.",
+        "en": "Lehrer is masculine; after sein no article is needed.",
+        "de": "Lehrer ist maskulin; nach sein ohne Artikel."
+      },
+      "errorTag": "job-names",
+      "options": [
+        "Er ist Lehrerin.",
+        "Er ist Lehrer.",
+        "Er arbeitet in Lehrer."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-02",
+      "type": "short",
+      "prompt": {
+        "tr": "Ich arbeite … Koch. (Aşçı olarak.)",
+        "en": "Complete Ich arbeite … Koch (as a cook).",
+        "de": "Ergänzen Sie Ich arbeite … Koch."
+      },
+      "answer": [
+        "als"
+      ],
+      "feedback": {
+        "tr": "Meslek için arbeiten als.",
+        "en": "Use arbeiten als for an occupation.",
+        "de": "Berufsangabe: arbeiten als."
+      },
+      "errorTag": "arbeiten-als"
+    },
+    {
+      "id": "test-03",
+      "type": "pairs",
+      "prompt": {
+        "tr": "Mesleklerin dişil biçimlerini eşleştirin.",
+        "en": "Match the feminine job forms.",
+        "de": "Ordnen Sie die weiblichen Formen zu."
+      },
+      "answer": [
+        "Ärztin",
+        "Köchin",
+        "Verkäuferin"
+      ],
+      "feedback": {
+        "tr": "Arzt–Ärztin, Koch–Köchin, Verkäufer–Verkäuferin.",
+        "en": "These are the feminine forms.",
+        "de": "Das sind die weiblichen Formen."
+      },
+      "errorTag": "feminine",
+      "options": [
+        "Köchin",
+        "Verkäuferin",
+        "Ärztin"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "pairs": [
+        {
+          "tr": "Arzt",
+          "en": "Arzt",
+          "de": "Arzt"
+        },
+        {
+          "tr": "Koch",
+          "en": "Koch",
+          "de": "Koch"
+        },
+        {
+          "tr": "Verkäufer",
+          "en": "Verkäufer",
+          "de": "Verkäufer"
+        }
+      ]
+    },
+    {
+      "id": "test-04",
+      "type": "choice",
+      "prompt": {
+        "tr": "Bir kadın “öğretmen değilim” diyor. Hangisi doğru?",
+        "en": "A woman says she is not a teacher. Which fits?",
+        "de": "Eine Frau verneint den Beruf Lehrerin. Welcher Satz passt?"
+      },
+      "answer": "Ich bin keine Lehrerin.",
+      "feedback": {
+        "tr": "Lehrerin dişil; keine Lehrerin.",
+        "en": "Lehrerin is feminine: keine Lehrerin.",
+        "de": "Lehrerin ist feminin: keine Lehrerin."
+      },
+      "errorTag": "kein",
+      "options": [
+        "Ich bin kein Lehrerin.",
+        "Ich bin keine Lehrerin.",
+        "Ich arbeite keine Schule."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-05",
+      "type": "short",
+      "prompt": {
+        "tr": "Er ist … Verkäufer. (Satış görevlisi değil.)",
+        "en": "Complete: Er ist … Verkäufer (not a shop assistant).",
+        "de": "Ergänzen Sie: Er ist … Verkäufer."
+      },
+      "answer": [
+        "kein"
+      ],
+      "feedback": {
+        "tr": "Verkäufer eril isim; kein kullanılır.",
+        "en": "Verkäufer is masculine: kein.",
+        "de": "Verkäufer ist maskulin: kein."
+      },
+      "errorTag": "kein"
+    },
+    {
+      "id": "test-06",
+      "type": "order",
+      "prompt": {
+        "tr": "“Nerede çalışıyorsunuz?” Resmî soru oluşturun.",
+        "en": "Build the formal question Where do you work?",
+        "de": "Bilden Sie die höfliche Frage nach dem Arbeitsort."
+      },
+      "answer": "Wo arbeiten Sie?",
+      "feedback": {
+        "tr": "Soru kelimesi Wo, ardından fiil gelir.",
+        "en": "Wo precedes the verb.",
+        "de": "Auf Wo folgt das Verb."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "arbeiten",
+        "Wo",
+        "Sie?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-07",
+      "type": "choice",
+      "prompt": {
+        "tr": "Yeri ifade eden cümle hangisi?",
+        "en": "Which sentence states the workplace?",
+        "de": "Welcher Satz nennt den Arbeitsort?"
+      },
+      "answer": "Sie arbeitet in einer Praxis.",
+      "feedback": {
+        "tr": "in einer Praxis yer bildirir.",
+        "en": "in einer Praxis gives the place.",
+        "de": "in einer Praxis nennt den Ort."
+      },
+      "errorTag": "workplace",
+      "options": [
+        "Sie ist Ärztin.",
+        "Sie arbeitet als Ärztin.",
+        "Sie arbeitet in einer Praxis."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-08",
+      "type": "choice",
+      "prompt": {
+        "tr": "“Kafede çalışmıyorum.” Hangisi doğru?",
+        "en": "Which says I do not work in the café?",
+        "de": "Welcher Satz verneint den Arbeitsort Café?"
+      },
+      "answer": "Ich arbeite nicht im Café.",
+      "feedback": {
+        "tr": "Yer ifadesi önünde nicht kullanılır.",
+        "en": "Use nicht before the place phrase.",
+        "de": "nicht steht vor der Ortsangabe."
+      },
+      "errorTag": "nicht",
+      "options": [
+        "Ich arbeite nicht im Café.",
+        "Ich arbeite kein im Café.",
+        "Ich bin keine Café."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-09",
+      "type": "order",
+      "prompt": {
+        "tr": "“Burada mı çalışıyorsunuz?” Soru oluşturun.",
+        "en": "Build: Do you work here?",
+        "de": "Bilden Sie die Ja/Nein-Frage."
+      },
+      "answer": "Arbeiten Sie hier?",
+      "feedback": {
+        "tr": "Fiil başında, Sie sonra.",
+        "en": "Verb first, then Sie.",
+        "de": "Verb zuerst, dann Sie."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "hier?",
+        "Arbeiten",
+        "Sie"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-10",
+      "type": "choice",
+      "prompt": {
+        "tr": "Resmî bir iş görüşmesinde “yeniyim” nasıl denir?",
+        "en": "How do you say you are new in a formal meeting?",
+        "de": "Wie sagen Sie, dass Sie neu sind?"
+      },
+      "answer": "Ich bin neu.",
+      "feedback": {
+        "tr": "neu sıfat; sein kullanılır.",
+        "en": "neu is an adjective; use sein.",
+        "de": "neu ist ein Adjektiv; dazu sein."
+      },
+      "errorTag": "first-day",
+      "options": [
+        "Ich bin neu.",
+        "Ich habe neu.",
+        "Ich arbeite als neu."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "Ali hangi işi yapıyor?",
+        "en": "What does Ali do for work?",
+        "de": "Was ist Ali von Beruf?"
+      },
+      "answer": "Koch",
+      "feedback": {
+        "tr": "Kayıt Ali arbeitet als Koch diyor.",
+        "en": "The audio says Ali arbeitet als Koch.",
+        "de": "Im Audio: Ali arbeitet als Koch."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Verkäufer",
+        "Koch",
+        "Fahrer"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "test-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "Jana’nın eşi okula nasıl gidiyor?",
+        "en": "How does Jana’s husband get to school?",
+        "de": "Wie fährt Janas Mann zur Schule?"
+      },
+      "answer": "mit dem Fahrrad",
+      "feedback": {
+        "tr": "Kayıtta fährt mit dem Fahrrad zur Schule geçer.",
+        "en": "The audio says fährt mit dem Fahrrad zur Schule.",
+        "de": "Im Text steht fährt mit dem Fahrrad zur Schule."
+      },
+      "errorTag": "listening",
+      "options": [
+        "mit dem Auto",
+        "mit dem Bus",
+        "mit dem Fahrrad"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "test-13",
+      "type": "choice",
+      "prompt": {
+        "tr": "D03 kaydındaki Nina’nın iş yeri nedir?",
+        "en": "Where does Nina in D03 work?",
+        "de": "Wo arbeitet Nina im Text D03?"
+      },
+      "answer": "im Büro",
+      "feedback": {
+        "tr": "D03 Nina arbeitet im Büro der.",
+        "en": "D03 says Nina arbeitet im Büro.",
+        "de": "D03: Nina arbeitet im Büro."
+      },
+      "errorTag": "listening",
+      "options": [
+        "im Büro",
+        "an der Kasse",
+        "in einer Praxis"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "test-14",
+      "type": "choice",
+      "prompt": {
+        "tr": "İlk iş günü konuşmasında Nina nerede çalışıyor?",
+        "en": "Where does Nina work in the first-day dialogue?",
+        "de": "Wo arbeitet Nina im Gespräch am ersten Arbeitstag?"
+      },
+      "answer": "an der Rezeption",
+      "feedback": {
+        "tr": "Nina ich arbeite an der Rezeption der.",
+        "en": "Nina says ich arbeite an der Rezeption.",
+        "de": "Nina sagt: ich arbeite an der Rezeption."
+      },
+      "errorTag": "listening",
+      "options": [
+        "im Café",
+        "an der Rezeption",
+        "in der IT"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "test-15",
+      "type": "choice",
+      "prompt": {
+        "tr": "Fatih’in okuduğu ilanda çalışma ne zaman başlıyor?",
+        "en": "When does work start in Fatih’s advertisement?",
+        "de": "Wann beginnt die Arbeit laut Fatihs Anzeige?"
+      },
+      "answer": "ab neun Uhr",
+      "feedback": {
+        "tr": "İlanda ab neun Uhr yazıyor.",
+        "en": "The ad says ab neun Uhr.",
+        "de": "In der Anzeige steht ab neun Uhr."
+      },
+      "errorTag": "listening",
+      "options": [
+        "ab acht Uhr",
+        "ab neun Uhr",
+        "ab zehn Uhr"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    },
+    {
+      "id": "test-16",
+      "type": "choice",
+      "prompt": {
+        "tr": "“İş arıyorum.” Hangisi doğru?",
+        "en": "Which means I am looking for a job?",
+        "de": "Welcher Satz drückt Arbeitssuche aus?"
+      },
+      "answer": "Ich suche einen Job.",
+      "feedback": {
+        "tr": "suchen + einen Job iş aramak demektir.",
+        "en": "suchen + einen Job means looking for a job.",
+        "de": "suchen + einen Job bedeutet Arbeitssuche."
+      },
+      "errorTag": "job-search",
+      "options": [
+        "Ich arbeite als Job.",
+        "Ich bin ein Job.",
+        "Ich suche einen Job."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "short",
+          "prompt": {
+            "tr": "Sie arbeitet … Lehrerin. (Öğretmen olarak.)",
+            "en": "Complete: Sie arbeitet … Lehrerin.",
+            "de": "Ergänzen Sie: Sie arbeitet … Lehrerin."
+          },
+          "answer": [
+            "als"
+          ],
+          "feedback": {
+            "tr": "arbeiten als + meslek.",
+            "en": "arbeiten als + occupation.",
+            "de": "arbeiten als + Beruf."
+          },
+          "errorTag": "arbeiten-als"
+        },
+        {
+          "id": "r1-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Dişil biçim: Koch → ?",
+            "en": "Feminine form of Koch?",
+            "de": "Weibliche Form: Koch → ?"
+          },
+          "answer": "Köchin",
+          "feedback": {
+            "tr": "Koch → Köchin, ünlü değişir.",
+            "en": "Koch → Köchin, vowel change.",
+            "de": "Koch → Köchin, mit Umlaut."
+          },
+          "errorTag": "feminine",
+          "options": [
+            "Köche",
+            "Köchin",
+            "Kochin"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r1-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Wo arbeiten Sie? sorusuna uygun cevap?",
+            "en": "Which answers Wo arbeiten Sie?",
+            "de": "Welche Antwort passt zu Wo arbeiten Sie?"
+          },
+          "answer": "Ich arbeite im Café.",
+          "feedback": {
+            "tr": "Wo? → yer.",
+            "en": "Wo? asks for place.",
+            "de": "Wo? fragt nach dem Ort."
+          },
+          "errorTag": "workplace",
+          "options": [
+            "Ich arbeite im Café.",
+            "Ich bin Nina.",
+            "Ich spreche Deutsch."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Bir kadın doktor değil. Hangisi doğru?",
+            "en": "A woman is not a doctor. Which fits?",
+            "de": "Eine Frau ist nicht Ärztin von Beruf. Welcher Satz passt?"
+          },
+          "answer": "Sie ist keine Ärztin.",
+          "feedback": {
+            "tr": "Dişil isim: keine Ärztin.",
+            "en": "Feminine noun: keine Ärztin.",
+            "de": "Feminin: keine Ärztin."
+          },
+          "errorTag": "kein",
+          "options": [
+            "Sie ist kein Ärztin.",
+            "Sie ist keine Ärztin.",
+            "Sie arbeitet kein Arzt."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r3-02",
+          "type": "order",
+          "prompt": {
+            "tr": "Büroda çalışmıyorum. Cümleyi oluşturun.",
+            "en": "Build: I do not work in the office.",
+            "de": "Bilden Sie den Negativsatz."
+          },
+          "answer": "Ich arbeite nicht im Büro.",
+          "feedback": {
+            "tr": "nicht im Büro yer olumsuzlamasıdır.",
+            "en": "nicht im Büro negates the workplace.",
+            "de": "nicht im Büro verneint den Arbeitsort."
+          },
+          "errorTag": "nicht",
+          "options": [
+            "im",
+            "arbeite",
+            "Ich",
+            "Büro.",
+            "nicht"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "r3-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nina toplantının saat kaçta başladığını söylüyor?",
+            "en": "What time does Nina say the meeting starts?",
+            "de": "Wann beginnt die Besprechung laut Nina?"
+          },
+          "answer": "um zehn Uhr",
+          "feedback": {
+            "tr": "Kayıtta um zehn Uhr denir.",
+            "en": "The recording says um zehn Uhr.",
+            "de": "Im Hörtext heißt es um zehn Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "um zehn Uhr",
+            "um acht Uhr",
+            "um neun Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "order",
+          "prompt": {
+            "tr": "Resmî soru: Nerede çalışıyorsunuz?",
+            "en": "Build the formal workplace question.",
+            "de": "Bilden Sie die höfliche Frage."
+          },
+          "answer": "Wo arbeiten Sie?",
+          "feedback": {
+            "tr": "Wo + arbeiten + Sie.",
+            "en": "Wo + verb + Sie.",
+            "de": "Wo + Verb + Sie."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "Sie?",
+            "arbeiten",
+            "Wo"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r7-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Bir iş arıyorum: Ich … einen Job.",
+            "en": "I am looking for a job: Ich … einen Job.",
+            "de": "Ergänzen Sie: Ich … einen Job."
+          },
+          "answer": [
+            "suche"
+          ],
+          "feedback": {
+            "tr": "suchen, ich suche.",
+            "en": "suchen → ich suche.",
+            "de": "suchen → ich suche."
+          },
+          "errorTag": "job-search"
+        },
+        {
+          "id": "r7-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fatih ilanı okuduktan sonra neyi soruyor?",
+            "en": "What does Fatih ask after reading the ad?",
+            "de": "Was erfragt Fatih nach dem Lesen der Anzeige?"
+          },
+          "answer": "den Vorstellungstermin",
+          "feedback": {
+            "tr": "Kayıt Vorstellungstermin’i belirtir.",
+            "en": "The recording names the interview appointment.",
+            "de": "Im Hörtext steht Vorstellungstermin."
+          },
+          "errorTag": "listening",
+          "options": [
+            "die Adresse",
+            "den Vorstellungstermin",
+            "den Lohn"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        }
+      ]
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "Meslek isimleri ve -in",
+      "en": "Job titles and -in",
+      "de": "Berufsbezeichnungen und -in"
+    },
+    {
+      "tr": "sein ve arbeiten als; Wo? sorusu",
+      "en": "sein and arbeiten als; Wo? questions",
+      "de": "sein und arbeiten als; Wo-Frage"
+    },
+    {
+      "tr": "nicht / kein / keine",
+      "en": "nicht / kein / keine",
+      "de": "nicht / kein / keine"
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "comm": "l04",
+    "d04": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-06-progress",
+    "AP-V16-A1-U06-COMM-response",
+    "AP-V16-A1-U06-COMM-objective"
+  ],
+  "turkishReadings": {
+    "der Koch / die Köche": "dea ko(ch₂) / di kö(ch₁)e",
+    "die Köchin / die Köchinnen": "di kö(ch₁)in / di kö(ch₁)inen",
+    "der Lehrer / die Lehrer": "dea leera / di leera",
+    "arbeiten": "arbayten",
+    "als": "als",
+    "der Fahrer / die Fahrer": "dea faara / di faara",
+    "das Restaurant / die Restaurants": "das restoraan / di restoraans",
+    "die Schicht / die Schichten": "di şi(ch₁)t / di şi(ch₁)ten",
+    "die Kasse / die Kassen": "di kase / di kasen",
+    "Ich arbeite als Koch.": "i(ch₁) arbayte als ko(ch₂).",
+    "der Arzt / die Ärzte": "dea aatst / di eertse",
+    "die Ärztin / die Ärztinnen": "di eertstin / di eertstinen",
+    "die Lehrerin / die Lehrerinnen": "di leererin / di leererinen",
+    "die Verkäuferin / die Verkäuferinnen": "di ferkoyferin / di ferkoyferinen",
+    "kein": "kayn",
+    "keine": "kayne",
+    "die Praxis / die Praxen": "di praksis / di praksen",
+    "die Schule / die Schulen": "di şuule / di şuulen",
+    "der Mann / die Männer": "dea man / di mena",
+    "Ich bin Lehrerin.": "i(ch₁) bin leererin.",
+    "das Büro / die Büros": "das büro / di büroos",
+    "das Geschäft / die Geschäfte": "das geşeft / di geşefte",
+    "das Café / die Cafés": "das kafee / di kafees",
+    "wo": "voo",
+    "Sie": "zii",
+    "im": "im",
+    "der Beruf / die Berufe": "dea beruuf / di beruufe",
+    "die Antwort / die Antworten": "di antvort / di antvorten",
+    "Ich arbeite im Büro.": "i(ch₁) arbayte im büro.",
+    "neu": "noy",
+    "hier": "hiia",
+    "die IT": "di ii tee",
+    "der Besprechungsraum / die Besprechungsräume": "dea beşpre(ch₁)ungsraum / di beşpre(ch₁)ungsroyme",
+    "Vielen Dank": "fiilen dank",
+    "der Stock / die Stockwerke": "dea ştok / di ştokverke",
+    "die Rezeption / die Rezeptionen": "di retseptsi on / di retseptsi onen",
+    "die Besprechung / die Besprechungen": "di beşpre(ch₁)ung / di beşpre(ch₁)ungen",
+    "die Minute / die Minuten": "di minuute / di minuuten",
+    "Guten Tag, ich bin neu.": "guuten taak, i(ch₁) bin noy.",
+    "der Job / die Jobs": "dea cop / di cops",
+    "suchen": "zuu(ch₂)en",
+    "die Stellenanzeige / die Stellenanzeigen": "di ştelenantsayge / di ştelenantsaygen",
+    "nicht": "ni(ch₁)t",
+    "die Arbeitszeit / die Arbeitszeiten": "di arbaytstsayt / di arbaytstsayten",
+    "ab": "ap",
+    "der Vorstellungstermin / die Vorstellungstermine": "dea foaştelungstermin / di foaştelungstermine",
+    "Ich suche einen Job.": "i(ch₁) zuu(ch₂)e aynen cop."
+  },
+  "project": {
+    "title": {
+      "tr": "İlk iş günü tanışması",
+      "en": "First-day introduction",
+      "de": "Vorstellung am ersten Arbeitstag"
+    },
+    "prompt": {
+      "tr": "Kurgusal iki kişinin sekiz repliklik bir Almanca diyalogunu yazın. Selamlaşın; meslek, iş yeri ve yeni olup olmadığınızı sorun; bir yanlış bilgiyi nicht veya kein/keine ile düzeltin; yer sorun ve teşekkür edin. Sie hitabını kullanın. Gerçek kişisel bilgi girmeyin.",
+      "en": "Write an eight-turn German dialogue between two fictional people. Greet, ask about job and workplace and being new, correct one detail with nicht or kein/keine, ask a location and thank them. Use Sie. Do not enter real personal data.",
+      "de": "Schreiben Sie acht Redebeiträge zweier erfundener Personen. Begrüßen Sie sich, fragen Sie nach Beruf, Arbeitsort und dem ersten Tag, korrigieren Sie eine Angabe mit nicht oder kein/keine, fragen Sie nach einem Ort und danken Sie. Verwenden Sie Sie und keine echten persönlichen Daten."
+    },
+    "model": "A: Guten Tag! Sind Sie neu?\nB: Ja, heute ist mein erster Tag.\nA: Was machen Sie beruflich?\nB: Ich arbeite als Verkäuferin.\nA: Arbeiten Sie im Büro?\nB: Nein, ich arbeite nicht im Büro. Ich arbeite im Geschäft. Wo ist der Besprechungsraum?\nA: Im ersten Stock.\nB: Vielen Dank!\n",
+    "criteria": [
+      {
+        "tr": "Sie ile kibar bir selam ve soru kullandım.",
+        "en": "I used a polite greeting and question with Sie.",
+        "de": "Ich habe höflich mit Sie begrüßt und gefragt."
+      },
+      {
+        "tr": "Meslek ve iş yerini doğru ayırdım.",
+        "en": "I distinguished job and workplace correctly.",
+        "de": "Ich habe Beruf und Arbeitsort korrekt unterschieden."
+      },
+      {
+        "tr": "Olumsuz cümleyi doğru kurdum.",
+        "en": "I formed a correct negative sentence.",
+        "de": "Ich habe eine korrekte Verneinung gebildet."
+      },
+      {
+        "tr": "Bir yer sordum ve teşekkür ettim.",
+        "en": "I asked for a location and thanked the person.",
+        "de": "Ich habe nach einem Ort gefragt und gedankt."
+      }
+    ]
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "source_commit": "1fe318147d98da650bd73b2b147a3466899e76f8",
+  "unit_id": "A1-06",
+  "content_sha256": "6ac829aea2d2cd6b103e2cac802dd78f6cba00dec594513758f32800c3fc3863",
+  "document_sha256": "82dedac6e234e7cd236860406ce073071db3203568560bfa83f00641904441e8",
+  "source_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "0f66cc49d360d69899ed5aeb3cd28a79c8b5bbc37a9e5bba3272d6a06343a775"
+    },
+    {
+      "path": "BRAND-IDENTITY.md",
+      "sha256": "0bfbd6c6565b4d97075c96c76893a7b05a6dc20f456d99d57b5188a1a6ece207"
+    },
+    {
+      "path": "BRAND-PRODUCTION-GUARD.md",
+      "sha256": "a40099b4c6431a18d196d2f7865656a7e0bb73d6295b8ae63ad42feb2bed5ab9"
+    },
+    {
+      "path": "almanca/tools/build.mjs",
+      "sha256": "f699791c17548984ae87a313f99557b757f1d6125c1e7178756bb197f02579c6"
+    },
+    {
+      "path": "almanca/tools/verify.mjs",
+      "sha256": "e78e6245c09118d122325a39248beffa7c7fc3cb7842f9e8774f9845034450ab"
+    },
+    {
+      "path": "almanca/tools/browser-test.mjs",
+      "sha256": "82236e7e5866c62ec446164e6ab726ab35bb2515e360ad5522ce2cb189425bfd"
+    },
+    {
+      "path": "almanca/reference/schema.mjs",
+      "sha256": "f66225a4b2101907b3d451d19f4d9ebfbeb5d16d0e0ed17b7721a844fee6db04"
+    },
+    {
+      "path": "almanca/reference/README.md",
+      "sha256": "5ca81a1a8cda2159d0c2483821d79d6b954c2226f2c7725ce48095c2e974b3c1"
+    },
+    {
+      "path": "almanca/reference/render.mjs",
+      "sha256": "b51eea47cae700c230793a436745a62a12b18331ed77a8d6ccda4860e64d95a8"
+    },
+    {
+      "path": "almanca/reference/pronunciation-guide.mjs",
+      "sha256": "2a1d1aeb331cff0f9d0f94395b3740bb895060ec74e3c5245688496455d0e0bf"
+    },
+    {
+      "path": "almanca/reference/assessment.mjs",
+      "sha256": "e3401aa93faefc0b70c11fc6714031d6357095c42212a351272cd57f9f77cbe2"
+    },
+    {
+      "path": "almanca/tools/catalog.mjs",
+      "sha256": "5d2e47ea3dda18a1d89781e5c2859cbb34c2ef00da7eecb23b42afb32704621d"
+    },
+    {
+      "path": "almanca/content.mjs",
+      "sha256": "16ca80f2308cb677b46707bf4d42a1c42b65ff0ed0e4bc875497d3c0c3b700fd"
+    },
+    {
+      "path": "almanca-akademisi-demo/dinleme-v15-kaynak.json",
+      "sha256": "80aaf63b71d7d3769ec91c490b1ad376733afeda0143f50a8cf35302b110526b"
+    },
+    {
+      "path": "almanca-akademisi-demo/dinleme-v17-kalite.json",
+      "sha256": "c766059011ca4e13521bede098b63055b830854fd10018cf7bef1b8af47936a2"
+    },
+    {
+      "path": "almanca-akademisi-demo/MP3_SHA256.json",
+      "sha256": "c25a4b4a8093b8550e89f692e96ac7a137de389209f1b630dd2d9bdcc07df28a"
+    },
+    {
+      "path": "scripts/tests/academy/catalog.json",
+      "sha256": "3eb8038a7f572c87e7b75e1182e3e74aa9a59d5cb03f3cf5d06a2a330ded0a56"
+    },
+    {
+      "path": "scripts/validate-brand-lock.js",
+      "sha256": "be9f741f7d3a90fe9a018bc63f9e390dbcc420f57bf55abeb3f56fe5381257fb"
+    },
+    {
+      "path": "scripts/validate-academy-demo.mjs",
+      "sha256": "f083513d49cda7749555feab2337a0f13905622fa8385e64c234aff65e80c120"
+    },
+    {
+      "path": "almanca-akademisi-demo/qa-v17.mjs",
+      "sha256": "f95271fee62d41a35c2936e8fabb8e106f1359cac83693e7c97a4f9cf92d6fa1"
+    },
+    {
+      "path": "almanca/reference/reference.css",
+      "sha256": "d377a3956012fb960ea9544972065d0fffedaf033d39f806c84f920e538e7eda"
+    },
+    {
+      "path": "almanca/reference/runtime.mjs",
+      "sha256": "c4166b62e262a774b4fd58a28f51f4c0f4c0468f2692b63d7b89c23e068c06fe"
+    },
+    {
+      "path": "almanca/academy.css",
+      "sha256": "a4e004c95fe8c8645aec3c959c85995e41ba48677d743b0f2c0b07e2b5e30169"
+    },
+    {
+      "path": "almanca/academy.mjs",
+      "sha256": "babc0d963f2108bddba11c5a0fd02969d374741d95254a1ec550ef29f197863e"
+    },
+    {
+      "path": "assets/style.css",
+      "sha256": "e20fce5f5fd9bd899590145b0c3a6ebf25b10853ddc67b9b47709a02182df763"
+    },
+    {
+      "path": "assets/fonts/news-v4/fonts.css",
+      "sha256": "9bdaf5c098d06efc7019301c98155516511314fe707d85c62343d99e3e98a080"
+    },
+    {
+      "path": "assets/js/analytics-consent.js",
+      "sha256": "f0e55b6d1fb5a64e584445f1b546e97594efacae12ac2570a0b5cbe12c75a393"
+    },
+    {
+      "path": "assets/font-rendering.css",
+      "sha256": "8919b8d01802ff481bd38bac713b3ac183fd58f4dc078932b28d6410364287db"
+    },
+    {
+      "path": "assets/site-shell.css",
+      "sha256": "4bd5e751ce2d3e2bfea8e4d9ee5cc6a18130d78f7acb073fdac852d7b020244e"
+    },
+    {
+      "path": "assets/v42-unified.css",
+      "sha256": "fc8299bee973603101caeb325ef6e2cdcc98df9253a5c7ab428263d9d4539e7c"
+    },
+    {
+      "path": "assets/i18n.css",
+      "sha256": "07560a1f8fa45b3d20b02bc00d4d3bb940fb0ce2917b4d9ce68823e1b0df4ab3"
+    },
+    {
+      "path": "assets/js/i18n-core.js",
+      "sha256": "195bca36ad2afe30bf91ae1ecf2fa4534dd5de965fffd76762ada4a1e8a37fac"
+    },
+    {
+      "path": "assets/js/i18n-ui.js",
+      "sha256": "bbea0db0c85821211fb4cfd711e0a707da8d6898d0cd12be2d83f1cabef60622"
+    },
+    {
+      "path": "assets/js/share.js",
+      "sha256": "6dc37a4896b9cc2d8fd28272aaf93a7180421dbc02eb476c6c312dbfbb854380"
+    },
+    {
+      "path": "assets/brand/almanya-pusulasi-logo.png",
+      "sha256": "49c201c57345b3249f95d008e52a909d39aae97a114615a43f9e4ebb164e49d8"
+    },
+    {
+      "path": "assets/brand/almanya-pusulasi-logo-64.png",
+      "sha256": "011b06de40b1d8ba707d07938b3e15686d8815be98a02469a4654afd4b7d6958"
+    },
+    {
+      "path": "assets/fonts/news-v4/inter-latin-ext.woff2",
+      "sha256": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956"
+    },
+    {
+      "path": "assets/fonts/news-v4/inter-latin.woff2",
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+    },
+    {
+      "path": "assets/fonts/news-v4/source-sans-3-latin-ext.woff2",
+      "sha256": "a85a7459bdb3cdc1136751e151a506bae653fc29ada3ca86237477df6f1b59e6"
+    },
+    {
+      "path": "assets/fonts/news-v4/source-sans-3-latin.woff2",
+      "sha256": "19143dca075972bc84e3fd9eab7416dd40cc565dccb2435a044bdfabe060c7d5"
+    },
+    {
+      "path": "favicon.ico",
+      "sha256": "18c4eef77b201679845ca9602a8af7c6c0fc4baba0734f57d23adf47dd372284"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio_v14/A1-U06-COMM.mp3",
+      "sha256": "d3b3cd47c2e18eee8ee005e4bd5e0914cdbc8ab170b07609ae5666d33ac59835"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A1-U06-D01.mp3",
+      "sha256": "77a8080b57434411f4048d8f71f0ff6c43754592bc7eafd8432d03564a1ea6bc"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A1-U06-D02.mp3",
+      "sha256": "e8fa4d096d0fae8d56fae577aa48429ea8c102a61ffdb46acc89e723fb705773"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A1-U06-D03.mp3",
+      "sha256": "e1b7161840cb5f784c484e913d437fb3d7bf08f45c8d01acfc10cceede6a82c4"
+    },
+    {
+      "path": "almanca-akademisi-demo/audio/A1-U06-D04.mp3",
+      "sha256": "061e7c3e2207fec51b287b0dafaffda2025be63f1dc86dcbeafbd094521b3588"
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "sha256": "a1364fdc7f618072f4500d9d81c6524ab23395f88247e2b6eec997d01a9877b6"
+    },
+    {
+      "path": "assets/brand/almanya-pusulasi-logo-256.png",
+      "sha256": "0fb1af299079e35f1d52ce196bd7e96d7bb7c7694f69469ebb82b437e2ef3692"
+    },
+    {
+      "path": "scripts/generate-social-preview.py",
+      "sha256": "d0115a6b241580d401f866723e9704df858a48a0413b1bf543d9448b5e8d3d53"
+    },
+    {
+      "path": "scripts/render-social-card.py",
+      "sha256": "3669153cd2d185ea526aa3aa73f0e0863418dda1746e16c341a9b63cd68b9a37"
+    },
+    {
+      "path": ".github/workflows/deploy-cloudflare.yml",
+      "sha256": "53912f98939693749426004e8db9d1d048e02f4c3c48a698c94e48691c421a51"
+    },
+    {
+      "path": ".github/workflows/deploy-pages.yml",
+      "sha256": "a32ee56b86da43690342513ef268ac43bf2042f471526a03b4af3e80e515d742"
+    }
+  ],
+  "fixture_catalog_sha256": "5a9879bbc6010aee9888d892f29874ebdbc208f3353f97cbc24cdb56c86766d4",
+  "fixture_document_sha256": "198482f19f846da95215e016dff0d2902f968fb07d4e5ff9c5e21c845bbf09ff",
+  "generated_files": [
+    {
+      "path": "almanca/a1/index.html",
+      "sha256": "2f64af9d8269ad97b256c185ff3f6ac75a08a4c5a131bab61f4b470a077e7954"
+    },
+    {
+      "path": "almanca/a1/unite-06-meslekler-ve-calisma-hayati/index.html",
+      "sha256": "636fb72f9edc848a3026575c61a9c047e8928bbd049de09666e928870892aff4"
+    },
+    {
+      "path": "almanca/catalog-runtime.mjs",
+      "sha256": "ce173d48d2d91c232dc61c32d491a836a4cac2278712b2484b500afef8da4513"
+    },
+    {
+      "path": "almanca/index.html",
+      "sha256": "8166c4d67fcbef23574a21e25c42b3041599257b3218d8d80590f7e4441ac78e"
+    },
+    {
+      "path": "almanca/telaffuz/index.html",
+      "sha256": "667c6a7655d0fc01c4a06d9afc6f1fc3f8ae3c7f7ab1a3a5ca8e4cbf1b8ecf09"
+    },
+    {
+      "path": "de/almanca/a1/index.html",
+      "sha256": "e6df778856c21e640e4b540127894ae8f4098f2086f136818fd4142cea6e37fe"
+    },
+    {
+      "path": "de/almanca/a1/unite-06-meslekler-ve-calisma-hayati/index.html",
+      "sha256": "5d25c18b72c9e35a69009227153aaad74c5b3cef4df939a20f42b5b82dfc0da6"
+    },
+    {
+      "path": "de/almanca/index.html",
+      "sha256": "22b84d962a6516ad60272e7babedb1d17e41390071ffbb17676bebbbdfa66bbe"
+    },
+    {
+      "path": "de/almanca/telaffuz/index.html",
+      "sha256": "d51100b84f614c12e3ee471fe69e97f257e175094684e743a7c6be3ec1b85bec"
+    },
+    {
+      "path": "en/almanca/a1/index.html",
+      "sha256": "27d2f8fbf3caca9ce9295904f46c6f20956f942c508a4a5394e01526bffa996c"
+    },
+    {
+      "path": "en/almanca/a1/unite-06-meslekler-ve-calisma-hayati/index.html",
+      "sha256": "a01a109bb101c824eb494db5bc437a31a464d5430e01842099eceebd050178e3"
+    },
+    {
+      "path": "en/almanca/index.html",
+      "sha256": "7844f0bad50d9f5752069ab6c2f97a0093d9229b889a0fac2d5336f09977c1bf"
+    },
+    {
+      "path": "en/almanca/telaffuz/index.html",
+      "sha256": "9af0681a830e3a35daa922129811d099f1d1fca71ad28d17df76be8d42bea5a3"
+    }
+  ],
+  "artifact_sha256": "ecd9d0b67738ac5b619b075d241f081f6742848d381284434e9e4cafb158486d"
+}
