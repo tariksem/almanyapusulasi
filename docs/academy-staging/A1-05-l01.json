@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 2,
+  "unitId": "A1-05",
+  "lesson": {
+    "id": "l01",
+    "title": {
+      "tr": "Aile üyeleri ve artikeller",
+      "en": "Family members and articles",
+      "de": "Familienmitglieder und Artikel"
+    },
+    "goal": {
+      "tr": "Aile üyelerini tanıyın, doğru artikeli seçin ve fotoğraftaki kişilerin yerini belirtin.",
+      "en": "Identify family members, choose the correct article and describe where people are in a photo.",
+      "de": "Benennen Sie Familienmitglieder, wählen Sie passende Artikel und beschreiben Sie Positionen auf einem Foto."
+    },
+    "minutes": 30,
+    "firstWin": "Das ist eine Familie.",
+    "firstWinMeaning": {
+      "tr": "Bu bir aile.",
+      "en": "This is a family.",
+      "de": "Eine Familie wird vorgestellt."
+    },
+    "recall": [
+      {
+        "tr": "Ünite 04: Kurgusal bir kişi için adını ve yaşadığı şehri söyleyin.",
+        "en": "Unit 04: State a fictional person's name and city of residence.",
+        "de": "Einheit 04: Nennen Sie den Namen und Wohnort einer erfundenen Person."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "familie",
+        "title": {
+          "tr": "Aile üyeleri",
+          "en": "Family members",
+          "de": "Familienmitglieder"
+        },
+        "goal": {
+          "tr": "Aile üyelerinin belirli artikellerini öğrenin.",
+          "en": "Learn definite articles for family members.",
+          "de": "Lernen Sie die bestimmten Artikel von Familienwörtern."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "tr": "die Mutter — anne",
+            "en": "die Mutter — mother",
+            "de": "die Mutter"
+          },
+          {
+            "tr": "der Vater — baba",
+            "en": "der Vater — father",
+            "de": "der Vater"
+          },
+          {
+            "tr": "die Schwester — kız kardeş",
+            "en": "die Schwester — sister",
+            "de": "die Schwester"
+          },
+          {
+            "tr": "der Bruder — erkek kardeş",
+            "en": "der Bruder — brother",
+            "de": "der Bruder"
+          },
+          {
+            "tr": "die Familie — aile",
+            "en": "die Familie — family",
+            "de": "die Familie"
+          }
+        ],
+        "example": "Das ist die Mutter.",
+        "exampleMeaning": {
+          "tr": "Bu anne.",
+          "en": "This is the mother.",
+          "de": "Die Mutter wird gezeigt."
+        },
+        "rule": {
+          "tr": "İsimleri der, die, das ile birlikte öğrenin: der Vater, die Mutter, die Familie.",
+          "en": "Learn nouns with der, die, das: der Vater, die Mutter, die Familie.",
+          "de": "Lernen Sie Nomen mit der, die, das: der Vater, die Mutter, die Familie."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l01-e01",
+          "l01-e02"
+        ]
+      },
+      {
+        "id": "artikel",
+        "title": {
+          "tr": "Bir kişiyi tanıtmak",
+          "en": "Introducing a person",
+          "de": "Eine Person vorstellen"
+        },
+        "goal": {
+          "tr": "Belirli ve belirsiz artikelleri ayırın.",
+          "en": "Distinguish definite and indefinite articles.",
+          "de": "Unterscheiden Sie bestimmte und unbestimmte Artikel."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "tr": "das Foto — fotoğraf",
+            "en": "das Foto — photo",
+            "de": "das Foto"
+          },
+          {
+            "tr": "die Eltern — anne ve baba",
+            "en": "die Eltern — parents",
+            "de": "die Eltern"
+          },
+          {
+            "tr": "das Kind — çocuk",
+            "en": "das Kind — child",
+            "de": "das Kind"
+          },
+          {
+            "tr": "die Person — kişi",
+            "en": "die Person — person",
+            "de": "die Person"
+          }
+        ],
+        "example": "Das ist ein Kind.",
+        "exampleMeaning": {
+          "tr": "Bu bir çocuk.",
+          "en": "This is a child.",
+          "de": "Ein Kind wird vorgestellt."
+        },
+        "rule": {
+          "tr": "Nominativ: der/das → ein, die → eine. Çoğulda die; belirsiz çoğulda artikel yoktur.",
+          "en": "Nominative: der/das → ein, die → eine. Plural uses die; indefinite plural has no article.",
+          "de": "Nominativ: der/das → ein, die → eine. Plural: die; unbestimmter Plural ohne Artikel."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l01-e03",
+          "l01-e04"
+        ]
+      },
+      {
+        "id": "foto",
+        "title": {
+          "tr": "Aile fotoğrafını dinleyin",
+          "en": "Listen to the family photo description",
+          "de": "Ein Familienfoto hören"
+        },
+        "goal": {
+          "tr": "Fotoğrafta kişilerin yerini ve görünmeyen kişiyi belirleyin.",
+          "en": "Identify positions and who is absent from the photo.",
+          "de": "Erkennen Sie Positionen und die fehlende Person."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "tr": "links — solda",
+            "en": "links — on the left",
+            "de": "links"
+          },
+          {
+            "tr": "rechts — sağda",
+            "en": "rechts — on the right",
+            "de": "rechts"
+          },
+          {
+            "tr": "in der Mitte — ortada",
+            "en": "in der Mitte — in the middle",
+            "de": "in der Mitte"
+          },
+          {
+            "tr": "zeigen — göstermek",
+            "en": "zeigen — show",
+            "de": "zeigen"
+          }
+        ],
+        "example": "Der Vater steht rechts.",
+        "exampleMeaning": {
+          "tr": "Baba sağda duruyor.",
+          "en": "The father is standing on the right.",
+          "de": "Die Position des Vaters ist rechts."
+        },
+        "rule": {
+          "tr": "links, rechts ve in der Mitte yer belirtir. Önce konum kelimelerini, sonra aile üyelerini dinleyin.",
+          "en": "links, rechts and in der Mitte describe positions. Listen for position words, then family members.",
+          "de": "links, rechts und in der Mitte bezeichnen Positionen. Hören Sie zuerst auf Ortsangaben, dann auf Familienwörter."
+        },
+        "audioIds": [
+          "old-d01"
+        ],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l01-e05",
+          "l01-e06",
+          "l01-e07",
+          "l01-e08"
+        ]
+      }
+    ],
+    "pattern": [
+      [
+        "Wer ist das?",
+        "Das ist die Mutter."
+      ],
+      [
+        "Was ist das?",
+        "Das ist ein Foto."
+      ],
+      [
+        "Wo steht der Vater?",
+        "Er steht rechts."
+      ]
+    ],
+    "explanation": {
+      "tr": "Belirli kişi veya nesne için der/die/das; ilk kez tanıttığınız kişi veya nesne için ein/eine kullanabilirsiniz.",
+      "en": "Use der/die/das for a specific person or object; ein/eine can introduce one for the first time.",
+      "de": "Für eine bestimmte Person oder Sache stehen der/die/das; beim ersten Vorstellen sind ein/eine möglich."
+    },
+    "why": {
+      "tr": "Fotoğraf veya aile tanıtımında kişileri kolayca ayırabilirsiniz.",
+      "en": "You can distinguish people when introducing a family or photo.",
+      "de": "So können Sie Personen auf einem Familienfoto unterscheiden."
+    },
+    "pitfalls": {
+      "tr": "das Kind → ein Kind, die Schwester → eine Schwester. Çoğul die Eltern için ein kullanılmaz.",
+      "en": "das Kind → ein Kind, die Schwester → eine Schwester. Do not use ein with plural die Eltern.",
+      "de": "das Kind → ein Kind, die Schwester → eine Schwester. Bei die Eltern steht kein ein."
+    },
+    "culture": {
+      "tr": "Aileler farklı yapılarda olabilir. Gerçek aile bilgileri yerine kurgusal fotoğraf kullanabilirsiniz.",
+      "en": "Families have different structures. Use a fictional photo instead of personal family information.",
+      "de": "Familien können unterschiedlich zusammengesetzt sein. Nutzen Sie ein erfundenes Foto statt privater Angaben."
+    },
+    "pronunciation": {
+      "words": [
+        "Mutter",
+        "Vater",
+        "Schwester"
+      ],
+      "audio": "old-d01",
+      "note": {
+        "tr": "D01'de Mutter, Vater, Schwester kelimelerini dinleyin: Vater başındaki v, f gibi; Schwester başındaki sch, ş gibi duyulur.",
+        "en": "Listen for Mutter, Vater and Schwester in D01: v in Vater sounds like f; sch in Schwester sounds like sh.",
+        "de": "Hören Sie Mutter, Vater und Schwester in D01: v in Vater klingt wie f, sch in Schwester wie [ʃ]."
+      }
+    },
+    "vocab": [
+      {
+        "de": "die Mutter",
+        "tr": "anne",
+        "en": "mother"
+      },
+      {
+        "de": "der Vater",
+        "tr": "baba",
+        "en": "father"
+      },
+      {
+        "de": "die Schwester",
+        "tr": "kız kardeş",
+        "en": "sister"
+      },
+      {
+        "de": "der Bruder",
+        "tr": "erkek kardeş",
+        "en": "brother"
+      },
+      {
+        "de": "die Familie",
+        "tr": "aile",
+        "en": "family"
+      },
+      {
+        "de": "das Foto",
+        "tr": "fotoğraf",
+        "en": "photo"
+      },
+      {
+        "de": "die Eltern",
+        "tr": "anne ve baba",
+        "en": "parents"
+      },
+      {
+        "de": "das Kind",
+        "tr": "çocuk",
+        "en": "child"
+      },
+      {
+        "de": "die Person",
+        "tr": "kişi",
+        "en": "person"
+      },
+      {
+        "de": "links",
+        "tr": "solda",
+        "en": "on the left"
+      },
+      {
+        "de": "rechts",
+        "tr": "sağda",
+        "en": "on the right"
+      },
+      {
+        "de": "in der Mitte",
+        "tr": "ortada",
+        "en": "in the middle"
+      },
+      {
+        "de": "zeigen",
+        "tr": "göstermek",
+        "en": "show"
+      }
+    ],
+    "checklist": [
+      {
+        "tr": "Aile sözcüklerini artikelleriyle söyledim.",
+        "en": "I said family words with their articles.",
+        "de": "Ich habe Familienwörter mit Artikel genannt."
+      },
+      {
+        "tr": "Fotoğraftaki kişilerin yerini belirledim.",
+        "en": "I identified people's positions in the photo.",
+        "de": "Ich habe die Positionen der Personen erkannt."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "l01-e01",
+        "type": "choice",
+        "prompt": {
+          "tr": "Bir kız kardeşten söz ederken hangi belirli artikel doğrudur?",
+          "en": "Which definite article is correct when referring to a sister?",
+          "de": "Welcher bestimmte Artikel passt zu „Schwester“?"
+        },
+        "options": [
+          "der Schwester",
+          "die Schwester",
+          "das Schwester"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "die Schwester",
+        "feedback": {
+          "tr": "Schwester dişildir: die Schwester.",
+          "en": "Schwester is feminine: die Schwester.",
+          "de": "Schwester ist feminin: die Schwester."
+        },
+        "errorTag": "article"
+      },
+      {
+        "id": "l01-e02",
+        "type": "choice",
+        "prompt": {
+          "tr": "Baba kelimesinin artikelli biçimi hangisi?",
+          "en": "Which form of father includes the correct article?",
+          "de": "Welches Wort für den männlichen Elternteil hat den richtigen Artikel?"
+        },
+        "options": [
+          "die Vater",
+          "das Vater",
+          "der Vater"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "der Vater",
+        "feedback": {
+          "tr": "Vater erildir: der Vater.",
+          "en": "Vater is masculine: der Vater.",
+          "de": "Vater ist maskulin: der Vater."
+        },
+        "errorTag": "article"
+      },
+      {
+        "id": "l01-e03",
+        "type": "short",
+        "prompt": {
+          "tr": "“Das ist … Foto.” Belirsiz artikeli yazın.",
+          "en": "Complete “Das ist … Foto.” Write the indefinite article.",
+          "de": "Ergänzen Sie „Das ist … Foto.“ mit dem unbestimmten Artikel."
+        },
+        "answer": [
+          "ein"
+        ],
+        "feedback": {
+          "tr": "Foto nötrdür: das Foto, ein Foto.",
+          "en": "Foto is neuter: das Foto, ein Foto.",
+          "de": "Foto ist neutral: das Foto, ein Foto."
+        },
+        "errorTag": "article"
+      },
+      {
+        "id": "l01-e04",
+        "type": "choice",
+        "prompt": {
+          "tr": "“Bu bir çocuk.” için doğru Almanca cümleyi seçin.",
+          "en": "Choose the correct German sentence for “This is a child.”",
+          "de": "Ein Kind wird zum ersten Mal vorgestellt. Welcher Satz ist richtig?"
+        },
+        "options": [
+          "Das ist eine Kind.",
+          "Das ist ein Kind.",
+          "Das ist einen Kind."
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Das ist ein Kind.",
+        "feedback": {
+          "tr": "Kind nötrdür. Belirsiz artikel ein kullanılır.",
+          "en": "Kind is neuter. Use the indefinite article ein.",
+          "de": "Kind ist neutral. Der unbestimmte Artikel lautet ein."
+        },
+        "errorTag": "article"
+      },
+      {
+        "id": "l01-e05",
+        "type": "choice",
+        "prompt": {
+          "tr": "Fotoğrafta sağda duran bir kişiyi tarif etmek için hangi konum sözcüğünü kullanırsınız?",
+          "en": "Which location word describes someone on the right of a photo?",
+          "de": "Welches Wort ist das Gegenteil von links?"
+        },
+        "options": [
+          "links",
+          "in der Mitte",
+          "rechts"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "rechts",
+        "feedback": {
+          "tr": "rechts sağda, links solda anlamına gelir.",
+          "en": "rechts means on the right; links means on the left.",
+          "de": "rechts ist das Gegenteil von links."
+        },
+        "errorTag": "location"
+      },
+      {
+        "id": "l01-e06",
+        "type": "choice",
+        "prompt": {
+          "tr": "D01: Lea'nın annesi fotoğrafta nerede?",
+          "en": "D01: Where is Lea's mother in the photo?",
+          "de": "D01: Wo steht Leas Mutter auf dem Foto?"
+        },
+        "options": [
+          "rechts",
+          "links",
+          "in der Mitte"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "links",
+        "feedback": {
+          "tr": "Kayıtta annesinin solda durduğu söylenir.",
+          "en": "The recording says her mother is on the left.",
+          "de": "In der Aufnahme steht die Mutter links."
+        },
+        "errorTag": "listening",
+        "audio": "old-d01"
+      },
+      {
+        "id": "l01-e07",
+        "type": "choice",
+        "prompt": {
+          "tr": "D01: Ortada kim duruyor?",
+          "en": "D01: Who is standing in the middle?",
+          "de": "D01: Wer steht in der Mitte?"
+        },
+        "options": [
+          "Lea",
+          "Tim",
+          "Leas Vater"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Tim",
+        "feedback": {
+          "tr": "Lea'nın erkek kardeşi Tim ortada durur.",
+          "en": "Lea's brother Tim stands in the middle.",
+          "de": "Leas Bruder Tim steht in der Mitte."
+        },
+        "errorTag": "listening",
+        "audio": "old-d01"
+      },
+      {
+        "id": "l01-e08",
+        "type": "choice",
+        "prompt": {
+          "tr": "D01: Fotoğrafta kim görünmüyor?",
+          "en": "D01: Who is not visible in the photo?",
+          "de": "D01: Wer ist auf dem Foto nicht zu sehen?"
+        },
+        "options": [
+          "Leas Mutter",
+          "Leas Bruder",
+          "Leas Schwester"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Leas Schwester",
+        "feedback": {
+          "tr": "Lea kız kardeşinin fotoğrafta görünmediğini söyler.",
+          "en": "Lea's sister is not visible in the photo.",
+          "de": "Leas Schwester ist auf dem Foto nicht zu sehen."
+        },
+        "errorTag": "listening",
+        "audio": "old-d01"
+      }
+    ],
+    "audio": [
+      "old-d01"
+    ],
+    "extra": [],
+    "integrationTask": {
+      "tr": "Kurgusal bir aile fotoğrafı çizip üç kişiyi artikelleriyle tanıtın; birinin yerini de belirtin.",
+      "en": "Sketch a fictional family photo, introduce three people with articles and describe one person's position.",
+      "de": "Zeichnen Sie ein erfundenes Familienfoto, stellen Sie drei Personen mit Artikel vor und nennen Sie eine Position."
+    }
+  },
+  "audio": {
+    "id": "old-d01",
+    "title": {
+      "tr": "Lea'nın aile fotoğrafı",
+      "en": "Lea's family photo",
+      "de": "Leas Familienfoto"
+    },
+    "src": "/almanca-akademisi-demo/audio/A1-U05-D01.mp3",
+    "seconds": 17.42,
+    "sha256": "2e0c55336ff984ad5a036e05b2174bd0b11e09a5b5cee0eb684416e7d2ff447c",
+    "de": "Lea zeigt ein Familienfoto. Ihre Mutter steht links und ihr Vater rechts. In der Mitte steht ihr Bruder Tim. Lea hat auch eine Schwester, aber sie ist auf diesem Foto nicht zu sehen.",
+    "tr": "Lea bir aile fotoğrafı gösteriyor. Annesi solda, babası sağda duruyor. Ortada erkek kardeşi Tim var. Lea'nın bir de kız kardeşi var ama o bu fotoğrafta görünmüyor.",
+    "en": "Lea shows a family photo. Her mother stands on the left and her father on the right. Her brother Tim stands in the middle. Lea also has a sister, but she cannot be seen in this photo.",
+    "original": true
+  },
+  "turkishReadings": {
+    "die Mutter": "dii muttır",
+    "der Vater": "deer faatır",
+    "die Schwester": "dii şvestır",
+    "der Bruder": "deer brudır",
+    "die Familie": "dii familiye",
+    "das Foto": "das footo",
+    "die Eltern": "dii eltın",
+    "das Kind": "das kint",
+    "die Person": "dii perzoon",
+    "links": "links",
+    "rechts": "re(ch₁)ts",
+    "in der Mitte": "in deer mite",
+    "zeigen": "tsaygın",
+    "Das ist eine Familie.": "das ist ayne familiye.",
+    "Mutter": "muttır",
+    "Vater": "faatır",
+    "Schwester": "şvestır"
+  }
+}

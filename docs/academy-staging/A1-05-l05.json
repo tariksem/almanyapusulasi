@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 2,
+  "unitId": "A1-05",
+  "lesson": {
+    "id": "l05",
+    "title": {
+      "tr": "Soy ağacı ve aile tanıtımı",
+      "en": "Family tree and introductions",
+      "de": "Stammbaum und Familienvorstellung"
+    },
+    "goal": {
+      "tr": "Aile üyelerini artikeller, çoğul ve iyelik sözcükleriyle tanıtın.",
+      "en": "Introduce family members using articles, plurals and possessives.",
+      "de": "Stellen Sie Familienmitglieder mit Artikeln, Plural und Possessivartikeln vor."
+    },
+    "minutes": 30,
+    "firstWin": "Das sind meine Eltern.",
+    "firstWinMeaning": {
+      "tr": "Bunlar anne babam.",
+      "en": "These are my parents.",
+      "de": "Die eigenen Eltern werden vorgestellt."
+    },
+    "recall": [
+      {
+        "tr": "Mein Vater, meine Mutter ve zwei Kinder ifadelerini sesli söyleyin.",
+        "en": "Say mein Vater, meine Mutter and zwei Kinder aloud.",
+        "de": "Sprechen Sie mein Vater, meine Mutter und zwei Kinder laut."
+      }
+    ],
+    "blocks": [
+      {
+        "id": "stammbaum",
+        "title": {
+          "tr": "Soy ağacını okuyun",
+          "en": "Read a family tree",
+          "de": "Einen Stammbaum lesen"
+        },
+        "goal": {
+          "tr": "Aile ilişkilerini adlandırın.",
+          "en": "Name family relationships.",
+          "de": "Benennen Sie Familienbeziehungen."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "de": "der Stammbaum",
+            "tr": "der Stammbaum — soy ağacı",
+            "en": "der Stammbaum — family tree"
+          },
+          {
+            "de": "die Eltern",
+            "tr": "die Eltern — anne baba",
+            "en": "die Eltern — parents"
+          },
+          {
+            "de": "die Großmutter",
+            "tr": "die Großmutter — büyükanne",
+            "en": "die Großmutter — grandmother"
+          },
+          {
+            "de": "das Kind",
+            "tr": "das Kind — çocuk",
+            "en": "das Kind — child"
+          },
+          {
+            "de": "die Kinder",
+            "tr": "die Kinder — çocuklar",
+            "en": "die Kinder — children"
+          }
+        ],
+        "example": "Das sind meine Eltern.",
+        "exampleMeaning": {
+          "tr": "Bunlar anne babam.",
+          "en": "These are my parents.",
+          "de": "Vorstellung der eigenen Eltern."
+        },
+        "rule": {
+          "tr": "Tek kişide ist, birden fazla kişide sind kullanılır.",
+          "en": "Use ist for one person and sind for several.",
+          "de": "Bei einer Person steht ist, bei mehreren sind."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l05-e01",
+          "l05-e03"
+        ]
+      },
+      {
+        "id": "familie-vorstellen",
+        "title": {
+          "tr": "Aileyi tanıtın",
+          "en": "Introduce a family",
+          "de": "Eine Familie vorstellen"
+        },
+        "goal": {
+          "tr": "Mein ve dein biçimlerini doğru seçin.",
+          "en": "Choose the correct forms of mein and dein.",
+          "de": "Wählen Sie die richtigen Formen von mein und dein."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "de": "mein Vater",
+            "tr": "mein Vater — babam",
+            "en": "mein Vater — my father"
+          },
+          {
+            "de": "meine Mutter",
+            "tr": "meine Mutter — annem",
+            "en": "meine Mutter — my mother"
+          },
+          {
+            "de": "meine Eltern",
+            "tr": "meine Eltern — anne babam",
+            "en": "meine Eltern — my parents"
+          },
+          {
+            "de": "deine Schwester",
+            "tr": "deine Schwester — kız kardeşin",
+            "en": "deine Schwester — your sister"
+          }
+        ],
+        "example": "Das ist mein Vater.",
+        "exampleMeaning": {
+          "tr": "Bu babam.",
+          "en": "This is my father.",
+          "de": "Vorstellung des eigenen Vaters."
+        },
+        "rule": {
+          "tr": "Nominativ: mein/dein + eril veya nötr; meine/deine + dişil veya çoğul.",
+          "en": "Nominative: mein/dein with masculine or neuter; meine/deine with feminine or plural.",
+          "de": "Nominativ: mein/dein bei Maskulinum und Neutrum; meine/deine bei Femininum und Plural."
+        },
+        "audioIds": [],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l05-e02",
+          "l05-e04",
+          "l05-e05"
+        ]
+      },
+      {
+        "id": "stammbaum-hoeren",
+        "title": {
+          "tr": "Sara'yı dinleyin",
+          "en": "Listen to Sara",
+          "de": "Sara zuhören"
+        },
+        "goal": {
+          "tr": "Kayıttan üç ayrıntıyı belirleyin.",
+          "en": "Identify three details from the recording.",
+          "de": "Erkennen Sie drei Details in der Aufnahme."
+        },
+        "minutes": 10,
+        "vocab": [
+          {
+            "de": "der Stammbaum",
+            "tr": "der Stammbaum — soy ağacı",
+            "en": "der Stammbaum — family tree"
+          },
+          {
+            "de": "die Eltern",
+            "tr": "die Eltern — anne baba",
+            "en": "die Eltern — parents"
+          },
+          {
+            "de": "die Großmutter",
+            "tr": "die Großmutter — büyükanne",
+            "en": "die Großmutter — grandmother"
+          },
+          {
+            "de": "die Kinder",
+            "tr": "die Kinder — çocuklar",
+            "en": "die Kinder — children"
+          }
+        ],
+        "example": "Sara zeichnet einen Stammbaum.",
+        "exampleMeaning": {
+          "tr": "Sara bir soy ağacı çiziyor.",
+          "en": "Sara draws a family tree.",
+          "de": "Sara zeichnet die Beziehungen ihrer Familie."
+        },
+        "rule": {
+          "tr": "İlk dinlemede konuyu, ikinci dinlemede sayıları ve kişileri belirleyin.",
+          "en": "Listen first for the topic, then for numbers and people.",
+          "de": "Hören Sie zuerst auf das Thema, dann auf Zahlen und Personen."
+        },
+        "audioIds": [
+          "old-d04"
+        ],
+        "extraIndices": [],
+        "exerciseIds": [
+          "l05-e06",
+          "l05-e07",
+          "l05-e08"
+        ]
+      }
+    ],
+    "pattern": [
+      [
+        "Das ist mein Vater.",
+        "Das ist meine Mutter."
+      ],
+      [
+        "Das ist ein Kind.",
+        "Das sind drei Kinder."
+      ],
+      [
+        "mein Vater",
+        "dein Vater"
+      ]
+    ],
+    "explanation": {
+      "tr": "Aileyi tanıtırken isimleri artikelleriyle öğrenin. Mein/dein biçimleri ismin cinsiyetine ve sayısına bağlıdır.",
+      "en": "Learn family nouns with their articles. Mein/dein forms depend on gender and number.",
+      "de": "Lernen Sie Familienwörter mit Artikel. Die Formen von mein/dein hängen von Genus und Numerus ab."
+    },
+    "why": {
+      "tr": "Bir fotoğraf veya soy ağacı üzerinden kısa bir aile tanıtımı yapabilirsiniz.",
+      "en": "You can introduce a family using a photo or family tree.",
+      "de": "Sie können eine Familie anhand eines Fotos oder Stammbaums vorstellen."
+    },
+    "pitfalls": {
+      "tr": "Meine Vater değil, mein Vater; Das ist zwei Kinder değil, Das sind zwei Kinder.",
+      "en": "Use mein Vater, not meine Vater; Das sind zwei Kinder, not Das ist zwei Kinder.",
+      "de": "Es heißt mein Vater, nicht meine Vater; Das sind zwei Kinder, nicht Das ist zwei Kinder."
+    },
+    "culture": {
+      "tr": "Alıştırmada gerçek aile bilgilerinizi paylaşmanız gerekmez; kurgusal bir aile kullanabilirsiniz.",
+      "en": "You need not share real family information; use a fictional family.",
+      "de": "Sie müssen keine echten Familiendaten teilen; eine erfundene Familie genügt."
+    },
+    "pronunciation": {
+      "words": [
+        "der Stammbaum",
+        "die Großmutter",
+        "die Kinder"
+      ],
+      "audio": "old-d04",
+      "note": {
+        "tr": "Stammbaum başındaki st, şt gibi; Großmutter içindeki ß, s gibi okunur.",
+        "en": "Initial st in Stammbaum sounds like sht; ß in Großmutter is voiceless s.",
+        "de": "St am Wortanfang in Stammbaum klingt wie [ʃt], ß in Großmutter wie [s]."
+      }
+    },
+    "vocab": [
+      {
+        "de": "der Stammbaum",
+        "tr": "soy ağacı",
+        "en": "family tree"
+      },
+      {
+        "de": "die Eltern",
+        "tr": "anne baba",
+        "en": "parents"
+      },
+      {
+        "de": "die Großmutter",
+        "tr": "büyükanne",
+        "en": "grandmother"
+      },
+      {
+        "de": "das Kind",
+        "tr": "çocuk",
+        "en": "child"
+      },
+      {
+        "de": "die Kinder",
+        "tr": "çocuklar",
+        "en": "children"
+      },
+      {
+        "de": "mein Vater",
+        "tr": "babam",
+        "en": "my father"
+      },
+      {
+        "de": "meine Mutter",
+        "tr": "annem",
+        "en": "my mother"
+      },
+      {
+        "de": "meine Eltern",
+        "tr": "anne babam",
+        "en": "my parents"
+      },
+      {
+        "de": "deine Schwester",
+        "tr": "kız kardeşin",
+        "en": "your sister"
+      },
+      {
+        "de": "Das sind meine Eltern.",
+        "tr": "Bunlar anne babam.",
+        "en": "These are my parents."
+      }
+    ],
+    "checklist": [
+      {
+        "tr": "Beş kişiyi doğru biçimlerle tanıttım.",
+        "en": "I introduced five people using correct forms.",
+        "de": "Ich habe fünf Personen mit passenden Formen vorgestellt."
+      },
+      {
+        "tr": "Üç dinleme sorusunu cevapladım.",
+        "en": "I answered three listening questions.",
+        "de": "Ich habe drei Hörfragen beantwortet."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "l05-e01",
+        "type": "choice",
+        "prompt": {
+          "tr": "Soy ağacını ifade eden kelime hangisi?",
+          "en": "Which word means family tree?",
+          "de": "Welches Wort bezeichnet eine Zeichnung der Verwandtschaft?"
+        },
+        "options": [
+          "der Tisch",
+          "der Stammbaum",
+          "das Land"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "der Stammbaum",
+        "feedback": {
+          "tr": "Stammbaum aile ilişkilerini gösterir.",
+          "en": "A Stammbaum shows family relationships.",
+          "de": "Ein Stammbaum zeigt Familienbeziehungen."
+        },
+        "errorTag": "vocabulary"
+      },
+      {
+        "id": "l05-e02",
+        "type": "choice",
+        "prompt": {
+          "tr": "Babam ifadesini seçin.",
+          "en": "Choose the expression for my father.",
+          "de": "Welche Form passt zu Vater, wenn ich von mir spreche?"
+        },
+        "options": [
+          "meine Vater",
+          "dein Vater",
+          "mein Vater"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "mein Vater",
+        "feedback": {
+          "tr": "Vater erildir: mein Vater.",
+          "en": "Vater is masculine: mein Vater.",
+          "de": "Vater ist maskulin: mein Vater."
+        },
+        "errorTag": "possessive"
+      },
+      {
+        "id": "l05-e03",
+        "type": "choice",
+        "prompt": {
+          "tr": "Anne babanızı tanıtın.",
+          "en": "Introduce your parents.",
+          "de": "Stellen Sie Ihre Eltern vor."
+        },
+        "options": [
+          "Das sind meine Eltern.",
+          "Das ist meine Eltern.",
+          "Das sind mein Eltern."
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Das sind meine Eltern.",
+        "feedback": {
+          "tr": "Çoğulda sind ve meine kullanılır.",
+          "en": "Use sind and meine in the plural.",
+          "de": "Im Plural stehen sind und meine."
+        },
+        "errorTag": "agreement"
+      },
+      {
+        "id": "l05-e04",
+        "type": "choice",
+        "prompt": {
+          "tr": "Bir kız kardeşin olduğunu söyle.",
+          "en": "Say you have one sister.",
+          "de": "Sagen Sie, dass Sie eine Schwester haben."
+        },
+        "options": [
+          "Ich bin eine Schwester.",
+          "Ich habe ein Schwester.",
+          "Ich habe eine Schwester."
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "Ich habe eine Schwester.",
+        "feedback": {
+          "tr": "haben ile sahiplik anlatılır; Schwester dişildir.",
+          "en": "haben expresses possession; Schwester is feminine.",
+          "de": "haben drückt Besitz aus; Schwester ist feminin."
+        },
+        "errorTag": "article"
+      },
+      {
+        "id": "l05-e05",
+        "type": "choice",
+        "prompt": {
+          "tr": "Karşındaki kişinin kız kardeşini belirt.",
+          "en": "Refer to the other person's sister.",
+          "de": "Welche Form passt zu Schwester, wenn du dein Gegenüber ansprichst?"
+        },
+        "options": [
+          "deine Schwester",
+          "dein Schwester",
+          "meine Schwester"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "deine Schwester",
+        "feedback": {
+          "tr": "Dişil isimle deine kullanılır.",
+          "en": "Use deine with feminine nouns.",
+          "de": "Bei femininen Nomen steht deine."
+        },
+        "errorTag": "possessive"
+      },
+      {
+        "id": "l05-e06",
+        "type": "choice",
+        "prompt": {
+          "tr": "D04: Sara ne çiziyor?",
+          "en": "D04: What does Sara draw?",
+          "de": "D04: Was zeichnet Sara?"
+        },
+        "options": [
+          "eine Karte",
+          "einen Stammbaum",
+          "ein Haus"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "einen Stammbaum",
+        "feedback": {
+          "tr": "Sara bir soy ağacı çiziyor.",
+          "en": "Sara draws a family tree.",
+          "de": "Sara zeichnet einen Stammbaum."
+        },
+        "errorTag": "listening",
+        "audio": "old-d04"
+      },
+      {
+        "id": "l05-e07",
+        "type": "choice",
+        "prompt": {
+          "tr": "D04: Kaç çocuk var?",
+          "en": "D04: How many children are there?",
+          "de": "D04: Wie viele Kinder gibt es?"
+        },
+        "options": [
+          "zwei",
+          "vier",
+          "drei"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "drei",
+        "feedback": {
+          "tr": "Kayıtta drei Kinder deniyor.",
+          "en": "The recording says drei Kinder.",
+          "de": "In der Aufnahme heißt es drei Kinder."
+        },
+        "errorTag": "listening",
+        "audio": "old-d04"
+      },
+      {
+        "id": "l05-e08",
+        "type": "choice",
+        "prompt": {
+          "tr": "D04: Sara resmi kime açıklıyor?",
+          "en": "D04: Who does Sara explain the picture to?",
+          "de": "D04: Wem erklärt Sara das Bild?"
+        },
+        "options": [
+          "ihrer Kursgruppe",
+          "ihrem Bruder",
+          "ihrer Mutter"
+        ],
+        "optionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "legacyOptionIds": [
+          "opt-01",
+          "opt-02",
+          "opt-03"
+        ],
+        "answer": "ihrer Kursgruppe",
+        "feedback": {
+          "tr": "Sara kurs grubuna açıklıyor.",
+          "en": "Sara explains it to her course group.",
+          "de": "Sara erklärt es ihrer Kursgruppe."
+        },
+        "errorTag": "listening",
+        "audio": "old-d04"
+      }
+    ],
+    "audio": [
+      "old-d04"
+    ],
+    "extra": [],
+    "integrationTask": {
+      "tr": "Kurgusal bir soy ağacı çizin. Beş kişiyi dört kısa Almanca cümleyle tanıtın; bir çoğul ve iki iyelik biçimi kullanın.",
+      "en": "Draw a fictional family tree. Introduce five people in four short German sentences; use one plural and two possessive forms.",
+      "de": "Zeichnen Sie einen erfundenen Stammbaum. Stellen Sie fünf Personen in vier kurzen deutschen Sätzen vor; verwenden Sie einen Plural und zwei Possessivformen."
+    }
+  },
+  "audio": {
+    "id": "old-d04",
+    "title": {
+      "tr": "Sara'nın soy ağacı",
+      "en": "Sara's family tree",
+      "de": "Saras Stammbaum"
+    },
+    "src": "/almanca-akademisi-demo/audio/A1-U05-D04.mp3",
+    "seconds": 14.95,
+    "sha256": "4ad5334b902ad02985e0668994a7fe6cbe2a9e2c3eedb73a0639b2d7744d39ac",
+    "de": "Sara lernt die Familienwörter. Sie zeichnet einen kleinen Stammbaum: zwei Eltern, drei Kinder und eine Großmutter. Danach erklärt sie ihrer Kursgruppe, wer auf dem Bild zu sehen ist.",
+    "tr": "Sara aileyle ilgili kelimeleri öğreniyor. Küçük bir soy ağacı çiziyor: iki ebeveyn, üç çocuk ve bir büyükanne. Ardından kurs grubuna resimde kimlerin görüldüğünü açıklıyor.",
+    "en": "Sara learns family words. She draws a small family tree: two parents, three children and a grandmother. Then she explains to her course group who can be seen in the picture.",
+    "original": true
+  },
+  "turkishReadings": {
+    "der Stammbaum": "deer ştambaum",
+    "die Eltern": "dii eltərn",
+    "die Großmutter": "dii groosmuttır",
+    "das Kind": "das kint",
+    "die Kinder": "dii kindır",
+    "mein Vater": "mayn faatır",
+    "meine Mutter": "mayne muttır",
+    "meine Eltern": "mayne eltərn",
+    "deine Schwester": "dayne şvestır",
+    "Das sind meine Eltern.": "das zint mayne eltərn."
+  }
+}
