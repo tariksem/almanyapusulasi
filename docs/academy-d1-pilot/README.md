@@ -119,3 +119,8 @@ Her çıktı yolu yeni olmalıdır. Tüm yollar yalnız pilot içindir; C1/C2, a
 
 Bu paket SQLite ve Miniflare/workerd D1 ile doğrulandı; uzak Cloudflare hesabındaki D1, tarayıcı regresyonu, tüm CI ve üretim yayını henüz test edilmedi.
 D1 resmi belgeleri: https://developers.cloudflare.com/d1/sql-api/sql-statements/ ; https://developers.cloudflare.com/d1/sql-api/foreign-keys/ ; https://developers.cloudflare.com/d1/platform/limits/
+
+
+## Güncel yayın kaynaklarının merkezi kopyası — 5 Aralık 2026
+
+A1-06, A2-01 ve A1-07 gerçek yayın PR'larıyla ana dala alınmıştır; bu pilot dalı ayrı kalır. `released-snapshot/README.md` güncel 54 yuvalı katalog ve 7 içerik sürümü için pinli, yeniden üretilebilir SQLite → yerel D1 aktarımı ve uzak test D1 bağlantı tanısını içerir. 2.077 satır, 36 ders, 473 soru, 40 ses referansı birebir ve kalıcı D1 geri okumasıyla doğrulandı. A1-07 için 7 seri aktarım kontrolü, 75 yeni first-win ölçümü (%100 görünür) ve gerçek PR CI geçti. `pusulaakademi-test` uzak D1 erişimi mevcut CI kimlik bilgileriyle HTTP 401/10000 döndü; uzak içeriğe yazılmadı. Açık `remote.py` işlemi yalnız tam eşleşen boş test DB'ye güvenli başlangıç için hazırlanmıştır; otomasyon veya canlı Worker bağlantısı eklemez. A1-05 tutulur, C1/C2 kapsam dışı.
