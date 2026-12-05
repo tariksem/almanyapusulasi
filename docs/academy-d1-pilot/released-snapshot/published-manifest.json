@@ -1,0 +1,14 @@
+{
+  "commit": "f46bf724aa9a8c852710af99bc3f9f269b152dcd",
+  "curriculum_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339",
+  "files": {
+    "almanca/catalog.json": "fdf8c8ad9a3e57a12f55e389505861a367530cd9",
+    "almanca/reference/a1-u01.json": "78bdb104e5969362228de5317b6475c2a4f09bff",
+    "almanca/reference/a1-u02.json": "ad9e792ca2000239d9f1466796935a1edebacdbd",
+    "almanca/reference/a1-u03.json": "cd1a0c38f193b3c7cf09ba4a48288361df95b476",
+    "almanca/reference/a1-u04.json": "29ce0717a55a376a13de1632ae340f0ae78d628f",
+    "almanca/reference/a1-u06.json": "0226dae4087246cbfdbe0281fa2e8d79d7959e08",
+    "almanca/reference/a1-u07.json": "cdd85ac6f05c32fb3251a6f5bba098b20ab19f80",
+    "almanca/reference/a2-u01.json": "ae21111c5b844d8186ef6e238b2ed54f5d7e5d3b"
+  }
+}
