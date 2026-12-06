@@ -8,8 +8,8 @@ CREATE TABLE academy_work_items (
 );
 INSERT INTO academy_work_items(program_id,unit_id,disposition,note)
 SELECT p.program_id,p.unit_id,
-  CASE WHEN p.unit_id='A1-05' THEN 'held' WHEN u.source_status='available' THEN 'existing' ELSE 'planned' END,
-  CASE WHEN p.unit_id='A1-05' THEN 'Open unit PR #187 is outside pilot' WHEN u.source_status='available' THEN 'Imported only; no new authoring job' ELSE 'Curriculum draft; no automatic scheduling' END
+  CASE WHEN u.source_status='available' THEN 'existing' WHEN p.unit_id='A1-05' THEN 'held' ELSE 'planned' END,
+  CASE WHEN u.source_status='available' THEN 'Imported only; no new authoring job' WHEN p.unit_id='A1-05' THEN 'Open unit PR #187 is outside pilot' ELSE 'Curriculum draft; no automatic scheduling' END
 FROM curriculum_plan p LEFT JOIN units u ON u.program_id=p.program_id AND u.id=p.unit_id;
 
 -- Pin release evidence to a content identity AND a specific static build artifact.
