@@ -24,7 +24,7 @@ function walk(directory){
   const hub=relative.match(/^(?:(en|de)\/)?haberler\/index\.html$/);
   if(hub){fs.writeFileSync(file,cutover.redirectHtml(hub[1]||'tr'),'utf8');results.skippedRedirects++;continue;}
   const original=fs.readFileSync(file,'utf8');
-  const html=cutover.rewritePortalLinks(original);
+  const html=cutover.versionAssets(cutover.rewritePortalLinks(original),process.env.GITHUB_SHA);
   if(/<meta[^>]*http-equiv=["']refresh["']/i.test(html)){results.skippedRedirects++;continue;}
   results.scanned++;
   let count=0;

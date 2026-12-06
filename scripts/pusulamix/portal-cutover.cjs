@@ -55,4 +55,8 @@ function rewritePortalLinks(html){
   return '<a'+strip(before)+'href='+q+target+q+strip(after)+(old.startsWith('/en/')?' hreflang="tr"':'')+'>'+label+'</a>';
  });
 }
-module.exports={magazine,cat,cats,retiredRoots,homeSection,integrateHome,validateHome,redirectHtml,rewritePortalLinks};
+function versionAssets(html,sha){
+ const version=/^[a-f0-9]{40}$/i.test(sha||'')?sha:'pm-cutover-20261206';
+ return html.replace(/((?:src|href)=["'])(\/assets\/(?:js\/analytics-consent\.js|js\/i18n-ui\.js|js\/local-home-search\.js|home-v53\.css))(\?[^"']*)?(["'])/g,(_,prefix,asset,old,quote)=>prefix+asset+'?v='+version+quote);
+}
+module.exports={magazine,cat,cats,retiredRoots,homeSection,integrateHome,validateHome,redirectHtml,rewritePortalLinks,versionAssets};

@@ -1,6 +1,9 @@
 (function(){
   "use strict";
 
+  // Match the bundle-versioned parent script so an older browser cache
+  // cannot restore the retired Haberler menu from the async locale shell.
+  const shellVersion=document.currentScript?.src?.match(/\?v=[a-f0-9]{40}$/i)?.[0]||"?v=pm-cutover-20261206";
   const GA_ID="G-2E8PT2LRG1";
   const CONSENT_KEY="ap_cookie_consent";
   const ACCEPTED="accepted";
@@ -28,7 +31,7 @@
   coreScript.src="/assets/js/i18n-core.js";
   coreScript.onload=()=>{
     const uiScript=document.createElement("script");
-    uiScript.src="/assets/js/i18n-ui.js";
+    uiScript.src="/assets/js/i18n-ui.js"+shellVersion;
     document.head.appendChild(uiScript);
   };
   document.head.appendChild(coreScript);

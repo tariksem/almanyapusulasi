@@ -36,3 +36,14 @@ test('checked-in localized home source and homepage HTML match the cutover',()=>
   assert.equal(validateHome(fs.readFileSync((lang==='tr'?'':lang+'/')+'index.html','utf8'),lang),6);
  }
 });
+
+test('only changed UI assets receive cache-busting release version',()=>{
+ const {versionAssets}=require('./portal-cutover.cjs');
+ const sha='a'.repeat(40);
+ const html='<script src="/assets/js/analytics-consent.js"></script><link href="/assets/home-v53.css?v=old"><script src="/assets/js/i18n-core.js"></script>';
+ const updated=versionAssets(html,sha);
+ assert(updated.includes('/assets/js/analytics-consent.js?v='+sha));
+ assert(updated.includes('/assets/home-v53.css?v='+sha));
+ assert(updated.includes('/assets/js/i18n-core.js"'));
+ assert.equal(versionAssets(updated,sha),updated);
+});
