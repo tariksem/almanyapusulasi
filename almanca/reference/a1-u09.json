@@ -1,0 +1,3317 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-09",
+  "title": {
+    "tr": "Yiyecekler ve market alışverişi",
+    "en": "Food and grocery shopping",
+    "de": "Lebensmittel und Einkaufen"
+  },
+  "goal": {
+    "tr": "Market ve pazarda ürün, miktar, fiyat ve ödeme hakkında konuşun.",
+    "en": "Talk about products, quantities, prices and payment.",
+    "de": "Sprechen Sie über Waren, Mengen, Preise und Bezahlung."
+  },
+  "shortGoal": {
+    "tr": "Market ve pazarda ürün, miktar, fiyat ve ödeme hakkında konuşun.",
+    "en": "Talk about products, quantities, prices and payment.",
+    "de": "Sprechen Sie über Waren, Mengen, Preise und Bezahlung."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Markette Akkusativ",
+        "en": "Accusative at the supermarket",
+        "de": "Akkusativ im Supermarkt"
+      },
+      "goal": {
+        "tr": "Öğrenin: Markette Akkusativ",
+        "en": "Learn: Accusative at the supermarket",
+        "de": "Lernziel: Akkusativ im Supermarkt"
+      },
+      "minutes": 30,
+      "firstWin": "Ich kaufe einen Apfel.",
+      "firstWinMeaning": {
+        "tr": "Bir elma satın alıyorum.",
+        "en": "I buy an apple.",
+        "de": "Ich kaufe einen Apfel."
+      },
+      "recall": [
+        {
+          "tr": "A1-05: der Vater ve das Kind artikellerini hatırlayın.",
+          "en": "Recall the articles der Vater and das Kind.",
+          "de": "Erinnern Sie sich an der Vater und das Kind."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Eril nesne artikeli",
+            "en": "Masculine object article",
+            "de": "Maskuliner Artikel im Akkusativ"
+          },
+          "goal": {
+            "tr": "Eril nesne artikeli",
+            "en": "Masculine object article",
+            "de": "Maskuliner Artikel im Akkusativ"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Apfel / die Äpfel — elma",
+              "en": "der Apfel / die Äpfel — apple",
+              "de": "der Apfel / die Äpfel"
+            },
+            {
+              "tr": "das Brot / die Brote — ekmek",
+              "en": "das Brot / die Brote — bread",
+              "de": "das Brot / die Brote"
+            },
+            {
+              "tr": "die Milch — süt",
+              "en": "die Milch — milk",
+              "de": "die Milch"
+            }
+          ],
+          "example": "Ich kaufe einen Apfel.",
+          "exampleMeaning": {
+            "tr": "Bir elma satın alıyorum.",
+            "en": "I buy an apple.",
+            "de": "Ich kaufe einen Apfel."
+          },
+          "rule": {
+            "tr": "kaufen kimi/neyi? sorusuyla nesne alır. der Apfel → einen Apfel; die Milch → eine Milch (bir paket kastedildiğinde); das Brot → ein Brot.",
+            "en": "kaufen takes a direct object. Masculine ein becomes einen; feminine and neuter remain eine/ein.",
+            "de": "kaufen hat ein Akkusativobjekt. Maskulin ein → einen, feminin/neutrum bleiben eine/ein."
+          },
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Kasada nazik istek",
+            "en": "Polite request at checkout",
+            "de": "Höfliche Frage an der Kasse"
+          },
+          "goal": {
+            "tr": "Kasada nazik istek",
+            "en": "Polite request at checkout",
+            "de": "Höfliche Frage an der Kasse"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "möchten — istemek (kibar)",
+              "en": "möchten — would like",
+              "de": "möchten"
+            },
+            {
+              "tr": "die Tüte / die Tüten — poşet",
+              "en": "die Tüte / die Tüten — bag",
+              "de": "die Tüte / die Tüten"
+            },
+            {
+              "tr": "die Tasche / die Taschen — çanta",
+              "en": "die Tasche / die Taschen — bag",
+              "de": "die Tasche / die Taschen"
+            }
+          ],
+          "example": "Möchten Sie eine Tüte?",
+          "exampleMeaning": {
+            "tr": "Bir poşet ister misiniz?",
+            "en": "Would you like a bag?",
+            "de": "Möchten Sie eine Tüte?"
+          },
+          "rule": {
+            "tr": "möchten kibar istek; soru fiille başlar. die Tüte → eine Tüte.",
+            "en": "möchten expresses polite wishes; a yes/no question starts with the verb.",
+            "de": "möchten drückt einen höflichen Wunsch aus; Ja/Nein-Frage mit Verb zuerst."
+          },
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Markette Akkusativ",
+            "en": "Learn: Accusative at the supermarket",
+            "de": "Lernziel: Akkusativ im Supermarkt"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Supermarkt / die Supermärkte — süpermarket",
+              "en": "der Supermarkt / die Supermärkte — supermarket",
+              "de": "der Supermarkt / die Supermärkte"
+            },
+            {
+              "tr": "die Kasse / die Kassen — kasa",
+              "en": "die Kasse / die Kassen — checkout",
+              "de": "die Kasse / die Kassen"
+            },
+            {
+              "tr": "die Kassiererin / die Kassiererinnen — kasiyer (kadın)",
+              "en": "die Kassiererin / die Kassiererinnen — cashier",
+              "de": "die Kassiererin / die Kassiererinnen"
+            }
+          ],
+          "example": "Fatma kauft im Supermarkt Brot, Milch und Äpfel.",
+          "exampleMeaning": {
+            "tr": "Fatma süpermarkette ekmek, süt ve elma alıyor.",
+            "en": "Fatma buys bread, milk and apples.",
+            "de": "Fatma kauft Brot, Milch und Äpfel."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ],
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich kaufe einen Apfel.",
+          "Möchten Sie eine Tüte?"
+        ],
+        [
+          "Ich kaufe einen Apfel.",
+          "Fatma kauft im Supermarkt Brot, Milch und Äpfel."
+        ]
+      ],
+      "explanation": {
+        "tr": "kaufen kimi/neyi? sorusuyla nesne alır. der Apfel → einen Apfel; die Milch → eine Milch (bir paket kastedildiğinde); das Brot → ein Brot.",
+        "en": "kaufen takes a direct object. Masculine ein becomes einen; feminine and neuter remain eine/ein.",
+        "de": "kaufen hat ein Akkusativobjekt. Maskulin ein → einen, feminin/neutrum bleiben eine/ein."
+      },
+      "why": {
+        "tr": "möchten kibar istek; soru fiille başlar. die Tüte → eine Tüte.",
+        "en": "möchten expresses polite wishes; a yes/no question starts with the verb.",
+        "de": "möchten drückt einen höflichen Wunsch aus; Ja/Nein-Frage mit Verb zuerst."
+      },
+      "pitfalls": {
+        "tr": "Ich kaufe ein Apfel yerine einen Apfel.",
+        "en": "Use einen with masculine object Apfel.",
+        "de": "Beim Akkusativobjekt Apfel: einen."
+      },
+      "culture": {
+        "tr": "Kendi alışveriş çantanızı getirebilirsiniz.",
+        "en": "You can bring your own bag.",
+        "de": "Sie können eine eigene Tasche mitbringen."
+      },
+      "pronunciation": {
+        "words": [
+          "Äpfel",
+          "Milch",
+          "Tüte"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "Milch sonundaki ch₁, Tüte uzun ü.",
+          "en": "Milch has front ch; Tüte has long ü.",
+          "de": "Milch hat den Ich-Laut, Tüte langes ü."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Apfel / die Äpfel",
+          "tr": "elma",
+          "en": "apple"
+        },
+        {
+          "de": "das Brot / die Brote",
+          "tr": "ekmek",
+          "en": "bread"
+        },
+        {
+          "de": "die Milch",
+          "tr": "süt",
+          "en": "milk"
+        },
+        {
+          "de": "möchten",
+          "tr": "istemek (kibar)",
+          "en": "would like"
+        },
+        {
+          "de": "die Tüte / die Tüten",
+          "tr": "poşet",
+          "en": "bag"
+        },
+        {
+          "de": "die Tasche / die Taschen",
+          "tr": "çanta",
+          "en": "bag"
+        },
+        {
+          "de": "der Supermarkt / die Supermärkte",
+          "tr": "süpermarket",
+          "en": "supermarket"
+        },
+        {
+          "de": "die Kasse / die Kassen",
+          "tr": "kasa",
+          "en": "checkout"
+        },
+        {
+          "de": "die Kassiererin / die Kassiererinnen",
+          "tr": "kasiyer (kadın)",
+          "en": "cashier"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich kaufe … Apfel. (ein)",
+            "en": "Complete: Ich kaufe … Apfel. (ein)",
+            "de": "Ergänzen Sie: Ich kaufe … Apfel. (ein)"
+          },
+          "answer": [
+            "einen"
+          ],
+          "feedback": {
+            "tr": "Apfel eril; Akkusativ bir elma = einen Apfel.",
+            "en": "Apfel is masculine: einen Apfel.",
+            "de": "Apfel ist maskulin: einen Apfel."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l01-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich kaufe … Brot. (ein)",
+            "en": "Complete: Ich kaufe … Brot. (ein)",
+            "de": "Ergänzen Sie: Ich kaufe … Brot. (ein)"
+          },
+          "answer": [
+            "ein"
+          ],
+          "feedback": {
+            "tr": "Brot nötr, Akkusativ ein kalır.",
+            "en": "Brot is neuter: ein remains.",
+            "de": "Brot ist neutrum: ein bleibt."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l01-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Bir poşet ister misiniz?",
+            "en": "Build the sentence: Would you like a bag?",
+            "de": "Bilden Sie den Satz: Möchten Sie eine Tüte?"
+          },
+          "answer": "Möchten Sie eine Tüte?",
+          "feedback": {
+            "tr": "Kibar soru: Möchten + Sie + nesne.",
+            "en": "Möchten + Sie + object.",
+            "de": "Möchten + Sie + Objekt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "Sie",
+            "eine Tüte?",
+            "Möchten"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kibarca poşeti reddedin.",
+            "en": "Decline a bag politely.",
+            "de": "Lehnen Sie eine Tüte höflich ab."
+          },
+          "answer": "Nein, danke.",
+          "feedback": {
+            "tr": "Nein, danke kibar ret ifadesidir.",
+            "en": "Nein, danke politely declines.",
+            "de": "Nein, danke ist eine höfliche Ablehnung."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Nein, danke.",
+            "Nein, bitte noch eine.",
+            "Ja, gern."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fatma neler alıyor?",
+            "en": "What does Fatma buy?",
+            "de": "Was kauft Fatma?"
+          },
+          "answer": "Brot, Milch, Äpfel",
+          "feedback": {
+            "tr": "İlk cümlede Brot, Milch und Äpfel geçiyor.",
+            "en": "The first sentence lists bread, milk and apples.",
+            "de": "Der erste Satz nennt Brot, Milch und Äpfel."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Brot, Milch, Äpfel",
+            "Reis, Käse, Birnen",
+            "Brot, Eier, Tomaten"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kasiyer ne öneriyor?",
+            "en": "What does the cashier offer?",
+            "de": "Was bietet die Kassiererin an?"
+          },
+          "answer": "eine Tüte",
+          "feedback": {
+            "tr": "Möchten Sie eine Tüte? diye soruyor.",
+            "en": "She asks Möchten Sie eine Tüte?",
+            "de": "Sie fragt: Möchten Sie eine Tüte?"
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine Karte",
+            "eine Tüte",
+            "eine Flasche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fatma neden poşet istemiyor?",
+            "en": "Why does Fatma decline?",
+            "de": "Warum möchte Fatma keine Tüte?"
+          },
+          "answer": "Sie hat eine Tasche.",
+          "feedback": {
+            "tr": "Fatma ich habe eine Tasche diyor.",
+            "en": "Fatma says she has a bag.",
+            "de": "Fatma sagt: Ich habe eine Tasche."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Sie hat kein Geld.",
+            "Sie hat eine Tasche.",
+            "Sie kauft nichts."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal alışveriş listenizi üç ürünle yazın, kasiyerin poşet sorusuna kibar cevap verin.",
+        "en": "Write a fictional three-item list and a polite reply to a bag offer.",
+        "de": "Schreiben Sie eine erfundene Liste mit drei Produkten und eine höfliche Antwort auf die Tütenfrage."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Miktar, fiyat ve ödeme",
+        "en": "Quantity, price and payment",
+        "de": "Menge, Preis und Zahlung"
+      },
+      "goal": {
+        "tr": "Öğrenin: Miktar, fiyat ve ödeme",
+        "en": "Learn: Quantity, price and payment",
+        "de": "Lernziel: Menge, Preis und Zahlung"
+      },
+      "minutes": 30,
+      "firstWin": "Ich möchte ein halbes Kilo Bananen.",
+      "firstWinMeaning": {
+        "tr": "Yarım kilo muz istiyorum.",
+        "en": "I would like half a kilo of bananas.",
+        "de": "Ich möchte 500 Gramm Bananen."
+      },
+      "recall": [
+        {
+          "tr": "Einen Apfel ve ein Brot ayrımını söyleyin.",
+          "en": "Say einen Apfel and ein Brot.",
+          "de": "Sagen Sie einen Apfel und ein Brot."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Miktar kalıpları",
+            "en": "Quantity phrases",
+            "de": "Mengenangaben"
+          },
+          "goal": {
+            "tr": "Miktar kalıpları",
+            "en": "Quantity phrases",
+            "de": "Mengenangaben"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Kilo / die Kilos — kilo",
+              "en": "das Kilo / die Kilos — kilo",
+              "de": "das Kilo / die Kilos"
+            },
+            {
+              "tr": "die Banane / die Bananen — muz",
+              "en": "die Banane / die Bananen — banana",
+              "de": "die Banane / die Bananen"
+            },
+            {
+              "tr": "halb — yarım",
+              "en": "halb — half",
+              "de": "halb"
+            }
+          ],
+          "example": "Ein Kilo Bananen kostet zwei Euro.",
+          "exampleMeaning": {
+            "tr": "Bir kilo muz iki avro.",
+            "en": "A kilo of bananas costs two euros.",
+            "de": "Ein Kilo Bananen kostet 2 Euro."
+          },
+          "rule": {
+            "tr": "ein Kilo ve ein halbes Kilo + ürün. Zwei Kilo ile çoğul sayı; ürünün artikeli kullanılmaz.",
+            "en": "Use ein Kilo or ein halbes Kilo + product; with a number use zwei Kilo. No product article is needed.",
+            "de": "ein Kilo/ein halbes Kilo + Ware; zwei Kilo; kein Artikel vor der Ware."
+          },
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Fiyat ve kartla ödeme",
+            "en": "Price and card payment",
+            "de": "Preis und Kartenzahlung"
+          },
+          "goal": {
+            "tr": "Fiyat ve kartla ödeme",
+            "en": "Price and card payment",
+            "de": "Preis und Kartenzahlung"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "bezahlen — ödemek",
+              "en": "bezahlen — pay",
+              "de": "bezahlen"
+            },
+            {
+              "tr": "die Karte / die Karten — kart",
+              "en": "die Karte / die Karten — card",
+              "de": "die Karte / die Karten"
+            },
+            {
+              "tr": "bar — nakit",
+              "en": "bar — in cash",
+              "de": "bar"
+            }
+          ],
+          "example": "Kann ich mit Karte bezahlen?",
+          "exampleMeaning": {
+            "tr": "Kartla ödeyebilir miyim?",
+            "en": "Can I pay by card?",
+            "de": "Kann ich mit Karte bezahlen?"
+          },
+          "rule": {
+            "tr": "Kann ilk konumda, ich sonra, bezahlen sonda. mit Karte kartla, bar nakit.",
+            "en": "Kann first, then ich, bezahlen last; mit Karte by card, bar cash.",
+            "de": "Kann zuerst, ich danach, bezahlen am Ende; mit Karte oder bar."
+          },
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Miktar, fiyat ve ödeme",
+            "en": "Learn: Quantity, price and payment",
+            "de": "Lernziel: Menge, Preis und Zahlung"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Obststand / die Obststände — meyve tezgâhı",
+              "en": "der Obststand / die Obststände — fruit stand",
+              "de": "der Obststand / die Obststände"
+            },
+            {
+              "tr": "abwiegen — tartmak",
+              "en": "abwiegen — weigh out",
+              "de": "abwiegen"
+            },
+            {
+              "tr": "der Preis / die Preise — fiyat",
+              "en": "der Preis / die Preise — price",
+              "de": "der Preis / die Preise"
+            }
+          ],
+          "example": "Karim möchte ein halbes Kilo.",
+          "exampleMeaning": {
+            "tr": "Karim yarım kilo istiyor.",
+            "en": "Karim wants half a kilo.",
+            "de": "Karim möchte 500 Gramm."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ],
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ein Kilo Bananen kostet zwei Euro.",
+          "Kann ich mit Karte bezahlen?"
+        ],
+        [
+          "Ich möchte ein halbes Kilo Bananen.",
+          "Karim möchte ein halbes Kilo."
+        ]
+      ],
+      "explanation": {
+        "tr": "ein Kilo ve ein halbes Kilo + ürün. Zwei Kilo ile çoğul sayı; ürünün artikeli kullanılmaz.",
+        "en": "Use ein Kilo or ein halbes Kilo + product; with a number use zwei Kilo. No product article is needed.",
+        "de": "ein Kilo/ein halbes Kilo + Ware; zwei Kilo; kein Artikel vor der Ware."
+      },
+      "why": {
+        "tr": "Kann ilk konumda, ich sonra, bezahlen sonda. mit Karte kartla, bar nakit.",
+        "en": "Kann first, then ich, bezahlen last; mit Karte by card, bar cash.",
+        "de": "Kann zuerst, ich danach, bezahlen am Ende; mit Karte oder bar."
+      },
+      "pitfalls": {
+        "tr": "ein halb Kilo değil ein halbes Kilo.",
+        "en": "Use ein halbes Kilo.",
+        "de": "Es heißt ein halbes Kilo."
+      },
+      "culture": {
+        "tr": "Fiyatlar bu kayıtta örnektir, güncel fiyat iddiası değildir.",
+        "en": "Prices in this recording are examples.",
+        "de": "Die Preise sind Beispiele."
+      },
+      "pronunciation": {
+        "words": [
+          "Kilo",
+          "Bananen",
+          "Preis"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "Kilo uzun i; Preis ei ay gibi.",
+          "en": "Kilo has long i; Preis has ei like eye.",
+          "de": "Kilo hat langes i; Preis enthält ei."
+        }
+      },
+      "vocab": [
+        {
+          "de": "das Kilo / die Kilos",
+          "tr": "kilo",
+          "en": "kilo"
+        },
+        {
+          "de": "die Banane / die Bananen",
+          "tr": "muz",
+          "en": "banana"
+        },
+        {
+          "de": "halb",
+          "tr": "yarım",
+          "en": "half"
+        },
+        {
+          "de": "bezahlen",
+          "tr": "ödemek",
+          "en": "pay"
+        },
+        {
+          "de": "die Karte / die Karten",
+          "tr": "kart",
+          "en": "card"
+        },
+        {
+          "de": "bar",
+          "tr": "nakit",
+          "en": "in cash"
+        },
+        {
+          "de": "der Obststand / die Obststände",
+          "tr": "meyve tezgâhı",
+          "en": "fruit stand"
+        },
+        {
+          "de": "abwiegen",
+          "tr": "tartmak",
+          "en": "weigh out"
+        },
+        {
+          "de": "der Preis / die Preise",
+          "tr": "fiyat",
+          "en": "price"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yarım kilo muz hangisi?",
+            "en": "Which means half a kilo of bananas?",
+            "de": "Welche Menge ist ein halbes Kilo?"
+          },
+          "answer": "ein halbes Kilo Bananen",
+          "feedback": {
+            "tr": "ein halbes Kilo = 500 Gramm.",
+            "en": "Half a kilo is 500 grams.",
+            "de": "Ein halbes Kilo sind 500 Gramm."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "zwei Kilo Bananen",
+            "ein halbes Kilo Bananen",
+            "ein Kilo Bananen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ein Kilo Bananen … zwei Euro. (kosten)",
+            "en": "Complete: Ein Kilo Bananen … zwei Euro. (kosten)",
+            "de": "Ergänzen Sie: Ein Kilo Bananen … zwei Euro. (kosten)"
+          },
+          "answer": [
+            "kostet"
+          ],
+          "feedback": {
+            "tr": "Özne ein Kilo tekil; kostet.",
+            "en": "The subject ein Kilo is singular: kostet.",
+            "de": "Ein Kilo ist Singular: kostet."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l02-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Kartla ödeyebilir miyim?",
+            "en": "Build the sentence: Can I pay by card?",
+            "de": "Bilden Sie den Satz: Kann ich mit Karte bezahlen?"
+          },
+          "answer": "Kann ich mit Karte bezahlen?",
+          "feedback": {
+            "tr": "Modal fiil Kann başta; mastar sonda.",
+            "en": "Modal Kann starts; infinitive ends.",
+            "de": "Modalverb Kann zuerst, Infinitiv zuletzt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "bezahlen?",
+            "mit Karte",
+            "ich",
+            "Kann"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l02-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nakit ödemeyi söyleyin.",
+            "en": "State that you pay cash.",
+            "de": "Sagen Sie, dass Sie bar bezahlen."
+          },
+          "answer": "Ich bezahle bar.",
+          "feedback": {
+            "tr": "bar nakit anlamındadır.",
+            "en": "bar means in cash.",
+            "de": "bar bedeutet mit Bargeld."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Ich bezahle mit Karte.",
+            "Ich bezahle bar.",
+            "Ich wiege ein Kilo."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Bir kilo muz kaç avro?",
+            "en": "How much is one kilo of bananas?",
+            "de": "Was kostet ein Kilo Bananen?"
+          },
+          "answer": "zwei Euro",
+          "feedback": {
+            "tr": "Kayıt iki avro diyor.",
+            "en": "The price is two euros.",
+            "de": "Der Preis beträgt zwei Euro."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ein Euro",
+            "zwei Euro",
+            "drei Euro"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Karim kaç kilo istiyor?",
+            "en": "How much does Karim want?",
+            "de": "Wie viel möchte Karim?"
+          },
+          "answer": "ein halbes Kilo",
+          "feedback": {
+            "tr": "Karim möchte ein halbes Kilo.",
+            "en": "Karim wants half a kilo.",
+            "de": "Karim möchte ein halbes Kilo."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ein halbes Kilo",
+            "ein Kilo",
+            "zwei Kilo"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nasıl ödüyor?",
+            "en": "How does Karim pay?",
+            "de": "Wie bezahlt Karim?"
+          },
+          "answer": "mit Karte",
+          "feedback": {
+            "tr": "Metinde Karim bezahlt mit Karte.",
+            "en": "The text says Karim pays by card.",
+            "de": "Karim bezahlt mit Karte."
+          },
+          "errorTag": "listening",
+          "options": [
+            "bar",
+            "mit Karte",
+            "per Überweisung"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal tezgahta yarım kilo bir ürün isteyin, fiyatı sorun ve ödeme biçimini söyleyin.",
+        "en": "Ask for half a kilo at a fictional stall, ask the price and state payment method.",
+        "de": "Bestellen Sie am erfundenen Stand ein halbes Kilo, fragen Sie nach dem Preis und nennen Sie die Zahlungsart."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Alışveriş listesi ve brauchen",
+        "en": "Shopping list and brauchen",
+        "de": "Einkaufsliste und brauchen"
+      },
+      "goal": {
+        "tr": "Öğrenin: Alışveriş listesi ve brauchen",
+        "en": "Learn: Shopping list and brauchen",
+        "de": "Lernziel: Einkaufsliste und brauchen"
+      },
+      "minutes": 30,
+      "firstWin": "Ich brauche Reis und Käse.",
+      "firstWinMeaning": {
+        "tr": "Pirinç ve peynire ihtiyacım var.",
+        "en": "I need rice and cheese.",
+        "de": "Ich brauche Reis und Käse."
+      },
+      "recall": [
+        {
+          "tr": "Miktar söylerken ein Kilo kalıbını kullanın.",
+          "en": "Use ein Kilo to state quantity.",
+          "de": "Nennen Sie eine Menge mit ein Kilo."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "İhtiyaç belirtin",
+            "en": "State needs",
+            "de": "Bedarf nennen"
+          },
+          "goal": {
+            "tr": "İhtiyaç belirtin",
+            "en": "State needs",
+            "de": "Bedarf nennen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "brauchen — ihtiyacı olmak",
+              "en": "brauchen — need",
+              "de": "brauchen"
+            },
+            {
+              "tr": "die Tomate / die Tomaten — domates",
+              "en": "die Tomate / die Tomaten — tomato",
+              "de": "die Tomate / die Tomaten"
+            },
+            {
+              "tr": "der Reis — pirinç",
+              "en": "der Reis — rice",
+              "de": "der Reis"
+            }
+          ],
+          "example": "Ich brauche Tomaten.",
+          "exampleMeaning": {
+            "tr": "Domatese ihtiyacım var.",
+            "en": "I need tomatoes.",
+            "de": "Ich brauche Tomaten."
+          },
+          "rule": {
+            "tr": "brauchen + Akkusativ. Ürün veya çoğul isim genel miktarda artikelsiz kullanılabilir: Reis, Tomaten.",
+            "en": "brauchen takes an accusative object. General quantities or plurals can stand without an article.",
+            "de": "brauchen + Akkusativ; Mengen und Plural können ohne Artikel stehen."
+          },
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Var olan ürün ve kein",
+            "en": "Items already at home and kein",
+            "de": "Vorhandene Ware und kein"
+          },
+          "goal": {
+            "tr": "Var olan ürün ve kein",
+            "en": "Items already at home and kein",
+            "de": "Vorhandene Ware und kein"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Salz — tuz",
+              "en": "das Salz — salt",
+              "de": "das Salz"
+            },
+            {
+              "tr": "das Öl / die Öle — yağ",
+              "en": "das Öl / die Öle — oil",
+              "de": "das Öl / die Öle"
+            },
+            {
+              "tr": "der Käse / die Käse — peynir",
+              "en": "der Käse / die Käse — cheese",
+              "de": "der Käse / die Käse"
+            }
+          ],
+          "example": "Ich habe noch Salz. Ich brauche kein Salz.",
+          "exampleMeaning": {
+            "tr": "Hâlâ tuzum var. Tuza ihtiyacım yok.",
+            "en": "I still have salt. I do not need salt.",
+            "de": "Ich habe Salz und brauche kein Salz."
+          },
+          "rule": {
+            "tr": "noch hâlâ/daha; kein isim olumsuzlaması: das Salz → kein Salz, der Käse → keinen Käse.",
+            "en": "noch means still; kein negates a noun: kein Salz, keinen Käse.",
+            "de": "noch = weiterhin; kein verneint Nomen: kein Salz, keinen Käse."
+          },
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Alışveriş listesi ve brauchen",
+            "en": "Learn: Shopping list and brauchen",
+            "de": "Lernziel: Einkaufsliste und brauchen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Einkaufsliste / die Einkaufslisten — alışveriş listesi",
+              "en": "die Einkaufsliste / die Einkaufslisten — shopping list",
+              "de": "die Einkaufsliste / die Einkaufslisten"
+            },
+            {
+              "tr": "das Abendessen / die Abendessen — akşam yemeği",
+              "en": "das Abendessen / die Abendessen — dinner",
+              "de": "das Abendessen / die Abendessen"
+            },
+            {
+              "tr": "noch — hâlâ/daha",
+              "en": "noch — still",
+              "de": "noch"
+            }
+          ],
+          "example": "Zu Hause findet sie noch Salz und Öl.",
+          "exampleMeaning": {
+            "tr": "Evde hâlâ tuz ve yağ var.",
+            "en": "At home she finds she still has salt and oil.",
+            "de": "Zu Hause hat sie noch Salz und Öl."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l03-e05",
+            "l03-e06",
+            "l03-e07"
+          ],
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich brauche Tomaten.",
+          "Ich habe noch Salz. Ich brauche kein Salz."
+        ],
+        [
+          "Ich brauche Reis und Käse.",
+          "Zu Hause findet sie noch Salz und Öl."
+        ]
+      ],
+      "explanation": {
+        "tr": "brauchen + Akkusativ. Ürün veya çoğul isim genel miktarda artikelsiz kullanılabilir: Reis, Tomaten.",
+        "en": "brauchen takes an accusative object. General quantities or plurals can stand without an article.",
+        "de": "brauchen + Akkusativ; Mengen und Plural können ohne Artikel stehen."
+      },
+      "why": {
+        "tr": "noch hâlâ/daha; kein isim olumsuzlaması: das Salz → kein Salz, der Käse → keinen Käse.",
+        "en": "noch means still; kein negates a noun: kein Salz, keinen Käse.",
+        "de": "noch = weiterhin; kein verneint Nomen: kein Salz, keinen Käse."
+      },
+      "pitfalls": {
+        "tr": "kein Käse yerine keinen Käse (brauchen ile).",
+        "en": "Use keinen Käse after brauchen.",
+        "de": "Nach brauchen: keinen Käse."
+      },
+      "culture": {
+        "tr": "Alıştırmada evinizin gerçek içeriğini yazmanız gerekmez.",
+        "en": "Use fictional supplies.",
+        "de": "Erfundene Vorräte genügen."
+      },
+      "pronunciation": {
+        "words": [
+          "Reis",
+          "Käse",
+          "Salz"
+        ],
+        "audio": "old-d03",
+        "note": {
+          "tr": "Reis ei ay gibi; Salz sonundaki z ts gibi.",
+          "en": "ei in Reis sounds like eye; z in Salz sounds like ts.",
+          "de": "Reis hat ei; z in Salz klingt [ts]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "brauchen",
+          "tr": "ihtiyacı olmak",
+          "en": "need"
+        },
+        {
+          "de": "die Tomate / die Tomaten",
+          "tr": "domates",
+          "en": "tomato"
+        },
+        {
+          "de": "der Reis",
+          "tr": "pirinç",
+          "en": "rice"
+        },
+        {
+          "de": "das Salz",
+          "tr": "tuz",
+          "en": "salt"
+        },
+        {
+          "de": "das Öl / die Öle",
+          "tr": "yağ",
+          "en": "oil"
+        },
+        {
+          "de": "der Käse / die Käse",
+          "tr": "peynir",
+          "en": "cheese"
+        },
+        {
+          "de": "die Einkaufsliste / die Einkaufslisten",
+          "tr": "alışveriş listesi",
+          "en": "shopping list"
+        },
+        {
+          "de": "das Abendessen / die Abendessen",
+          "tr": "akşam yemeği",
+          "en": "dinner"
+        },
+        {
+          "de": "noch",
+          "tr": "hâlâ/daha",
+          "en": "still"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l03-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … Tomaten. (brauchen)",
+            "en": "Complete: Ich … Tomaten. (brauchen)",
+            "de": "Ergänzen Sie: Ich … Tomaten. (brauchen)"
+          },
+          "answer": [
+            "brauche"
+          ],
+          "feedback": {
+            "tr": "ich ile brauche.",
+            "en": "Ich takes brauche.",
+            "de": "Zu ich gehört brauche."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Pirinç ve peynire ihtiyacım var.",
+            "en": "I need rice and cheese.",
+            "de": "Ich brauche Reis und Käse."
+          },
+          "answer": "Ich brauche Reis und Käse.",
+          "feedback": {
+            "tr": "brauche ihtiyaç bildirir.",
+            "en": "brauche states a need.",
+            "de": "brauche nennt den Bedarf."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Ich brauche Reis und Käse.",
+            "Ich habe kein Brot.",
+            "Ich bezahle Reis."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich brauche … Salz. (kein)",
+            "en": "Complete: Ich brauche … Salz. (kein)",
+            "de": "Ergänzen Sie: Ich brauche … Salz. (kein)"
+          },
+          "answer": [
+            "kein"
+          ],
+          "feedback": {
+            "tr": "Salz nötr; kein değişmez.",
+            "en": "Salz is neuter: kein.",
+            "de": "Salz ist neutrum: kein."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich brauche … Käse. (kein)",
+            "en": "Complete: Ich brauche … Käse. (kein)",
+            "de": "Ergänzen Sie: Ich brauche … Käse. (kein)"
+          },
+          "answer": [
+            "keinen"
+          ],
+          "feedback": {
+            "tr": "Käse eril nesne: keinen.",
+            "en": "Käse is masculine accusative: keinen.",
+            "de": "Käse ist maskulin im Akkusativ: keinen."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Sarah niçin liste hazırlıyor?",
+            "en": "Why is Sarah making a list?",
+            "de": "Wofür schreibt Sarah die Liste?"
+          },
+          "answer": "für das Abendessen",
+          "feedback": {
+            "tr": "Liste für das Abendessen hazırlanıyor.",
+            "en": "The list is for dinner.",
+            "de": "Die Liste ist für das Abendessen."
+          },
+          "errorTag": "listening",
+          "options": [
+            "für das Frühstück",
+            "für das Abendessen",
+            "für das Mittagessen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Evde hangi ürünler var?",
+            "en": "Which items does she still have?",
+            "de": "Was hat sie noch zu Hause?"
+          },
+          "answer": "Salz und Öl",
+          "feedback": {
+            "tr": "Zu Hause findet sie noch Salz und Öl.",
+            "en": "She still has salt and oil.",
+            "de": "Zu Hause findet sie noch Salz und Öl."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Tomaten und Reis",
+            "Käse und Brot",
+            "Salz und Öl"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangisini satın alması gerekiyor?",
+            "en": "Which item does she need to buy?",
+            "de": "Was braucht sie noch?"
+          },
+          "answer": "Reis",
+          "feedback": {
+            "tr": "Reis ihtiyaç listesindedir.",
+            "en": "Rice is on the shopping list.",
+            "de": "Reis steht auf der Einkaufsliste."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Öl",
+            "Salz",
+            "Reis"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal mutfak için iki gerekli ve iki gereksiz ürün yazın; brauche/kein kullanın.",
+        "en": "Write two needed and two unneeded fictional kitchen items using brauche/kein.",
+        "de": "Nennen Sie zwei benötigte und zwei nicht benötigte Produkte mit brauche/kein."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Fırında sipariş ve toplam",
+        "en": "Bakery orders and totals",
+        "de": "Bestellung und Summe beim Bäcker"
+      },
+      "goal": {
+        "tr": "Öğrenin: Fırında sipariş ve toplam",
+        "en": "Learn: Bakery orders and totals",
+        "de": "Lernziel: Bestellung und Summe beim Bäcker"
+      },
+      "minutes": 30,
+      "firstWin": "Ich nehme zwei Brötchen.",
+      "firstWinMeaning": {
+        "tr": "İki küçük ekmek alıyorum.",
+        "en": "I will take two rolls.",
+        "de": "Ich nehme zwei Brötchen."
+      },
+      "recall": [
+        {
+          "tr": "Ich brauche … ile bir ürün belirtin.",
+          "en": "State an item with Ich brauche.",
+          "de": "Nennen Sie ein Produkt mit Ich brauche."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "nehmen ve bestellen",
+            "en": "Taking and ordering",
+            "de": "Nehmen und bestellen"
+          },
+          "goal": {
+            "tr": "nehmen ve bestellen",
+            "en": "Taking and ordering",
+            "de": "Nehmen und bestellen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "nehmen — almak",
+              "en": "nehmen — take",
+              "de": "nehmen"
+            },
+            {
+              "tr": "bestellen — sipariş etmek",
+              "en": "bestellen — order",
+              "de": "bestellen"
+            },
+            {
+              "tr": "das Brötchen / die Brötchen — küçük ekmek",
+              "en": "das Brötchen / die Brötchen — bread roll",
+              "de": "das Brötchen / die Brötchen"
+            }
+          ],
+          "example": "Ich bestelle ein Brot.",
+          "exampleMeaning": {
+            "tr": "Bir ekmek sipariş ediyorum.",
+            "en": "I order a loaf of bread.",
+            "de": "Ich bestelle ein Brot."
+          },
+          "rule": {
+            "tr": "nehmen: ich nehme, Sie nehmen; bestellen: ich bestelle. Sayı + çoğul: zwei Brötchen.",
+            "en": "Use ich nehme/Sie nehmen; ich bestelle. Number + plural: zwei Brötchen.",
+            "de": "ich nehme/Sie nehmen; ich bestelle; Zahl + Plural: zwei Brötchen."
+          },
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Toplam tutar",
+            "en": "Total amount",
+            "de": "Gesamtpreis"
+          },
+          "goal": {
+            "tr": "Toplam tutar",
+            "en": "Total amount",
+            "de": "Gesamtpreis"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "alles zusammen — hepsi toplam",
+              "en": "alles zusammen — everything together",
+              "de": "alles zusammen"
+            },
+            {
+              "tr": "der Gesamtpreis / die Gesamtpreise — toplam fiyat",
+              "en": "der Gesamtpreis / die Gesamtpreise — total price",
+              "de": "der Gesamtpreis / die Gesamtpreise"
+            },
+            {
+              "tr": "kosten — tutmak (fiyat)",
+              "en": "kosten — cost",
+              "de": "kosten"
+            }
+          ],
+          "example": "Was kostet alles zusammen?",
+          "exampleMeaning": {
+            "tr": "Hepsi toplam ne kadar?",
+            "en": "How much is everything together?",
+            "de": "Was kostet alles zusammen?"
+          },
+          "rule": {
+            "tr": "Was kostet …? fiyat sorar; alles zusammen tüm ürünlerin toplamı. Danke schließt den Kauf ab.",
+            "en": "Was kostet asks price; alles zusammen asks the total.",
+            "de": "Was kostet fragt nach dem Preis; alles zusammen nach der Summe."
+          },
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Fırında sipariş ve toplam",
+            "en": "Learn: Bakery orders and totals",
+            "de": "Lernziel: Bestellung und Summe beim Bäcker"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Bäckerladen / die Bäckerläden — fırın dükkânı",
+              "en": "der Bäckerladen / die Bäckerläden — bakery",
+              "de": "der Bäckerladen / die Bäckerläden"
+            },
+            {
+              "tr": "sich bedanken — teşekkür etmek",
+              "en": "sich bedanken — thank",
+              "de": "sich bedanken"
+            },
+            {
+              "tr": "das Brot / die Brote — ekmek",
+              "en": "das Brot / die Brote — bread",
+              "de": "das Brot / die Brote"
+            }
+          ],
+          "example": "Jonas bezahlt bar und bedankt sich.",
+          "exampleMeaning": {
+            "tr": "Jonas nakit ödüyor ve teşekkür ediyor.",
+            "en": "Jonas pays cash and says thanks.",
+            "de": "Jonas zahlt bar und sagt Danke."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06",
+            "l04-e07"
+          ],
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich bestelle ein Brot.",
+          "Was kostet alles zusammen?"
+        ],
+        [
+          "Ich nehme zwei Brötchen.",
+          "Jonas bezahlt bar und bedankt sich."
+        ]
+      ],
+      "explanation": {
+        "tr": "nehmen: ich nehme, Sie nehmen; bestellen: ich bestelle. Sayı + çoğul: zwei Brötchen.",
+        "en": "Use ich nehme/Sie nehmen; ich bestelle. Number + plural: zwei Brötchen.",
+        "de": "ich nehme/Sie nehmen; ich bestelle; Zahl + Plural: zwei Brötchen."
+      },
+      "why": {
+        "tr": "Was kostet …? fiyat sorar; alles zusammen tüm ürünlerin toplamı. Danke schließt den Kauf ab.",
+        "en": "Was kostet asks price; alles zusammen asks the total.",
+        "de": "Was kostet fragt nach dem Preis; alles zusammen nach der Summe."
+      },
+      "pitfalls": {
+        "tr": "Was kosten alles? yerine Was kostet alles? çünkü alles tekil.",
+        "en": "Use kostet with alles.",
+        "de": "alles ist Singular: kostet."
+      },
+      "culture": {
+        "tr": "Sıra geldiğinde selamlaşıp isteğinizi söyleyin.",
+        "en": "Greet the seller when it is your turn.",
+        "de": "Begrüßen Sie die Bedienung, wenn Sie an der Reihe sind."
+      },
+      "pronunciation": {
+        "words": [
+          "Brötchen",
+          "zusammen",
+          "bedankt"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "Brötchen ch₁; zusammen başında z = ts.",
+          "en": "Brötchen has front ch; z in zusammen = ts.",
+          "de": "Brötchen hat Ich-Laut, z in zusammen [ts]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "nehmen",
+          "tr": "almak",
+          "en": "take"
+        },
+        {
+          "de": "bestellen",
+          "tr": "sipariş etmek",
+          "en": "order"
+        },
+        {
+          "de": "das Brötchen / die Brötchen",
+          "tr": "küçük ekmek",
+          "en": "bread roll"
+        },
+        {
+          "de": "alles zusammen",
+          "tr": "hepsi toplam",
+          "en": "everything together"
+        },
+        {
+          "de": "der Gesamtpreis / die Gesamtpreise",
+          "tr": "toplam fiyat",
+          "en": "total price"
+        },
+        {
+          "de": "kosten",
+          "tr": "tutmak (fiyat)",
+          "en": "cost"
+        },
+        {
+          "de": "der Bäckerladen / die Bäckerläden",
+          "tr": "fırın dükkânı",
+          "en": "bakery"
+        },
+        {
+          "de": "sich bedanken",
+          "tr": "teşekkür etmek",
+          "en": "thank"
+        },
+        {
+          "de": "das Brot / die Brote",
+          "tr": "ekmek",
+          "en": "bread"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … zwei Brötchen. (nehmen)",
+            "en": "Complete: Ich … zwei Brötchen. (nehmen)",
+            "de": "Ergänzen Sie: Ich … zwei Brötchen. (nehmen)"
+          },
+          "answer": [
+            "nehme"
+          ],
+          "feedback": {
+            "tr": "ich nehme alışverişte seçim bildirir.",
+            "en": "ich nehme states a choice.",
+            "de": "ich nehme nennt die Auswahl."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Jonas … ein Brot. (bestellen)",
+            "en": "Complete: Jonas … ein Brot. (bestellen)",
+            "de": "Ergänzen Sie: Jonas … ein Brot. (bestellen)"
+          },
+          "answer": [
+            "bestellt"
+          ],
+          "feedback": {
+            "tr": "Jonas üçüncü tekil: bestellt.",
+            "en": "Jonas is third person: bestellt.",
+            "de": "Jonas ist dritte Person: bestellt."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Hepsi toplam ne kadar?",
+            "en": "Build the sentence: How much is everything together?",
+            "de": "Bilden Sie den Satz: Was kostet alles zusammen?"
+          },
+          "answer": "Was kostet alles zusammen?",
+          "feedback": {
+            "tr": "Was + kostet + alles zusammen.",
+            "en": "Was + kostet + alles zusammen.",
+            "de": "Was + kostet + alles zusammen."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "alles",
+            "zusammen?",
+            "kostet",
+            "Was"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l04-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ödeme ardından teşekkür edin.",
+            "en": "Thank the seller after paying.",
+            "de": "Bedanken Sie sich nach der Zahlung."
+          },
+          "answer": "Vielen Dank!",
+          "feedback": {
+            "tr": "Vielen Dank teşekkür ifadesidir.",
+            "en": "Vielen Dank expresses thanks.",
+            "de": "Vielen Dank ist ein Dank."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Vielen Dank!",
+            "Wie alt sind Sie?",
+            "Guten Morgen?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Jonas kaç küçük ekmek sipariş ediyor?",
+            "en": "How many rolls does Jonas order?",
+            "de": "Wie viele Brötchen bestellt Jonas?"
+          },
+          "answer": "zwei",
+          "feedback": {
+            "tr": "Kayıtta zwei Brötchen deniyor.",
+            "en": "He orders two rolls.",
+            "de": "Er bestellt zwei Brötchen."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ein",
+            "zwei",
+            "drei"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Jonas neyi soruyor?",
+            "en": "What does Jonas ask?",
+            "de": "Wonach fragt Jonas?"
+          },
+          "answer": "den Gesamtpreis",
+          "feedback": {
+            "tr": "Was kostet alles zusammen? toplam fiyat sorusudur.",
+            "en": "He asks the total.",
+            "de": "Was kostet alles zusammen? fragt nach der Summe."
+          },
+          "errorTag": "listening",
+          "options": [
+            "den Gesamtpreis",
+            "die Adresse",
+            "die Öffnungszeit"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ödemesi nasıl?",
+            "en": "How does he pay?",
+            "de": "Wie bezahlt er?"
+          },
+          "answer": "bar",
+          "feedback": {
+            "tr": "Jonas bezahlt bar.",
+            "en": "Jonas pays cash.",
+            "de": "Jonas bezahlt bar."
+          },
+          "errorTag": "listening",
+          "options": [
+            "mit Karte",
+            "bar",
+            "gar nicht"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir fırın siparişi için dört replik yazın: ürün, miktar, toplam fiyat, teşekkür.",
+        "en": "Write four bakery turns: product, quantity, total and thanks.",
+        "de": "Schreiben Sie vier Redebeiträge: Ware, Menge, Gesamtpreis, Dank."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "Pazarda alışveriş konuşması",
+        "en": "Market conversation",
+        "de": "Einkaufsgespräch auf dem Markt"
+      },
+      "goal": {
+        "tr": "Öğrenin: Pazarda alışveriş konuşması",
+        "en": "Learn: Market conversation",
+        "de": "Lernziel: Einkaufsgespräch auf dem Markt"
+      },
+      "minutes": 30,
+      "firstWin": "Was kostet ein Kilo Äpfel?",
+      "firstWinMeaning": {
+        "tr": "Bir kilo elma ne kadar?",
+        "en": "How much is a kilo of apples?",
+        "de": "Was kostet ein Kilo Äpfel?"
+      },
+      "recall": [
+        {
+          "tr": "Was kostet alles zusammen? sorusunu sesli söyleyin.",
+          "en": "Say Was kostet alles zusammen? aloud.",
+          "de": "Sprechen Sie Was kostet alles zusammen? laut."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Preis sorusu ve çoğul",
+            "en": "Price questions and plurals",
+            "de": "Preisfrage und Plural"
+          },
+          "goal": {
+            "tr": "Preis sorusu ve çoğul",
+            "en": "Price questions and plurals",
+            "de": "Preisfrage und Plural"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Birne / die Birnen — armut",
+              "en": "die Birne / die Birnen — pear",
+              "de": "die Birne / die Birnen"
+            },
+            {
+              "tr": "zwei Euro fünfzig — iki avro elli",
+              "en": "zwei Euro fünfzig — two euros fifty",
+              "de": "zwei Euro fünfzig"
+            },
+            {
+              "tr": "das Kilo / die Kilos — kilo",
+              "en": "das Kilo / die Kilos — kilo",
+              "de": "das Kilo / die Kilos"
+            }
+          ],
+          "example": "Die Birnen kosten drei Euro.",
+          "exampleMeaning": {
+            "tr": "Armutlar üç avro tutuyor.",
+            "en": "The pears cost three euros.",
+            "de": "Die Birnen kosten 3 Euro."
+          },
+          "rule": {
+            "tr": "Tekil ein Kilo kostet; çoğul die Birnen kosten. Sie ile kibar alışveriş sorusu kurun.",
+            "en": "Singular ein Kilo kostet, plural die Birnen kosten. Use polite Sie.",
+            "de": "Singular ein Kilo kostet; Plural die Birnen kosten. Höflich mit Sie."
+          },
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Ek istek ve ödeme seçeneği",
+            "en": "Other items and payment choice",
+            "de": "Weitere Wünsche und Zahlungsart"
+          },
+          "goal": {
+            "tr": "Ek istek ve ödeme seçeneği",
+            "en": "Other items and payment choice",
+            "de": "Weitere Wünsche und Zahlungsart"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "noch etwas — başka bir şey",
+              "en": "noch etwas — anything else",
+              "de": "noch etwas"
+            },
+            {
+              "tr": "leider — maalesef",
+              "en": "leider — unfortunately",
+              "de": "leider"
+            },
+            {
+              "tr": "das Bargeld — nakit para",
+              "en": "das Bargeld — cash",
+              "de": "das Bargeld"
+            }
+          ],
+          "example": "Möchten Sie noch etwas?",
+          "exampleMeaning": {
+            "tr": "Başka bir şey ister misiniz?",
+            "en": "Would you like anything else?",
+            "de": "Möchten Sie noch etwas?"
+          },
+          "rule": {
+            "tr": "noch etwas başka bir şey; Leider nicht nazik olumsuz yanıt; nur bar yalnız nakit.",
+            "en": "noch etwas means anything else; leider nicht politely says no; nur bar means cash only.",
+            "de": "noch etwas = etwas Weiteres; leider nicht ist eine höfliche Absage; nur bar."
+          },
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Pazarda alışveriş konuşması",
+            "en": "Learn: Market conversation",
+            "de": "Lernziel: Einkaufsgespräch auf dem Markt"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "dann — o zaman",
+              "en": "dann — then",
+              "de": "dann"
+            },
+            {
+              "tr": "gern — memnuniyetle",
+              "en": "gern — gladly",
+              "de": "gern"
+            },
+            {
+              "tr": "dabei — yanında",
+              "en": "dabei — with oneself",
+              "de": "dabei"
+            }
+          ],
+          "example": "Dann nehme ich ein Kilo Äpfel und zwei Bananen.",
+          "exampleMeaning": {
+            "tr": "O zaman bir kilo elma ve iki muz alıyorum.",
+            "en": "Then I take a kilo of apples and two bananas.",
+            "de": "Nora nimmt ein Kilo Äpfel und zwei Bananen."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ],
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Die Birnen kosten drei Euro.",
+          "Möchten Sie noch etwas?"
+        ],
+        [
+          "Was kostet ein Kilo Äpfel?",
+          "Dann nehme ich ein Kilo Äpfel und zwei Bananen."
+        ]
+      ],
+      "explanation": {
+        "tr": "Tekil ein Kilo kostet; çoğul die Birnen kosten. Sie ile kibar alışveriş sorusu kurun.",
+        "en": "Singular ein Kilo kostet, plural die Birnen kosten. Use polite Sie.",
+        "de": "Singular ein Kilo kostet; Plural die Birnen kosten. Höflich mit Sie."
+      },
+      "why": {
+        "tr": "noch etwas başka bir şey; Leider nicht nazik olumsuz yanıt; nur bar yalnız nakit.",
+        "en": "noch etwas means anything else; leider nicht politely says no; nur bar means cash only.",
+        "de": "noch etwas = etwas Weiteres; leider nicht ist eine höfliche Absage; nur bar."
+      },
+      "pitfalls": {
+        "tr": "Die Birnen kostet ✗; Die Birnen kosten ✓.",
+        "en": "Plural Birnen takes kosten.",
+        "de": "Plural Birnen: kosten."
+      },
+      "culture": {
+        "tr": "Her tezgâh kart kabul etmeyebilir; önce sorun.",
+        "en": "Not every stall accepts cards; ask first.",
+        "de": "Nicht jeder Stand nimmt Karten; fragen Sie vorher."
+      },
+      "pronunciation": {
+        "words": [
+          "Äpfel",
+          "fünfzig",
+          "Bargeld"
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "fünfzig sonundaki ig standart Almancada ch₁ olabilir; Bargeld sonunda d t gibi.",
+          "en": "Final ig in fünfzig can be front ch; final d in Bargeld sounds t-like.",
+          "de": "-ig in fünfzig kann [ɪç] sein; d in Bargeld wird [t]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "die Birne / die Birnen",
+          "tr": "armut",
+          "en": "pear"
+        },
+        {
+          "de": "zwei Euro fünfzig",
+          "tr": "iki avro elli",
+          "en": "two euros fifty"
+        },
+        {
+          "de": "das Kilo / die Kilos",
+          "tr": "kilo",
+          "en": "kilo"
+        },
+        {
+          "de": "noch etwas",
+          "tr": "başka bir şey",
+          "en": "anything else"
+        },
+        {
+          "de": "leider",
+          "tr": "maalesef",
+          "en": "unfortunately"
+        },
+        {
+          "de": "das Bargeld",
+          "tr": "nakit para",
+          "en": "cash"
+        },
+        {
+          "de": "dann",
+          "tr": "o zaman",
+          "en": "then"
+        },
+        {
+          "de": "gern",
+          "tr": "memnuniyetle",
+          "en": "gladly"
+        },
+        {
+          "de": "dabei",
+          "tr": "yanında",
+          "en": "with oneself"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Die Birnen … drei Euro.",
+            "en": "Complete: Die Birnen … drei Euro.",
+            "de": "Ergänzen Sie: Die Birnen … drei Euro."
+          },
+          "answer": [
+            "kosten"
+          ],
+          "feedback": {
+            "tr": "Birnen çoğul: kosten.",
+            "en": "Birnen is plural: kosten.",
+            "de": "Birnen ist Plural: kosten."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Zwei Euro fünfzig ne kadar?",
+            "en": "How much is zwei Euro fünfzig?",
+            "de": "Wie viel sind zwei Euro fünfzig?"
+          },
+          "answer": "2,50 €",
+          "feedback": {
+            "tr": "fünfzig 50 senttir.",
+            "en": "fünfzig means fifty cents here.",
+            "de": "Hier sind fünfzig 50 Cent."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "2,05 €",
+            "2,50 €",
+            "5,20 €"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Başka bir şey ister misiniz? sorusuna ret.",
+            "en": "Decline an offer of anything else.",
+            "de": "Lehnen Sie weitere Ware ab."
+          },
+          "answer": "Nein, danke.",
+          "feedback": {
+            "tr": "Nein, danke daha fazla ürün istemediğinizi belirtir.",
+            "en": "Nein, danke declines more items.",
+            "de": "Nein, danke lehnt weitere Ware ab."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Nein, danke.",
+            "Zwei Euro bitte.",
+            "Mit Bus."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nur bar ne demektir?",
+            "en": "What does nur bar mean?",
+            "de": "Was bedeutet nur bar?"
+          },
+          "answer": "nur mit Bargeld",
+          "feedback": {
+            "tr": "bar nakit demektir.",
+            "en": "bar means cash.",
+            "de": "bar bedeutet Bargeld."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "nur mit Karte",
+            "nur mit Bargeld",
+            "kostenlos"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Elmanın kilosu kaç avro?",
+            "en": "How much is a kilo of apples?",
+            "de": "Was kostet ein Kilo Äpfel?"
+          },
+          "answer": "2,50 €",
+          "feedback": {
+            "tr": "Satıcı zwei Euro fünfzig diyor.",
+            "en": "The seller says two euros fifty.",
+            "de": "Der Verkäufer sagt zwei Euro fünfzig."
+          },
+          "errorTag": "listening",
+          "options": [
+            "2,50 €",
+            "3,00 €",
+            "2,00 €"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nora kaç muz alıyor?",
+            "en": "How many bananas does Nora take?",
+            "de": "Wie viele Bananen nimmt Nora?"
+          },
+          "answer": "zwei",
+          "feedback": {
+            "tr": "Nora zwei Bananen istiyor.",
+            "en": "Nora requests two bananas.",
+            "de": "Nora nimmt zwei Bananen."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine",
+            "zwei",
+            "drei"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi ödeme şekli kabul ediliyor?",
+            "en": "Which payment is accepted?",
+            "de": "Welche Zahlungsart ist möglich?"
+          },
+          "answer": "nur bar",
+          "feedback": {
+            "tr": "Satıcı Leider nicht. Nur bar der.",
+            "en": "The seller says cash only.",
+            "de": "Der Verkäufer sagt: Nur bar."
+          },
+          "errorTag": "listening",
+          "options": [
+            "nur Karte",
+            "Karte und bar",
+            "nur bar"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal pazarda Sie ile selam, fiyat, miktar ve ödeme içeren yedi repliklik diyalog yazın.",
+        "en": "Write seven fictional market turns with greeting, price, quantity and payment using Sie.",
+        "de": "Schreiben Sie sieben Redebeiträge am erfundenen Marktstand mit Sie: Begrüßung, Preis, Menge, Zahlung."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Markette Akkusativ",
+        "en": "Accusative at the supermarket",
+        "de": "Akkusativ im Supermarkt"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U09-D01.mp3",
+      "seconds": 15.05,
+      "sha256": "a9bde76769ce85316322081cb9fdc9a18dacb47b1c255729c217d13de9bb5400",
+      "de": "Fatma kauft im Supermarkt Brot, Milch und Äpfel. An der Kasse fragt die Kassiererin: „Möchten Sie eine Tüte?“ Fatma antwortet: „Nein danke, ich habe eine Tasche.“",
+      "tr": "Fatma süpermarkette ekmek, süt ve elma alıyor. Kasiyer kasada “Poşet ister misiniz?” diye soruyor. Fatma “Hayır teşekkürler, çantam var” diyor.",
+      "en": "Fatma buys bread, milk and apples in the supermarket. At checkout the cashier asks “Would you like a bag?” Fatma replies “No thanks, I have a bag.”",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Miktar, fiyat ve ödeme",
+        "en": "Quantity, price and payment",
+        "de": "Menge, Preis und Zahlung"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U09-D02.mp3",
+      "seconds": 14.64,
+      "sha256": "4c017c04f3f6fdf648bacbb14590793930f4b7289bd22a2f2daf2122d7945877",
+      "de": "Am Obststand kostet ein Kilo Bananen zwei Euro. Karim möchte ein halbes Kilo. Die Verkäuferin wiegt die Bananen ab und nennt den Preis. Karim bezahlt mit Karte.",
+      "tr": "Meyve tezgâhında bir kilo muz iki avro. Karim yarım kilo istiyor. Satıcı kadın muzları tartıp fiyatı söylüyor. Karim kartla ödüyor.",
+      "en": "At the fruit stand one kilo of bananas costs two euros. Karim wants half a kilo. The seller weighs the bananas and states the price. Karim pays by card.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Alışveriş listesi ve brauchen",
+        "en": "Shopping list and brauchen",
+        "de": "Einkaufsliste und brauchen"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U09-D03.mp3",
+      "seconds": 16.97,
+      "sha256": "d99305a0258fb0c2fae43c037fc0d386e1739f50ae2eb04c63e77f54120259f1",
+      "de": "Sarah schreibt eine Einkaufsliste für das Abendessen. Sie braucht Tomaten, Reis und Käse. Zu Hause findet sie noch Salz und Öl. Deshalb kauft sie diese Produkte nicht.",
+      "tr": "Sarah akşam yemeği için alışveriş listesi yazıyor. Domates, pirinç ve peynire ihtiyacı var. Evde hâlâ tuz ve yağ olduğunu görüyor. Bu nedenle bunları satın almıyor.",
+      "en": "Sarah writes a shopping list for dinner. She needs tomatoes, rice and cheese. At home she finds she still has salt and oil. Therefore she does not buy those products.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Fırında sipariş ve toplam",
+        "en": "Bakery orders and totals",
+        "de": "Bestellung und Summe beim Bäcker"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U09-D04.mp3",
+      "seconds": 14.16,
+      "sha256": "099ad851ad90af2e5ad5d11517fdd2f83aec737c7da251d3e025b2d81da14225",
+      "de": "Im Bäckerladen bestellt Jonas zwei Brötchen und ein Brot. Er fragt: „Was kostet alles zusammen?“ Die Verkäuferin nennt den Gesamtpreis. Jonas bezahlt bar und bedankt sich.",
+      "tr": "Fırında Jonas iki küçük ekmek ve bir ekmek sipariş ediyor. “Hepsi toplam ne kadar?” diye soruyor. Satıcı kadın toplam fiyatı söylüyor. Jonas nakit ödüyor ve teşekkür ediyor.",
+      "en": "At the bakery Jonas orders two rolls and a loaf. He asks “How much is everything together?” The seller states the total. Jonas pays cash and thanks her.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Pazarda alışveriş konuşması",
+        "en": "Market conversation",
+        "de": "Einkaufsgespräch auf dem Markt"
+      },
+      "src": "/almanca-akademisi-demo/audio_new/A1-U09-COMM.mp3",
+      "seconds": 24.31,
+      "sha256": "3af18c3392b49579d55e7adfe2c6bb8fdbd260f5dd146e569c3d7eda4442d414",
+      "de": "Nora: Guten Tag! Was kostet ein Kilo Äpfel?\nVerkäufer: Zwei Euro fünfzig. Die Birnen kosten drei Euro.\nNora: Dann nehme ich ein Kilo Äpfel und zwei Bananen.\nVerkäufer: Gern. Möchten Sie noch etwas?\nNora: Nein, danke. Kann ich mit Karte bezahlen?\nVerkäufer: Leider nicht. Nur bar.\nNora: Gut, ich habe Bargeld dabei.",
+      "tr": "Nora: İyi günler! Bir kilo elma ne kadar?\nSatıcı: İki avro elli. Armutlar üç avro.\nNora: O zaman bir kilo elma ve iki muz alıyorum.\nSatıcı: Memnuniyetle. Başka bir şey ister misiniz?\nNora: Hayır teşekkürler. Kartla ödeyebilir miyim?\nSatıcı: Maalesef hayır. Yalnızca nakit.\nNora: İyi, yanımda nakit var.",
+      "en": "Nora: Hello! How much is a kilo of apples?\nSeller: Two euros fifty. Pears cost three euros.\nNora: Then I will take a kilo of apples and two bananas.\nSeller: Gladly. Anything else?\nNora: No thanks. Can I pay by card?\nSeller: Unfortunately not. Cash only.\nNora: Good, I have cash with me.",
+      "original": true
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "Akkusativ: ein/einen/eine",
+      "en": "Accusative articles",
+      "de": "Akkusativartikel"
+    },
+    {
+      "tr": "möchten ve nehmen",
+      "en": "möchten and nehmen",
+      "de": "möchten und nehmen"
+    },
+    {
+      "tr": "Miktarlar ve fiyat",
+      "en": "Quantities and prices",
+      "de": "Mengen und Preise"
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich möchte … Apfel.",
+        "en": "Complete: Ich möchte … Apfel.",
+        "de": "Ergänzen Sie: Ich möchte … Apfel."
+      },
+      "answer": [
+        "einen"
+      ],
+      "feedback": {
+        "tr": "der Apfel → einen Apfel.",
+        "en": "Masculine accusative: einen Apfel.",
+        "de": "Maskuliner Akkusativ: einen Apfel."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-02",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich bestelle … Brot.",
+        "en": "Complete: Ich bestelle … Brot.",
+        "de": "Ergänzen Sie: Ich bestelle … Brot."
+      },
+      "answer": [
+        "ein"
+      ],
+      "feedback": {
+        "tr": "das Brot → ein Brot.",
+        "en": "Neuter accusative: ein Brot.",
+        "de": "Neutrum: ein Brot."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-03",
+      "type": "choice",
+      "prompt": {
+        "tr": "Yarım kilo kaç gram?",
+        "en": "How many grams in half a kilo?",
+        "de": "Wie viele Gramm sind ein halbes Kilo?"
+      },
+      "answer": "500",
+      "feedback": {
+        "tr": "Yarım kilo 500 gramdır.",
+        "en": "Half a kilo is 500 grams.",
+        "de": "Halbes Kilo = 500 Gramm."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "250",
+        "500",
+        "1000"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-04",
+      "type": "order",
+      "prompt": {
+        "tr": "Cümleyi oluşturun: Kartla ödeyebilir miyim?",
+        "en": "Build the sentence: Can I pay by card?",
+        "de": "Bilden Sie den Satz: Kann ich mit Karte bezahlen?"
+      },
+      "answer": "Kann ich mit Karte bezahlen?",
+      "feedback": {
+        "tr": "Kann başta, bezahlen sonda.",
+        "en": "Kann first, bezahlen last.",
+        "de": "Kann zuerst, bezahlen zuletzt."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "bezahlen?",
+        "ich",
+        "Kann",
+        "mit Karte"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ]
+    },
+    {
+      "id": "test-05",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich brauche … Käse. (kein)",
+        "en": "Complete: Ich brauche … Käse. (kein)",
+        "de": "Ergänzen Sie: Ich brauche … Käse. (kein)"
+      },
+      "answer": [
+        "keinen"
+      ],
+      "feedback": {
+        "tr": "Eril nesne keinen Käse.",
+        "en": "Masculine object: keinen Käse.",
+        "de": "Maskulines Objekt: keinen Käse."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-06",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Die Äpfel … vier Euro. (kosten)",
+        "en": "Complete: Die Äpfel … vier Euro. (kosten)",
+        "de": "Ergänzen Sie: Die Äpfel … vier Euro. (kosten)"
+      },
+      "answer": [
+        "kosten"
+      ],
+      "feedback": {
+        "tr": "Äpfel çoğul: kosten.",
+        "en": "Apples are plural: kosten.",
+        "de": "Äpfel ist Plural: kosten."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-07",
+      "type": "choice",
+      "prompt": {
+        "tr": "4,20 € nasıl söylenir?",
+        "en": "How is 4.20 euros said?",
+        "de": "Wie sagt man 4,20 Euro?"
+      },
+      "answer": "vier Euro zwanzig",
+      "feedback": {
+        "tr": "Yirmi sent zwanzig.",
+        "en": "Twenty cents: zwanzig.",
+        "de": "Zwanzig Cent."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "vier Euro zwei",
+        "vier Euro zwanzig",
+        "zwei Euro vierzig"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-08",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich … noch eine Tüte. (möchten)",
+        "en": "Complete: Ich … noch eine Tüte. (möchten)",
+        "de": "Ergänzen Sie: Ich … noch eine Tüte. (möchten)"
+      },
+      "answer": [
+        "möchte"
+      ],
+      "feedback": {
+        "tr": "ich möchte kibar istek.",
+        "en": "ich möchte is a polite wish.",
+        "de": "ich möchte drückt einen Wunsch aus."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-09",
+      "type": "choice",
+      "prompt": {
+        "tr": "Fatma kasiyere ne diyor?",
+        "en": "What does Fatma tell the cashier?",
+        "de": "Was sagt Fatma der Kassiererin?"
+      },
+      "answer": "Ich habe eine Tasche.",
+      "feedback": {
+        "tr": "Fatma çantası olduğunu söylüyor.",
+        "en": "She says she has a bag.",
+        "de": "Sie sagt, sie hat eine Tasche."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Ich habe eine Tasche.",
+        "Ich habe keine Tasche.",
+        "Ich habe kein Geld."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "test-10",
+      "type": "choice",
+      "prompt": {
+        "tr": "Karim hangi meyveyi alıyor?",
+        "en": "Which fruit does Karim buy?",
+        "de": "Welches Obst kauft Karim?"
+      },
+      "answer": "Bananen",
+      "feedback": {
+        "tr": "Tezgahta muz tartılıyor.",
+        "en": "Bananas are weighed.",
+        "de": "Die Bananen werden gewogen."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Äpfel",
+        "Birnen",
+        "Bananen"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "test-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sarah hangi peynir dışı ürünü alacak?",
+        "en": "Which other item does Sarah need?",
+        "de": "Welches weitere Produkt braucht Sarah?"
+      },
+      "answer": "Tomaten",
+      "feedback": {
+        "tr": "Tomaten ihtiyaç; Salz ve Öl var.",
+        "en": "Tomatoes are needed; salt and oil are at home.",
+        "de": "Tomaten werden benötigt; Salz und Öl sind da."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Tomaten",
+        "Salz",
+        "Öl"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "test-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "Jonas küçük ekmek dışında ne alıyor?",
+        "en": "What else does Jonas order?",
+        "de": "Was bestellt Jonas außer Brötchen?"
+      },
+      "answer": "ein Brot",
+      "feedback": {
+        "tr": "Jonas bestellt ein Brot.",
+        "en": "Jonas orders a loaf.",
+        "de": "Jonas bestellt ein Brot."
+      },
+      "errorTag": "listening",
+      "options": [
+        "eine Tüte",
+        "ein Brot",
+        "einen Kuchen"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    },
+    {
+      "id": "test-13",
+      "type": "choice",
+      "prompt": {
+        "tr": "Nora hangi ödeme biçimini soruyor?",
+        "en": "Which payment option does Nora ask about?",
+        "de": "Nach welcher Zahlungsart fragt Nora?"
+      },
+      "answer": "mit Karte",
+      "feedback": {
+        "tr": "Kann ich mit Karte bezahlen? diye soruyor.",
+        "en": "She asks if she can pay by card.",
+        "de": "Sie fragt: Kann ich mit Karte bezahlen?"
+      },
+      "errorTag": "listening",
+      "options": [
+        "mit Karte",
+        "per Rechnung",
+        "mit Gutschein"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "test-14",
+      "type": "choice",
+      "prompt": {
+        "tr": "Toplam fiyatı sormak için hangisi?",
+        "en": "Which asks the total?",
+        "de": "Welche Frage fragt nach der Summe?"
+      },
+      "answer": "Was kostet alles zusammen?",
+      "feedback": {
+        "tr": "alles zusammen tüm tutar.",
+        "en": "alles zusammen refers to the total.",
+        "de": "alles zusammen bezeichnet die Summe."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Was kostet alles zusammen?",
+        "Wo ist die Kasse?",
+        "Was möchten Sie?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-15",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich bezahle … Karte.",
+        "en": "Complete: Ich bezahle … Karte.",
+        "de": "Ergänzen Sie: Ich bezahle … Karte."
+      },
+      "answer": [
+        "mit"
+      ],
+      "feedback": {
+        "tr": "mit Karte = kartla ödeme.",
+        "en": "mit Karte = by card.",
+        "de": "mit Karte = Kartenzahlung."
+      },
+      "errorTag": "grammar"
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich kaufe … Apfel. (ein)",
+            "en": "Complete: Ich kaufe … Apfel. (ein)",
+            "de": "Ergänzen Sie: Ich kaufe … Apfel. (ein)"
+          },
+          "answer": [
+            "einen"
+          ],
+          "feedback": {
+            "tr": "Apfel eril; Akkusativ bir elma = einen Apfel.",
+            "en": "Apfel is masculine: einen Apfel.",
+            "de": "Apfel ist maskulin: einen Apfel."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r1-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ein Kilo Bananen … zwei Euro. (kosten)",
+            "en": "Complete: Ein Kilo Bananen … zwei Euro. (kosten)",
+            "de": "Ergänzen Sie: Ein Kilo Bananen … zwei Euro. (kosten)"
+          },
+          "answer": [
+            "kostet"
+          ],
+          "feedback": {
+            "tr": "Özne ein Kilo tekil; kostet.",
+            "en": "The subject ein Kilo is singular: kostet.",
+            "de": "Ein Kilo ist Singular: kostet."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r1-03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … Tomaten. (brauchen)",
+            "en": "Complete: Ich … Tomaten. (brauchen)",
+            "de": "Ergänzen Sie: Ich … Tomaten. (brauchen)"
+          },
+          "answer": [
+            "brauche"
+          ],
+          "feedback": {
+            "tr": "ich ile brauche.",
+            "en": "Ich takes brauche.",
+            "de": "Zu ich gehört brauche."
+          },
+          "errorTag": "grammar"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nasıl ödüyor?",
+            "en": "How does Karim pay?",
+            "de": "Wie bezahlt Karim?"
+          },
+          "answer": "mit Karte",
+          "feedback": {
+            "tr": "Metinde Karim bezahlt mit Karte.",
+            "en": "The text says Karim pays by card.",
+            "de": "Karim bezahlt mit Karte."
+          },
+          "errorTag": "listening",
+          "options": [
+            "bar",
+            "mit Karte",
+            "per Überweisung"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "r3-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Jonas … ein Brot. (bestellen)",
+            "en": "Complete: Jonas … ein Brot. (bestellen)",
+            "de": "Ergänzen Sie: Jonas … ein Brot. (bestellen)"
+          },
+          "answer": [
+            "bestellt"
+          ],
+          "feedback": {
+            "tr": "Jonas üçüncü tekil: bestellt.",
+            "en": "Jonas is third person: bestellt.",
+            "de": "Jonas ist dritte Person: bestellt."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r3-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Başka bir şey ister misiniz? sorusuna ret.",
+            "en": "Decline an offer of anything else.",
+            "de": "Lehnen Sie weitere Ware ab."
+          },
+          "answer": "Nein, danke.",
+          "feedback": {
+            "tr": "Nein, danke daha fazla ürün istemediğinizi belirtir.",
+            "en": "Nein, danke declines more items.",
+            "de": "Nein, danke lehnt weitere Ware ab."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Nein, danke.",
+            "Zwei Euro bitte.",
+            "Mit Bus."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fatma neden poşet istemiyor?",
+            "en": "Why does Fatma decline?",
+            "de": "Warum möchte Fatma keine Tüte?"
+          },
+          "answer": "Sie hat eine Tasche.",
+          "feedback": {
+            "tr": "Fatma ich habe eine Tasche diyor.",
+            "en": "Fatma says she has a bag.",
+            "de": "Fatma sagt: Ich habe eine Tasche."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Sie hat kein Geld.",
+            "Sie hat eine Tasche.",
+            "Sie kauft nichts."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "r7-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich brauche … Salz. (kein)",
+            "en": "Complete: Ich brauche … Salz. (kein)",
+            "de": "Ergänzen Sie: Ich brauche … Salz. (kein)"
+          },
+          "answer": [
+            "kein"
+          ],
+          "feedback": {
+            "tr": "Salz nötr; kein değişmez.",
+            "en": "Salz is neuter: kein.",
+            "de": "Salz ist neutrum: kein."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r7-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi ödeme şekli kabul ediliyor?",
+            "en": "Which payment is accepted?",
+            "de": "Welche Zahlungsart ist möglich?"
+          },
+          "answer": "nur bar",
+          "feedback": {
+            "tr": "Satıcı Leider nicht. Nur bar der.",
+            "en": "The seller says cash only.",
+            "de": "Der Verkäufer sagt: Nur bar."
+          },
+          "errorTag": "listening",
+          "options": [
+            "nur Karte",
+            "Karte und bar",
+            "nur bar"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "d04": "l04",
+    "comm": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-09-progress",
+    "AP-V16-A1-U09-COMM-response",
+    "AP-V16-A1-U09-COMM-objective"
+  ],
+  "turkishReadings": {
+    "der Apfel / die Äpfel": "dea apfıl / di epfıl",
+    "das Brot / die Brote": "das broot / di broote",
+    "die Milch": "di mil(ch₁)",
+    "möchten": "mö(ch₁)ten",
+    "die Tüte / die Tüten": "di tüü-te / di tüü-ten",
+    "die Tasche / die Taschen": "di taşe / di taşen",
+    "der Supermarkt / die Supermärkte": "dea zuupermarkt / di zuupermerkte",
+    "die Kasse / die Kassen": "di kase / di kasen",
+    "die Kassiererin / die Kassiererinnen": "di kasiirerin / di kasiirerinen",
+    "Ich kaufe einen Apfel.": "i(ch₁) kaufe aynen apfıl.",
+    "das Kilo / die Kilos": "das kiilo / di kiilos",
+    "die Banane / die Bananen": "di banaane / di banaanen",
+    "halb": "halp",
+    "bezahlen": "betsaalen",
+    "die Karte / die Karten": "di karte / di karten",
+    "bar": "baar",
+    "der Obststand / die Obststände": "dea opstştant / di opstştende",
+    "abwiegen": "apviigen",
+    "der Preis / die Preise": "dea prays / di prayze",
+    "Ich möchte ein halbes Kilo Bananen.": "i(ch₁) mö(ch₁)te ayn halbes kiilo banaanen.",
+    "brauchen": "brau(ch₂)en",
+    "die Tomate / die Tomaten": "di tomaate / di tomaaten",
+    "der Reis": "dea rays",
+    "das Salz": "das zalts",
+    "das Öl / die Öle": "das ööl / di ööle",
+    "der Käse / die Käse": "dea keeze / di keeze",
+    "die Einkaufsliste / die Einkaufslisten": "di aynkaufsliste / di aynkaufslisten",
+    "das Abendessen / die Abendessen": "das aabentesen / di aabentesen",
+    "noch": "no(ch₂)",
+    "Ich brauche Reis und Käse.": "i(ch₁) brau(ch₂)e rays unt keeze.",
+    "nehmen": "neemen",
+    "bestellen": "beştelen",
+    "das Brötchen / die Brötchen": "das brööt(ch₁)en / di brööt(ch₁)en",
+    "alles zusammen": "ales tsuzamen",
+    "der Gesamtpreis / die Gesamtpreise": "dea gezamtprays / di gezamtprayze",
+    "kosten": "kosten",
+    "der Bäckerladen / die Bäckerläden": "dea bekerlaaden / di bekerleeden",
+    "sich bedanken": "zi(ch₁) bedanken",
+    "Ich nehme zwei Brötchen.": "i(ch₁) neeme tsvay brööt(ch₁)en.",
+    "die Birne / die Birnen": "di birne / di birnen",
+    "zwei Euro fünfzig": "tsvay oyro fünf tsi(ch₁)",
+    "noch etwas": "no(ch₂) etvas",
+    "leider": "layda",
+    "das Bargeld": "das baargelt",
+    "dann": "dan",
+    "gern": "gern",
+    "dabei": "dabay",
+    "Was kostet ein Kilo Äpfel?": "vas kostet ayn kiilo epfıl?"
+  },
+  "project": {
+    "title": {
+      "tr": "Uygulama görevi",
+      "en": "Practical task",
+      "de": "Praxisaufgabe"
+    },
+    "prompt": {
+      "tr": "Kurgusal pazarda sekiz repliklik diyalog: iki ürün, miktar, fiyat, toplam ve ödeme. Sie kullanın.",
+      "en": "Write eight fictional market turns: two products, quantities, prices, total and payment. Use Sie.",
+      "de": "Schreiben Sie acht erfundene Markt-Redebeiträge: zwei Waren, Mengen, Preise, Summe, Zahlung. Verwenden Sie Sie."
+    },
+    "model": "A: Guten Tag! Was möchten Sie?\nB: Ich möchte ein Kilo Äpfel. Was kostet das?\nA: Zwei Euro.\nB: Ich nehme auch ein Brot.\nA: Gern. Alles zusammen kostet vier Euro.\nB: Kann ich mit Karte bezahlen?\nA: Ja, gern.\nB: Vielen Dank!",
+    "criteria": [
+      {
+        "tr": "İki ürün ve miktar açık.",
+        "en": "Two products and quantities are clear.",
+        "de": "Zwei Waren und Mengen sind klar."
+      },
+      {
+        "tr": "Akkusativ ve fiyat sorusu doğru.",
+        "en": "Accusative and price question are correct.",
+        "de": "Akkusativ und Preisfrage sind korrekt."
+      },
+      {
+        "tr": "Sie ve kibar kapanış kullanıldı.",
+        "en": "Polite Sie and closing used.",
+        "de": "Sie und höflicher Abschluss wurden verwendet."
+      }
+    ]
+  }
+}
