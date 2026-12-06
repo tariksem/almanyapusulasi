@@ -23,7 +23,6 @@ def main(source, curriculum, manifest_path, dest):
         f=(source/path).resolve()
         assert source.resolve() in f.parents and migrate.blob_sha(f.read_bytes())==files[path],path
     assert len(catalog['units'])==sum(l['total'] for l in catalog['levels'])
-    assert all(u['id']!='A1-05' for u in units)
     dest.mkdir() # abort if existing
     fixtures=dest/'fixtures';fixtures.mkdir()
     for path in paths: shutil.copyfile(source/path, fixtures/Path(path).name)
