@@ -1,0 +1,3352 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-11",
+  "title": {
+    "tr": "Şehirde yol bulma ve ulaşım",
+    "en": "Finding your way and transport",
+    "de": "Orientierung und Verkehr"
+  },
+  "goal": {
+    "tr": "Şehirde kibarca yol sorun, tarif verin ve ulaşım kalıplarını kullanın.",
+    "en": "Ask for and give directions politely and use transport phrases.",
+    "de": "Fragen Sie höflich nach dem Weg, geben Sie Auskunft und nutzen Sie Verkehrsangaben."
+  },
+  "shortGoal": {
+    "tr": "Şehirde kibarca yol sorun, tarif verin ve ulaşım kalıplarını kullanın.",
+    "en": "Ask for and give directions politely and use transport phrases.",
+    "de": "Fragen Sie höflich nach dem Weg, geben Sie Auskunft und nutzen Sie Verkehrsangaben."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Yol sorun, yönü anlayın",
+        "en": "Ask and understand directions",
+        "de": "Nach dem Weg fragen"
+      },
+      "goal": {
+        "tr": "Öğrenin: Yol sorun, yönü anlayın",
+        "en": "Learn: Ask and understand directions",
+        "de": "Lernziel: Nach dem Weg fragen"
+      },
+      "minutes": 30,
+      "firstWin": "Entschuldigung, wo ist der Bahnhof?",
+      "firstWinMeaning": {
+        "tr": "Affedersiniz, tren istasyonu nerede?",
+        "en": "Excuse me, where is the railway station?",
+        "de": "Entschuldigung, wo ist der Bahnhof?"
+      },
+      "recall": [
+        {
+          "tr": "A1-10: Wo ist die Küche? sorusunu söyleyin.",
+          "en": "Say Wo ist die Küche?",
+          "de": "Sagen Sie Wo ist die Küche?"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Yer sorusu",
+            "en": "Asking where",
+            "de": "Wo-Frage"
+          },
+          "goal": {
+            "tr": "Yer sorusu",
+            "en": "Asking where",
+            "de": "Wo-Frage"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Bahnhof / die Bahnhöfe — tren istasyonu",
+              "en": "der Bahnhof / die Bahnhöfe — railway station",
+              "de": "der Bahnhof / die Bahnhöfe"
+            },
+            {
+              "tr": "das Rathaus / die Rathäuser — belediye binası",
+              "en": "das Rathaus / die Rathäuser — town hall",
+              "de": "das Rathaus / die Rathäuser"
+            },
+            {
+              "tr": "Entschuldigung — affedersiniz",
+              "en": "Entschuldigung — excuse me",
+              "de": "Entschuldigung"
+            }
+          ],
+          "example": "Wo ist der Bahnhof?",
+          "exampleMeaning": {
+            "tr": "Tren istasyonu nerede?",
+            "en": "Where is the station?",
+            "de": "Wo ist der Bahnhof?"
+          },
+          "rule": {
+            "tr": "Wo ist + tekil yer; Wo sind + çoğul yer. Entschuldigung ile kibar başlayın.",
+            "en": "Wo ist + singular place; Wo sind + plural places. Start politely with Entschuldigung.",
+            "de": "Wo ist + Singular; Wo sind + Plural. Höflich mit Entschuldigung beginnen."
+          },
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Resmî emir kipi",
+            "en": "Formal imperative",
+            "de": "Höflicher Imperativ"
+          },
+          "goal": {
+            "tr": "Resmî emir kipi",
+            "en": "Formal imperative",
+            "de": "Höflicher Imperativ"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "geradeaus — dümdüz",
+              "en": "geradeaus — straight ahead",
+              "de": "geradeaus"
+            },
+            {
+              "tr": "rechts — sağa/sağda",
+              "en": "rechts — right",
+              "de": "rechts"
+            },
+            {
+              "tr": "links — sola/solda",
+              "en": "links — left",
+              "de": "links"
+            }
+          ],
+          "example": "Gehen Sie geradeaus und dann rechts.",
+          "exampleMeaning": {
+            "tr": "Düz gidin, sonra sağa.",
+            "en": "Go straight and then right.",
+            "de": "Gehen Sie geradeaus und dann rechts."
+          },
+          "rule": {
+            "tr": "Sie emir kipinde fiil başta, Sie sonra: Gehen Sie …! Geradeaus düz, rechts sağ, links sol.",
+            "en": "Formal imperatives start with the verb then Sie. geradeaus straight, rechts right, links left.",
+            "de": "Höflicher Imperativ: Verb + Sie; geradeaus, rechts, links."
+          },
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Yol sorun, yönü anlayın",
+            "en": "Learn: Ask and understand directions",
+            "de": "Lernziel: Nach dem Weg fragen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Minute / die Minuten — dakika",
+              "en": "die Minute / die Minuten — minute",
+              "de": "die Minute / die Minuten"
+            },
+            {
+              "tr": "erreichen — varmak",
+              "en": "erreichen — reach",
+              "de": "erreichen"
+            },
+            {
+              "tr": "der Tourist / die Touristen — turist",
+              "en": "der Tourist / die Touristen — tourist",
+              "de": "der Tourist / die Touristen"
+            }
+          ],
+          "example": "Nach fünf Minuten erreicht der Tourist den Bahnhof.",
+          "exampleMeaning": {
+            "tr": "Beş dakika sonra turist istasyona varıyor.",
+            "en": "After five minutes the tourist reaches the station.",
+            "de": "Der Tourist erreicht den Bahnhof nach fünf Minuten."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ],
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Wo ist der Bahnhof?",
+          "Gehen Sie geradeaus und dann rechts."
+        ],
+        [
+          "Entschuldigung, wo ist der Bahnhof?",
+          "Nach fünf Minuten erreicht der Tourist den Bahnhof."
+        ]
+      ],
+      "explanation": {
+        "tr": "Wo ist + tekil yer; Wo sind + çoğul yer. Entschuldigung ile kibar başlayın.",
+        "en": "Wo ist + singular place; Wo sind + plural places. Start politely with Entschuldigung.",
+        "de": "Wo ist + Singular; Wo sind + Plural. Höflich mit Entschuldigung beginnen."
+      },
+      "why": {
+        "tr": "Sie emir kipinde fiil başta, Sie sonra: Gehen Sie …! Geradeaus düz, rechts sağ, links sol.",
+        "en": "Formal imperatives start with the verb then Sie. geradeaus straight, rechts right, links left.",
+        "de": "Höflicher Imperativ: Verb + Sie; geradeaus, rechts, links."
+      },
+      "pitfalls": {
+        "tr": "Gehen du değil, resmî Gehen Sie.",
+        "en": "Formal imperative: Gehen Sie.",
+        "de": "Höflicher Imperativ: Gehen Sie."
+      },
+      "culture": {
+        "tr": "Yönü anlamazsanız Bitte noch einmal sagen? diye sorun.",
+        "en": "Ask for repetition if needed.",
+        "de": "Bitten Sie bei Bedarf um Wiederholung."
+      },
+      "pronunciation": {
+        "words": [
+          "Bahnhof",
+          "geradeaus",
+          "rechts"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "Bahnhof içinde uzun a ve o; rechts ch₁.",
+          "en": "Bahnhof has long a and o; rechts front ch.",
+          "de": "Bahnhof mit langem a und o; rechts Ich-Laut."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Bahnhof / die Bahnhöfe",
+          "tr": "tren istasyonu",
+          "en": "railway station"
+        },
+        {
+          "de": "das Rathaus / die Rathäuser",
+          "tr": "belediye binası",
+          "en": "town hall"
+        },
+        {
+          "de": "Entschuldigung",
+          "tr": "affedersiniz",
+          "en": "excuse me"
+        },
+        {
+          "de": "geradeaus",
+          "tr": "dümdüz",
+          "en": "straight ahead"
+        },
+        {
+          "de": "rechts",
+          "tr": "sağa/sağda",
+          "en": "right"
+        },
+        {
+          "de": "links",
+          "tr": "sola/solda",
+          "en": "left"
+        },
+        {
+          "de": "die Minute / die Minuten",
+          "tr": "dakika",
+          "en": "minute"
+        },
+        {
+          "de": "erreichen",
+          "tr": "varmak",
+          "en": "reach"
+        },
+        {
+          "de": "der Tourist / die Touristen",
+          "tr": "turist",
+          "en": "tourist"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Tren istasyonu nerede?",
+            "en": "Build the sentence: Where is the station?",
+            "de": "Bilden Sie den Satz: Wo ist der Bahnhof?"
+          },
+          "answer": "Wo ist der Bahnhof?",
+          "feedback": {
+            "tr": "Wo soru sözcüğü, ist ikinci.",
+            "en": "Wo is first, ist second.",
+            "de": "Wo zuerst, ist an zweiter Stelle."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "der Bahnhof?",
+            "Wo",
+            "ist"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Wo … das Rathaus?",
+            "en": "Complete: Wo … das Rathaus?",
+            "de": "Ergänzen Sie: Wo … das Rathaus?"
+          },
+          "answer": [
+            "ist"
+          ],
+          "feedback": {
+            "tr": "Rathaus tekil; ist.",
+            "en": "Rathaus singular: ist.",
+            "de": "Rathaus Singular: ist."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l01-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Dümdüz gidin.",
+            "en": "Build the sentence: Go straight ahead.",
+            "de": "Bilden Sie den Satz: Gehen Sie geradeaus."
+          },
+          "answer": "Gehen Sie geradeaus.",
+          "feedback": {
+            "tr": "Gehen + Sie, sonra yön.",
+            "en": "Gehen + Sie, then direction.",
+            "de": "Gehen + Sie, dann Richtung."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "geradeaus.",
+            "Sie",
+            "Gehen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Sağa dönün.",
+            "en": "Turn right.",
+            "de": "Biegen Sie rechts ab."
+          },
+          "answer": "Biegen Sie rechts ab.",
+          "feedback": {
+            "tr": "rechts sağ; abbiegen ayrılır.",
+            "en": "rechts means right; abbiegen separates.",
+            "de": "rechts = rechte Seite; abbiegen trennbar."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Biegen Sie links ab.",
+            "Biegen Sie rechts ab.",
+            "Gehen Sie zurück."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Turist nereden başlıyor?",
+            "en": "Where is the tourist at first?",
+            "de": "Wo steht der Tourist zuerst?"
+          },
+          "answer": "vor dem Rathaus",
+          "feedback": {
+            "tr": "Turist vor dem Rathaus duruyor.",
+            "en": "The tourist stands in front of town hall.",
+            "de": "Der Tourist steht vor dem Rathaus."
+          },
+          "errorTag": "listening",
+          "options": [
+            "vor dem Rathaus",
+            "vor dem Bahnhof",
+            "im Museum"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Düz gittikten sonra hangi yöne?",
+            "en": "Which way after straight ahead?",
+            "de": "Wohin nach geradeaus?"
+          },
+          "answer": "rechts",
+          "feedback": {
+            "tr": "Kadın geradeaus und dann rechts diyor.",
+            "en": "She says straight then right.",
+            "de": "Geradeaus und dann rechts."
+          },
+          "errorTag": "listening",
+          "options": [
+            "links",
+            "rechts",
+            "zurück"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kaç dakikada varıyor?",
+            "en": "How many minutes does it take?",
+            "de": "Nach wie vielen Minuten erreicht er den Bahnhof?"
+          },
+          "answer": "fünf",
+          "feedback": {
+            "tr": "Nach fünf Minuten istasyonu buluyor.",
+            "en": "He reaches it after five minutes.",
+            "de": "Nach fünf Minuten erreicht er ihn."
+          },
+          "errorTag": "listening",
+          "options": [
+            "drei",
+            "fünf",
+            "zehn"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Hayalî bir yerde belediye binasından istasyona kibarca yol sorun ve iki yön verin.",
+        "en": "Ask politely for directions and give two directions from a fictional town hall.",
+        "de": "Fragen Sie höflich nach dem Weg und geben Sie zwei Richtungen in einer erfundenen Stadt."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Otobüsle ulaşım",
+        "en": "Travel by bus",
+        "de": "Mit dem Bus fahren"
+      },
+      "goal": {
+        "tr": "Öğrenin: Otobüsle ulaşım",
+        "en": "Learn: Travel by bus",
+        "de": "Lernziel: Mit dem Bus fahren"
+      },
+      "minutes": 30,
+      "firstWin": "Ich fahre mit dem Bus zum Kurs.",
+      "firstWinMeaning": {
+        "tr": "Kursa otobüsle gidiyorum.",
+        "en": "I go to class by bus.",
+        "de": "Ich fahre mit dem Bus zum Kurs."
+      },
+      "recall": [
+        {
+          "tr": "Gehen Sie geradeaus cümlesini hatırlayın.",
+          "en": "Recall Gehen Sie geradeaus.",
+          "de": "Erinnern Sie sich an Gehen Sie geradeaus."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "mit + Dativ, zu + Dativ",
+            "en": "mit and zu with dative",
+            "de": "mit und zu mit Dativ"
+          },
+          "goal": {
+            "tr": "mit + Dativ, zu + Dativ",
+            "en": "mit and zu with dative",
+            "de": "mit und zu mit Dativ"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Bus / die Busse — otobüs",
+              "en": "der Bus / die Busse — bus",
+              "de": "der Bus / die Busse"
+            },
+            {
+              "tr": "die Bahn / die Bahnen — tren/hat",
+              "en": "die Bahn / die Bahnen — train",
+              "de": "die Bahn / die Bahnen"
+            },
+            {
+              "tr": "der Sprachkurs / die Sprachkurse — dil kursu",
+              "en": "der Sprachkurs / die Sprachkurse — language course",
+              "de": "der Sprachkurs / die Sprachkurse"
+            }
+          ],
+          "example": "Mert fährt zum Sprachkurs.",
+          "exampleMeaning": {
+            "tr": "Mert dil kursuna gidiyor.",
+            "en": "Mert goes to language class.",
+            "de": "Mert fährt zum Sprachkurs."
+          },
+          "rule": {
+            "tr": "mit dem Bus, mit der Bahn; zu dem = zum, zu der = zur. Kalıpları bütün öğrenin.",
+            "en": "mit dem Bus, mit der Bahn; zu dem = zum, zu der = zur. Learn as phrases.",
+            "de": "mit dem Bus, mit der Bahn; zu dem = zum, zu der = zur."
+          },
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Biniş ve iniş",
+            "en": "Boarding and getting off",
+            "de": "Einsteigen und aussteigen"
+          },
+          "goal": {
+            "tr": "Biniş ve iniş",
+            "en": "Boarding and getting off",
+            "de": "Einsteigen und aussteigen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Haltestelle / die Haltestellen — durak",
+              "en": "die Haltestelle / die Haltestellen — stop",
+              "de": "die Haltestelle / die Haltestellen"
+            },
+            {
+              "tr": "einsteigen — binmek",
+              "en": "einsteigen — get on",
+              "de": "einsteigen"
+            },
+            {
+              "tr": "aussteigen — inmek",
+              "en": "aussteigen — get off",
+              "de": "aussteigen"
+            }
+          ],
+          "example": "Er steigt an der Haltestelle ein.",
+          "exampleMeaning": {
+            "tr": "Durakta biniyor.",
+            "en": "He gets on at the stop.",
+            "de": "Er steigt an der Haltestelle ein."
+          },
+          "rule": {
+            "tr": "einsteigen ve aussteigen ayrılır: ich steige ein, ich steige aus. An der Haltestelle nerede sorusuna cevap.",
+            "en": "einsteigen and aussteigen separate; an der Haltestelle gives location.",
+            "de": "einsteigen/aussteigen trennbar; an der Haltestelle bezeichnet den Ort."
+          },
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Otobüsle ulaşım",
+            "en": "Learn: Travel by bus",
+            "de": "Lernziel: Mit dem Bus fahren"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Station / die Stationen — durak/istasyon",
+              "en": "die Station / die Stationen — stop/station",
+              "de": "die Station / die Stationen"
+            },
+            {
+              "tr": "später — daha sonra",
+              "en": "später — later",
+              "de": "später"
+            },
+            {
+              "tr": "zu Fuß — yürüyerek",
+              "en": "zu Fuß — on foot",
+              "de": "zu Fuß"
+            }
+          ],
+          "example": "Drei Stationen später steigt er aus.",
+          "exampleMeaning": {
+            "tr": "Üç durak sonra iniyor.",
+            "en": "He gets off three stops later.",
+            "de": "Drei Stationen später steigt er aus."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ],
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Mert fährt zum Sprachkurs.",
+          "Er steigt an der Haltestelle ein."
+        ],
+        [
+          "Ich fahre mit dem Bus zum Kurs.",
+          "Drei Stationen später steigt er aus."
+        ]
+      ],
+      "explanation": {
+        "tr": "mit dem Bus, mit der Bahn; zu dem = zum, zu der = zur. Kalıpları bütün öğrenin.",
+        "en": "mit dem Bus, mit der Bahn; zu dem = zum, zu der = zur. Learn as phrases.",
+        "de": "mit dem Bus, mit der Bahn; zu dem = zum, zu der = zur."
+      },
+      "why": {
+        "tr": "einsteigen ve aussteigen ayrılır: ich steige ein, ich steige aus. An der Haltestelle nerede sorusuna cevap.",
+        "en": "einsteigen and aussteigen separate; an der Haltestelle gives location.",
+        "de": "einsteigen/aussteigen trennbar; an der Haltestelle bezeichnet den Ort."
+      },
+      "pitfalls": {
+        "tr": "mit den Bus değil mit dem Bus.",
+        "en": "Use mit dem Bus.",
+        "de": "mit dem Bus, nicht den Bus."
+      },
+      "culture": {
+        "tr": "Gerçek yolculuk öncesi güncel saatleri kontrol edin; kayıttaki rota örnek.",
+        "en": "Check current schedules before real journeys; this route is fictional.",
+        "de": "Aktuelle Fahrpläne prüfen; die Route ist ein Beispiel."
+      },
+      "pronunciation": {
+        "words": [
+          "Sprachkurs",
+          "Haltestelle",
+          "steigt"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "Sprachkurs schp ve ch₂ içerir; steigt st başta şt.",
+          "en": "Sprachkurs has shp and back ch; steigt initial sht.",
+          "de": "Sprachkurs mit [ʃp] und Ach-Laut, steigt mit [ʃt]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Bus / die Busse",
+          "tr": "otobüs",
+          "en": "bus"
+        },
+        {
+          "de": "die Bahn / die Bahnen",
+          "tr": "tren/hat",
+          "en": "train"
+        },
+        {
+          "de": "der Sprachkurs / die Sprachkurse",
+          "tr": "dil kursu",
+          "en": "language course"
+        },
+        {
+          "de": "die Haltestelle / die Haltestellen",
+          "tr": "durak",
+          "en": "stop"
+        },
+        {
+          "de": "einsteigen",
+          "tr": "binmek",
+          "en": "get on"
+        },
+        {
+          "de": "aussteigen",
+          "tr": "inmek",
+          "en": "get off"
+        },
+        {
+          "de": "die Station / die Stationen",
+          "tr": "durak/istasyon",
+          "en": "stop/station"
+        },
+        {
+          "de": "später",
+          "tr": "daha sonra",
+          "en": "later"
+        },
+        {
+          "de": "zu Fuß",
+          "tr": "yürüyerek",
+          "en": "on foot"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich fahre mit … Bus.",
+            "en": "Complete: Ich fahre mit … Bus.",
+            "de": "Ergänzen Sie: Ich fahre mit … Bus."
+          },
+          "answer": [
+            "dem"
+          ],
+          "feedback": {
+            "tr": "mit + Dativ: dem Bus.",
+            "en": "mit + dative: dem Bus.",
+            "de": "mit + Dativ: dem Bus."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l02-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Dil kursuna hangisi?",
+            "en": "Which means to the language class?",
+            "de": "Was bedeutet zum Sprachkurs?"
+          },
+          "answer": "zum Sprachkurs",
+          "feedback": {
+            "tr": "der Sprachkurs: zu dem → zum.",
+            "en": "zu dem contracts to zum.",
+            "de": "zu dem → zum."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "zum Sprachkurs",
+            "zur Sprachkurs",
+            "mit Sprachkurs"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich steige in den Bus … . (binmek/get on/einsteigen)",
+            "en": "Complete: Ich steige in den Bus … . (binmek/get on/einsteigen)",
+            "de": "Ergänzen Sie: Ich steige in den Bus … . (binmek/get on/einsteigen)"
+          },
+          "answer": [
+            "ein"
+          ],
+          "feedback": {
+            "tr": "einsteigen → steige … ein.",
+            "en": "einsteigen → steige … ein.",
+            "de": "einsteigen → steige … ein."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l02-e04",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Üç durak sonra iniyorum.",
+            "en": "Build the sentence: I get off three stops later.",
+            "de": "Bilden Sie den Satz: Drei Stationen später steige ich aus."
+          },
+          "answer": "Drei Stationen später steige ich aus.",
+          "feedback": {
+            "tr": "Zaman ifadesi başta; steige ikinci, aus sonda.",
+            "en": "Time first, steige second, aus last.",
+            "de": "Zeit zuerst, steige an zweiter Stelle, aus zuletzt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "aus.",
+            "Drei Stationen später",
+            "steige"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Mert hangi durakta biniyor?",
+            "en": "At which stop does Mert board?",
+            "de": "An welcher Haltestelle steigt Mert ein?"
+          },
+          "answer": "Markt",
+          "feedback": {
+            "tr": "Haltestelle Markt deniyor.",
+            "en": "He boards at Markt.",
+            "de": "Haltestelle Markt."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Markt",
+            "Rathaus",
+            "Bahnhof"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kaç durak sonra iniyor?",
+            "en": "How many stops later does he get off?",
+            "de": "Nach wie vielen Stationen steigt er aus?"
+          },
+          "answer": "drei",
+          "feedback": {
+            "tr": "Drei Stationen später.",
+            "en": "Three stops later.",
+            "de": "Drei Stationen später."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zwei",
+            "drei",
+            "vier"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "İndikten sonra kaç dakika yürüyor?",
+            "en": "How many minutes does he walk?",
+            "de": "Wie viele Minuten geht er danach zu Fuß?"
+          },
+          "answer": "zwei",
+          "feedback": {
+            "tr": "noch zwei Minuten zu Fuß.",
+            "en": "Two more minutes on foot.",
+            "de": "Noch zwei Minuten zu Fuß."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zwei",
+            "fünf",
+            "zehn"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir otobüs rotasını üç cümleyle yazın: biniş, durak sayısı, iniş.",
+        "en": "Write three sentences about a fictional bus route: boarding, stops, alighting.",
+        "de": "Schreiben Sie drei Sätze zu einer erfundenen Busfahrt: Einstieg, Stationen, Ausstieg."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Şehirde konumlar",
+        "en": "Places around town",
+        "de": "Orte in der Stadt"
+      },
+      "goal": {
+        "tr": "Öğrenin: Şehirde konumlar",
+        "en": "Learn: Places around town",
+        "de": "Lernziel: Orte in der Stadt"
+      },
+      "minutes": 30,
+      "firstWin": "Die Apotheke ist neben der Bank.",
+      "firstWinMeaning": {
+        "tr": "Eczane bankanın yanında.",
+        "en": "The pharmacy is next to the bank.",
+        "de": "Die Apotheke ist neben der Bank."
+      },
+      "recall": [
+        {
+          "tr": "Bir araçla gidiş için mit dem … kullanın.",
+          "en": "Use mit dem … for transport.",
+          "de": "Nennen Sie ein Verkehrsmittel mit mit dem …"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Şehirdeki yerler",
+            "en": "Places in town",
+            "de": "Stadtorte"
+          },
+          "goal": {
+            "tr": "Şehirdeki yerler",
+            "en": "Places in town",
+            "de": "Stadtorte"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Apotheke / die Apotheken — eczane",
+              "en": "die Apotheke / die Apotheken — pharmacy",
+              "de": "die Apotheke / die Apotheken"
+            },
+            {
+              "tr": "die Bank / die Banken — banka",
+              "en": "die Bank / die Banken — bank",
+              "de": "die Bank / die Banken"
+            },
+            {
+              "tr": "die Ampel / die Ampeln — trafik ışığı",
+              "en": "die Ampel / die Ampeln — traffic light",
+              "de": "die Ampel / die Ampeln"
+            }
+          ],
+          "example": "Wo ist die Apotheke?",
+          "exampleMeaning": {
+            "tr": "Eczane nerede?",
+            "en": "Where is the pharmacy?",
+            "de": "Wo ist die Apotheke?"
+          },
+          "rule": {
+            "tr": "die Apotheke, die Bank, die Ampel dişildir. Yer sorusunu Wo ist …? ile kurun.",
+            "en": "Apotheke, Bank, Ampel are feminine; use Wo ist …?",
+            "de": "Apotheke, Bank, Ampel sind feminin; Wo ist …?"
+          },
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Yanında, sol tarafta",
+            "en": "Beside and on the left",
+            "de": "Neben und links"
+          },
+          "goal": {
+            "tr": "Yanında, sol tarafta",
+            "en": "Beside and on the left",
+            "de": "Neben und links"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Seite / die Seiten — taraf",
+              "en": "die Seite / die Seiten — side",
+              "de": "die Seite / die Seiten"
+            },
+            {
+              "tr": "links — sol tarafta",
+              "en": "links — left",
+              "de": "links"
+            },
+            {
+              "tr": "die Straße / die Straßen — cadde",
+              "en": "die Straße / die Straßen — street",
+              "de": "die Straße / die Straßen"
+            }
+          ],
+          "example": "Die Apotheke liegt neben der Bank.",
+          "exampleMeaning": {
+            "tr": "Eczane bankanın yanında bulunuyor.",
+            "en": "The pharmacy is beside the bank.",
+            "de": "Die Apotheke liegt neben der Bank."
+          },
+          "rule": {
+            "tr": "Wo? neben der Bank; auf der linken Seite. Über die Straße hareket kalıbıdır; sabit yer ile ayırın.",
+            "en": "Location: neben der Bank, auf der linken Seite. über die Straße indicates movement.",
+            "de": "Wo? neben der Bank, auf der linken Seite; über die Straße bezeichnet Bewegung."
+          },
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Şehirde konumlar",
+            "en": "Learn: Places around town",
+            "de": "Lernziel: Orte in der Stadt"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Passant / die Passanten — yoldan geçen kişi",
+              "en": "der Passant / die Passanten — passer-by",
+              "de": "der Passant / die Passanten"
+            },
+            {
+              "tr": "zeigen — göstermek",
+              "en": "zeigen — show",
+              "de": "zeigen"
+            },
+            {
+              "tr": "die Straßenseite / die Straßenseiten — caddenin tarafı",
+              "en": "die Straßenseite / die Straßenseiten — side of the street",
+              "de": "die Straßenseite / die Straßenseiten"
+            }
+          ],
+          "example": "Die Apotheke liegt neben der Bank.",
+          "exampleMeaning": {
+            "tr": "Eczane bankanın yanında.",
+            "en": "The pharmacy is beside the bank.",
+            "de": "Die Apotheke liegt neben der Bank."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l03-e05",
+            "l03-e06",
+            "l03-e07"
+          ],
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Wo ist die Apotheke?",
+          "Die Apotheke liegt neben der Bank."
+        ],
+        [
+          "Die Apotheke ist neben der Bank.",
+          "Die Apotheke liegt neben der Bank."
+        ]
+      ],
+      "explanation": {
+        "tr": "die Apotheke, die Bank, die Ampel dişildir. Yer sorusunu Wo ist …? ile kurun.",
+        "en": "Apotheke, Bank, Ampel are feminine; use Wo ist …?",
+        "de": "Apotheke, Bank, Ampel sind feminin; Wo ist …?"
+      },
+      "why": {
+        "tr": "Wo? neben der Bank; auf der linken Seite. Über die Straße hareket kalıbıdır; sabit yer ile ayırın.",
+        "en": "Location: neben der Bank, auf der linken Seite. über die Straße indicates movement.",
+        "de": "Wo? neben der Bank, auf der linken Seite; über die Straße bezeichnet Bewegung."
+      },
+      "pitfalls": {
+        "tr": "neben die Bank hareket, neben der Bank yer.",
+        "en": "neben die indicates movement; neben der location.",
+        "de": "Wohin? neben die Bank; Wo? neben der Bank."
+      },
+      "culture": {
+        "tr": "Trafik ışığına uymak önemlidir; burada dil kalıpları çalışılır.",
+        "en": "Follow signals; this is language practice.",
+        "de": "Beachten Sie Ampeln; hier üben Sie Sprache."
+      },
+      "pronunciation": {
+        "words": [
+          "Apotheke",
+          "Bank",
+          "Ampel"
+        ],
+        "audio": "old-d03",
+        "note": {
+          "tr": "Apotheke içinde th = t; Ampel sonunda el kısa.",
+          "en": "th in Apotheke sounds like t; Ampel ends in el.",
+          "de": "th in Apotheke klingt wie t; Ampel endet auf el."
+        }
+      },
+      "vocab": [
+        {
+          "de": "die Apotheke / die Apotheken",
+          "tr": "eczane",
+          "en": "pharmacy"
+        },
+        {
+          "de": "die Bank / die Banken",
+          "tr": "banka",
+          "en": "bank"
+        },
+        {
+          "de": "die Ampel / die Ampeln",
+          "tr": "trafik ışığı",
+          "en": "traffic light"
+        },
+        {
+          "de": "die Seite / die Seiten",
+          "tr": "taraf",
+          "en": "side"
+        },
+        {
+          "de": "links",
+          "tr": "sol tarafta",
+          "en": "left"
+        },
+        {
+          "de": "die Straße / die Straßen",
+          "tr": "cadde",
+          "en": "street"
+        },
+        {
+          "de": "der Passant / die Passanten",
+          "tr": "yoldan geçen kişi",
+          "en": "passer-by"
+        },
+        {
+          "de": "zeigen",
+          "tr": "göstermek",
+          "en": "show"
+        },
+        {
+          "de": "die Straßenseite / die Straßenseiten",
+          "tr": "caddenin tarafı",
+          "en": "side of the street"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l03-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Wo ist … Apotheke?",
+            "en": "Complete: Wo ist … Apotheke?",
+            "de": "Ergänzen Sie: Wo ist … Apotheke?"
+          },
+          "answer": [
+            "die"
+          ],
+          "feedback": {
+            "tr": "Apotheke dişil: die.",
+            "en": "Apotheke feminine: die.",
+            "de": "Apotheke feminin: die."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Trafik ışığı hangisi?",
+            "en": "Which is a traffic light?",
+            "de": "Welches Wort bezeichnet eine Ampel?"
+          },
+          "answer": "die Ampel",
+          "feedback": {
+            "tr": "Ampel trafik ışığıdır.",
+            "en": "Ampel means traffic light.",
+            "de": "Ampel bezeichnet ein Lichtsignal."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "die Ampel",
+            "die Bank",
+            "die Straße"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Die Apotheke liegt neben … Bank.",
+            "en": "Complete: Die Apotheke liegt neben … Bank.",
+            "de": "Ergänzen Sie: Die Apotheke liegt neben … Bank."
+          },
+          "answer": [
+            "der"
+          ],
+          "feedback": {
+            "tr": "Wo? neben + Dativ: der Bank.",
+            "en": "Location next to: dative der Bank.",
+            "de": "Wo? neben + Dativ: der Bank."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Sol tarafta hangisi?",
+            "en": "Which is on the left side?",
+            "de": "Was bedeutet auf der linken Seite?"
+          },
+          "answer": "auf der linken Seite",
+          "feedback": {
+            "tr": "linke Seite sol taraf.",
+            "en": "linke Seite means left side.",
+            "de": "linke Seite bezeichnet links."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "auf der rechten Seite",
+            "auf der linken Seite",
+            "vor dem Rathaus"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Lea nereyi arıyor?",
+            "en": "Which place does Lea seek?",
+            "de": "Welchen Ort sucht Lea?"
+          },
+          "answer": "die Apotheke",
+          "feedback": {
+            "tr": "Lea Wo ist die Apotheke? diyor.",
+            "en": "Lea asks for the pharmacy.",
+            "de": "Lea fragt: Wo ist die Apotheke?"
+          },
+          "errorTag": "listening",
+          "options": [
+            "die Apotheke",
+            "den Bahnhof",
+            "die Bank"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Eczane hangi yapının yanında?",
+            "en": "Next to which place is it?",
+            "de": "Neben welchem Ort liegt die Apotheke?"
+          },
+          "answer": "der Bank",
+          "feedback": {
+            "tr": "neben der Bank deniyor.",
+            "en": "It is next to the bank.",
+            "de": "Neben der Bank."
+          },
+          "errorTag": "listening",
+          "options": [
+            "dem Museum",
+            "der Bank",
+            "dem Rathaus"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Adam hangi tarafı gösteriyor?",
+            "en": "Which side does the man point to?",
+            "de": "Welche Straßenseite zeigt der Mann?"
+          },
+          "answer": "die linke",
+          "feedback": {
+            "tr": "die linke Straßenseite.",
+            "en": "He points to the left side.",
+            "de": "Die linke Straßenseite."
+          },
+          "errorTag": "listening",
+          "options": [
+            "die linke",
+            "die rechte",
+            "beide"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Hayalî bir sokakta eczane, banka ve durak için iki yer tarifi yazın.",
+        "en": "Write two location sentences for a fictional street with pharmacy, bank and stop.",
+        "de": "Schreiben Sie zwei Ortsangaben für Apotheke, Bank und Haltestelle in einer erfundenen Straße."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Haritadan rota seçin",
+        "en": "Choose a route on a map",
+        "de": "Einen Weg auf der Karte wählen"
+      },
+      "goal": {
+        "tr": "Öğrenin: Haritadan rota seçin",
+        "en": "Learn: Choose a route on a map",
+        "de": "Lernziel: Einen Weg auf der Karte wählen"
+      },
+      "minutes": 30,
+      "firstWin": "Ich möchte zum Museum.",
+      "firstWinMeaning": {
+        "tr": "Müzeye gitmek istiyorum.",
+        "en": "I would like to go to the museum.",
+        "de": "Ich möchte zum Museum."
+      },
+      "recall": [
+        {
+          "tr": "Apotheke için bir konum cümlesi söyleyin.",
+          "en": "State a location for the pharmacy.",
+          "de": "Nennen Sie einen Ort der Apotheke."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Kent ve şehirler: zu/nach",
+            "en": "Places and cities: zu/nach",
+            "de": "Orte und Städte: zu/nach"
+          },
+          "goal": {
+            "tr": "Kent ve şehirler: zu/nach",
+            "en": "Places and cities: zu/nach",
+            "de": "Orte und Städte: zu/nach"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Museum / die Museen — müze",
+              "en": "das Museum / die Museen — museum",
+              "de": "das Museum / die Museen"
+            },
+            {
+              "tr": "nach — …-e (şehir)",
+              "en": "nach — to (city)",
+              "de": "nach"
+            },
+            {
+              "tr": "zum — …-e (der/das)",
+              "en": "zum — to the",
+              "de": "zum"
+            }
+          ],
+          "example": "Ich fahre nach Münster. Ich gehe zum Museum.",
+          "exampleMeaning": {
+            "tr": "Münster’e gidiyorum. Müzeye gidiyorum.",
+            "en": "I travel to Münster. I go to the museum.",
+            "de": "Ich fahre nach Münster. Ich gehe zum Museum."
+          },
+          "rule": {
+            "tr": "Artikelsiz şehir adıyla nach Münster; bir kurum/yerle zum Museum, zur Bank. Bunları hedef kalıbı olarak öğrenin.",
+            "en": "Use nach with article-free cities, zum/zur for destinations such as museum/bank.",
+            "de": "nach + Stadt ohne Artikel; zum/zur bei Zielen wie Museum/Bank."
+          },
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Rotaları karşılaştırın",
+            "en": "Compare routes",
+            "de": "Wege vergleichen"
+          },
+          "goal": {
+            "tr": "Rotaları karşılaştırın",
+            "en": "Compare routes",
+            "de": "Wege vergleichen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Weg / die Wege — yol",
+              "en": "der Weg / die Wege — route",
+              "de": "der Weg / die Wege"
+            },
+            {
+              "tr": "kurz — kısa",
+              "en": "kurz — short",
+              "de": "kurz"
+            },
+            {
+              "tr": "pünktlich — dakik/zamanında",
+              "en": "pünktlich — on time",
+              "de": "pünktlich"
+            }
+          ],
+          "example": "Der Weg durch den Park ist kurz.",
+          "exampleMeaning": {
+            "tr": "Parkın içinden geçen yol kısa.",
+            "en": "The route through the park is short.",
+            "de": "Der Weg durch den Park ist kurz."
+          },
+          "rule": {
+            "tr": "durch den Park sabit hareket kalıbı; kurz/lang ve pünktlich ile rotanın özelliğini söyleyin.",
+            "en": "durch den Park is a movement phrase; kurz/lang and pünktlich describe a route.",
+            "de": "durch den Park bezeichnet Bewegung; kurz/lang und pünktlich beschreiben den Weg."
+          },
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Haritadan rota seçin",
+            "en": "Learn: Choose a route on a map",
+            "de": "Lernziel: Einen Weg auf der Karte wählen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Karte / die Karten — harita",
+              "en": "die Karte / die Karten — map",
+              "de": "die Karte / die Karten"
+            },
+            {
+              "tr": "der Park / die Parks — park",
+              "en": "der Park / die Parks — park",
+              "de": "der Park / die Parks"
+            },
+            {
+              "tr": "ankommen — varmak",
+              "en": "ankommen — arrive",
+              "de": "ankommen"
+            }
+          ],
+          "example": "Er nimmt den Weg durch den Park und kommt pünktlich an.",
+          "exampleMeaning": {
+            "tr": "Parkın içinden geçen yolu seçip zamanında varıyor.",
+            "en": "He takes the park route and arrives on time.",
+            "de": "Er nimmt den Weg durch den Park und kommt pünktlich an."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06",
+            "l04-e07"
+          ],
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich fahre nach Münster. Ich gehe zum Museum.",
+          "Der Weg durch den Park ist kurz."
+        ],
+        [
+          "Ich möchte zum Museum.",
+          "Er nimmt den Weg durch den Park und kommt pünktlich an."
+        ]
+      ],
+      "explanation": {
+        "tr": "Artikelsiz şehir adıyla nach Münster; bir kurum/yerle zum Museum, zur Bank. Bunları hedef kalıbı olarak öğrenin.",
+        "en": "Use nach with article-free cities, zum/zur for destinations such as museum/bank.",
+        "de": "nach + Stadt ohne Artikel; zum/zur bei Zielen wie Museum/Bank."
+      },
+      "why": {
+        "tr": "durch den Park sabit hareket kalıbı; kurz/lang ve pünktlich ile rotanın özelliğini söyleyin.",
+        "en": "durch den Park is a movement phrase; kurz/lang and pünktlich describe a route.",
+        "de": "durch den Park bezeichnet Bewegung; kurz/lang und pünktlich beschreiben den Weg."
+      },
+      "pitfalls": {
+        "tr": "nach Museum yerine zum Museum.",
+        "en": "Use zum Museum, not nach Museum.",
+        "de": "zum Museum, nicht nach Museum."
+      },
+      "culture": {
+        "tr": "Kayıttaki rota gerçek navigasyon değildir.",
+        "en": "The route is not real navigation.",
+        "de": "Die Route ist keine echte Navigation."
+      },
+      "pronunciation": {
+        "words": [
+          "Museum",
+          "Karte",
+          "pünktlich"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "pünktlich sonundaki ch₁; Karte a ile.",
+          "en": "pünktlich ends in front ch.",
+          "de": "pünktlich endet mit Ich-Laut."
+        }
+      },
+      "vocab": [
+        {
+          "de": "das Museum / die Museen",
+          "tr": "müze",
+          "en": "museum"
+        },
+        {
+          "de": "nach",
+          "tr": "…-e (şehir)",
+          "en": "to (city)"
+        },
+        {
+          "de": "zum",
+          "tr": "…-e (der/das)",
+          "en": "to the"
+        },
+        {
+          "de": "der Weg / die Wege",
+          "tr": "yol",
+          "en": "route"
+        },
+        {
+          "de": "kurz",
+          "tr": "kısa",
+          "en": "short"
+        },
+        {
+          "de": "pünktlich",
+          "tr": "dakik/zamanında",
+          "en": "on time"
+        },
+        {
+          "de": "die Karte / die Karten",
+          "tr": "harita",
+          "en": "map"
+        },
+        {
+          "de": "der Park / die Parks",
+          "tr": "park",
+          "en": "park"
+        },
+        {
+          "de": "ankommen",
+          "tr": "varmak",
+          "en": "arrive"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Münster’e gidiyorum.",
+            "en": "I travel to Münster.",
+            "de": "Ich fahre nach Münster."
+          },
+          "answer": "Ich fahre nach Münster.",
+          "feedback": {
+            "tr": "Şehir adı artikelsiz: nach Münster.",
+            "en": "Article-free city: nach Münster.",
+            "de": "Stadt ohne Artikel: nach Münster."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Ich fahre zum Münster.",
+            "Ich fahre nach Münster.",
+            "Ich fahre mit Münster."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich gehe … Museum. (zum/zur)",
+            "en": "Complete: Ich gehe … Museum. (zum/zur)",
+            "de": "Ergänzen Sie: Ich gehe … Museum. (zum/zur)"
+          },
+          "answer": [
+            "zum"
+          ],
+          "feedback": {
+            "tr": "das Museum → zu dem → zum.",
+            "en": "Neuter Museum: zum.",
+            "de": "das Museum → zum."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Parkın içinden hangisi?",
+            "en": "Which means through the park?",
+            "de": "Was bedeutet durch den Park?"
+          },
+          "answer": "durch den Park",
+          "feedback": {
+            "tr": "durch + Akkusativ; den Park.",
+            "en": "durch takes accusative: den Park.",
+            "de": "durch + Akkusativ: den Park."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "neben dem Park",
+            "durch den Park",
+            "vor dem Park"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Der erste Weg ist … . (kısa/short/kurz)",
+            "en": "Complete: Der erste Weg ist … . (kısa/short/kurz)",
+            "de": "Ergänzen Sie: Der erste Weg ist … . (kısa/short/kurz)"
+          },
+          "answer": [
+            "kurz"
+          ],
+          "feedback": {
+            "tr": "ist + sıfat: kurz.",
+            "en": "After ist: kurz without ending.",
+            "de": "Nach ist: kurz."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Jonas nereye gitmek istiyor?",
+            "en": "Where does Jonas want to go?",
+            "de": "Wohin möchte Jonas?"
+          },
+          "answer": "zum Museum",
+          "feedback": {
+            "tr": "Jonas möchte zum Museum.",
+            "en": "He wants to go to the museum.",
+            "de": "Jonas möchte zum Museum."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zum Museum",
+            "zum Bahnhof",
+            "zur Bank"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Haritada kaç yol görüyor?",
+            "en": "How many routes does he see?",
+            "de": "Wie viele Wege sieht er?"
+          },
+          "answer": "zwei",
+          "feedback": {
+            "tr": "Auf der Karte sieht er zwei Wege.",
+            "en": "He sees two routes.",
+            "de": "Er sieht zwei Wege."
+          },
+          "errorTag": "listening",
+          "options": [
+            "einen",
+            "zwei",
+            "drei"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi yolu seçiyor?",
+            "en": "Which route does he take?",
+            "de": "Welchen Weg nimmt er?"
+          },
+          "answer": "durch den Park",
+          "feedback": {
+            "tr": "Er nimmt den Weg durch den Park.",
+            "en": "He takes the route through the park.",
+            "de": "Er nimmt den Weg durch den Park."
+          },
+          "errorTag": "listening",
+          "options": [
+            "durch den Park",
+            "vor dem Rathaus",
+            "an der Bank"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal haritada iki rota düşünün, hedefi ve seçtiğiniz yolu üç cümleyle açıklayın.",
+        "en": "Imagine two routes and explain destination and choice in three sentences.",
+        "de": "Denken Sie sich zwei Wege aus und beschreiben Sie Ziel und Wahl in drei Sätzen."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "İstasyon için yol tarifi",
+        "en": "Directions to the station",
+        "de": "Weg zum Bahnhof"
+      },
+      "goal": {
+        "tr": "Öğrenin: İstasyon için yol tarifi",
+        "en": "Learn: Directions to the station",
+        "de": "Lernziel: Weg zum Bahnhof"
+      },
+      "minutes": 30,
+      "firstWin": "Gehen Sie bis zur Ampel.",
+      "firstWinMeaning": {
+        "tr": "Trafik ışığına kadar gidin.",
+        "en": "Go as far as the traffic light.",
+        "de": "Gehen Sie bis zur Ampel."
+      },
+      "recall": [
+        {
+          "tr": "nach Münster ve zum Museum kalıplarını hatırlayın.",
+          "en": "Recall nach Münster and zum Museum.",
+          "de": "Erinnern Sie sich an nach Münster und zum Museum."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "bis zu ve sonra",
+            "en": "As far as and then",
+            "de": "Bis zu und dann"
+          },
+          "goal": {
+            "tr": "bis zu ve sonra",
+            "en": "As far as and then",
+            "de": "Bis zu und dann"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "bis zur Ampel — ışığa kadar",
+              "en": "bis zur Ampel — as far as the light",
+              "de": "bis zur Ampel"
+            },
+            {
+              "tr": "an der Ampel — ışıkta",
+              "en": "an der Ampel — at the light",
+              "de": "an der Ampel"
+            },
+            {
+              "tr": "rechts — sağda/sağa",
+              "en": "rechts — right",
+              "de": "rechts"
+            }
+          ],
+          "example": "Gehen Sie hier geradeaus bis zur Ampel.",
+          "exampleMeaning": {
+            "tr": "Buradan trafik ışığına kadar düz gidin.",
+            "en": "Go straight here as far as the traffic light.",
+            "de": "Gehen Sie hier geradeaus bis zur Ampel."
+          },
+          "rule": {
+            "tr": "bis zur Ampel = ışığa kadar; an der Ampel links = ışıkta sola. Sie ile emir fiil + Sie.",
+            "en": "bis zur Ampel means as far as; an der Ampel links means left at the light. Formal imperative verb + Sie.",
+            "de": "bis zur Ampel bezeichnet Grenze; an der Ampel links den Abbiegepunkt. Imperativ Verb + Sie."
+          },
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Mesafe ve teşekkür",
+            "en": "Distance and thanks",
+            "de": "Entfernung und Dank"
+          },
+          "goal": {
+            "tr": "Mesafe ve teşekkür",
+            "en": "Distance and thanks",
+            "de": "Entfernung und Dank"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "weit — uzak",
+              "en": "weit — far",
+              "de": "weit"
+            },
+            {
+              "tr": "ungefähr — yaklaşık",
+              "en": "ungefähr — approximately",
+              "de": "ungefähr"
+            },
+            {
+              "tr": "zu Fuß — yürüyerek",
+              "en": "zu Fuß — on foot",
+              "de": "zu Fuß"
+            }
+          ],
+          "example": "Ist es weit?",
+          "exampleMeaning": {
+            "tr": "Uzak mı?",
+            "en": "Is it far?",
+            "de": "Ist es weit?"
+          },
+          "rule": {
+            "tr": "ungefähr yaklaşık; fünf Minuten zu Fuß yürüyerek beş dakika. Vielen Dank ve Bitte schön kibar kapanış.",
+            "en": "ungefähr means approximately; fünf Minuten zu Fuß means five minutes walking. Close politely.",
+            "de": "ungefähr = circa; fünf Minuten zu Fuß; höflicher Abschluss Vielen Dank/Bitte schön."
+          },
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: İstasyon için yol tarifi",
+            "en": "Learn: Directions to the station",
+            "de": "Lernziel: Weg zum Bahnhof"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "nach dem Park — parktan sonra",
+              "en": "nach dem Park — after the park",
+              "de": "nach dem Park"
+            },
+            {
+              "tr": "die rechte Seite — sağ taraf",
+              "en": "die rechte Seite — right side",
+              "de": "die rechte Seite"
+            },
+            {
+              "tr": "Bitte schön — rica ederim",
+              "en": "Bitte schön — you are welcome",
+              "de": "Bitte schön"
+            }
+          ],
+          "example": "Nach dem Park sehen Sie den Bahnhof auf der rechten Seite.",
+          "exampleMeaning": {
+            "tr": "Parktan sonra istasyonu sağda göreceksiniz.",
+            "en": "After the park you will see the station on the right.",
+            "de": "Nach dem Park sehen Sie den Bahnhof rechts."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ],
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Gehen Sie hier geradeaus bis zur Ampel.",
+          "Ist es weit?"
+        ],
+        [
+          "Gehen Sie bis zur Ampel.",
+          "Nach dem Park sehen Sie den Bahnhof auf der rechten Seite."
+        ]
+      ],
+      "explanation": {
+        "tr": "bis zur Ampel = ışığa kadar; an der Ampel links = ışıkta sola. Sie ile emir fiil + Sie.",
+        "en": "bis zur Ampel means as far as; an der Ampel links means left at the light. Formal imperative verb + Sie.",
+        "de": "bis zur Ampel bezeichnet Grenze; an der Ampel links den Abbiegepunkt. Imperativ Verb + Sie."
+      },
+      "why": {
+        "tr": "ungefähr yaklaşık; fünf Minuten zu Fuß yürüyerek beş dakika. Vielen Dank ve Bitte schön kibar kapanış.",
+        "en": "ungefähr means approximately; fünf Minuten zu Fuß means five minutes walking. Close politely.",
+        "de": "ungefähr = circa; fünf Minuten zu Fuß; höflicher Abschluss Vielen Dank/Bitte schön."
+      },
+      "pitfalls": {
+        "tr": "Gehen Sie bis zum Ampel değil bis zur Ampel.",
+        "en": "Use bis zur Ampel.",
+        "de": "bis zur Ampel, nicht zum Ampel."
+      },
+      "culture": {
+        "tr": "Gerçek yönü anlamadıysanız kibarca tekrar sorun.",
+        "en": "Politely ask for repetition if needed.",
+        "de": "Bitten Sie bei Bedarf höflich um Wiederholung."
+      },
+      "pronunciation": {
+        "words": [
+          "Ampel",
+          "rechten",
+          "ungefähr"
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "rechten içindeki ch₁; ungefähr uzun ä sesine yakın.",
+          "en": "rechten contains front ch; ungefähr has a long ä-like vowel.",
+          "de": "rechten mit Ich-Laut; ungefähr mit langem ä."
+        }
+      },
+      "vocab": [
+        {
+          "de": "bis zur Ampel",
+          "tr": "ışığa kadar",
+          "en": "as far as the light"
+        },
+        {
+          "de": "an der Ampel",
+          "tr": "ışıkta",
+          "en": "at the light"
+        },
+        {
+          "de": "rechts",
+          "tr": "sağda/sağa",
+          "en": "right"
+        },
+        {
+          "de": "weit",
+          "tr": "uzak",
+          "en": "far"
+        },
+        {
+          "de": "ungefähr",
+          "tr": "yaklaşık",
+          "en": "approximately"
+        },
+        {
+          "de": "zu Fuß",
+          "tr": "yürüyerek",
+          "en": "on foot"
+        },
+        {
+          "de": "nach dem Park",
+          "tr": "parktan sonra",
+          "en": "after the park"
+        },
+        {
+          "de": "die rechte Seite",
+          "tr": "sağ taraf",
+          "en": "right side"
+        },
+        {
+          "de": "Bitte schön",
+          "tr": "rica ederim",
+          "en": "you are welcome"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Gehen Sie bis … Ampel. (zum/zur)",
+            "en": "Complete: Gehen Sie bis … Ampel. (zum/zur)",
+            "de": "Ergänzen Sie: Gehen Sie bis … Ampel. (zum/zur)"
+          },
+          "answer": [
+            "zur"
+          ],
+          "feedback": {
+            "tr": "die Ampel → zu der → zur.",
+            "en": "Feminine Ampel: zur.",
+            "de": "die Ampel → zur."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Trafik ışığında sola gidin.",
+            "en": "Build the sentence: Go left at the traffic light.",
+            "de": "Bilden Sie den Satz: Gehen Sie an der Ampel links."
+          },
+          "answer": "Gehen Sie an der Ampel links.",
+          "feedback": {
+            "tr": "Gehen Sie resmî emir, an der Ampel yer.",
+            "en": "Gehen Sie is formal; an der Ampel is location.",
+            "de": "Gehen Sie höflich; an der Ampel Ortsangabe."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "links.",
+            "an der Ampel",
+            "Sie",
+            "Gehen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l05-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Uzak mı? sorusu.",
+            "en": "Ask if it is far.",
+            "de": "Fragen Sie, ob es weit ist."
+          },
+          "answer": "Ist es weit?",
+          "feedback": {
+            "tr": "weit mesafe bildirir.",
+            "en": "weit describes distance.",
+            "de": "weit bezeichnet Entfernung."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Ist es weit?",
+            "Ist es weiß?",
+            "Ist es frei?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yaklaşık beş dakika yürüyüş.",
+            "en": "Approximately five minutes on foot.",
+            "de": "Ungefähr fünf Minuten zu Fuß."
+          },
+          "answer": "ungefähr fünf Minuten zu Fuß",
+          "feedback": {
+            "tr": "ungefähr yaklaşık, zu Fuß yürüyerek.",
+            "en": "ungefähr approximately, zu Fuß on foot.",
+            "de": "ungefähr = circa, zu Fuß = gehend."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "genau fünf Kilometer",
+            "ungefähr fünf Minuten zu Fuß",
+            "fünf Stationen mit dem Bus"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Düz gidilecek ilk nokta hangisi?",
+            "en": "What is the first point to walk to?",
+            "de": "Bis wohin soll der Gast geradeaus gehen?"
+          },
+          "answer": "bis zur Ampel",
+          "feedback": {
+            "tr": "Gehen Sie … bis zur Ampel.",
+            "en": "Go as far as the light.",
+            "de": "Bis zur Ampel."
+          },
+          "errorTag": "listening",
+          "options": [
+            "bis zur Ampel",
+            "bis zum Museum",
+            "bis zur Bank"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Trafik ışığında hangi yön?",
+            "en": "Which direction at the light?",
+            "de": "Welche Richtung an der Ampel?"
+          },
+          "answer": "links",
+          "feedback": {
+            "tr": "An der Ampel links.",
+            "en": "Turn left at the light.",
+            "de": "An der Ampel links."
+          },
+          "errorTag": "listening",
+          "options": [
+            "links",
+            "rechts",
+            "zurück"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "İstasyon parkın ardından hangi tarafta?",
+            "en": "Which side is the station after the park?",
+            "de": "Auf welcher Seite ist der Bahnhof nach dem Park?"
+          },
+          "answer": "auf der rechten Seite",
+          "feedback": {
+            "tr": "auf der rechten Seite deniyor.",
+            "en": "The station is on the right.",
+            "de": "Auf der rechten Seite."
+          },
+          "errorTag": "listening",
+          "options": [
+            "auf der linken Seite",
+            "auf der rechten Seite",
+            "hinter der Bank"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Hayalî istasyona yol sorma diyalogu yazın: selam, iki yön, mesafe, teşekkür.",
+        "en": "Write a fictional station dialogue: greeting, two directions, distance, thanks.",
+        "de": "Schreiben Sie einen erfundenen Dialog mit Begrüßung, zwei Richtungen, Entfernung, Dank."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Yol sorun, yönü anlayın",
+        "en": "Ask and understand directions",
+        "de": "Nach dem Weg fragen"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U11-D01.mp3",
+      "seconds": 13.25,
+      "sha256": "75c71a58e542f55b18c9f1cd31adc2643ab2ffbe4b329472bead710b68c9e8c0",
+      "de": "Ein Tourist steht vor dem Rathaus. Er sucht den Bahnhof. Eine Frau erklärt: „Gehen Sie geradeaus und dann rechts.“ Nach fünf Minuten erreicht der Tourist den Bahnhof.",
+      "tr": "Bir turist belediye binasının önünde duruyor. Tren istasyonunu arıyor. Bir kadın “Düz gidin, sonra sağa” diye açıklıyor. Beş dakika sonra turist istasyona varıyor.",
+      "en": "A tourist stands in front of town hall. He is looking for the station. A woman says “Go straight and then right.” After five minutes he reaches the station.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Otobüsle ulaşım",
+        "en": "Travel by bus",
+        "de": "Mit dem Bus fahren"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U11-D02.mp3",
+      "seconds": 15.1,
+      "sha256": "448b3792299251759055fdf5593ad8d6aa7da5b4105f12b7318cb28920b0d725",
+      "de": "Mert fährt zum Sprachkurs. Er steigt an der Haltestelle Markt in den Bus. Drei Stationen später steigt er aus. Von dort geht er noch zwei Minuten zu Fuß.",
+      "tr": "Mert dil kursuna gidiyor. Markt durağında otobüse biniyor. Üç durak sonra iniyor. Oradan iki dakika daha yürüyor.",
+      "en": "Mert goes to language class. He gets on the bus at the Markt stop. Three stops later he gets off. From there he walks for two more minutes.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Şehirde konumlar",
+        "en": "Places around town",
+        "de": "Orte in der Stadt"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U11-D03.mp3",
+      "seconds": 13.99,
+      "sha256": "e1438f5a7dbc7e4321a5d3140d3ffee4529fa3ea7e02ebbb195f0de60e010d86",
+      "de": "Lea fragt einen Passanten: „Wo ist die Apotheke?“ Der Mann zeigt auf die linke Straßenseite. Die Apotheke liegt neben der Bank. Lea bedankt sich und geht über die Ampel.",
+      "tr": "Lea yoldan geçen birine “Eczane nerede?” diye soruyor. Adam caddenin sol tarafını gösteriyor. Eczane bankanın yanında. Lea teşekkür edip trafik ışığından karşıya geçiyor.",
+      "en": "Lea asks a passer-by “Where is the pharmacy?” The man points to the left side of the street. The pharmacy is beside the bank. Lea thanks him and crosses at the traffic light.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Haritadan rota seçin",
+        "en": "Choose a route on a map",
+        "de": "Einen Weg auf der Karte wählen"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U11-D04.mp3",
+      "seconds": 17.26,
+      "sha256": "13fa525a73ceed7528c279075f53ebd7283ba0f20061f7fd26ad4885ca2cca9d",
+      "de": "Jonas möchte zum Museum. Auf der Karte sieht er zwei Wege. Der erste Weg ist kurz, der zweite geht durch den Park. Er nimmt den Weg durch den Park und kommt pünktlich an.",
+      "tr": "Jonas müzeye gitmek istiyor. Haritada iki yol görüyor. İlk yol kısa, ikincisi parkın içinden geçiyor. Parktan geçen yolu seçiyor ve zamanında varıyor.",
+      "en": "Jonas wants to go to the museum. On the map he sees two routes. The first is short, the second goes through the park. He takes the park route and arrives on time.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "İstasyon için yol tarifi",
+        "en": "Directions to the station",
+        "de": "Weg zum Bahnhof"
+      },
+      "src": "/almanca-akademisi-demo/audio_new/A1-U11-COMM.mp3",
+      "seconds": 18.98,
+      "sha256": "3db17c0ce96b7d95fe80c4c36ccc9ff140eea072f134827a908275a672843d6c",
+      "de": "Gast: Entschuldigung, wo ist der Bahnhof?\nFrau: Gehen Sie hier geradeaus bis zur Ampel.\nGast: Und dann?\nFrau: An der Ampel links. Nach dem Park sehen Sie den Bahnhof auf der rechten Seite.\nGast: Ist es weit?\nFrau: Nein, ungefähr fünf Minuten zu Fuß.\nGast: Vielen Dank!\nFrau: Bitte schön!",
+      "tr": "Misafir: Affedersiniz, tren istasyonu nerede?\nKadın: Buradan trafik ışığına kadar düz gidin.\nMisafir: Sonra?\nKadın: Işıkta sola. Parktan sonra istasyonu sağ tarafta göreceksiniz.\nMisafir: Uzak mı?\nKadın: Hayır, yürüyerek yaklaşık beş dakika.\nMisafir: Çok teşekkürler!\nKadın: Rica ederim!",
+      "en": "Guest: Excuse me, where is the station?\nWoman: Go straight here as far as the traffic light.\nGuest: And then?\nWoman: Left at the light. After the park you will see the station on the right.\nGuest: Is it far?\nWoman: No, about five minutes on foot.\nGuest: Thank you very much!\nWoman: You are welcome!",
+      "original": true
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "Sie ile emir kipi",
+      "en": "Formal imperative",
+      "de": "Höflicher Imperativ"
+    },
+    {
+      "tr": "zu/nach/mit + Dativ kalıpları",
+      "en": "Destination and transport phrases",
+      "de": "Ziel- und Verkehrsangaben"
+    },
+    {
+      "tr": "Yön ve mesafe",
+      "en": "Directions and distance",
+      "de": "Richtung und Entfernung"
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "type": "order",
+      "prompt": {
+        "tr": "Cümleyi oluşturun: Dümdüz gidin.",
+        "en": "Build the sentence: Go straight ahead.",
+        "de": "Bilden Sie den Satz: Gehen Sie geradeaus."
+      },
+      "answer": "Gehen Sie geradeaus.",
+      "feedback": {
+        "tr": "Resmî emir: Verb + Sie.",
+        "en": "Formal imperative verb + Sie.",
+        "de": "Imperativ: Verb + Sie."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "Sie",
+        "geradeaus.",
+        "Gehen"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-02",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich fahre mit … Bus.",
+        "en": "Complete: Ich fahre mit … Bus.",
+        "de": "Ergänzen Sie: Ich fahre mit … Bus."
+      },
+      "answer": [
+        "dem"
+      ],
+      "feedback": {
+        "tr": "mit Dativ alır.",
+        "en": "mit takes dative.",
+        "de": "mit + Dativ."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-03",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich gehe … Apotheke. (zum/zur)",
+        "en": "Complete: Ich gehe … Apotheke. (zum/zur)",
+        "de": "Ergänzen Sie: Ich gehe … Apotheke. (zum/zur)"
+      },
+      "answer": [
+        "zur"
+      ],
+      "feedback": {
+        "tr": "die Apotheke → zur.",
+        "en": "Feminine Apotheke: zur.",
+        "de": "die Apotheke → zur."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-04",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Wir fahren … Berlin. (nach/zu)",
+        "en": "Complete: Wir fahren … Berlin. (nach/zu)",
+        "de": "Ergänzen Sie: Wir fahren … Berlin. (nach/zu)"
+      },
+      "answer": [
+        "nach"
+      ],
+      "feedback": {
+        "tr": "Şehirle nach.",
+        "en": "City takes nach.",
+        "de": "Stadt ohne Artikel: nach."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-05",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich steige an der Haltestelle … . (inmek/get off/aussteigen)",
+        "en": "Complete: Ich steige an der Haltestelle … . (inmek/get off/aussteigen)",
+        "de": "Ergänzen Sie: Ich steige an der Haltestelle … . (inmek/get off/aussteigen)"
+      },
+      "answer": [
+        "aus"
+      ],
+      "feedback": {
+        "tr": "aussteigen ayrılır: steige aus.",
+        "en": "aussteigen separates.",
+        "de": "aussteigen trennbar."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-06",
+      "type": "choice",
+      "prompt": {
+        "tr": "Sağda hangisi?",
+        "en": "Which means on the right?",
+        "de": "Was bedeutet rechts?"
+      },
+      "answer": "rechts",
+      "feedback": {
+        "tr": "rechts sağ.",
+        "en": "rechts is right.",
+        "de": "rechts = rechte Seite."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "rechts",
+        "links",
+        "geradeaus"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-07",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Die Bank liegt neben … Apotheke.",
+        "en": "Complete: Die Bank liegt neben … Apotheke.",
+        "de": "Ergänzen Sie: Die Bank liegt neben … Apotheke."
+      },
+      "answer": [
+        "der"
+      ],
+      "feedback": {
+        "tr": "Wo? Dativ dişil der.",
+        "en": "Location feminine dative der.",
+        "de": "Wo? Dativ feminin der."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-08",
+      "type": "choice",
+      "prompt": {
+        "tr": "Yaklaşık on dakika hangisi?",
+        "en": "Which means about ten minutes?",
+        "de": "Was bedeutet ungefähr zehn Minuten?"
+      },
+      "answer": "ungefähr zehn Minuten",
+      "feedback": {
+        "tr": "ungefähr yaklaşık.",
+        "en": "ungefähr means about.",
+        "de": "ungefähr = circa."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "genau zehn Minuten",
+        "ungefähr zehn Minuten",
+        "zehn Kilometer"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-09",
+      "type": "choice",
+      "prompt": {
+        "tr": "Turistin hedefi nedir?",
+        "en": "Where does the tourist want to go?",
+        "de": "Was ist das Ziel des Touristen?"
+      },
+      "answer": "der Bahnhof",
+      "feedback": {
+        "tr": "Er sucht den Bahnhof.",
+        "en": "He seeks the station.",
+        "de": "Er sucht den Bahnhof."
+      },
+      "errorTag": "listening",
+      "options": [
+        "das Rathaus",
+        "der Bahnhof",
+        "das Museum"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "test-10",
+      "type": "choice",
+      "prompt": {
+        "tr": "Mert otobüsten sonra nasıl gidiyor?",
+        "en": "How does Mert travel after the bus?",
+        "de": "Wie geht Mert nach dem Bus weiter?"
+      },
+      "answer": "zu Fuß",
+      "feedback": {
+        "tr": "Von dort geht er zu Fuß.",
+        "en": "He walks from there.",
+        "de": "Von dort geht er zu Fuß."
+      },
+      "errorTag": "listening",
+      "options": [
+        "mit dem Zug",
+        "zu Fuß",
+        "mit dem Auto"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "test-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "Lea kime soruyor?",
+        "en": "Whom does Lea ask?",
+        "de": "Wen fragt Lea?"
+      },
+      "answer": "einen Passanten",
+      "feedback": {
+        "tr": "Lea fragt einen Passanten.",
+        "en": "She asks a passer-by.",
+        "de": "Lea fragt einen Passanten."
+      },
+      "errorTag": "listening",
+      "options": [
+        "einen Passanten",
+        "eine Verkäuferin",
+        "einen Lehrer"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "test-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "Jonas zamanında varıyor mu?",
+        "en": "Does Jonas arrive on time?",
+        "de": "Kommt Jonas pünktlich an?"
+      },
+      "answer": "Ja, pünktlich.",
+      "feedback": {
+        "tr": "kommt pünktlich an deniyor.",
+        "en": "He arrives on time.",
+        "de": "Er kommt pünktlich an."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Ja, pünktlich.",
+        "Nein, zu spät.",
+        "Nein, er fährt zurück."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    },
+    {
+      "id": "test-13",
+      "type": "choice",
+      "prompt": {
+        "tr": "Yürüyüş yaklaşık kaç dakika?",
+        "en": "Approximately how many minutes walking?",
+        "de": "Wie lange zu Fuß ungefähr?"
+      },
+      "answer": "fünf",
+      "feedback": {
+        "tr": "ungefähr fünf Minuten zu Fuß.",
+        "en": "About five minutes.",
+        "de": "Ungefähr fünf Minuten."
+      },
+      "errorTag": "listening",
+      "options": [
+        "fünf",
+        "zehn",
+        "fünfzehn"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "test-14",
+      "type": "choice",
+      "prompt": {
+        "tr": "Tren istasyonuna hangisi?",
+        "en": "Which means to the train station?",
+        "de": "Was bedeutet zum Bahnhof?"
+      },
+      "answer": "zum Bahnhof",
+      "feedback": {
+        "tr": "der Bahnhof → zum.",
+        "en": "Masculine Bahnhof: zum.",
+        "de": "der Bahnhof → zum."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "zur Bahnhof",
+        "zum Bahnhof",
+        "mit Bahnhof"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-15",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Gehen Sie bis … Ampel.",
+        "en": "Complete: Gehen Sie bis … Ampel.",
+        "de": "Ergänzen Sie: Gehen Sie bis … Ampel."
+      },
+      "answer": [
+        "zur"
+      ],
+      "feedback": {
+        "tr": "zu der → zur.",
+        "en": "zu der contracts to zur.",
+        "de": "zu der → zur."
+      },
+      "errorTag": "grammar"
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Tren istasyonu nerede?",
+            "en": "Build the sentence: Where is the station?",
+            "de": "Bilden Sie den Satz: Wo ist der Bahnhof?"
+          },
+          "answer": "Wo ist der Bahnhof?",
+          "feedback": {
+            "tr": "Wo soru sözcüğü, ist ikinci.",
+            "en": "Wo is first, ist second.",
+            "de": "Wo zuerst, ist an zweiter Stelle."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "der Bahnhof?",
+            "Wo",
+            "ist"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r1-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Dil kursuna hangisi?",
+            "en": "Which means to the language class?",
+            "de": "Was bedeutet zum Sprachkurs?"
+          },
+          "answer": "zum Sprachkurs",
+          "feedback": {
+            "tr": "der Sprachkurs: zu dem → zum.",
+            "en": "zu dem contracts to zum.",
+            "de": "zu dem → zum."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "zum Sprachkurs",
+            "zur Sprachkurs",
+            "mit Sprachkurs"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r1-03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Wo ist … Apotheke?",
+            "en": "Complete: Wo ist … Apotheke?",
+            "de": "Ergänzen Sie: Wo ist … Apotheke?"
+          },
+          "answer": [
+            "die"
+          ],
+          "feedback": {
+            "tr": "Apotheke dişil: die.",
+            "en": "Apotheke feminine: die.",
+            "de": "Apotheke feminin: die."
+          },
+          "errorTag": "grammar"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "İndikten sonra kaç dakika yürüyor?",
+            "en": "How many minutes does he walk?",
+            "de": "Wie viele Minuten geht er danach zu Fuß?"
+          },
+          "answer": "zwei",
+          "feedback": {
+            "tr": "noch zwei Minuten zu Fuß.",
+            "en": "Two more minutes on foot.",
+            "de": "Noch zwei Minuten zu Fuß."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zwei",
+            "fünf",
+            "zehn"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "r3-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich gehe … Museum. (zum/zur)",
+            "en": "Complete: Ich gehe … Museum. (zum/zur)",
+            "de": "Ergänzen Sie: Ich gehe … Museum. (zum/zur)"
+          },
+          "answer": [
+            "zum"
+          ],
+          "feedback": {
+            "tr": "das Museum → zu dem → zum.",
+            "en": "Neuter Museum: zum.",
+            "de": "das Museum → zum."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r3-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Uzak mı? sorusu.",
+            "en": "Ask if it is far.",
+            "de": "Fragen Sie, ob es weit ist."
+          },
+          "answer": "Ist es weit?",
+          "feedback": {
+            "tr": "weit mesafe bildirir.",
+            "en": "weit describes distance.",
+            "de": "weit bezeichnet Entfernung."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Ist es weit?",
+            "Ist es weiß?",
+            "Ist es frei?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kaç dakikada varıyor?",
+            "en": "How many minutes does it take?",
+            "de": "Nach wie vielen Minuten erreicht er den Bahnhof?"
+          },
+          "answer": "fünf",
+          "feedback": {
+            "tr": "Nach fünf Minuten istasyonu buluyor.",
+            "en": "He reaches it after five minutes.",
+            "de": "Nach fünf Minuten erreicht er ihn."
+          },
+          "errorTag": "listening",
+          "options": [
+            "drei",
+            "fünf",
+            "zehn"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "r7-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Die Apotheke liegt neben … Bank.",
+            "en": "Complete: Die Apotheke liegt neben … Bank.",
+            "de": "Ergänzen Sie: Die Apotheke liegt neben … Bank."
+          },
+          "answer": [
+            "der"
+          ],
+          "feedback": {
+            "tr": "Wo? neben + Dativ: der Bank.",
+            "en": "Location next to: dative der Bank.",
+            "de": "Wo? neben + Dativ: der Bank."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r7-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "İstasyon parkın ardından hangi tarafta?",
+            "en": "Which side is the station after the park?",
+            "de": "Auf welcher Seite ist der Bahnhof nach dem Park?"
+          },
+          "answer": "auf der rechten Seite",
+          "feedback": {
+            "tr": "auf der rechten Seite deniyor.",
+            "en": "The station is on the right.",
+            "de": "Auf der rechten Seite."
+          },
+          "errorTag": "listening",
+          "options": [
+            "auf der linken Seite",
+            "auf der rechten Seite",
+            "hinter der Bank"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "d04": "l04",
+    "comm": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-11-progress",
+    "AP-V16-A1-U11-COMM-response",
+    "AP-V16-A1-U11-COMM-objective"
+  ],
+  "turkishReadings": {
+    "der Bahnhof / die Bahnhöfe": "dea baanhoof / di baanhööfe",
+    "das Rathaus / die Rathäuser": "das raathaus / di raathoyzer",
+    "Entschuldigung": "entşuldigung",
+    "geradeaus": "geraadeaus",
+    "rechts": "re(ch₁)ts",
+    "links": "links",
+    "die Minute / die Minuten": "di minuute / di minuuten",
+    "erreichen": "erray(ch₁)en",
+    "der Tourist / die Touristen": "dea turist / di turisten",
+    "Entschuldigung, wo ist der Bahnhof?": "entşuldigung voo ist dea baanhoof?",
+    "der Bus / die Busse": "dea bus / di buse",
+    "die Bahn / die Bahnen": "di baan / di baanen",
+    "der Sprachkurs / die Sprachkurse": "dea şpraa(ch₂)kurs / di şpraa(ch₂)kurze",
+    "die Haltestelle / die Haltestellen": "di halteştele / di halteştelen",
+    "einsteigen": "aynştaygen",
+    "aussteigen": "ausştaygen",
+    "die Station / die Stationen": "di ştatsyoon / di ştatsyoonen",
+    "später": "şpeeta",
+    "zu Fuß": "tsu fuus",
+    "Ich fahre mit dem Bus zum Kurs.": "i(ch₁) faare mit deem bus tsum kurs.",
+    "die Apotheke / die Apotheken": "di apoteeke / di apoteeken",
+    "die Bank / die Banken": "di bank / di banken",
+    "die Ampel / die Ampeln": "di ampıl / di ampıln",
+    "die Seite / die Seiten": "di zayte / di zayten",
+    "die Straße / die Straßen": "di ştraase / di ştraasen",
+    "der Passant / die Passanten": "dea pasant / di pasanten",
+    "zeigen": "tsaygen",
+    "die Straßenseite / die Straßenseiten": "di ştraasenzayte / di ştraasenzayten",
+    "Die Apotheke ist neben der Bank.": "di apoteeke ist neeben dea bank.",
+    "das Museum / die Museen": "das muzeum / di muzeen",
+    "nach": "naa(ch₂)",
+    "zum": "tsum",
+    "der Weg / die Wege": "dea veek / di veege",
+    "kurz": "kurts",
+    "pünktlich": "pünktli(ch₁)",
+    "die Karte / die Karten": "di karte / di karten",
+    "der Park / die Parks": "dea park / di parks",
+    "ankommen": "ankomen",
+    "Ich möchte zum Museum.": "i(ch₁) mö(ch₁)te tsum muzeum.",
+    "bis zur Ampel": "bis tsur ampıl",
+    "an der Ampel": "an dea ampıl",
+    "weit": "vayt",
+    "ungefähr": "ungefeer",
+    "nach dem Park": "naa(ch₂) deem park",
+    "die rechte Seite": "di re(ch₁)te zayte",
+    "Bitte schön": "bite şüün",
+    "Gehen Sie bis zur Ampel.": "gee-en zii bis tsur ampıl."
+  },
+  "project": {
+    "title": {
+      "tr": "Uygulama görevi",
+      "en": "Practical task",
+      "de": "Praxisaufgabe"
+    },
+    "prompt": {
+      "tr": "Hayalî bir şehirde istasyondan müzeye ulaşım için sekiz repliklik diyalog yazın: kibar soru, ulaşım, iki yön, mesafe ve teşekkür.",
+      "en": "Write eight fictional turns from station to museum: polite question, transport, two directions, distance and thanks.",
+      "de": "Schreiben Sie acht erfundene Redebeiträge vom Bahnhof zum Museum: höfliche Frage, Verkehrsmittel, zwei Richtungen, Entfernung, Dank."
+    },
+    "model": "A: Entschuldigung, wie komme ich zum Museum?\nB: Fahren Sie mit dem Bus bis zum Rathaus.\nA: Und dann?\nB: Gehen Sie geradeaus bis zur Ampel.\nA: An der Ampel rechts?\nB: Nein, links. Das Museum ist neben der Bank.\nA: Ist es weit?\nB: Nein, fünf Minuten zu Fuß.\nA: Vielen Dank!",
+    "criteria": [
+      {
+        "tr": "Sie ile kibar soru ve emir kullanıldı.",
+        "en": "Polite Sie question and imperative used.",
+        "de": "Höfliche Frage und Imperativ mit Sie."
+      },
+      {
+        "tr": "Ulaşım ve iki yön açık.",
+        "en": "Transport and two directions are clear.",
+        "de": "Verkehrsmittel und zwei Richtungen sind klar."
+      },
+      {
+        "tr": "Mesafe ve teşekkür belirtildi.",
+        "en": "Distance and thanks are included.",
+        "de": "Entfernung und Dank sind enthalten."
+      }
+    ]
+  }
+}
