@@ -181,7 +181,8 @@
         "de": "Lebensmittel und Einkaufen"
       },
       "level": "a1",
-      "status": "planned"
+      "status": "available",
+      "json": "reference/a1-u09.json"
     },
     {
       "id": "A1-10",
