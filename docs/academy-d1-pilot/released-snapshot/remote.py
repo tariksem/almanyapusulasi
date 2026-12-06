@@ -48,7 +48,8 @@ def verify(client,uuid,folder):
         if n!=len(expected) or actual!=expected: raise RuntimeError(f'Exact row comparison failed: {t}; expected {len(expected)}, found {n}')
         counts[t]=n
     work=client.query(uuid,'SELECT disposition,count(*) AS n FROM academy_work_items GROUP BY disposition ORDER BY disposition')
-    expected={'existing':len(rows['content_versions']),'held':1,'planned':len(rows['units'])-len(rows['content_versions'])-1}
+    held=int(any(u['id']=='A1-05' and u['source_status']!='available' for u in rows['units']))
+    expected={k:v for k,v in {'existing':len(rows['content_versions']),'held':held,'planned':len(rows['units'])-len(rows['content_versions'])-held}.items() if v}
     if {r['disposition']:r['n'] for r in work}!=expected: raise RuntimeError('Workflow plan mismatch')
     if client.query(uuid,'PRAGMA foreign_key_check'): raise RuntimeError('Remote foreign-key integrity failure')
     return {'status':'pass','database_name':NAME,'database_id':uuid,'scope':'remote D1 exact row readback','counts':counts,'work_plan':work,'commit':json.loads((folder/'manifest.json').read_text())['commit']}
