@@ -47,7 +47,8 @@ for(const path of [
   '/is-birakinca-saglik-sigortasi/',
   '/wohngeld/',
   '/kindergeld/',
-  '/haberler/',
+  '/pusulamix/',
+  '/de/pusulamix/',
   '/almanya-2026-resmi-esikler/',
   '/berufsunfaehigkeitsversicherung/'
 ]){
@@ -62,6 +63,15 @@ for(const path of ['/nebenkosten-abrechnung-kontrolu/','/sigorta-secim-araci/'])
   const r=await worker.fetch(new Request('https://almanyapusulasi.de'+path),env);
   assert(!r.headers.get('Content-Security-Policy').includes('script-src'),path+' must retain CSP report-only for dynamic workflows');
 }
+for(const [old,target] of [['/haberler/','/pusulamix/'],['/de/haberler/','/de/pusulamix/'],['/en/haberler/','/pusulamix/']]){
+ for(const path of [old,old.slice(0,-1),old+'index.html']){
+  const r=await worker.fetch(new Request('https://almanyapusulasi.de'+path+'?utm_source=legacy'),env);
+  assert.equal(r.status,301,path+' must redirect to PusulaMix');
+  assert.equal(r.headers.get('Location'),'https://almanyapusulasi.de'+target+'?utm_source=legacy');
+ }
+}
+const originalArticle=await worker.fetch(new Request('https://almanyapusulasi.de/haberler/inflation-kasim-2026-on-veri/'),env);
+assert.equal(originalArticle.status,200,'Original article URL must remain accessible');
 const normalized=await worker.fetch(new Request('https://almanyapusulasi.de/araclar'),{ASSETS:{fetch:async()=>new Response(null,{status:307,headers:{Location:'/araclar/'}})}});
 assert.equal(normalized.status,308);
 const jsAsset=await worker.fetch(new Request('https://almanyapusulasi.de/assets/js/analytics-consent.js'),{ASSETS:{fetch:async()=>new Response('x', {headers:{'Content-Type':'application/javascript','Cache-Control':'public, max-age=604800'}})}});

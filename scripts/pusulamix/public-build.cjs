@@ -122,13 +122,12 @@ function renderFactory(lang,asOf,news,guides,lifeHtml,exists){
   if(id==='testler')return body+'<div class="pm-section-head"><h2>'+t('Testler ve oyunlar','Quiz und Spiele')+'</h2></div>'+quiz();
   body+=slider(rows,id);
   if(rows.length){
-   body+='<section class="pm-section"><div class="pm-section-head"><h2>'+t('Seçki','Auswahl')+'</h2><label class="pm-search" data-enhanced hidden>'+t('Bu kategoride ara','In dieser Rubrik suchen')+'<input type="search" data-filter-search></label></div><p data-filter-status role="status" hidden></p>'+grid(rows.slice(0,30))+'</section>';
+   body+='<section class="pm-section"><div class="pm-section-head"><h2>'+(id==='gundem'?t('Tüm gündem','Alle Meldungen'):t('Seçki','Auswahl'))+'</h2><label class="pm-search" data-enhanced hidden>'+t('Bu kategoride ara','In dieser Rubrik suchen')+'<input type="search" data-filter-search></label></div><p data-filter-status role="status" hidden></p>'+grid(id==='gundem'?rows:rows.slice(0,30))+'</section>';
   }else body+='<p class="pm-note">'+t('Bu kategoride şu anda yayınlanabilir yeni haber bulunmuyor.','In dieser Rubrik gibt es derzeit keine freigegebenen neuen Nachrichten.')+'</p>';
   if(id==='hayat'&&guides.length)body+=section(t('Almanya’da hayat','Leben in Deutschland'),guideGrid(guides),link(lifePath(lang),t('Tüm yaşam rehberleri','Alle Alltagsratgeber')+' →','pm-more'));
   if(id==='eglence')body+=quizSpot();
   if(id==='bizden'&&guides.some(r=>r.id==='arkadas-edinmek'))body+=section(t('Günlük yaşam','Alltag'),guideGrid(guides.filter(r=>r.id==='arkadas-edinmek')));
-  const archive=prefix(lang)+'/haberler/';
-  if(exists(archive.slice(1)+'index.html'))body+='<p class="pm-archive">'+link(archive,t('Haber arşivinin tamamı','Zum gesamten Nachrichtenarchiv')+' →','pm-read')+'</p>';
+
   return body;
  }
  function page(id){
@@ -170,12 +169,11 @@ function build({root=process.cwd(),asOf,knownPaths=null}={}){
   write(file,html);
  }
  write('pusulamix-public-routes.json',JSON.stringify(manifest,null,2)+'\n');
- // Add only a native entry link to the current Turkish and German parent pages.
- // The existing search, article URLs, generators, RSS and English edition stay intact.
+ // Home and navigation integration is owned by the portal cutover. Keep only the life-hub entry.
  for(const lang of ['tr','de']){
   const tr=lang==='tr',url=route(lang);
   const links='<p class="pm-entry"><a class="btn btn-secondary" href="'+url+'">PusulaMix — '+(tr?'Gündemi yakala, hayatı keşfet':'Aktuell bleiben, Neues entdecken')+' →</a></p>';
-  for(const f of [prefix(lang).slice(1)+(lang==='tr'?'':'/')+'index.html',lifePath(lang).slice(1)+'index.html',(prefix(lang)+'/haberler/').slice(1)+'index.html']){
+  for(const f of [lifePath(lang).slice(1)+'index.html']){
    const h=read(f);if(!h)continue;
    const clean=h.replace(/<!-- PM_ENTRY_START -->[\s\S]*?<!-- PM_ENTRY_END -->/g,'');
    const block='<!-- PM_ENTRY_START -->'+links+'<!-- PM_ENTRY_END -->';

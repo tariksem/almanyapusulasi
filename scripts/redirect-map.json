@@ -67,5 +67,14 @@
   "/schufa-ve-ev-kredisi/index.html": "https://almanyapusulasi.de/almanyada-ev-kredisi/",
   "/haberler/vergi-reformu-2027-kindergeld/": "https://almanyapusulasi.de/haberler/vergi-kindergeld-2027/",
   "/haberler/vergi-reformu-2027-kindergeld": "https://almanyapusulasi.de/haberler/vergi-kindergeld-2027/",
-  "/haberler/vergi-reformu-2027-kindergeld/index.html": "https://almanyapusulasi.de/haberler/vergi-kindergeld-2027/"
+  "/haberler/vergi-reformu-2027-kindergeld/index.html": "https://almanyapusulasi.de/haberler/vergi-kindergeld-2027/",
+  "/haberler/": "https://almanyapusulasi.de/pusulamix/",
+  "/haberler": "https://almanyapusulasi.de/pusulamix/",
+  "/haberler/index.html": "https://almanyapusulasi.de/pusulamix/",
+  "/en/haberler/": "https://almanyapusulasi.de/pusulamix/",
+  "/en/haberler": "https://almanyapusulasi.de/pusulamix/",
+  "/en/haberler/index.html": "https://almanyapusulasi.de/pusulamix/",
+  "/de/haberler/": "https://almanyapusulasi.de/de/pusulamix/",
+  "/de/haberler": "https://almanyapusulasi.de/de/pusulamix/",
+  "/de/haberler/index.html": "https://almanyapusulasi.de/de/pusulamix/"
 }

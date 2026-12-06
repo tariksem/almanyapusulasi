@@ -40,6 +40,8 @@ function sourcePaths({translationsOnly=false}={}){
       if(!pathname.startsWith('/en/')&&!pathname.startsWith('/de/'))paths.add(pathname);
     }
   }
+  // The retired news hub remains a private build-time catalogue, not a public indexed route.
+  if(fs.existsSync('haberler/index.html'))paths.add('/haberler/');
   const turkishOnly=new Set(require('./i18n-registry.js').turkishOnlyRoutes.map(route=>'/'+route+'/'));
   const magazine=require('./pusulamix/public-routes.cjs').validateIndexed(all);
   return [...paths].filter(pathname=>!magazine.has(pathname)&&(!translationsOnly||!turkishOnly.has(pathname))).sort();

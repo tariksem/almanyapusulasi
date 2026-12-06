@@ -2,6 +2,7 @@ const fs=require('node:fs');
 const cp=require('node:child_process');
 const {metaDescription}=require('./news-meta.js');
 const SITE='https://almanyapusulasi.de';
+const {magazine}=require('./pusulamix/portal-cutover.cjs');
 const editorial=JSON.parse(fs.readFileSync('data/news-editorial.json','utf8')).items;
 const photoRegistry=JSON.parse(fs.readFileSync('data/news-photos.json','utf8')).items;
 const photoCard=(n)=>{const slug=new URL(n.url).pathname.split('/').filter(Boolean).at(-1);const item=photoRegistry[slug];if(!item)return '<div class="news-card-photo ap-news-topic-art" aria-hidden="true"><span>'+escape(n.category||'Almanya')+'</span></div>';return '<div class="news-card-photo"><img src="'+escape(item.image)+'" alt="'+escape(item.alt)+'" loading="lazy" decoding="async" width="1200" height="675"></div>';};
@@ -82,7 +83,7 @@ for(const [lang,prefix,title,description] of [['tr','','Haberler','Almanya’dan
  const local=activeNews.filter(n=>new URL(n.url).pathname.startsWith('/'+prefix+'haberler/'));
  const items=local.map(n=>'<item><title>'+escape(n.title)+'</title><link>'+escape(n.url)+'</link><guid isPermaLink="true">'+escape(n.url)+'</guid><pubDate>'+new Date(n.date).toUTCString()+'</pubDate><category>'+escape(n.category)+'</category><description>'+escape(n.description)+'</description></item>').join('\n');
  const file=prefix+'rss.xml';
- fs.writeFileSync(file,'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Almanya Pusulası — '+title+'</title><link>'+SITE+'/'+prefix+'haberler/</link><description>'+description+'</description><language>'+lang+'</language>'+ (local.length?'<lastBuildDate>'+new Date(local[0].date).toUTCString()+'</lastBuildDate>':'')+'\n'+items+'\n</channel></rss>\n');
+ fs.writeFileSync(file,'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Almanya Pusulası — '+title+'</title><link>'+SITE+magazine(lang)+'</link><description>'+description+'</description><language>'+lang+'</language>'+ (local.length?'<lastBuildDate>'+new Date(local[0].date).toUTCString()+'</lastBuildDate>':'')+'\n'+items+'\n</channel></rss>\n');
 }
 fs.writeFileSync('scripts/redirect-map.json',JSON.stringify(Object.fromEntries(redirects),null,2)+'\n');
 console.log('Generated '+pages.length+' unique sitemap URLs, '+activeNews.length+' active news, '+archiveNews.length+' archive/review items.');

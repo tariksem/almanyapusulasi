@@ -515,3 +515,14 @@ body.ap-home-v53 main.ap-home-v53-main .home-image-credits{margin-top:16px;font-
 body.ap-home-v53 main.ap-home-v53-main .home-image-credits summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:3px}
 body.ap-home-v53 main.ap-home-v53-main .home-image-credits li{margin:6px 0}
 body.ap-home-v53 main.ap-home-v53-main .home-image-credits a{text-decoration:underline;overflow-wrap:anywhere}
+
+/* PusulaMix replaces the old home-news module. */
+body.ap-home-v53 main.ap-home-v53-main .pm-home-panel{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;padding:clamp(20px,4vw,36px);background:#fff;border:1px solid #e2e8f0;border-left:5px solid #3348da;border-radius:20px;align-items:center;box-shadow:0 10px 24px rgba(16,42,67,.06)}
+body.ap-home-v53 main.ap-home-v53-main .pm-home-wordmark{font-size:clamp(32px,5vw,48px);font-weight:850;letter-spacing:-.045em;color:#172033;line-height:1.1;margin:0 0 12px}
+body.ap-home-v53 main.ap-home-v53-main .pm-home-wordmark span{color:#3348da}
+body.ap-home-v53 main.ap-home-v53-main .pm-home-intro .lead{max-width:49ch;margin:0 0 20px}
+body.ap-home-v53 main.ap-home-v53-main .pm-home-actions{display:flex;flex-wrap:wrap;gap:10px}
+body.ap-home-v53 main.ap-home-v53-main .pm-home-categories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+body.ap-home-v53 main.ap-home-v53-main .pm-home-category{display:flex;align-items:center;min-height:48px;min-width:0;padding:12px 14px;border:1px solid #dfe4f1;border-radius:12px;color:#102a43;background:#f6f8fb;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+body.ap-home-v53 main.ap-home-v53-main .pm-home-category:hover,body.ap-home-v53 main.ap-home-v53-main .pm-home-category:focus-visible{border-color:#3348da;color:#3348da;background:#eef0ff}
+@media(max-width:700px){body.ap-home-v53 main.ap-home-v53-main .pm-home-panel{grid-template-columns:minmax(0,1fr);gap:18px}}

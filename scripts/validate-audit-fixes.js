@@ -59,6 +59,7 @@ const homeNews=fs.readFileSync('index.html','utf8').match(/<!-- AP_HOME_NEWS_STA
 for(const m of homeNews.matchAll(/href="\/haberler\/([^/]+)\/"[\s\S]*?<time datetime="([^"]+)"/g)){
  const entry=editorial[m[1]];assert(entry&&entry.sourceDate===m[2],'Homepage source date mismatch: '+m[1]);
 }
-assert(homeNews.includes('class="news-card"'),'Missing service news');
+assert(!homeNews.includes('class="news-card"'),'Legacy service news leaked into PusulaMix integration');
+require('./pusulamix/portal-cutover.cjs').validateHome(fs.readFileSync('index.html','utf8'),'tr');
 assert(fs.readFileSync('rss.xml','utf8').includes(new Date(news).toUTCString()));
 console.log('PASS audit regressions: '+files.length+' HTML files, '+blocks+' valid JSON-LD blocks, '+scripts+' valid inline scripts, '+urls.length+' unique sitemap URLs; Chancenkarte routes, links and news verified.');

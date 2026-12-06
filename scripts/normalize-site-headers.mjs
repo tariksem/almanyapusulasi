@@ -3,6 +3,7 @@
 // Operates only in the deployment workspace (never rewrites repository sources).
 import fs from 'node:fs';
 import path from 'node:path';
+import cutover from './pusulamix/portal-cutover.cjs';
 
 const root=path.resolve(process.argv[2]||'dist');
 if(!fs.existsSync(root))throw Error('Build directory missing: '+root);
@@ -19,7 +20,11 @@ function walk(directory){
   }
   if(entry.name!=='index.html')continue;
   const file=path.join(directory,entry.name);
-  const html=fs.readFileSync(file,'utf8');
+  const relative=path.relative(root,file).replaceAll(path.sep,'/');
+  const hub=relative.match(/^(?:(en|de)\/)?haberler\/index\.html$/);
+  if(hub){fs.writeFileSync(file,cutover.redirectHtml(hub[1]||'tr'),'utf8');results.skippedRedirects++;continue;}
+  const original=fs.readFileSync(file,'utf8');
+  const html=cutover.rewritePortalLinks(original);
   if(/<meta[^>]*http-equiv=["']refresh["']/i.test(html)){results.skippedRedirects++;continue;}
   results.scanned++;
   let count=0;
@@ -33,7 +38,7 @@ function walk(directory){
    return '<header'+attrs+'></header>';
   });
   if(count>1)results.errors.push(path.relative(root,file)+': multiple site-header elements');
-  if(changed!==html){fs.writeFileSync(file,changed,'utf8');results.normalized++;}
+  if(changed!==original){fs.writeFileSync(file,changed,'utf8');results.normalized++;}
   else results.alreadyUnified++;
  }
 }

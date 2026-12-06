@@ -68,3 +68,14 @@
 /haberler/vergi-reformu-2027-kindergeld/ https://almanyapusulasi.de/haberler/vergi-kindergeld-2027/ 301
 /haberler/vergi-reformu-2027-kindergeld https://almanyapusulasi.de/haberler/vergi-kindergeld-2027/ 301
 /haberler/vergi-reformu-2027-kindergeld/index.html https://almanyapusulasi.de/haberler/vergi-kindergeld-2027/ 301
+
+# PusulaMix launch: old portal roots only; every article URL remains intact.
+/haberler/ https://almanyapusulasi.de/pusulamix/ 301
+/haberler https://almanyapusulasi.de/pusulamix/ 301
+/haberler/index.html https://almanyapusulasi.de/pusulamix/ 301
+/en/haberler/ https://almanyapusulasi.de/pusulamix/ 301
+/en/haberler https://almanyapusulasi.de/pusulamix/ 301
+/en/haberler/index.html https://almanyapusulasi.de/pusulamix/ 301
+/de/haberler/ https://almanyapusulasi.de/de/pusulamix/ 301
+/de/haberler https://almanyapusulasi.de/de/pusulamix/ 301
+/de/haberler/index.html https://almanyapusulasi.de/de/pusulamix/ 301

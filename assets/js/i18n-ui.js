@@ -53,7 +53,7 @@ function localShell(){
  const tr=(en,de)=>lang==="en"?en:de;
  const unresolved=tr("Available in Turkish","Auf Türkisch verfügbar");
  const categories=[
-  ["News","Nachrichten","/haberler/","#news"],
+  ["PusulaMix","PusulaMix","/pusulamix/",null],
   ["Discrimination & Rights","Diskriminierung & Rechte","/almanyada-irkcilik/",null],
   ["Tools","Rechner","/araclar/","#tools"],
   ["Immigration & Career","Zuwanderung & Beruf","/goc-kariyer/","#guides"],
@@ -77,6 +77,7 @@ function localShell(){
  function resolved(item){
   const [en,de,source,anchor]=item;
   const name=tr(en,de);
+  if(source==="/pusulamix/")return {name,href:lang==="de"?"/de/pusulamix/":"/pusulamix/",untranslated:lang==="en"};
   if(anchor&&anchor.startsWith("/")&&api.equivalent(anchor,lang)!==home)return {name,href:api.equivalent(anchor,lang),untranslated:false};
   if(source&&api.equivalent(source,lang)!==home)return {name,href:api.equivalent(source,lang),untranslated:false};
   if(anchor&&anchor.startsWith("#"))return {name,href:home+anchor,untranslated:false};
@@ -101,7 +102,7 @@ function localShell(){
  const footer=document.querySelector(".footer");
  if(footer){
   const columns=[
-   [[tr("Discover","Entdecken"),null],[tr("Guides","Ratgeber"),home+"#guides"],[tr("Everyday life","Alltag"),api.equivalent("/almanyada-yasam/",lang)],[tr("Tools","Rechner"),home+"#tools"],[tr("News","Nachrichten"),home+"#news"],[tr("Blue Card","Blaue Karte"),"/"+lang+"/blue-card/"],[tr("Opportunity Card","Chancenkarte"),"/"+lang+"/chancenkarte-firsat-karti/"]],
+   [[tr("Discover","Entdecken"),null],[tr("Guides","Ratgeber"),home+"#guides"],[tr("Everyday life","Alltag"),api.equivalent("/almanyada-yasam/",lang)],[tr("Tools","Rechner"),home+"#tools"],["PusulaMix",lang==="de"?"/de/pusulamix/":"/pusulamix/"],[tr("Blue Card","Blaue Karte"),"/"+lang+"/blue-card/"],[tr("Opportunity Card","Chancenkarte"),"/"+lang+"/chancenkarte-firsat-karti/"]],
    [[tr("Resources","Ressourcen"),null],[tr("Health insurance","Krankenversicherung"),api.equivalent("/saglik-sigortasi/",lang)],[tr("Family benefits","Familienleistungen"),api.equivalent("/aile-cocuk/",lang)],[tr("Tax","Steuern"),api.equivalent("/vergi/",lang)]],
    [[tr("Information","Informationen"),null],[tr("About","Über uns"),api.equivalent("/about/",lang)],[tr("Contact","Kontakt"),api.equivalent("/contact/",lang)],[tr("Privacy","Datenschutz"),api.equivalent("/privacy/",lang)],["Impressum",api.equivalent("/impressum/",lang)]]
   ];
