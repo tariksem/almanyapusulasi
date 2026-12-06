@@ -58,7 +58,17 @@ def normalize(head, expected, url):
         return head
     # Preserve RSS, canonical, every unrelated tag and all body content.
     if not expected:
-        raise ValueError(f'{url}: single-language page has unexpected hreflang: {found}')
+        # The existing English guide index is intentionally retained after
+        # the two magazine hubs move into PusulaMix. Remove only its exact
+        # former alternate group, never unexpected tags on other routes.
+        former_life = {
+            'tr': SITE + '/almanyada-yasam/',
+            'en': SITE + '/en/almanyada-yasam/',
+            'de': SITE + '/de/almanyada-yasam/',
+            'x-default': SITE + '/almanyada-yasam/',
+        }
+        if url != former_life['en'] or sorted(found) != sorted(former_life.items()):
+            raise ValueError(f'{url}: single-language page has unexpected hreflang: {found}')
     for m in reversed(alternates):
         head = head[:m.start()] + head[m.end():]
     tags = ''.join(f'<link rel="alternate" hreflang="{lang}" href="{target}">\n' for lang, target in expected.items())

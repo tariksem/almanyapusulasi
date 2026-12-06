@@ -30,8 +30,11 @@ function createPicker(){
  for(const [code,name] of [["tr","Türkçe"],["en","English"],["de","Deutsch"]]){
   const link=document.createElement("a");
   link.className="ap-lang-flag"+(lang===code?" is-current":"");
+  link.href=api.equivalent(path,code);
+  // Only the two retired landing pages move; article language links stay unchanged.
   const equivalent=api.equivalent(path,code);
-  link.href=equivalent==="/almanyada-yasam/"?"/pusulamix/kategori/hayat/":equivalent==="/de/almanyada-yasam/"?"/de/pusulamix/rubrik/hayat/":equivalent;
+  if(equivalent==="/almanyada-yasam/")link.href="/pusulamix/kategori/hayat/";
+  else if(equivalent==="/de/almanyada-yasam/")link.href="/de/pusulamix/rubrik/hayat/";
   link.hreflang=code;
   link.lang=code;
   link.title=name;
