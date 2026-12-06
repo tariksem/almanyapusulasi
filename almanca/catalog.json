@@ -168,7 +168,8 @@
         "de": "Tagesablauf und Zeit"
       },
       "level": "a1",
-      "status": "planned"
+      "status": "available",
+      "json": "reference/a1-u08.json"
     },
     {
       "id": "A1-09",
