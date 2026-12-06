@@ -1,0 +1,3282 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-10",
+  "title": {
+    "tr": "Ev, odalar ve eşyalar",
+    "en": "Home, rooms and furniture",
+    "de": "Wohnung, Räume und Möbel"
+  },
+  "goal": {
+    "tr": "Evdeki odaları ve eşyaların yerini tarif edin, mobilya ihtiyacını söyleyin.",
+    "en": "Describe rooms, object locations and furniture needs.",
+    "de": "Beschreiben Sie Räume, Gegenstände und Möbelbedarf."
+  },
+  "shortGoal": {
+    "tr": "Evdeki odaları ve eşyaların yerini tarif edin, mobilya ihtiyacını söyleyin.",
+    "en": "Describe rooms, object locations and furniture needs.",
+    "de": "Beschreiben Sie Räume, Gegenstände und Möbelbedarf."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Ev ve odalar",
+        "en": "Home and rooms",
+        "de": "Wohnung und Räume"
+      },
+      "goal": {
+        "tr": "Öğrenin: Ev ve odalar",
+        "en": "Learn: Home and rooms",
+        "de": "Lernziel: Wohnung und Räume"
+      },
+      "minutes": 30,
+      "firstWin": "Ich wohne in einer Wohnung.",
+      "firstWinMeaning": {
+        "tr": "Bir dairede yaşıyorum.",
+        "en": "I live in a flat.",
+        "de": "Ich wohne in einer Wohnung."
+      },
+      "recall": [
+        {
+          "tr": "A1-05: der/die/das ile üç isim söyleyin.",
+          "en": "Say three nouns with der/die/das.",
+          "de": "Nennen Sie drei Nomen mit der/die/das."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Oda adları ve artikeller",
+            "en": "Rooms and articles",
+            "de": "Zimmer und Artikel"
+          },
+          "goal": {
+            "tr": "Oda adları ve artikeller",
+            "en": "Rooms and articles",
+            "de": "Zimmer und Artikel"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Wohnung / die Wohnungen — daire",
+              "en": "die Wohnung / die Wohnungen — flat",
+              "de": "die Wohnung / die Wohnungen"
+            },
+            {
+              "tr": "die Küche / die Küchen — mutfak",
+              "en": "die Küche / die Küchen — kitchen",
+              "de": "die Küche / die Küchen"
+            },
+            {
+              "tr": "das Schlafzimmer / die Schlafzimmer — yatak odası",
+              "en": "das Schlafzimmer / die Schlafzimmer — bedroom",
+              "de": "das Schlafzimmer / die Schlafzimmer"
+            }
+          ],
+          "example": "Das ist die Küche.",
+          "exampleMeaning": {
+            "tr": "Bu mutfak.",
+            "en": "This is the kitchen.",
+            "de": "Das ist die Küche."
+          },
+          "rule": {
+            "tr": "İsimleri artikelleriyle öğrenin: die Küche, das Schlafzimmer, das Wohnzimmer. Das ist + Nominativ.",
+            "en": "Learn noun articles; Das ist uses nominative.",
+            "de": "Nomen mit Artikel lernen; Das ist + Nominativ."
+          },
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Evde yer ve nitelik",
+            "en": "Location and description",
+            "de": "Ort und Eigenschaft"
+          },
+          "goal": {
+            "tr": "Evde yer ve nitelik",
+            "en": "Location and description",
+            "de": "Ort und Eigenschaft"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Wohnzimmer / die Wohnzimmer — oturma odası",
+              "en": "das Wohnzimmer / die Wohnzimmer — living room",
+              "de": "das Wohnzimmer / die Wohnzimmer"
+            },
+            {
+              "tr": "der Tisch / die Tische — masa",
+              "en": "der Tisch / die Tische — table",
+              "de": "der Tisch / die Tische"
+            },
+            {
+              "tr": "hell — aydınlık",
+              "en": "hell — bright",
+              "de": "hell"
+            }
+          ],
+          "example": "In der Küche steht ein Tisch.",
+          "exampleMeaning": {
+            "tr": "Mutfakta bir masa duruyor.",
+            "en": "There is a table in the kitchen.",
+            "de": "Ein Tisch steht in der Küche."
+          },
+          "rule": {
+            "tr": "Wo? (nerede) → in der Küche, im Wohnzimmer. stehen özneyle çekimlenir; sıfat sein sonrasında ek almaz: Das Zimmer ist hell.",
+            "en": "For Wo? use in der Küche, im Wohnzimmer. stehen agrees with subject; predicative adjectives have no ending.",
+            "de": "Wo? in der Küche, im Wohnzimmer; stehen nach Subjekt; prädikative Adjektive ohne Endung."
+          },
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Ev ve odalar",
+            "en": "Learn: Home and rooms",
+            "de": "Lernziel: Wohnung und Räume"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Fenster / die Fenster — pencere",
+              "en": "das Fenster / die Fenster — window",
+              "de": "das Fenster / die Fenster"
+            },
+            {
+              "tr": "ruhig — sakin",
+              "en": "ruhig — quiet",
+              "de": "ruhig"
+            },
+            {
+              "tr": "das Zimmer / die Zimmer — oda",
+              "en": "das Zimmer / die Zimmer — room",
+              "de": "das Zimmer / die Zimmer"
+            }
+          ],
+          "example": "Das Wohnzimmer ist hell und ruhig.",
+          "exampleMeaning": {
+            "tr": "Oturma odası aydınlık ve sakin.",
+            "en": "The living room is bright and quiet.",
+            "de": "Das Wohnzimmer ist hell und ruhig."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ],
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Das ist die Küche.",
+          "In der Küche steht ein Tisch."
+        ],
+        [
+          "Ich wohne in einer Wohnung.",
+          "Das Wohnzimmer ist hell und ruhig."
+        ]
+      ],
+      "explanation": {
+        "tr": "İsimleri artikelleriyle öğrenin: die Küche, das Schlafzimmer, das Wohnzimmer. Das ist + Nominativ.",
+        "en": "Learn noun articles; Das ist uses nominative.",
+        "de": "Nomen mit Artikel lernen; Das ist + Nominativ."
+      },
+      "why": {
+        "tr": "Wo? (nerede) → in der Küche, im Wohnzimmer. stehen özneyle çekimlenir; sıfat sein sonrasında ek almaz: Das Zimmer ist hell.",
+        "en": "For Wo? use in der Küche, im Wohnzimmer. stehen agrees with subject; predicative adjectives have no ending.",
+        "de": "Wo? in der Küche, im Wohnzimmer; stehen nach Subjekt; prädikative Adjektive ohne Endung."
+      },
+      "pitfalls": {
+        "tr": "In die Küche hareket; nerede sorusunda in der Küche.",
+        "en": "For location use in der Küche, not in die Küche.",
+        "de": "Wo? in der Küche; Wohin? in die Küche."
+      },
+      "culture": {
+        "tr": "Oda sayısı daire ilanlarında değişebilir; burada konuşma pratiği yapıyoruz.",
+        "en": "Room counts vary; this is language practice.",
+        "de": "Zimmerzahlen variieren; hier geht es um Sprachpraxis."
+      },
+      "pronunciation": {
+        "words": [
+          "Wohnung",
+          "Küche",
+          "Tisch"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "Küche ch₁, Tisch sch = ş.",
+          "en": "Küche has front ch; Tisch has sh sound.",
+          "de": "Küche hat Ich-Laut, Tisch Sch-Laut."
+        }
+      },
+      "vocab": [
+        {
+          "de": "die Wohnung / die Wohnungen",
+          "tr": "daire",
+          "en": "flat"
+        },
+        {
+          "de": "die Küche / die Küchen",
+          "tr": "mutfak",
+          "en": "kitchen"
+        },
+        {
+          "de": "das Schlafzimmer / die Schlafzimmer",
+          "tr": "yatak odası",
+          "en": "bedroom"
+        },
+        {
+          "de": "das Wohnzimmer / die Wohnzimmer",
+          "tr": "oturma odası",
+          "en": "living room"
+        },
+        {
+          "de": "der Tisch / die Tische",
+          "tr": "masa",
+          "en": "table"
+        },
+        {
+          "de": "hell",
+          "tr": "aydınlık",
+          "en": "bright"
+        },
+        {
+          "de": "das Fenster / die Fenster",
+          "tr": "pencere",
+          "en": "window"
+        },
+        {
+          "de": "ruhig",
+          "tr": "sakin",
+          "en": "quiet"
+        },
+        {
+          "de": "das Zimmer / die Zimmer",
+          "tr": "oda",
+          "en": "room"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Das ist … Küche. (die/das)",
+            "en": "Complete: Das ist … Küche. (die/das)",
+            "de": "Ergänzen Sie: Das ist … Küche. (die/das)"
+          },
+          "answer": [
+            "die"
+          ],
+          "feedback": {
+            "tr": "Küche dişil: die.",
+            "en": "Küche is feminine: die.",
+            "de": "Küche ist feminin: die."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l01-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yatak odası hangisi?",
+            "en": "Which is the bedroom?",
+            "de": "Welches Wort bezeichnet das Schlafzimmer?"
+          },
+          "answer": "das Schlafzimmer",
+          "feedback": {
+            "tr": "Schlaf = uyku; Schlafzimmer yatak odası.",
+            "en": "Schlaf means sleep; Schlafzimmer is bedroom.",
+            "de": "Schlafzimmer ist der Raum zum Schlafen."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "das Bad",
+            "das Schlafzimmer",
+            "die Küche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Mutfakta bir masa var.",
+            "en": "Build the sentence: There is a table in the kitchen.",
+            "de": "Bilden Sie den Satz: In der Küche steht ein Tisch."
+          },
+          "answer": "In der Küche steht ein Tisch.",
+          "feedback": {
+            "tr": "Yer ifadesi ilk, steht ikinci, özne sonra.",
+            "en": "Place first, steht second, subject follows.",
+            "de": "Ort zuerst, steht dann, Subjekt danach."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ein Tisch.",
+            "steht",
+            "In der Küche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Das Wohnzimmer … hell. (sein)",
+            "en": "Complete: Das Wohnzimmer … hell. (sein)",
+            "de": "Ergänzen Sie: Das Wohnzimmer … hell. (sein)"
+          },
+          "answer": [
+            "ist"
+          ],
+          "feedback": {
+            "tr": "Wohnzimmer tekildir: ist.",
+            "en": "Singular Wohnzimmer: ist.",
+            "de": "Wohnzimmer Singular: ist."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Daire kaç odalı?",
+            "en": "How many rooms?",
+            "de": "Wie viele Zimmer hat die Wohnung?"
+          },
+          "answer": "drei",
+          "feedback": {
+            "tr": "mit drei Zimmern deniyor.",
+            "en": "The text says three rooms.",
+            "de": "Im Text: mit drei Zimmern."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zwei",
+            "drei",
+            "vier"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Masa hangi odada?",
+            "en": "Which room contains the table?",
+            "de": "Wo steht der Tisch?"
+          },
+          "answer": "in der Küche",
+          "feedback": {
+            "tr": "In der Küche steht ein kleiner Tisch.",
+            "en": "A table stands in the kitchen.",
+            "de": "In der Küche steht ein Tisch."
+          },
+          "errorTag": "listening",
+          "options": [
+            "im Schlafzimmer",
+            "im Wohnzimmer",
+            "in der Küche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi oda aydınlık ve sakin?",
+            "en": "Which room is bright and quiet?",
+            "de": "Welcher Raum ist hell und ruhig?"
+          },
+          "answer": "das Wohnzimmer",
+          "feedback": {
+            "tr": "Das Wohnzimmer ist hell und ruhig.",
+            "en": "The living room is bright and quiet.",
+            "de": "Das Wohnzimmer ist hell und ruhig."
+          },
+          "errorTag": "listening",
+          "options": [
+            "das Wohnzimmer",
+            "das Bad",
+            "die Küche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal dairenizin üç odasını ve bir eşyayı üç cümleyle tanıtın.",
+        "en": "Describe three rooms and one item in a fictional flat.",
+        "de": "Beschreiben Sie drei Räume und einen Gegenstand einer erfundenen Wohnung."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Eşyayı bulmak: Wo?",
+        "en": "Finding things: Wo?",
+        "de": "Gegenstände finden: Wo?"
+      },
+      "goal": {
+        "tr": "Öğrenin: Eşyayı bulmak: Wo?",
+        "en": "Learn: Finding things: Wo?",
+        "de": "Lernziel: Gegenstände finden: Wo?"
+      },
+      "minutes": 30,
+      "firstWin": "Der Schlüssel liegt auf dem Tisch.",
+      "firstWinMeaning": {
+        "tr": "Anahtar masanın üzerinde.",
+        "en": "The key is on the table.",
+        "de": "Der Schlüssel liegt auf dem Tisch."
+      },
+      "recall": [
+        {
+          "tr": "Bir eşyanın bulunduğu odayı söyleyin.",
+          "en": "Say which room an item is in.",
+          "de": "Nennen Sie einen Raum mit einem Gegenstand."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "liegen ve stehen",
+            "en": "Lying and standing",
+            "de": "Liegen und stehen"
+          },
+          "goal": {
+            "tr": "liegen ve stehen",
+            "en": "Lying and standing",
+            "de": "Liegen und stehen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Schlüssel / die Schlüssel — anahtar",
+              "en": "der Schlüssel / die Schlüssel — key",
+              "de": "der Schlüssel / die Schlüssel"
+            },
+            {
+              "tr": "liegen — yatmak/durmak",
+              "en": "liegen — lie",
+              "de": "liegen"
+            },
+            {
+              "tr": "das Sofa / die Sofas — kanepe",
+              "en": "das Sofa / die Sofas — sofa",
+              "de": "das Sofa / die Sofas"
+            }
+          ],
+          "example": "Die Schlüssel liegen auf dem Sofa.",
+          "exampleMeaning": {
+            "tr": "Anahtarlar kanepenin üzerinde.",
+            "en": "The keys are on the sofa.",
+            "de": "Die Schlüssel liegen auf dem Sofa."
+          },
+          "rule": {
+            "tr": "liegen yatay/duran küçük eşya; stehen dik duran nesne. Tekil liegt, çoğul liegen.",
+            "en": "liegen describes a resting object; stehen an upright object. Singular liegt, plural liegen.",
+            "de": "liegen für liegende Gegenstände, stehen für stehende; Singular liegt, Plural liegen."
+          },
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Wo? ile yer kalıpları",
+            "en": "Location phrases with Wo?",
+            "de": "Ortsangaben mit Wo?"
+          },
+          "goal": {
+            "tr": "Wo? ile yer kalıpları",
+            "en": "Location phrases with Wo?",
+            "de": "Ortsangaben mit Wo?"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "unter — altında",
+              "en": "unter — under",
+              "de": "unter"
+            },
+            {
+              "tr": "neben — yanında",
+              "en": "neben — next to",
+              "de": "neben"
+            },
+            {
+              "tr": "die Lampe / die Lampen — lamba",
+              "en": "die Lampe / die Lampen — lamp",
+              "de": "die Lampe / die Lampen"
+            }
+          ],
+          "example": "Der Schlüssel liegt unter dem Buch.",
+          "exampleMeaning": {
+            "tr": "Anahtar kitabın altında.",
+            "en": "The key is under the book.",
+            "de": "Der Schlüssel liegt unter dem Buch."
+          },
+          "rule": {
+            "tr": "Wo? için auf dem Tisch, neben der Lampe, unter dem Buch. Bunları yer kalıbı olarak öğrenin; Dativ der Tisch → dem Tisch.",
+            "en": "For location learn auf dem Tisch, neben der Lampe, unter dem Buch. Masculine der becomes dem.",
+            "de": "Bei Wo? Dativ: auf dem Tisch, neben der Lampe, unter dem Buch."
+          },
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Eşyayı bulmak: Wo?",
+            "en": "Learn: Finding things: Wo?",
+            "de": "Lernziel: Gegenstände finden: Wo?"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "suchen — aramak",
+              "en": "suchen — look for",
+              "de": "suchen"
+            },
+            {
+              "tr": "finden — bulmak",
+              "en": "finden — find",
+              "de": "finden"
+            },
+            {
+              "tr": "das Haus / die Häuser — ev",
+              "en": "das Haus / die Häuser — house",
+              "de": "das Haus / die Häuser"
+            }
+          ],
+          "example": "Sie findet die Schlüssel unter einem Buch auf dem Sofa.",
+          "exampleMeaning": {
+            "tr": "Anahtarları kanepedeki bir kitabın altında buluyor.",
+            "en": "She finds the keys under a book on the sofa.",
+            "de": "Sie findet die Schlüssel unter einem Buch auf dem Sofa."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ],
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Die Schlüssel liegen auf dem Sofa.",
+          "Der Schlüssel liegt unter dem Buch."
+        ],
+        [
+          "Der Schlüssel liegt auf dem Tisch.",
+          "Sie findet die Schlüssel unter einem Buch auf dem Sofa."
+        ]
+      ],
+      "explanation": {
+        "tr": "liegen yatay/duran küçük eşya; stehen dik duran nesne. Tekil liegt, çoğul liegen.",
+        "en": "liegen describes a resting object; stehen an upright object. Singular liegt, plural liegen.",
+        "de": "liegen für liegende Gegenstände, stehen für stehende; Singular liegt, Plural liegen."
+      },
+      "why": {
+        "tr": "Wo? için auf dem Tisch, neben der Lampe, unter dem Buch. Bunları yer kalıbı olarak öğrenin; Dativ der Tisch → dem Tisch.",
+        "en": "For location learn auf dem Tisch, neben der Lampe, unter dem Buch. Masculine der becomes dem.",
+        "de": "Bei Wo? Dativ: auf dem Tisch, neben der Lampe, unter dem Buch."
+      },
+      "pitfalls": {
+        "tr": "Wo liegt …? sorusunda auf den Tisch değil auf dem Tisch.",
+        "en": "Use auf dem Tisch for location.",
+        "de": "Bei Wo? auf dem Tisch."
+      },
+      "culture": {
+        "tr": "Kayıp eşyayı tarif ederken renk ve yer eklemek yardımcıdır.",
+        "en": "Colour and location can help describe a lost item.",
+        "de": "Farbe und Ort helfen bei der Beschreibung."
+      },
+      "pronunciation": {
+        "words": [
+          "Schlüssel",
+          "schaut",
+          "Buch"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "Schlüssel ş + ü; Buch ch₂.",
+          "en": "Schlüssel has sh and ü; Buch back ch.",
+          "de": "Schlüssel mit Sch und ü; Buch Ach-Laut."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Schlüssel / die Schlüssel",
+          "tr": "anahtar",
+          "en": "key"
+        },
+        {
+          "de": "liegen",
+          "tr": "yatmak/durmak",
+          "en": "lie"
+        },
+        {
+          "de": "das Sofa / die Sofas",
+          "tr": "kanepe",
+          "en": "sofa"
+        },
+        {
+          "de": "unter",
+          "tr": "altında",
+          "en": "under"
+        },
+        {
+          "de": "neben",
+          "tr": "yanında",
+          "en": "next to"
+        },
+        {
+          "de": "die Lampe / die Lampen",
+          "tr": "lamba",
+          "en": "lamp"
+        },
+        {
+          "de": "suchen",
+          "tr": "aramak",
+          "en": "look for"
+        },
+        {
+          "de": "finden",
+          "tr": "bulmak",
+          "en": "find"
+        },
+        {
+          "de": "das Haus / die Häuser",
+          "tr": "ev",
+          "en": "house"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Die Schlüssel … auf dem Sofa. (liegen)",
+            "en": "Complete: Die Schlüssel … auf dem Sofa. (liegen)",
+            "de": "Ergänzen Sie: Die Schlüssel … auf dem Sofa. (liegen)"
+          },
+          "answer": [
+            "liegen"
+          ],
+          "feedback": {
+            "tr": "Schlüssel çoğul olduğunda liegen.",
+            "en": "Plural Schlüssel takes liegen.",
+            "de": "Plural Schlüssel: liegen."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l02-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Dik duran lambayı belirtin.",
+            "en": "Describe the standing lamp.",
+            "de": "Beschreiben Sie die stehende Lampe."
+          },
+          "answer": "Die Lampe steht auf dem Tisch.",
+          "feedback": {
+            "tr": "Dik duran lamba için steht.",
+            "en": "Use steht for an upright lamp.",
+            "de": "Eine stehende Lampe: steht."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Die Lampe steht auf dem Tisch.",
+            "Die Lampe liegt im Buch.",
+            "Die Lampe geht zum Tisch."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Der Schlüssel liegt auf … Tisch.",
+            "en": "Complete: Der Schlüssel liegt auf … Tisch.",
+            "de": "Ergänzen Sie: Der Schlüssel liegt auf … Tisch."
+          },
+          "answer": [
+            "dem"
+          ],
+          "feedback": {
+            "tr": "Wo? + auf + Dativ: dem Tisch.",
+            "en": "Location auf takes dative: dem Tisch.",
+            "de": "Wo? auf + Dativ: dem Tisch."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l02-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Lambanın yanında hangisi?",
+            "en": "Which means next to the lamp?",
+            "de": "Was bedeutet neben der Lampe?"
+          },
+          "answer": "neben der Lampe",
+          "feedback": {
+            "tr": "neben = yanında.",
+            "en": "neben means next to.",
+            "de": "neben bedeutet seitlich bei."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "unter der Lampe",
+            "neben der Lampe",
+            "in der Lampe"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Mia neyi arıyor?",
+            "en": "What is Mia looking for?",
+            "de": "Was sucht Mia?"
+          },
+          "answer": "ihre Schlüssel",
+          "feedback": {
+            "tr": "Mia sucht ihre Schlüssel.",
+            "en": "She is looking for her keys.",
+            "de": "Mia sucht ihre Schlüssel."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ihre Schlüssel",
+            "ihre Brille",
+            "ihre Tasche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Anahtarları nerede buluyor?",
+            "en": "Where does she find the keys?",
+            "de": "Wo findet sie die Schlüssel?"
+          },
+          "answer": "unter einem Buch",
+          "feedback": {
+            "tr": "Schließlich findet sie die Schlüssel unter einem Buch.",
+            "en": "She finds them under a book.",
+            "de": "Sie findet sie unter einem Buch."
+          },
+          "errorTag": "listening",
+          "options": [
+            "unter einem Buch",
+            "neben dem Fenster",
+            "in der Tasche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kitap nerede?",
+            "en": "Where is the book?",
+            "de": "Wo liegt das Buch?"
+          },
+          "answer": "auf dem Sofa",
+          "feedback": {
+            "tr": "auf dem Sofa yer bilgisi.",
+            "en": "The book is on the sofa.",
+            "de": "Das Buch liegt auf dem Sofa."
+          },
+          "errorTag": "listening",
+          "options": [
+            "auf dem Tisch",
+            "auf dem Sofa",
+            "im Schrank"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Üç hayalî eşyanın yerini liegen/stehen ve auf/neben/unter ile anlatın.",
+        "en": "Describe three imaginary items with liegen/stehen and auf/neben/unter.",
+        "de": "Beschreiben Sie drei erfundene Gegenstände mit liegen/stehen und auf/neben/unter."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Mobilya, ölçü ve fiyat",
+        "en": "Furniture, dimensions and price",
+        "de": "Möbel, Maße und Preis"
+      },
+      "goal": {
+        "tr": "Öğrenin: Mobilya, ölçü ve fiyat",
+        "en": "Learn: Furniture, dimensions and price",
+        "de": "Lernziel: Möbel, Maße und Preis"
+      },
+      "minutes": 30,
+      "firstWin": "Der Schrank ist zu breit.",
+      "firstWinMeaning": {
+        "tr": "Dolap fazla geniş.",
+        "en": "The cupboard is too wide.",
+        "de": "Der Schrank ist zu breit."
+      },
+      "recall": [
+        {
+          "tr": "Anahtarın yerini auf dem … ile belirtin.",
+          "en": "Locate the key with auf dem …",
+          "de": "Nennen Sie den Ort des Schlüssels mit auf dem …"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Mobilya nesnesi ve Akkusativ",
+            "en": "Furniture objects and accusative",
+            "de": "Möbelobjekt im Akkusativ"
+          },
+          "goal": {
+            "tr": "Mobilya nesnesi ve Akkusativ",
+            "en": "Furniture objects and accusative",
+            "de": "Möbelobjekt im Akkusativ"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Schrank / die Schränke — dolap",
+              "en": "der Schrank / die Schränke — cupboard",
+              "de": "der Schrank / die Schränke"
+            },
+            {
+              "tr": "das Bett / die Betten — yatak",
+              "en": "das Bett / die Betten — bed",
+              "de": "das Bett / die Betten"
+            },
+            {
+              "tr": "sehen — görmek",
+              "en": "sehen — see",
+              "de": "sehen"
+            }
+          ],
+          "example": "Ich sehe einen Schrank.",
+          "exampleMeaning": {
+            "tr": "Bir dolap görüyorum.",
+            "en": "I see a cupboard.",
+            "de": "Ich sehe einen Schrank."
+          },
+          "rule": {
+            "tr": "sehen + Akkusativ: der Schrank → einen Schrank. Das Bett → ein Bett; die Lampe → eine Lampe.",
+            "en": "sehen takes accusative: einen Schrank, ein Bett, eine Lampe.",
+            "de": "sehen + Akkusativ: einen Schrank, ein Bett, eine Lampe."
+          },
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Boyut ve uygunluk",
+            "en": "Size and suitability",
+            "de": "Größe und Eignung"
+          },
+          "goal": {
+            "tr": "Boyut ve uygunluk",
+            "en": "Size and suitability",
+            "de": "Größe und Eignung"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "hoch — yüksek",
+              "en": "hoch — high",
+              "de": "hoch"
+            },
+            {
+              "tr": "breit — geniş",
+              "en": "breit — wide",
+              "de": "breit"
+            },
+            {
+              "tr": "weiß — beyaz",
+              "en": "weiß — white",
+              "de": "weiß"
+            }
+          ],
+          "example": "Er ist zwei Meter hoch.",
+          "exampleMeaning": {
+            "tr": "İki metre yüksekliğinde.",
+            "en": "It is two metres tall.",
+            "de": "Er ist zwei Meter hoch."
+          },
+          "rule": {
+            "tr": "Sayı + Meter + hoch/breit. zu breit çok geniş, zu hoch fazla yüksek; sein sonrası sıfat ek almaz.",
+            "en": "Number + Meter + hoch/breit. zu means too; adjectives after sein are uninflected.",
+            "de": "Zahl + Meter + hoch/breit; zu = übermäßig; nach sein ohne Adjektivendung."
+          },
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Mobilya, ölçü ve fiyat",
+            "en": "Learn: Furniture, dimensions and price",
+            "de": "Lernziel: Möbel, Maße und Preis"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Möbelgeschäft / die Möbelgeschäfte — mobilya mağazası",
+              "en": "das Möbelgeschäft / die Möbelgeschäfte — furniture shop",
+              "de": "das Möbelgeschäft / die Möbelgeschäfte"
+            },
+            {
+              "tr": "die Lieferung / die Lieferungen — teslimat",
+              "en": "die Lieferung / die Lieferungen — delivery",
+              "de": "die Lieferung / die Lieferungen"
+            },
+            {
+              "tr": "der Preis / die Preise — fiyat",
+              "en": "der Preis / die Preise — price",
+              "de": "der Preis / die Preise"
+            }
+          ],
+          "example": "Für ihr Zimmer ist der Schrank leider zu breit.",
+          "exampleMeaning": {
+            "tr": "Dolap odası için ne yazık ki fazla geniş.",
+            "en": "Unfortunately the cupboard is too wide for her room.",
+            "de": "Der Schrank ist für ihr Zimmer zu breit."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l03-e05",
+            "l03-e06",
+            "l03-e07"
+          ],
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich sehe einen Schrank.",
+          "Er ist zwei Meter hoch."
+        ],
+        [
+          "Der Schrank ist zu breit.",
+          "Für ihr Zimmer ist der Schrank leider zu breit."
+        ]
+      ],
+      "explanation": {
+        "tr": "sehen + Akkusativ: der Schrank → einen Schrank. Das Bett → ein Bett; die Lampe → eine Lampe.",
+        "en": "sehen takes accusative: einen Schrank, ein Bett, eine Lampe.",
+        "de": "sehen + Akkusativ: einen Schrank, ein Bett, eine Lampe."
+      },
+      "why": {
+        "tr": "Sayı + Meter + hoch/breit. zu breit çok geniş, zu hoch fazla yüksek; sein sonrası sıfat ek almaz.",
+        "en": "Number + Meter + hoch/breit. zu means too; adjectives after sein are uninflected.",
+        "de": "Zahl + Meter + hoch/breit; zu = übermäßig; nach sein ohne Adjektivendung."
+      },
+      "pitfalls": {
+        "tr": "Er ist zwei Meter hoher ✗; hoch ✓.",
+        "en": "After ist use hoch without ending.",
+        "de": "Nach ist: hoch ohne Endung."
+      },
+      "culture": {
+        "tr": "Mobilya almadan önce ölçüleri kontrol etmek pratiktir.",
+        "en": "Checking dimensions before buying is practical.",
+        "de": "Maße vor dem Kauf zu prüfen ist praktisch."
+      },
+      "pronunciation": {
+        "words": [
+          "Schrank",
+          "weiß",
+          "Lieferung"
+        ],
+        "audio": "old-d03",
+        "note": {
+          "tr": "Schrank sch = ş; weiß ei ay ve ß s.",
+          "en": "Schrank has sh; weiß has ei and voiceless s.",
+          "de": "Schrank mit Sch; weiß mit ei und stimmlosem s."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Schrank / die Schränke",
+          "tr": "dolap",
+          "en": "cupboard"
+        },
+        {
+          "de": "das Bett / die Betten",
+          "tr": "yatak",
+          "en": "bed"
+        },
+        {
+          "de": "sehen",
+          "tr": "görmek",
+          "en": "see"
+        },
+        {
+          "de": "hoch",
+          "tr": "yüksek",
+          "en": "high"
+        },
+        {
+          "de": "breit",
+          "tr": "geniş",
+          "en": "wide"
+        },
+        {
+          "de": "weiß",
+          "tr": "beyaz",
+          "en": "white"
+        },
+        {
+          "de": "das Möbelgeschäft / die Möbelgeschäfte",
+          "tr": "mobilya mağazası",
+          "en": "furniture shop"
+        },
+        {
+          "de": "die Lieferung / die Lieferungen",
+          "tr": "teslimat",
+          "en": "delivery"
+        },
+        {
+          "de": "der Preis / die Preise",
+          "tr": "fiyat",
+          "en": "price"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l03-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Elena sieht … Schrank. (ein)",
+            "en": "Complete: Elena sieht … Schrank. (ein)",
+            "de": "Ergänzen Sie: Elena sieht … Schrank. (ein)"
+          },
+          "answer": [
+            "einen"
+          ],
+          "feedback": {
+            "tr": "Schrank eril nesne: einen.",
+            "en": "Masculine object Schrank: einen.",
+            "de": "Maskulines Objekt Schrank: einen."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich sehe … Bett. (ein)",
+            "en": "Complete: Ich sehe … Bett. (ein)",
+            "de": "Ergänzen Sie: Ich sehe … Bett. (ein)"
+          },
+          "answer": [
+            "ein"
+          ],
+          "feedback": {
+            "tr": "Bett nötr: ein.",
+            "en": "Bett is neuter: ein.",
+            "de": "Bett ist neutrum: ein."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Der Schrank ist zwei Meter … . (yüksek/high/hoch)",
+            "en": "Complete: Der Schrank ist zwei Meter … . (yüksek/high/hoch)",
+            "de": "Ergänzen Sie: Der Schrank ist zwei Meter … . (yüksek/high/hoch)"
+          },
+          "answer": [
+            "hoch"
+          ],
+          "feedback": {
+            "tr": "Ölçü + hoch yükseklik bildirir.",
+            "en": "Measurement plus hoch states height.",
+            "de": "Maß + hoch nennt die Höhe."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fazla geniş dolap.",
+            "en": "The cupboard is too wide.",
+            "de": "Der Schrank ist zu breit."
+          },
+          "answer": "Der Schrank ist zu breit.",
+          "feedback": {
+            "tr": "zu breit fazla geniş demektir.",
+            "en": "zu breit means too wide.",
+            "de": "zu breit bedeutet übermäßig breit."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Der Schrank ist zu breit.",
+            "Der Schrank ist zu klein.",
+            "Der Schrank ist weiß."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Dolap ne renk?",
+            "en": "What colour is the cupboard?",
+            "de": "Welche Farbe hat der Schrank?"
+          },
+          "answer": "weiß",
+          "feedback": {
+            "tr": "Er ist zwei Meter hoch und weiß.",
+            "en": "It is tall and white.",
+            "de": "Er ist weiß."
+          },
+          "errorTag": "listening",
+          "options": [
+            "weiß",
+            "braun",
+            "schwarz"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ne kadar yüksek?",
+            "en": "How tall is it?",
+            "de": "Wie hoch ist er?"
+          },
+          "answer": "zwei Meter",
+          "feedback": {
+            "tr": "Ölçü zwei Meter hoch.",
+            "en": "The height is two metres.",
+            "de": "Zwei Meter hoch."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ein Meter",
+            "zwei Meter",
+            "drei Meter"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Neden uygun değil?",
+            "en": "Why is it unsuitable?",
+            "de": "Warum passt der Schrank nicht?"
+          },
+          "answer": "zu breit",
+          "feedback": {
+            "tr": "Für ihr Zimmer … zu breit.",
+            "en": "It is too wide for her room.",
+            "de": "Für ihr Zimmer zu breit."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zu teuer",
+            "zu breit",
+            "zu niedrig"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir mobilyanın rengi, ölçüsü ve uygunluğunu üç cümleyle söyleyin.",
+        "en": "Describe a fictional item’s colour, size and fit in three sentences.",
+        "de": "Beschreiben Sie Farbe, Maß und Eignung eines erfundenen Möbelstücks."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Yeni ev ve eksikler",
+        "en": "New home and missing items",
+        "de": "Neue Wohnung und fehlende Dinge"
+      },
+      "goal": {
+        "tr": "Öğrenin: Yeni ev ve eksikler",
+        "en": "Learn: New home and missing items",
+        "de": "Lernziel: Neue Wohnung und fehlende Dinge"
+      },
+      "minutes": 30,
+      "firstWin": "Wir brauchen einen Spiegel.",
+      "firstWinMeaning": {
+        "tr": "Bir aynaya ihtiyacımız var.",
+        "en": "We need a mirror.",
+        "de": "Wir brauchen einen Spiegel."
+      },
+      "recall": [
+        {
+          "tr": "Bir dolap için zu breit cümlesi kurun.",
+          "en": "Make a sentence with zu breit.",
+          "de": "Bilden Sie einen Satz mit zu breit."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Tekil ve çoğul eşya",
+            "en": "Singular and plural furnishings",
+            "de": "Möbel im Singular und Plural"
+          },
+          "goal": {
+            "tr": "Tekil ve çoğul eşya",
+            "en": "Singular and plural furnishings",
+            "de": "Möbel im Singular und Plural"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Kinderzimmer / die Kinderzimmer — çocuk odası",
+              "en": "das Kinderzimmer / die Kinderzimmer — children’s room",
+              "de": "das Kinderzimmer / die Kinderzimmer"
+            },
+            {
+              "tr": "das Bett / die Betten — yatak",
+              "en": "das Bett / die Betten — bed",
+              "de": "das Bett / die Betten"
+            },
+            {
+              "tr": "stehen — dik durmak",
+              "en": "stehen — stand",
+              "de": "stehen"
+            }
+          ],
+          "example": "Im Kinderzimmer stehen zwei Betten.",
+          "exampleMeaning": {
+            "tr": "Çocuk odasında iki yatak var.",
+            "en": "Two beds stand in the children’s room.",
+            "de": "Im Kinderzimmer stehen zwei Betten."
+          },
+          "rule": {
+            "tr": "Ein Bett steht, zwei Betten stehen. im = in dem yer kalıbı.",
+            "en": "Ein Bett steht, zwei Betten stehen; im contracts in dem.",
+            "de": "Ein Bett steht, zwei Betten stehen; im = in dem."
+          },
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Eksikleri söyleyin",
+            "en": "State what is missing",
+            "de": "Fehlende Dinge nennen"
+          },
+          "goal": {
+            "tr": "Eksikleri söyleyin",
+            "en": "State what is missing",
+            "de": "Fehlende Dinge nennen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "das Bad / die Bäder — banyo",
+              "en": "das Bad / die Bäder — bathroom",
+              "de": "das Bad / die Bäder"
+            },
+            {
+              "tr": "der Spiegel / die Spiegel — ayna",
+              "en": "der Spiegel / die Spiegel — mirror",
+              "de": "der Spiegel / die Spiegel"
+            },
+            {
+              "tr": "fehlen — eksik olmak",
+              "en": "fehlen — be missing",
+              "de": "fehlen"
+            }
+          ],
+          "example": "Im Bad fehlt noch ein Spiegel.",
+          "exampleMeaning": {
+            "tr": "Banyoda hâlâ bir ayna eksik.",
+            "en": "A mirror is still missing in the bathroom.",
+            "de": "Im Bad fehlt noch ein Spiegel."
+          },
+          "rule": {
+            "tr": "fehlen öznesi eksik eşya: ein Spiegel fehlt. brauchen nesne alır: einen Spiegel brauchen.",
+            "en": "The missing item is the subject of fehlen; brauchen takes accusative.",
+            "de": "Bei fehlen ist der Gegenstand Subjekt; brauchen hat Akkusativ."
+          },
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Yeni ev ve eksikler",
+            "en": "Learn: New home and missing items",
+            "de": "Lernziel: Neue Wohnung und fehlende Dinge"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "umziehen — taşınmak",
+              "en": "umziehen — move house",
+              "de": "umziehen"
+            },
+            {
+              "tr": "neu — yeni",
+              "en": "neu — new",
+              "de": "neu"
+            },
+            {
+              "tr": "die Lampe / die Lampen — lamba",
+              "en": "die Lampe / die Lampen — lamp",
+              "de": "die Lampe / die Lampen"
+            }
+          ],
+          "example": "Im Bad fehlt noch ein Spiegel.",
+          "exampleMeaning": {
+            "tr": "Banyoda hâlâ bir ayna eksik.",
+            "en": "A mirror is still missing in the bathroom.",
+            "de": "Der Spiegel fehlt im Bad."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06",
+            "l04-e07"
+          ],
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Im Kinderzimmer stehen zwei Betten.",
+          "Im Bad fehlt noch ein Spiegel."
+        ],
+        [
+          "Wir brauchen einen Spiegel.",
+          "Im Bad fehlt noch ein Spiegel."
+        ]
+      ],
+      "explanation": {
+        "tr": "Ein Bett steht, zwei Betten stehen. im = in dem yer kalıbı.",
+        "en": "Ein Bett steht, zwei Betten stehen; im contracts in dem.",
+        "de": "Ein Bett steht, zwei Betten stehen; im = in dem."
+      },
+      "why": {
+        "tr": "fehlen öznesi eksik eşya: ein Spiegel fehlt. brauchen nesne alır: einen Spiegel brauchen.",
+        "en": "The missing item is the subject of fehlen; brauchen takes accusative.",
+        "de": "Bei fehlen ist der Gegenstand Subjekt; brauchen hat Akkusativ."
+      },
+      "pitfalls": {
+        "tr": "Ein Spiegel fehlt, ama Ich brauche einen Spiegel.",
+        "en": "Subject ein versus object einen.",
+        "de": "Subjekt ein, Objekt einen."
+      },
+      "culture": {
+        "tr": "Taşınma listesi yapmak yardımcı olabilir.",
+        "en": "A moving checklist can help.",
+        "de": "Eine Umzugsliste kann helfen."
+      },
+      "pronunciation": {
+        "words": [
+          "Betten",
+          "Spiegel",
+          "Samstag"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "Spiegel başında sp = şp; ie uzun i.",
+          "en": "Spiegel starts with shp and long i.",
+          "de": "Spiegel mit [ʃp] und langem i."
+        }
+      },
+      "vocab": [
+        {
+          "de": "das Kinderzimmer / die Kinderzimmer",
+          "tr": "çocuk odası",
+          "en": "children’s room"
+        },
+        {
+          "de": "das Bett / die Betten",
+          "tr": "yatak",
+          "en": "bed"
+        },
+        {
+          "de": "stehen",
+          "tr": "dik durmak",
+          "en": "stand"
+        },
+        {
+          "de": "das Bad / die Bäder",
+          "tr": "banyo",
+          "en": "bathroom"
+        },
+        {
+          "de": "der Spiegel / die Spiegel",
+          "tr": "ayna",
+          "en": "mirror"
+        },
+        {
+          "de": "fehlen",
+          "tr": "eksik olmak",
+          "en": "be missing"
+        },
+        {
+          "de": "umziehen",
+          "tr": "taşınmak",
+          "en": "move house"
+        },
+        {
+          "de": "neu",
+          "tr": "yeni",
+          "en": "new"
+        },
+        {
+          "de": "die Lampe / die Lampen",
+          "tr": "lamba",
+          "en": "lamp"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Im Kinderzimmer … zwei Betten. (stehen)",
+            "en": "Complete: Im Kinderzimmer … zwei Betten. (stehen)",
+            "de": "Ergänzen Sie: Im Kinderzimmer … zwei Betten. (stehen)"
+          },
+          "answer": [
+            "stehen"
+          ],
+          "feedback": {
+            "tr": "Zwei Betten çoğuldur: stehen.",
+            "en": "Two beds are plural: stehen.",
+            "de": "Zwei Betten ist Plural: stehen."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Im Kinderzimmer … ein Bett. (stehen)",
+            "en": "Complete: Im Kinderzimmer … ein Bett. (stehen)",
+            "de": "Ergänzen Sie: Im Kinderzimmer … ein Bett. (stehen)"
+          },
+          "answer": [
+            "steht"
+          ],
+          "feedback": {
+            "tr": "Ein Bett tekildir: steht.",
+            "en": "One bed is singular: steht.",
+            "de": "Ein Bett ist Singular: steht."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Im Bad fehlt noch … Spiegel. (ein)",
+            "en": "Complete: Im Bad fehlt noch … Spiegel. (ein)",
+            "de": "Ergänzen Sie: Im Bad fehlt noch … Spiegel. (ein)"
+          },
+          "answer": [
+            "ein"
+          ],
+          "feedback": {
+            "tr": "Spiegel fehlt cümlesinin öznesi, Nominativ ein.",
+            "en": "Spiegel is the subject: nominative ein.",
+            "de": "Spiegel ist Subjekt: Nominativ ein."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Wir brauchen … Spiegel. (ein)",
+            "en": "Complete: Wir brauchen … Spiegel. (ein)",
+            "de": "Ergänzen Sie: Wir brauchen … Spiegel. (ein)"
+          },
+          "answer": [
+            "einen"
+          ],
+          "feedback": {
+            "tr": "brauchen ile eril nesne einen.",
+            "en": "Masculine object with brauchen: einen.",
+            "de": "Maskulines Akkusativobjekt: einen."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Çocuk odasında kaç yatak var?",
+            "en": "How many beds are in the children’s room?",
+            "de": "Wie viele Betten stehen im Kinderzimmer?"
+          },
+          "answer": "zwei",
+          "feedback": {
+            "tr": "Zwei Betten deniyor.",
+            "en": "The text says two beds.",
+            "de": "Zwei Betten."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eins",
+            "zwei",
+            "drei"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Banyoda ne eksik?",
+            "en": "What is missing in the bathroom?",
+            "de": "Was fehlt im Bad?"
+          },
+          "answer": "ein Spiegel",
+          "feedback": {
+            "tr": "Im Bad fehlt noch ein Spiegel.",
+            "en": "A mirror is missing.",
+            "de": "Ein Spiegel fehlt im Bad."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine Lampe",
+            "ein Tisch",
+            "ein Spiegel"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Aile hangi gün alışveriş yapıyor?",
+            "en": "Which day do the parents shop?",
+            "de": "Wann kaufen die Eltern ein?"
+          },
+          "answer": "Samstag",
+          "feedback": {
+            "tr": "Am Samstag kaufen die Eltern …",
+            "en": "They shop on Saturday.",
+            "de": "Am Samstag kaufen die Eltern ein."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Freitag",
+            "Samstag",
+            "Sonntag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal yeni evde iki olan ve iki eksik eşyayı Nominativ/Akkusativ ile yazın.",
+        "en": "Write two present and two missing items using nominative and accusative.",
+        "de": "Nennen Sie zwei vorhandene und zwei fehlende Dinge im Nominativ/Akkusativ."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "Ev hakkında konuşun",
+        "en": "Discuss a home",
+        "de": "Über die Wohnung sprechen"
+      },
+      "goal": {
+        "tr": "Öğrenin: Ev hakkında konuşun",
+        "en": "Learn: Discuss a home",
+        "de": "Lernziel: Über die Wohnung sprechen"
+      },
+      "minutes": 30,
+      "firstWin": "Wo steht der Tisch?",
+      "firstWinMeaning": {
+        "tr": "Masa nerede duruyor?",
+        "en": "Where is the table?",
+        "de": "Wo steht der Tisch?"
+      },
+      "recall": [
+        {
+          "tr": "Bir eksik eşya için Wir brauchen … cümlesi kurun.",
+          "en": "Make a sentence with Wir brauchen …",
+          "de": "Bilden Sie einen Satz mit Wir brauchen …"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Wo? sorusu ve yer",
+            "en": "Wo? questions and location",
+            "de": "Wo-Frage und Ort"
+          },
+          "goal": {
+            "tr": "Wo? sorusu ve yer",
+            "en": "Wo? questions and location",
+            "de": "Wo-Frage und Ort"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "vor — önünde",
+              "en": "vor — in front of",
+              "de": "vor"
+            },
+            {
+              "tr": "die Ecke / die Ecken — köşe",
+              "en": "die Ecke / die Ecken — corner",
+              "de": "die Ecke / die Ecken"
+            },
+            {
+              "tr": "stellen — dik şekilde koymak",
+              "en": "stellen — put upright",
+              "de": "stellen"
+            }
+          ],
+          "example": "Der Tisch steht vor dem Fenster.",
+          "exampleMeaning": {
+            "tr": "Masa pencerenin önünde.",
+            "en": "The table is in front of the window.",
+            "de": "Der Tisch steht vor dem Fenster."
+          },
+          "rule": {
+            "tr": "Wo? ile yer: vor dem Fenster, in der Ecke. Wohin? ile hareket: neben das Sofa stellen. Önce kalıpları öğrenin.",
+            "en": "Location Wo? uses vor dem Fenster, in der Ecke; destination Wohin? neben das Sofa stellen.",
+            "de": "Wo? vor dem Fenster, in der Ecke; Wohin? neben das Sofa stellen."
+          },
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Oda tarif edin",
+            "en": "Describe room position",
+            "de": "Raumlage beschreiben"
+          },
+          "goal": {
+            "tr": "Oda tarif edin",
+            "en": "Describe room position",
+            "de": "Raumlage beschreiben"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Flur / die Flure — koridor",
+              "en": "der Flur / die Flure — hall",
+              "de": "der Flur / die Flure"
+            },
+            {
+              "tr": "daneben — hemen yanında",
+              "en": "daneben — next to it",
+              "de": "daneben"
+            },
+            {
+              "tr": "links — solda",
+              "en": "links — on the left",
+              "de": "links"
+            }
+          ],
+          "example": "Die Küche ist links vom Flur.",
+          "exampleMeaning": {
+            "tr": "Mutfak koridorun solunda.",
+            "en": "The kitchen is to the left of the hall.",
+            "de": "Die Küche ist links vom Flur."
+          },
+          "rule": {
+            "tr": "links/rechts yön bildirir, daneben hemen yanında; vom = von dem. Resmî soru Wo ist …?",
+            "en": "Use links/rechts for direction, daneben for next to it, vom = von dem. Ask Wo ist …?",
+            "de": "links/rechts Richtung, daneben in der Nähe; vom = von dem. Frage: Wo ist …?"
+          },
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Ev hakkında konuşun",
+            "en": "Learn: Discuss a home",
+            "de": "Lernziel: Über die Wohnung sprechen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Idee / die Ideen — fikir",
+              "en": "die Idee / die Ideen — idea",
+              "de": "die Idee / die Ideen"
+            },
+            {
+              "tr": "günstig — uygun fiyatlı",
+              "en": "günstig — inexpensive",
+              "de": "günstig"
+            },
+            {
+              "tr": "das Möbelhaus / die Möbelhäuser — mobilya mağazası",
+              "en": "das Möbelhaus / die Möbelhäuser — furniture store",
+              "de": "das Möbelhaus / die Möbelhäuser"
+            }
+          ],
+          "example": "Die Lampe steht jetzt in der Ecke.",
+          "exampleMeaning": {
+            "tr": "Lamba şimdi köşede.",
+            "en": "The lamp is now in the corner.",
+            "de": "Die Lampe steht jetzt in der Ecke."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ],
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Der Tisch steht vor dem Fenster.",
+          "Die Küche ist links vom Flur."
+        ],
+        [
+          "Wo steht der Tisch?",
+          "Die Lampe steht jetzt in der Ecke."
+        ]
+      ],
+      "explanation": {
+        "tr": "Wo? ile yer: vor dem Fenster, in der Ecke. Wohin? ile hareket: neben das Sofa stellen. Önce kalıpları öğrenin.",
+        "en": "Location Wo? uses vor dem Fenster, in der Ecke; destination Wohin? neben das Sofa stellen.",
+        "de": "Wo? vor dem Fenster, in der Ecke; Wohin? neben das Sofa stellen."
+      },
+      "why": {
+        "tr": "links/rechts yön bildirir, daneben hemen yanında; vom = von dem. Resmî soru Wo ist …?",
+        "en": "Use links/rechts for direction, daneben for next to it, vom = von dem. Ask Wo ist …?",
+        "de": "links/rechts Richtung, daneben in der Nähe; vom = von dem. Frage: Wo ist …?"
+      },
+      "pitfalls": {
+        "tr": "steht neben dem Sofa = yer; stellt neben das Sofa = hareket.",
+        "en": "stands next to vs puts next to.",
+        "de": "stehen: Wo?; stellen: Wohin?"
+      },
+      "culture": {
+        "tr": "Arkadaşlar kayıtta du kullanıyor; mağazada Sie uygundur.",
+        "en": "Friends use du; in shops Sie is appropriate.",
+        "de": "Unter Bekannten du, im Geschäft Sie."
+      },
+      "pronunciation": {
+        "words": [
+          "Fenster",
+          "Ecke",
+          "Schränke"
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "Schränke ä açık e; Fenster f ile başlar.",
+          "en": "Schränke has ä; Fenster begins with f.",
+          "de": "Schränke hat ä; Fenster beginnt mit f."
+        }
+      },
+      "vocab": [
+        {
+          "de": "vor",
+          "tr": "önünde",
+          "en": "in front of"
+        },
+        {
+          "de": "die Ecke / die Ecken",
+          "tr": "köşe",
+          "en": "corner"
+        },
+        {
+          "de": "stellen",
+          "tr": "dik şekilde koymak",
+          "en": "put upright"
+        },
+        {
+          "de": "der Flur / die Flure",
+          "tr": "koridor",
+          "en": "hall"
+        },
+        {
+          "de": "daneben",
+          "tr": "hemen yanında",
+          "en": "next to it"
+        },
+        {
+          "de": "links",
+          "tr": "solda",
+          "en": "on the left"
+        },
+        {
+          "de": "die Idee / die Ideen",
+          "tr": "fikir",
+          "en": "idea"
+        },
+        {
+          "de": "günstig",
+          "tr": "uygun fiyatlı",
+          "en": "inexpensive"
+        },
+        {
+          "de": "das Möbelhaus / die Möbelhäuser",
+          "tr": "mobilya mağazası",
+          "en": "furniture store"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Der Tisch steht vor … Fenster.",
+            "en": "Complete: Der Tisch steht vor … Fenster.",
+            "de": "Ergänzen Sie: Der Tisch steht vor … Fenster."
+          },
+          "answer": [
+            "dem"
+          ],
+          "feedback": {
+            "tr": "Wo? + vor + Dativ: dem Fenster.",
+            "en": "Location vor takes dative: dem Fenster.",
+            "de": "Wo? vor + Dativ: dem Fenster."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Masayı kanepenin yanına koyun.",
+            "en": "Put the table next to the sofa.",
+            "de": "Stellen Sie den Tisch neben das Sofa."
+          },
+          "answer": "Stellen Sie den Tisch neben das Sofa.",
+          "feedback": {
+            "tr": "Wohin? hareket: neben das Sofa.",
+            "en": "Destination: neben das Sofa.",
+            "de": "Wohin? neben das Sofa."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Stellen Sie den Tisch neben das Sofa.",
+            "Der Tisch steht neben dem Sofa.",
+            "Das Sofa steht im Bad."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Mutfak nerede?",
+            "en": "Build the sentence: Where is the kitchen?",
+            "de": "Bilden Sie den Satz: Wo ist die Küche?"
+          },
+          "answer": "Wo ist die Küche?",
+          "feedback": {
+            "tr": "Wo + ist + özne.",
+            "en": "Wo + ist + subject.",
+            "de": "Wo + ist + Subjekt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "die Küche?",
+            "ist",
+            "Wo"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Koridorun solunda hangisi?",
+            "en": "Which means to the left of the hall?",
+            "de": "Was bedeutet links vom Flur?"
+          },
+          "answer": "links vom Flur",
+          "feedback": {
+            "tr": "links solda, vom Flur koridora göre.",
+            "en": "links means left; vom Flur gives the reference point.",
+            "de": "links bezeichnet die linke Seite; vom Flur den Bezugspunkt."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "rechts vom Flur",
+            "links vom Flur",
+            "vor dem Fenster"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Masa nerede duruyor?",
+            "en": "Where is the table?",
+            "de": "Wo steht der Tisch?"
+          },
+          "answer": "vor dem Fenster",
+          "feedback": {
+            "tr": "Er steht vor dem Fenster.",
+            "en": "It is in front of the window.",
+            "de": "Er steht vor dem Fenster."
+          },
+          "errorTag": "listening",
+          "options": [
+            "vor dem Fenster",
+            "neben der Lampe",
+            "im Bad"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Lamba nerede?",
+            "en": "Where is the lamp?",
+            "de": "Wo steht die Lampe?"
+          },
+          "answer": "in der Ecke",
+          "feedback": {
+            "tr": "Die Lampe steht jetzt in der Ecke.",
+            "en": "The lamp is in the corner.",
+            "de": "Die Lampe steht in der Ecke."
+          },
+          "errorTag": "listening",
+          "options": [
+            "in der Ecke",
+            "auf dem Sofa",
+            "im Flur"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Lena hangi eşyaya ihtiyaç duyuyor?",
+            "en": "What does Lena still need?",
+            "de": "Was braucht Lena noch?"
+          },
+          "answer": "einen Schrank",
+          "feedback": {
+            "tr": "Ich brauche noch einen Schrank.",
+            "en": "She still needs a cupboard.",
+            "de": "Sie braucht noch einen Schrank."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ein Bett",
+            "einen Schrank",
+            "eine Küche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir oda için dört yer cümlesi ve bir eşya önerisi yazın.",
+        "en": "Write four location sentences and a furniture suggestion for a fictional room.",
+        "de": "Schreiben Sie vier Ortsangaben und einen Möbelvorschlag für einen erfundenen Raum."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Ev ve odalar",
+        "en": "Home and rooms",
+        "de": "Wohnung und Räume"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U10-D01.mp3",
+      "seconds": 15.26,
+      "sha256": "72c2bf94a393629f6d0e08acd0a1d4bbd77881b99b2aa498ce0a6991914849e7",
+      "de": "Amir wohnt in einer Wohnung mit drei Zimmern. In der Küche steht ein kleiner Tisch. Das Schlafzimmer hat ein großes Fenster. Das Wohnzimmer ist hell und ruhig.",
+      "tr": "Amir üç odalı bir dairede yaşıyor. Mutfakta küçük bir masa var. Yatak odasının büyük bir penceresi var. Oturma odası aydınlık ve sakin.",
+      "en": "Amir lives in a flat with three rooms. A small table stands in the kitchen. The bedroom has a large window. The living room is bright and quiet.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Eşyayı bulmak: Wo?",
+        "en": "Finding things: Wo?",
+        "de": "Gegenstände finden: Wo?"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U10-D02.mp3",
+      "seconds": 13.92,
+      "sha256": "79b0273818938654da8ef6560877f535b4526fdd4256fcc333eb72452037f4a0",
+      "de": "Mia sucht ihre Schlüssel. Sie schaut auf den Tisch und neben die Lampe. Schließlich findet sie die Schlüssel unter einem Buch auf dem Sofa. Jetzt kann sie das Haus verlassen.",
+      "tr": "Mia anahtarlarını arıyor. Masanın üzerine ve lambanın yanına bakıyor. Sonunda anahtarları kanepedeki bir kitabın altında buluyor. Şimdi evden çıkabilir.",
+      "en": "Mia looks for her keys. She looks on the table and beside the lamp. Finally she finds the keys under a book on the sofa. Now she can leave the house.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Mobilya, ölçü ve fiyat",
+        "en": "Furniture, dimensions and price",
+        "de": "Möbel, Maße und Preis"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U10-D03.mp3",
+      "seconds": 16.39,
+      "sha256": "9e3291da01c21a60b3edc92aec144992cd8f254a3a0b158ed18f491f78dd7d8c",
+      "de": "Im Möbelgeschäft sieht Elena einen Schrank. Er ist zwei Meter hoch und weiß. Sie fragt nach dem Preis und der Lieferung. Für ihr Zimmer ist der Schrank leider zu breit.",
+      "tr": "Mobilya mağazasında Elena bir dolap görüyor. İki metre yüksekliğinde ve beyaz. Fiyatı ve teslimatı soruyor. Dolap ne yazık ki odası için fazla geniş.",
+      "en": "Elena sees a cupboard in a furniture store. It is two metres tall and white. She asks about the price and delivery. Unfortunately it is too wide for her room.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Yeni ev ve eksikler",
+        "en": "New home and missing items",
+        "de": "Neue Wohnung und fehlende Dinge"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U10-D04.mp3",
+      "seconds": 14.23,
+      "sha256": "c460fae0fbb2c5df52bc48a4cc56ba18a9f73c2a9ded1523c5478e1a57bb6e0d",
+      "de": "Familie Kaya zieht in eine neue Wohnung. Im Kinderzimmer stehen zwei Betten. Im Bad fehlt noch ein Spiegel. Am Samstag kaufen die Eltern einen Spiegel und eine Lampe.",
+      "tr": "Kaya ailesi yeni bir daireye taşınıyor. Çocuk odasında iki yatak var. Banyoda hâlâ bir ayna eksik. Cumartesi anne baba bir ayna ve bir lamba satın alıyor.",
+      "en": "The Kaya family moves into a new flat. Two beds stand in the children’s room. A mirror is still missing in the bathroom. On Saturday the parents buy a mirror and a lamp.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Ev hakkında konuşun",
+        "en": "Discuss a home",
+        "de": "Über die Wohnung sprechen"
+      },
+      "src": "/almanca-akademisi-demo/audio_v14/A1-U10-COMM.mp3",
+      "seconds": 35.38,
+      "sha256": "fc5b6fd6c71c0e7f38217cee0fb9ff11e36b6f80a7222e062bcf751944975aa1",
+      "de": "Lena: Komm rein! Willkommen in meiner neuen Wohnung.\nFatma: Danke. Das Wohnzimmer ist hell und schön.\nLena: Ja, aber der Tisch ist zu groß. Er steht vor dem Fenster.\nFatma: Vielleicht stellst du ihn neben das Sofa?\nLena: Gute Idee. Die Lampe steht jetzt in der Ecke.\nFatma: Und wo ist die Küche?\nLena: Links vom Flur. Das Bad ist gleich daneben.\nFatma: Hast du schon ein Bett?\nLena: Ja, aber ich brauche noch einen Schrank.\nFatma: Im Möbelhaus gibt es heute günstige Schränke.",
+      "tr": "Lena: İçeri gel! Yeni evime hoş geldin.\nFatma: Teşekkürler. Oturma odası aydınlık ve güzel.\nLena: Evet, ama masa fazla büyük. Pencerenin önünde duruyor.\nFatma: Belki onu kanepenin yanına koyarsın?\nLena: İyi fikir. Lamba şimdi köşede.\nFatma: Peki mutfak nerede?\nLena: Koridorun solunda. Banyo hemen yanında.\nFatma: Yatağın var mı?\nLena: Evet, ama hâlâ dolaba ihtiyacım var.\nFatma: Mobilya mağazasında bugün uygun fiyatlı dolaplar var.",
+      "en": "Lena: Come in! Welcome to my new flat.\nFatma: Thanks. The living room is bright and lovely.\nLena: Yes, but the table is too large. It is in front of the window.\nFatma: Maybe put it next to the sofa?\nLena: Good idea. The lamp is now in the corner.\nFatma: Where is the kitchen?\nLena: Left of the hall. The bathroom is right next to it.\nFatma: Do you have a bed yet?\nLena: Yes, but I still need a cupboard.\nFatma: There are inexpensive cupboards at the furniture store today.",
+      "original": true
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "Wo? stehen/liegen; auf/in/neben",
+      "en": "Location phrases",
+      "de": "Ortsangaben"
+    },
+    {
+      "tr": "Nominativ ve Akkusativ",
+      "en": "Nominative and accusative",
+      "de": "Nominativ und Akkusativ"
+    },
+    {
+      "tr": "sein + sıfat",
+      "en": "sein + adjective",
+      "de": "sein + Adjektiv"
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Das ist … Schlafzimmer. (der/die/das)",
+        "en": "Complete: Das ist … Schlafzimmer. (der/die/das)",
+        "de": "Ergänzen Sie: Das ist … Schlafzimmer. (der/die/das)"
+      },
+      "answer": [
+        "das"
+      ],
+      "feedback": {
+        "tr": "Schlafzimmer nötr.",
+        "en": "Schlafzimmer is neuter.",
+        "de": "Schlafzimmer ist neutrum."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-02",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Die Lampe steht neben … Tisch.",
+        "en": "Complete: Die Lampe steht neben … Tisch.",
+        "de": "Ergänzen Sie: Die Lampe steht neben … Tisch."
+      },
+      "answer": [
+        "dem"
+      ],
+      "feedback": {
+        "tr": "Wo? yanında Dativ dem Tisch.",
+        "en": "Location: dative dem Tisch.",
+        "de": "Wo? Dativ dem Tisch."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-03",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Die Schlüssel … auf dem Sofa. (liegen)",
+        "en": "Complete: Die Schlüssel … auf dem Sofa. (liegen)",
+        "de": "Ergänzen Sie: Die Schlüssel … auf dem Sofa. (liegen)"
+      },
+      "answer": [
+        "liegen"
+      ],
+      "feedback": {
+        "tr": "Çoğul: liegen.",
+        "en": "Plural: liegen.",
+        "de": "Plural: liegen."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-04",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich kaufe … Schrank. (ein)",
+        "en": "Complete: Ich kaufe … Schrank. (ein)",
+        "de": "Ergänzen Sie: Ich kaufe … Schrank. (ein)"
+      },
+      "answer": [
+        "einen"
+      ],
+      "feedback": {
+        "tr": "Eril nesne: einen Schrank.",
+        "en": "Masculine object: einen Schrank.",
+        "de": "Maskulines Objekt: einen Schrank."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-05",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Im Flur steht … Spiegel. (ein)",
+        "en": "Complete: Im Flur steht … Spiegel. (ein)",
+        "de": "Ergänzen Sie: Im Flur steht … Spiegel. (ein)"
+      },
+      "answer": [
+        "ein"
+      ],
+      "feedback": {
+        "tr": "Spiegel özne; ein.",
+        "en": "Spiegel is subject: ein.",
+        "de": "Spiegel ist Subjekt: ein."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-06",
+      "type": "choice",
+      "prompt": {
+        "tr": "Pencerenin önünde hangisi?",
+        "en": "Which means in front of the window?",
+        "de": "Was bedeutet vor dem Fenster?"
+      },
+      "answer": "vor dem Fenster",
+      "feedback": {
+        "tr": "vor = önünde.",
+        "en": "vor means in front of.",
+        "de": "vor bezeichnet davor."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "vor dem Fenster",
+        "unter dem Fenster",
+        "neben dem Fenster"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-07",
+      "type": "order",
+      "prompt": {
+        "tr": "Cümleyi oluşturun: Mutfak nerede? ",
+        "en": "Build the sentence: Where is the kitchen?",
+        "de": "Bilden Sie den Satz: Wo ist die Küche?"
+      },
+      "answer": "Wo ist die Küche?",
+      "feedback": {
+        "tr": "Wo önce, ist sonra.",
+        "en": "Wo first, then ist.",
+        "de": "Wo zuerst, dann ist."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "ist",
+        "die Küche?",
+        "Wo"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-08",
+      "type": "choice",
+      "prompt": {
+        "tr": "Fazla yüksek dolap hangisi?",
+        "en": "Which cupboard is too tall?",
+        "de": "Welcher Schrank ist zu hoch?"
+      },
+      "answer": "Der Schrank ist zu hoch.",
+      "feedback": {
+        "tr": "hoch yükseklik, zu fazla.",
+        "en": "hoch is height; zu means too.",
+        "de": "hoch bezeichnet Höhe, zu Übermaß."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Der Schrank ist zu hoch.",
+        "Der Schrank ist sehr klein.",
+        "Der Schrank ist zu breit."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-09",
+      "type": "choice",
+      "prompt": {
+        "tr": "Yatak odasında ne var?",
+        "en": "What does the bedroom have?",
+        "de": "Was hat das Schlafzimmer?"
+      },
+      "answer": "ein großes Fenster",
+      "feedback": {
+        "tr": "Das Schlafzimmer hat ein großes Fenster.",
+        "en": "It has a large window.",
+        "de": "Das Schlafzimmer hat ein großes Fenster."
+      },
+      "errorTag": "listening",
+      "options": [
+        "ein großes Fenster",
+        "einen kleinen Tisch",
+        "zwei Betten"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "test-10",
+      "type": "choice",
+      "prompt": {
+        "tr": "Mia anahtarları bulunca nereye gidebilir?",
+        "en": "What can Mia do after finding the keys?",
+        "de": "Was kann Mia nach dem Finden tun?"
+      },
+      "answer": "das Haus verlassen",
+      "feedback": {
+        "tr": "Jetzt kann sie das Haus verlassen.",
+        "en": "She can now leave the house.",
+        "de": "Jetzt kann sie das Haus verlassen."
+      },
+      "errorTag": "listening",
+      "options": [
+        "das Haus verlassen",
+        "das Fenster öffnen",
+        "ein Buch kaufen"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "test-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "Elena fiyat dışında neyi soruyor?",
+        "en": "What else does Elena ask about?",
+        "de": "Wonach fragt Elena außer dem Preis?"
+      },
+      "answer": "der Lieferung",
+      "feedback": {
+        "tr": "Sie fragt nach dem Preis und der Lieferung.",
+        "en": "She asks about delivery too.",
+        "de": "Sie fragt nach der Lieferung."
+      },
+      "errorTag": "listening",
+      "options": [
+        "der Lieferung",
+        "der Farbe",
+        "der Adresse"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "test-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "Aile ayna dışında ne alacak?",
+        "en": "What else do the parents buy?",
+        "de": "Was kaufen die Eltern außer dem Spiegel?"
+      },
+      "answer": "eine Lampe",
+      "feedback": {
+        "tr": "Sie kaufen einen Spiegel und eine Lampe.",
+        "en": "They buy a mirror and a lamp.",
+        "de": "Sie kaufen auch eine Lampe."
+      },
+      "errorTag": "listening",
+      "options": [
+        "ein Sofa",
+        "eine Lampe",
+        "ein Fenster"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    },
+    {
+      "id": "test-13",
+      "type": "choice",
+      "prompt": {
+        "tr": "Mutfak koridorun hangi tarafında?",
+        "en": "Which side of the hall is the kitchen?",
+        "de": "Wo ist die Küche vom Flur aus?"
+      },
+      "answer": "links",
+      "feedback": {
+        "tr": "Links vom Flur denir.",
+        "en": "It is to the left.",
+        "de": "Links vom Flur."
+      },
+      "errorTag": "listening",
+      "options": [
+        "rechts",
+        "links",
+        "geradeaus"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "test-14",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Zwei Betten … im Kinderzimmer. (stehen)",
+        "en": "Complete: Zwei Betten … im Kinderzimmer. (stehen)",
+        "de": "Ergänzen Sie: Zwei Betten … im Kinderzimmer. (stehen)"
+      },
+      "answer": [
+        "stehen"
+      ],
+      "feedback": {
+        "tr": "Zwei Betten çoğul.",
+        "en": "Two beds are plural.",
+        "de": "Zwei Betten: Plural."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-15",
+      "type": "choice",
+      "prompt": {
+        "tr": "Evde bir ayna eksik.",
+        "en": "A mirror is missing.",
+        "de": "Ein Spiegel fehlt."
+      },
+      "answer": "Ein Spiegel fehlt.",
+      "feedback": {
+        "tr": "fehlen ile özne Nominativ.",
+        "en": "fehlen takes a nominative subject.",
+        "de": "Bei fehlen steht das Subjekt im Nominativ."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Ein Spiegel fehlt.",
+        "Ein Spiegel findet.",
+        "Einen Spiegel fehlt."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Das ist … Küche. (die/das)",
+            "en": "Complete: Das ist … Küche. (die/das)",
+            "de": "Ergänzen Sie: Das ist … Küche. (die/das)"
+          },
+          "answer": [
+            "die"
+          ],
+          "feedback": {
+            "tr": "Küche dişil: die.",
+            "en": "Küche is feminine: die.",
+            "de": "Küche ist feminin: die."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r1-02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Dik duran lambayı belirtin.",
+            "en": "Describe the standing lamp.",
+            "de": "Beschreiben Sie die stehende Lampe."
+          },
+          "answer": "Die Lampe steht auf dem Tisch.",
+          "feedback": {
+            "tr": "Dik duran lamba için steht.",
+            "en": "Use steht for an upright lamp.",
+            "de": "Eine stehende Lampe: steht."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Die Lampe steht auf dem Tisch.",
+            "Die Lampe liegt im Buch.",
+            "Die Lampe geht zum Tisch."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "r1-03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Elena sieht … Schrank. (ein)",
+            "en": "Complete: Elena sieht … Schrank. (ein)",
+            "de": "Ergänzen Sie: Elena sieht … Schrank. (ein)"
+          },
+          "answer": [
+            "einen"
+          ],
+          "feedback": {
+            "tr": "Schrank eril nesne: einen.",
+            "en": "Masculine object Schrank: einen.",
+            "de": "Maskulines Objekt Schrank: einen."
+          },
+          "errorTag": "grammar"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kitap nerede?",
+            "en": "Where is the book?",
+            "de": "Wo liegt das Buch?"
+          },
+          "answer": "auf dem Sofa",
+          "feedback": {
+            "tr": "auf dem Sofa yer bilgisi.",
+            "en": "The book is on the sofa.",
+            "de": "Das Buch liegt auf dem Sofa."
+          },
+          "errorTag": "listening",
+          "options": [
+            "auf dem Tisch",
+            "auf dem Sofa",
+            "im Schrank"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "r3-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Im Kinderzimmer … ein Bett. (stehen)",
+            "en": "Complete: Im Kinderzimmer … ein Bett. (stehen)",
+            "de": "Ergänzen Sie: Im Kinderzimmer … ein Bett. (stehen)"
+          },
+          "answer": [
+            "steht"
+          ],
+          "feedback": {
+            "tr": "Ein Bett tekildir: steht.",
+            "en": "One bed is singular: steht.",
+            "de": "Ein Bett ist Singular: steht."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r3-03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Mutfak nerede?",
+            "en": "Build the sentence: Where is the kitchen?",
+            "de": "Bilden Sie den Satz: Wo ist die Küche?"
+          },
+          "answer": "Wo ist die Küche?",
+          "feedback": {
+            "tr": "Wo + ist + özne.",
+            "en": "Wo + ist + subject.",
+            "de": "Wo + ist + Subjekt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "die Küche?",
+            "ist",
+            "Wo"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Hangi oda aydınlık ve sakin?",
+            "en": "Which room is bright and quiet?",
+            "de": "Welcher Raum ist hell und ruhig?"
+          },
+          "answer": "das Wohnzimmer",
+          "feedback": {
+            "tr": "Das Wohnzimmer ist hell und ruhig.",
+            "en": "The living room is bright and quiet.",
+            "de": "Das Wohnzimmer ist hell und ruhig."
+          },
+          "errorTag": "listening",
+          "options": [
+            "das Wohnzimmer",
+            "das Bad",
+            "die Küche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "r7-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Der Schrank ist zwei Meter … . (yüksek/high/hoch)",
+            "en": "Complete: Der Schrank ist zwei Meter … . (yüksek/high/hoch)",
+            "de": "Ergänzen Sie: Der Schrank ist zwei Meter … . (yüksek/high/hoch)"
+          },
+          "answer": [
+            "hoch"
+          ],
+          "feedback": {
+            "tr": "Ölçü + hoch yükseklik bildirir.",
+            "en": "Measurement plus hoch states height.",
+            "de": "Maß + hoch nennt die Höhe."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r7-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Lena hangi eşyaya ihtiyaç duyuyor?",
+            "en": "What does Lena still need?",
+            "de": "Was braucht Lena noch?"
+          },
+          "answer": "einen Schrank",
+          "feedback": {
+            "tr": "Ich brauche noch einen Schrank.",
+            "en": "She still needs a cupboard.",
+            "de": "Sie braucht noch einen Schrank."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ein Bett",
+            "einen Schrank",
+            "eine Küche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "d04": "l04",
+    "comm": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-10-progress",
+    "AP-V16-A1-U10-COMM-response",
+    "AP-V16-A1-U10-COMM-objective"
+  ],
+  "turkishReadings": {
+    "die Wohnung / die Wohnungen": "di voonung / di voonungen",
+    "die Küche / die Küchen": "di kü(ch₁)e / di kü(ch₁)en",
+    "das Schlafzimmer / die Schlafzimmer": "das şlaaf tsimer / di şlaaf tsimer",
+    "das Wohnzimmer / die Wohnzimmer": "das voon tsimer / di voon tsimer",
+    "der Tisch / die Tische": "dea tiş / di tişe",
+    "hell": "hel",
+    "das Fenster / die Fenster": "das fensta / di fensta",
+    "ruhig": "ruu-i(ch₁)",
+    "das Zimmer / die Zimmer": "das tsimer / di tsimer",
+    "Ich wohne in einer Wohnung.": "i(ch₁) voone in ayner voonung.",
+    "der Schlüssel / die Schlüssel": "dea şlüssel / di şlüssel",
+    "liegen": "liigen",
+    "das Sofa / die Sofas": "das zoofa / di zoofas",
+    "unter": "unta",
+    "neben": "neeben",
+    "die Lampe / die Lampen": "di lampe / di lampen",
+    "suchen": "zuu(ch₂)en",
+    "finden": "finden",
+    "das Haus / die Häuser": "das haus / di hoyzer",
+    "Der Schlüssel liegt auf dem Tisch.": "dea şlüssel liikt auf deem tiş.",
+    "der Schrank / die Schränke": "dea şrank / di şrenke",
+    "das Bett / die Betten": "das bet / di beten",
+    "sehen": "zee-en",
+    "hoch": "hoo(ch₂)",
+    "breit": "brayt",
+    "weiß": "vays",
+    "das Möbelgeschäft / die Möbelgeschäfte": "das mööbelgeşeft / di mööbelgeşefte",
+    "die Lieferung / die Lieferungen": "di liiferung / di liiferungen",
+    "der Preis / die Preise": "dea prays / di prayze",
+    "Der Schrank ist zu breit.": "dea şrank ist tsu brayt.",
+    "das Kinderzimmer / die Kinderzimmer": "das kinder tsimer / di kinder tsimer",
+    "stehen": "ştee-en",
+    "das Bad / die Bäder": "das baat / di beeder",
+    "der Spiegel / die Spiegel": "dea şpiigel / di şpiigel",
+    "fehlen": "feelen",
+    "umziehen": "umtsii-en",
+    "neu": "noy",
+    "Wir brauchen einen Spiegel.": "viir brau(ch₂)en aynen şpiigel.",
+    "vor": "foa",
+    "die Ecke / die Ecken": "di eke / di eken",
+    "stellen": "ştelen",
+    "der Flur / die Flure": "dea fluur / di fluure",
+    "daneben": "daneeben",
+    "links": "links",
+    "die Idee / die Ideen": "di idee / di ideen",
+    "günstig": "günsti(ch₁)",
+    "das Möbelhaus / die Möbelhäuser": "das mööbelhaus / di mööbelhoyzer",
+    "Wo steht der Tisch?": "voo şteet dea tiş?"
+  },
+  "project": {
+    "title": {
+      "tr": "Uygulama görevi",
+      "en": "Practical task",
+      "de": "Praxisaufgabe"
+    },
+    "prompt": {
+      "tr": "Hayalî bir ev krokisini düşünün. Beş cümleyle oda, iki eşyanın yeri, bir eksik eşya ve bir mobilya ölçüsünü anlatın.",
+      "en": "Imagine a fictional floor plan. Write five sentences: room, two locations, missing item and a furniture dimension.",
+      "de": "Denken Sie an einen erfundenen Grundriss. Schreiben Sie fünf Sätze zu Raum, zwei Orten, fehlendem Möbel und Maß."
+    },
+    "model": "Die Küche ist klein. Der Tisch steht vor dem Fenster. Die Schlüssel liegen auf dem Tisch. Im Bad fehlt ein Spiegel. Wir brauchen einen Schrank. Der Schrank ist zwei Meter hoch.",
+    "criteria": [
+      {
+        "tr": "Yerler Wo? kalıplarıyla doğru.",
+        "en": "Locations use Wo? phrases correctly.",
+        "de": "Orte mit Wo?-Angaben stimmen."
+      },
+      {
+        "tr": "Nominativ ve Akkusativ ayrıldı.",
+        "en": "Nominative and accusative are distinguished.",
+        "de": "Nominativ und Akkusativ wurden unterschieden."
+      },
+      {
+        "tr": "Eşyalar, ölçü ve eksik anlaşılır.",
+        "en": "Furniture, dimension and missing item are clear.",
+        "de": "Möbel, Maß und fehlender Gegenstand sind klar."
+      }
+    ]
+  }
+}
