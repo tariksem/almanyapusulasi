@@ -1,0 +1,3601 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-12",
+  "title": {
+    "tr": "A1 günlük yaşam tekrarı ve değerlendirme",
+    "en": "A1 everyday review and assessment",
+    "de": "A1-Alltagswiederholung und Lernkontrolle"
+  },
+  "goal": {
+    "tr": "A1 günlük yaşam becerilerini birleştirin ve genel değerlendirme yapın. Bu bir resmî sertifika sınavı değildir.",
+    "en": "Combine A1 everyday skills and complete an overall assessment. This is not an official certificate exam.",
+    "de": "Verbinden Sie A1-Alltagskompetenzen und machen Sie eine Lernkontrolle. Dies ist keine offizielle Zertifikatsprüfung."
+  },
+  "shortGoal": {
+    "tr": "A1 becerilerini pekiştirin.",
+    "en": "Consolidate A1 skills.",
+    "de": "A1-Kenntnisse festigen."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Tanışma ve bilgiler",
+        "en": "Introductions and details",
+        "de": "Vorstellung und Angaben"
+      },
+      "goal": {
+        "tr": "Öğrenin: Tanışma ve kişisel bilgiler tekrarı",
+        "en": "Learn: Review introductions and personal details",
+        "de": "Lernziel: Vorstellung und persönliche Angaben"
+      },
+      "minutes": 30,
+      "firstWin": "Ich wohne in Dortmund.",
+      "firstWinMeaning": {
+        "tr": "Dortmund’da yaşıyorum.",
+        "en": "I live in Dortmund.",
+        "de": "Ich wohne in Dortmund."
+      },
+      "recall": [
+        {
+          "tr": "A1-01–06: ad, ülke, dil, meslek için dört ifade hatırlayın.",
+          "en": "Recall four expressions for name, country, language and job.",
+          "de": "Erinnern Sie sich an vier Redemittel zu Name, Land, Sprache und Beruf."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Ad, yer, dil ve meslek",
+            "en": "Name, place, language and job",
+            "de": "Name, Wohnort, Sprache und Beruf"
+          },
+          "goal": {
+            "tr": "Ad, yer, dil ve meslek",
+            "en": "Name, place, language and job",
+            "de": "Name, Wohnort, Sprache und Beruf"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "heißen — adı olmak",
+              "en": "heißen — be named",
+              "de": "heißen"
+            },
+            {
+              "tr": "wohnen — ikamet etmek",
+              "en": "wohnen — live",
+              "de": "wohnen"
+            },
+            {
+              "tr": "die Bäckerei / die Bäckereien — fırın",
+              "en": "die Bäckerei / die Bäckereien — bakery",
+              "de": "die Bäckerei / die Bäckereien"
+            }
+          ],
+          "example": "Ich heiße Emma. Ich arbeite in einer Bäckerei.",
+          "exampleMeaning": {
+            "tr": "Adım Emma. Bir fırında çalışıyorum.",
+            "en": "My name is Emma. I work in a bakery.",
+            "de": "Ich heiße Emma und arbeite in einer Bäckerei."
+          },
+          "rule": {
+            "tr": "heißen ad, wohnen ikamet, kommen aus köken, sprechen dil ve arbeiten iş belirtir. Ich ile fiil genellikle -e alır.",
+            "en": "heißen gives name, wohnen residence, kommen aus origin, sprechen language, arbeiten work. ich usually takes -e.",
+            "de": "heißen = Name, wohnen = Wohnort, kommen aus = Herkunft, sprechen = Sprache, arbeiten = Beruf; ich meist -e."
+          },
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Gün, saat ve fiil",
+            "en": "Day, time and verb",
+            "de": "Tag, Uhrzeit und Verb"
+          },
+          "goal": {
+            "tr": "Gün, saat ve fiil",
+            "en": "Day, time and verb",
+            "de": "Tag, Uhrzeit und Verb"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "dienstags — salı günleri",
+              "en": "dienstags — on Tuesdays",
+              "de": "dienstags"
+            },
+            {
+              "tr": "der Unterricht — ders",
+              "en": "der Unterricht — class",
+              "de": "der Unterricht"
+            },
+            {
+              "tr": "wiederholen — tekrarlamak",
+              "en": "wiederholen — review",
+              "de": "wiederholen"
+            }
+          ],
+          "example": "Der Unterricht beginnt dienstags um neun Uhr.",
+          "exampleMeaning": {
+            "tr": "Ders salı günleri saat dokuzda başlıyor.",
+            "en": "Class starts on Tuesdays at nine.",
+            "de": "Der Unterricht beginnt jeden Dienstag um 9 Uhr."
+          },
+          "rule": {
+            "tr": "am Dienstag belirli gün, dienstags her salı; um neun Uhr saat. Zaman başta ise fiil ikinci.",
+            "en": "am Dienstag gives a day, dienstags every Tuesday; um nine gives time; verb second.",
+            "de": "am Dienstag ein Tag, dienstags regelmäßig; um neun Uhr Zeit; Verbzweitstellung."
+          },
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Tanışma ve kişisel bilgiler tekrarı",
+            "en": "Learn: Review introductions and personal details",
+            "de": "Lernziel: Vorstellung und persönliche Angaben"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "sich vorstellen — kendini tanıtmak",
+              "en": "sich vorstellen — introduce oneself",
+              "de": "sich vorstellen"
+            },
+            {
+              "tr": "der Kurs / die Kurse — kurs",
+              "en": "der Kurs / die Kurse — course",
+              "de": "der Kurs / die Kurse"
+            },
+            {
+              "tr": "das Wort / die Wörter — kelime",
+              "en": "das Wort / die Wörter — word",
+              "de": "das Wort / die Wörter"
+            }
+          ],
+          "example": "Sie wohnt in Dortmund und arbeitet in einer Bäckerei.",
+          "exampleMeaning": {
+            "tr": "Dortmund’da yaşıyor ve fırında çalışıyor.",
+            "en": "She lives in Dortmund and works in a bakery.",
+            "de": "Sie wohnt in Dortmund und arbeitet in einer Bäckerei."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ],
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich heiße Emma. Ich arbeite in einer Bäckerei.",
+          "Der Unterricht beginnt dienstags um neun Uhr."
+        ],
+        [
+          "Ich wohne in Dortmund.",
+          "Sie wohnt in Dortmund und arbeitet in einer Bäckerei."
+        ]
+      ],
+      "explanation": {
+        "tr": "heißen ad, wohnen ikamet, kommen aus köken, sprechen dil ve arbeiten iş belirtir. Ich ile fiil genellikle -e alır.",
+        "en": "heißen gives name, wohnen residence, kommen aus origin, sprechen language, arbeiten work. ich usually takes -e.",
+        "de": "heißen = Name, wohnen = Wohnort, kommen aus = Herkunft, sprechen = Sprache, arbeiten = Beruf; ich meist -e."
+      },
+      "why": {
+        "tr": "am Dienstag belirli gün, dienstags her salı; um neun Uhr saat. Zaman başta ise fiil ikinci.",
+        "en": "am Dienstag gives a day, dienstags every Tuesday; um nine gives time; verb second.",
+        "de": "am Dienstag ein Tag, dienstags regelmäßig; um neun Uhr Zeit; Verbzweitstellung."
+      },
+      "pitfalls": {
+        "tr": "Woher wohnen Sie yerine Wo wohnen Sie?",
+        "en": "Use Wo wohnen Sie? for residence.",
+        "de": "Wohnort: Wo wohnen Sie?"
+      },
+      "culture": {
+        "tr": "Gerçek kişisel bilgi gerekmiyor; kurgusal kimlik kullanın.",
+        "en": "No real personal details are needed.",
+        "de": "Verwenden Sie erfundene Daten."
+      },
+      "pronunciation": {
+        "words": [
+          "Dortmund",
+          "Bäckerei",
+          "Unterricht"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "Bäckerei sonunda ei ay; Unterricht ch₁.",
+          "en": "Bäckerei ends in ei; Unterricht has front ch.",
+          "de": "Bäckerei mit ei, Unterricht mit Ich-Laut."
+        }
+      },
+      "vocab": [
+        {
+          "de": "heißen",
+          "tr": "adı olmak",
+          "en": "be named"
+        },
+        {
+          "de": "wohnen",
+          "tr": "ikamet etmek",
+          "en": "live"
+        },
+        {
+          "de": "die Bäckerei / die Bäckereien",
+          "tr": "fırın",
+          "en": "bakery"
+        },
+        {
+          "de": "dienstags",
+          "tr": "salı günleri",
+          "en": "on Tuesdays"
+        },
+        {
+          "de": "der Unterricht",
+          "tr": "ders",
+          "en": "class"
+        },
+        {
+          "de": "wiederholen",
+          "tr": "tekrarlamak",
+          "en": "review"
+        },
+        {
+          "de": "sich vorstellen",
+          "tr": "kendini tanıtmak",
+          "en": "introduce oneself"
+        },
+        {
+          "de": "der Kurs / die Kurse",
+          "tr": "kurs",
+          "en": "course"
+        },
+        {
+          "de": "das Wort / die Wörter",
+          "tr": "kelime",
+          "en": "word"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … Emma. (heißen)",
+            "en": "Complete: Ich … Emma. (heißen)",
+            "de": "Ergänzen Sie: Ich … Emma. (heißen)"
+          },
+          "answer": [
+            "heiße"
+          ],
+          "feedback": {
+            "tr": "ich heiße ad bildirir.",
+            "en": "ich heiße gives the name.",
+            "de": "ich heiße nennt den Namen."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l01-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "Köken sorusu hangisi?",
+            "en": "Which asks about origin?",
+            "de": "Welche Frage fragt nach Herkunft?"
+          },
+          "answer": "Woher kommen Sie?",
+          "feedback": {
+            "tr": "Woher köken sorar; Wo yer sorar.",
+            "en": "Woher asks origin; Wo asks location.",
+            "de": "Woher fragt nach Herkunft; Wo nach Ort."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Woher kommen Sie?",
+            "Wo wohnen Sie?",
+            "Wie spät ist es?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l01-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Der Unterricht … um neun Uhr. (beginnen)",
+            "en": "Complete: Der Unterricht … um neun Uhr. (beginnen)",
+            "de": "Ergänzen Sie: Der Unterricht … um neun Uhr. (beginnen)"
+          },
+          "answer": [
+            "beginnt"
+          ],
+          "feedback": {
+            "tr": "Unterricht tekil: beginnt.",
+            "en": "Singular Unterricht: beginnt.",
+            "de": "Unterricht Singular: beginnt."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l01-e04",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Cuma günü yeni kelimeleri tekrar ediyorum.",
+            "en": "Build the sentence: On Friday I review the new words.",
+            "de": "Bilden Sie den Satz: Am Freitag wiederhole ich die neuen Wörter."
+          },
+          "answer": "Am Freitag wiederhole ich die neuen Wörter.",
+          "feedback": {
+            "tr": "Am Freitag önde, fiil ikinci; özne sonra.",
+            "en": "Time first, verb second, subject next.",
+            "de": "Zeit zuerst, Verb zweit, Subjekt danach."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "die neuen Wörter.",
+            "wiederhole",
+            "Am Freitag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Emma nerede yaşıyor?",
+            "en": "Where does Emma live?",
+            "de": "Wo wohnt Emma?"
+          },
+          "answer": "Dortmund",
+          "feedback": {
+            "tr": "Sie wohnt in Dortmund.",
+            "en": "She lives in Dortmund.",
+            "de": "Sie wohnt in Dortmund."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Dortmund",
+            "Münster",
+            "Bremen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nerede çalışıyor?",
+            "en": "Where does Emma work?",
+            "de": "Wo arbeitet Emma?"
+          },
+          "answer": "in einer Bäckerei",
+          "feedback": {
+            "tr": "Kayıt Bäckerei diyor.",
+            "en": "The recording says bakery.",
+            "de": "Im Hörtext: Bäckerei."
+          },
+          "errorTag": "listening",
+          "options": [
+            "in einer Schule",
+            "in einer Bäckerei",
+            "in einer Bank"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ders hangi gün ve saatte başlıyor?",
+            "en": "When does class begin?",
+            "de": "Wann beginnt ihr Unterricht?"
+          },
+          "answer": "dienstags um neun Uhr",
+          "feedback": {
+            "tr": "Salıları dokuzda: dienstags um neun Uhr.",
+            "en": "Tuesdays at nine.",
+            "de": "Dienstags um neun Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "dienstags um neun Uhr",
+            "freitags um acht Uhr",
+            "montags um zehn Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir kişi için ad, şehir, dil, meslek ve ders gününü beş kısa cümleyle yazın.",
+        "en": "Write five sentences introducing a fictional person with name, city, language, job and class day.",
+        "de": "Schreiben Sie fünf Sätze zu einer erfundenen Person: Name, Stadt, Sprache, Beruf, Kurstag."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Mesaj ve randevu",
+        "en": "Messages and appointments",
+        "de": "Nachricht und Termin"
+      },
+      "goal": {
+        "tr": "Öğrenin: Kısa mesaj ve randevu",
+        "en": "Learn: Short messages and appointments",
+        "de": "Lernziel: Kurznachricht und Termin"
+      },
+      "minutes": 30,
+      "firstWin": "Morgen habe ich um zehn Uhr einen Termin.",
+      "firstWinMeaning": {
+        "tr": "Yarın saat onda randevum var.",
+        "en": "Tomorrow I have an appointment at ten.",
+        "de": "Morgen habe ich um 10 Uhr einen Termin."
+      },
+      "recall": [
+        {
+          "tr": "A1-07–08: am Montag ve um acht Uhr ile bir cümle kurun.",
+          "en": "Make a sentence with am Montag and um acht Uhr.",
+          "de": "Bilden Sie einen Satz mit am Montag und um acht Uhr."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Randevu bilgisi",
+            "en": "Appointment details",
+            "de": "Terminangaben"
+          },
+          "goal": {
+            "tr": "Randevu bilgisi",
+            "en": "Appointment details",
+            "de": "Terminangaben"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Termin / die Termine — randevu",
+              "en": "der Termin / die Termine — appointment",
+              "de": "der Termin / die Termine"
+            },
+            {
+              "tr": "morgen — yarın",
+              "en": "morgen — tomorrow",
+              "de": "morgen"
+            },
+            {
+              "tr": "die Nachricht / die Nachrichten — mesaj",
+              "en": "die Nachricht / die Nachrichten — message",
+              "de": "die Nachricht / die Nachrichten"
+            }
+          ],
+          "example": "Ich habe einen Termin.",
+          "exampleMeaning": {
+            "tr": "Bir randevum var.",
+            "en": "I have an appointment.",
+            "de": "Ich habe einen Termin."
+          },
+          "rule": {
+            "tr": "haben + Akkusativ; der Termin → einen Termin. Morgen yarın; um zehn Uhr saat on.",
+            "en": "haben takes accusative; einen Termin. Morgen tomorrow; um ten at ten.",
+            "de": "haben + Akkusativ: einen Termin; morgen und um zehn Uhr."
+          },
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Sonra ve müsaitlik",
+            "en": "Afterwards and availability",
+            "de": "Danach und Verfügbarkeit"
+          },
+          "goal": {
+            "tr": "Sonra ve müsaitlik",
+            "en": "Afterwards and availability",
+            "de": "Danach und Verfügbarkeit"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "danach — ondan sonra",
+              "en": "danach — after that",
+              "de": "danach"
+            },
+            {
+              "tr": "später — daha sonra",
+              "en": "später — later",
+              "de": "später"
+            },
+            {
+              "tr": "die Zeit / die Zeiten — zaman",
+              "en": "die Zeit / die Zeiten — time",
+              "de": "die Zeit / die Zeiten"
+            }
+          ],
+          "example": "Haben Sie später Zeit?",
+          "exampleMeaning": {
+            "tr": "Daha sonra vaktiniz var mı?",
+            "en": "Do you have time later?",
+            "de": "Haben Sie später Zeit?"
+          },
+          "rule": {
+            "tr": "danach ondan sonra, später daha sonra; Haben Sie Zeit? resmî, Hast du Zeit? samimi.",
+            "en": "danach afterwards, später later; Haben Sie Zeit? formal, Hast du Zeit? informal.",
+            "de": "danach und später; Haben Sie Zeit? höflich, Hast du Zeit? vertraut."
+          },
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Kısa mesaj ve randevu",
+            "en": "Learn: Short messages and appointments",
+            "de": "Lernziel: Kurznachricht und Termin"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Freundin / die Freundinnen — kadın arkadaş",
+              "en": "die Freundin / die Freundinnen — female friend",
+              "de": "die Freundin / die Freundinnen"
+            },
+            {
+              "tr": "das Brot / die Brote — ekmek",
+              "en": "das Brot / die Brote — bread",
+              "de": "das Brot / die Brote"
+            },
+            {
+              "tr": "der Kaffee / die Kaffees — kahve",
+              "en": "der Kaffee / die Kaffees — coffee",
+              "de": "der Kaffee / die Kaffees"
+            }
+          ],
+          "example": "Danach kaufe ich Brot.",
+          "exampleMeaning": {
+            "tr": "Sonra ekmek alıyorum.",
+            "en": "After that I buy bread.",
+            "de": "Danach kaufe ich Brot."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ],
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Ich habe einen Termin.",
+          "Haben Sie später Zeit?"
+        ],
+        [
+          "Morgen habe ich um zehn Uhr einen Termin.",
+          "Danach kaufe ich Brot."
+        ]
+      ],
+      "explanation": {
+        "tr": "haben + Akkusativ; der Termin → einen Termin. Morgen yarın; um zehn Uhr saat on.",
+        "en": "haben takes accusative; einen Termin. Morgen tomorrow; um ten at ten.",
+        "de": "haben + Akkusativ: einen Termin; morgen und um zehn Uhr."
+      },
+      "why": {
+        "tr": "danach ondan sonra, später daha sonra; Haben Sie Zeit? resmî, Hast du Zeit? samimi.",
+        "en": "danach afterwards, später later; Haben Sie Zeit? formal, Hast du Zeit? informal.",
+        "de": "danach und später; Haben Sie Zeit? höflich, Hast du Zeit? vertraut."
+      },
+      "pitfalls": {
+        "tr": "Morgen ich habe yerine Morgen habe ich.",
+        "en": "Time first, verb second.",
+        "de": "Zeit zuerst, Verb zweit."
+      },
+      "culture": {
+        "tr": "Mesajlarda hitabı muhataba göre seçin.",
+        "en": "Choose address form based on recipient.",
+        "de": "Wählen Sie die Anrede passend zum Empfänger."
+      },
+      "pronunciation": {
+        "words": [
+          "Nachricht",
+          "zehn",
+          "danach"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "Nachricht içinde ch₂ ve ch₁; danach ch₂.",
+          "en": "Nachricht has both ch sounds; danach back ch.",
+          "de": "Nachricht hat Ach- und Ich-Laut; danach Ach-Laut."
+        }
+      },
+      "vocab": [
+        {
+          "de": "der Termin / die Termine",
+          "tr": "randevu",
+          "en": "appointment"
+        },
+        {
+          "de": "morgen",
+          "tr": "yarın",
+          "en": "tomorrow"
+        },
+        {
+          "de": "die Nachricht / die Nachrichten",
+          "tr": "mesaj",
+          "en": "message"
+        },
+        {
+          "de": "danach",
+          "tr": "ondan sonra",
+          "en": "after that"
+        },
+        {
+          "de": "später",
+          "tr": "daha sonra",
+          "en": "later"
+        },
+        {
+          "de": "die Zeit / die Zeiten",
+          "tr": "zaman",
+          "en": "time"
+        },
+        {
+          "de": "die Freundin / die Freundinnen",
+          "tr": "kadın arkadaş",
+          "en": "female friend"
+        },
+        {
+          "de": "das Brot / die Brote",
+          "tr": "ekmek",
+          "en": "bread"
+        },
+        {
+          "de": "der Kaffee / die Kaffees",
+          "tr": "kahve",
+          "en": "coffee"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich habe … Termin. (ein)",
+            "en": "Complete: Ich habe … Termin. (ein)",
+            "de": "Ergänzen Sie: Ich habe … Termin. (ein)"
+          },
+          "answer": [
+            "einen"
+          ],
+          "feedback": {
+            "tr": "Termin eril nesne: einen.",
+            "en": "Masculine object Termin: einen.",
+            "de": "Maskulines Objekt Termin: einen."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l02-e02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Yarın saat onda randevum var.",
+            "en": "Build the sentence: Tomorrow I have an appointment at ten.",
+            "de": "Bilden Sie den Satz: Morgen habe ich um zehn Uhr einen Termin."
+          },
+          "answer": "Morgen habe ich um zehn Uhr einen Termin.",
+          "feedback": {
+            "tr": "Morgen ilk, habe ikinci, ich sonra.",
+            "en": "Morgen first, habe second, ich next.",
+            "de": "Morgen zuerst, habe zweit, dann ich."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "einen Termin.",
+            "ich",
+            "Morgen",
+            "um zehn Uhr",
+            "habe"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "l02-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Tanımadığınız bir yetişkine müsaitlik sorun.",
+            "en": "Ask an unfamiliar adult about availability.",
+            "de": "Fragen Sie eine fremde erwachsene Person nach Zeit."
+          },
+          "answer": "Haben Sie Zeit?",
+          "feedback": {
+            "tr": "Sie resmî hitap; fiil Haben.",
+            "en": "Formal Sie uses Haben.",
+            "de": "Höfliches Sie: Haben."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Hast du Zeit?",
+            "Haben Sie Zeit?",
+            "Hat er Zeit?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Danach … ich Brot. (kaufen)",
+            "en": "Complete: Danach … ich Brot. (kaufen)",
+            "de": "Ergänzen Sie: Danach … ich Brot. (kaufen)"
+          },
+          "answer": [
+            "kaufe"
+          ],
+          "feedback": {
+            "tr": "Danach başta; kaufe ikinci.",
+            "en": "Danach first, kaufe second.",
+            "de": "Danach zuerst, kaufe zweit."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Amira kime yazıyor?",
+            "en": "To whom does Amira write?",
+            "de": "Wem schreibt Amira?"
+          },
+          "answer": "ihrer Freundin",
+          "feedback": {
+            "tr": "Amira schreibt ihrer Freundin.",
+            "en": "She writes her friend.",
+            "de": "Amira schreibt ihrer Freundin."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ihrer Freundin",
+            "ihrem Arzt",
+            "ihrer Lehrerin"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Randevu saat kaçta?",
+            "en": "What time is the appointment?",
+            "de": "Wann ist der Termin?"
+          },
+          "answer": "um zehn Uhr",
+          "feedback": {
+            "tr": "Morgen … um zehn Uhr einen Termin.",
+            "en": "The appointment is at ten.",
+            "de": "Um zehn Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "um neun Uhr",
+            "um zehn Uhr",
+            "um elf Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Arkadaş ne öneriyor?",
+            "en": "What does the friend suggest?",
+            "de": "Was schlägt die Freundin vor?"
+          },
+          "answer": "einen Kaffee",
+          "feedback": {
+            "tr": "Arkadaşı später Zeit für einen Kaffee soruyor.",
+            "en": "Her friend asks about coffee later.",
+            "de": "Sie fragt nach Zeit für einen Kaffee."
+          },
+          "errorTag": "listening",
+          "options": [
+            "einen Kaffee",
+            "einen Kurs",
+            "einen Einkauf"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Bir arkadaşınıza kurgusal randevu ve ardından müsaitlik içeren üç satırlık mesaj yazın.",
+        "en": "Write a three-line fictional message with appointment and later availability.",
+        "de": "Schreiben Sie eine erfundene dreizeilige Nachricht mit Termin und späterer Zeit."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "Alışveriş tekrarı",
+        "en": "Shopping review",
+        "de": "Einkaufen wiederholen"
+      },
+      "goal": {
+        "tr": "Öğrenin: Alışveriş tekrarı",
+        "en": "Learn: Shopping review",
+        "de": "Lernziel: Einkaufen wiederholen"
+      },
+      "minutes": 30,
+      "firstWin": "Ich möchte ein Kilo Äpfel.",
+      "firstWinMeaning": {
+        "tr": "Bir kilo elma istiyorum.",
+        "en": "I would like a kilo of apples.",
+        "de": "Ich möchte ein Kilo Äpfel."
+      },
+      "recall": [
+        {
+          "tr": "A1-09: einen Apfel, ein Brot, eine Tüte kalıplarını hatırlayın.",
+          "en": "Recall einen Apfel, ein Brot, eine Tüte.",
+          "de": "Erinnern Sie sich an einen Apfel, ein Brot, eine Tüte."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Miktar ve fiyat",
+            "en": "Quantities and prices",
+            "de": "Mengen und Preise"
+          },
+          "goal": {
+            "tr": "Miktar ve fiyat",
+            "en": "Quantities and prices",
+            "de": "Mengen und Preise"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Menge / die Mengen — miktar",
+              "en": "die Menge / die Mengen — quantity",
+              "de": "die Menge / die Mengen"
+            },
+            {
+              "tr": "der Preis / die Preise — fiyat",
+              "en": "der Preis / die Preise — price",
+              "de": "der Preis / die Preise"
+            },
+            {
+              "tr": "der Apfel / die Äpfel — elma",
+              "en": "der Apfel / die Äpfel — apple",
+              "de": "der Apfel / die Äpfel"
+            }
+          ],
+          "example": "Was kosten zwei Brötchen?",
+          "exampleMeaning": {
+            "tr": "İki küçük ekmek ne kadar?",
+            "en": "How much are two rolls?",
+            "de": "Was kosten zwei Brötchen?"
+          },
+          "rule": {
+            "tr": "Tekil kostet, çoğul kosten; ein Kilo Äpfel miktar; einen Apfel tekil eril nesne.",
+            "en": "Singular kostet, plural kosten; ein Kilo Äpfel is quantity; einen Apfel masculine object.",
+            "de": "Singular kostet, Plural kosten; ein Kilo Äpfel Menge; einen Apfel maskulines Objekt."
+          },
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Müşteri ve satıcı",
+            "en": "Customer and seller",
+            "de": "Kunde und Verkäufer"
+          },
+          "goal": {
+            "tr": "Müşteri ve satıcı",
+            "en": "Customer and seller",
+            "de": "Kunde und Verkäufer"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Kunde / die Kunden — müşteri",
+              "en": "der Kunde / die Kunden — customer",
+              "de": "der Kunde / die Kunden"
+            },
+            {
+              "tr": "der Verkäufer / die Verkäufer — satıcı",
+              "en": "der Verkäufer / die Verkäufer — seller",
+              "de": "der Verkäufer / die Verkäufer"
+            },
+            {
+              "tr": "bezahlen — ödemek",
+              "en": "bezahlen — pay",
+              "de": "bezahlen"
+            }
+          ],
+          "example": "Kann ich mit Karte bezahlen?",
+          "exampleMeaning": {
+            "tr": "Kartla ödeyebilir miyim?",
+            "en": "Can I pay by card?",
+            "de": "Kann ich mit Karte bezahlen?"
+          },
+          "rule": {
+            "tr": "Sie ile kibar istek: Ich möchte …, Was kostet …?, Kann ich …?; ödeme bar veya mit Karte.",
+            "en": "Polite shopping phrases: Ich möchte, Was kostet, Kann ich; bar or mit Karte.",
+            "de": "Höfliche Redemittel: Ich möchte, Was kostet, Kann ich; bar oder mit Karte."
+          },
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Alışveriş tekrarı",
+            "en": "Learn: Shopping review",
+            "de": "Lernziel: Einkaufen wiederholen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Gruppe / die Gruppen — grup",
+              "en": "die Gruppe / die Gruppen — group",
+              "de": "die Gruppe / die Gruppen"
+            },
+            {
+              "tr": "die Rolle / die Rollen — rol",
+              "en": "die Rolle / die Rollen — role",
+              "de": "die Rolle / die Rollen"
+            },
+            {
+              "tr": "tauschen — değiş tokuş etmek",
+              "en": "tauschen — swap",
+              "de": "tauschen"
+            }
+          ],
+          "example": "Sie nennen Mengen und Preise.",
+          "exampleMeaning": {
+            "tr": "Miktar ve fiyatları söylüyorlar.",
+            "en": "They state quantities and prices.",
+            "de": "Sie nennen Mengen und Preise."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l03-e05",
+            "l03-e06",
+            "l03-e07"
+          ],
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Was kosten zwei Brötchen?",
+          "Kann ich mit Karte bezahlen?"
+        ],
+        [
+          "Ich möchte ein Kilo Äpfel.",
+          "Sie nennen Mengen und Preise."
+        ]
+      ],
+      "explanation": {
+        "tr": "Tekil kostet, çoğul kosten; ein Kilo Äpfel miktar; einen Apfel tekil eril nesne.",
+        "en": "Singular kostet, plural kosten; ein Kilo Äpfel is quantity; einen Apfel masculine object.",
+        "de": "Singular kostet, Plural kosten; ein Kilo Äpfel Menge; einen Apfel maskulines Objekt."
+      },
+      "why": {
+        "tr": "Sie ile kibar istek: Ich möchte …, Was kostet …?, Kann ich …?; ödeme bar veya mit Karte.",
+        "en": "Polite shopping phrases: Ich möchte, Was kostet, Kann ich; bar or mit Karte.",
+        "de": "Höfliche Redemittel: Ich möchte, Was kostet, Kann ich; bar oder mit Karte."
+      },
+      "pitfalls": {
+        "tr": "Zwei Brötchen kostet yerine kosten.",
+        "en": "Use kosten with plural.",
+        "de": "Plural: kosten."
+      },
+      "culture": {
+        "tr": "Bu örnek fiyatlar güncel alışveriş verisi değildir.",
+        "en": "Example prices are not current shopping data.",
+        "de": "Beispielpreise sind keine aktuellen Marktdaten."
+      },
+      "pronunciation": {
+        "words": [
+          "Verkäufer",
+          "Kunden",
+          "Preise"
+        ],
+        "audio": "old-d03",
+        "note": {
+          "tr": "Verkäufer eu/äu oy; Preise ei ay.",
+          "en": "äu sounds like oy; ei like eye.",
+          "de": "Verkäufer mit äu; Preise mit ei."
+        }
+      },
+      "vocab": [
+        {
+          "de": "die Menge / die Mengen",
+          "tr": "miktar",
+          "en": "quantity"
+        },
+        {
+          "de": "der Preis / die Preise",
+          "tr": "fiyat",
+          "en": "price"
+        },
+        {
+          "de": "der Apfel / die Äpfel",
+          "tr": "elma",
+          "en": "apple"
+        },
+        {
+          "de": "der Kunde / die Kunden",
+          "tr": "müşteri",
+          "en": "customer"
+        },
+        {
+          "de": "der Verkäufer / die Verkäufer",
+          "tr": "satıcı",
+          "en": "seller"
+        },
+        {
+          "de": "bezahlen",
+          "tr": "ödemek",
+          "en": "pay"
+        },
+        {
+          "de": "die Gruppe / die Gruppen",
+          "tr": "grup",
+          "en": "group"
+        },
+        {
+          "de": "die Rolle / die Rollen",
+          "tr": "rol",
+          "en": "role"
+        },
+        {
+          "de": "tauschen",
+          "tr": "değiş tokuş etmek",
+          "en": "swap"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l03-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Was … zwei Brötchen? (kosten)",
+            "en": "Complete: Was … zwei Brötchen? (kosten)",
+            "de": "Ergänzen Sie: Was … zwei Brötchen? (kosten)"
+          },
+          "answer": [
+            "kosten"
+          ],
+          "feedback": {
+            "tr": "Zwei Brötchen çoğul: kosten.",
+            "en": "Plural two rolls: kosten.",
+            "de": "Zwei Brötchen Plural: kosten."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich möchte … Apfel. (ein)",
+            "en": "Complete: Ich möchte … Apfel. (ein)",
+            "de": "Ergänzen Sie: Ich möchte … Apfel. (ein)"
+          },
+          "answer": [
+            "einen"
+          ],
+          "feedback": {
+            "tr": "der Apfel Akkusativ einen.",
+            "en": "Apfel masculine object: einen.",
+            "de": "Akkusativ: einen Apfel."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Kartla ödeyebilir miyim?",
+            "en": "Build the sentence: Can I pay by card?",
+            "de": "Bilden Sie den Satz: Kann ich mit Karte bezahlen?"
+          },
+          "answer": "Kann ich mit Karte bezahlen?",
+          "feedback": {
+            "tr": "Kann başta, bezahlen sonda.",
+            "en": "Kann first, bezahlen last.",
+            "de": "Kann zuerst, bezahlen am Ende."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "bezahlen?",
+            "Kann",
+            "mit Karte"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l03-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kibar sipariş hangisi?",
+            "en": "Which is a polite order?",
+            "de": "Welche Bestellung ist höflich?"
+          },
+          "answer": "Ich möchte ein Brot, bitte.",
+          "feedback": {
+            "tr": "möchte ve bitte kibar istektir.",
+            "en": "möchte and bitte are polite.",
+            "de": "möchte und bitte sind höflich."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Ich möchte ein Brot, bitte.",
+            "Ich will Brot sofort!",
+            "Wo ist mein Vater?"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l03-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Grup ne canlandırıyor?",
+            "en": "What does the group act out?",
+            "de": "Was spielt die Gruppe?"
+          },
+          "answer": "eine Einkaufsszene",
+          "feedback": {
+            "tr": "Eine Einkaufsszene deniyor.",
+            "en": "It is a shopping scene.",
+            "de": "Eine Einkaufsszene."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine Einkaufsszene",
+            "ein Telefongespräch",
+            "eine Stadtführung"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kaç müşteri var?",
+            "en": "How many customers are there?",
+            "de": "Wie viele Kunden gibt es?"
+          },
+          "answer": "zwei",
+          "feedback": {
+            "tr": "Zwei sind Kunden.",
+            "en": "Two are customers.",
+            "de": "Zwei sind Kunden."
+          },
+          "errorTag": "listening",
+          "options": [
+            "einen",
+            "zwei",
+            "drei"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Sonra ne yapıyorlar?",
+            "en": "What do they do afterwards?",
+            "de": "Was machen sie danach?"
+          },
+          "answer": "Sie tauschen die Rollen.",
+          "feedback": {
+            "tr": "Danach tauschen sie ihre Rollen.",
+            "en": "They swap their roles.",
+            "de": "Danach tauschen sie ihre Rollen."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Sie tauschen die Rollen.",
+            "Sie gehen nach Hause.",
+            "Sie schreiben einen Brief."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Satıcı ve müşteri rollerini oynayın: iki ürün, miktar, fiyat ve ödeme.",
+        "en": "Role-play seller/customer: two items, quantities, prices and payment.",
+        "de": "Spielen Sie Verkäufer und Kunde: zwei Waren, Mengen, Preise, Zahlung."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Cumartesi planı",
+        "en": "Saturday plan",
+        "de": "Samstagsplan"
+      },
+      "goal": {
+        "tr": "Öğrenin: Cumartesi planı: aile, ulaşım ve ev",
+        "en": "Learn: Saturday plan: family, transport and home",
+        "de": "Lernziel: Samstagsplan: Familie, Verkehr und Zuhause"
+      },
+      "minutes": 30,
+      "firstWin": "Zuerst fahre ich zum Bahnhof.",
+      "firstWinMeaning": {
+        "tr": "Önce istasyona gidiyorum.",
+        "en": "First I go to the station.",
+        "de": "Zuerst fahre ich zum Bahnhof."
+      },
+      "recall": [
+        {
+          "tr": "A1-10–11: yer ve hedef için iki ayrı cümle kurun.",
+          "en": "Make one location and one destination sentence.",
+          "de": "Bilden Sie einen Orts- und einen Zielsatz."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Sıralı plan ve aile",
+            "en": "Sequencing and family",
+            "de": "Reihenfolge und Familie"
+          },
+          "goal": {
+            "tr": "Sıralı plan ve aile",
+            "en": "Sequencing and family",
+            "de": "Reihenfolge und Familie"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "zuerst — ilk önce",
+              "en": "zuerst — first",
+              "de": "zuerst"
+            },
+            {
+              "tr": "besuchen — ziyaret etmek",
+              "en": "besuchen — visit",
+              "de": "besuchen"
+            },
+            {
+              "tr": "meine Schwester — kız kardeşim",
+              "en": "meine Schwester — my sister",
+              "de": "meine Schwester"
+            }
+          ],
+          "example": "Dann besuche ich meine Schwester.",
+          "exampleMeaning": {
+            "tr": "Sonra kız kardeşimi ziyaret ediyorum.",
+            "en": "Then I visit my sister.",
+            "de": "Dann besuche ich meine Schwester."
+          },
+          "rule": {
+            "tr": "zuerst önce, dann sonra, am Abend akşam; meine Schwester dişil nesne, meinen Bruder eril nesne. Fiil ikinci konum.",
+            "en": "zuerst first, dann then; meine Schwester feminine object, meinen Bruder masculine. Verb second.",
+            "de": "zuerst, dann, am Abend; meine Schwester feminin, meinen Bruder maskulin im Akkusativ. Verb zweit."
+          },
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Hedef ve ayrılabilen fiiller",
+            "en": "Destinations and separable verbs",
+            "de": "Ziele und trennbare Verben"
+          },
+          "goal": {
+            "tr": "Hedef ve ayrılabilen fiiller",
+            "en": "Destinations and separable verbs",
+            "de": "Ziele und trennbare Verben"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Bahnhof / die Bahnhöfe — tren istasyonu",
+              "en": "der Bahnhof / die Bahnhöfe — railway station",
+              "de": "der Bahnhof / die Bahnhöfe"
+            },
+            {
+              "tr": "vorbereiten — hazırlamak",
+              "en": "vorbereiten — prepare",
+              "de": "vorbereiten"
+            },
+            {
+              "tr": "das Essen / die Essen — yemek",
+              "en": "das Essen / die Essen — meal",
+              "de": "das Essen / die Essen"
+            }
+          ],
+          "example": "Am Abend bereite ich das Essen vor.",
+          "exampleMeaning": {
+            "tr": "Akşam yemeği hazırlıyorum.",
+            "en": "In the evening I prepare the meal.",
+            "de": "Am Abend bereite ich das Essen vor."
+          },
+          "rule": {
+            "tr": "zum Bahnhof hedef; mit dem Bus araç; vorbereiten → bereite … vor. Evde Wo? in der Küche.",
+            "en": "zum Bahnhof destination; mit dem Bus transport; vorbereiten separates. Location: in der Küche.",
+            "de": "zum Bahnhof Ziel; mit dem Bus Verkehrsmittel; vorbereiten trennbar. Ort: in der Küche."
+          },
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Cumartesi planı: aile, ulaşım ve ev",
+            "en": "Learn: Saturday plan: family, transport and home",
+            "de": "Lernziel: Samstagsplan: Familie, Verkehr und Zuhause"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Plan / die Pläne — plan",
+              "en": "der Plan / die Pläne — plan",
+              "de": "der Plan / die Pläne"
+            },
+            {
+              "tr": "am Abend — akşam",
+              "en": "am Abend — in the evening",
+              "de": "am Abend"
+            },
+            {
+              "tr": "der Deutschkurs / die Deutschkurse — Almanca kursu",
+              "en": "der Deutschkurs / die Deutschkurse — German course",
+              "de": "der Deutschkurs / die Deutschkurse"
+            }
+          ],
+          "example": "Am Abend bereitet er das Essen vor.",
+          "exampleMeaning": {
+            "tr": "Akşam yemeği hazırlıyor.",
+            "en": "In the evening he prepares the meal.",
+            "de": "Am Abend bereitet er das Essen vor."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06",
+            "l04-e07"
+          ],
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Dann besuche ich meine Schwester.",
+          "Am Abend bereite ich das Essen vor."
+        ],
+        [
+          "Zuerst fahre ich zum Bahnhof.",
+          "Am Abend bereitet er das Essen vor."
+        ]
+      ],
+      "explanation": {
+        "tr": "zuerst önce, dann sonra, am Abend akşam; meine Schwester dişil nesne, meinen Bruder eril nesne. Fiil ikinci konum.",
+        "en": "zuerst first, dann then; meine Schwester feminine object, meinen Bruder masculine. Verb second.",
+        "de": "zuerst, dann, am Abend; meine Schwester feminin, meinen Bruder maskulin im Akkusativ. Verb zweit."
+      },
+      "why": {
+        "tr": "zum Bahnhof hedef; mit dem Bus araç; vorbereiten → bereite … vor. Evde Wo? in der Küche.",
+        "en": "zum Bahnhof destination; mit dem Bus transport; vorbereiten separates. Location: in der Küche.",
+        "de": "zum Bahnhof Ziel; mit dem Bus Verkehrsmittel; vorbereiten trennbar. Ort: in der Küche."
+      },
+      "pitfalls": {
+        "tr": "Ich vorbereite ✗; Ich bereite … vor ✓.",
+        "en": "Separate vorbereiten in the main clause.",
+        "de": "vorbereiten im Hauptsatz trennen."
+      },
+      "culture": {
+        "tr": "Kişisel program yerine kurgusal program kullanabilirsiniz.",
+        "en": "You may use a fictional schedule.",
+        "de": "Ein erfundener Tagesplan genügt."
+      },
+      "pronunciation": {
+        "words": [
+          "Bahnhof",
+          "Schwester",
+          "bereitet"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "Schwester şv ile; bereitet ei ay gibi.",
+          "en": "Schwester begins with shv; bereitet has ei.",
+          "de": "Schwester mit Sch; bereitet mit ei."
+        }
+      },
+      "vocab": [
+        {
+          "de": "zuerst",
+          "tr": "ilk önce",
+          "en": "first"
+        },
+        {
+          "de": "besuchen",
+          "tr": "ziyaret etmek",
+          "en": "visit"
+        },
+        {
+          "de": "meine Schwester",
+          "tr": "kız kardeşim",
+          "en": "my sister"
+        },
+        {
+          "de": "der Bahnhof / die Bahnhöfe",
+          "tr": "tren istasyonu",
+          "en": "railway station"
+        },
+        {
+          "de": "vorbereiten",
+          "tr": "hazırlamak",
+          "en": "prepare"
+        },
+        {
+          "de": "das Essen / die Essen",
+          "tr": "yemek",
+          "en": "meal"
+        },
+        {
+          "de": "der Plan / die Pläne",
+          "tr": "plan",
+          "en": "plan"
+        },
+        {
+          "de": "am Abend",
+          "tr": "akşam",
+          "en": "in the evening"
+        },
+        {
+          "de": "der Deutschkurs / die Deutschkurse",
+          "tr": "Almanca kursu",
+          "en": "German course"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich besuche … Bruder. (mein)",
+            "en": "Complete: Ich besuche … Bruder. (mein)",
+            "de": "Ergänzen Sie: Ich besuche … Bruder. (mein)"
+          },
+          "answer": [
+            "meinen"
+          ],
+          "feedback": {
+            "tr": "Bruder eril nesne: meinen.",
+            "en": "Masculine object: meinen Bruder.",
+            "de": "Maskulines Objekt: meinen Bruder."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Sonra kız kardeşimi ziyaret ediyorum.",
+            "en": "Build the sentence: Then I visit my sister.",
+            "de": "Bilden Sie den Satz: Dann besuche ich meine Schwester."
+          },
+          "answer": "Dann besuche ich meine Schwester.",
+          "feedback": {
+            "tr": "Dann önde, besuche ikinci.",
+            "en": "Dann first, besuche second.",
+            "de": "Dann zuerst, besuche zweit."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "meine Schwester.",
+            "ich",
+            "Dann",
+            "besuche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l04-e03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich bereite das Essen … .",
+            "en": "Complete: Ich bereite das Essen … .",
+            "de": "Ergänzen Sie: Ich bereite das Essen … ."
+          },
+          "answer": [
+            "vor"
+          ],
+          "feedback": {
+            "tr": "vorbereiten ayrılır; vor sonda.",
+            "en": "vorbereiten separates, vor last.",
+            "de": "vorbereiten trennbar: vor am Ende."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e04",
+          "type": "choice",
+          "prompt": {
+            "tr": "Otobüsle istasyona gidiyorum.",
+            "en": "I go to the station by bus.",
+            "de": "Ich fahre mit dem Bus zum Bahnhof."
+          },
+          "answer": "Ich fahre mit dem Bus zum Bahnhof.",
+          "feedback": {
+            "tr": "mit dem Bus araç, zum Bahnhof hedef.",
+            "en": "mit dem Bus vehicle, zum Bahnhof destination.",
+            "de": "mit dem Bus Verkehrsmittel, zum Bahnhof Ziel."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Ich fahre mit dem Bus zum Bahnhof.",
+            "Ich fahre mit den Bus nach Bahnhof.",
+            "Ich gehe in dem Bus zur Bahnhof."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Leo ilk olarak nereye gidiyor?",
+            "en": "Where does Leo go first?",
+            "de": "Wohin fährt Leo zuerst?"
+          },
+          "answer": "zum Bahnhof",
+          "feedback": {
+            "tr": "Zuerst fährt er zum Bahnhof.",
+            "en": "First he goes to the station.",
+            "de": "Zuerst zum Bahnhof."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zum Bahnhof",
+            "zum Markt",
+            "zum Museum"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kimi ziyaret ediyor?",
+            "en": "Whom does he visit?",
+            "de": "Wen besucht er?"
+          },
+          "answer": "seine Schwester",
+          "feedback": {
+            "tr": "Dann besucht er seine Schwester.",
+            "en": "Then he visits his sister.",
+            "de": "Dann seine Schwester."
+          },
+          "errorTag": "listening",
+          "options": [
+            "seine Mutter",
+            "seine Schwester",
+            "seinen Bruder"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Planı nerede anlatıyor?",
+            "en": "Where does Leo tell his plan?",
+            "de": "Wo erzählt Leo den Plan?"
+          },
+          "answer": "im Deutschkurs",
+          "feedback": {
+            "tr": "Er erzählt den Plan im Deutschkurs.",
+            "en": "He tells the plan in German class.",
+            "de": "Im Deutschkurs."
+          },
+          "errorTag": "listening",
+          "options": [
+            "im Deutschkurs",
+            "beim Arzt",
+            "in der Küche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir cumartesi planını zuerst, dann, am Abend ile dört cümle yazın.",
+        "en": "Write a fictional Saturday plan in four sentences with zuerst, dann and am Abend.",
+        "de": "Schreiben Sie einen erfundenen Samstagsplan mit zuerst, dann und am Abend."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "Buluşma planı",
+        "en": "Plan a meeting",
+        "de": "Ein Treffen planen"
+      },
+      "goal": {
+        "tr": "Öğrenin: Bir buluşma planlayın",
+        "en": "Learn: Plan a meeting",
+        "de": "Lernziel: Ein Treffen planen"
+      },
+      "minutes": 30,
+      "firstWin": "Wann treffen wir uns?",
+      "firstWinMeaning": {
+        "tr": "Ne zaman buluşuyoruz?",
+        "en": "When shall we meet?",
+        "de": "Wann treffen wir uns?"
+      },
+      "recall": [
+        {
+          "tr": "Önceki ünitelerden kibar randevu, fiyat ve yön sorularını söyleyin.",
+          "en": "Recall polite appointment, price and direction questions.",
+          "de": "Wiederholen Sie höfliche Termin-, Preis- und Wegfragen."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Teklif, gün ve buluşma",
+            "en": "Suggestion, day and meeting",
+            "de": "Vorschlag, Tag und Treffen"
+          },
+          "goal": {
+            "tr": "Teklif, gün ve buluşma",
+            "en": "Suggestion, day and meeting",
+            "de": "Vorschlag, Tag und Treffen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "sich treffen — buluşmak",
+              "en": "sich treffen — meet",
+              "de": "sich treffen"
+            },
+            {
+              "tr": "der Markt / die Märkte — pazar",
+              "en": "der Markt / die Märkte — market",
+              "de": "der Markt / die Märkte"
+            },
+            {
+              "tr": "das Rathaus / die Rathäuser — belediye binası",
+              "en": "das Rathaus / die Rathäuser — town hall",
+              "de": "das Rathaus / die Rathäuser"
+            }
+          ],
+          "example": "Wir können zuerst auf den Markt gehen.",
+          "exampleMeaning": {
+            "tr": "Önce pazara gidebiliriz.",
+            "en": "We can go to the market first.",
+            "de": "Wir können zuerst auf den Markt gehen."
+          },
+          "rule": {
+            "tr": "können çekimli fiil, gehen sonda; sich treffen: wir treffen uns. Um zehn Uhr vor dem Rathaus zaman ve yer.",
+            "en": "können is finite, gehen at end; wir treffen uns. um ten vor town hall gives time and location.",
+            "de": "können finit, gehen am Ende; wir treffen uns. Um zehn Uhr vor dem Rathaus: Zeit und Ort."
+          },
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Yol tarifi ve anlaşma",
+            "en": "Directions and agreement",
+            "de": "Wegbeschreibung und Verabredung"
+          },
+          "goal": {
+            "tr": "Yol tarifi ve anlaşma",
+            "en": "Directions and agreement",
+            "de": "Wegbeschreibung und Verabredung"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "mitbringen — yanında getirmek",
+              "en": "mitbringen — bring along",
+              "de": "mitbringen"
+            },
+            {
+              "tr": "der Domplatz / die Domplätze — katedral meydanı",
+              "en": "der Domplatz / die Domplätze — cathedral square",
+              "de": "der Domplatz / die Domplätze"
+            },
+            {
+              "tr": "Abgemacht — anlaştık",
+              "en": "Abgemacht — agreed",
+              "de": "Abgemacht"
+            }
+          ],
+          "example": "Fahr mit dem Bus bis zum Domplatz.",
+          "exampleMeaning": {
+            "tr": "Otobüsle Domplatz’a kadar git.",
+            "en": "Take the bus as far as Domplatz.",
+            "de": "Fahr mit dem Bus bis zum Domplatz."
+          },
+          "rule": {
+            "tr": "Kayıtta arkadaşlar du ile Fahr! ve Geh! der. Resmî: Fahren Sie!, Gehen Sie! Bis zum Domplatz hedef sınırı.",
+            "en": "Friends use du imperatives Fahr! Geh! Formal: Fahren Sie! Gehen Sie! bis zum gives endpoint.",
+            "de": "Unter Freunden: Fahr! Geh! Höflich: Fahren Sie! Gehen Sie! bis zum = Endpunkt."
+          },
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Bir buluşma planlayın",
+            "en": "Learn: Plan a meeting",
+            "de": "Lernziel: Ein Treffen planen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Stadt / die Städte — şehir",
+              "en": "die Stadt / die Städte — city",
+              "de": "die Stadt / die Städte"
+            },
+            {
+              "tr": "gute Laune — iyi ruh hali",
+              "en": "gute Laune — good mood",
+              "de": "gute Laune"
+            },
+            {
+              "tr": "Bis Samstag! — Cumartesi görüşürüz!",
+              "en": "Bis Samstag! — See you Saturday!",
+              "de": "Bis Samstag!"
+            }
+          ],
+          "example": "Um zehn Uhr vor dem Rathaus.",
+          "exampleMeaning": {
+            "tr": "Saat onda belediye binasının önünde.",
+            "en": "At ten in front of town hall.",
+            "de": "Um 10 Uhr vor dem Rathaus."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ],
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Wir können zuerst auf den Markt gehen.",
+          "Fahr mit dem Bus bis zum Domplatz."
+        ],
+        [
+          "Wann treffen wir uns?",
+          "Um zehn Uhr vor dem Rathaus."
+        ]
+      ],
+      "explanation": {
+        "tr": "können çekimli fiil, gehen sonda; sich treffen: wir treffen uns. Um zehn Uhr vor dem Rathaus zaman ve yer.",
+        "en": "können is finite, gehen at end; wir treffen uns. um ten vor town hall gives time and location.",
+        "de": "können finit, gehen am Ende; wir treffen uns. Um zehn Uhr vor dem Rathaus: Zeit und Ort."
+      },
+      "why": {
+        "tr": "Kayıtta arkadaşlar du ile Fahr! ve Geh! der. Resmî: Fahren Sie!, Gehen Sie! Bis zum Domplatz hedef sınırı.",
+        "en": "Friends use du imperatives Fahr! Geh! Formal: Fahren Sie! Gehen Sie! bis zum gives endpoint.",
+        "de": "Unter Freunden: Fahr! Geh! Höflich: Fahren Sie! Gehen Sie! bis zum = Endpunkt."
+      },
+      "pitfalls": {
+        "tr": "Wir treffen wir yerine Wir treffen uns.",
+        "en": "Use uns: wir treffen uns.",
+        "de": "Wir treffen uns."
+      },
+      "culture": {
+        "tr": "Samimi du kayıtta uygun; resmî görüşmede Sie kullanın.",
+        "en": "Informal du fits this dialogue; use Sie formally.",
+        "de": "Hier passt du; formell Sie."
+      },
+      "pronunciation": {
+        "words": [
+          "Rathaus",
+          "Domplatz",
+          "Abgemacht"
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "Abgemacht ch₂; Domplatz z = ts.",
+          "en": "Abgemacht has back ch; Domplatz z is ts.",
+          "de": "Abgemacht mit Ach-Laut; z in Domplatz [ts]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "sich treffen",
+          "tr": "buluşmak",
+          "en": "meet"
+        },
+        {
+          "de": "der Markt / die Märkte",
+          "tr": "pazar",
+          "en": "market"
+        },
+        {
+          "de": "das Rathaus / die Rathäuser",
+          "tr": "belediye binası",
+          "en": "town hall"
+        },
+        {
+          "de": "mitbringen",
+          "tr": "yanında getirmek",
+          "en": "bring along"
+        },
+        {
+          "de": "der Domplatz / die Domplätze",
+          "tr": "katedral meydanı",
+          "en": "cathedral square"
+        },
+        {
+          "de": "Abgemacht",
+          "tr": "anlaştık",
+          "en": "agreed"
+        },
+        {
+          "de": "die Stadt / die Städte",
+          "tr": "şehir",
+          "en": "city"
+        },
+        {
+          "de": "gute Laune",
+          "tr": "iyi ruh hali",
+          "en": "good mood"
+        },
+        {
+          "de": "Bis Samstag!",
+          "tr": "Cumartesi görüşürüz!",
+          "en": "See you Saturday!"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Ne zaman buluşuyoruz?",
+            "en": "Build the sentence: When shall we meet?",
+            "de": "Bilden Sie den Satz: Wann treffen wir uns?"
+          },
+          "answer": "Wann treffen wir uns?",
+          "feedback": {
+            "tr": "Wann + treffen + wir + uns.",
+            "en": "Wann + treffen + wir + uns.",
+            "de": "Wann + treffen + wir + uns."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "wir",
+            "uns?",
+            "Wann",
+            "treffen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l05-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Wir können zuerst auf den Markt … .",
+            "en": "Complete: Wir können zuerst auf den Markt … .",
+            "de": "Ergänzen Sie: Wir können zuerst auf den Markt … ."
+          },
+          "answer": [
+            "gehen"
+          ],
+          "feedback": {
+            "tr": "Modal können ikinci, gehen sonda.",
+            "en": "Modal können second, gehen last.",
+            "de": "Modalverb können zweit, gehen zuletzt."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yabancı yetişkine resmî “Düz gidin”.",
+            "en": "Formal instruction to an unfamiliar adult: go straight.",
+            "de": "Höflich zu Fremden: Geradeaus gehen."
+          },
+          "answer": "Gehen Sie geradeaus!",
+          "feedback": {
+            "tr": "Sie emir kipi Verb + Sie.",
+            "en": "Formal imperative: verb + Sie.",
+            "de": "Höflicher Imperativ: Verb + Sie."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Geh geradeaus!",
+            "Gehen Sie geradeaus!",
+            "Du gehst geradeaus."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Fahren Sie bis … Domplatz. (zum/zur)",
+            "en": "Complete: Fahren Sie bis … Domplatz. (zum/zur)",
+            "de": "Ergänzen Sie: Fahren Sie bis … Domplatz. (zum/zur)"
+          },
+          "answer": [
+            "zum"
+          ],
+          "feedback": {
+            "tr": "der Domplatz → zu dem → zum.",
+            "en": "Masculine Domplatz: zum.",
+            "de": "der Domplatz → zum."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Buluşma saat kaçta?",
+            "en": "What time is the meeting?",
+            "de": "Wann treffen sie sich?"
+          },
+          "answer": "um zehn Uhr",
+          "feedback": {
+            "tr": "Sara Um zehn Uhr der.",
+            "en": "Sara says at ten.",
+            "de": "Sara sagt um zehn Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "um neun Uhr",
+            "um zehn Uhr",
+            "um elf Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Nerede buluşuyorlar?",
+            "en": "Where do they meet?",
+            "de": "Wo treffen sie sich?"
+          },
+          "answer": "vor dem Rathaus",
+          "feedback": {
+            "tr": "vor dem Rathaus yeridir.",
+            "en": "They meet in front of town hall.",
+            "de": "Vor dem Rathaus."
+          },
+          "errorTag": "listening",
+          "options": [
+            "vor dem Rathaus",
+            "vor dem Bahnhof",
+            "am Markt"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Tim hangi durağa kadar otobüsle gidecek?",
+            "en": "Which stop is Tim told to take the bus to?",
+            "de": "Bis wohin soll Tim mit dem Bus fahren?"
+          },
+          "answer": "zum Domplatz",
+          "feedback": {
+            "tr": "Fahr mit dem Bus bis zum Domplatz.",
+            "en": "Take the bus to Domplatz.",
+            "de": "Bis zum Domplatz."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zum Bahnhof",
+            "zum Domplatz",
+            "zur Apotheke"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir buluşmayı altı-sekiz replikle planlayın: zaman, yer, alışveriş, yol ve teşekkür.",
+        "en": "Plan a fictional meeting in six to eight turns: time, place, shopping, directions and thanks.",
+        "de": "Planen Sie ein erfundenes Treffen in sechs bis acht Redebeiträgen: Zeit, Ort, Einkauf, Weg, Dank."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Tanışma ve kişisel bilgiler tekrarı",
+        "en": "Review introductions and personal details",
+        "de": "Vorstellung und persönliche Angaben"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U12-D01.mp3",
+      "seconds": 17.35,
+      "sha256": "ae98307d6a6eb5e237c94b1e75698df002ef66496198c64703406ec11b691269",
+      "de": "Emma stellt sich im neuen Kurs vor. Sie wohnt in Dortmund und arbeitet in einer Bäckerei. Ihr Unterricht beginnt dienstags um neun Uhr. Am Freitag wiederholt sie die neuen Wörter.",
+      "tr": "Emma yeni kursta kendisini tanıtıyor. Dortmund’da yaşıyor ve bir fırında çalışıyor. Dersi salı günleri saat dokuzda başlıyor. Cuma günü yeni kelimeleri tekrar ediyor.",
+      "en": "Emma introduces herself in the new class. She lives in Dortmund and works in a bakery. Class starts on Tuesdays at nine. On Friday she reviews the new words.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Kısa mesaj ve randevu",
+        "en": "Short messages and appointments",
+        "de": "Kurznachricht und Termin"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U12-D02.mp3",
+      "seconds": 13.39,
+      "sha256": "f2bd921e54a7cd1aafc5b2eb7edcf132fb105e2da68022d6b96feae6bc9b654e",
+      "de": "Amira schreibt ihrer Freundin eine kurze Nachricht: „Morgen habe ich um zehn Uhr einen Termin. Danach kaufe ich Brot.“ Ihre Freundin fragt, ob sie später Zeit für einen Kaffee hat.",
+      "tr": "Amira arkadaşına kısa bir mesaj yazıyor: “Yarın saat onda randevum var. Sonra ekmek alacağım.” Arkadaşı daha sonra kahve için zamanı olup olmadığını soruyor.",
+      "en": "Amira writes her friend a short message: “Tomorrow I have an appointment at ten. After that I will buy bread.” Her friend asks if she has time for coffee later.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "Alışveriş tekrarı",
+        "en": "Shopping review",
+        "de": "Einkaufen wiederholen"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U12-D03.mp3",
+      "seconds": 15.41,
+      "sha256": "e96363e804df4a88f02d9d647154208d583ba609c0ee6c96f8e390583941a24e",
+      "de": "Im Kurs spielt eine Gruppe eine Einkaufsszene. Eine Person ist Verkäufer, zwei sind Kunden. Sie nennen Mengen und Preise. Danach tauschen sie ihre Rollen.",
+      "tr": "Kursta bir grup alışveriş sahnesi canlandırıyor. Bir kişi satıcı, iki kişi müşteri. Miktar ve fiyatları söylüyorlar. Sonra rollerini değiştiriyorlar.",
+      "en": "In class a group acts out a shopping scene. One person is the seller, two are customers. They state quantities and prices. Then they swap roles.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Cumartesi planı: aile, ulaşım ve ev",
+        "en": "Saturday plan: family, transport and home",
+        "de": "Samstagsplan: Familie, Verkehr und Zuhause"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U12-D04.mp3",
+      "seconds": 14.09,
+      "sha256": "07a554baea7b64ba96b8649308d68ba8b216980bc618355db174cd88fbc50132",
+      "de": "Leo plant seinen Samstag. Zuerst fährt er zum Bahnhof, dann besucht er seine Schwester. Am Abend bereitet er das Essen vor. Er erzählt den Plan im Deutschkurs.",
+      "tr": "Leo cumartesi gününü planlıyor. Önce istasyona gidiyor, sonra kız kardeşini ziyaret ediyor. Akşam yemeği hazırlıyor. Planı Almanca kursunda anlatıyor.",
+      "en": "Leo plans his Saturday. First he goes to the station, then visits his sister. In the evening he prepares the meal. He talks about the plan in German class.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Bir buluşma planlayın",
+        "en": "Plan a meeting",
+        "de": "Ein Treffen planen"
+      },
+      "src": "/almanca-akademisi-demo/audio_v14/A1-U12-COMM.mp3",
+      "seconds": 40.99,
+      "sha256": "093d6ee9e1127058dc113a4562bae44c985a8e1e8d5e3817723b4ef8b1aeb24b",
+      "de": "Sara: Hallo Tim, hast du am Samstag Zeit?\nTim: Ja. Was möchtest du machen?\nSara: Wir können zuerst auf den Markt gehen. Ich brauche Brot und Äpfel.\nTim: Gern. Wann treffen wir uns?\nSara: Um zehn Uhr vor dem Rathaus.\nTim: Wo ist das Rathaus? Ich kenne die Stadt noch nicht gut.\nSara: Fahr mit dem Bus bis zum Domplatz. Dann geh geradeaus.\nTim: Danke. Soll ich etwas mitbringen?\nSara: Nein, nur gute Laune. Danach trinken wir einen Kaffee.\nTim: Abgemacht. Bis Samstag!",
+      "tr": "Sara: Merhaba Tim, cumartesi vaktin var mı?\nTim: Evet. Ne yapmak istiyorsun?\nSara: Önce pazara gidebiliriz. Ekmek ve elmaya ihtiyacım var.\nTim: Olur. Ne zaman buluşuyoruz?\nSara: Saat onda belediye binasının önünde.\nTim: Belediye binası nerede? Şehri henüz iyi tanımıyorum.\nSara: Otobüsle Domplatz’a kadar git. Sonra düz yürü.\nTim: Teşekkürler. Bir şey getireyim mi?\nSara: Hayır, sadece iyi ruh hali. Sonra kahve içeriz.\nTim: Anlaştık. Cumartesiye kadar!",
+      "en": "Sara: Hello Tim, do you have time on Saturday?\nTim: Yes. What would you like to do?\nSara: We can go to the market first. I need bread and apples.\nTim: Gladly. When shall we meet?\nSara: At ten in front of town hall.\nTim: Where is town hall? I do not know the city well yet.\nSara: Take the bus as far as Domplatz. Then go straight.\nTim: Thanks. Should I bring anything?\nSara: No, just a good mood. Afterwards we will have coffee.\nTim: Agreed. See you Saturday!",
+      "original": true
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "A1: tanışma, artikel, fiil ve zaman",
+      "en": "A1: introduction, articles, verbs and time",
+      "de": "A1: Vorstellung, Artikel, Verb und Zeit"
+    },
+    {
+      "tr": "Alışveriş, aile, konut ve ulaşım",
+      "en": "Shopping, family, housing and transport",
+      "de": "Einkauf, Familie, Wohnen und Verkehr"
+    },
+    {
+      "tr": "Birleşik konuşma ve yazma",
+      "en": "Integrated speaking and writing",
+      "de": "Integriertes Sprechen und Schreiben"
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich … Leyla. (heißen)",
+        "en": "Complete: Ich … Leyla. (heißen)",
+        "de": "Ergänzen Sie: Ich … Leyla. (heißen)"
+      },
+      "answer": [
+        "heiße"
+      ],
+      "feedback": {
+        "tr": "ich heiße ad verir.",
+        "en": "ich heiße states a name.",
+        "de": "ich heiße nennt einen Namen."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-02",
+      "type": "choice",
+      "prompt": {
+        "tr": "Resmî selamlaşma hangisi?",
+        "en": "Which is a polite greeting?",
+        "de": "Welche Begrüßung ist höflich?"
+      },
+      "answer": "Guten Tag!",
+      "feedback": {
+        "tr": "Guten Tag görüşmeye başlarken.",
+        "en": "Guten Tag opens a conversation.",
+        "de": "Guten Tag zur Begrüßung."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Guten Tag!",
+        "Tschüss!",
+        "Bitte schön!"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-03",
+      "type": "choice",
+      "prompt": {
+        "tr": "Birinin adını harf harf söylemesini isteyin.",
+        "en": "Ask someone to spell their name.",
+        "de": "Bitten Sie jemanden, den Namen zu buchstabieren."
+      },
+      "answer": "Können Sie das bitte buchstabieren?",
+      "feedback": {
+        "tr": "buchstabieren harf harf söylemek.",
+        "en": "buchstabieren means spell.",
+        "de": "buchstabieren heißt Buchstaben einzeln nennen."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Können Sie das bitte buchstabieren?",
+        "Wie spät ist es?",
+        "Wie viel kostet es?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-04",
+      "type": "choice",
+      "prompt": {
+        "tr": "“null eins sieben sechs” hangi sayı dizisi?",
+        "en": "Which digit sequence is null eins sieben sechs?",
+        "de": "Welche Ziffernfolge ist null eins sieben sechs?"
+      },
+      "answer": "0176",
+      "feedback": {
+        "tr": "Sırasıyla 0,1,7,6.",
+        "en": "Digits in order 0,1,7,6.",
+        "de": "Ziffern 0,1,7,6."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "0176",
+        "0716",
+        "0167"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-05",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich komme … der Türkei.",
+        "en": "Complete: Ich komme … der Türkei.",
+        "de": "Ergänzen Sie: Ich komme … der Türkei."
+      },
+      "answer": [
+        "aus"
+      ],
+      "feedback": {
+        "tr": "kommen aus köken bildirir.",
+        "en": "kommen aus gives origin.",
+        "de": "kommen aus nennt Herkunft."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-06",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich … Deutsch. (sprechen)",
+        "en": "Complete: Ich … Deutsch. (sprechen)",
+        "de": "Ergänzen Sie: Ich … Deutsch. (sprechen)"
+      },
+      "answer": [
+        "spreche"
+      ],
+      "feedback": {
+        "tr": "ich spreche; du sprichst.",
+        "en": "ich spreche, du sprichst.",
+        "de": "ich spreche, du sprichst."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-07",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Das ist … Mutter. (mein)",
+        "en": "Complete: Das ist … Mutter. (mein)",
+        "de": "Ergänzen Sie: Das ist … Mutter. (mein)"
+      },
+      "answer": [
+        "meine"
+      ],
+      "feedback": {
+        "tr": "Mutter dişil: meine.",
+        "en": "Feminine Mutter: meine.",
+        "de": "Mutter feminin: meine."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-08",
+      "type": "choice",
+      "prompt": {
+        "tr": "Kind çoğulu hangisi?",
+        "en": "What is the plural of Kind?",
+        "de": "Was ist der Plural von Kind?"
+      },
+      "answer": "Kinder",
+      "feedback": {
+        "tr": "das Kind → die Kinder.",
+        "en": "Kind → Kinder.",
+        "de": "Kind → Kinder."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Kinder",
+        "Kinds",
+        "Kinde"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-09",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Er arbeitet … Koch.",
+        "en": "Complete: Er arbeitet … Koch.",
+        "de": "Ergänzen Sie: Er arbeitet … Koch."
+      },
+      "answer": [
+        "als"
+      ],
+      "feedback": {
+        "tr": "Meslek için arbeiten als.",
+        "en": "Use arbeiten als for an occupation.",
+        "de": "Beruf: arbeiten als."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-10",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich habe … Termin. (ein)",
+        "en": "Complete: Ich habe … Termin. (ein)",
+        "de": "Ergänzen Sie: Ich habe … Termin. (ein)"
+      },
+      "answer": [
+        "einen"
+      ],
+      "feedback": {
+        "tr": "Termin eril Akkusativ.",
+        "en": "Masculine accusative Termin.",
+        "de": "Termin maskulin im Akkusativ."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "halb acht ne demektir?",
+        "en": "What time is halb acht?",
+        "de": "Welche Uhrzeit ist halb acht?"
+      },
+      "answer": "07:30",
+      "feedback": {
+        "tr": "Sekizden yarım saat önce.",
+        "en": "Half an hour before eight.",
+        "de": "Eine halbe Stunde vor acht."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "07:30",
+        "08:30",
+        "08:00"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-12",
+      "type": "order",
+      "prompt": {
+        "tr": "Cümleyi oluşturun: Saat altıda kalkıyorum.",
+        "en": "Build the sentence: I get up at six.",
+        "de": "Bilden Sie den Satz: Um sechs Uhr stehe ich auf."
+      },
+      "answer": "Um sechs Uhr stehe ich auf.",
+      "feedback": {
+        "tr": "Zaman başta, stehe ikinci, auf sonda.",
+        "en": "Time first, stehe second, auf last.",
+        "de": "Zeit zuerst, stehe zweit, auf zuletzt."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "ich",
+        "auf.",
+        "Um sechs Uhr",
+        "stehe"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ]
+    },
+    {
+      "id": "test-13",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich möchte … Kilo Äpfel. (ein)",
+        "en": "Complete: Ich möchte … Kilo Äpfel. (ein)",
+        "de": "Ergänzen Sie: Ich möchte … Kilo Äpfel. (ein)"
+      },
+      "answer": [
+        "ein"
+      ],
+      "feedback": {
+        "tr": "Kilo nötr: ein Kilo.",
+        "en": "Neuter Kilo: ein.",
+        "de": "Kilo neutrum: ein."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-14",
+      "type": "choice",
+      "prompt": {
+        "tr": "Ödeme sorusu hangisi?",
+        "en": "Which asks about payment?",
+        "de": "Welche Frage betrifft die Zahlung?"
+      },
+      "answer": "Kann ich mit Karte bezahlen?",
+      "feedback": {
+        "tr": "bezahlen ödemek demektir.",
+        "en": "bezahlen means pay.",
+        "de": "bezahlen bezeichnet Zahlung."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Kann ich mit Karte bezahlen?",
+        "Wo ist die Küche?",
+        "Wann beginnt der Kurs?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-15",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Der Schlüssel liegt auf … Tisch.",
+        "en": "Complete: Der Schlüssel liegt auf … Tisch.",
+        "de": "Ergänzen Sie: Der Schlüssel liegt auf … Tisch."
+      },
+      "answer": [
+        "dem"
+      ],
+      "feedback": {
+        "tr": "Wo? Dativ dem Tisch.",
+        "en": "Location dative dem Tisch.",
+        "de": "Wo? Dativ dem Tisch."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-16",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Wir brauchen … Schrank. (ein)",
+        "en": "Complete: Wir brauchen … Schrank. (ein)",
+        "de": "Ergänzen Sie: Wir brauchen … Schrank. (ein)"
+      },
+      "answer": [
+        "einen"
+      ],
+      "feedback": {
+        "tr": "Schrank eril nesne: einen.",
+        "en": "Masculine object Schrank: einen.",
+        "de": "Maskulines Objekt: einen."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-17",
+      "type": "choice",
+      "prompt": {
+        "tr": "Yabancı birine “Sola gidin”.",
+        "en": "Tell a stranger to go left.",
+        "de": "Höflich: nach links gehen."
+      },
+      "answer": "Gehen Sie links.",
+      "feedback": {
+        "tr": "Resmî emir: Verb + Sie.",
+        "en": "Formal imperative verb + Sie.",
+        "de": "Höflicher Imperativ: Verb + Sie."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Geh links.",
+        "Gehen Sie links.",
+        "Ich gehe links."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-18",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich fahre … Münster. (nach/zu)",
+        "en": "Complete: Ich fahre … Münster. (nach/zu)",
+        "de": "Ergänzen Sie: Ich fahre … Münster. (nach/zu)"
+      },
+      "answer": [
+        "nach"
+      ],
+      "feedback": {
+        "tr": "Şehir adına nach.",
+        "en": "City destination uses nach.",
+        "de": "Stadt ohne Artikel: nach."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-19",
+      "type": "choice",
+      "prompt": {
+        "tr": "Emma kelimeleri ne zaman tekrar ediyor?",
+        "en": "When does Emma review vocabulary?",
+        "de": "Wann wiederholt Emma die Wörter?"
+      },
+      "answer": "am Freitag",
+      "feedback": {
+        "tr": "Am Freitag wiederholt sie die neuen Wörter.",
+        "en": "She reviews the words on Friday.",
+        "de": "Am Freitag wiederholt sie die Wörter."
+      },
+      "errorTag": "listening",
+      "options": [
+        "am Montag",
+        "am Dienstag",
+        "am Freitag"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "test-20",
+      "type": "choice",
+      "prompt": {
+        "tr": "Randevudan sonra ne alıyor?",
+        "en": "What will Amira buy after the appointment?",
+        "de": "Was kauft Amira danach?"
+      },
+      "answer": "Brot",
+      "feedback": {
+        "tr": "Danach kaufe ich Brot.",
+        "en": "After the appointment she buys bread.",
+        "de": "Danach kauft sie Brot."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Brot",
+        "Milch",
+        "Äpfel"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "test-21",
+      "type": "choice",
+      "prompt": {
+        "tr": "Kaç satıcı var?",
+        "en": "How many sellers are in the scene?",
+        "de": "Wie viele Verkäufer gibt es?"
+      },
+      "answer": "einen",
+      "feedback": {
+        "tr": "Eine Person ist Verkäufer.",
+        "en": "One person is seller.",
+        "de": "Eine Person ist Verkäufer."
+      },
+      "errorTag": "listening",
+      "options": [
+        "einen",
+        "zwei",
+        "drei"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "test-22",
+      "type": "choice",
+      "prompt": {
+        "tr": "Leo akşam ne yapıyor?",
+        "en": "What does Leo do in the evening?",
+        "de": "Was macht Leo am Abend?"
+      },
+      "answer": "Er bereitet das Essen vor.",
+      "feedback": {
+        "tr": "Am Abend bereitet er das Essen vor.",
+        "en": "He prepares the meal.",
+        "de": "Am Abend bereitet er das Essen vor."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Er bereitet das Essen vor.",
+        "Er geht zur Arbeit.",
+        "Er besucht den Arzt."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    },
+    {
+      "id": "test-23",
+      "type": "choice",
+      "prompt": {
+        "tr": "Pazarda Sara neler almak istiyor?",
+        "en": "What does Sara need at the market?",
+        "de": "Was braucht Sara auf dem Markt?"
+      },
+      "answer": "Brot und Äpfel",
+      "feedback": {
+        "tr": "Ich brauche Brot und Äpfel.",
+        "en": "She needs bread and apples.",
+        "de": "Sie braucht Brot und Äpfel."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Brot und Äpfel",
+        "Milch und Eier",
+        "Käse und Reis"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "test-24",
+      "type": "choice",
+      "prompt": {
+        "tr": "“Bir şey getireyim mi?” hangisi?",
+        "en": "Which means Shall I bring something?",
+        "de": "Welche Frage bietet an, etwas mitzubringen?"
+      },
+      "answer": "Soll ich etwas mitbringen?",
+      "feedback": {
+        "tr": "soll ich ile teklif; mitbringen yanında getirmek.",
+        "en": "soll ich offers; mitbringen means bring along.",
+        "de": "soll ich bietet etwas an; mitbringen."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Soll ich etwas mitbringen?",
+        "Haben Sie einen Termin?",
+        "Wo wohnen Sie?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … Emma. (heißen)",
+            "en": "Complete: Ich … Emma. (heißen)",
+            "de": "Ergänzen Sie: Ich … Emma. (heißen)"
+          },
+          "answer": [
+            "heiße"
+          ],
+          "feedback": {
+            "tr": "ich heiße ad bildirir.",
+            "en": "ich heiße gives the name.",
+            "de": "ich heiße nennt den Namen."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r1-02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Yarın saat onda randevum var.",
+            "en": "Build the sentence: Tomorrow I have an appointment at ten.",
+            "de": "Bilden Sie den Satz: Morgen habe ich um zehn Uhr einen Termin."
+          },
+          "answer": "Morgen habe ich um zehn Uhr einen Termin.",
+          "feedback": {
+            "tr": "Morgen ilk, habe ikinci, ich sonra.",
+            "en": "Morgen first, habe second, ich next.",
+            "de": "Morgen zuerst, habe zweit, dann ich."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "einen Termin.",
+            "ich",
+            "Morgen",
+            "um zehn Uhr",
+            "habe"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "r1-03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Was … zwei Brötchen? (kosten)",
+            "en": "Complete: Was … zwei Brötchen? (kosten)",
+            "de": "Ergänzen Sie: Was … zwei Brötchen? (kosten)"
+          },
+          "answer": [
+            "kosten"
+          ],
+          "feedback": {
+            "tr": "Zwei Brötchen çoğul: kosten.",
+            "en": "Plural two rolls: kosten.",
+            "de": "Zwei Brötchen Plural: kosten."
+          },
+          "errorTag": "grammar"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Arkadaş ne öneriyor?",
+            "en": "What does the friend suggest?",
+            "de": "Was schlägt die Freundin vor?"
+          },
+          "answer": "einen Kaffee",
+          "feedback": {
+            "tr": "Arkadaşı später Zeit für einen Kaffee soruyor.",
+            "en": "Her friend asks about coffee later.",
+            "de": "Sie fragt nach Zeit für einen Kaffee."
+          },
+          "errorTag": "listening",
+          "options": [
+            "einen Kaffee",
+            "einen Kurs",
+            "einen Einkauf"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "r3-02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Sonra kız kardeşimi ziyaret ediyorum.",
+            "en": "Build the sentence: Then I visit my sister.",
+            "de": "Bilden Sie den Satz: Dann besuche ich meine Schwester."
+          },
+          "answer": "Dann besuche ich meine Schwester.",
+          "feedback": {
+            "tr": "Dann önde, besuche ikinci.",
+            "en": "Dann first, besuche second.",
+            "de": "Dann zuerst, besuche zweit."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "meine Schwester.",
+            "ich",
+            "Dann",
+            "besuche"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "r3-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yabancı yetişkine resmî “Düz gidin”.",
+            "en": "Formal instruction to an unfamiliar adult: go straight.",
+            "de": "Höflich zu Fremden: Geradeaus gehen."
+          },
+          "answer": "Gehen Sie geradeaus!",
+          "feedback": {
+            "tr": "Sie emir kipi Verb + Sie.",
+            "en": "Formal imperative: verb + Sie.",
+            "de": "Höflicher Imperativ: Verb + Sie."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Geh geradeaus!",
+            "Gehen Sie geradeaus!",
+            "Du gehst geradeaus."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ders hangi gün ve saatte başlıyor?",
+            "en": "When does class begin?",
+            "de": "Wann beginnt ihr Unterricht?"
+          },
+          "answer": "dienstags um neun Uhr",
+          "feedback": {
+            "tr": "Salıları dokuzda: dienstags um neun Uhr.",
+            "en": "Tuesdays at nine.",
+            "de": "Dienstags um neun Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "dienstags um neun Uhr",
+            "freitags um acht Uhr",
+            "montags um zehn Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "r7-02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Kartla ödeyebilir miyim?",
+            "en": "Build the sentence: Can I pay by card?",
+            "de": "Bilden Sie den Satz: Kann ich mit Karte bezahlen?"
+          },
+          "answer": "Kann ich mit Karte bezahlen?",
+          "feedback": {
+            "tr": "Kann başta, bezahlen sonda.",
+            "en": "Kann first, bezahlen last.",
+            "de": "Kann zuerst, bezahlen am Ende."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "bezahlen?",
+            "Kann",
+            "mit Karte"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "r7-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Tim hangi durağa kadar otobüsle gidecek?",
+            "en": "Which stop is Tim told to take the bus to?",
+            "de": "Bis wohin soll Tim mit dem Bus fahren?"
+          },
+          "answer": "zum Domplatz",
+          "feedback": {
+            "tr": "Fahr mit dem Bus bis zum Domplatz.",
+            "en": "Take the bus to Domplatz.",
+            "de": "Bis zum Domplatz."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zum Bahnhof",
+            "zum Domplatz",
+            "zur Apotheke"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 18,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "d04": "l04",
+    "comm": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-12-progress",
+    "AP-V16-A1-U12-COMM-response",
+    "AP-V16-A1-U12-COMM-objective"
+  ],
+  "turkishReadings": {
+    "heißen": "haysen",
+    "wohnen": "voonen",
+    "die Bäckerei / die Bäckereien": "di bekeray / di bekerayen",
+    "dienstags": "diinstaaks",
+    "der Unterricht": "dea untarri(ch₁)t",
+    "wiederholen": "viiderhoolen",
+    "sich vorstellen": "zi(ch₁) foaştelen",
+    "der Kurs / die Kurse": "dea kurs / di kurze",
+    "das Wort / die Wörter": "das vort / di vörter",
+    "Ich wohne in Dortmund.": "i(ch₁) voone in dortmunt.",
+    "der Termin / die Termine": "dea termiin / di termiine",
+    "morgen": "morgın",
+    "die Nachricht / die Nachrichten": "di naa(ch₂)ri(ch₁)t / di naa(ch₂)ri(ch₁)ten",
+    "danach": "danaa(ch₂)",
+    "später": "şpeeta",
+    "die Zeit / die Zeiten": "di tsayt / di tsayten",
+    "die Freundin / die Freundinnen": "di froyndin / di froyndinen",
+    "das Brot / die Brote": "das broot / di broote",
+    "der Kaffee / die Kaffees": "dea kafee / di kafees",
+    "Morgen habe ich um zehn Uhr einen Termin.": "morgın haabe i(ch₁) um tseen uur aynen termiin.",
+    "die Menge / die Mengen": "di menge / di mengen",
+    "der Preis / die Preise": "dea prays / di prayze",
+    "der Apfel / die Äpfel": "dea apfıl / di epfıl",
+    "der Kunde / die Kunden": "dea kunde / di kunden",
+    "der Verkäufer / die Verkäufer": "dea ferkoyfa / di ferkoyfa",
+    "bezahlen": "betsaalen",
+    "die Gruppe / die Gruppen": "di grupe / di grupen",
+    "die Rolle / die Rollen": "di role / di rolen",
+    "tauschen": "tauşen",
+    "Ich möchte ein Kilo Äpfel.": "i(ch₁) mö(ch₁)te ayn kiilo epfıl.",
+    "zuerst": "tsuerst",
+    "besuchen": "bezuu(ch₂)en",
+    "meine Schwester": "mayne şvesta",
+    "der Bahnhof / die Bahnhöfe": "dea baanhoof / di baanhööfe",
+    "vorbereiten": "foaberayten",
+    "das Essen / die Essen": "das esen / di esen",
+    "der Plan / die Pläne": "dea plaan / di pleene",
+    "am Abend": "am aabent",
+    "der Deutschkurs / die Deutschkurse": "dea doyçkurs / di doyçkurze",
+    "Zuerst fahre ich zum Bahnhof.": "tsuerst faare i(ch₁) tsum baanhoof.",
+    "sich treffen": "zi(ch₁) trefen",
+    "der Markt / die Märkte": "dea markt / di merkte",
+    "das Rathaus / die Rathäuser": "das raathaus / di raathoyzer",
+    "mitbringen": "mitbringen",
+    "der Domplatz / die Domplätze": "dea doomplats / di doompletse",
+    "Abgemacht": "apgema(ch₂)t",
+    "die Stadt / die Städte": "di ştat / di ştete",
+    "gute Laune": "guute laune",
+    "Bis Samstag!": "bis zamstaak",
+    "Wann treffen wir uns?": "van trefen viir uns?"
+  },
+  "project": {
+    "title": {
+      "tr": "Uygulama görevi",
+      "en": "Practical task",
+      "de": "Praxisaufgabe"
+    },
+    "prompt": {
+      "tr": "Kurgusal bir cumartesi için kısa mesaj + diyalog yazın: ad/şehir, buluşma saati ve yeri, iki alışveriş ürünü, yol tarifi, bir aile ziyareti ve akşam planı. En az sekiz cümle; ardından sesli okuyun. Gerçek kişisel veri kullanmayın.",
+      "en": "Write a short message and dialogue for a fictional Saturday: name/city, meeting time/place, two shopping items, directions, a family visit and evening plan. At least eight sentences; read aloud. No real personal data.",
+      "de": "Schreiben Sie Nachricht und Dialog für einen erfundenen Samstag: Name/Stadt, Treffzeit/-ort, zwei Waren, Weg, Familienbesuch und Abend. Mindestens acht Sätze; laut lesen. Keine echten personenbezogenen Daten."
+    },
+    "model": "Hallo, ich heiße Ada und wohne in Münster. Hast du am Samstag Zeit?\nA: Wir treffen uns um zehn Uhr vor dem Rathaus.\nB: Wie komme ich dorthin?\nA: Fahr mit dem Bus bis zum Domplatz, dann geh geradeaus.\nB: Gut! Ich brauche ein Brot und zwei Äpfel.\nA: Danach besuche ich meine Schwester.\nB: Am Abend koche ich zu Hause.\nA: Abgemacht. Bis Samstag!",
+    "criteria": [
+      {
+        "tr": "Tanışma ve zaman/yer bilgisi anlaşılır.",
+        "en": "Introduction and time/place are clear.",
+        "de": "Vorstellung und Zeit/Ort sind verständlich."
+      },
+      {
+        "tr": "Miktar, artikel ve yol kalıpları doğru.",
+        "en": "Quantity, articles and direction phrases are correct.",
+        "de": "Mengen, Artikel und Wegangaben sind korrekt."
+      },
+      {
+        "tr": "Aile, günlük rutin ve iki farklı fiil kalıbı var.",
+        "en": "Family, daily routine and two verb patterns are included.",
+        "de": "Familie, Tagesablauf und zwei Verbmuster sind enthalten."
+      },
+      {
+        "tr": "Sesli okudum, anlaşılmayan bölümleri tekrar ettim.",
+        "en": "I read aloud and repeated unclear parts.",
+        "de": "Ich habe laut gelesen und unklare Stellen wiederholt."
+      }
+    ]
+  }
+}

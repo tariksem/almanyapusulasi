@@ -220,7 +220,8 @@
         "de": "A1-Alltagswiederholung und Lernkontrolle"
       },
       "level": "a1",
-      "status": "planned"
+      "status": "available",
+      "json": "reference/a1-u12.json"
     },
     {
       "id": "A2-01",
