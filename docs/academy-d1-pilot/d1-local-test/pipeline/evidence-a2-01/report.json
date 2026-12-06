@@ -1,0 +1,174 @@
+{
+  "status": "partial",
+  "scope": "actual A2-01 local draft; incomplete release gating, no deployment",
+  "source_commit": "1fe318147d98da650bd73b2b147a3466899e76f8",
+  "unit": "A2-01",
+  "lesson_count": 5,
+  "learning_blocks": 15,
+  "questions": 60,
+  "exam": 16,
+  "review_questions": 9,
+  "reading_labels": 35,
+  "audio": [
+    {
+      "id": "old-d01",
+      "path": "audio/A2-U01-D01.mp3",
+      "sha256": "dd82c45e524442fa3a684366156e767bfe576ccdd7af23f5c456995a684a491b",
+      "seconds": 14.81,
+      "measured_seconds": 14.808
+    },
+    {
+      "id": "old-d02",
+      "path": "audio/A2-U01-D02.mp3",
+      "sha256": "af83fbf8d3d256dd63e9ebad08deb3cd29eda20dd06ee8cf5584387908521f40",
+      "seconds": 16.15,
+      "measured_seconds": 16.152
+    },
+    {
+      "id": "old-d03",
+      "path": "audio/A2-U01-D03.mp3",
+      "sha256": "28420d07ed8e8f62d7d4b5fee93fabe046fd4cb873e47bad8fc48a0ce9203e09",
+      "seconds": 12.58,
+      "measured_seconds": 12.576
+    },
+    {
+      "id": "old-comm",
+      "path": "audio_v14/A2-U01-COMM.mp3",
+      "sha256": "7e68adb8f8cce2e470f80f560d2a47777f37ffa89402d7161acfe3104f4b7dff",
+      "seconds": 47.64,
+      "measured_seconds": 47.64
+    },
+    {
+      "id": "old-d04",
+      "path": "audio/A2-U01-D04.mp3",
+      "sha256": "7e05e3982c4bad2c82cf995e42eddc172d1e267bf4825dd51ce092d48356c01a",
+      "seconds": 13.3,
+      "measured_seconds": 13.296
+    }
+  ],
+  "content_sha256": "b43ea691bf29a409c4cada1c6f79e1ea7b10d43254bbf5068ce1aed8ca054f30",
+  "document_sha256": "d4a99de3260b1e37dee11714bf27c0f15c4fee6f9b278732e682e46190625909",
+  "artifact_sha256": "d1b735449c7e835d0c34b1587f91ba2bb8bcf66ddf7344d77bbc7af6b4ede83d",
+  "normalized_rows": 169,
+  "baseline_rows_unchanged": 1470,
+  "reserved_future_slots": 42,
+  "local_checks": [
+    "All pinned repository source blob SHAs verified",
+    "A2-01 original audio blob pins verified",
+    "Actual locked normalizeReference validates authored schema v2",
+    "Stable authored option IDs, frozen mappings and actual assessment correct keys",
+    "Initialize real local D1 base and additive migrations",
+    "Explicit future slot materialization from verified curriculum (no routes or jobs)",
+    "All prescribed original audio paths, transcripts, duration metadata and real SHA-256 bytes match",
+    "Real authored draft staged by current fenced author attempt",
+    "Invalid final linkage rolls back all normalized inserts atomically",
+    "Normalized draft content and immutable linkage inserted atomically",
+    "Independent D1 query reconstruction exactly equals authored document",
+    "Actual pinned Brand Guard executes successfully",
+    "Original repository static build runs in isolated fixture mode",
+    "Three localized pages generated, noindex retained, exact content model from D1",
+    "Unexecuted full release gates remain pending; preview approval fails closed",
+    "Persisted draft and normalized version survive workerd restart",
+    "All 1,470 original rows, production catalog and held A1-05 untouched"
+  ],
+  "local_check_count": 17,
+  "generated": [
+    {
+      "locale": "tr",
+      "path": "almanca/a2/unite-01-gecmis-deneyimler-perfekt/index.html",
+      "sha256": "4aa28f0503b8eefc427942de0c24b6baaeffb013ac04d39f36258bb7a4ab85ff"
+    },
+    {
+      "locale": "en",
+      "path": "en/almanca/a2/unite-01-gecmis-deneyimler-perfekt/index.html",
+      "sha256": "efc9d1ec066573720e1e604cefd5aaee242f4ebbccd261d0ce330e254183cf11"
+    },
+    {
+      "locale": "de",
+      "path": "de/almanca/a2/unite-01-gecmis-deneyimler-perfekt/index.html",
+      "sha256": "d7bbdc4182bba057419b59aeb24eacd58e71c9c14fb39a8df5e9eb010035de39"
+    }
+  ],
+  "brand_guard": "PASS locked BRAND-IDENTITY.md 5c176fcbafec266e7a1d31312dcddea6b77fadb8\nPASS locked BRAND-PRODUCTION-GUARD.md 678af97aa31b7f42b84d3cdba2948c70d35ade6a\nPASS locked AGENTS.md 7cd94ebe3ec124fc23d37a868adbbd5221537884\nPASS locked .github/copilot-instructions.md 35b8fbefb618975945b6cb0ca946c0cf0606cdb6\nPASS locked assets/brand/almanya-pusulasi-logo.png ad998019449bf77682eb5eca32a0ad8680c3d4f5\nPASS locked assets/brand/almanya-pusulasi-logo-256.png 9c4a4788a718ed61025049c8f258dc85c5e70659\nPASS locked assets/brand/almanya-pusulasi-logo-64.png a1a27141e242dd455de51544856e022512553080\nPASS locked scripts/generate-social-preview.py 77a35d85516660b7041623d8eb02cf62528027de\nPASS locked scripts/render-social-card.py cd5540b1906abfd37760e57a856e742395228127\nBrand Guard validated: canonical assets, AI-production policy, renderer and deploy gates are intact.",
+  "fixture_build": "Generated 12 static localized pilot pages.",
+  "candidate_browser": {
+    "status": "blocked",
+    "scope": "candidate browser checks not executed: local Chromium executable unavailable",
+    "checks": 0
+  },
+  "quality_gates": [
+    {
+      "id": "assessment_storage_ids",
+      "result": "pending"
+    },
+    {
+      "id": "audio_integrity",
+      "result": "pass"
+    },
+    {
+      "id": "build",
+      "result": "pending"
+    },
+    {
+      "id": "chrome_fold_browser",
+      "result": "pending"
+    },
+    {
+      "id": "curriculum_cefr",
+      "result": "pending"
+    },
+    {
+      "id": "d32_accessibility",
+      "result": "pending"
+    },
+    {
+      "id": "instructional_quality",
+      "result": "pending"
+    },
+    {
+      "id": "pronunciation",
+      "result": "pending"
+    },
+    {
+      "id": "qa_v17",
+      "result": "pending"
+    },
+    {
+      "id": "reviewable_pr_evidence",
+      "result": "pending"
+    },
+    {
+      "id": "routes_noindex",
+      "result": "pending"
+    },
+    {
+      "id": "schema_tr_en_de",
+      "result": "pass"
+    },
+    {
+      "id": "site_quality_audit",
+      "result": "pending"
+    },
+    {
+      "id": "validate_academy_demo",
+      "result": "pending"
+    },
+    {
+      "id": "validate_brand_lock",
+      "result": "pass"
+    },
+    {
+      "id": "verify",
+      "result": "pending"
+    }
+  ],
+  "approved": false,
+  "publication_rows": 0,
+  "limitations": [
+    "Only local D1; no remote Cloudflare access",
+    "Authoring in this chat is not an autonomous AI generation service",
+    "Future slots materialized locally only, unchanged source catalog; no scheduled content generation",
+    "Fixture build and candidate-only browser tests are not the full repository build/verify/browser suite",
+    "Actual full CI site audit, independent pedagogical and pronunciation review, owner approval and production deployment not executed"
+  ]
+}

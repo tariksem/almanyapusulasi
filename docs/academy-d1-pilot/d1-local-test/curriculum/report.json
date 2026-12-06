@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "scope": "isolated local D1 planned-slot and author brief preparation; no new course content or publication",
+  "checks": [
+    "All 54 pinned plan entries, 49 eligible author briefs, 270 unique audio metadata paths and 42 translated slot specs",
+    "Eligible per-unit briefing contains actual pinned transcripts; existing/held/out-of-scope requests refused",
+    "Additive migration starts with original 12 catalog rows and zero new reserved rows/jobs",
+    "Invalid source, position, locale, publishable fields and non-plan slots rejected",
+    "Direct unit INSERT cannot bypass explicit planned-slot guard",
+    "Invalid last slot rolls back entire atomic materialization batch",
+    "All 42 future slots materialize in one real D1 batch, replay idempotently",
+    "Changed title on replay and all slot/associated unit edits and deletes rejected",
+    "Pinned source catalog still reconstructs exactly; original loader exposes only four available units",
+    "Materialization does not enqueue jobs, create content versions or change work dispositions",
+    "Persistence across workerd restart and exact original 1,470 rows unchanged"
+  ],
+  "limitations": [
+    "No remote D1",
+    "No autonomous author generation",
+    "No new production catalog or routes",
+    "All 270 audio mappings checked against pinned metadata; actual bytes not verified by this preparation test"
+  ],
+  "check_count": 11,
+  "materialized": 42,
+  "planned_units": 49,
+  "author_briefs": 49,
+  "audio_metadata_paths": 270,
+  "source_rows_unchanged": 1470,
+  "available_units": 4,
+  "publications": 0
+}

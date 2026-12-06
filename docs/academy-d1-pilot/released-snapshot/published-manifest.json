@@ -1,0 +1,20 @@
+{
+  "commit": "81e45e108a98be42c7bb390916332177ae232aed",
+  "curriculum_blob_sha": "0d3fcaf435a6a51bccf2418a3cd18ff0522ac339",
+  "files": {
+    "almanca/reference/a1-u11.json": "94f4bd68b98be6807cf8b7422e0aab68daad5bce",
+    "almanca/catalog.json": "a1cd94b4443eccbfb6418d0c883c7e2d299480e3",
+    "almanca/reference/a1-u07.json": "cdd85ac6f05c32fb3251a6f5bba098b20ab19f80",
+    "almanca/reference/a1-u08.json": "027169290089e3d1e934d08f8fa742d05b74b68b",
+    "almanca/reference/a1-u09.json": "bd1e7d85ef4b42cbdb8c2d8141544ff57387b9fc",
+    "almanca/reference/a1-u12.json": "bd3e2a37c29210f23a6de68e2dca1d7d7aecff23",
+    "almanca/reference/a1-u05.json": "e80b09bea31ec001efbb370e01318199bcc43150",
+    "almanca/reference/a2-u01.json": "ae21111c5b844d8186ef6e238b2ed54f5d7e5d3b",
+    "almanca/reference/a1-u10.json": "a07a4b97d8de52bcdfd966f5f94dc5b495c00708",
+    "almanca/reference/a1-u06.json": "0226dae4087246cbfdbe0281fa2e8d79d7959e08",
+    "almanca/reference/a1-u02.json": "ad9e792ca2000239d9f1466796935a1edebacdbd",
+    "almanca/reference/a1-u01.json": "78bdb104e5969362228de5317b6475c2a4f09bff",
+    "almanca/reference/a1-u03.json": "cd1a0c38f193b3c7cf09ba4a48288361df95b476",
+    "almanca/reference/a1-u04.json": "29ce0717a55a376a13de1632ae340f0ae78d628f"
+  }
+}

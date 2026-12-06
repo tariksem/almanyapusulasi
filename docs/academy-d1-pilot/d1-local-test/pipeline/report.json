@@ -1,0 +1,171 @@
+{
+  "status": "partial",
+  "scope": "actual A1-06 local draft; incomplete release gating, no deployment",
+  "source_commit": "1fe318147d98da650bd73b2b147a3466899e76f8",
+  "unit": "A1-06",
+  "lesson_count": 5,
+  "learning_blocks": 15,
+  "questions": 60,
+  "exam": 16,
+  "review_questions": 9,
+  "reading_labels": 47,
+  "audio": [
+    {
+      "id": "old-d01",
+      "path": "audio/A1-U06-D01.mp3",
+      "sha256": "77a8080b57434411f4048d8f71f0ff6c43754592bc7eafd8432d03564a1ea6bc",
+      "seconds": 15.24,
+      "measured_seconds": 15.24
+    },
+    {
+      "id": "old-d02",
+      "path": "audio/A1-U06-D02.mp3",
+      "sha256": "e8fa4d096d0fae8d56fae577aa48429ea8c102a61ffdb46acc89e723fb705773",
+      "seconds": 15.6,
+      "measured_seconds": 15.6
+    },
+    {
+      "id": "old-d03",
+      "path": "audio/A1-U06-D03.mp3",
+      "sha256": "e1b7161840cb5f784c484e913d437fb3d7bf08f45c8d01acfc10cceede6a82c4",
+      "seconds": 15.12,
+      "measured_seconds": 15.12
+    },
+    {
+      "id": "old-comm",
+      "path": "audio_v14/A1-U06-COMM.mp3",
+      "sha256": "d3b3cd47c2e18eee8ee005e4bd5e0914cdbc8ab170b07609ae5666d33ac59835",
+      "seconds": 36.62,
+      "measured_seconds": 36.624
+    },
+    {
+      "id": "old-d04",
+      "path": "audio/A1-U06-D04.mp3",
+      "sha256": "061e7c3e2207fec51b287b0dafaffda2025be63f1dc86dcbeafbd094521b3588",
+      "seconds": 18.26,
+      "measured_seconds": 18.264
+    }
+  ],
+  "content_sha256": "6ac829aea2d2cd6b103e2cac802dd78f6cba00dec594513758f32800c3fc3863",
+  "document_sha256": "82dedac6e234e7cd236860406ce073071db3203568560bfa83f00641904441e8",
+  "artifact_sha256": "ecd9d0b67738ac5b619b075d241f081f6742848d381284434e9e4cafb158486d",
+  "normalized_rows": 194,
+  "baseline_rows_unchanged": 1470,
+  "local_checks": [
+    "All pinned repository source blob SHAs verified",
+    "Actual locked normalizeReference validates authored schema v2",
+    "Stable authored option IDs, frozen mappings and actual assessment correct keys",
+    "Initialize real local D1 base and additive migrations",
+    "All prescribed original audio paths, transcripts, duration metadata and real SHA-256 bytes match",
+    "Real authored draft staged by current fenced author attempt",
+    "Invalid final linkage rolls back all normalized inserts atomically",
+    "Normalized draft content and immutable linkage inserted atomically",
+    "Independent D1 query reconstruction exactly equals authored document",
+    "Actual pinned Brand Guard executes successfully",
+    "Original repository static build runs in isolated fixture mode",
+    "Three localized pages generated, noindex retained, exact content model from D1",
+    "Unexecuted full release gates remain pending; preview approval fails closed",
+    "Persisted draft and normalized version survive workerd restart",
+    "All 1,470 original rows, production catalog and held A1-05 untouched"
+  ],
+  "local_check_count": 15,
+  "generated": [
+    {
+      "locale": "tr",
+      "path": "almanca/a1/unite-06-meslekler-ve-calisma-hayati/index.html",
+      "sha256": "636fb72f9edc848a3026575c61a9c047e8928bbd049de09666e928870892aff4"
+    },
+    {
+      "locale": "en",
+      "path": "en/almanca/a1/unite-06-meslekler-ve-calisma-hayati/index.html",
+      "sha256": "a01a109bb101c824eb494db5bc437a31a464d5430e01842099eceebd050178e3"
+    },
+    {
+      "locale": "de",
+      "path": "de/almanca/a1/unite-06-meslekler-ve-calisma-hayati/index.html",
+      "sha256": "5d25c18b72c9e35a69009227153aaad74c5b3cef4df939a20f42b5b82dfc0da6"
+    }
+  ],
+  "brand_guard": "PASS locked BRAND-IDENTITY.md 5c176fcbafec266e7a1d31312dcddea6b77fadb8\nPASS locked BRAND-PRODUCTION-GUARD.md 678af97aa31b7f42b84d3cdba2948c70d35ade6a\nPASS locked AGENTS.md 7cd94ebe3ec124fc23d37a868adbbd5221537884\nPASS locked .github/copilot-instructions.md 35b8fbefb618975945b6cb0ca946c0cf0606cdb6\nPASS locked assets/brand/almanya-pusulasi-logo.png ad998019449bf77682eb5eca32a0ad8680c3d4f5\nPASS locked assets/brand/almanya-pusulasi-logo-256.png 9c4a4788a718ed61025049c8f258dc85c5e70659\nPASS locked assets/brand/almanya-pusulasi-logo-64.png a1a27141e242dd455de51544856e022512553080\nPASS locked scripts/generate-social-preview.py 77a35d85516660b7041623d8eb02cf62528027de\nPASS locked scripts/render-social-card.py cd5540b1906abfd37760e57a856e742395228127\nBrand Guard validated: canonical assets, AI-production policy, renderer and deploy gates are intact.",
+  "fixture_build": "Generated 12 static localized pilot pages.",
+  "candidate_browser": {
+    "status": "blocked",
+    "scope": "candidate browser checks not executed: local Chromium executable unavailable",
+    "checks": 0
+  },
+  "quality_gates": [
+    {
+      "id": "assessment_storage_ids",
+      "result": "pending"
+    },
+    {
+      "id": "audio_integrity",
+      "result": "pass"
+    },
+    {
+      "id": "build",
+      "result": "pending"
+    },
+    {
+      "id": "chrome_fold_browser",
+      "result": "pending"
+    },
+    {
+      "id": "curriculum_cefr",
+      "result": "pending"
+    },
+    {
+      "id": "d32_accessibility",
+      "result": "pending"
+    },
+    {
+      "id": "instructional_quality",
+      "result": "pending"
+    },
+    {
+      "id": "pronunciation",
+      "result": "pending"
+    },
+    {
+      "id": "qa_v17",
+      "result": "pending"
+    },
+    {
+      "id": "reviewable_pr_evidence",
+      "result": "pending"
+    },
+    {
+      "id": "routes_noindex",
+      "result": "pending"
+    },
+    {
+      "id": "schema_tr_en_de",
+      "result": "pass"
+    },
+    {
+      "id": "site_quality_audit",
+      "result": "pending"
+    },
+    {
+      "id": "validate_academy_demo",
+      "result": "pending"
+    },
+    {
+      "id": "validate_brand_lock",
+      "result": "pass"
+    },
+    {
+      "id": "verify",
+      "result": "pending"
+    }
+  ],
+  "approved": false,
+  "publication_rows": 0,
+  "limitations": [
+    "Only local D1; no remote Cloudflare access",
+    "Authoring in this chat is not an autonomous AI generation service",
+    "Draft ingestion currently requires existing planned catalog slot; A2/B1/B2 slot materialization not yet connected",
+    "Fixture build and candidate-only browser tests are not the full repository build/verify/browser suite",
+    "Actual full CI site audit, independent pedagogical and pronunciation review, owner approval and production deployment not executed"
+  ]
+}

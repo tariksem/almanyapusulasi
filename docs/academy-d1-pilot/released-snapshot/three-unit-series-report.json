@@ -1,0 +1,52 @@
+{
+  "status": "pass",
+  "scope": "single persistent local D1, explicit authored drafts, no QA gate evidence or publication",
+  "checks": [
+    "All explicit documents pass pinned schema and assessment, titles and five original audio references and byte digests",
+    "Initialize baseline, workflow, ingestion and 42 future slots",
+    "Explicit documents are authored, staged, atomically normalized and reconstructed in the SAME database",
+    "Replaying identical documents creates no jobs, drafts or versions",
+    "All draft documents and independent normalized reconstructions survive workerd restart",
+    "Original 1,470 rows unchanged; new slots and draft row totals exact; FK integrity intact",
+    "No candidates, quality gate evidence, preview approvals or production rows; all new units remain planned"
+  ],
+  "units": [
+    {
+      "unit_id": "A1-06",
+      "version_id": "A1-06:6ac829aea2d2cd6b103e2cac802dd78f6cba00dec594513758f32800c3fc3863",
+      "document_sha256": "82dedac6e234e7cd236860406ce073071db3203568560bfa83f00641904441e8",
+      "content_sha256": "6ac829aea2d2cd6b103e2cac802dd78f6cba00dec594513758f32800c3fc3863",
+      "draft_seq": 1,
+      "normalized_rows": 194,
+      "replay": false
+    },
+    {
+      "unit_id": "A2-01",
+      "version_id": "A2-01:c75d19ee50dd536b684f0e84a5403416e215fbcf485970500f19fadae9393156",
+      "document_sha256": "4fb4d4f973f1ec23b75bb76996e0eedd0e1547a6f22fa47ca5ab8a5043d8e486",
+      "content_sha256": "c75d19ee50dd536b684f0e84a5403416e215fbcf485970500f19fadae9393156",
+      "draft_seq": 2,
+      "normalized_rows": 169,
+      "replay": false
+    },
+    {
+      "unit_id": "A1-07",
+      "version_id": "A1-07:38996545f9abe089798310e76f0dcc03f90d5aa671f2c446eb44bd380f481154",
+      "document_sha256": "fc4173a0e060713ced74e707bd8d44e469575a39dc6c565fad11b4bac4ef69d2",
+      "content_sha256": "38996545f9abe089798310e76f0dcc03f90d5aa671f2c446eb44bd380f481154",
+      "draft_seq": 3,
+      "normalized_rows": 199,
+      "replay": false
+    }
+  ],
+  "total_normalized_rows": 562,
+  "baseline_rows_unchanged": 1470,
+  "reserved_slots": 42,
+  "check_count": 7,
+  "limitations": [
+    "Local D1 only",
+    "Explicit authored JSON inputs; no autonomous author generator",
+    "No candidate builds in this series runner or full quality release approval",
+    "No user data, deployment or schedule"
+  ]
+}

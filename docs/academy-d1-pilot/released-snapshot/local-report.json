@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "scope": "local Miniflare D1 only, immutable release snapshot",
+  "commit": "81e45e108a98be42c7bb390916332177ae232aed",
+  "checks": [
+    "Every normalized table row and each Schema v2 document exactly match the pinned source.",
+    "Workflow data initialized; no job, draft, fake QA or publication rows.",
+    "Persisted exact data survives workerd restart; foreign keys clean."
+  ],
+  "table_counts": {
+    "programs": 1,
+    "levels": 4,
+    "units": 54,
+    "content_versions": 13,
+    "lessons": 66,
+    "learning_blocks": 202,
+    "vocabulary": 706,
+    "grammar_topics": 44,
+    "media_assets": 70,
+    "pronunciations": 760,
+    "projects": 13,
+    "assessments": 13,
+    "reviews": 39,
+    "exercises": 841,
+    "unit_steps": 118,
+    "quality_checks": 13,
+    "publications": 0,
+    "production_jobs": 0,
+    "curriculum_plan": 54,
+    "curriculum_audio_plan": 270
+  },
+  "work_plan": [
+    {
+      "disposition": "existing",
+      "n": 13
+    },
+    {
+      "disposition": "planned",
+      "n": 41
+    }
+  ]
+}

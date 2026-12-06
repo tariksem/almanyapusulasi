@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "scope": "single persistent local D1, explicit authored drafts, no QA gate evidence or publication",
+  "checks": [
+    "All explicit documents pass pinned schema and assessment, titles and five original audio references and byte digests",
+    "Initialize baseline, workflow, ingestion and 42 future slots",
+    "Explicit documents are authored, staged, atomically normalized and reconstructed in the SAME database",
+    "Replaying identical documents creates no jobs, drafts or versions",
+    "All draft documents and independent normalized reconstructions survive workerd restart",
+    "Original 1,470 rows unchanged; new slots and draft row totals exact; FK integrity intact",
+    "No candidates, quality gate evidence, preview approvals or production rows; all new units remain planned"
+  ],
+  "units": [
+    {
+      "unit_id": "A1-06",
+      "version_id": "A1-06:6ac829aea2d2cd6b103e2cac802dd78f6cba00dec594513758f32800c3fc3863",
+      "document_sha256": "82dedac6e234e7cd236860406ce073071db3203568560bfa83f00641904441e8",
+      "content_sha256": "6ac829aea2d2cd6b103e2cac802dd78f6cba00dec594513758f32800c3fc3863",
+      "draft_seq": 1,
+      "normalized_rows": 194,
+      "replay": false
+    },
+    {
+      "unit_id": "A2-01",
+      "version_id": "A2-01:b43ea691bf29a409c4cada1c6f79e1ea7b10d43254bbf5068ce1aed8ca054f30",
+      "document_sha256": "d4a99de3260b1e37dee11714bf27c0f15c4fee6f9b278732e682e46190625909",
+      "content_sha256": "b43ea691bf29a409c4cada1c6f79e1ea7b10d43254bbf5068ce1aed8ca054f30",
+      "draft_seq": 2,
+      "normalized_rows": 169,
+      "replay": false
+    }
+  ],
+  "total_normalized_rows": 363,
+  "baseline_rows_unchanged": 1470,
+  "reserved_slots": 42,
+  "check_count": 7,
+  "limitations": [
+    "Local D1 only",
+    "Explicit authored JSON inputs; no autonomous author generator",
+    "No candidate builds in this series runner or full quality release approval",
+    "No user data, deployment or schedule"
+  ]
+}
