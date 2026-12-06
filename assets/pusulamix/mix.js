@@ -1,0 +1,24 @@
+(()=>{'use strict';
+const tr=document.documentElement.lang==='tr',motion=matchMedia('(prefers-reduced-motion: reduce)');
+for(const el of document.querySelectorAll('[data-enhanced]'))el.hidden=false;
+for(const el of document.querySelectorAll('[data-slider]')){
+ const slides=[...el.querySelectorAll('[data-slide]')],dots=[...el.querySelectorAll('[data-slider-go]')],count=el.querySelector('[data-slider-count]'),pause=el.querySelector('[data-slider-pause]');
+ if(slides.length<2)continue;
+ let index=0,playing=!motion.matches,hover=false,focus=false,start=null;
+ function toggle(){pause.textContent=playing?'Ⅱ':'▶';pause.setAttribute('aria-pressed',String(!playing));pause.setAttribute('aria-label',playing?(tr?'Otomatik geçişi duraklat':'Automatischen Wechsel pausieren'):(tr?'Otomatik geçişi başlat':'Automatischen Wechsel starten'))}
+ function show(i,manual=false){index=(i+slides.length)%slides.length;slides.forEach((s,n)=>s.hidden=n!==index);dots.forEach((d,n)=>{if(n===index)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')});count.setAttribute('aria-live',manual?'polite':'off');count.textContent=(index+1)+' / '+slides.length}
+ function manual(i){playing=false;toggle();show(i,true)}
+ el.querySelector('[data-slider-prev]').addEventListener('click',()=>manual(index-1));el.querySelector('[data-slider-next]').addEventListener('click',()=>manual(index+1));
+ dots.forEach((d,i)=>d.addEventListener('click',()=>manual(i)));pause.addEventListener('click',()=>{playing=!playing;toggle()});
+ el.addEventListener('mouseenter',()=>hover=true);el.addEventListener('mouseleave',()=>hover=false);
+ el.addEventListener('focusin',()=>focus=true);el.addEventListener('focusout',e=>{if(!el.contains(e.relatedTarget))focus=false});
+ el.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();manual(index+(e.key==='ArrowRight'?1:-1))}});
+ el.addEventListener('touchstart',e=>{start=[e.changedTouches[0].clientX,e.changedTouches[0].clientY]},{passive:true});el.addEventListener('touchcancel',()=>start=null,{passive:true});
+ el.addEventListener('touchend',e=>{if(!start)return;const x=e.changedTouches[0].clientX-start[0],y=e.changedTouches[0].clientY-start[1];start=null;if(Math.abs(x)>45&&Math.abs(x)>Math.abs(y)*1.3)manual(index+(x<0?1:-1))},{passive:true});
+ motion.addEventListener?.('change',e=>{if(e.matches){playing=false;toggle()}});
+ toggle();show(0);setInterval(()=>{if(playing&&!hover&&!focus&&!document.hidden)show(index+1)},6000);
+}
+const search=document.querySelector('[data-filter-search]'),cards=[...document.querySelectorAll('[data-news-card]')],status=document.querySelector('[data-filter-status]');
+const norm=x=>x.toLocaleLowerCase(tr?'tr':'de').normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/ı/g,'i');
+if(search&&status){search.addEventListener('input',()=>{let n=0;const q=norm(search.value.trim());cards.forEach(c=>{c.hidden=!norm(c.textContent).includes(q);if(!c.hidden)n++});status.hidden=false;status.textContent=tr?n+' sonuç':n+' Treffer'})}
+})();
