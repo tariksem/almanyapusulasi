@@ -194,7 +194,8 @@
         "de": "Wohnung, Räume und Möbel"
       },
       "level": "a1",
-      "status": "planned"
+      "status": "available",
+      "json": "reference/a1-u10.json"
     },
     {
       "id": "A1-11",
