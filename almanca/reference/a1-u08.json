@@ -1,0 +1,3369 @@
+{
+  "schemaVersion": 2,
+  "id": "A1-08",
+  "title": {
+    "tr": "Günlük rutin ve zaman",
+    "en": "Daily routine and time",
+    "de": "Tagesablauf und Zeit"
+  },
+  "goal": {
+    "tr": "Günlük rutininizi zaman ifadeleri ve ayrılabilen fiillerle anlatın.",
+    "en": "Describe your daily routine with time phrases and separable verbs.",
+    "de": "Beschreiben Sie Ihren Tagesablauf mit Zeitangaben und trennbaren Verben."
+  },
+  "shortGoal": {
+    "tr": "Günlük rutininizi zaman ifadeleri ve ayrılabilen fiillerle anlatın.",
+    "en": "Describe your daily routine with time phrases and separable verbs.",
+    "de": "Beschreiben Sie Ihren Tagesablauf mit Zeitangaben und trennbaren Verben."
+  },
+  "lessons": [
+    {
+      "id": "l01",
+      "title": {
+        "tr": "Sabah rutini ve ayrılabilen fiiller",
+        "en": "Morning routine and separable verbs",
+        "de": "Morgenroutine und trennbare Verben"
+      },
+      "goal": {
+        "tr": "Öğrenin: Sabah rutini ve ayrılabilen fiiller",
+        "en": "Learn: Morning routine and separable verbs",
+        "de": "Lernziel: Morgenroutine und trennbare Verben"
+      },
+      "minutes": 30,
+      "firstWin": "Ich stehe um sieben Uhr auf.",
+      "firstWinMeaning": {
+        "tr": "Saat yedide kalkıyorum.",
+        "en": "I get up at seven.",
+        "de": "Ich stehe um 7 Uhr auf."
+      },
+      "recall": [
+        {
+          "tr": "A1-07: um acht Uhr ile bir saat söyleyin.",
+          "en": "Say a time with um acht Uhr.",
+          "de": "Nennen Sie eine Uhrzeit mit um acht Uhr."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Ayrılabilen fiilin iki parçası",
+            "en": "Two parts of a separable verb",
+            "de": "Zwei Teile eines trennbaren Verbs"
+          },
+          "goal": {
+            "tr": "Ayrılabilen fiilin iki parçası",
+            "en": "Two parts of a separable verb",
+            "de": "Zwei Teile eines trennbaren Verbs"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "aufstehen — kalkmak",
+              "en": "aufstehen — get up",
+              "de": "aufstehen"
+            },
+            {
+              "tr": "früh — erken",
+              "en": "früh — early",
+              "de": "früh"
+            },
+            {
+              "tr": "duschen — duş almak",
+              "en": "duschen — shower",
+              "de": "duschen"
+            }
+          ],
+          "example": "Deniz steht früh auf.",
+          "exampleMeaning": {
+            "tr": "Deniz erken kalkıyor.",
+            "en": "Deniz gets up early.",
+            "de": "Deniz steht früh auf."
+          },
+          "rule": {
+            "tr": "aufstehen fiilinde çekimli stehen ikinci konumda, auf sonda: ich stehe auf. Türkçedeki tek fiile karşı Almancada iki parçayı hatırlayın.",
+            "en": "With aufstehen, the conjugated verb is second and auf goes last: ich stehe auf.",
+            "de": "Bei aufstehen steht das finite Verb an zweiter Stelle, auf am Ende."
+          },
+          "exerciseIds": [
+            "l01-e01",
+            "l01-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Zamanı öne alın",
+            "en": "Put time first",
+            "de": "Zeitangabe am Anfang"
+          },
+          "goal": {
+            "tr": "Zamanı öne alın",
+            "en": "Put time first",
+            "de": "Zeitangabe am Anfang"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "danach — ondan sonra",
+              "en": "danach — after that",
+              "de": "danach"
+            },
+            {
+              "tr": "die Arbeit / die Arbeiten — iş",
+              "en": "die Arbeit / die Arbeiten — work",
+              "de": "die Arbeit / die Arbeiten"
+            },
+            {
+              "tr": "fahren — araçla gitmek",
+              "en": "fahren — travel by vehicle",
+              "de": "fahren"
+            }
+          ],
+          "example": "Um acht Uhr fahre ich zur Arbeit.",
+          "exampleMeaning": {
+            "tr": "Saat sekizde işe gidiyorum.",
+            "en": "At eight I travel to work.",
+            "de": "Um 8 Uhr fahre ich zur Arbeit."
+          },
+          "rule": {
+            "tr": "Zaman ilk konumdaysa fiil yine ikinci konumda; özne fiilden sonra gelir. Türkçenin esnek sırasını doğrudan çevirmeyin.",
+            "en": "If time comes first, the verb remains second and the subject follows it.",
+            "de": "Steht die Zeitangabe zuerst, folgt das Verb, dann das Subjekt."
+          },
+          "exerciseIds": [
+            "l01-e03",
+            "l01-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Sabah rutini ve ayrılabilen fiiller",
+            "en": "Learn: Morning routine and separable verbs",
+            "de": "Lernziel: Morgenroutine und trennbare Verben"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "frühstücken — kahvaltı etmek",
+              "en": "frühstücken — have breakfast",
+              "de": "frühstücken"
+            },
+            {
+              "tr": "das Buch / die Bücher — kitap",
+              "en": "das Buch / die Bücher — book",
+              "de": "das Buch / die Bücher"
+            },
+            {
+              "tr": "schlafen — uyumak",
+              "en": "schlafen — sleep",
+              "de": "schlafen"
+            }
+          ],
+          "example": "Deniz steht um sieben Uhr auf.",
+          "exampleMeaning": {
+            "tr": "Deniz saat yedide kalkıyor.",
+            "en": "Deniz gets up at seven.",
+            "de": "Deniz steht um 7 Uhr auf."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l01-e05",
+            "l01-e06",
+            "l01-e07"
+          ],
+          "audioIds": [
+            "old-d01"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Deniz steht früh auf.",
+          "Um acht Uhr fahre ich zur Arbeit."
+        ],
+        [
+          "Ich stehe um sieben Uhr auf.",
+          "Deniz steht um sieben Uhr auf."
+        ]
+      ],
+      "explanation": {
+        "tr": "aufstehen fiilinde çekimli stehen ikinci konumda, auf sonda: ich stehe auf. Türkçedeki tek fiile karşı Almancada iki parçayı hatırlayın.",
+        "en": "With aufstehen, the conjugated verb is second and auf goes last: ich stehe auf.",
+        "de": "Bei aufstehen steht das finite Verb an zweiter Stelle, auf am Ende."
+      },
+      "why": {
+        "tr": "Zaman ilk konumdaysa fiil yine ikinci konumda; özne fiilden sonra gelir. Türkçenin esnek sırasını doğrudan çevirmeyin.",
+        "en": "If time comes first, the verb remains second and the subject follows it.",
+        "de": "Steht die Zeitangabe zuerst, folgt das Verb, dann das Subjekt."
+      },
+      "pitfalls": {
+        "tr": "Ich aufstehe ✗; Ich stehe auf ✓.",
+        "en": "Separate auf in a main clause.",
+        "de": "Im Hauptsatz auf abtrennen."
+      },
+      "culture": {
+        "tr": "Herkesin mesai saati farklı olabilir.",
+        "en": "Work schedules vary.",
+        "de": "Arbeitszeiten sind unterschiedlich."
+      },
+      "pronunciation": {
+        "words": [
+          "steht",
+          "frühstückt",
+          "schlafen"
+        ],
+        "audio": "old-d01",
+        "note": {
+          "tr": "sch = ş; steht başındaki st = şt.",
+          "en": "sch sounds like sh; initial st in steht sounds like sht.",
+          "de": "sch klingt [ʃ], st am Anfang von steht [ʃt]."
+        }
+      },
+      "vocab": [
+        {
+          "de": "aufstehen",
+          "tr": "kalkmak",
+          "en": "get up"
+        },
+        {
+          "de": "früh",
+          "tr": "erken",
+          "en": "early"
+        },
+        {
+          "de": "duschen",
+          "tr": "duş almak",
+          "en": "shower"
+        },
+        {
+          "de": "danach",
+          "tr": "ondan sonra",
+          "en": "after that"
+        },
+        {
+          "de": "die Arbeit / die Arbeiten",
+          "tr": "iş",
+          "en": "work"
+        },
+        {
+          "de": "fahren",
+          "tr": "araçla gitmek",
+          "en": "travel by vehicle"
+        },
+        {
+          "de": "frühstücken",
+          "tr": "kahvaltı etmek",
+          "en": "have breakfast"
+        },
+        {
+          "de": "das Buch / die Bücher",
+          "tr": "kitap",
+          "en": "book"
+        },
+        {
+          "de": "schlafen",
+          "tr": "uyumak",
+          "en": "sleep"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l01-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … um sechs Uhr auf.",
+            "en": "Complete: Ich … um sechs Uhr auf.",
+            "de": "Ergänzen Sie: Ich … um sechs Uhr auf."
+          },
+          "answer": [
+            "stehe"
+          ],
+          "feedback": {
+            "tr": "ich ile stehe gelir, auf sonda kalır.",
+            "en": "With ich use stehe; auf stays at the end.",
+            "de": "Zu ich gehört stehe, auf bleibt am Ende."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l01-e02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Deniz erken kalkıyor.",
+            "en": "Build the sentence: Deniz gets up early.",
+            "de": "Bilden Sie den Satz: Deniz steht früh auf."
+          },
+          "answer": "Deniz steht früh auf.",
+          "feedback": {
+            "tr": "Çekimli steht Deniz’den sonra; auf en sonda.",
+            "en": "steht follows Deniz; auf is last.",
+            "de": "steht folgt auf Deniz, auf steht zuletzt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "auf.",
+            "früh",
+            "steht",
+            "Deniz"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l01-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Saat sekizde işe gidiyorum.",
+            "en": "Build the sentence: At eight I go to work.",
+            "de": "Bilden Sie den Satz: Um acht Uhr fahre ich zur Arbeit."
+          },
+          "answer": "Um acht Uhr fahre ich zur Arbeit.",
+          "feedback": {
+            "tr": "Um acht Uhr birinci konum; fahre ikinci.",
+            "en": "The time phrase occupies position one; fahre is second.",
+            "de": "Um acht Uhr ist die erste Position, fahre die zweite."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "zur Arbeit.",
+            "fahre",
+            "Um acht Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l01-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Danach … sie. (duschen)",
+            "en": "Complete: Danach … sie. (duschen)",
+            "de": "Ergänzen Sie: Danach … sie. (duschen)"
+          },
+          "answer": [
+            "duscht"
+          ],
+          "feedback": {
+            "tr": "sie üçüncü tekil: duscht.",
+            "en": "Third person singular: duscht.",
+            "de": "Dritte Person Singular: duscht."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l01-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Deniz saat kaçta kalkıyor?",
+            "en": "When does Deniz get up?",
+            "de": "Wann steht Deniz auf?"
+          },
+          "answer": "um sieben Uhr",
+          "feedback": {
+            "tr": "Saat yedi, um sieben Uhr olarak duyulur.",
+            "en": "The recording says um sieben Uhr.",
+            "de": "Der Hörtext nennt um sieben Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "um sechs Uhr",
+            "um sieben Uhr",
+            "um acht Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "İşe nasıl gidiyor?",
+            "en": "How does she travel to work?",
+            "de": "Wie fährt sie zur Arbeit?"
+          },
+          "answer": "mit dem Bus",
+          "feedback": {
+            "tr": "Metinde otobüs, mit dem Bus.",
+            "en": "The text says mit dem Bus.",
+            "de": "Im Text steht mit dem Bus."
+          },
+          "errorTag": "listening",
+          "options": [
+            "mit dem Auto",
+            "mit dem Fahrrad",
+            "mit dem Bus"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "l01-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Akşam ne yapıyor?",
+            "en": "What does she do in the evening?",
+            "de": "Was macht sie am Abend?"
+          },
+          "answer": "Sie liest ein Buch.",
+          "feedback": {
+            "tr": "Am Abend liest sie ein Buch cümlesi akşamı anlatır.",
+            "en": "Am Abend liest sie ein Buch describes her evening.",
+            "de": "Am Abend liest sie ein Buch beschreibt den Abend."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Sie liest ein Buch.",
+            "Sie kauft Brot.",
+            "Sie fährt zur Arbeit."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        }
+      ],
+      "audio": [
+        "old-d01"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal sabahınız hakkında üç cümle yazın; birinde aufstehen, birinde zaman başta olsun.",
+        "en": "Write three fictional morning sentences including aufstehen and a time-first sentence.",
+        "de": "Schreiben Sie drei erfundene Morgensätze, einmal mit aufstehen und einmal mit Zeitangabe zuerst."
+      }
+    },
+    {
+      "id": "l02",
+      "title": {
+        "tr": "Hafta sonu ve sıklık",
+        "en": "Weekends and frequency",
+        "de": "Wochenende und Häufigkeit"
+      },
+      "goal": {
+        "tr": "Öğrenin: Hafta sonu ve sıklık",
+        "en": "Learn: Weekends and frequency",
+        "de": "Lernziel: Wochenende und Häufigkeit"
+      },
+      "minutes": 30,
+      "firstWin": "Am Sonntag schlafe ich länger.",
+      "firstWinMeaning": {
+        "tr": "Pazar günü daha uzun uyuyorum.",
+        "en": "On Sunday I sleep longer.",
+        "de": "Sonntags schlafe ich länger."
+      },
+      "recall": [
+        {
+          "tr": "Bir sabah cümlesini zaman başta olacak şekilde kurun.",
+          "en": "Start a morning sentence with the time.",
+          "de": "Beginnen Sie einen Morgensatz mit der Zeitangabe."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Çekim: schlafen ve kaufen",
+            "en": "Conjugating schlafen and kaufen",
+            "de": "Schlafen und kaufen konjugieren"
+          },
+          "goal": {
+            "tr": "Çekim: schlafen ve kaufen",
+            "en": "Conjugating schlafen and kaufen",
+            "de": "Schlafen und kaufen konjugieren"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "länger — daha uzun",
+              "en": "länger — longer",
+              "de": "länger"
+            },
+            {
+              "tr": "kaufen — satın almak",
+              "en": "kaufen — buy",
+              "de": "kaufen"
+            },
+            {
+              "tr": "das Brötchen / die Brötchen — küçük ekmek",
+              "en": "das Brötchen / die Brötchen — bread roll",
+              "de": "das Brötchen / die Brötchen"
+            }
+          ],
+          "example": "Paul schläft länger.",
+          "exampleMeaning": {
+            "tr": "Paul daha uzun uyuyor.",
+            "en": "Paul sleeps longer.",
+            "de": "Paul schläft länger."
+          },
+          "rule": {
+            "tr": "schlafen: ich schlafe, du schläfst, er schläft; kaufen düzenlidir: ich kaufe, er kauft.",
+            "en": "schlafen changes a to ä with du and er; kaufen is regular.",
+            "de": "schlafen hat bei du und er einen Vokalwechsel, kaufen ist regelmäßig."
+          },
+          "exerciseIds": [
+            "l02-e01",
+            "l02-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Olumsuzluk ve zaman",
+            "en": "Negation and time",
+            "de": "Verneinung und Zeit"
+          },
+          "goal": {
+            "tr": "Olumsuzluk ve zaman",
+            "en": "Negation and time",
+            "de": "Verneinung und Zeit"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "am Sonntag — pazar günü",
+              "en": "am Sonntag — on Sunday",
+              "de": "am Sonntag"
+            },
+            {
+              "tr": "abends — akşamları",
+              "en": "abends — in the evenings",
+              "de": "abends"
+            },
+            {
+              "tr": "zusammen — birlikte",
+              "en": "zusammen — together",
+              "de": "zusammen"
+            }
+          ],
+          "example": "Paul arbeitet am Sonntag nicht.",
+          "exampleMeaning": {
+            "tr": "Paul pazar çalışmıyor.",
+            "en": "Paul does not work on Sunday.",
+            "de": "Paul arbeitet sonntags nicht."
+          },
+          "rule": {
+            "tr": "am + gün, abends akşamları; nicht fiili olumsuzlayabilir. Türkçedeki -me ekinin karşılığı burada ayrı sözcüktür.",
+            "en": "Use am with days, abends for evenings; nicht can negate an action.",
+            "de": "am steht bei Wochentagen, abends bezeichnet den Abend; nicht verneint die Handlung."
+          },
+          "exerciseIds": [
+            "l02-e03",
+            "l02-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Hafta sonu ve sıklık",
+            "en": "Learn: Weekends and frequency",
+            "de": "Lernziel: Wochenende und Häufigkeit"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Sohn / die Söhne — oğul",
+              "en": "der Sohn / die Söhne — son",
+              "de": "der Sohn / die Söhne"
+            },
+            {
+              "tr": "der Park / die Parks — park",
+              "en": "der Park / die Parks — park",
+              "de": "der Park / die Parks"
+            },
+            {
+              "tr": "kochen — yemek pişirmek",
+              "en": "kochen — cook",
+              "de": "kochen"
+            }
+          ],
+          "example": "Am Nachmittag geht die Familie in den Park.",
+          "exampleMeaning": {
+            "tr": "Öğleden sonra aile parka gidiyor.",
+            "en": "In the afternoon the family goes to the park.",
+            "de": "Die Familie geht nachmittags in den Park."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l02-e05",
+            "l02-e06",
+            "l02-e07"
+          ],
+          "audioIds": [
+            "old-d02"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Paul schläft länger.",
+          "Paul arbeitet am Sonntag nicht."
+        ],
+        [
+          "Am Sonntag schlafe ich länger.",
+          "Am Nachmittag geht die Familie in den Park."
+        ]
+      ],
+      "explanation": {
+        "tr": "schlafen: ich schlafe, du schläfst, er schläft; kaufen düzenlidir: ich kaufe, er kauft.",
+        "en": "schlafen changes a to ä with du and er; kaufen is regular.",
+        "de": "schlafen hat bei du und er einen Vokalwechsel, kaufen ist regelmäßig."
+      },
+      "why": {
+        "tr": "am + gün, abends akşamları; nicht fiili olumsuzlayabilir. Türkçedeki -me ekinin karşılığı burada ayrı sözcüktür.",
+        "en": "Use am with days, abends for evenings; nicht can negate an action.",
+        "de": "am steht bei Wochentagen, abends bezeichnet den Abend; nicht verneint die Handlung."
+      },
+      "pitfalls": {
+        "tr": "Er schlaft yerine Er schläft.",
+        "en": "Use schläft, not schlaft.",
+        "de": "Er schläft, nicht schlaft."
+      },
+      "culture": {
+        "tr": "Pazar günü bazı işletmeler kapalı olabilir; kişisel rutinler değişir.",
+        "en": "Some businesses may be closed Sundays; routines vary.",
+        "de": "Sonntags können Geschäfte geschlossen sein; Gewohnheiten variieren."
+      },
+      "pronunciation": {
+        "words": [
+          "schläft",
+          "Brötchen",
+          "zusammen"
+        ],
+        "audio": "old-d02",
+        "note": {
+          "tr": "schläft içinde ä uzun e’ye yaklaşır; Brötchen ch₁.",
+          "en": "schläft has a long ä; Brötchen has the front ch sound.",
+          "de": "schläft hat langes ä, Brötchen den Ich-Laut."
+        }
+      },
+      "vocab": [
+        {
+          "de": "länger",
+          "tr": "daha uzun",
+          "en": "longer"
+        },
+        {
+          "de": "kaufen",
+          "tr": "satın almak",
+          "en": "buy"
+        },
+        {
+          "de": "das Brötchen / die Brötchen",
+          "tr": "küçük ekmek",
+          "en": "bread roll"
+        },
+        {
+          "de": "am Sonntag",
+          "tr": "pazar günü",
+          "en": "on Sunday"
+        },
+        {
+          "de": "abends",
+          "tr": "akşamları",
+          "en": "in the evenings"
+        },
+        {
+          "de": "zusammen",
+          "tr": "birlikte",
+          "en": "together"
+        },
+        {
+          "de": "der Sohn / die Söhne",
+          "tr": "oğul",
+          "en": "son"
+        },
+        {
+          "de": "der Park / die Parks",
+          "tr": "park",
+          "en": "park"
+        },
+        {
+          "de": "kochen",
+          "tr": "yemek pişirmek",
+          "en": "cook"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l02-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Paul … länger. (schlafen)",
+            "en": "Complete: Paul … länger. (schlafen)",
+            "de": "Ergänzen Sie: Paul … länger. (schlafen)"
+          },
+          "answer": [
+            "schläft"
+          ],
+          "feedback": {
+            "tr": "er/sie schläft biçiminde ä kullanılır.",
+            "en": "Use schläft with er/sie.",
+            "de": "Bei er/sie steht schläft."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l02-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … Brötchen. (kaufen)",
+            "en": "Complete: Ich … Brötchen. (kaufen)",
+            "de": "Ergänzen Sie: Ich … Brötchen. (kaufen)"
+          },
+          "answer": [
+            "kaufe"
+          ],
+          "feedback": {
+            "tr": "ich fiil eki -e.",
+            "en": "ich takes -e.",
+            "de": "Bei ich: Endung -e."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l02-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Pazar çalışmıyorum hangisi?",
+            "en": "Which means I do not work on Sunday?",
+            "de": "Welcher Satz verneint die Sonntagsarbeit?"
+          },
+          "answer": "Ich arbeite am Sonntag nicht.",
+          "feedback": {
+            "tr": "nicht eylemi olumsuzlar; am Sonntag gün belirtir.",
+            "en": "nicht negates the action; am Sonntag is the day.",
+            "de": "nicht verneint die Handlung; am Sonntag ist die Zeit."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Ich arbeite am Sonntag nicht.",
+            "Ich arbeite kein Sonntag.",
+            "Ich nicht arbeite Sonntag."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l02-e04",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Akşamları birlikte yemek pişiriyoruz.",
+            "en": "Build the sentence: We cook together in the evenings.",
+            "de": "Bilden Sie den Satz: Abends kochen wir zusammen."
+          },
+          "answer": "Abends kochen wir zusammen.",
+          "feedback": {
+            "tr": "Abends ilk konum, kochen ikinci, wir sonra.",
+            "en": "Abends comes first; kochen second, then wir.",
+            "de": "Abends zuerst, kochen an zweiter Stelle, dann wir."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "wir",
+            "zusammen.",
+            "Abends",
+            "kochen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l02-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Paul hangi gün çalışmıyor?",
+            "en": "Which day does Paul not work?",
+            "de": "An welchem Tag arbeitet Paul nicht?"
+          },
+          "answer": "Sonntag",
+          "feedback": {
+            "tr": "Paul arbeitet nicht am Sonntag denir.",
+            "en": "The recording says Paul does not work Sunday.",
+            "de": "Paul arbeitet nicht am Sonntag."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Samstag",
+            "Sonntag",
+            "Montag"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kiminle kahvaltı ediyor?",
+            "en": "Who has breakfast with him?",
+            "de": "Mit wem frühstückt er?"
+          },
+          "answer": "mit seinem Sohn",
+          "feedback": {
+            "tr": "Metinde mit seinem Sohn geçer.",
+            "en": "The text says mit seinem Sohn.",
+            "de": "Im Text steht mit seinem Sohn."
+          },
+          "errorTag": "listening",
+          "options": [
+            "mit seinem Sohn",
+            "mit seinem Bruder",
+            "mit seiner Mutter"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "l02-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Aile öğleden sonra nereye gidiyor?",
+            "en": "Where does the family go in the afternoon?",
+            "de": "Wohin geht die Familie am Nachmittag?"
+          },
+          "answer": "in den Park",
+          "feedback": {
+            "tr": "in den Park hedefi bildirir.",
+            "en": "in den Park is the destination.",
+            "de": "in den Park nennt das Ziel."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ins Kino",
+            "in den Park",
+            "zum Bahnhof"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        }
+      ],
+      "audio": [
+        "old-d02"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal pazar gününüzü üç cümleyle anlatın; bir olumsuz cümle ekleyin.",
+        "en": "Describe a fictional Sunday in three sentences including a negative.",
+        "de": "Beschreiben Sie einen erfundenen Sonntag in drei Sätzen, einen davon verneint."
+      }
+    },
+    {
+      "id": "l03",
+      "title": {
+        "tr": "İş günü: anfangen ve abholen",
+        "en": "Workday: anfangen and abholen",
+        "de": "Arbeitstag: anfangen und abholen"
+      },
+      "goal": {
+        "tr": "Öğrenin: İş günü: anfangen ve abholen",
+        "en": "Learn: Workday: anfangen and abholen",
+        "de": "Lernziel: Arbeitstag: anfangen und abholen"
+      },
+      "minutes": 30,
+      "firstWin": "Ich fange um neun Uhr an.",
+      "firstWinMeaning": {
+        "tr": "Saat dokuzda başlıyorum.",
+        "en": "I start at nine.",
+        "de": "Ich beginne um neun Uhr."
+      },
+      "recall": [
+        {
+          "tr": "Pazar günü ne yaptığınızı anlatan bir cümle kurun.",
+          "en": "Make one sentence about Sunday.",
+          "de": "Bilden Sie einen Satz über Sonntag."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Başlama ve bitirme",
+            "en": "Starting and finishing",
+            "de": "Anfang und Ende"
+          },
+          "goal": {
+            "tr": "Başlama ve bitirme",
+            "en": "Starting and finishing",
+            "de": "Anfang und Ende"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "anfangen — başlamak",
+              "en": "anfangen — start",
+              "de": "anfangen"
+            },
+            {
+              "tr": "aufhören — bitirmek",
+              "en": "aufhören — stop",
+              "de": "aufhören"
+            },
+            {
+              "tr": "die Pause / die Pausen — mola",
+              "en": "die Pause / die Pausen — break",
+              "de": "die Pause / die Pausen"
+            }
+          ],
+          "example": "Sie fängt um neun Uhr an.",
+          "exampleMeaning": {
+            "tr": "Saat dokuzda başlıyor.",
+            "en": "She starts at nine.",
+            "de": "Sie beginnt um neun Uhr."
+          },
+          "rule": {
+            "tr": "anfangen ayrılır ve üçüncü tekilde fängt olur; aufhören: ich höre auf.",
+            "en": "anfangen separates and becomes fängt in third person; aufhören becomes ich höre auf.",
+            "de": "anfangen ist trennbar: sie fängt an; aufhören: ich höre auf."
+          },
+          "exerciseIds": [
+            "l03-e01",
+            "l03-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Nach ve günlük işler",
+            "en": "Nach and daily tasks",
+            "de": "Nach und Alltagstätigkeiten"
+          },
+          "goal": {
+            "tr": "Nach ve günlük işler",
+            "en": "Nach and daily tasks",
+            "de": "Nach und Alltagstätigkeiten"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "abholen — gidip almak",
+              "en": "abholen — pick up",
+              "de": "abholen"
+            },
+            {
+              "tr": "nach der Arbeit — işten sonra",
+              "en": "nach der Arbeit — after work",
+              "de": "nach der Arbeit"
+            },
+            {
+              "tr": "die Tochter / die Töchter — kız evlat",
+              "en": "die Tochter / die Töchter — daughter",
+              "de": "die Tochter / die Töchter"
+            }
+          ],
+          "example": "Nach der Arbeit hole ich meine Tochter ab.",
+          "exampleMeaning": {
+            "tr": "İşten sonra kızımı almaya gidiyorum.",
+            "en": "After work I pick up my daughter.",
+            "de": "Nach der Arbeit hole ich meine Tochter ab."
+          },
+          "rule": {
+            "tr": "nach der Arbeit sabit zaman kalıbı; abholen ayrılır. nach Türkçedeki -den sonra anlamına gelir.",
+            "en": "nach der Arbeit is a time phrase; abholen separates.",
+            "de": "nach der Arbeit ist eine Zeitangabe; abholen ist trennbar."
+          },
+          "exerciseIds": [
+            "l03-e03",
+            "l03-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: İş günü: anfangen ve abholen",
+            "en": "Learn: Workday: anfangen and abholen",
+            "de": "Lernziel: Arbeitstag: anfangen und abholen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Tagesablauf / die Tagesabläufe — günlük akış",
+              "en": "der Tagesablauf / die Tagesabläufe — daily routine",
+              "de": "der Tagesablauf / die Tagesabläufe"
+            },
+            {
+              "tr": "zwölf — on iki",
+              "en": "zwölf — twelve",
+              "de": "zwölf"
+            },
+            {
+              "tr": "der Sport — spor",
+              "en": "der Sport — sport",
+              "de": "der Sport"
+            }
+          ],
+          "example": "Um zwölf Uhr macht sie eine Pause.",
+          "exampleMeaning": {
+            "tr": "Saat on ikide mola veriyor.",
+            "en": "At twelve she takes a break.",
+            "de": "Um 12 Uhr macht sie Pause."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l03-e05",
+            "l03-e06",
+            "l03-e07"
+          ],
+          "audioIds": [
+            "old-d03"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Sie fängt um neun Uhr an.",
+          "Nach der Arbeit hole ich meine Tochter ab."
+        ],
+        [
+          "Ich fange um neun Uhr an.",
+          "Um zwölf Uhr macht sie eine Pause."
+        ]
+      ],
+      "explanation": {
+        "tr": "anfangen ayrılır ve üçüncü tekilde fängt olur; aufhören: ich höre auf.",
+        "en": "anfangen separates and becomes fängt in third person; aufhören becomes ich höre auf.",
+        "de": "anfangen ist trennbar: sie fängt an; aufhören: ich höre auf."
+      },
+      "why": {
+        "tr": "nach der Arbeit sabit zaman kalıbı; abholen ayrılır. nach Türkçedeki -den sonra anlamına gelir.",
+        "en": "nach der Arbeit is a time phrase; abholen separates.",
+        "de": "nach der Arbeit ist eine Zeitangabe; abholen ist trennbar."
+      },
+      "pitfalls": {
+        "tr": "Sie anfängt ✗; Sie fängt an ✓.",
+        "en": "Split the verb in a main clause.",
+        "de": "Im Hauptsatz das Verb trennen."
+      },
+      "culture": {
+        "tr": "İş günü planı kişiye göre farklıdır.",
+        "en": "Workday plans differ.",
+        "de": "Tagespläne unterscheiden sich."
+      },
+      "pronunciation": {
+        "words": [
+          "fängt",
+          "Pause",
+          "Tochter"
+        ],
+        "audio": "old-d03",
+        "note": {
+          "tr": "Tochter içinde art damak ch₂, Pause içinde au vardır.",
+          "en": "Tochter has the back ch sound, Pause contains au.",
+          "de": "Tochter enthält den Ach-Laut, Pause den Diphthong au."
+        }
+      },
+      "vocab": [
+        {
+          "de": "anfangen",
+          "tr": "başlamak",
+          "en": "start"
+        },
+        {
+          "de": "aufhören",
+          "tr": "bitirmek",
+          "en": "stop"
+        },
+        {
+          "de": "die Pause / die Pausen",
+          "tr": "mola",
+          "en": "break"
+        },
+        {
+          "de": "abholen",
+          "tr": "gidip almak",
+          "en": "pick up"
+        },
+        {
+          "de": "nach der Arbeit",
+          "tr": "işten sonra",
+          "en": "after work"
+        },
+        {
+          "de": "die Tochter / die Töchter",
+          "tr": "kız evlat",
+          "en": "daughter"
+        },
+        {
+          "de": "der Tagesablauf / die Tagesabläufe",
+          "tr": "günlük akış",
+          "en": "daily routine"
+        },
+        {
+          "de": "zwölf",
+          "tr": "on iki",
+          "en": "twelve"
+        },
+        {
+          "de": "der Sport",
+          "tr": "spor",
+          "en": "sport"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l03-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Sie … um neun Uhr an.",
+            "en": "Complete: Sie … um neun Uhr an.",
+            "de": "Ergänzen Sie: Sie … um neun Uhr an."
+          },
+          "answer": [
+            "fängt"
+          ],
+          "feedback": {
+            "tr": "sie için fängt; an cümle sonunda.",
+            "en": "Use fängt with sie, an at the end.",
+            "de": "Zu sie gehört fängt, an am Ende."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Saat beşte bitiriyorum.",
+            "en": "Build the sentence: I stop at five.",
+            "de": "Bilden Sie den Satz: Ich höre um fünf Uhr auf."
+          },
+          "answer": "Ich höre um fünf Uhr auf.",
+          "feedback": {
+            "tr": "aufhören ayrılır: höre … auf.",
+            "en": "aufhören separates into höre … auf.",
+            "de": "aufhören wird getrennt: höre … auf."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "auf.",
+            "höre",
+            "Ich",
+            "um fünf Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l03-e03",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: İşten sonra kızımı alıyorum.",
+            "en": "Build the sentence: After work I pick up my daughter.",
+            "de": "Bilden Sie den Satz: Nach der Arbeit hole ich meine Tochter ab."
+          },
+          "answer": "Nach der Arbeit hole ich meine Tochter ab.",
+          "feedback": {
+            "tr": "Zaman başta ise hole ikinci; ab sonda.",
+            "en": "Time first, hole second, ab last.",
+            "de": "Zeitangabe zuerst, hole danach, ab zuletzt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "hole",
+            "meine Tochter",
+            "ab.",
+            "Nach der Arbeit"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "l03-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Um zwölf Uhr … ich eine Pause. (machen)",
+            "en": "Complete: Um zwölf Uhr … ich eine Pause. (machen)",
+            "de": "Ergänzen Sie: Um zwölf Uhr … ich eine Pause. (machen)"
+          },
+          "answer": [
+            "mache"
+          ],
+          "feedback": {
+            "tr": "Pause machen = mola vermek; ich mache.",
+            "en": "Pause machen means take a break; ich mache.",
+            "de": "Pause machen: ich mache."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l03-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Fatma ne zaman işe başlıyor?",
+            "en": "When does Fatma start work?",
+            "de": "Wann fängt Fatma an zu arbeiten?"
+          },
+          "answer": "um neun Uhr",
+          "feedback": {
+            "tr": "Kayıt um neun Uhr an zu arbeiten diyor.",
+            "en": "The text says she starts at nine.",
+            "de": "Sie fängt um neun Uhr an zu arbeiten."
+          },
+          "errorTag": "listening",
+          "options": [
+            "um acht Uhr",
+            "um neun Uhr",
+            "um zehn Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Saat on ikide ne yapıyor?",
+            "en": "What does she do at twelve?",
+            "de": "Was macht sie um zwölf Uhr?"
+          },
+          "answer": "eine Pause",
+          "feedback": {
+            "tr": "macht eine Pause mola verir demektir.",
+            "en": "macht eine Pause means takes a break.",
+            "de": "Sie macht eine Pause."
+          },
+          "errorTag": "listening",
+          "options": [
+            "eine Pause",
+            "Sport",
+            "Einkäufe"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        },
+        {
+          "id": "l03-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Kızını nereden alıyor?",
+            "en": "Where does she pick up her daughter?",
+            "de": "Woher holt sie ihre Tochter ab?"
+          },
+          "answer": "vom Sport",
+          "feedback": {
+            "tr": "vom Sport spordan anlamında.",
+            "en": "vom Sport means from sports.",
+            "de": "Im Hörtext: vom Sport."
+          },
+          "errorTag": "listening",
+          "options": [
+            "vom Kurs",
+            "vom Sport",
+            "vom Bahnhof"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d03"
+        }
+      ],
+      "audio": [
+        "old-d03"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal iş gününüzde başlama, mola ve işten sonra bir etkinliği üç cümleyle yazın.",
+        "en": "Write three sentences about a fictional workday: start, break and after work.",
+        "de": "Schreiben Sie drei Sätze über einen erfundenen Arbeitstag: Beginn, Pause und nach der Arbeit."
+      }
+    },
+    {
+      "id": "l04",
+      "title": {
+        "tr": "Sabahları ve ulaşım",
+        "en": "Mornings and transport",
+        "de": "Morgens und Verkehr"
+      },
+      "goal": {
+        "tr": "Öğrenin: Sabahları ve ulaşım",
+        "en": "Learn: Mornings and transport",
+        "de": "Lernziel: Morgens und Verkehr"
+      },
+      "minutes": 30,
+      "firstWin": "Ich gehe zu Fuß.",
+      "firstWinMeaning": {
+        "tr": "Yürüyerek gidiyorum.",
+        "en": "I go on foot.",
+        "de": "Ich gehe zu Fuß."
+      },
+      "recall": [
+        {
+          "tr": "anfangen fiiliyle bir başlangıç saati söyleyin.",
+          "en": "State a starting time with anfangen.",
+          "de": "Nennen Sie eine Anfangszeit mit anfangen."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Düzenli ve değişen fiiller",
+            "en": "Regular and stem-changing verbs",
+            "de": "Regelmäßige Verben und Vokalwechsel"
+          },
+          "goal": {
+            "tr": "Düzenli ve değişen fiiller",
+            "en": "Regular and stem-changing verbs",
+            "de": "Regelmäßige Verben und Vokalwechsel"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "nehmen — almak/kullanmak",
+              "en": "nehmen — take",
+              "de": "nehmen"
+            },
+            {
+              "tr": "trinken — içmek",
+              "en": "trinken — drink",
+              "de": "trinken"
+            },
+            {
+              "tr": "das Fahrrad / die Fahrräder — bisiklet",
+              "en": "das Fahrrad / die Fahrräder — bicycle",
+              "de": "das Fahrrad / die Fahrräder"
+            }
+          ],
+          "example": "Anna nimmt das Fahrrad.",
+          "exampleMeaning": {
+            "tr": "Anna bisikleti kullanıyor.",
+            "en": "Anna takes the bicycle.",
+            "de": "Anna nimmt das Fahrrad."
+          },
+          "rule": {
+            "tr": "nehmen: ich nehme, du nimmst, er/sie nimmt; trinken düzenli: ich trinke, sie trinkt.",
+            "en": "nehmen changes e to i with du and er/sie; trinken is regular.",
+            "de": "nehmen hat e/i-Wechsel; trinken ist regelmäßig."
+          },
+          "exerciseIds": [
+            "l04-e01",
+            "l04-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Ulaşım ve iki kişiyi karşılaştırın",
+            "en": "Compare transport and two people",
+            "de": "Verkehrsmittel und Vergleich"
+          },
+          "goal": {
+            "tr": "Ulaşım ve iki kişiyi karşılaştırın",
+            "en": "Compare transport and two people",
+            "de": "Verkehrsmittel und Vergleich"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "zu Fuß — yürüyerek",
+              "en": "zu Fuß — on foot",
+              "de": "zu Fuß"
+            },
+            {
+              "tr": "beide — her ikisi",
+              "en": "beide — both",
+              "de": "beide"
+            },
+            {
+              "tr": "der Kaffee / die Kaffees — kahve",
+              "en": "der Kaffee / die Kaffees — coffee",
+              "de": "der Kaffee / die Kaffees"
+            }
+          ],
+          "example": "Erkan geht zu Fuß, Anna fährt mit dem Fahrrad.",
+          "exampleMeaning": {
+            "tr": "Erkan yürüyor, Anna bisikletle gidiyor.",
+            "en": "Erkan walks; Anna cycles.",
+            "de": "Erkan geht zu Fuß, Anna fährt Rad."
+          },
+          "rule": {
+            "tr": "zu Fuß kalıptır; araç için mit dem Bus/mit dem Fahrrad. beide iki kişi için çoğul özne.",
+            "en": "zu Fuß is fixed; use mit dem Bus/Fahrrad for transport. beide takes a plural verb.",
+            "de": "zu Fuß ist eine feste Wendung; mit dem Bus/Fahrrad für Verkehrsmittel; beide mit Pluralverb."
+          },
+          "exerciseIds": [
+            "l04-e03",
+            "l04-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Sabahları ve ulaşım",
+            "en": "Learn: Mornings and transport",
+            "de": "Lernziel: Morgens und Verkehr"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "der Tee / die Tees — çay",
+              "en": "der Tee / die Tees — tea",
+              "de": "der Tee / die Tees"
+            },
+            {
+              "tr": "die Morgenroutine / die Morgenroutinen — sabah rutini",
+              "en": "die Morgenroutine / die Morgenroutinen — morning routine",
+              "de": "die Morgenroutine / die Morgenroutinen"
+            },
+            {
+              "tr": "beginnen — başlamak",
+              "en": "beginnen — begin",
+              "de": "beginnen"
+            }
+          ],
+          "example": "Beide beginnen ihren Arbeitstag um acht Uhr.",
+          "exampleMeaning": {
+            "tr": "İkisi de iş gününe saat sekizde başlıyor.",
+            "en": "Both start work at eight.",
+            "de": "Beide beginnen um 8 Uhr."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l04-e05",
+            "l04-e06",
+            "l04-e07"
+          ],
+          "audioIds": [
+            "old-d04"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Anna nimmt das Fahrrad.",
+          "Erkan geht zu Fuß, Anna fährt mit dem Fahrrad."
+        ],
+        [
+          "Ich gehe zu Fuß.",
+          "Beide beginnen ihren Arbeitstag um acht Uhr."
+        ]
+      ],
+      "explanation": {
+        "tr": "nehmen: ich nehme, du nimmst, er/sie nimmt; trinken düzenli: ich trinke, sie trinkt.",
+        "en": "nehmen changes e to i with du and er/sie; trinken is regular.",
+        "de": "nehmen hat e/i-Wechsel; trinken ist regelmäßig."
+      },
+      "why": {
+        "tr": "zu Fuß kalıptır; araç için mit dem Bus/mit dem Fahrrad. beide iki kişi için çoğul özne.",
+        "en": "zu Fuß is fixed; use mit dem Bus/Fahrrad for transport. beide takes a plural verb.",
+        "de": "zu Fuß ist eine feste Wendung; mit dem Bus/Fahrrad für Verkehrsmittel; beide mit Pluralverb."
+      },
+      "pitfalls": {
+        "tr": "Anna nehmt değil Anna nimmt.",
+        "en": "Use Anna nimmt, not nehmt.",
+        "de": "Anna nimmt, nicht nehmt."
+      },
+      "culture": {
+        "tr": "Ulaşım tercihleri kişiye göre değişir.",
+        "en": "Transport preferences vary.",
+        "de": "Verkehrsmittel sind individuell."
+      },
+      "pronunciation": {
+        "words": [
+          "Fahrrad",
+          "Fuß",
+          "beginnen"
+        ],
+        "audio": "old-d04",
+        "note": {
+          "tr": "Fuß uzun u ve ötümsüz s ile; Fahrrad içinde h uzatma işaretidir.",
+          "en": "Fuß has long u and voiceless s; h marks vowel length in Fahrrad.",
+          "de": "Fuß hat langes u und stimmloses s; h markiert die Länge."
+        }
+      },
+      "vocab": [
+        {
+          "de": "nehmen",
+          "tr": "almak/kullanmak",
+          "en": "take"
+        },
+        {
+          "de": "trinken",
+          "tr": "içmek",
+          "en": "drink"
+        },
+        {
+          "de": "das Fahrrad / die Fahrräder",
+          "tr": "bisiklet",
+          "en": "bicycle"
+        },
+        {
+          "de": "zu Fuß",
+          "tr": "yürüyerek",
+          "en": "on foot"
+        },
+        {
+          "de": "beide",
+          "tr": "her ikisi",
+          "en": "both"
+        },
+        {
+          "de": "der Kaffee / die Kaffees",
+          "tr": "kahve",
+          "en": "coffee"
+        },
+        {
+          "de": "der Tee / die Tees",
+          "tr": "çay",
+          "en": "tea"
+        },
+        {
+          "de": "die Morgenroutine / die Morgenroutinen",
+          "tr": "sabah rutini",
+          "en": "morning routine"
+        },
+        {
+          "de": "beginnen",
+          "tr": "başlamak",
+          "en": "begin"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l04-e01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Anna … das Fahrrad. (nehmen)",
+            "en": "Complete: Anna … das Fahrrad. (nehmen)",
+            "de": "Ergänzen Sie: Anna … das Fahrrad. (nehmen)"
+          },
+          "answer": [
+            "nimmt"
+          ],
+          "feedback": {
+            "tr": "sie nimmt; kök değişimi e → i.",
+            "en": "sie nimmt, e changes to i.",
+            "de": "sie nimmt mit e/i-Wechsel."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Erkan … Kaffee. (trinken)",
+            "en": "Complete: Erkan … Kaffee. (trinken)",
+            "de": "Ergänzen Sie: Erkan … Kaffee. (trinken)"
+          },
+          "answer": [
+            "trinkt"
+          ],
+          "feedback": {
+            "tr": "er ile trinkt; düzenli çekim.",
+            "en": "With er use trinkt, regular conjugation.",
+            "de": "Zu er gehört trinkt."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Yürüyerek gidiyorum.",
+            "en": "I go on foot.",
+            "de": "Ich gehe zu Fuß."
+          },
+          "answer": "Ich gehe zu Fuß.",
+          "feedback": {
+            "tr": "zu Fuß sabit ifade, gehen ile kullanılır.",
+            "en": "zu Fuß is used with gehen.",
+            "de": "zu Fuß steht mit gehen."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "Ich gehe mit Fuß.",
+            "Ich gehe zu Fuß.",
+            "Ich fahre zu Fuß."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l04-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Beide … um acht Uhr. (beginnen)",
+            "en": "Complete: Beide … um acht Uhr. (beginnen)",
+            "de": "Ergänzen Sie: Beide … um acht Uhr. (beginnen)"
+          },
+          "answer": [
+            "beginnen"
+          ],
+          "feedback": {
+            "tr": "beide çoğuldur, -en eki.",
+            "en": "beide is plural, use -en.",
+            "de": "beide ist Plural: -en."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l04-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Anna ne içiyor?",
+            "en": "What does Anna drink?",
+            "de": "Was trinkt Anna?"
+          },
+          "answer": "Tee",
+          "feedback": {
+            "tr": "Anna trinkt Tee ifadesi kayıtta geçer.",
+            "en": "Anna drinks tea in the text.",
+            "de": "Anna trinkt Tee."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Tee",
+            "Kaffee",
+            "Milch"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Erkan işe nasıl gidiyor?",
+            "en": "How does Erkan travel?",
+            "de": "Wie geht Erkan zur Arbeit?"
+          },
+          "answer": "zu Fuß",
+          "feedback": {
+            "tr": "Erkan geht zu Fuß denir.",
+            "en": "Erkan walks.",
+            "de": "Erkan geht zu Fuß."
+          },
+          "errorTag": "listening",
+          "options": [
+            "mit dem Rad",
+            "mit dem Bus",
+            "zu Fuß"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        },
+        {
+          "id": "l04-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "İkisi kaçta işe başlıyor?",
+            "en": "When do both start work?",
+            "de": "Wann beginnen beide ihren Arbeitstag?"
+          },
+          "answer": "um acht Uhr",
+          "feedback": {
+            "tr": "beide beginnen um acht Uhr demektir.",
+            "en": "Both start at eight.",
+            "de": "Beide beginnen um acht Uhr."
+          },
+          "errorTag": "listening",
+          "options": [
+            "um sieben Uhr",
+            "um acht Uhr",
+            "um neun Uhr"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d04"
+        }
+      ],
+      "audio": [
+        "old-d04"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "İki kurgusal kişinin sabah ulaşımını ve içeceğini karşılaştıran dört kısa cümle yazın.",
+        "en": "Compare two fictional people’s morning transport and drinks in four sentences.",
+        "de": "Vergleichen Sie in vier Sätzen Verkehrsmittel und Getränke zweier erfundener Personen."
+      }
+    },
+    {
+      "id": "l05",
+      "title": {
+        "tr": "Günlük akış hakkında konuşun",
+        "en": "Discuss a daily schedule",
+        "de": "Über den Tagesablauf sprechen"
+      },
+      "goal": {
+        "tr": "Öğrenin: Günlük akış hakkında konuşun",
+        "en": "Learn: Discuss a daily schedule",
+        "de": "Lernziel: Über den Tagesablauf sprechen"
+      },
+      "minutes": 30,
+      "firstWin": "Wann stehen Sie morgens auf?",
+      "firstWinMeaning": {
+        "tr": "Sabahları ne zaman kalkıyorsunuz?",
+        "en": "When do you get up in the morning?",
+        "de": "Wann stehen Sie am Morgen auf?"
+      },
+      "recall": [
+        {
+          "tr": "Ulaşım için mit dem Bus ve zu Fuß kalıplarıyla iki cümle kurun.",
+          "en": "Make two transport sentences with mit dem Bus and zu Fuß.",
+          "de": "Bilden Sie zwei Sätze mit mit dem Bus und zu Fuß."
+        }
+      ],
+      "blocks": [
+        {
+          "id": "form",
+          "title": {
+            "tr": "Wann sorusu",
+            "en": "Questions with Wann",
+            "de": "Wann-Fragen"
+          },
+          "goal": {
+            "tr": "Wann sorusu",
+            "en": "Questions with Wann",
+            "de": "Wann-Fragen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "wann — ne zaman",
+              "en": "wann — when",
+              "de": "wann"
+            },
+            {
+              "tr": "morgens — sabahları",
+              "en": "morgens — in the mornings",
+              "de": "morgens"
+            },
+            {
+              "tr": "halb sieben — altı buçuk",
+              "en": "halb sieben — half past six",
+              "de": "halb sieben"
+            }
+          ],
+          "example": "Wann stehst du auf?",
+          "exampleMeaning": {
+            "tr": "Ne zaman kalkıyorsun?",
+            "en": "When do you get up?",
+            "de": "Wann stehst du auf?"
+          },
+          "rule": {
+            "tr": "Wann + çekimli fiil + özne + ayrılan parça. Resmî Sie: Wann stehen Sie auf?; arkadaşlar du kullanır.",
+            "en": "Wann + finite verb + subject + particle. Formal: Wann stehen Sie auf?; friends use du.",
+            "de": "Wann + finites Verb + Subjekt + Verbzusatz; Sie höflich, du vertraut."
+          },
+          "exerciseIds": [
+            "l05-e01",
+            "l05-e02"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "use",
+          "title": {
+            "tr": "Öğle ve akşam planı",
+            "en": "Lunch and evening plans",
+            "de": "Mittag und Abend"
+          },
+          "goal": {
+            "tr": "Öğle ve akşam planı",
+            "en": "Lunch and evening plans",
+            "de": "Mittag und Abend"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "die Mittagspause / die Mittagspausen — öğle molası",
+              "en": "die Mittagspause / die Mittagspausen — lunch break",
+              "de": "die Mittagspause / die Mittagspausen"
+            },
+            {
+              "tr": "die Kantine / die Kantinen — yemekhane",
+              "en": "die Kantine / die Kantinen — canteen",
+              "de": "die Kantine / die Kantinen"
+            },
+            {
+              "tr": "spazieren gehen — yürüyüşe çıkmak",
+              "en": "spazieren gehen — go for a walk",
+              "de": "spazieren gehen"
+            }
+          ],
+          "example": "Ich esse um eins in der Kantine.",
+          "exampleMeaning": {
+            "tr": "Saat birde kantinde yemek yiyorum.",
+            "en": "I eat in the canteen at one.",
+            "de": "Um 13 Uhr esse ich in der Kantine."
+          },
+          "rule": {
+            "tr": "um eins saat bir; erst nach … ancak …-den sonra; meistens çoğunlukla.",
+            "en": "um eins means at one; erst nach means only after; meistens means usually.",
+            "de": "um eins bezeichnet 1 Uhr; erst nach beschränkt die Zeit; meistens = gewöhnlich."
+          },
+          "exerciseIds": [
+            "l05-e03",
+            "l05-e04"
+          ],
+          "audioIds": [],
+          "extraIndices": []
+        },
+        {
+          "id": "listen",
+          "title": {
+            "tr": "Dinleyin ve anlayın",
+            "en": "Listen and understand",
+            "de": "Hören und verstehen"
+          },
+          "goal": {
+            "tr": "Öğrenin: Günlük akış hakkında konuşun",
+            "en": "Learn: Discuss a daily schedule",
+            "de": "Lernziel: Über den Tagesablauf sprechen"
+          },
+          "minutes": 10,
+          "vocab": [
+            {
+              "tr": "von zu Hause — evden",
+              "en": "von zu Hause — from home",
+              "de": "von zu Hause"
+            },
+            {
+              "tr": "meistens — çoğunlukla",
+              "en": "meistens — usually",
+              "de": "meistens"
+            },
+            {
+              "tr": "erst — ancak",
+              "en": "erst — only then",
+              "de": "erst"
+            }
+          ],
+          "example": "Ich arbeite von zu Hause.",
+          "exampleMeaning": {
+            "tr": "Evden çalışıyorum.",
+            "en": "I work from home.",
+            "de": "Ich arbeite zu Hause."
+          },
+          "rule": {
+            "tr": "Önce ana fikri, sonra sorulardaki ayrıntıları dinleyin. Gerekirse kaydı tekrar oynatın.",
+            "en": "Listen first for the main idea, then for the details in the questions. Replay if needed.",
+            "de": "Hören Sie zuerst auf das Thema, dann auf die Einzelheiten in den Fragen. Hören Sie bei Bedarf erneut."
+          },
+          "exerciseIds": [
+            "l05-e05",
+            "l05-e06",
+            "l05-e07"
+          ],
+          "audioIds": [
+            "old-comm"
+          ],
+          "extraIndices": []
+        }
+      ],
+      "pattern": [
+        [
+          "Wann stehst du auf?",
+          "Ich esse um eins in der Kantine."
+        ],
+        [
+          "Wann stehen Sie morgens auf?",
+          "Ich arbeite von zu Hause."
+        ]
+      ],
+      "explanation": {
+        "tr": "Wann + çekimli fiil + özne + ayrılan parça. Resmî Sie: Wann stehen Sie auf?; arkadaşlar du kullanır.",
+        "en": "Wann + finite verb + subject + particle. Formal: Wann stehen Sie auf?; friends use du.",
+        "de": "Wann + finites Verb + Subjekt + Verbzusatz; Sie höflich, du vertraut."
+      },
+      "why": {
+        "tr": "um eins saat bir; erst nach … ancak …-den sonra; meistens çoğunlukla.",
+        "en": "um eins means at one; erst nach means only after; meistens means usually.",
+        "de": "um eins bezeichnet 1 Uhr; erst nach beschränkt die Zeit; meistens = gewöhnlich."
+      },
+      "pitfalls": {
+        "tr": "Wann du stehst auf? yerine Wann stehst du auf?",
+        "en": "Use Wann stehst du auf? with verb second.",
+        "de": "Wann stehst du auf? Verb an zweiter Stelle."
+      },
+      "culture": {
+        "tr": "Kayıt arkadaşlar arasında du kullanıyor; yabancı yetişkinlere Sie ile başlayın.",
+        "en": "Friends use du here; start with Sie with unfamiliar adults.",
+        "de": "Im Hörtext du unter Bekannten; bei fremden Erwachsenen zunächst Sie."
+      },
+      "pronunciation": {
+        "words": [
+          "morgens",
+          "Mittagspause",
+          "Abendessen"
+        ],
+        "audio": "old-comm",
+        "note": {
+          "tr": "morgens sonundaki s ötümsüz; Mittagspause içinde au.",
+          "en": "morgens ends with voiceless s; Mittagspause contains au.",
+          "de": "morgens endet mit stimmlosem s; Mittagspause enthält au."
+        }
+      },
+      "vocab": [
+        {
+          "de": "wann",
+          "tr": "ne zaman",
+          "en": "when"
+        },
+        {
+          "de": "morgens",
+          "tr": "sabahları",
+          "en": "in the mornings"
+        },
+        {
+          "de": "halb sieben",
+          "tr": "altı buçuk",
+          "en": "half past six"
+        },
+        {
+          "de": "die Mittagspause / die Mittagspausen",
+          "tr": "öğle molası",
+          "en": "lunch break"
+        },
+        {
+          "de": "die Kantine / die Kantinen",
+          "tr": "yemekhane",
+          "en": "canteen"
+        },
+        {
+          "de": "spazieren gehen",
+          "tr": "yürüyüşe çıkmak",
+          "en": "go for a walk"
+        },
+        {
+          "de": "von zu Hause",
+          "tr": "evden",
+          "en": "from home"
+        },
+        {
+          "de": "meistens",
+          "tr": "çoğunlukla",
+          "en": "usually"
+        },
+        {
+          "de": "erst",
+          "tr": "ancak",
+          "en": "only then"
+        }
+      ],
+      "checklist": [
+        {
+          "tr": "İki örnek cümleyi kendi sözcüklerimle kurdum.",
+          "en": "I made two example sentences in my own words.",
+          "de": "Ich habe zwei Beispielsätze mit eigenen Wörtern gebildet."
+        },
+        {
+          "tr": "Kayıttaki ayrıntıları ayırt ettim.",
+          "en": "I identified details in the recording.",
+          "de": "Ich habe die Einzelheiten im Hörtext erkannt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "l05-e01",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: Ne zaman kalkıyorsunuz? (resmî)",
+            "en": "Build the sentence: When do you get up? (formal)",
+            "de": "Bilden Sie den Satz: Wann stehen Sie auf?"
+          },
+          "answer": "Wann stehen Sie auf?",
+          "feedback": {
+            "tr": "Wann ilk konum; stehen sonra, Sie ardından, auf sonda.",
+            "en": "Wann first, stehen next, Sie then auf.",
+            "de": "Wann zuerst, stehen, Sie, auf am Ende."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "Sie",
+            "auf?",
+            "Wann",
+            "stehen"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04"
+          ]
+        },
+        {
+          "id": "l05-e02",
+          "type": "choice",
+          "prompt": {
+            "tr": "halb sieben saat kaçtır?",
+            "en": "What time is halb sieben?",
+            "de": "Welche Uhrzeit ist halb sieben?"
+          },
+          "answer": "06:30",
+          "feedback": {
+            "tr": "Almancada halb sonraki saate yarım saat kaldığını belirtir.",
+            "en": "halb refers to half an hour before the named hour.",
+            "de": "halb sieben bedeutet eine halbe Stunde vor sieben."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "06:30",
+            "07:30",
+            "07:15"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ancak akşam yemeğinden sonra.",
+            "en": "Only after dinner.",
+            "de": "Erst nach dem Abendessen."
+          },
+          "answer": "erst nach dem Abendessen",
+          "feedback": {
+            "tr": "erst nach bir olaydan sonra anlamındadır.",
+            "en": "erst nach means only after an event.",
+            "de": "erst nach bezeichnet erst den späteren Zeitpunkt."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "vor dem Abendessen",
+            "erst nach dem Abendessen",
+            "beim Frühstück"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        },
+        {
+          "id": "l05-e04",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … meistens etwas Warmes. (essen)",
+            "en": "Complete: Ich … meistens etwas Warmes. (essen)",
+            "de": "Ergänzen Sie: Ich … meistens etwas Warmes. (essen)"
+          },
+          "answer": [
+            "esse"
+          ],
+          "feedback": {
+            "tr": "ich esse; er/sie isst biçiminden farklı.",
+            "en": "ich esse differs from er/sie isst.",
+            "de": "ich esse, aber er/sie isst."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "l05-e05",
+          "type": "choice",
+          "prompt": {
+            "tr": "Leonie kaçta kalkıyor?",
+            "en": "When does Leonie get up?",
+            "de": "Wann steht Leonie auf?"
+          },
+          "answer": "06:30",
+          "feedback": {
+            "tr": "halb sieben = 06:30.",
+            "en": "halb sieben is 06:30.",
+            "de": "halb sieben ist 06:30."
+          },
+          "errorTag": "listening",
+          "options": [
+            "06:30",
+            "07:00",
+            "07:15"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e06",
+          "type": "choice",
+          "prompt": {
+            "tr": "Evden kim çalışıyor?",
+            "en": "Who works from home?",
+            "de": "Wer arbeitet von zu Hause?"
+          },
+          "answer": "Murat",
+          "feedback": {
+            "tr": "Murat Ich arbeite von zu Hause diyor.",
+            "en": "Murat says he works from home.",
+            "de": "Murat sagt: Ich arbeite von zu Hause."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Leonie",
+            "Murat",
+            "beide"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        },
+        {
+          "id": "l05-e07",
+          "type": "choice",
+          "prompt": {
+            "tr": "Leonie öğle yemeğini nerede yiyor?",
+            "en": "Where does Leonie eat lunch?",
+            "de": "Wo isst Leonie zu Mittag?"
+          },
+          "answer": "in der Kantine",
+          "feedback": {
+            "tr": "Leonie in der Kantine diyor.",
+            "en": "Leonie says in der Kantine.",
+            "de": "Leonie sagt: in der Kantine."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zu Hause",
+            "im Park",
+            "in der Kantine"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ],
+      "audio": [
+        "old-comm"
+      ],
+      "extra": [],
+      "integrationTask": {
+        "tr": "Kurgusal bir tanıdığınızla kalkış, işe gidiş, öğle molası ve akşam hakkında sekiz repliklik konuşma yazın.",
+        "en": "Write eight fictional turns about getting up, commuting, lunch and evening.",
+        "de": "Schreiben Sie acht erfundene Redebeiträge zu Aufstehen, Arbeitsweg, Mittagspause und Abend."
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "old-d01",
+      "title": {
+        "tr": "Sabah rutini ve ayrılabilen fiiller",
+        "en": "Morning routine and separable verbs",
+        "de": "Morgenroutine und trennbare Verben"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U08-D01.mp3",
+      "seconds": 13.32,
+      "sha256": "08a0dd180de56586a59c5a4be3cd95f789740678a11b69c7f39bb7a05416980b",
+      "de": "Deniz steht um sieben Uhr auf. Danach duscht sie und frühstückt. Um acht Uhr fährt sie mit dem Bus zur Arbeit. Am Abend liest sie ein Buch und geht früh schlafen.",
+      "tr": "Deniz saat yedide kalkıyor. Sonra duş alıp kahvaltı ediyor. Saat sekizde otobüsle işe gidiyor. Akşam kitap okuyor ve erken yatıyor.",
+      "en": "Deniz gets up at seven. Then she showers and has breakfast. At eight she travels to work by bus. In the evening she reads a book and goes to bed early.",
+      "original": true
+    },
+    {
+      "id": "old-d02",
+      "title": {
+        "tr": "Hafta sonu ve sıklık",
+        "en": "Weekends and frequency",
+        "de": "Wochenende und Häufigkeit"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U08-D02.mp3",
+      "seconds": 16.61,
+      "sha256": "dc5d5bdb743a8556041ef5f41e5a919a6e92c09b0813d9033c98c9d3269f24e2",
+      "de": "Paul arbeitet nicht am Sonntag. Er schläft länger, kauft Brötchen und frühstückt mit seinem Sohn. Am Nachmittag geht die Familie in den Park. Abends kochen alle zusammen.",
+      "tr": "Paul pazar günü çalışmıyor. Daha uzun uyuyor, küçük ekmek alıyor ve oğluyla kahvaltı ediyor. Öğleden sonra aile parka gidiyor. Akşamları hep birlikte yemek yapıyorlar.",
+      "en": "Paul does not work on Sunday. He sleeps longer, buys rolls and has breakfast with his son. In the afternoon the family goes to the park. In the evenings everyone cooks together.",
+      "original": true
+    },
+    {
+      "id": "old-d03",
+      "title": {
+        "tr": "İş günü: anfangen ve abholen",
+        "en": "Workday: anfangen and abholen",
+        "de": "Arbeitstag: anfangen und abholen"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U08-D03.mp3",
+      "seconds": 13.97,
+      "sha256": "92ef2967f09cb97d8f708a67bb7c9e3b912fad9f533e89ec43289694824a1dfe",
+      "de": "Fatma erzählt ihren Tagesablauf. Sie fängt um neun Uhr an zu arbeiten. Um zwölf Uhr macht sie eine Pause. Nach der Arbeit holt sie ihre Tochter vom Sport ab.",
+      "tr": "Fatma günlük akışını anlatıyor. Saat dokuzda çalışmaya başlıyor. Saat on ikide mola veriyor. İşten sonra kızını spordan alıyor.",
+      "en": "Fatma describes her daily routine. She starts work at nine. At twelve she takes a break. After work she picks up her daughter from sports.",
+      "original": true
+    },
+    {
+      "id": "old-d04",
+      "title": {
+        "tr": "Sabahları ve ulaşım",
+        "en": "Mornings and transport",
+        "de": "Morgens und Verkehr"
+      },
+      "src": "/almanca-akademisi-demo/audio/A1-U08-D04.mp3",
+      "seconds": 17.47,
+      "sha256": "65324b7bc105aa0dce2af4a505a177fec1fd3a69ad5bfb646a67420b223fe546",
+      "de": "Im Kurs vergleichen die Lernenden ihre Morgenroutine. Anna trinkt Tee und nimmt das Fahrrad. Erkan trinkt Kaffee und geht zu Fuß. Beide beginnen ihren Arbeitstag um acht Uhr.",
+      "tr": "Kursta öğrenciler sabah rutinlerini karşılaştırıyor. Anna çay içiyor ve bisiklete biniyor. Erkan kahve içiyor ve yürüyerek gidiyor. İkisi de işe saat sekizde başlıyor.",
+      "en": "In class the learners compare their morning routines. Anna drinks tea and takes the bicycle. Erkan drinks coffee and walks. Both start their workday at eight.",
+      "original": true
+    },
+    {
+      "id": "old-comm",
+      "title": {
+        "tr": "Günlük akış hakkında konuşun",
+        "en": "Discuss a daily schedule",
+        "de": "Über den Tagesablauf sprechen"
+      },
+      "src": "/almanca-akademisi-demo/audio_v14/A1-U08-COMM.mp3",
+      "seconds": 31.58,
+      "sha256": "32c6812cd953c73400d62fb8f2b9fcf318eafabc49743ff31091833be32670b5",
+      "de": "Murat: Wann stehst du morgens auf?\nLeonie: Um halb sieben. Ich frühstücke und fahre dann zur Arbeit.\nMurat: Fährst du mit dem Auto?\nLeonie: Nein, ich nehme den Bus um sieben Uhr fünfzehn.\nMurat: Ich arbeite von zu Hause. Ich beginne um acht Uhr.\nLeonie: Und wann machst du Mittagspause?\nMurat: Um zwölf Uhr. Ich esse meistens etwas Warmes.\nLeonie: Ich esse um eins in der Kantine. Am Abend gehe ich spazieren.\nMurat: Ich auch, aber erst nach dem Abendessen.",
+      "tr": "Murat: Sabah ne zaman kalkıyorsun?\nLeonie: Altı buçukta. Kahvaltı edip işe gidiyorum.\nMurat: Arabayla mı gidiyorsun?\nLeonie: Hayır, yedi on beşte otobüse biniyorum.\nMurat: Evden çalışıyorum. Sekizde başlıyorum.\nLeonie: Öğle molasını ne zaman veriyorsun?\nMurat: On ikide. Genellikle sıcak bir şey yiyorum.\nLeonie: Saat birde yemekhanede yiyorum. Akşam yürüyüşe çıkıyorum.\nMurat: Ben de, ama ancak akşam yemeğinden sonra.",
+      "en": "Murat: When do you get up in the morning?\nLeonie: At half past six. I have breakfast and then go to work.\nMurat: Do you drive?\nLeonie: No, I take the bus at seven fifteen.\nMurat: I work from home. I start at eight.\nLeonie: When do you take lunch?\nMurat: At twelve. I usually eat something hot.\nLeonie: I eat at one in the canteen. In the evening I go for a walk.\nMurat: Me too, but only after dinner.",
+      "original": true
+    }
+  ],
+  "grammarTopics": [
+    {
+      "tr": "Ayrılabilen fiiller",
+      "en": "Separable verbs",
+      "de": "Trennbare Verben"
+    },
+    {
+      "tr": "Zaman zarfları ve fiil ikinci konum",
+      "en": "Time adverbs and verb-second",
+      "de": "Zeitadverbien und Verbzweitstellung"
+    },
+    {
+      "tr": "Fiil çekimi",
+      "en": "Verb conjugation",
+      "de": "Verbkonjugation"
+    }
+  ],
+  "test": [
+    {
+      "id": "test-01",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Ich … jeden Morgen um sechs Uhr auf.",
+        "en": "Complete: Ich … jeden Morgen um sechs Uhr auf.",
+        "de": "Ergänzen Sie: Ich … jeden Morgen um sechs Uhr auf."
+      },
+      "answer": [
+        "stehe"
+      ],
+      "feedback": {
+        "tr": "aufstehen: ich stehe … auf.",
+        "en": "aufstehen splits with ich stehe.",
+        "de": "aufstehen: ich stehe … auf."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-02",
+      "type": "order",
+      "prompt": {
+        "tr": "Cümleyi oluşturun: Saat dokuzda başlıyorum.",
+        "en": "Build the sentence: I start at nine.",
+        "de": "Bilden Sie den Satz: Um neun Uhr fange ich an."
+      },
+      "answer": "Um neun Uhr fange ich an.",
+      "feedback": {
+        "tr": "Zaman, fiil, özne, ayrılan parça.",
+        "en": "Time, verb, subject, particle.",
+        "de": "Zeit, Verb, Subjekt, Verbzusatz."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "an.",
+        "ich",
+        "fange",
+        "Um neun Uhr"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ]
+    },
+    {
+      "id": "test-03",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Er … am Wochenende länger. (schlafen)",
+        "en": "Complete: Er … am Wochenende länger. (schlafen)",
+        "de": "Ergänzen Sie: Er … am Wochenende länger. (schlafen)"
+      },
+      "answer": [
+        "schläft"
+      ],
+      "feedback": {
+        "tr": "er schläft: a → ä.",
+        "en": "er schläft has ä.",
+        "de": "er schläft mit ä."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-04",
+      "type": "choice",
+      "prompt": {
+        "tr": "Saat sekiz buçuk hangisi?",
+        "en": "Which is 8:30?",
+        "de": "Was bedeutet 8:30?"
+      },
+      "answer": "halb neun",
+      "feedback": {
+        "tr": "halb neun dokuzdan yarım saat önce.",
+        "en": "halb neun is half an hour before nine.",
+        "de": "halb neun ist eine halbe Stunde vor neun."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "halb acht",
+        "halb neun",
+        "neun Uhr"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-05",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Sie … die Kinder ab. (holen)",
+        "en": "Complete: Sie … die Kinder ab. (holen)",
+        "de": "Ergänzen Sie: Sie … die Kinder ab. (holen)"
+      },
+      "answer": [
+        "holt"
+      ],
+      "feedback": {
+        "tr": "sie holt … ab (tekil).",
+        "en": "For singular sie use holt.",
+        "de": "Bei sie Singular: holt."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-06",
+      "type": "choice",
+      "prompt": {
+        "tr": "Otobüsle gidiyorum.",
+        "en": "I travel by bus.",
+        "de": "Ich fahre mit dem Bus."
+      },
+      "answer": "Ich fahre mit dem Bus.",
+      "feedback": {
+        "tr": "mit dem Bus taşıt kalıbı.",
+        "en": "mit dem Bus is a transport phrase.",
+        "de": "mit dem Bus ist eine Verkehrsmittelangabe."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Ich fahre mit dem Bus.",
+        "Ich gehe mit Fuß.",
+        "Ich nehme zu Bus."
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-07",
+      "type": "order",
+      "prompt": {
+        "tr": "Cümleyi oluşturun: Sonra çay içiyorum.",
+        "en": "Build the sentence: Then I drink tea.",
+        "de": "Bilden Sie den Satz: Danach trinke ich Tee."
+      },
+      "answer": "Danach trinke ich Tee.",
+      "feedback": {
+        "tr": "Danach önde ise trinke ikinci.",
+        "en": "Danach first, trinke second.",
+        "de": "Danach zuerst, trinke an zweiter Stelle."
+      },
+      "errorTag": "word-order",
+      "options": [
+        "ich",
+        "Tee.",
+        "Danach",
+        "trinke"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03",
+        "opt-04"
+      ]
+    },
+    {
+      "id": "test-08",
+      "type": "choice",
+      "prompt": {
+        "tr": "Resmî soru hangisi?",
+        "en": "Which question is formal?",
+        "de": "Welche Frage ist höflich mit Sie?"
+      },
+      "answer": "Wann stehen Sie auf?",
+      "feedback": {
+        "tr": "Resmî Sie ile stehen kullanılır.",
+        "en": "Formal Sie takes stehen.",
+        "de": "Höfliches Sie: stehen."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "Wann steht sie auf?",
+        "Wann stehen Sie auf?",
+        "Wann stehst du auf?"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    },
+    {
+      "id": "test-09",
+      "type": "choice",
+      "prompt": {
+        "tr": "Deniz kahvaltıdan sonra nereye gidiyor?",
+        "en": "Where does Deniz go after breakfast?",
+        "de": "Wohin fährt Deniz nach dem Frühstück?"
+      },
+      "answer": "zur Arbeit",
+      "feedback": {
+        "tr": "Kayıt um acht Uhr fährt sie zur Arbeit diyor.",
+        "en": "She goes to work at eight.",
+        "de": "Sie fährt um acht Uhr zur Arbeit."
+      },
+      "errorTag": "listening",
+      "options": [
+        "zur Arbeit",
+        "zum Sport",
+        "zum Markt"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d01"
+    },
+    {
+      "id": "test-10",
+      "type": "choice",
+      "prompt": {
+        "tr": "Akşam aile birlikte ne yapıyor?",
+        "en": "What does the family do together in the evening?",
+        "de": "Was macht die Familie abends zusammen?"
+      },
+      "answer": "sie kochen",
+      "feedback": {
+        "tr": "Abends kochen alle zusammen.",
+        "en": "They all cook together.",
+        "de": "Abends kochen alle zusammen."
+      },
+      "errorTag": "listening",
+      "options": [
+        "sie kochen",
+        "sie lesen",
+        "sie arbeiten"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d02"
+    },
+    {
+      "id": "test-11",
+      "type": "choice",
+      "prompt": {
+        "tr": "Fatma molayı kaçta veriyor?",
+        "en": "When is Fatmas break?",
+        "de": "Wann macht Fatma Pause?"
+      },
+      "answer": "um zwölf Uhr",
+      "feedback": {
+        "tr": "Um zwölf Uhr macht sie eine Pause.",
+        "en": "She takes a break at twelve.",
+        "de": "Um zwölf Uhr macht sie Pause."
+      },
+      "errorTag": "listening",
+      "options": [
+        "um elf Uhr",
+        "um zwölf Uhr",
+        "um eins"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d03"
+    },
+    {
+      "id": "test-12",
+      "type": "choice",
+      "prompt": {
+        "tr": "Kim bisiklete biniyor?",
+        "en": "Who takes the bicycle?",
+        "de": "Wer nimmt das Fahrrad?"
+      },
+      "answer": "Anna",
+      "feedback": {
+        "tr": "Anna nimmt das Fahrrad.",
+        "en": "Anna takes the bicycle.",
+        "de": "Anna nimmt das Fahrrad."
+      },
+      "errorTag": "listening",
+      "options": [
+        "Erkan",
+        "beide",
+        "Anna"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-d04"
+    },
+    {
+      "id": "test-13",
+      "type": "choice",
+      "prompt": {
+        "tr": "Murat öğle molasını ne zaman veriyor?",
+        "en": "When does Murat take lunch?",
+        "de": "Wann macht Murat Mittagspause?"
+      },
+      "answer": "um zwölf Uhr",
+      "feedback": {
+        "tr": "Murat um zwölf Uhr der; Leonie um eins.",
+        "en": "Murat says twelve; Leonie says one.",
+        "de": "Murat sagt zwölf, Leonie eins."
+      },
+      "errorTag": "listening",
+      "options": [
+        "um elf Uhr",
+        "um zwölf Uhr",
+        "um eins"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "audio": "old-comm"
+    },
+    {
+      "id": "test-14",
+      "type": "short",
+      "prompt": {
+        "tr": "Boşluğu doldurun: Anna … das Fahrrad. (nehmen)",
+        "en": "Complete: Anna … das Fahrrad. (nehmen)",
+        "de": "Ergänzen Sie: Anna … das Fahrrad. (nehmen)"
+      },
+      "answer": [
+        "nimmt"
+      ],
+      "feedback": {
+        "tr": "nehmen kökü sie ile nimmt.",
+        "en": "nehmen becomes nimmt with sie.",
+        "de": "nehmen wird bei sie zu nimmt."
+      },
+      "errorTag": "grammar"
+    },
+    {
+      "id": "test-15",
+      "type": "choice",
+      "prompt": {
+        "tr": "İşten sonra hangisi?",
+        "en": "Which means after work?",
+        "de": "Was bedeutet nach der Arbeit?"
+      },
+      "answer": "nach der Arbeit",
+      "feedback": {
+        "tr": "nach = sonra.",
+        "en": "nach means after.",
+        "de": "nach bezeichnet später."
+      },
+      "errorTag": "grammar",
+      "options": [
+        "vor der Arbeit",
+        "nach der Arbeit",
+        "bei der Arbeit"
+      ],
+      "optionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ],
+      "legacyOptionIds": [
+        "opt-01",
+        "opt-02",
+        "opt-03"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "day": 1,
+      "exercises": [
+        {
+          "id": "r1-01",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … um sechs Uhr auf.",
+            "en": "Complete: Ich … um sechs Uhr auf.",
+            "de": "Ergänzen Sie: Ich … um sechs Uhr auf."
+          },
+          "answer": [
+            "stehe"
+          ],
+          "feedback": {
+            "tr": "ich ile stehe gelir, auf sonda kalır.",
+            "en": "With ich use stehe; auf stays at the end.",
+            "de": "Zu ich gehört stehe, auf bleibt am Ende."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r1-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Ich … Brötchen. (kaufen)",
+            "en": "Complete: Ich … Brötchen. (kaufen)",
+            "de": "Ergänzen Sie: Ich … Brötchen. (kaufen)"
+          },
+          "answer": [
+            "kaufe"
+          ],
+          "feedback": {
+            "tr": "ich fiil eki -e.",
+            "en": "ich takes -e.",
+            "de": "Bei ich: Endung -e."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r1-03",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Sie … um neun Uhr an.",
+            "en": "Complete: Sie … um neun Uhr an.",
+            "de": "Ergänzen Sie: Sie … um neun Uhr an."
+          },
+          "answer": [
+            "fängt"
+          ],
+          "feedback": {
+            "tr": "sie için fängt; an cümle sonunda.",
+            "en": "Use fängt with sie, an at the end.",
+            "de": "Zu sie gehört fängt, an am Ende."
+          },
+          "errorTag": "grammar"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "exercises": [
+        {
+          "id": "r3-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Aile öğleden sonra nereye gidiyor?",
+            "en": "Where does the family go in the afternoon?",
+            "de": "Wohin geht die Familie am Nachmittag?"
+          },
+          "answer": "in den Park",
+          "feedback": {
+            "tr": "in den Park hedefi bildirir.",
+            "en": "in den Park is the destination.",
+            "de": "in den Park nennt das Ziel."
+          },
+          "errorTag": "listening",
+          "options": [
+            "ins Kino",
+            "in den Park",
+            "zum Bahnhof"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d02"
+        },
+        {
+          "id": "r3-02",
+          "type": "short",
+          "prompt": {
+            "tr": "Boşluğu doldurun: Erkan … Kaffee. (trinken)",
+            "en": "Complete: Erkan … Kaffee. (trinken)",
+            "de": "Ergänzen Sie: Erkan … Kaffee. (trinken)"
+          },
+          "answer": [
+            "trinkt"
+          ],
+          "feedback": {
+            "tr": "er ile trinkt; düzenli çekim.",
+            "en": "With er use trinkt, regular conjugation.",
+            "de": "Zu er gehört trinkt."
+          },
+          "errorTag": "grammar"
+        },
+        {
+          "id": "r3-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Ancak akşam yemeğinden sonra.",
+            "en": "Only after dinner.",
+            "de": "Erst nach dem Abendessen."
+          },
+          "answer": "erst nach dem Abendessen",
+          "feedback": {
+            "tr": "erst nach bir olaydan sonra anlamındadır.",
+            "en": "erst nach means only after an event.",
+            "de": "erst nach bezeichnet erst den späteren Zeitpunkt."
+          },
+          "errorTag": "grammar",
+          "options": [
+            "vor dem Abendessen",
+            "erst nach dem Abendessen",
+            "beim Frühstück"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "exercises": [
+        {
+          "id": "r7-01",
+          "type": "choice",
+          "prompt": {
+            "tr": "Akşam ne yapıyor?",
+            "en": "What does she do in the evening?",
+            "de": "Was macht sie am Abend?"
+          },
+          "answer": "Sie liest ein Buch.",
+          "feedback": {
+            "tr": "Am Abend liest sie ein Buch cümlesi akşamı anlatır.",
+            "en": "Am Abend liest sie ein Buch describes her evening.",
+            "de": "Am Abend liest sie ein Buch beschreibt den Abend."
+          },
+          "errorTag": "listening",
+          "options": [
+            "Sie liest ein Buch.",
+            "Sie kauft Brot.",
+            "Sie fährt zur Arbeit."
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-d01"
+        },
+        {
+          "id": "r7-02",
+          "type": "order",
+          "prompt": {
+            "tr": "Cümleyi oluşturun: İşten sonra kızımı alıyorum.",
+            "en": "Build the sentence: After work I pick up my daughter.",
+            "de": "Bilden Sie den Satz: Nach der Arbeit hole ich meine Tochter ab."
+          },
+          "answer": "Nach der Arbeit hole ich meine Tochter ab.",
+          "feedback": {
+            "tr": "Zaman başta ise hole ikinci; ab sonda.",
+            "en": "Time first, hole second, ab last.",
+            "de": "Zeitangabe zuerst, hole danach, ab zuletzt."
+          },
+          "errorTag": "word-order",
+          "options": [
+            "ich",
+            "hole",
+            "meine Tochter",
+            "ab.",
+            "Nach der Arbeit"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03",
+            "opt-04",
+            "opt-05"
+          ]
+        },
+        {
+          "id": "r7-03",
+          "type": "choice",
+          "prompt": {
+            "tr": "Leonie öğle yemeğini nerede yiyor?",
+            "en": "Where does Leonie eat lunch?",
+            "de": "Wo isst Leonie zu Mittag?"
+          },
+          "answer": "in der Kantine",
+          "feedback": {
+            "tr": "Leonie in der Kantine diyor.",
+            "en": "Leonie says in der Kantine.",
+            "de": "Leonie sagt: in der Kantine."
+          },
+          "errorTag": "listening",
+          "options": [
+            "zu Hause",
+            "im Park",
+            "in der Kantine"
+          ],
+          "optionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "legacyOptionIds": [
+            "opt-01",
+            "opt-02",
+            "opt-03"
+          ],
+          "audio": "old-comm"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "l01",
+      "type": "lesson"
+    },
+    {
+      "id": "l02",
+      "type": "lesson"
+    },
+    {
+      "id": "l03",
+      "type": "lesson"
+    },
+    {
+      "id": "l04",
+      "type": "lesson"
+    },
+    {
+      "id": "l05",
+      "type": "lesson"
+    },
+    {
+      "id": "project",
+      "type": "project",
+      "minutes": 20
+    },
+    {
+      "id": "test",
+      "type": "test",
+      "minutes": 20
+    },
+    {
+      "id": "review",
+      "type": "review"
+    },
+    {
+      "id": "errors",
+      "type": "errors"
+    }
+  ],
+  "testPass": 12,
+  "estimatedHours": {
+    "min": 3,
+    "max": 4
+  },
+  "aliases": {
+    "d01": "l01",
+    "d02": "l02",
+    "d03": "l03",
+    "d04": "l04",
+    "comm": "l05"
+  },
+  "legacyStorageKeys": [
+    "AP-V18-A1-08-progress",
+    "AP-V16-A1-U08-COMM-response",
+    "AP-V16-A1-U08-COMM-objective"
+  ],
+  "turkishReadings": {
+    "aufstehen": "aufştee-en",
+    "früh": "früü",
+    "duschen": "duuşen",
+    "danach": "danaa(ch₂)",
+    "die Arbeit / die Arbeiten": "di arbayt / di arbayten",
+    "fahren": "faaren",
+    "frühstücken": "früüştüken",
+    "das Buch / die Bücher": "das buu(ch₂) / di büü(ch₁)er",
+    "schlafen": "şlaafen",
+    "Ich stehe um sieben Uhr auf.": "i(ch₁) ştee-e um ziibın uur auf.",
+    "länger": "lenger",
+    "kaufen": "kaufen",
+    "das Brötchen / die Brötchen": "das brööt(ch₁)en / di brööt(ch₁)en",
+    "am Sonntag": "am zont aak",
+    "abends": "aabents",
+    "zusammen": "tsuzamen",
+    "der Sohn / die Söhne": "dea zoon / di zöö-ne",
+    "der Park / die Parks": "dea park / di parks",
+    "kochen": "ko(ch₂)en",
+    "Am Sonntag schlafe ich länger.": "am zont aak şlaafe i(ch₁) lenger.",
+    "anfangen": "anfangen",
+    "aufhören": "aufhöören",
+    "die Pause / die Pausen": "di pauze / di pauzen",
+    "abholen": "apho olen",
+    "nach der Arbeit": "naa(ch₂) dea arbayt",
+    "die Tochter / die Töchter": "di to(ch₂)ter / di tö(ch₁)ter",
+    "der Tagesablauf / die Tagesabläufe": "dea taagesaplauf / di taagesaployfe",
+    "zwölf": "tsvölf",
+    "der Sport": "dea şport",
+    "Ich fange um neun Uhr an.": "i(ch₁) fange um noyn uur an.",
+    "nehmen": "neemen",
+    "trinken": "trinken",
+    "das Fahrrad / die Fahrräder": "das faarrat / di faarreeder",
+    "zu Fuß": "tsu fuus",
+    "beide": "bayde",
+    "der Kaffee / die Kaffees": "dea kafee / di kafees",
+    "der Tee / die Tees": "dea tee / di tees",
+    "die Morgenroutine / die Morgenroutinen": "di morgınrutiine / di morgınrutiinen",
+    "beginnen": "beginen",
+    "Ich gehe zu Fuß.": "i(ch₁) gee-e tsu fuus.",
+    "wann": "van",
+    "morgens": "morgıns",
+    "halb sieben": "halp ziibın",
+    "die Mittagspause / die Mittagspausen": "di mitaakspauze / di mitaakspauzen",
+    "die Kantine / die Kantinen": "di kantiine / di kantiinen",
+    "spazieren gehen": "şpatsiiren gee-en",
+    "von zu Hause": "fon tsu hauze",
+    "meistens": "maystens",
+    "erst": "erst",
+    "Wann stehen Sie morgens auf?": "van ştee-en zii morgıns auf?"
+  },
+  "project": {
+    "title": {
+      "tr": "Uygulama görevi",
+      "en": "Practical task",
+      "de": "Praxisaufgabe"
+    },
+    "prompt": {
+      "tr": "Kurgusal bir günün altı cümlelik planını yazın; kalkış, ulaşım, işe başlama, öğle molası ve akşam. İki ayrılabilen fiil ve bir zaman-başta cümle kullanın.",
+      "en": "Write a six-sentence fictional day plan: getting up, commuting, work start, lunch and evening. Use two separable verbs and one time-first sentence.",
+      "de": "Schreiben Sie einen erfundenen Tagesplan mit sechs Sätzen: Aufstehen, Arbeitsweg, Beginn, Mittag und Abend. Verwenden Sie zwei trennbare Verben und einmal Zeitangabe zuerst."
+    },
+    "model": "Ich stehe um sieben Uhr auf. Danach frühstücke ich. Um acht Uhr fahre ich mit dem Bus zur Arbeit. Ich fange um neun Uhr an. Um zwölf Uhr mache ich eine Pause. Abends gehe ich spazieren.",
+    "criteria": [
+      {
+        "tr": "İki ayrılabilen fiil doğru ayrıldı.",
+        "en": "Two separable verbs are split correctly.",
+        "de": "Zwei trennbare Verben sind korrekt getrennt."
+      },
+      {
+        "tr": "Zaman başta olduğunda fiil ikinci konumda.",
+        "en": "The verb is second after a time phrase.",
+        "de": "Das Verb steht nach der Zeitangabe an zweiter Stelle."
+      },
+      {
+        "tr": "Günlük plan anlaşılır.",
+        "en": "The daily plan is clear.",
+        "de": "Der Tagesplan ist verständlich."
+      }
+    ]
+  }
+}
