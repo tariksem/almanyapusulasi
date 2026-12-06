@@ -12,7 +12,6 @@ const pages=[
   '/is-birakinca-saglik-sigortasi/',
   '/wohngeld/',
   '/kindergeld/',
-  '/haberler/',
   '/almanya-2026-resmi-esikler/',
   '/berufsunfaehigkeitsversicherung/'
 ];
@@ -106,11 +105,27 @@ try{
       records.push(row);await ctx.close();
     }
   }
+  for(const path of ['/pusulamix/','/de/pusulamix/']){
+    const ctx=await browser.newContext({locale:'tr-TR',serviceWorkers:'block'});
+    const page=await ctx.newPage(),trackerRequests=[];
+    page.on('request',r=>{if(isTracking(r.url()))trackerRequests.push(r.url());});
+    const row={path,pass:false};
+    try{
+      const response=await page.goto(SITE+path,{waitUntil:'domcontentloaded'});
+      assert.equal(response?.status(),200);
+      const csp=response.headers()['content-security-policy']||'';
+      for(const rule of ["frame-ancestors 'self'","object-src 'none'","base-uri 'self'","script-src 'self' 'unsafe-inline' https://www.googletagmanager.com","frame-src 'none'","form-action 'self'"])assert(csp.includes(rule),'Missing '+rule);
+      assert.equal(await page.locator('body[data-pusulamix="1"]').count(),1);
+      assert.equal(await page.locator('script[src*="analytics-consent"],script[src*="googletagmanager.com"],iframe').count(),0);
+      assert.equal(trackerRequests.length,0);
+      row.pass=true;
+    }catch(error){row.error=String(error);failures++;}finally{records.push(row);await ctx.close();}
+  }
 }finally{await browser.close();}
 fs.mkdirSync('audit-output',{recursive:true});
 fs.writeFileSync(REPORT,JSON.stringify({
   createdAt:new Date().toISOString(),site:SITE,
-  scope:'Eight selected static editorial pages with explicit Google Analytics consent lifecycle.',
+  scope:'Seven existing consent-aware editorial pages plus two tracker-free magazine editions.',
   results:records,
   limitations:'Browser sampling is not a full screen-reader audit or coverage of interactive calculators.',
 },null,2)+'\n');

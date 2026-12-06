@@ -1,4 +1,5 @@
 const fs=require('node:fs');
+const {integrateHome,validateHome}=require("./pusulamix/portal-cutover.cjs");
 const {select}=require('../assets/js/news-selection.js');
 const editorial=JSON.parse(fs.readFileSync('data/news-editorial.json','utf8')).items;
 const photos=JSON.parse(fs.readFileSync('data/news-photos.json','utf8')).items;
@@ -75,7 +76,7 @@ for(const l of langs){
  const original=fs.readFileSync(homeFile,'utf8');
  const pattern=/(<!-- AP_HOME_NEWS_START -->)[\s\S]*?(<!-- AP_HOME_NEWS_END -->)/;
  if(!pattern.test(original))throw Error('Missing home news block: '+l);
- let homeHtml=original.replace(pattern,(_,a,b)=>a+lead.map(n=>card(l,n.id,true)).join('')+b);
+ let homeHtml=integrateHome(original,l);
  const creditsLabel={tr:'Görsel kaynakları ve lisansları',en:'Image sources and licenses',de:'Bildquellen und Lizenzen'}[l];
  const panorama={tr:'Köln panoraması (kırpılmıştır)',en:'Cologne panorama (cropped)',de:'Köln-Panorama (zugeschnitten)'}[l];
  const credit=(name,author,page,license,licenseUrl)=>'<li><a href="'+esc(page)+'" rel="noopener noreferrer">'+esc(name)+'</a> · '+esc(author)+' · <a href="'+esc(licenseUrl)+'" rel="noopener noreferrer">'+esc(license)+'</a></li>';
@@ -83,12 +84,13 @@ for(const l of langs){
  const heroCredit=credit(panorama,'Juri Kowski','https://commons.wikimedia.org/wiki/File:Rheinpanorama_mit_Hohenzollernbr%C3%BCcke,_K%C3%B6lner_Dom,_Gro%C3%9F_St._Martin_und_Deutzer_Br%C3%BCcke.jpg','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/');
  const creditPattern=/(<!-- AP_HOME_CREDITS_START -->)[\s\S]*?(<!-- AP_HOME_CREDITS_END -->)/;
  if(!creditPattern.test(homeHtml))throw Error('Missing image credit block: '+l);
- homeHtml=homeHtml.replace(creditPattern,(_,a,b)=>a+'<details class="home-image-credits"><summary>'+creditsLabel+'</summary><ul>'+heroCredit+photoCredits+'</ul></details>'+b);
+ homeHtml=homeHtml.replace(creditPattern,(_,a,b)=>a+'<details class="home-image-credits"><summary>'+creditsLabel+'</summary><ul>'+heroCredit+'</ul></details>'+b);
  const newsSearch=active.map(({id})=>{const n=editions.get(id)[l];return {title:n.title,url:path(l,id),type:label[0],tags:[n.description,n.category,editorial[id].city,editorial[id].region].filter(Boolean).join(' ')};});
  const searchPayload='<script type="application/json" id="ap-news-search">'+JSON.stringify(newsSearch).replace(/</g,'\\u003c')+'</script>';
  homeHtml=homeHtml.replace(/<script type="application\/json" id="ap-news-search">[\s\S]*?<\/script>/g,'');
  homeHtml=homeHtml.replace('</body>',searchPayload+'</body>');
  if(!homeHtml.includes(searchPayload))throw Error('Failed to install localized news search index: '+l);
+ validateHome(homeHtml,l);
  fs.writeFileSync(homeFile,homeHtml);
  const existing=fs.existsSync(file)?fs.readFileSync(file,'utf8'):fs.readFileSync('haberler/index.html','utf8');
  const sections={tr:{general:'Gündem ve siyaset',migration:'Göç ve vatandaşlık',sport:'Spor Arenası',culture:'Magazin & Kültür',crime:'3. Sayfa · Asayiş',coffee:'Kahve Molası',money:'Cüzdan & Ekonomi',local:'Yerel Haberler',good:'İyi Haberler',consumer:'Tüketici ve Fırsatlar',tech:'Bilim ve Teknoloji'},en:{general:'Current affairs and politics',migration:'Migration and citizenship',sport:'Sports Arena',culture:'Culture & Entertainment',crime:'Crime & Safety',coffee:'Coffee Break',money:'Money & Economy',local:'Local News',good:'Good News',consumer:'Consumer News',tech:'Science and Technology'},de:{general:'Politik und Zeitgeschehen',migration:'Migration und Einbürgerung',sport:'Sportarena',culture:'Kultur & Unterhaltung',crime:'Polizei & Sicherheit',coffee:'Kaffeepause',money:'Geld & Wirtschaft',local:'Regionalnachrichten',good:'Gute Nachrichten',consumer:'Verbraucher und Angebote',tech:'Wissenschaft und Technik'}};

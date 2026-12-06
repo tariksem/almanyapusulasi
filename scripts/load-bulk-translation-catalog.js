@@ -69,5 +69,25 @@ module.exports=function loadBulkCatalog(){
     if(!entry)throw Error("Missing Minijob segment: "+tr);
     Object.assign(entry,{en,de});
   }
+
+  // Reviewed shared-shell wording changes for the PusulaMix portal cutover.
+  // Preserve all unrelated frozen runtime IDs; only remove the two former
+  // shared-shell strings if they do not occur elsewhere on that source page.
+  const {referencedRuntimeSegments,fileFromPath}=require('./bulk-i18n-lib.js');
+  const formerShellIds=['Haberler','Güncel gelişmeler'].map(segmentId);
+  const magazineCopy={tr:'Dijital dergi · Gündem, hayat, eğlence',en:'Digital magazine · Current affairs, life and entertainment',de:'Digitales Magazin · Aktuelles, Leben und Unterhaltung'};
+  const magazineId=segmentId(magazineCopy.tr);
+  catalog.strings[magazineId]=magazineCopy;
+  for(const page of Object.values(catalog.pages)){
+    const sourceFile=page.sourceFile||fileFromPath(page.path);
+    if(!fs.existsSync(sourceFile))continue;
+    const source=fs.readFileSync(sourceFile,'utf8');
+    if(!source.includes('/assets/js/analytics-consent.js'))continue;
+    const actual=new Set(referencedRuntimeSegments(source).map(item=>item.id));
+    const prior=new Set(page.runtime||[]);
+    for(const id of formerShellIds)if(!actual.has(id))prior.delete(id);
+    if(actual.has(magazineId))prior.add(magazineId);
+    page.runtime=[...prior];
+  }
   return catalog;
 };

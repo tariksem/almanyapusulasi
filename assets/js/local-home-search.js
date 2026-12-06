@@ -16,7 +16,7 @@ const LIVE_HOME_SEARCH=[
  ['blue-card-suresiz-oturum','guide',rows('Blue Card – süresiz oturum','EU Blue Card to permanent residence','Blaue Karte EU zur Niederlassungserlaubnis'),'mavi kart niederlassungserlaubnis 21 27 ay permanent residence'],
  ['almanya-2026-resmi-esikler','guide',rows('Almanya 2026 resmî eşikleri','2026 official thresholds','Amtliche Grenzwerte 2026'),'resmi rakamlar kindergeld maaş official threshold'],
  ['araba-toplam-maliyet-hesaplayici','tool',rows('Araba toplam maliyet hesaplayıcı','Car total cost calculator','Autokostenrechner'),'oto maliyet kfz araç masraf car auto'],
- ['haberler','newsType',rows('Güncel haberler','Latest news','Aktuelle Nachrichten'),'haber güncel news nachrichten 2027']
+ ['pusulamix','newsType',rows('PusulaMix','PusulaMix','PusulaMix'),'haber güncel news nachrichten dergi magazin quiz test pusulamix']
 ];
 
 function init(){
@@ -29,7 +29,7 @@ function init(){
  const prefix=lang==="tr"?"":"/"+lang;
  const labels=lang==="tr"?{none:"Eşleşen sonuç bulunamadı",type:"Rehber",tr:"Türkçe",open:"Aç"}:lang==="de"?{none:"Keine passenden Ergebnisse",type:"Ratgeber",tr:"Auf Türkisch",open:"Öffnen"}:{none:"No matching results",type:"Guide",tr:"In Turkish",open:"Open"};
  const fold=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss").replace(/ı/g,"i");
- const entries=LIVE_HOME_SEARCH.map(([slug,type,titles,tags,onlyTR])=>({url:(onlyTR?"":prefix)+"/"+slug+"/",title:titles[idx],tags,tr:lang!=="tr"&&!!onlyTR,type:({tr:{tool:"Araç",guide:"Rehber",learnType:"Öğrenme",newsType:"Haber"},en:{tool:"Tool",guide:"Guide",learnType:"Learning",newsType:"News"},de:{tool:"Rechner",guide:"Ratgeber",learnType:"Lernen",newsType:"Nachrichten"}})[lang][type]}));
+ const entries=LIVE_HOME_SEARCH.map(([slug,type,titles,tags,onlyTR])=>({url:(onlyTR||slug==="pusulamix"&&lang==="en"?"":prefix)+"/"+slug+"/",title:titles[idx],tags,tr:lang!=="tr"&&(!!onlyTR||slug==="pusulamix"&&lang==="en"),type:({tr:{tool:"Araç",guide:"Rehber",learnType:"Öğrenme",newsType:"Haber"},en:{tool:"Tool",guide:"Guide",learnType:"Learning",newsType:"News"},de:{tool:"Rechner",guide:"Ratgeber",learnType:"Lernen",newsType:"Nachrichten"}})[lang][type]}));
  for(const a of document.querySelectorAll("main.ap-home-v53-main a[href^='/']")){
   const url=a.getAttribute("href");
   if(entries.some(e=>e.url===url)||url.includes("#"))continue;

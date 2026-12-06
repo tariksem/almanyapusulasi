@@ -11,7 +11,10 @@ const hostTests=[
  ['http://www.almanyapusulasi.de/',308,SITE+'/'],
  ['https://www.almanyapusulasi.de/',308,SITE+'/'],
  ['https://www.almanyapusulasi.de/kindergeld-2026/',301,SITE+'/kindergeld/'],
- [SITE+'/araclar',308,SITE+'/araclar/']
+ [SITE+'/araclar',308,SITE+'/araclar/'],
+ [SITE+'/haberler/',301,SITE+'/pusulamix/'],
+ [SITE+'/de/haberler/',301,SITE+'/de/pusulamix/'],
+ [SITE+'/en/haberler/',301,SITE+'/pusulamix/']
 ];
 await Promise.all(hostTests.map(async([url,status,target])=>{
  const {response}=await get(url);
@@ -119,7 +122,8 @@ await Promise.all([
   '/is-birakinca-saglik-sigortasi/',
   '/wohngeld/',
   '/kindergeld/',
-  '/haberler/',
+  '/pusulamix/',
+  '/de/pusulamix/',
   '/almanya-2026-resmi-esikler/',
   '/berufsunfaehigkeitsversicherung/'
 ].map(async path=>{

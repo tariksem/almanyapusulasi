@@ -1,6 +1,10 @@
 const fs=require('node:fs');
 const assert=require('node:assert/strict');
+const {validateHome}=require('./pusulamix/portal-cutover.cjs');
 let baseline;
+// Also guard the tracked source (the build must never resurrect the old section).
+const sourceHomes=JSON.parse(fs.readFileSync('data/home-v53.json','utf8'));
+for(const lang of ['tr','en','de'])validateHome(sourceHomes[lang],lang);
 for(const lang of ['tr','en','de']){
  const prefix=lang==='tr'?'':lang+'/';
  const hub=fs.readFileSync(prefix+'haberler/index.html','utf8');
@@ -12,7 +16,8 @@ for(const lang of ['tr','en','de']){
  const portal=links(hub),featured=links(home);
  assert.equal(new Set(portal).size,portal.length);
  assert.equal(new Set(featured).size,featured.length);
- assert.ok(featured.length>0&&featured.length<=3,lang+": up to three service news cards");
+ assert.equal(featured.length,0,lang+': legacy home news cards must not return');
+ validateHome(home,lang);
  const slideLinks=[...hub.matchAll(/<a class="news-slide" data-slide-index="(\d+)" href="([^"]+)"( hidden)?>/g)];
  const imageCount=portal.filter(h=>hub.includes('src="/assets/news/photos/'+h.split('/').filter(Boolean).at(-1)+'.jpg"')).length;
  assert.equal(slideLinks.length,Math.min(10,imageCount),lang+': headline slider count');

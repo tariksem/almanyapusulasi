@@ -12,7 +12,7 @@ const routes=[
   '/','/goc-kariyer/','/araclar/','/saglik-sigortasi/',
   '/aile-cocuk/','/finans/','/vatandaslik/','/yerlesim/',
   '/blue-card/','/familienversicherung/','/kinderzuschlag/',
-  '/private-krankenversicherung-pkv-2026/','/haberler/',
+  '/private-krankenversicherung-pkv-2026/','/haberler/inflation-kasim-2026-on-veri/',
   '/brutto-netto-hesaplayici-2026/','/chancenkarte-puan-hesaplayici-2026/',
   '/nebenkosten-abrechnung-kontrolu/','/warmmiete-kira-butcesi-hesaplayici/',
   '/almanca-mektup-asistani/','/almanya-emeklilik-hesaplayici-2026/',
@@ -32,7 +32,7 @@ const routes=[
 const captures=new Set([
   '/','/goc-kariyer/','/blue-card/','/familienversicherung/',
   '/araclar/','/brutto-netto-hesaplayici-2026/',
-  '/nebenkosten-abrechnung-kontrolu/','/haberler/',
+  '/nebenkosten-abrechnung-kontrolu/','/haberler/inflation-kasim-2026-on-veri/',
   '/sigorta-secim-araci/','/chancenkarte-puan-hesaplayici-2026/',
   '/warmmiete-kira-butcesi-hesaplayici/'
 ]);

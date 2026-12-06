@@ -27,6 +27,8 @@ const EDITORIAL_CSP_PAGES=new Set([
   '/wohngeld/',
   '/kindergeld/',
   '/haberler/',
+  '/pusulamix/',
+  '/de/pusulamix/',
   '/almanya-2026-resmi-esikler/',
   '/berufsunfaehigkeitsversicherung/'
 ]);
