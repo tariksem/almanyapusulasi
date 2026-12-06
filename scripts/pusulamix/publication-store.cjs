@@ -10,6 +10,13 @@ const slug=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const article=/^\/(?:de\/|en\/)?(?:haberler|almanyada-yasam)\/[a-z0-9]+(?:-[a-z0-9]+)*\/$/;
 const site='https://almanyapusulasi.de';
 const canonical=h=>h.match(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i)?.[1];
+function schemaNodes(html){
+ const out=[];
+ for(const m of html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
+  try{const x=JSON.parse(m[1]);out.push(...(Array.isArray(x)?x:Array.isArray(x?.['@graph'])?x['@graph']:[x]));}catch{/* only well-formed authoritative metadata */}
+ }
+ return out;
+}
 function validate(p){
  assert(validDay(p.asOf),'invalid as-of');
  assert(Array.isArray(p.rows)&&p.rows.length,'empty news projection');
@@ -22,6 +29,9 @@ function validate(p){
    assert.equal(href,(lang==='tr'?'':'/de')+'/'+kind+'/'+r.id+'/');
    assert(typeof title==='string'&&title.trim()&&typeof description==='string'&&description.trim(),'empty localized metadata');
    assert(p.articles[href],'missing article '+href);
+   const item=schemaNodes(p.articles[href]).find(n=>n?.['@type']===(kind==='haberler'?'NewsArticle':'Article')&&n.headline===title&&n.description===description);
+   assert(item,'localized article metadata differs from D1 listing: '+href);
+   if(kind==='haberler')assert.equal(item.datePublished?.slice(0,10),r.date,'original publication date differs');
   }
  };
  const ids=new Set();

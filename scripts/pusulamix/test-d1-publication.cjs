@@ -11,6 +11,15 @@ const cwd=process.env.PM_TEST_ROOT||process.cwd();
 const day='2026-12-06',commit='a'.repeat(40);
 function setup(){const db=new DatabaseSync(':memory:');db.exec(migration);return {db,api:localDb(db)};}
 const source=()=>collectLegacyPublication({root:cwd,asOf:day});
+function revise(p,title){
+ const r=p.rows[0],href=r.copies.tr.href,old=r.copies.tr.title;
+ r.copies.tr.title=title;
+ // Update actual structured article metadata as well as listing text.
+ p.articles[href]=p.articles[href].replace(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi,(tag,json)=>{
+  try{const value=JSON.parse(json);const nodes=Array.isArray(value)?value:Array.isArray(value?.['@graph'])?value['@graph']:[value];for(const n of nodes)if(n?.['@type']==='NewsArticle'&&n.headline===old)n.headline=title;return tag.replace(json,JSON.stringify(value).replace(/</g,'\\u003c'));}catch{return tag}
+ });
+}
+
 test('existing published content is round-tripped exactly, including all 30 guides and original archived URLs',async t=>{
  const {db,api}=setup();t.after(()=>db.close());
  const p=source(),res=await stage(api,p,commit);
@@ -54,7 +63,7 @@ test('D1 output matches the legacy design exactly, with no JSON or source hub av
  assert(!fs.existsSync(path.join(b,'almanyada-yasam/index.html')));
  console.log('14 pages are byte-identical except D1 release evidence marker.');
  // Proof of authority: a new public revision in DB changes the actual rendered headline.
- const changed=structuredClone(p);changed.rows[0].copies.tr.title='D1 projection verification';
+ const changed=structuredClone(p);revise(changed,'D1 projection verification');
  const next=await stage(api,changed,'b'.repeat(40));
  build({root:b,asOf:day,knownPaths,publication:next.publication,dataRelease:next.id});
  assert(fs.readFileSync(path.join(b,'pusulamix/index.html'),'utf8').includes('D1 projection verification'));
@@ -64,13 +73,14 @@ test('sealed history, CAS rollback, corrupted snapshot, and missing D1 fail clos
  const p=source(),r=await stage(api,p,commit);
  assert.throws(()=>db.exec("UPDATE pm_pub_blob SET payload='tamper'"),/immutable/);
  await activate(api,r.id,0);
- const next=structuredClone(p);next.rows[0].copies.tr.title+=' updated';
+ const next=structuredClone(p);revise(next,next.rows[0].copies.tr.title+' updated');
  const advance=await stage(api,next,'b'.repeat(40));
  await assert.rejects(activate(api,advance.id,0),/head moved/);
  await activate(api,advance.id,1);
  assert.equal((await readCurrent(api)).id,advance.id);
  await activate(api,r.id,2);
  assert.equal((await readCurrent(api)).id,r.id);
+ const mismatch=structuredClone(p);mismatch.rows[0].copies.tr.title+=' mismatch';assert.throws(()=>encode(mismatch,commit),/metadata differs/);
  const bad=structuredClone(p);delete bad.articles[bad.guides[0].copies.tr.href];
  assert.throws(()=>encode(bad,commit),/missing article/);
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'pm-d1-tamper-'));t.after(()=>fs.rmSync(root,{recursive:true,force:true}));

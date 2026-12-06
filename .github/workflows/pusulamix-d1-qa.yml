@@ -34,3 +34,5 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/pm-d1-qa" --no-save --package-lock=false miniflare@4.20260730.0
           NODE_PATH="$RUNNER_TEMP/pm-d1-qa/node_modules" node --test scripts/pusulamix/test-real-d1-publication.cjs
+      - name: End-to-end repository D1-backed discovery
+        run: node scripts/pusulamix/qa-d1-discovery.cjs

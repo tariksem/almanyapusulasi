@@ -23,7 +23,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
-      - name: Generate and validate discovery assets
+      - name: Generate reviewed source inputs
         run: |
           node scripts/prepare-news-photos.js --download
           node scripts/generate-translated-guides.js
@@ -48,6 +48,23 @@ jobs:
           node --check assets/js/news-v3.js
           node --test tests/news-selection.test.cjs
           node scripts/generate-news-v3.js
+
+      - name: Resolve verified PusulaMix production D1
+        env:
+          CLOUDFLARE_D1_API_TOKEN: ${{ secrets.CLOUDFLARE_D1_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node scripts/pusulamix/d1-provision.cjs
+      - name: Wait for primary verified D1 release
+        env:
+          CLOUDFLARE_D1_API_TOKEN: ${{ secrets.CLOUDFLARE_D1_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          day="$(date -u +%F)"
+          echo "NEWS_AS_OF=$day" >> "$GITHUB_ENV"
+          node scripts/pusulamix/d1-publication.cjs wait-for-verified "$RUNNER_TEMP/pm-d1-release.json" "$GITHUB_SHA" "$day"
+
+      - name: Generate and validate D1-backed publication and discovery assets
+        run: |
           node scripts/generate-discovery.js
           node scripts/validate-news-editions.js
           node scripts/validate-news-photos.js
@@ -150,7 +167,7 @@ jobs:
           python scripts/validate-release-quality.py .
 
       - name: Exclude Academy test fixtures from Pages artifact
-        run: rm -rf scripts/tests/academy
+        run: rm -rf scripts/tests/academy scripts/pusulamix
       - name: Upload static site
         uses: actions/upload-pages-artifact@v4
         with:
