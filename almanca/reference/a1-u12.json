@@ -12,17 +12,17 @@
     "de": "Verbinden Sie A1-Alltagskompetenzen und machen Sie eine Lernkontrolle. Dies ist keine offizielle Zertifikatsprüfung."
   },
   "shortGoal": {
-    "tr": "A1 günlük yaşam becerilerini birleştirin ve genel değerlendirme yapın. Bu bir resmî sertifika sınavı değildir.",
-    "en": "Combine A1 everyday skills and complete an overall assessment. This is not an official certificate exam.",
-    "de": "Verbinden Sie A1-Alltagskompetenzen und machen Sie eine Lernkontrolle. Dies ist keine offizielle Zertifikatsprüfung."
+    "tr": "A1 becerilerini pekiştirin.",
+    "en": "Consolidate A1 skills.",
+    "de": "A1-Kenntnisse festigen."
   },
   "lessons": [
     {
       "id": "l01",
       "title": {
-        "tr": "Tanışma ve kişisel bilgiler tekrarı",
-        "en": "Review introductions and personal details",
-        "de": "Vorstellung und persönliche Angaben"
+        "tr": "Tanışma ve bilgiler",
+        "en": "Introductions and details",
+        "de": "Vorstellung und Angaben"
       },
       "goal": {
         "tr": "Öğrenin: Tanışma ve kişisel bilgiler tekrarı",
@@ -506,9 +506,9 @@
     {
       "id": "l02",
       "title": {
-        "tr": "Kısa mesaj ve randevu",
-        "en": "Short messages and appointments",
-        "de": "Kurznachricht und Termin"
+        "tr": "Mesaj ve randevu",
+        "en": "Messages and appointments",
+        "de": "Nachricht und Termin"
       },
       "goal": {
         "tr": "Öğrenin: Kısa mesaj ve randevu",
@@ -1481,9 +1481,9 @@
     {
       "id": "l04",
       "title": {
-        "tr": "Cumartesi planı: aile, ulaşım ve ev",
-        "en": "Saturday plan: family, transport and home",
-        "de": "Samstagsplan: Familie, Verkehr und Zuhause"
+        "tr": "Cumartesi planı",
+        "en": "Saturday plan",
+        "de": "Samstagsplan"
       },
       "goal": {
         "tr": "Öğrenin: Cumartesi planı: aile, ulaşım ve ev",
@@ -1967,7 +1967,7 @@
     {
       "id": "l05",
       "title": {
-        "tr": "Bir buluşma planlayın",
+        "tr": "Buluşma planı",
         "en": "Plan a meeting",
         "de": "Ein Treffen planen"
       },
@@ -2981,7 +2981,7 @@
       "id": "test-19",
       "type": "choice",
       "prompt": {
-        "tr": "Emma dersi ne zaman tekrar ediyor?",
+        "tr": "Emma kelimeleri ne zaman tekrar ediyor?",
         "en": "When does Emma review vocabulary?",
         "de": "Wann wiederholt Emma die Wörter?"
       },
