@@ -29,6 +29,32 @@ function verifyMenu(shell,ui){
  assert(shell.includes('href:"/pusulamix/",label:"PusulaMix"'),'TR global menu missing PusulaMix');
  assert(!shell.includes('href:"/haberler/",label:"Haberler"'),'Legacy global menu remains');
  assert(ui.includes('["PusulaMix","PusulaMix","/pusulamix/",null]')&&ui.includes('"/de/pusulamix/"'),'Localized global menu missing PusulaMix');
+ assert(!ui.includes('enhanceLifeNavigation')&&!ui.includes('ap-life-nav')&&!ui.includes('["Living in Germany","Alltag in Deutschland"'),'Legacy life magazine navigation remains');
+}
+const lifeIds=['cop-ayristirma-takvimi','kiralik-ev-bulma','komsuluk-ve-sessizlik','arkadas-edinmek','kita-ve-okul','doktor-ve-acil','ogrenci-yasami-ve-butce','adres-kaydi-anmeldung','rundfunkbeitrag','telefon-internet-sozlesmeleri'];
+async function verifyLife(read){
+ for(const lang of ['tr','de']){
+  const category=await read(cutover.cat(lang,'hayat'));
+  validateMagazine(category,lang);
+  assert(category.includes('class="pm-section pm-life-discover"')&&category.includes('id="ency-query"')&&category.includes('id="life-random-hero"'),lang+' integrated discovery controls missing');
+  assert.equal((category.match(/class="life-card-illustration"/g)||[]).length,10,lang+' ten original illustrations');
+  assert.equal((category.match(/class="life-card-link"/g)||[]).length,10,lang+' ten original guide links');
+  for(const id of lifeIds)assert(category.includes('href="'+root(lang)+'almanyada-yasam/'+id+'/"'),lang+' missing guide '+id);
+  for(const filter of ['all','home','social','family','student','new'])assert(category.includes('data-filter="'+filter+'"'),lang+' missing life filter');
+  const quiz=await read(cutover.cat(lang,'testler'));
+  assert(quiz.includes('id="life-quiz-form"')&&quiz.includes('id="life-quiz-result"'),lang+' original quiz missing');
+ }
+ const en=await read('/en/almanyada-yasam/');
+ assert(en.includes('id="ency-results"')&&en.includes('id="life-quiz-form"')&&en.includes('rel="canonical" href="'+BASE+'/en/almanyada-yasam/"'),'English guide index lost');
+ assert(!/<link[^>]*hreflang=/i.test(en),'English guide index must not advertise retired alternate roots');
+ for(const lang of langs){
+  const paths=lifeIds.map(id=>root(lang)+'almanyada-yasam/'+id+'/');
+  await Promise.all(paths.map(async p=>{
+   const html=await read(p);
+   assert(html.includes('rel="canonical" href="'+BASE+p+'"')&&html.includes('id="practical"')&&html.includes('id="sources"'),p+' guide lost its canonical source content');
+  }));
+ }
+ return 30;
 }
 async function inspect(read){
  for(const lang of langs)cutover.validateHome(await read(root(lang)),lang);
@@ -44,7 +70,8 @@ async function inspect(read){
   const content=await read(article);
   assert(content.includes('rel="canonical" href="'+BASE+article+'"'),article+' canonical story broken');
  }
- return {homeCount:0,archiveCount:ids.tr.archive.length,pusulamixSliderCount:ids.tr.slides.length,pusulamixCategories:6};
+ const lifeGuides=await verifyLife(read);
+ return {homeCount:0,archiveCount:ids.tr.archive.length,pusulamixSliderCount:ids.tr.slides.length,pusulamixCategories:6,lifeGuides};
 }
 if(mode==='bundle'){
  const read=async p=>fs.readFileSync('dist'+p+(p.endsWith('/')?'index.html':''),'utf8');
@@ -53,6 +80,10 @@ if(mode==='bundle'){
   const legacy=root(lang)+'haberler/';
   const content=await read(legacy);
   assert(content.includes('http-equiv="refresh"')&&content.includes('url='+cutover.magazine(lang))&&!content.includes('class="news-card"'),legacy+' fallback not retired');
+ }
+ for(const lang of ['tr','de']){
+  const content=await read(root(lang)+'almanyada-yasam/');
+  assert(content.includes('http-equiv="refresh"')&&content.includes('url='+cutover.cat(lang,'hayat')),'Life redirect fallback invalid '+lang);
  }
  const stamp={commit:SHA,createdAt:new Date().toISOString(),...counts};
  fs.writeFileSync('dist/release-status.json',JSON.stringify(stamp)+'\n');
@@ -79,6 +110,11 @@ if(mode==='bundle'){
     const from=root(lang)+'haberler/',response=await get(from,'manual');
     assert.equal(response.status,301,from+' legacy portal not retired');
     assert.equal(response.headers.get('location'),BASE+cutover.magazine(lang)+'?release='+SHA,from+' wrong redirect destination');
+   }
+   for(const [old,target] of Object.entries(cutover.lifeRetiredRoots)){
+    const response=await get(old,'manual');
+    assert.equal(response.status,301,old+' life root not retired');
+    assert.equal(response.headers.get('location'),BASE+target+'?release='+SHA,old+' incorrect life destination');
    }
    console.log('Live PusulaMix cutover verified:',SHA,counts);last=null;break;
   }catch(error){last=error;console.error('Live release check '+attempt+'/6:',error.message);if(attempt<6)await sleep(5000);}

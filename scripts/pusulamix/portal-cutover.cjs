@@ -15,6 +15,10 @@ const retiredRoots=Object.fromEntries(['tr','de','en'].flatMap(lang=>{
  const p=(lang==='tr'?'':'/'+lang)+'/haberler/';
  return [p,p.slice(0,-1),p+'index.html'].map(old=>[old,magazine(lang)]);
 }));
+const lifeRetiredRoots=Object.fromEntries(['tr','de'].flatMap(lang=>{
+ const p=(lang==='tr'?'':'/'+lang)+'/almanyada-yasam/';
+ return [p,p.slice(0,-1),p+'index.html'].map(old=>[old,cat(lang,'hayat')]);
+}));
 function homeSection(lang,credits=''){
  const tr=lang==='tr',de=lang==='de';
  const label=tr?'Dijital dergi':de?'Digitales Magazin':'Digital magazine';
@@ -33,6 +37,7 @@ function integrateHome(html,lang){
 function validateHome(html,lang){
  const block=html.match(/<section\b[^>]*data-pm-home="true"[^>]*>[\s\S]*?<\/section>/)?.[0];
  assert(block,lang+': missing PusulaMix home integration');
+ assert(!/<section\b[^>]*class="block life-band"/.test(html),lang+': independent life magazine remains');
  assert(!html.includes('class="section news-home"')&&!html.includes('class="news-card"'),lang+': legacy homepage news cards remain');
  assert(block.includes('href="'+magazine(lang)+'"'),lang+': magazine entry missing');
  assert.equal((block.match(/class="pm-home-category"/g)||[]).length,6,lang+': six category links required');
@@ -41,22 +46,27 @@ function validateHome(html,lang){
  if(lang==='en')assert(block.includes('href="/de/pusulamix/" hreflang="de"')&&block.includes('href="/pusulamix/" hreflang="tr"'),'English page must identify both magazine languages');
  return 6;
 }
-function redirectHtml(lang){
- const target=magazine(lang),message=lang==='de'?'Weiter zu PusulaMix':lang==='en'?'Continue to PusulaMix (Turkish / German)':'PusulaMix’e devam et';
+function redirectHtml(lang,kind='news'){
+ const target=kind==='life'?cat(lang,'hayat'):magazine(lang),message=lang==='de'?'Weiter zu PusulaMix':lang==='en'?'Continue to PusulaMix (Turkish / German)':'PusulaMix’e devam et';
  return '<!doctype html><html lang="'+lang+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PusulaMix</title><meta name="description" content="'+message+'"><meta name="robots" content="noindex,follow"><link rel="canonical" href="'+SITE+target+'"><meta http-equiv="refresh" content="0;url='+target+'"></head><body><main><h1>PusulaMix</h1><p><a href="'+target+'">'+message+'</a></p>'+(lang==='en'?'<p><a href="/de/pusulamix/" hreflang="de">Deutsch</a></p>':'')+'</main></body></html>\n';
 }
 // At final bundle time only, rewrite exact old hub anchors, not individual story URLs,
 // canonical article metadata, feed paths, or text mentioning real news.
 function rewritePortalLinks(html){
- return html.replace(/<a\b([^>]*?)href=(["'])(\/(?:de\/|en\/)?haberler(?:\/index\.html|\/)?)(?:#(?:news|arsiv))?\2([^>]*)>([\s\S]*?)<\/a>/gi,(all,before,q,old,after,body)=>{
+ const news=html.replace(/<a\b([^>]*?)href=(["'])(\/(?:de\/|en\/)?haberler(?:\/index\.html|\/)?)(?:#(?:news|arsiv))?\2([^>]*)>([\s\S]*?)<\/a>/gi,(all,before,q,old,after,body)=>{
   const target=retiredRoots[old];if(!target)return all;
   const strip=attrs=>attrs.replace(/\s+(?:hreflang|lang)=(["'])[^"']*\1/gi,'');
   const label=body.replace(/^(?:\s*)(?:Haberler|Tüm haberler|Haberler arşivi|Haber arşivi|Haber arşivinin tamamı|News|All news|Latest news|Nachrichten|Alle Nachrichten|Zum gesamten Nachrichtenarchiv)(?:\s*→)?\s*$/i,'PusulaMix');
   return '<a'+strip(before)+'href='+q+target+q+strip(after)+(old.startsWith('/en/')?' hreflang="tr"':'')+'>'+label+'</a>';
  });
+ return news.replace(/<a\b([^>]*?)href=(["'])(\/(?:de\/)?almanyada-yasam(?:\/index\.html|\/)?)(#[^"']*)?\2([^>]*)>([\s\S]*?)<\/a>/gi,(all,before,q,old,fragment,after,body)=>{
+  const target=lifeRetiredRoots[old];if(!target)return all;
+  const label=body.replace(/^(?:\s*)(?:Almanya[’']da Hayat|Almanya[’']da Yaşam|Günlük Yaşam|Leben in Deutschland|Alltag in Deutschland|Alltag)(?:\s*✦)?\s*$/i,old.startsWith('/de/')?'Leben &amp; Entdecken':'Hayat &amp; Keşfet');
+  return '<a'+before+'href='+q+target+(fragment||'')+q+after+'>'+label+'</a>';
+ });
 }
 function versionAssets(html,sha){
  const version=/^[a-f0-9]{40}$/i.test(sha||'')?sha:'pm-cutover-20261206';
- return html.replace(/((?:src|href)=["'])(\/assets\/(?:js\/analytics-consent\.js|js\/i18n-ui\.js|js\/local-home-search\.js|home-v53\.css))(\?[^"']*)?(["'])/g,(_,prefix,asset,old,quote)=>prefix+asset+'?v='+version+quote);
+ return html.replace(/((?:src|href)=["'])(\/assets\/(?:js\/analytics-consent\.js|js\/i18n-ui\.js|js\/local-home-search\.js|home-v53\.css|pusulamix\/mix\.css))(\?[^"']*)?(["'])/g,(_,prefix,asset,old,quote)=>prefix+asset+'?v='+version+quote);
 }
-module.exports={magazine,cat,cats,retiredRoots,homeSection,integrateHome,validateHome,redirectHtml,rewritePortalLinks,versionAssets};
+module.exports={magazine,cat,cats,retiredRoots,lifeRetiredRoots,homeSection,integrateHome,validateHome,redirectHtml,rewritePortalLinks,versionAssets};

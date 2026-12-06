@@ -75,14 +75,23 @@ for(const token of ['life-random-hero','life-quiz-form','life-quiz-result','aria
 const shell=fs.readFileSync('assets/js/analytics-consent.js','utf8');
 const ui=fs.readFileSync('assets/js/i18n-ui.js','utf8');
 const registry=fs.readFileSync('scripts/i18n-registry.js','utf8');
-assert.ok(ui.includes('function enhanceLifeNavigation()'),'three-language Life navigation enhancer');
-assert.ok(ui.includes('upsert(primary,"primary")'),'Life menu sticker must appear in top navigation');
-assert.ok(ui.includes('upsert(secondary,"secondary")'),'Life menu must appear in secondary navigation');
-assert.ok(ui.includes('upsert(mega,"mega")'),'Life category must appear in all guides');
-for(const label of ['Almanya’da Hayat','Life in Germany','Leben in Deutschland'])assert.ok(ui.includes(label),'Missing localized life menu: '+label);
-const shellCss=fs.readFileSync('assets/site-shell.css','utf8');
-for(const token of ['.ap-life-nav','.ap-life-secondary','.ap-life-mega','#ffe06a','#262343','#ff719b','prefers-reduced-motion'])assert.ok(shellCss.includes(token),'Missing approved Magazine V1 navigation styling: '+token);
+// Previous life hub remains a source-only build input for TR/DE. The navigation
+// must no longer insert an independent life magazine into the shared shell.
+assert.ok(!ui.includes('enhanceLifeNavigation')&&!ui.includes('ap-life-nav'),'Retired independent life navigation still present');
+assert.ok(!ui.includes('["Living in Germany","Alltag in Deutschland"'),'Retired localized life category still present');
+assert.ok(ui.includes('["Everyday guides","/en/almanyada-yasam/"]'),'Retain English guide index in resources');
+const {cat,lifeRetiredRoots}=require('./pusulamix/portal-cutover.cjs');
+const redirects=JSON.parse(fs.readFileSync('scripts/redirect-map.json','utf8'));
+for(const [old,target] of Object.entries(lifeRetiredRoots))assert.equal(redirects[old],'https://almanyapusulasi.de'+target);
+for(const lang of ['tr','de']){
+ const category=fs.readFileSync(cat(lang,'hayat').slice(1)+'index.html','utf8');
+ assert.ok(category.includes('class="pm-section pm-life-discover"')&&category.includes('id="ency-query"')&&category.includes('id="life-random-hero"'),'Life discovery not integrated: '+lang);
+ assert.equal((category.match(/class="life-card-illustration"/g)||[]).length,10,lang+' migrated artwork count');
+ for(const slug of chapters)assert.ok(category.includes('href="'+(lang==='tr'?'':'/de')+'/almanyada-yasam/'+slug+'/"'),lang+' migrated guide '+slug);
+ for(const filter of ['home','social','family','student','new'])assert.ok(category.includes('data-filter="'+filter+'"'),lang+' migrated filter '+filter);
+ assert.ok(category.includes('/assets/encyclopedia.js'),lang+' discovery interactions');
+}
 assert.ok(registry.includes("'almanyada-yasam'"),'i18n registry entry');
 const search=fs.readFileSync('assets/encyclopedia.js','utf8');
 for(const token of ['data-filter','aria-pressed','ency-query','ency-empty','normalize('])assert.ok(search.includes(token),'Search/filter functionality: '+token);
-console.log('Life magazine checks passed: 3 playful illustrated hubs, 30 themed guides, 10 original artworks per locale, 3-question quiz, category search and language routes.');
+console.log('Life integration checks passed: 3 preserved source hubs, 30 canonical guides, 10 original artworks per locale, TR/DE discovery migration, 3-question quiz, category search and language routes.');

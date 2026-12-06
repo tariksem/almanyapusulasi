@@ -23,8 +23,12 @@ function walk(directory){
   const relative=path.relative(root,file).replaceAll(path.sep,'/');
   const hub=relative.match(/^(?:(en|de)\/)?haberler\/index\.html$/);
   if(hub){fs.writeFileSync(file,cutover.redirectHtml(hub[1]||'tr'),'utf8');results.skippedRedirects++;continue;}
+  const lifeHub=relative.match(/^(?:(de)\/)?almanyada-yasam\/index\.html$/);
+  if(lifeHub){fs.writeFileSync(file,cutover.redirectHtml(lifeHub[1]||'tr','life'),'utf8');results.skippedRedirects++;continue;}
   const original=fs.readFileSync(file,'utf8');
-  const html=cutover.versionAssets(cutover.rewritePortalLinks(original),process.env.GITHUB_SHA);
+  const links=cutover.rewritePortalLinks(original);
+  const retained=relative==='en/almanyada-yasam/index.html'?links.replace(/<link\b[^>]*rel=["']alternate["'][^>]*hreflang=["'][^"']+["'][^>]*>/gi,''):links;
+  const html=cutover.versionAssets(retained,process.env.GITHUB_SHA);
   if(/<meta[^>]*http-equiv=["']refresh["']/i.test(html)){results.skippedRedirects++;continue;}
   results.scanned++;
   let count=0;

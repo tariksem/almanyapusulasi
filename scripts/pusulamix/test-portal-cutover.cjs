@@ -47,3 +47,31 @@ test('only changed UI assets receive cache-busting release version',()=>{
  assert(updated.includes('/assets/js/i18n-core.js"'));
  assert.equal(versionAssets(updated,sha),updated);
 });
+
+test('life hub retirement is strictly TR/DE root only, with English guide index and all article paths intact',()=>{
+ const {lifeRetiredRoots}=require('./portal-cutover.cjs');
+ assert.equal(Object.keys(lifeRetiredRoots).length,6);
+ for(const lang of ['tr','de']){
+  const prefix=lang==='tr'?'':'/de';
+  const base=prefix+'/almanyada-yasam/';
+  for(const old of [base,base.slice(0,-1),base+'index.html'])assert.equal(lifeRetiredRoots[old],cat(lang,'hayat'));
+  const original='<a href="'+base+'#discover">Return</a><a href="'+base+'cop-ayristirma-takvimi/">Guide</a>';
+  const transformed=rewritePortalLinks(original);
+  assert(transformed.includes('href="'+cat(lang,'hayat')+'#discover"'));
+  assert(transformed.includes('href="'+base+'cop-ayristirma-takvimi/"'));
+  assert.equal(rewritePortalLinks(transformed),transformed);
+  assert(redirectHtml(lang,'life').includes('url='+cat(lang,'hayat')));
+ }
+ const en='<a href="/en/almanyada-yasam/">Everyday guides</a><a href="/en/almanyada-yasam/kita-ve-okul/">School</a>';
+ assert.equal(rewritePortalLinks(en),en);
+});
+test('retired homepage life band is absent but old fragment anchor remains',()=>{
+ const source=JSON.parse(fs.readFileSync('data/home-v53.json','utf8'));
+ for(const lang of ['tr','de','en']){
+  const h=source[lang];
+  assert(!h.includes('class="block life-band"'));
+  assert(h.includes('id="life"'));
+  assert.equal(validateHome(h,lang),6);
+ }
+ assert(source.en.includes('href="/en/almanyada-yasam/">Everyday guides'));
+});

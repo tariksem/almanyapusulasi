@@ -70,6 +70,18 @@ for(const [old,target] of [['/haberler/','/pusulamix/'],['/de/haberler/','/de/pu
   assert.equal(r.headers.get('Location'),'https://almanyapusulasi.de'+target+'?utm_source=legacy');
  }
 }
+for(const [old,target] of [['/almanyada-yasam/','/pusulamix/kategori/hayat/'],['/de/almanyada-yasam/','/de/pusulamix/rubrik/hayat/']]){
+ for(const path of [old,old.slice(0,-1),old+'index.html']){
+  const r=await worker.fetch(new Request('https://almanyapusulasi.de'+path+'?utm_source=legacy'),env);
+  assert.equal(r.status,301,path+' must redirect to Hayat & Keşfet');
+  assert.equal(r.headers.get('Location'),'https://almanyapusulasi.de'+target+'?utm_source=legacy');
+ }
+}
+for(const prefix of ['','/en','/de']){
+ const p=prefix+'/almanyada-yasam/cop-ayristirma-takvimi/';
+ assert.equal((await worker.fetch(new Request('https://almanyapusulasi.de'+p),env)).status,200,p+' guide must be preserved');
+}
+assert.equal((await worker.fetch(new Request('https://almanyapusulasi.de/en/almanyada-yasam/'),env)).status,200,'English guide index must remain');
 const originalArticle=await worker.fetch(new Request('https://almanyapusulasi.de/haberler/inflation-kasim-2026-on-veri/'),env);
 assert.equal(originalArticle.status,200,'Original article URL must remain accessible');
 const normalized=await worker.fetch(new Request('https://almanyapusulasi.de/araclar'),{ASSETS:{fetch:async()=>new Response(null,{status:307,headers:{Location:'/araclar/'}})}});

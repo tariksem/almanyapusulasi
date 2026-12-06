@@ -14,7 +14,9 @@ const hostTests=[
  [SITE+'/araclar',308,SITE+'/araclar/'],
  [SITE+'/haberler/',301,SITE+'/pusulamix/'],
  [SITE+'/de/haberler/',301,SITE+'/de/pusulamix/'],
- [SITE+'/en/haberler/',301,SITE+'/pusulamix/']
+ [SITE+'/en/haberler/',301,SITE+'/pusulamix/'],
+ [SITE+'/almanyada-yasam/',301,SITE+'/pusulamix/kategori/hayat/'],
+ [SITE+'/de/almanyada-yasam/',301,SITE+'/de/pusulamix/rubrik/hayat/']
 ];
 await Promise.all(hostTests.map(async([url,status,target])=>{
  const {response}=await get(url);

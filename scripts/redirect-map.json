@@ -76,5 +76,11 @@
   "/en/haberler/index.html": "https://almanyapusulasi.de/pusulamix/",
   "/de/haberler/": "https://almanyapusulasi.de/de/pusulamix/",
   "/de/haberler": "https://almanyapusulasi.de/de/pusulamix/",
-  "/de/haberler/index.html": "https://almanyapusulasi.de/de/pusulamix/"
+  "/de/haberler/index.html": "https://almanyapusulasi.de/de/pusulamix/",
+  "/almanyada-yasam/": "https://almanyapusulasi.de/pusulamix/kategori/hayat/",
+  "/almanyada-yasam": "https://almanyapusulasi.de/pusulamix/kategori/hayat/",
+  "/almanyada-yasam/index.html": "https://almanyapusulasi.de/pusulamix/kategori/hayat/",
+  "/de/almanyada-yasam/": "https://almanyapusulasi.de/de/pusulamix/rubrik/hayat/",
+  "/de/almanyada-yasam": "https://almanyapusulasi.de/de/pusulamix/rubrik/hayat/",
+  "/de/almanyada-yasam/index.html": "https://almanyapusulasi.de/de/pusulamix/rubrik/hayat/"
 }
