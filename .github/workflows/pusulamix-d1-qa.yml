@@ -1,0 +1,36 @@
+name: PusulaMix D1 full archive QA (isolated)
+on:
+  push:
+    branches: [pusulamix-d1-repair-20261206]
+    paths:
+      - 'scripts/pusulamix/**'
+      - 'scripts/generate-discovery.js'
+      - '.github/workflows/pusulamix-d1-qa.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Generate the existing published inputs only
+        run: |
+          node scripts/prepare-news-photos.js --download
+          node scripts/generate-translated-guides.js
+          node scripts/generate-translated-calculators.js
+          node scripts/generate-priority-guide-translations.js
+          node scripts/generate-bulk-i18n.js
+          node scripts/generate-news-reports.js
+          node scripts/sync-news-catalog-pages.js
+          node scripts/prepare-news-photos.js
+          node scripts/generate-home-parity.js
+          node scripts/generate-news-v3.js
+      - name: Verify the full existing archive and no-fallback D1 render
+        run: node --test scripts/pusulamix/test-public-build.cjs scripts/pusulamix/test-portal-cutover.cjs scripts/pusulamix/test-d1-publication.cjs
+      - name: Verify real local D1 (not an account or a deployment)
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pm-d1-qa" --no-save --package-lock=false miniflare@4.20260730.0
+          NODE_PATH="$RUNNER_TEMP/pm-d1-qa/node_modules" node --test scripts/pusulamix/test-real-d1-publication.cjs
