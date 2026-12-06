@@ -31,6 +31,10 @@ function createPicker(){
   const link=document.createElement("a");
   link.className="ap-lang-flag"+(lang===code?" is-current":"");
   link.href=api.equivalent(path,code);
+  // Only the two retired landing pages move; article language links stay unchanged.
+  const equivalent=api.equivalent(path,code);
+  if(equivalent==="/almanyada-yasam/")link.href="/pusulamix/kategori/hayat/";
+  else if(equivalent==="/de/almanyada-yasam/")link.href="/de/pusulamix/rubrik/hayat/";
   link.hreflang=code;
   link.lang=code;
   link.title=name;
@@ -59,7 +63,6 @@ function localShell(){
   ["Immigration & Career","Zuwanderung & Beruf","/goc-kariyer/","#guides"],
   ["Work & Income","Arbeit & Einkommen","/is-gelir/","#guides"],
   ["Settling In","Ankommen & Wohnen","/yerlesim/","#start"],
-  ["Living in Germany","Alltag in Deutschland","/almanyada-yasam/",null],
   ["Citizenship","Einbürgerung","/vatandaslik/",null],
   ["Family & Children","Familie & Kinder","/aile-cocuk/",null],
   ["Finance","Finanzen","/finans/",null],
@@ -102,12 +105,13 @@ function localShell(){
  const footer=document.querySelector(".footer");
  if(footer){
   const columns=[
-   [[tr("Discover","Entdecken"),null],[tr("Guides","Ratgeber"),home+"#guides"],[tr("Everyday life","Alltag"),api.equivalent("/almanyada-yasam/",lang)],[tr("Tools","Rechner"),home+"#tools"],["PusulaMix",lang==="de"?"/de/pusulamix/":"/pusulamix/"],[tr("Blue Card","Blaue Karte"),"/"+lang+"/blue-card/"],[tr("Opportunity Card","Chancenkarte"),"/"+lang+"/chancenkarte-firsat-karti/"]],
+   [[tr("Discover","Entdecken"),null],[tr("Guides","Ratgeber"),home+"#guides"],[tr("Tools","Rechner"),home+"#tools"],["PusulaMix",lang==="de"?"/de/pusulamix/":"/pusulamix/"],[tr("Blue Card","Blaue Karte"),"/"+lang+"/blue-card/"],[tr("Opportunity Card","Chancenkarte"),"/"+lang+"/chancenkarte-firsat-karti/"]],
    [[tr("Resources","Ressourcen"),null],[tr("Health insurance","Krankenversicherung"),api.equivalent("/saglik-sigortasi/",lang)],[tr("Family benefits","Familienleistungen"),api.equivalent("/aile-cocuk/",lang)],[tr("Tax","Steuern"),api.equivalent("/vergi/",lang)]],
    [[tr("Information","Informationen"),null],[tr("About","Über uns"),api.equivalent("/about/",lang)],[tr("Contact","Kontakt"),api.equivalent("/contact/",lang)],[tr("Privacy","Datenschutz"),api.equivalent("/privacy/",lang)],["Impressum",api.equivalent("/impressum/",lang)]]
   ];
+  if(lang==="en"&&!document.body.classList.contains("ap-home-v53"))columns[1].push(["Everyday guides","/en/almanyada-yasam/"]);
   if(document.body.classList.contains("ap-home-v53")){
-   const hubs=[];
+   const hubs=lang==="en"?[["Everyday guides","", "/almanyada-yasam/"]]:[];
    columns[1]=[[tr("Topic hubs","Themenbereiche"),null],...hubs.map(([en,de,href])=>[tr(en,de),api.equivalent(href,lang)])];
   }
   const renderColumn=items=>'<div><strong class="footer-title">'+items[0][0]+'</strong>'+items.slice(1).map(([label,href])=>'<a href="'+href+'"'+(href.startsWith("/")&&!href.startsWith("/"+lang+"/")?attr({untranslated:true}):"")+'>'+label+'</a>').join("")+'</div>';
@@ -126,70 +130,7 @@ function localShell(){
  }
  document.querySelectorAll(".site-context-bar,.hub-return-rail").forEach(el=>el.remove());
 }
-function enhanceLifeNavigation(){
- const header=document.querySelector(".site-header");
- if(!header)return;
- const source="/almanyada-yasam/";
- const href=lang==="tr"?source:api.equivalent(source,lang);
- const label=lang==="en"?"Life in Germany":lang==="de"?"Leben in Deutschland":"Almanya’da Hayat";
- const primary=header.querySelector(".primary-nav-links");
- const mega=header.querySelector(".nav-mega-grid");
- const secondary=header.querySelector(".ap-secondary-links");
- const footer=document.querySelector(".footer");
- const match=a=>a.getAttribute("href")===href||a.getAttribute("href")===source;
- function upsert(container,kind){
-  if(!container)return;
-  let a=[...container.querySelectorAll("a[href]")].find(match);
-  if(!a){
-   a=document.createElement("a");
-   a.href=href;
-   a.textContent=label;
-   if(kind==="primary")a.className="site-nav-link";
-   else if(kind==="mega"){
-    a.className="mega-link";
-    const span=document.createElement("span");
-    const strong=document.createElement("strong");
-    strong.textContent=label;
-    span.appendChild(strong);
-    a.replaceChildren(span);
-   }
-   container.appendChild(a);
-  }
-  a.href=href;
-  a.classList.add(kind==="primary"?"ap-life-nav":kind==="secondary"?"ap-life-secondary":"ap-life-mega");
-  const strong=a.querySelector("strong");
-  if(strong)strong.textContent=label;
-  else if(kind==="mega"){
-   const span=document.createElement("span");
-   const title=document.createElement("strong");
-   title.textContent=label;
-   span.appendChild(title);
-   a.replaceChildren(span);
-  }else a.textContent=label;
-  if(path===href||path.startsWith(href)){
-   a.classList.add("is-active");
-   a.setAttribute("aria-current","page");
-  }
- }
- upsert(primary,"primary");
- upsert(mega,"mega");
- upsert(secondary,"secondary");
- if(footer){
-  for(const a of footer.querySelectorAll('a[href="'+source+'"],a[href="'+href+'"]')){
-   a.textContent=label;
-   a.href=href;
-  }
-  if(lang==="tr"&&!footer.querySelector('a[href="'+href+'"]')){
-   const column=footer.querySelector(".footer-grid > div:nth-child(2)");
-   if(column){
-    const a=document.createElement("a");
-    a.href=href;a.textContent=label;
-    column.appendChild(a);
-   }
-  }
- }
-}
-function start(){localShell();enhanceLifeNavigation();createPicker();}
+function start(){localShell();createPicker();}
 // The asynchronous locale loader can finish before DOMContentLoaded. Wait for
 // the shared shell to finish replacing the header and footer exactly once.
 if(window.__apShellReady===true)start();

@@ -22,4 +22,15 @@ class Test(unittest.TestCase):
  def test_single_unchanged(self):
   h=f'<link rel="canonical" href="{U}">'
   self.assertEqual(h,mod.normalize(h,{},U))
+ def test_retained_english_life_index_only(self):
+  root='https://almanyapusulasi.de'
+  url=root+'/en/almanyada-yasam/'
+  previous={'tr':root+'/almanyada-yasam/','en':url,'de':root+'/de/almanyada-yasam/','x-default':root+'/almanyada-yasam/'}
+  canonical=f'<link rel="canonical" href="{url}">'
+  h=canonical+''.join(f'<link rel="alternate" hreflang="{lang}" href="{target}">' for lang,target in previous.items())
+  result=mod.normalize(h,{},url)
+  self.assertNotIn('hreflang=',result)
+  self.assertEqual(result,mod.normalize(result,{},url))
+  with self.assertRaises(ValueError): mod.normalize(h.replace(previous['de'],root+'/unrelated/'),{},url)
+  with self.assertRaises(ValueError): mod.normalize(h.replace(canonical,f'<link rel="canonical" href="{U}">'),{},U)
 if __name__=='__main__':unittest.main()
