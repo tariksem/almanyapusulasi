@@ -1,0 +1,55 @@
+name: PusulaMix D1 readiness (isolated)
+on:
+  push:
+    branches: [pusulamix-d1-repair-20261206]
+    paths: ['.github/workflows/pusulamix-d1-readiness.yml']
+permissions:
+  contents: read
+concurrency:
+  group: pusulamix-d1-readiness
+  cancel-in-progress: false
+jobs:
+  readiness:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify D1 account permission and identify PusulaMix database
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error, sys
+          token = os.environ.get('CLOUDFLARE_API_TOKEN')
+          account = os.environ.get('CLOUDFLARE_ACCOUNT_ID')
+          if not token or not account:
+              sys.exit('Existing Cloudflare deployment credentials unavailable in this workflow.')
+          base = 'https://api.cloudflare.com/client/v4/accounts/' + account + '/d1/database'
+          def call(path, body=None):
+              req=urllib.request.Request(base + path, data=json.dumps(body).encode() if body is not None else None, headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'})
+              try:
+                  with urllib.request.urlopen(req,timeout=60) as response:
+                      data=json.load(response)
+              except urllib.error.HTTPError as error:
+                  payload=json.load(error)
+                  sys.exit('D1 API HTTP '+str(error.code)+' error codes '+str([x.get('code') for x in payload.get('errors',[])]))
+              if not data.get('success'):
+                  sys.exit('D1 API rejected request: '+str([x.get('code') for x in data.get('errors',[])]))
+              return data
+          page=1
+          matches=[]
+          while True:
+              data=call('?per_page=100&page='+str(page))
+              items=data.get('result',[])
+              matches.extend({'name':x['name'],'uuid':x['uuid']} for x in items if 'pusulamix' in x.get('name','').lower().replace('-','').replace('_',''))
+              if len(items)<100: break
+              page+=1
+          print('PusulaMix matching databases:',json.dumps(matches))
+          if len(matches)==1:
+              result=call('/'+matches[0]['uuid']+'/query', {'sql':'SELECT name FROM sqlite_master WHERE type = ? AND name NOT LIKE ? ORDER BY name','params':['table','sqlite_%']})
+              print('PusulaMix table names:', json.dumps(result['result'][0]['results']))
+          elif not matches:
+              print('No PusulaMix database found; no database created by this read-only check.')
+          else:
+              print('Multiple matches; no changes made.')
+          PY
