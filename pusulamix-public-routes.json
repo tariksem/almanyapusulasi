@@ -1,0 +1,100 @@
+[
+  {
+    "locale": "tr",
+    "path": "/pusulamix/",
+    "group": "home:home",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "tr",
+    "path": "/pusulamix/kategori/gundem/",
+    "group": "category:gundem",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "tr",
+    "path": "/pusulamix/kategori/bizden/",
+    "group": "category:bizden",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "tr",
+    "path": "/pusulamix/kategori/magazin/",
+    "group": "category:magazin",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "tr",
+    "path": "/pusulamix/kategori/hayat/",
+    "group": "category:hayat",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "tr",
+    "path": "/pusulamix/kategori/eglence/",
+    "group": "category:eglence",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "tr",
+    "path": "/pusulamix/kategori/testler/",
+    "group": "category:testler",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "de",
+    "path": "/de/pusulamix/",
+    "group": "home:home",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "de",
+    "path": "/de/pusulamix/rubrik/gundem/",
+    "group": "category:gundem",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "de",
+    "path": "/de/pusulamix/rubrik/bizden/",
+    "group": "category:bizden",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "de",
+    "path": "/de/pusulamix/rubrik/magazin/",
+    "group": "category:magazin",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "de",
+    "path": "/de/pusulamix/rubrik/hayat/",
+    "group": "category:hayat",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "de",
+    "path": "/de/pusulamix/rubrik/eglence/",
+    "group": "category:eglence",
+    "fixture": false,
+    "indexable": true
+  },
+  {
+    "locale": "de",
+    "path": "/de/pusulamix/rubrik/testler/",
+    "group": "category:testler",
+    "fixture": false,
+    "indexable": true
+  }
+]

@@ -32,16 +32,17 @@ function looksTurkish(value){
 }
 
 function sourcePaths({translationsOnly=false}={}){
-  const paths=new Set();
+  const paths=new Set(),all=[];
   for(const group of GROUPS){
     const xml=fs.readFileSync('sitemap-'+group+'.xml','utf8');
     for(const match of xml.matchAll(/<loc>([^<]+)<\/loc>/g)){
-      const pathname=new URL(match[1]).pathname;
+      const pathname=new URL(match[1]).pathname;all.push(pathname);
       if(!pathname.startsWith('/en/')&&!pathname.startsWith('/de/'))paths.add(pathname);
     }
   }
   const turkishOnly=new Set(require('./i18n-registry.js').turkishOnlyRoutes.map(route=>'/'+route+'/'));
-  return [...paths].filter(pathname=>!translationsOnly||!turkishOnly.has(pathname)).sort();
+  const magazine=require('./pusulamix/public-routes.cjs').validateIndexed(all);
+  return [...paths].filter(pathname=>!magazine.has(pathname)&&(!translationsOnly||!turkishOnly.has(pathname))).sort();
 }
 
 const routeFromPath=pathname=>pathname.replace(/^\/+|\/+$/g,'');

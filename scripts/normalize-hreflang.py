@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
 from urllib.parse import urlsplit
+from magazine_locale_policy import is_magazine, load_groups, reject_noindex
 
 SITE = 'https://almanyapusulasi.de'
 LINK = re.compile(r'<link\b[^>]*>', re.I)
@@ -65,15 +66,24 @@ def normalize(head, expected, url):
 
 def run(root, apply=False):
     groups = defaultdict(dict)
-    for url in sitemap_urls(root):
+    urls = sitemap_urls(root)
+    groups.update(load_groups(root, urls))
+    for url in urls:
+        if is_magazine(url):
+            continue
         lang, route = locale_route(url)
         groups[route][lang] = url
     changes = []
     counts = Counter()
     for route, group in sorted(groups.items()):
-        if len(group) not in (1, 3):
+        if route.startswith('magazine:'):
+            if set(group) != {'tr', 'de'}:
+                raise ValueError(f'Unexpected PusulaMix locale group: {route}')
+            expected = {lang: group[lang] for lang in ('tr', 'de')}
+            expected['x-default'] = group['tr']
+        elif len(group) not in (1, 3):
             raise ValueError(f'Unexpected incomplete locale group: {route}')
-        if len(group) == 3:
+        elif len(group) == 3:
             expected = {lang: group[lang] for lang in ('tr', 'en', 'de')}
             expected['x-default'] = group['tr']
         else:
@@ -82,6 +92,8 @@ def run(root, apply=False):
         for lang, url in group.items():
             file = root / urlsplit(url).path.strip('/') / 'index.html'
             original = file.read_text(encoding='utf-8')
+            if route.startswith('magazine:'):
+                reject_noindex(original)
             match = HEAD.search(original)
             if not match:
                 raise ValueError(f'{url}: missing head')
@@ -94,7 +106,7 @@ def run(root, apply=False):
     if apply:
         for file, text in changes:
             file.write_text(text, encoding='utf-8')
-    print(f'Hreflang: {counts[3]} complete TR/EN/DE groups, {counts[1]} single-language routes; {len(changes)} pages require normalization')
+    print(f'Hreflang: {counts[3]} complete TR/EN/DE groups, {counts[2]} PusulaMix TR/DE groups, {counts[1]} single-language routes; {len(changes)} pages require normalization')
     if not apply and changes:
         raise SystemExit(1)
     return len(changes)

@@ -3,7 +3,8 @@ const assert=require('node:assert/strict');
 const {curatedRoutes,turkishOnlyRoutes}=require('./i18n-registry.js');
 const groups=['priority','migration','family','finance-housing','career','commercial','tools','news'];
 const urls=groups.flatMap(g=>[...fs.readFileSync('sitemap-'+g+'.xml','utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]).pathname));
-const pathSet=new Set(urls);
+const magazine=require("./pusulamix/public-routes.cjs").validateIndexed(urls,{required:true});
+const pathSet=new Set(urls.filter(p=>!magazine.has(p)));
 const seenPaths=new Set();
 const duplicatePaths=urls.filter(p=>seenPaths.has(p)||!seenPaths.add(p));
 assert.deepEqual(duplicatePaths,[],'Duplicate sitemap paths: '+[...new Set(duplicatePaths)].join(', '));
@@ -46,6 +47,7 @@ const verificationOnlyPaths=[...verified].filter(p=>!pathSet.has(p)).sort();
 const coverage={
   date:new Date().toISOString().slice(0,10),
   turkishPages:turkish.length,
+  pusulamixTRDEPages:magazine.size,
   turkishOnlyPaths,
   englishPages:en.length,
   germanPages:de.length,

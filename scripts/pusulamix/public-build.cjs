@@ -1,0 +1,192 @@
+'use strict';
+// Production discovery bridge. Only previously published legacy pages are surfaced.
+// Do not use any private pilot, D1, draft, source-evidence or simulation data here.
+const fs=require('node:fs'),path=require('node:path');
+const assert=require('node:assert/strict');
+const SITE='https://almanyapusulasi.de';
+const categories=[
+ ['gundem','Gündem','Aktuell','Almanya ve dünyadan gelişmeler','Nachrichten aus Deutschland und der Welt'],
+ ['bizden','Bizden','Unsere Storys','Göç, topluluk ve iki kültür arasında yaşam','Migration, Gemeinschaft und Leben zwischen Kulturen'],
+ ['magazin','Magazin','Magazin','Film, müzik, kültür ve tanınmış isimler','Film, Musik, Kultur und bekannte Persönlichkeiten'],
+ ['hayat','Hayat & Keşfet','Leben & Entdecken','Günlük hayat, şehirler ve ilginç keşifler','Alltag, Städte und spannende Entdeckungen'],
+ ['eglence','Eğlence','Spaß','Spor, kültür ve kahve molası','Sport, Kultur und Kaffeepause'],
+ ['testler','Testler','Quiz','Kendini dene, eğlen ve keşfet','Teste dein Wissen und entdecke Neues']
+];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const date=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
+const https=s=>{try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};
+const str=s=>typeof s==='string'&&s.trim().length>0;
+const prefix=lang=>lang==='tr'?'':'/de';
+const route=(lang,id)=>prefix(lang)+'/pusulamix/'+(id?(lang==='tr'?'kategori/':'rubrik/')+id+'/':'');
+const newsPath=(lang,id)=>prefix(lang)+'/haberler/'+id+'/';
+const lifePath=(lang,id='')=>prefix(lang)+'/almanyada-yasam/'+(id?id+'/':'');
+const getCanonical=h=>h.match(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i)?.[1];
+function nodes(h){
+ const found=[];
+ for(const m of h.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
+  try{const x=JSON.parse(m[1]);found.push(...(Array.isArray(x)?x:Array.isArray(x?.['@graph'])?x['@graph']:[x]));}catch{/* malformed data cannot qualify */}
+ }
+ return found;
+}
+function pairedNews({asOf,editorial,catalog,photos,read,exists}){
+ const result=[];
+ for(const [id,e] of Object.entries(editorial)){
+  if(!slug.test(id)||e?.state!=='published'||!date(e.verifiedOn)||e.verifiedOn>asOf||!https(e.source))continue;
+  if((e.reviewBy&&(!date(e.reviewBy)||e.reviewBy<asOf))||(e.expiresOn&&(!date(e.expiresOn)||e.expiresOn<asOf)))continue;
+  const published=catalog[id]?.published;
+  if(!date(published)||published>asOf)continue;
+  const copies={};
+  for(const lang of ['tr','de']){
+   const href=newsPath(lang,id),html=read(href.slice(1)+'index.html');
+   if(!html||getCanonical(html)!==SITE+href||/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*(?:noindex|none)/i.test(html))break;
+   const articles=nodes(html).filter(n=>n?.['@type']==='NewsArticle');
+   if(articles.length!==1)break;
+   const a=articles[0];
+   if(typeof a.datePublished!=='string'||a.datePublished.slice(0,10)!==published||!str(a.headline)||!str(a.description))break;
+   copies[lang]={href,title:a.headline,description:a.description,category:a.articleSection||catalog[id]?.[lang]?.category||''};
+  }
+  if(!copies.tr||!copies.de)continue;
+  const p=photos[id];
+  const photo=p&&p.image==='/assets/news/photos/'+id+'.jpg'&&exists(p.image.slice(1))&&str(p.author)&&(p.license==='CC0 1.0'&&p.licenseUrl==='https://creativecommons.org/publicdomain/zero/1.0/'||p.license==='CC BY-SA 4.0'&&p.licenseUrl==='https://creativecommons.org/licenses/by-sa/4.0/')&&https(p.page)&&str(p.alt)&&str(p.altI18n?.de)&&(!p.licenseVerifiedOn||(date(p.licenseVerifiedOn)&&p.licenseVerifiedOn<=asOf))?p:null;
+  result.push({id,date:published,topic:e.topic||'general',copies,photo});
+ }
+ return result.sort((a,b)=>b.date.localeCompare(a.date)||(a.id<b.id?-1:a.id>b.id?1:0));
+}
+function inCategory(r,id){
+ if(id==='gundem')return true;
+ if(id==='bizden')return r.topic==='migration'||/(?:^|-)kabayel(?:-|$)|(?:^|-)aladag(?:-|$)|(?:^|-)einwander(?:ung|ungs)|(?:^|-)integrations|(?:^|-)turkei(?:-|$)|(?:^|-)turkiye(?:-|$)/.test(r.id)||/\b(?:Türkiye|Türkler|Türk-Alman|Türkei|türkisch(?:e|en|er)?)\b/i.test(r.copies.tr.title+' '+r.copies.de.title);
+ if(id==='magazin')return r.topic==='culture';
+ if(id==='hayat')return ['consumer','local','good','tech','coffee'].includes(r.topic);
+ if(id==='eglence')return ['sport','coffee','culture'].includes(r.topic);
+ return false;
+}
+const lifeIds=['komsuluk-ve-sessizlik','cop-ayristirma-takvimi','arkadas-edinmek','kiralik-ev-bulma','kita-ve-okul','doktor-ve-acil','ogrenci-yasami-ve-butce','adres-kaydi-anmeldung','rundfunkbeitrag','telefon-internet-sozlesmeleri'];
+function readGuides(read){
+ const rows=[];
+ for(const id of lifeIds){
+  const copies={};
+  for(const lang of ['tr','de']){
+   const href=lifePath(lang,id),h=read(href.slice(1)+'index.html');if(!h||getCanonical(h)!==SITE+href)break;
+   const item=nodes(h).find(a=>a?.['@type']==='Article'&&str(a.headline)&&str(a.description));
+   if(!item)break;
+   copies[lang]={href,title:item.headline,description:item.description};
+  }
+  if(copies.tr&&copies.de)rows.push({id,copies});
+ }
+ return rows;
+}
+function renderFactory(lang,asOf,news,guides,lifeHtml,exists){
+ const tr=lang==='tr',t=(a,b)=>tr?a:b,other=tr?'de':'tr',home=route(lang),label=id=>{const c=categories.find(x=>x[0]===id);return c[tr?1:2];};
+ const fmt=d=>new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));
+ const link=(href,text,cls='')=>'<a'+(cls?' class="'+cls+'"':'')+' href="'+esc(href)+'">'+text+'</a>';
+ const topic=r=>esc(r.copies[lang].category||t('Gündem','Aktuell'));
+ const info=r=>'<div class="pm-meta"><span>'+topic(r)+'</span><time datetime="'+r.date+'">'+esc(fmt(r.date))+'</time></div>';
+ const media=(r,eager=false)=>r.photo?'<figure class="pm-media">'+link(r.copies[lang].href,'<img src="'+esc(r.photo.image)+'" alt="'+esc(tr?r.photo.alt:r.photo.altI18n.de)+'" width="1200" height="675" '+(eager?'loading="eager" fetchpriority="high"':'loading="lazy" decoding="async"')+'>')+'<figcaption>'+esc(t('Görsel: ','Bild: '))+esc(r.photo.author)+' · <a href="'+esc(r.photo.page)+'" rel="noopener noreferrer">'+t('Kaynak','Quelle')+'</a> · <a href="'+esc(r.photo.licenseUrl)+'" rel="noopener noreferrer">'+esc(r.photo.license)+'</a></figcaption></figure>':'<div class="pm-type-art" aria-hidden="true"><span>'+topic(r)+'</span><strong>Mix</strong></div>';
+ const title=(r,tag='h3')=>'<'+tag+'>'+link(r.copies[lang].href,esc(r.copies[lang].title))+'</'+tag+'>';
+ const card=(r,cls='')=>'<article class="pm-card '+cls+'" data-news-card data-topic="'+esc(r.topic)+'" data-news-id="'+esc(r.id)+'">'+media(r)+'<div class="pm-card-copy">'+info(r)+title(r)+'<p>'+esc(r.copies[lang].description)+'</p>'+link(r.copies[lang].href,t('Haberi oku','Artikel lesen')+' →','pm-read')+'</div></article>';
+ const compact=r=>'<article class="pm-compact">'+info(r)+title(r)+'</article>';
+ const section=(name,body,more='')=>'<section class="pm-section"><div class="pm-section-head"><h2>'+esc(name)+'</h2>'+more+'</div>'+body+'</section>';
+ const grid=rows=>'<div class="pm-grid">'+rows.map(r=>card(r)).join('')+'</div>';
+ const more=id=>link(route(lang,id),t('Tümü','Alle')+' →','pm-more');
+ const guideGrid=rows=>'<div class="pm-guide-grid">'+rows.map(r=>'<article class="pm-guide"><span class="pm-kicker">'+t('Yaşam rehberi','Alltagsratgeber')+'</span><h3>'+link(r.copies[lang].href,esc(r.copies[lang].title))+'</h3><p>'+esc(r.copies[lang].description)+'</p>'+link(r.copies[lang].href,t('Keşfet','Entdecken')+' →','pm-read')+'</article>').join('')+'</div>';
+ const quizSpot=()=>'<a class="pm-quiz-spot" href="'+route(lang,'testler')+'#quiz"><div><span class="pm-kicker">'+t('MIX TEST · 3 SORU','MIX QUIZ · 3 FRAGEN')+'</span><h2>'+t('Almanya’da hayatta kalır mısın?','Überlebst du den deutschen Alltag?')+'</h2><p>'+t('Gündelik Alman hayatını ne kadar tanıyorsun?','Wie gut kennst du den deutschen Alltag?')+'</p><strong>'+t('Hemen oyna','Jetzt spielen')+' →</strong></div><b aria-hidden="true">?</b></a>';
+ const slider=(rows,id)=>{
+  let ss=rows.slice(0,10);if(!ss.length)return '';
+  return '<section class="pm-slider" data-slider aria-labelledby="latest-heading"><div class="pm-section-head"><h2 id="latest-heading">'+t('En yeni içerikler','Neueste Beiträge')+'</h2>'+(ss.length>1?'<div class="pm-slider-status" data-enhanced hidden><span data-slider-count aria-live="off">1 / '+ss.length+'</span><button type="button" data-slider-pause aria-label="'+t('Otomatik geçişi duraklat','Automatischen Wechsel pausieren')+'" aria-pressed="false">Ⅱ</button></div>':'')+'</div><div class="pm-slider-stage" data-slider-stage>'+ss.map((r,i)=>'<article class="pm-slide" data-slide data-news-id="'+esc(r.id)+'">'+media(r,i===0)+'<div class="pm-slide-copy">'+info(r)+title(r)+'<p>'+esc(r.copies[lang].description)+'</p>'+link(r.copies[lang].href,t('Haberi oku','Artikel lesen')+' →','pm-read')+'</div></article>').join('')+'</div>'+(ss.length>1?'<div class="pm-slider-controls" data-enhanced hidden><button type="button" data-slider-prev aria-label="'+t('Önceki içerik','Vorheriger Beitrag')+'">‹</button><div class="pm-slider-numbers">'+ss.map((r,i)=>'<button type="button" data-slider-go="'+i+'" aria-label="'+esc(t('İçerik','Beitrag')+' '+(i+1)+': '+r.copies[lang].title)+'"'+(i===0?' aria-current="true"':'')+'>'+(i+1)+'</button>').join('')+'</div><button type="button" data-slider-next aria-label="'+t('Sonraki içerik','Nächster Beitrag')+'">›</button></div>':'')+'</section>';
+ };
+ function homeBody(){
+  let body='<div class="pm-edition"><h1>'+t('Gündemi yakala, hayatı keşfet.','Aktuell bleiben, Neues entdecken.')+'</h1><p>'+t('Almanya · Türkiye · İki kültür','Deutschland · Türkei · Zwei Kulturen')+'</p></div>';
+  if(news.length){
+   const lead=news[0],rest=news.slice(1,10);
+   body+='<section class="pm-news-home"><div class="pm-section-head"><h2>'+t('Gündem','Aktuell')+'</h2>'+more('gundem')+'</div><p class="pm-note">'+t('Haber kataloğundaki en yeni yayın: ','Neueste Meldung im Nachrichtenarchiv: ')+esc(fmt(lead.date))+'</p><div class="pm-news-layout"><article class="pm-lead">'+media(lead,true)+'<div class="pm-lead-copy">'+info(lead)+title(lead,'h3')+'<p>'+esc(lead.copies[lang].description)+'</p>'+link(lead.copies[lang].href,t('Haberi oku','Artikel lesen')+' →','pm-read')+'</div></article><aside class="pm-latest"><h3>'+t('Son haberler','Neueste Nachrichten')+'</h3>'+rest.map(compact).join('')+'</aside></div></section>';
+  }
+  body+=quizSpot();
+  const used=new Set(news.slice(0,10).map(r=>r.id));
+  for(const id of ['magazin','hayat','bizden','eglence']){
+   const candidates=news.filter(r=>inCategory(r,id));let rows=candidates.filter(r=>!used.has(r.id)).slice(0,3);if(!rows.length)rows=candidates.slice(0,3);rows.forEach(r=>used.add(r.id));
+   if(rows.length)body+=section(label(id),grid(rows),more(id));
+   if(id==='hayat'&&guides.length)body+=section(t('Almanya’da hayat','Leben in Deutschland'),guideGrid(guides.slice(0,3)),more('hayat'));
+  }
+  return body;
+ }
+ function quiz(){
+  const m=lifeHtml?.match(/<section class="life-play-break" id="life-quiz">[\s\S]*?<\/section>/);
+  if(!m)return '<p>'+link(lifePath(lang)+'#life-quiz',t('Mevcut yaşam testine git','Zum Alltagstest'))+'</p>';
+  // Same original published questions and scoring logic, only presentation changes.
+  return '<section id="quiz" class="pm-quiz"><p class="pm-kicker">'+t('MEVCUT YAŞAM TESTİ','BESTEHENDER ALLTAGSTEST')+'</p>'+m[0]+'<p>'+t('Cevapları şu rehberlerde inceleyebilirsin: ','Die Antworten findest du in diesen Ratgebern: ')+['komsuluk-ve-sessizlik','rundfunkbeitrag','doktor-ve-acil'].map(id=>{const g=guides.find(r=>r.id===id);return g?link(g.copies[lang].href,esc(g.copies[lang].title)):'';}).filter(Boolean).join(' · ')+'</p></section>';
+ }
+ function categoryBody(id){
+  const cat=categories.find(c=>c[0]===id),rows=news.filter(r=>inCategory(r,id));
+  let body='<nav class="pm-breadcrumb" aria-label="'+t('İçerik yolu','Brotkrumennavigation')+'">'+link(home,'PusulaMix')+' › '+esc(label(id))+'</nav><div class="pm-category-title"><h1>'+esc(label(id))+'</h1><p>'+esc(cat[tr?3:4])+'</p></div>';
+  if(id==='testler')return body+'<div class="pm-section-head"><h2>'+t('Testler ve oyunlar','Quiz und Spiele')+'</h2></div>'+quiz();
+  body+=slider(rows,id);
+  if(rows.length){
+   body+='<section class="pm-section"><div class="pm-section-head"><h2>'+t('Seçki','Auswahl')+'</h2><label class="pm-search" data-enhanced hidden>'+t('Bu kategoride ara','In dieser Rubrik suchen')+'<input type="search" data-filter-search></label></div><p data-filter-status role="status" hidden></p>'+grid(rows.slice(0,30))+'</section>';
+  }else body+='<p class="pm-note">'+t('Bu kategoride şu anda yayınlanabilir yeni haber bulunmuyor.','In dieser Rubrik gibt es derzeit keine freigegebenen neuen Nachrichten.')+'</p>';
+  if(id==='hayat'&&guides.length)body+=section(t('Almanya’da hayat','Leben in Deutschland'),guideGrid(guides),link(lifePath(lang),t('Tüm yaşam rehberleri','Alle Alltagsratgeber')+' →','pm-more'));
+  if(id==='eglence')body+=quizSpot();
+  if(id==='bizden'&&guides.some(r=>r.id==='arkadas-edinmek'))body+=section(t('Günlük yaşam','Alltag'),guideGrid(guides.filter(r=>r.id==='arkadas-edinmek')));
+  const archive=prefix(lang)+'/haberler/';
+  if(exists(archive.slice(1)+'index.html'))body+='<p class="pm-archive">'+link(archive,t('Haber arşivinin tamamı','Zum gesamten Nachrichtenarchiv')+' →','pm-read')+'</p>';
+  return body;
+ }
+ function page(id){
+  const u=route(lang,id),alt=route(other,id),titleText=(id?label(id)+' — ':'')+'PusulaMix',desc=id?categories.find(c=>c[0]===id)[tr?3:4]:t('Haberler, iki kültür, yaşam, magazin ve eğlence. Almanya Pusulası’nın dijital dergisi.','Nachrichten, zwei Kulturen, Alltag, Magazin und Unterhaltung. Das digitale Magazin von Almanya Pusulası.');
+  const logo='/assets/brand/almanya-pusulasi-logo.png';
+  const tags=[['og:type','website'],['og:site_name','Almanya Pusulası'],['og:locale',tr?'tr_TR':'de_DE'],['og:title',titleText],['og:description',desc],['og:url',SITE+u],['og:image',SITE+logo],['og:image:alt','Almanya Pusulası']].map(([k,v])=>'<meta property="'+k+'" content="'+esc(v)+'">').join('');
+  const schema=JSON.stringify({'@context':'https://schema.org','@type':'CollectionPage',name:titleText,description:desc,url:SITE+u,inLanguage:lang,publisher:{'@type':'Organization',name:'Almanya Pusulası',url:SITE,logo:{'@type':'ImageObject',url:SITE+logo}}}).replace(/</g,'\\u003c');
+  const nav=categories.map(c=>'<a href="'+route(lang,c[0])+'"'+(id===c[0]?' aria-current="page"':'')+'>'+esc(label(c[0]))+'</a>').join('');
+  const parent=prefix(lang)+'/',legal=[['/impressum/',t('Künye','Impressum')],['/privacy/',t('Gizlilik','Datenschutz')]].filter(([p])=>exists(p.slice(1)+'index.html')).map(([p,n])=>link(p,n)).join('');
+  const header='<a class="pm-skip" href="#main">'+t('Ana içeriğe geç','Zum Hauptinhalt')+'</a><div class="pm-top"><div class="pm-wrap">'+link(parent,'<img src="/assets/brand/almanya-pusulasi-logo-64.png" width="24" height="24" alt=""> <span>Almanya Pusulası</span>')+'<span>'+t('Dijital dergi','Digitales Magazin')+'</span></div></div><header class="pm-masthead"><div class="pm-wrap pm-mast-inner">'+link(home,'Pusula<span>Mix</span>','pm-wordmark')+'<div class="pm-mast-actions"><span class="pm-slogan">'+t('Gündemi yakala, hayatı keşfet.','Aktuell bleiben, Neues entdecken.')+'</span>'+link(alt,other.toUpperCase(),'pm-language')+'</div></div><nav class="pm-nav pm-wrap" aria-label="'+t('Dergi kategorileri','Magazinkategorien')+'">'+nav+'</nav></header>';
+  const footer='<footer class="pm-footer"><div class="pm-wrap"><div class="pm-footer-word">Pusula<span>Mix</span></div><p>'+t('Almanya Pusulası’nın dijital dergisi.','Das digitale Magazin von Almanya Pusulası.')+'</p><div>'+nav+link(parent,'Almanya Pusulası')+legal+'</div><small>'+t('Haberler orijinal yayın adreslerinden okunur. Görsel kaynakları her içerikte belirtilir.','Nachrichten bleiben unter ihren Originaladressen. Bildquellen stehen an den jeweiligen Beiträgen.')+'</small></div></footer>';
+  return '<!doctype html><html lang="'+lang+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(titleText)+'</title><meta name="description" content="'+esc(desc)+'"><link rel="canonical" href="'+SITE+u+'"><link rel="alternate" hreflang="tr" href="'+SITE+route('tr',id)+'"><link rel="alternate" hreflang="de" href="'+SITE+route('de',id)+'"><link rel="alternate" hreflang="x-default" href="'+SITE+route('tr',id)+'">'+tags+'<meta name="twitter:card" content="summary"><meta name="twitter:image" content="'+SITE+logo+'"><meta name="twitter:image:alt" content="Almanya Pusulası"><link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/pusulamix/mix.css"><link rel="stylesheet" href="/assets/font-rendering.css"><script defer src="/assets/pusulamix/mix.js"></script>'+(id==='testler'?'<script defer src="/assets/encyclopedia.js"></script>':'')+'<script type="application/ld+json">'+schema+'</script></head><body data-pusulamix="1">'+header+'<main class="pm-wrap pm-main" id="main">'+(id?categoryBody(id):homeBody())+'</main>'+footer+'</body></html>\n';
+ }
+ return page;
+}
+function build({root=process.cwd(),asOf,knownPaths=null}={}){
+ assert(date(asOf),'PusulaMix requires an explicit valid publication date');
+ const real=f=>path.join(root,f),exists=f=>fs.existsSync(real(f))||Boolean(knownPaths?.has(f));
+ const read=f=>fs.existsSync(real(f))?fs.readFileSync(real(f),'utf8'):null;
+ const json=f=>JSON.parse(read(f));
+ const write=(f,h)=>{fs.mkdirSync(path.dirname(real(f)),{recursive:true});fs.writeFileSync(real(f),h,'utf8');};
+ assert(fs.existsSync(real('assets/brand/almanya-pusulasi-logo.png')),'canonical logo missing');
+ const rows=pairedNews({asOf,editorial:json('data/news-editorial.json').items,catalog:json('data/news-languages.json').items,photos:json('data/news-photos.json').items,read,exists:f=>fs.existsSync(real(f))});
+ const guides=readGuides(read),pages=new Map(),manifest=[];
+ for(const lang of ['tr','de']){
+  const page=renderFactory(lang,asOf,rows,guides,read(lifePath(lang).slice(1)+'index.html'),exists);
+  for(const id of [null,...categories.map(c=>c[0])]){
+   const u=route(lang,id);pages.set(u.slice(1)+'index.html',page(id));
+   manifest.push({locale:lang,path:u,group:id?'category:'+id:'home:home',fixture:false,indexable:true});
+  }
+ }
+ for(const [file,html] of pages){
+  assert(!/data-pm-fixture|data-pm-pilot|SIMULATION ONLY|noindex|Private Pilotentw|Özel pilot/.test(html),'private artifact marker');
+  assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1,'one H1: '+file);
+  for(const m of html.matchAll(/\b(?:href|src)="(\/[^"#?]+)(?:#[^"]*)?"/g)){
+   const href=m[1],target=href.endsWith('/')?href.slice(1)+'index.html':href.slice(1);
+   assert(pages.has(target)||exists(target),file+' unresolved local reference '+href);
+  }
+  write(file,html);
+ }
+ write('pusulamix-public-routes.json',JSON.stringify(manifest,null,2)+'\n');
+ // Add only a native entry link to the current Turkish and German parent pages.
+ // The existing search, article URLs, generators, RSS and English edition stay intact.
+ for(const lang of ['tr','de']){
+  const tr=lang==='tr',url=route(lang);
+  const links='<p class="pm-entry"><a class="btn btn-secondary" href="'+url+'">PusulaMix — '+(tr?'Gündemi yakala, hayatı keşfet':'Aktuell bleiben, Neues entdecken')+' →</a></p>';
+  for(const f of [prefix(lang).slice(1)+(lang==='tr'?'':'/')+'index.html',lifePath(lang).slice(1)+'index.html',(prefix(lang)+'/haberler/').slice(1)+'index.html']){
+   const h=read(f);if(!h)continue;
+   const clean=h.replace(/<!-- PM_ENTRY_START -->[\s\S]*?<!-- PM_ENTRY_END -->/g,'');
+   const block='<!-- PM_ENTRY_START -->'+links+'<!-- PM_ENTRY_END -->';
+   let changed=clean;
+   if(/<!-- AP_HOME_NEWS_END -->\s*<\/div>/.test(clean))changed=clean.replace(/<!-- AP_HOME_NEWS_END -->\s*<\/div>/,m=>m+block);
+   else changed=clean.replace(/(<h1\b[^>]*>[\s\S]*?<\/h1>)/i,m=>m+block);
+   assert(changed!==clean,'PusulaMix entry insertion failed: '+f);write(f,changed);
+  }
+ }
+ console.log('PusulaMix: '+pages.size+' public TR/DE pages; '+rows.length+' eligible existing news pairs, '+guides.length+' existing guide pairs; latest '+(rows[0]?.date||'none'));
+ return {pages:[...pages.keys()],rows,guides,manifest};
+}
+if(require.main===module)build({asOf:process.env.NEWS_AS_OF||new Date().toISOString().slice(0,10)});
+module.exports={build,pairedNews,inCategory,readGuides,route};
