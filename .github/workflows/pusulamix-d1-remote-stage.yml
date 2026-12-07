@@ -1,0 +1,56 @@
+name: PusulaMix remote D1 staging (isolated)
+on:
+  push:
+    branches: [pusulamix-d1-repair-20261206]
+    paths: ['.github/workflows/pusulamix-d1-remote-stage.yml']
+permissions:
+  contents: read
+concurrency:
+  group: pusulamix-d1-remote-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Generate the existing published inputs only
+        run: |
+          node scripts/prepare-news-photos.js --download
+          node scripts/generate-translated-guides.js
+          node scripts/generate-translated-calculators.js
+          node scripts/generate-priority-guide-translations.js
+          node scripts/generate-bulk-i18n.js
+          node scripts/generate-news-reports.js
+          node scripts/sync-news-catalog-pages.js
+          node scripts/prepare-news-photos.js
+          node scripts/generate-home-parity.js
+          node scripts/generate-news-v3.js
+      - name: Provision only PusulaMix D1 and apply non-destructive migration
+        env:
+          CLOUDFLARE_D1_API_TOKEN: ${{ secrets.CLOUDFLARE_D1_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node scripts/pusulamix/d1-provision.cjs --create-and-migrate
+      - name: Stage and independently read back production D1 (no activation)
+        env:
+          CLOUDFLARE_D1_API_TOKEN: ${{ secrets.CLOUDFLARE_D1_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          day="$(date -u +%F)"
+          echo "NEWS_AS_OF=$day" >> "$GITHUB_ENV"
+          node scripts/pusulamix/d1-publication.cjs stage "$day" "$GITHUB_SHA" "$RUNNER_TEMP/pm-d1-release.json"
+      - name: Render from verified D1 snapshot only, no live deployment
+        run: |
+          node scripts/generate-discovery.js
+          node scripts/validate-news-editions.js
+          node scripts/validate-news-photos.js
+          node - <<'JS'
+          const fs=require('node:fs'),path=require('node:path');
+          const cats=['','gundem','hayat','kultur','eglence','kariyer','teknoloji'];
+          const walk=(dir)=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)]);
+          const pages=[...walk('pusulamix'),...walk('de/pusulamix')].filter(p=>path.basename(p)==='index.html'&&fs.readFileSync(p,'utf8').includes(process.env.PUSULAMIX_D1_RELEASE_ID));
+          if(pages.length!==14)throw Error('Expected 14 D1-derived routes, got '+pages.length);
+          console.log('Verified D1 snapshot marker on '+pages.length+' rendered routes.');
+          JS
