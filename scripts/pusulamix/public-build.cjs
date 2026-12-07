@@ -1,6 +1,6 @@
 'use strict';
 // Production discovery bridge. Only previously published legacy pages are surfaced.
-// Do not use any private pilot, D1, draft, source-evidence or simulation data here.
+// Legacy ingestion is isolated from D1-backed publication. Never emit private fixtures.
 const fs=require('node:fs'),path=require('node:path');
 const assert=require('node:assert/strict');
 const SITE='https://almanyapusulasi.de';
@@ -160,19 +160,59 @@ function renderFactory(lang,asOf,news,guides,lifeHtml,exists){
  }
  return page;
 }
-function build({root=process.cwd(),asOf,knownPaths=null}={}){
+function collectLegacyPublication({root=process.cwd(),asOf,knownPaths=null,strict=true}={}){
+ assert(date(asOf),'explicit publication date required');
+ const real=f=>path.join(root,f),read=f=>fs.existsSync(real(f))?fs.readFileSync(real(f),'utf8'):null;
+ const json=f=>JSON.parse(read(f)),exists=f=>fs.existsSync(real(f))||Boolean(knownPaths?.has(f));
+ const editorial=json('data/news-editorial.json').items;
+ const catalog=json('data/news-languages.json').items;
+ const photos=json('data/news-photos.json').items;
+ const rows=pairedNews({asOf,editorial,catalog,photos,read,exists});
+ const guides=readGuides(read);
+ assert.equal(guides.length,lifeIds.length,'all ten guide pairs required');
+ const hubs=Object.fromEntries(['tr','de'].map(lang=>[lang,read(lifePath(lang).slice(1)+'index.html')]));
+ for(const lang of ['tr','de']){
+  lifeDiscovery(hubs[lang],lang,guides);
+  assert(hubs[lang].includes('id="life-quiz"'),'original life quiz missing');
+ }
+ const articles={};
+ for(const [id,e] of Object.entries(editorial)){
+  if(!slug.test(id)||!['published','archived'].includes(e?.state))continue;
+  for(const lang of ['tr','de','en']){
+   const href=(lang==='tr'?'':'/'+lang)+'/haberler/'+id+'/';
+   const html=read(href.slice(1)+'index.html');
+   if(!html)continue; // existing optional English variants and unavailable archive files remain untouched
+   assert.equal(getCanonical(html),SITE+href,'bad article canonical: '+href);
+   assert(nodes(html).some(n=>n['@type']==='NewsArticle'),'missing article metadata: '+href);
+   articles[href]=html;
+  }
+ }
+ for(const g of guides)for(const lang of ['tr','de','en']){
+  const href=(lang==='tr'?'':'/'+lang)+'/almanyada-yasam/'+g.id+'/';
+  const html=read(href.slice(1)+'index.html');
+  if(strict||lang!=='en')assert(html&&getCanonical(html)===SITE+href,'missing canonical guide '+href);
+  if(html)articles[href]=html;
+ }
+ for(const row of rows)for(const lang of ['tr','de'])assert(articles[row.copies[lang].href],'missing published article');
+ return {asOf,rows,guides,hubs,articles};
+}
+function build({root=process.cwd(),asOf,knownPaths=null,publication=null,dataRelease=null}={}){
  assert(date(asOf),'PusulaMix requires an explicit valid publication date');
  const real=f=>path.join(root,f),exists=f=>fs.existsSync(real(f))||Boolean(knownPaths?.has(f));
  const read=f=>fs.existsSync(real(f))?fs.readFileSync(real(f),'utf8'):null;
  const json=f=>JSON.parse(read(f));
  const write=(f,h)=>{fs.mkdirSync(path.dirname(real(f)),{recursive:true});fs.writeFileSync(real(f),h,'utf8');};
  assert(fs.existsSync(real('assets/brand/almanya-pusulasi-logo.png')),'canonical logo missing');
- const rows=pairedNews({asOf,editorial:json('data/news-editorial.json').items,catalog:json('data/news-languages.json').items,photos:json('data/news-photos.json').items,read,exists:f=>fs.existsSync(real(f))});
- const guides=readGuides(read),pages=new Map(),manifest=[];
+ if(process.env.PUSULAMIX_REQUIRE_D1==='1')assert(publication&&/^[a-f0-9]{64}$/.test(dataRelease??''),'D1 release required; legacy fallback prohibited');
+ const source=publication??{asOf,rows:pairedNews({asOf,editorial:json('data/news-editorial.json').items,catalog:json('data/news-languages.json').items,photos:json('data/news-photos.json').items,read,exists:f=>fs.existsSync(real(f))}),guides:readGuides(read),hubs:Object.fromEntries(['tr','de'].map(lang=>[lang,read(lifePath(lang).slice(1)+'index.html')]))};
+ assert.equal(source.asOf,asOf,'publication date differs');
+ const {rows,guides,hubs}=source,pages=new Map(),manifest=[];
  for(const lang of ['tr','de']){
-  const page=renderFactory(lang,asOf,rows,guides,read(lifePath(lang).slice(1)+'index.html'),exists);
+  const page=renderFactory(lang,asOf,rows,guides,hubs[lang],exists);
   for(const id of [null,...categories.map(c=>c[0])]){
-   const u=route(lang,id);pages.set(u.slice(1)+'index.html',page(id));
+   const u=route(lang,id);
+   const html=page(id);
+   pages.set(u.slice(1)+'index.html',dataRelease?html.replace('</head>','<meta name="pusulamix-data-release" content="'+dataRelease+'"></head>'):html);
    manifest.push({locale:lang,path:u,group:id?'category:'+id:'home:home',fixture:false,indexable:true});
   }
  }
@@ -190,4 +230,4 @@ function build({root=process.cwd(),asOf,knownPaths=null}={}){
  return {pages:[...pages.keys()],rows,guides,manifest};
 }
 if(require.main===module)build({asOf:process.env.NEWS_AS_OF||new Date().toISOString().slice(0,10)});
-module.exports={build,pairedNews,inCategory,readGuides,route,lifeDiscovery};
+module.exports={build,collectLegacyPublication,pairedNews,inCategory,readGuides,route,lifeDiscovery};
