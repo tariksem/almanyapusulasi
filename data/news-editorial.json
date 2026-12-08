@@ -1869,6 +1869,29 @@
         "notes": "Verified municipal original announcement dated 26 November and publisher imprint; concessions start on 1 December, initial duration three years, fleet distribution, 15 percent minimum pedelecs, parking and sustainability standards. No fare change or nationwide legislative claim.",
         "supportingSources": []
       }
+    },
+    "destatis-trafik-kazalari-2026-12-07": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "sourceDate": "2026-12-07",
+      "reviewBy": "2026-12-22",
+      "verifiedOn": "2026-12-08",
+      "legalStatus": "official_statistics",
+      "priority": 15,
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_424_46241.html",
+      "editorialV4EnrichedOn": "2026-12-08",
+      "sourceReview": {
+        "sourceUrl": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_424_46241.html",
+        "publisher": "Statistisches Bundesamt (Destatis)",
+        "publisherUrl": "https://www.destatis.de/DE/Service/Impressum/_inhalt.html",
+        "kind": "official",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-08",
+        "risk": "standard",
+        "notes": "Opened original Destatis release 424 dated 7 December 2026 and verified official imprint. January–September estimate only; 2670 vs 2832 fatalities, 370000 vs 371109 injuries, 2.6m police-recorded accidents, 2.3m property damage and 300000 injury accidents; explicitly not final or an individual accident; police coverage. No financial or legal guidance.",
+        "supportingSources": []
+      }
     }
   }
 }

@@ -2030,6 +2030,20 @@
         "de": "Lime-Leih-E-Scooter, Symbolfoto aus 2025, nicht von der neuen Düsseldorfer Regelung"
       },
       "licenseVerifiedOn": "2026-12-01"
+    },
+    "destatis-trafik-kazalari-2026-12-07": {
+      "file": "20190721 140545 Świecko-Frankfurt border crossing July 2019.jpg",
+      "author": "Rakoon",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:20190721_140545_%C5%9Awiecko-Frankfurt_border_crossing_July_2019.jpg",
+      "alt": "Świecko–Frankfurt sınırındaki karayolu, 2019 tarihli temsili fotoğraf; haberdeki kazaları göstermez.",
+      "altI18n": {
+        "en": "Road at the Świecko–Frankfurt crossing, illustrative 2019 archive photograph; not a crash described in the report.",
+        "de": "Straße am Grenzübergang Świecko–Frankfurt, Symbolfoto von 2019; zeigt keinen Unfall aus dem Bericht."
+      },
+      "image": "/assets/news/photos/destatis-trafik-kazalari-2026-12-07.jpg",
+      "licenseVerifiedOn": "2026-12-08"
     }
   }
 }
