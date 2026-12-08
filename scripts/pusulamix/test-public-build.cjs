@@ -48,3 +48,14 @@ test('Gündem is sorted by original source date and only the publication day or 
  assert(!isFreshAgenda(rows[2],'2026-12-09')); assert(!isFreshAgenda(rows[2],'2026-12-06'));
  assert(inCategory(rows[1],'eglence')); assert(inCategory(rows[3],'magazin'));
 });
+
+test('current home never promotes an archive story as the lead; single German story and empty states are accurate',()=>{
+ const {renderFactory}=require('./public-build.cjs');
+ const row=(id,topic,date,sourceDate)=>({id,topic,date,sourceDate,copies:{tr:{href:'/haberler/'+id+'/',title:id,description:id,category:'Haber'},de:{href:'/de/haberler/'+id+'/',title:id,description:id,category:'Nachricht'}},photo:null});
+ const rows=[row('current-story','general','2026-12-08','2026-12-07'),row('old-story','general','2026-12-08','2026-12-01'),row('coffee-story','coffee','2026-12-08','2026-12-08')];
+ const root=renderFactory('tr','2026-12-08',rows,[],null,()=>false)(null);
+ const news=root.split('<section class="pm-news-home">')[1].split('</section>')[0];
+ assert(news.includes('current-story')&&news.includes('Önceki gündem')&&news.includes('Arşiv'));assert(!news.includes('coffee-story'));
+ assert(renderFactory('de','2026-12-08',rows,[],null,()=>false)(null).includes('1 geprüfte Meldung mit einer Quelle'));
+ const empty=renderFactory('tr','2026-12-10',rows,[],null,()=>false)(null);assert(empty.includes('doğrulanmış yeni gelişme yok')&&!empty.includes('class="pm-lead"'));
+});
