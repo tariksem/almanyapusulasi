@@ -37,3 +37,14 @@ test('real original life discovery cards, SVGs, filters and original bilingual g
   assert(h.includes('id="life-random-hero"')&&h.includes('id="ency-query"'));
  }
 });
+
+// Regression: no coffee or entertainment padding, no review-date freshness, no missing-date freshness.
+test('Gündem is sorted by original source date and only the publication day or preceding day is current',()=>{
+ const {agendaRows,isFreshAgenda}=require('./public-build.cjs');
+ const row=(id,topic,date,sourceDate)=>({id,topic,date,sourceDate});
+ const rows=[row('old','general','2026-12-08','2026-12-03'),row('coffee','coffee','2026-12-08','2026-12-08'),row('new','local','2026-12-08','2026-12-07'),row('culture','culture','2026-12-08','2026-12-08'),row('unknown','general','2026-12-08',null),row('today','general','2026-12-08','2026-12-08')];
+ assert.deepEqual(agendaRows(rows).map(r=>r.id),['today','new','old','unknown']);
+ assert.deepEqual(agendaRows(rows).filter(r=>isFreshAgenda(r,'2026-12-08')).map(r=>r.id),['today','new']);
+ assert(!isFreshAgenda(rows[2],'2026-12-09')); assert(!isFreshAgenda(rows[2],'2026-12-06'));
+ assert(inCategory(rows[1],'eglence')); assert(inCategory(rows[3],'magazin'));
+});
