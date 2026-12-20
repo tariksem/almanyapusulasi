@@ -12,6 +12,9 @@ for(const [id,story] of Object.entries(items)){
   const file=url.slice(site.length+1)+'index.html';
   const v=story[lang],e=editorial[id];
   let html=fs.readFileSync(file,'utf8');
+  // Bulk translation already strips generated recommendations. Clear the
+  // same stale widget from legacy originals before active stories rebuild it.
+  html=html.replace(/<aside data-ap-related="true">[\s\S]*?<\/aside>/g,'');
   // Exact metadata and consistent canonical/alternates even on the original TR page.
   html=html.replace(/<link\b[^>]*rel="alternate"[^>]*hreflang="[^"]+"[^>]*>/g,'');
   const alt=['tr','en','de','x-default'].map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+site+(l==='tr'||l==='x-default'?'':'/'+l)+'/haberler/'+id+'/">').join('');
