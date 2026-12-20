@@ -131,3 +131,5 @@ body,h1,h2,.pm-slide-copy h3{font-family:"Segoe UI",Arial,sans-serif}
 @media(max-width:500px){.pm-nav{gap:16px}.pm-nav a{font-size:14px}.pm-slider-numbers button{width:25px}}
 .pm-outgoing{position:absolute;inset:0;width:100%;pointer-events:none}
 .pm-slide:not([hidden])+ .pm-slide:not([hidden]){border:0}
+
+.pm-footer .pm-parent{display:inline-flex;align-items:center;gap:6px}
