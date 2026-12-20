@@ -122,7 +122,10 @@ body,h1,h2,.pm-slide-copy h3{font-family:"Segoe UI",Arial,sans-serif}
 .pm-slider-numbers,.pm-nav{display:flex}
 .pm-slider-numbers button{width:26px}
 .pm-mini figcaption{padding:0;border-radius:6px}
-.pm-mini summary{list-style:none;padding:2px 6px;cursor:pointer;font-size:15px;line-height:20px}
+.pm-mini summary{list-style:none;display:grid;place-items:center;min-width:36px;min-height:36px;cursor:pointer;font-size:18px;line-height:1}
+.pm-mini summary:focus-visible,.pm-news-home summary:focus-visible{outline:3px solid currentColor;outline-offset:-3px}
+.pm-news-home summary{min-height:32px;line-height:1.55;padding-block:6px}
+.pm-mini details[open] a{display:inline-flex;align-items:center;min-height:26px;min-width:26px}
 .pm-mini details[open]{padding:0 4px 4px}
 .pm-nav a{flex:none}
 .pm-mini .pm-type-art strong{font-size:30px}
