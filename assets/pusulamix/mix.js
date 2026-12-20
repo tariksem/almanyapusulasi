@@ -6,7 +6,18 @@ for(const el of document.querySelectorAll('[data-slider]')){
  if(slides.length<2)continue;
  let index=0,playing=!motion.matches,hover=false,focus=false,start=null;
  function toggle(){pause.textContent=playing?'Ⅱ':'▶';pause.setAttribute('aria-pressed',String(!playing));pause.setAttribute('aria-label',playing?(tr?'Otomatik geçişi duraklat':'Automatischen Wechsel pausieren'):(tr?'Otomatik geçişi başlat':'Automatischen Wechsel starten'))}
- function show(i,manual=false){index=(i+slides.length)%slides.length;slides.forEach((s,n)=>s.hidden=n!==index);dots.forEach((d,n)=>{if(n===index)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')});count.setAttribute('aria-live',manual?'polite':'off');count.textContent=(index+1)+' / '+slides.length}
+ function show(i,manual=false){slides.forEach(s=>{s.getAnimations?.().forEach(a=>{a.onfinish=null;a.cancel()});s.inert=false;s.classList.remove('pm-outgoing')});
+ const previous=index;index=(i+slides.length)%slides.length;
+ slides.forEach((s,n)=>{s.hidden=n!==index});
+ if(previous!==index&&!motion.matches&&slides[index].animate){
+  const old=slides[previous];
+  old.hidden=false;old.inert=true;old.classList.add('pm-outgoing');
+  const leaving=old.animate([{transform:'translateX(0)'},{transform:'translateX('+(i>previous?'-100%':'100%')+')'}],{duration:320,easing:'ease-out'});
+  leaving.onfinish=()=>{if(index!==previous)old.hidden=true;old.classList.remove('pm-outgoing');old.inert=false};
+  const offset=i>previous?'100%':'-100%';
+  slides[index].animate([{transform:'translateX('+offset+')'},{transform:'translateX(0)'}],{duration:320,easing:'ease-out'});
+ }
+ dots.forEach((d,n)=>{if(n===index)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')});count.setAttribute('aria-live',manual?'polite':'off');count.textContent=(index+1)+' / '+slides.length}
  function manual(i){playing=false;toggle();show(i,true)}
  el.querySelector('[data-slider-prev]').addEventListener('click',()=>manual(index-1));el.querySelector('[data-slider-next]').addEventListener('click',()=>manual(index+1));
  dots.forEach((d,i)=>d.addEventListener('click',()=>manual(i)));pause.addEventListener('click',()=>{playing=!playing;toggle()});
@@ -18,6 +29,8 @@ for(const el of document.querySelectorAll('[data-slider]')){
  motion.addEventListener?.('change',e=>{if(e.matches){playing=false;toggle()}});
  toggle();show(0);setInterval(()=>{if(playing&&!hover&&!focus&&!document.hidden)show(index+1)},6000);
 }
+const current=document.querySelector('.pm-nav [aria-current]');
+if(current)current.parentElement.scrollLeft=Math.max(0,current.offsetLeft-current.parentElement.offsetLeft-16);
 const search=document.querySelector('[data-filter-search]'),cards=[...document.querySelectorAll('[data-news-card]')],status=document.querySelector('[data-filter-status]');
 const norm=x=>x.toLocaleLowerCase(tr?'tr':'de').normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/ı/g,'i');
 if(search&&status){search.addEventListener('input',()=>{let n=0;const q=norm(search.value.trim());cards.forEach(c=>{c.hidden=!norm(c.textContent).includes(q);if(!c.hidden)n++});status.hidden=false;status.textContent=tr?n+' sonuç':n+' Treffer'})}
