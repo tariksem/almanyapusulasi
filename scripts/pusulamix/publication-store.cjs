@@ -1,4 +1,5 @@
 'use strict';
+const validPhotoLicense=require('../news-photo-license.cjs');
 // Content-addressed public projection. Only an independently checked sealed release
 // can become the current source; never reads fixture/QA/draft tables.
 const assert=require('node:assert/strict');
@@ -38,7 +39,7 @@ function validate(p){
  for(const r of p.rows){
   check(r,'haberler');assert(!ids.has(r.id),'duplicate story');ids.add(r.id);
   assert(validDay(r.date)&&r.date<=p.asOf,'invalid publication date');
-  if(r.photo){const x=r.photo;assert.equal(x.image,'/assets/news/photos/'+r.id+'.jpg');assert(['CC0 1.0','CC BY-SA 4.0'].includes(x.license)&&x.author&&x.alt&&x.altI18n?.de,'unapproved photo projection');}
+  if(r.photo){const x=r.photo;assert.equal(x.image,'/assets/news/photos/'+r.id+'.jpg');assert(validPhotoLicense(x)&&x.author&&x.alt&&x.altI18n?.de,'unapproved photo projection');}
  }
  ids.clear();
  for(const r of p.guides){

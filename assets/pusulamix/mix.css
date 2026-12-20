@@ -133,3 +133,6 @@ body,h1,h2,.pm-slide-copy h3{font-family:"Segoe UI",Arial,sans-serif}
 .pm-slide:not([hidden])+ .pm-slide:not([hidden]){border:0}
 
 .pm-footer .pm-parent{display:inline-flex;align-items:center;gap:6px}
+
+.pm-archive-photo{position:absolute;top:10px;left:10px;z-index:1;pointer-events:none;background:#101322dc;color:white;border-radius:5px;font:700 12px/1.4 Arial,sans-serif;padding:4px 8px}
+.pm-archive-photo+a img{object-position:50% 25%}

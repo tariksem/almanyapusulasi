@@ -1,3 +1,4 @@
+const validPhotoLicense=require('./news-photo-license.cjs');
 // Build-time gate: every recently published editorial story must use a real,
 // downloadable and license-audited photograph on every locale and in news cards.
 const fs=require('node:fs');
@@ -15,8 +16,7 @@ for(const slug of Object.keys(editorial)){
   if(!e||e.state!=='published'||(e.expiresOn&&e.expiresOn<today)||(e.reviewBy&&e.reviewBy<today))continue;
   const item=photos[slug];
   assert.ok(item,slug+': missing photo manifest entry');
-  assert.ok(['CC0 1.0','CC BY-SA 4.0'].includes(item.license),slug+': unsupported license');
-  assert.equal(item.licenseUrl,item.license==='CC0 1.0'?'https://creativecommons.org/publicdomain/zero/1.0/':'https://creativecommons.org/licenses/by-sa/4.0/');
+  assert.ok(validPhotoLicense(item),slug+': unsupported or mismatched photo license');
   assert.ok(item.page.startsWith('https://commons.wikimedia.org/wiki/File:'),slug+': missing Commons licensing page');
   assert.ok(item.author&&item.alt&&item.altI18n?.en&&item.altI18n?.de,slug+': incomplete image credits');
   assert.equal(item.image,'/assets/news/photos/'+slug+'.jpg');
