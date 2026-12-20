@@ -1,4 +1,5 @@
 'use strict';
+const validPhotoLicense=require('../news-photo-license.cjs');
 // Production discovery bridge. Only previously published legacy pages are surfaced.
 // Legacy ingestion is isolated from D1-backed publication. Never emit private fixtures.
 const fs=require('node:fs'),path=require('node:path');
@@ -48,7 +49,7 @@ function pairedNews({asOf,editorial,catalog,photos,read,exists}){
   }
   if(!copies.tr||!copies.de)continue;
   const p=photos[id];
-  const photo=p&&p.image==='/assets/news/photos/'+id+'.jpg'&&exists(p.image.slice(1))&&str(p.author)&&(p.license==='CC0 1.0'&&p.licenseUrl==='https://creativecommons.org/publicdomain/zero/1.0/'||p.license==='CC BY-SA 4.0'&&p.licenseUrl==='https://creativecommons.org/licenses/by-sa/4.0/')&&https(p.page)&&str(p.alt)&&str(p.altI18n?.de)&&(!p.licenseVerifiedOn||(date(p.licenseVerifiedOn)&&p.licenseVerifiedOn<=asOf))?p:null;
+  const photo=p&&p.image==='/assets/news/photos/'+id+'.jpg'&&exists(p.image.slice(1))&&str(p.author)&&validPhotoLicense(p)&&https(p.page)&&str(p.alt)&&str(p.altI18n?.de)&&(!p.licenseVerifiedOn||(date(p.licenseVerifiedOn)&&p.licenseVerifiedOn<=asOf))?p:null;
   const sourceDate=date(e.sourceDate)&&e.sourceDate<=published?e.sourceDate:null;
   result.push({id,date:published,sourceDate,topic:e.topic||'general',copies,photo});
  }
@@ -107,7 +108,7 @@ function renderFactory(lang,asOf,news,guides,lifeHtml,exists){
  const link=(href,text,cls='')=>'<a'+(cls?' class="'+cls+'"':'')+' href="'+esc(href)+'">'+text+'</a>';
  const topic=r=>esc(r.copies[lang].category||t('Gündem','Aktuell'));
  const info=(r,agenda=false)=>'<div class="pm-meta"><span>'+topic(r)+'</span><time datetime="'+r.date+'">'+esc(fmt(r.date))+'</time>'+(agenda?'<span>'+esc(r.sourceDate?t('Kaynak: ','Quelle: ')+fmt(r.sourceDate):t('Kaynak tarihi belirsiz','Quelldatum unbekannt'))+'</span><span>'+esc(isFreshAgenda(r,asOf)?t('Güncel seçki','Aktuelle Auswahl'):t('Arşiv','Archiv'))+'</span>':'')+'</div>';
- const media=(r,eager=false)=>r.photo?'<figure class="pm-media">'+link(r.copies[lang].href,'<img src="'+esc(r.photo.image)+'" alt="'+esc(tr?r.photo.alt:r.photo.altI18n.de)+'" width="1200" height="675" '+(eager?'loading="eager" fetchpriority="high"':'loading="lazy" decoding="async"')+'>')+'<figcaption>'+esc(t('Görsel: ','Bild: '))+esc(r.photo.author)+' · <a href="'+esc(r.photo.page)+'" rel="noopener noreferrer">'+t('Kaynak','Quelle')+'</a> · <a href="'+esc(r.photo.licenseUrl)+'" rel="noopener noreferrer">'+esc(r.photo.license)+'</a></figcaption></figure>':'<div class="pm-type-art" aria-hidden="true"><span>'+topic(r)+'</span><strong>Mix</strong></div>';
+ const media=(r,eager=false)=>r.photo?'<figure class="pm-media">'+(Number.isInteger(r.photo.archiveYear)?'<span class="pm-archive-photo">'+t('Arşiv','Archiv')+' · '+r.photo.archiveYear+'</span>':'')+link(r.copies[lang].href,'<img src="'+esc(r.photo.image)+'" alt="'+esc(tr?r.photo.alt:r.photo.altI18n.de)+'" width="1200" height="675" '+(eager?'loading="eager" fetchpriority="high"':'loading="lazy" decoding="async"')+'>')+'<figcaption>'+esc(t('Görsel: ','Bild: '))+esc(r.photo.author)+' · <a href="'+esc(r.photo.page)+'" rel="noopener noreferrer">'+t('Kaynak','Quelle')+'</a> · <a href="'+esc(r.photo.licenseUrl)+'" rel="noopener noreferrer">'+esc(r.photo.license)+'</a> · '+t('Kırpılmış','Beschnitten')+'</figcaption></figure>':'<div class="pm-type-art" aria-hidden="true"><span>'+topic(r)+'</span><strong>Mix</strong></div>';
  const title=(r,tag='h3')=>'<'+tag+'>'+link(r.copies[lang].href,esc(r.copies[lang].title))+'</'+tag+'>';
  const card=(r,cls='',agenda=false)=>'<article class="pm-card '+cls+'" data-news-card data-topic="'+esc(r.topic)+'" data-news-id="'+esc(r.id)+'">'+media(r)+'<div class="pm-card-copy">'+info(r,agenda)+title(r)+'<p>'+esc(r.copies[lang].description)+'</p>'+link(r.copies[lang].href,t('Haberi oku','Artikel lesen')+' →','pm-read')+'</div></article>';
  const compact=r=>'<article class="pm-compact">'+info(r,true)+title(r)+'</article>';
