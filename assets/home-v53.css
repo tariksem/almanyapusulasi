@@ -526,3 +526,7 @@ body.ap-home-v53 main.ap-home-v53-main .pm-home-categories{display:grid;grid-tem
 body.ap-home-v53 main.ap-home-v53-main .pm-home-category{display:flex;align-items:center;min-height:48px;min-width:0;padding:12px 14px;border:1px solid #dfe4f1;border-radius:12px;color:#102a43;background:#f6f8fb;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
 body.ap-home-v53 main.ap-home-v53-main .pm-home-category:hover,body.ap-home-v53 main.ap-home-v53-main .pm-home-category:focus-visible{border-color:#3348da;color:#3348da;background:#eef0ff}
 @media(max-width:700px){body.ap-home-v53 main.ap-home-v53-main .pm-home-panel{grid-template-columns:minmax(0,1fr);gap:18px}}
+
+/* Keep the dynamically inserted tools intro readable on its pale strip. */
+body.ap-home-v53 .home-tools-growth .section-header .section-label{color:#694509}
+body.ap-home-v53 .home-tools-growth .section-header > p{color:#354f64}
