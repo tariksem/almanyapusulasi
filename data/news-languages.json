@@ -6815,6 +6815,51 @@
           "Die Statistik umfasst polizeilich registrierte Unfälle. Die Verkehrsunfallstatistik von Destatis und die Datenbank GENESIS sind die amtlichen Anlaufstellen für die späteren endgültigen Ergebnisse."
         ]
       }
+    },
+    "leipzig-dortmund-nkunku-2026-12-19": {
+      "format": "report",
+      "published": "2026-12-20",
+      "sourceDate": "2026-12-19",
+      "source": "https://www.bundesliga.com/de/bundesliga/news/rb-leipzig-borussia-dortmund-spieltag-14-spielbericht-highlights-40497",
+      "sourceName": "Bundesliga-Gruppe GmbH",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "tr": {
+        "title": "Dortmund 9 kişi kaldı, Leipzig’de son sözü Nkunku söyledi",
+        "description": "Leipzig, Bundesliga’nın 14. haftasında Dortmund’u 2-0 yendi. İki golü de Christopher Nkunku attı. İkinci gol, Dortmund’un ikinci kırmızı kartından sadece iki dakika sonra geldi.",
+        "category": "Spor Arenası",
+        "heading": "İki golün arasında 71 dakika ve iki kırmızı kart",
+        "paragraphs": [
+          "Leipzig’de tabelayı ilk değiştiren isim, karşılaşmanın son golünü de attı. Christopher Nkunku 10. dakikada ev sahibini öne geçirdi. Dortmund’un beraberlik umudu ise maçın son bölümüne kadar sürdü.",
+          "İlk kırılma anı 36. dakikada bir köşe vuruşunda yaşandı. Waldemar Anton ile Nkunku arasındaki mücadelenin ardından hakem Robert Schröder, görüntüleri inceleyip Anton’a doğrudan kırmızı kart gösterdi. Leipzig soyunma odasına 1-0 önde gitti.",
+          "Dortmund, bir kişi eksik oynadığı bölümde farkın açılmasını engelledi. Ancak 79. dakikada Julian Ryerson ikinci sarı kartını görünce konuk ekip sahada dokuz kişi kaldı.",
+          "Leipzig’in bu kez beklemesi gerekmedi. Nkunku 81. dakikada kaleci Alexander Meyer’i geçerek skoru 2-0 yaptı. İlk golden bu yana tam 71 dakika geçmişti."
+        ]
+      },
+      "de": {
+        "title": "Dortmund mit 9 Spielern: Nkunku entscheidet die Partie in Leipzig",
+        "description": "RB Leipzig gewann am 14. Bundesliga-Spieltag mit 2:0 gegen Dortmund. Christopher Nkunku traf zweimal. Zwischen dem zweiten Dortmunder Platzverweis und dem zweiten Tor lagen nur zwei Minuten.",
+        "category": "Sportarena",
+        "heading": "71 Minuten und zwei Platzverweise zwischen den Toren",
+        "paragraphs": [
+          "Christopher Nkunku eröffnete den Abend in Leipzig mit dem Führungstreffer in der 10. Minute. Bis er selbst den zweiten Treffer nachlegte, durfte Dortmund lange auf den Ausgleich hoffen.",
+          "In der 36. Minute kam es bei einer Ecke zum Zweikampf zwischen Waldemar Anton und Nkunku. Nach der Videoüberprüfung zeigte Schiedsrichter Robert Schröder Anton direkt Rot. Mit dem 1:0 ging es in die Pause.",
+          "Mit zehn Spielern hielt der BVB den Rückstand zunächst bei einem Tor. In der 79. Minute sah Julian Ryerson allerdings seine zweite Gelbe Karte. Damit standen nur noch neun Dortmunder auf dem Platz.",
+          "Diesmal nutzte Leipzig den zusätzlichen Raum sofort. Nkunku ging in der 81. Minute an Torwart Alexander Meyer vorbei und erzielte das 2:0. Seit seinem ersten Treffer waren 71 Minuten vergangen."
+        ]
+      },
+      "en": {
+        "title": "Dortmund down to 9 as Nkunku settles the match in Leipzig",
+        "description": "RB Leipzig beat Dortmund 2-0 on Bundesliga matchday 14. Christopher Nkunku scored both goals, the second just two minutes after Dortmund’s second dismissal.",
+        "category": "Sports Arena",
+        "heading": "71 minutes and two red cards between the goals",
+        "paragraphs": [
+          "Christopher Nkunku put Leipzig ahead in the 10th minute. By the time he struck again, Dortmund had spent much of the evening just one goal away from an equaliser.",
+          "In the 36th minute, Waldemar Anton and Nkunku challenged for the ball at a corner. Referee Robert Schröder showed Anton a straight red after a video review. Leipzig led 1-0 at half-time.",
+          "Dortmund kept the deficit to a single goal while playing with ten men. Julian Ryerson then picked up a second yellow card in the 79th minute, leaving the visitors with nine players.",
+          "Leipzig took advantage almost immediately. Nkunku rounded goalkeeper Alexander Meyer in the 81st minute to make it 2-0, exactly 71 minutes after his opener."
+        ]
+      }
     }
   },
   "revisions": {

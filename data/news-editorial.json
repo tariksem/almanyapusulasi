@@ -1892,6 +1892,29 @@
         "notes": "Opened original Destatis release 424 dated 7 December 2026 and verified official imprint. January–September estimate only; 2670 vs 2832 fatalities, 370000 vs 371109 injuries, 2.6m police-recorded accidents, 2.3m property damage and 300000 injury accidents; explicitly not final or an individual accident; police coverage. No financial or legal guidance.",
         "supportingSources": []
       }
+    },
+    "leipzig-dortmund-nkunku-2026-12-19": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-12-19",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2026-12-20",
+      "legalStatus": "reported_event",
+      "priority": 12,
+      "source": "https://www.bundesliga.com/de/bundesliga/news/rb-leipzig-borussia-dortmund-spieltag-14-spielbericht-highlights-40497",
+      "editorialV4EnrichedOn": "2026-12-20",
+      "sourceReview": {
+        "sourceUrl": "https://www.bundesliga.com/de/bundesliga/news/rb-leipzig-borussia-dortmund-spieltag-14-spielbericht-highlights-40497",
+        "publisher": "Bundesliga-Gruppe GmbH",
+        "publisherUrl": "https://www.bundesliga.com/de/bundesliga/info/impressum/",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-20",
+        "risk": "standard",
+        "notes": "League match report dated 19 December 2026 and publisher imprint reviewed. Matchday 14, Leipzig 2–0 Dortmund, half-time 1–0, Nkunku 10 and 81, Anton straight red 36 after video review and Ryerson second booking 79. League ticker confirms the score. No claims about disciplinary outcomes.",
+        "supportingSources": []
+      }
     }
   }
 }

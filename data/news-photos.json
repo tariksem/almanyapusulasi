@@ -2044,6 +2044,20 @@
       },
       "image": "/assets/news/photos/destatis-trafik-kazalari-2026-12-07.jpg",
       "licenseVerifiedOn": "2026-12-08"
+    },
+    "leipzig-dortmund-nkunku-2026-12-19": {
+      "file": "Stadionvorplatz Leipzig.jpg",
+      "author": "Andreas Wolf 01",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Stadionvorplatz_Leipzig.jpg",
+      "alt": "Leipzig’de Red Bull Arena ve önündeki meydan, 2021 tarihli arşiv fotoğrafı",
+      "altI18n": {
+        "de": "Red Bull Arena in Leipzig mit Stadionvorplatz, Archivfoto von 2021",
+        "en": "Red Bull Arena and its forecourt in Leipzig, archive photo from 2021"
+      },
+      "image": "/assets/news/photos/leipzig-dortmund-nkunku-2026-12-19.jpg",
+      "licenseVerifiedOn": "2026-12-20"
     }
   }
 }
