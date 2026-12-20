@@ -33,5 +33,28 @@ const current=document.querySelector('.pm-nav [aria-current]');
 if(current)current.parentElement.scrollLeft=Math.max(0,current.offsetLeft-current.parentElement.offsetLeft-16);
 const search=document.querySelector('[data-filter-search]'),cards=[...document.querySelectorAll('[data-news-card]')],status=document.querySelector('[data-filter-status]');
 const norm=x=>x.toLocaleLowerCase(tr?'tr':'de').normalize('NFD').replace(/\p{Diacritic}/gu,'').replace(/ı/g,'i');
-if(search&&status){search.addEventListener('input',()=>{let n=0;const q=norm(search.value.trim());cards.forEach(c=>{c.hidden=!norm(c.textContent).includes(q);if(!c.hidden)n++});status.hidden=false;status.textContent=tr?n+' sonuç':n+' Treffer'})}
+if(search&&status){
+ const choices=[...document.querySelectorAll('[data-choice]')];
+ let active='all';
+ function update(){
+  const q=norm(search.value.trim());
+  let n=0;
+  for(const card of cards){
+   card.hidden=(active!=='all'&&card.dataset.sectionKey!==active)||!norm(card.querySelector('.pm-card-copy').textContent).includes(q);
+   if(!card.hidden)n++;
+  }
+  const filtered=active!=='all'||Boolean(q);
+  document.body.classList.toggle('pm-filtering',filtered);
+  status.hidden=!filtered;
+  status.textContent=n?(tr?n+' sonuç':n+' Treffer'):(tr?'Sonuç bulunamadı. Aramayı değiştir veya Tümü’ne dön.':'Keine Treffer. Suche ändern oder Alle auswählen.');
+  choices.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.choice===active)));
+ }
+ for(const button of choices)button.addEventListener('click',()=>{
+  active=button.dataset.choice;
+  if(active==='all')search.value='';
+  update();
+ });
+ search.addEventListener('input',update);
+ update();
+}
 })();

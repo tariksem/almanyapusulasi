@@ -5,11 +5,11 @@ const fs=require('node:fs'),path=require('node:path');
 const assert=require('node:assert/strict');
 const SITE='https://almanyapusulasi.de';
 const categories=[
- ['gundem','Gündem','Aktuell','Almanya ve dünyadan gelişmeler','Nachrichten aus Deutschland und der Welt'],
+ ['gundem','Gündem','Aktuell','Almanya, Türkiye ve dünyadan gelişmeler','Nachrichten aus Deutschland, der Türkei und der Welt'],
  ['bizden','Bizden','Unsere Storys','Göç, topluluk ve iki kültür arasında yaşam','Migration, Gemeinschaft und Leben zwischen Kulturen'],
  ['magazin','Magazin','Magazin','Film, müzik, kültür ve tanınmış isimler','Film, Musik, Kultur und bekannte Persönlichkeiten'],
  ['hayat','Hayat & Keşfet','Leben & Entdecken','Günlük hayat, şehirler ve ilginç keşifler','Alltag, Städte und spannende Entdeckungen'],
- ['eglence','Eğlence','Spaß','Spor, kültür ve kahve molası','Sport, Kultur und Kaffeepause'],
+ ['eglence','Eğlence','Spaß','Kahve molası, ilginç gelenekler ve spor','Kaffeepause, kuriose Bräuche und Sport'],
  ['testler','Testler','Quiz','Kendini dene, eğlen ve keşfet','Teste dein Wissen und entdecke Neues']
 ];
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -54,14 +54,131 @@ function pairedNews({asOf,editorial,catalog,photos,read,exists}){
  }
  return result.sort((a,b)=>b.date.localeCompare(a.date)||(a.id<b.id?-1:a.id>b.id?1:0));
 }
-function inCategory(r,id){
- if(id==='gundem')return ['general','money','migration','sport','local','tech','consumer','crime','good'].includes(r.topic);
- if(id==='bizden')return r.topic==='migration'||/(?:^|-)kabayel(?:-|$)|(?:^|-)aladag(?:-|$)|(?:^|-)einwander(?:ung|ungs)|(?:^|-)integrations|(?:^|-)turkei(?:-|$)|(?:^|-)turkiye(?:-|$)/.test(r.id)||/\b(?:Türkiye|Türkler|Türk-Alman|Türkei|türkisch(?:e|en|er)?)\b/i.test(r.copies.tr.title+' '+r.copies.de.title);
- if(id==='magazin')return r.topic==='culture';
- if(id==='hayat')return ['consumer','local','good','tech','coffee'].includes(r.topic);
- if(id==='eglence')return ['sport','coffee','culture'].includes(r.topic);
- return false;
+// Each story has one primary section. Curated exceptions use stable article IDs.
+const sections={
+ "general": [
+  "gundem",
+  "Almanya gündemi",
+  "Deutschland aktuell"
+ ],
+ "turkey": [
+  "gundem",
+  "Türkiye",
+  "Türkei"
+ ],
+ "world": [
+  "gundem",
+  "Dünya",
+  "Welt"
+ ],
+ "local": [
+  "gundem",
+  "Şehirler",
+  "Städte"
+ ],
+ "money": [
+  "gundem",
+  "Ekonomi",
+  "Wirtschaft"
+ ],
+ "crime": [
+  "gundem",
+  "Asayiş",
+  "Sicherheit"
+ ],
+ "migration": [
+  "bizden",
+  "Göç ve vatandaşlık",
+  "Migration & Einbürgerung"
+ ],
+ "community": [
+  "bizden",
+  "Toplum ve uyum",
+  "Zusammenleben"
+ ],
+ "work": [
+  "bizden",
+  "Çalışma hayatı",
+  "Arbeitswelt"
+ ],
+ "culture": [
+  "magazin",
+  "Kültür ve sanat",
+  "Kunst & Kultur"
+ ],
+ "screen": [
+  "magazin",
+  "Sinema ve TV",
+  "Film & TV"
+ ],
+ "consumer": [
+  "hayat",
+  "Günlük hayat",
+  "Alltag"
+ ],
+ "tech": [
+  "hayat",
+  "Bilim ve teknoloji",
+  "Wissen & Technik"
+ ],
+ "good": [
+  "hayat",
+  "İyi haberler",
+  "Gute Nachrichten"
+ ],
+ "trip": [
+  "hayat",
+  "Gezi ve etkinlikler",
+  "Ausflüge & Events"
+ ],
+ "coffee": [
+  "eglence",
+  "Kahve molası",
+  "Kaffeepause"
+ ],
+ "sport": [
+  "eglence",
+  "Spor",
+  "Sport"
+ ],
+ "tradition": [
+  "eglence",
+  "İlginç gelenekler",
+  "Kuriose Bräuche"
+ ]
+};
+const reviewedTopics={
+ "thueringen-einwanderungsgeschichte-2025": "community",
+ "berlin-multeci-katilim-raporu-2025-2026": "community",
+ "integrationsbericht-2026-bildung-arbeit": "community",
+ "afd-saksonya-anhalt-secim-2026": "community",
+ "yabanci-ciraklar-mesleki-egitim-2026": "work",
+ "einwanderung-erwerbstaetigkeit-destatis-2026": "work",
+ "pflege-yabanci-calisan-sinir-disi-riski-2026": "work",
+ "erfurt-sophie-marceau-fotoausstellung-2026": "screen",
+ "moritzburg-aschenbroedel-ausstellung-2026": "screen",
+ "romy-kitzbuehel-film-tv-preise-2026": "screen",
+ "weimar-televisionale-preise-2026": "screen",
+ "bremerhaven-schifffahrtsmuseum-sanierung-2026": "trip",
+ "koeln-gaudi-casa-batllo-ausstellung-2026": "trip",
+ "plaidt-vulkanpark-infozentrum-2026": "trip",
+ "zugspitze-wintersaison-2026": "trip",
+ "berlin-rotes-rathaus-weihnachtsmarkt-2026": "trip",
+ "frankfurt-weihnachtsmarkt-2026": "trip",
+ "muenchen-christkindltram-2026": "trip",
+ "quedlinburg-advent-hoefe-auszeichnung-2026": "trip",
+ "annaberg-weihnachtsstollen-bergwerk-2026": "tradition",
+ "hamburg-adventskranz-geschichte-2026": "tradition",
+ "himmelpfort-weihnachtspost-2026": "tradition",
+ "digitaler-fuehrerschein-ende-2026": "consumer",
+ "online-ikamet-kaydi-ulke-geneli-2026": "consumer",
+ "erfurt-die-schotte-juergen-fuchs-2026": "culture",
+ "erfurt-life-ticker-fotojournalismus-2026": "culture"
+};
+function sectionKey(r){
+ return Object.hasOwn(reviewedTopics,r.id)?reviewedTopics[r.id]:Object.hasOwn(sections,r.topic)?r.topic:'general';
 }
+function inCategory(r,id){return sections[sectionKey(r)][0]===id;}
 // Real agenda: original source date, never a republication or verification date.
 function agendaRows(rows){
  return rows.filter(r=>inCategory(r,'gundem')).sort((a,b)=>(b.sourceDate||'').localeCompare(a.sourceDate||'')||b.date.localeCompare(a.date)||a.id.localeCompare(b.id));
@@ -105,11 +222,11 @@ function renderFactory(lang,asOf,news,guides,lifeHtml,exists){
  const tr=lang==='tr',t=(a,b)=>tr?a:b,other=tr?'de':'tr',home=route(lang),label=id=>{const c=categories.find(x=>x[0]===id);return c[tr?1:2];};
  const fmt=d=>new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));
  const link=(href,text,cls='')=>'<a'+(cls?' class="'+cls+'"':'')+' href="'+esc(href)+'">'+text+'</a>';
- const topic=r=>esc(r.copies[lang].category||t('Gündem','Aktuell'));
+ const topic=r=>esc(sections[sectionKey(r)][tr?1:2]);
  const info=(r,agenda=false)=>'<div class="pm-meta"><span>'+topic(r)+'</span><time datetime="'+r.date+'">'+esc(fmt(r.date))+'</time>'+(agenda?'<span>'+esc(r.sourceDate?t('Kaynak: ','Quelle: ')+fmt(r.sourceDate):t('Kaynak tarihi belirsiz','Quelldatum unbekannt'))+'</span><span>'+esc(isFreshAgenda(r,asOf)?t('Güncel seçki','Aktuelle Auswahl'):t('Arşiv','Archiv'))+'</span>':'')+'</div>';
  const media=(r,eager=false)=>r.photo?'<figure class="pm-media">'+link(r.copies[lang].href,'<img src="'+esc(r.photo.image)+'" alt="'+esc(tr?r.photo.alt:r.photo.altI18n.de)+'" width="1200" height="675" '+(eager?'loading="eager" fetchpriority="high"':'loading="lazy" decoding="async"')+'>')+'<figcaption>'+esc(t('Görsel: ','Bild: '))+esc(r.photo.author)+' · <a href="'+esc(r.photo.page)+'" rel="noopener noreferrer">'+t('Kaynak','Quelle')+'</a> · <a href="'+esc(r.photo.licenseUrl)+'" rel="noopener noreferrer">'+esc(r.photo.license)+'</a></figcaption></figure>':'<div class="pm-type-art" aria-hidden="true"><span>'+topic(r)+'</span><strong>Mix</strong></div>';
  const title=(r,tag='h3')=>'<'+tag+'>'+link(r.copies[lang].href,esc(r.copies[lang].title))+'</'+tag+'>';
- const card=(r,cls='',agenda=false)=>'<article class="pm-card '+cls+'" data-news-card data-topic="'+esc(r.topic)+'" data-news-id="'+esc(r.id)+'">'+media(r)+'<div class="pm-card-copy">'+info(r,agenda)+title(r)+'<p>'+esc(r.copies[lang].description)+'</p>'+link(r.copies[lang].href,t('Haberi oku','Artikel lesen')+' →','pm-read')+'</div></article>';
+ const card=(r,cls='',agenda=false)=>'<article class="pm-card '+cls+'" data-news-card data-section-key="'+sectionKey(r)+'" data-topic="'+esc(r.topic)+'" data-news-id="'+esc(r.id)+'">'+media(r)+'<div class="pm-card-copy">'+info(r,agenda)+title(r)+'<p>'+esc(r.copies[lang].description)+'</p>'+link(r.copies[lang].href,t('Haberi oku','Artikel lesen')+' →','pm-read')+'</div></article>';
  const compact=r=>'<article class="pm-compact">'+info(r,true)+title(r)+'</article>';
  const section=(name,body,more='')=>'<section class="pm-section"><div class="pm-section-head"><h2>'+esc(name)+'</h2>'+more+'</div>'+body+'</section>';
  const grid=(rows,agenda=false)=>'<div class="pm-grid">'+rows.map(r=>card(r,'',agenda)).join('')+'</div>';
@@ -155,11 +272,16 @@ function renderFactory(lang,asOf,news,guides,lifeHtml,exists){
   const cat=categories.find(c=>c[0]===id),rows=id==='gundem'?agenda:news.filter(r=>inCategory(r,id));
   let body='<nav class="pm-breadcrumb" aria-label="'+t('İçerik yolu','Brotkrumennavigation')+'">'+link(home,'PusulaMix')+' › '+esc(label(id))+'</nav><div class="pm-category-title"><h1>'+esc(label(id))+'</h1><p>'+esc(cat[tr?3:4])+'</p></div>';
   if(id==='testler')return body+'<div class="pm-section-head"><h2>'+t('Testler ve oyunlar','Quiz und Spiele')+'</h2></div>'+quiz();
+  if(rows.length){
+   const filters=Object.keys(sections).filter(k=>rows.some(r=>sectionKey(r)===k));
+   const chip=(key,name,n)=>'<button type="button" data-choice="'+key+'" aria-pressed="'+(key==='all')+'">'+esc(name)+' <span>'+n+'</span></button>';
+   if(filters.length>1)body+='<div class="pm-choices" data-enhanced hidden role="group" aria-label="'+t('Alt kategoriler','Unterrubriken')+'">'+chip('all',t('Tümü','Alle'),rows.length)+filters.map(k=>chip(k,sections[k][tr?1:2],rows.filter(r=>sectionKey(r)===k).length)).join('')+'</div>';
+  }
   if(id==='gundem')body+=agendaNote();
   body+=slider(rows,id);
   if(id==='hayat')body+=lifeDiscovery(lifeHtml,lang,guides)+'<div id="life-quiz">'+quizSpot()+'</div>';
   if(rows.length){
-   body+='<section class="pm-section"><div class="pm-section-head"><h2>'+(id==='gundem'?t('Gündem ve arşiv','Aktuell und Archiv'):t('Seçki','Auswahl'))+'</h2><label class="pm-search" data-enhanced hidden>'+t('Bu kategoride ara','In dieser Rubrik suchen')+'<input type="search" data-filter-search></label></div><p data-filter-status role="status" hidden></p>'+grid(id==='gundem'?rows:rows.slice(0,30),id==='gundem')+'</section>';
+   body+='<section class="pm-section"><div class="pm-section-head"><h2>'+(id==='gundem'?t('Gündem ve arşiv','Aktuell und Archiv'):t('Seçki','Auswahl'))+'</h2><label class="pm-search" data-enhanced hidden>'+t('Bu kategoride ara','In dieser Rubrik suchen')+'<input type="search" data-filter-search></label></div><p data-filter-status role="status" hidden></p>'+grid(rows,id==='gundem')+'</section>';
   }else body+='<p class="pm-note">'+t('Bu kategoride şu anda yayınlanabilir yeni haber bulunmuyor.','In dieser Rubrik gibt es derzeit keine freigegebenen neuen Nachrichten.')+'</p>';
   if(id==='eglence')body+=quizSpot();
   if(id==='bizden'&&guides.some(r=>r.id==='arkadas-edinmek'))body+=section(t('Günlük yaşam','Alltag'),guideGrid(guides.filter(r=>r.id==='arkadas-edinmek')));
@@ -249,4 +371,4 @@ function build({root=process.cwd(),asOf,knownPaths=null,publication=null,dataRel
  return {pages:[...pages.keys()],rows,guides,manifest};
 }
 if(require.main===module)build({asOf:process.env.NEWS_AS_OF||new Date().toISOString().slice(0,10)});
-module.exports={build,collectLegacyPublication,pairedNews,inCategory,readGuides,route,lifeDiscovery,agendaRows,isFreshAgenda,renderFactory};
+module.exports={sectionKey,build,collectLegacyPublication,pairedNews,inCategory,readGuides,route,lifeDiscovery,agendaRows,isFreshAgenda,renderFactory};
