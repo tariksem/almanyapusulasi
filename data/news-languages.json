@@ -7220,6 +7220,55 @@
           "DHA reported that temperatures in the region fell further after snowfall. The link labelled DHA Video below leads to the agency’s footage. The archive photograph above was taken in England."
         ]
       }
+    },
+    "coburg-valabi-hansi-noel-2026-12-20": {
+      "format": "report",
+      "published": "2026-12-21",
+      "source": "https://www.np-coburg.de/inhalt.comeback-in-sonnefeld-kaenguru-hansi-kommt-zur-weihnachtsfeier-heim.e9fe1b55-56b0-4c03-bc3d-8fa1f2d27eca.html",
+      "sourceDate": "2026-12-20",
+      "reviewBy": "2026-12-27",
+      "legalStatus": "reported_event",
+      "sourceName": "Neue Presse Coburg",
+      "additionalSources": [
+        {
+          "name": "Polizeipräsidium Oberfranken (Nachtrag 20.12.2026)",
+          "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112896/index.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "tr": {
+        "title": "Kaçak valabi Hansi, Noel kutlaması sırasında eve döndü",
+        "description": "Bavyera’da günlerdir aranan küçük kanguru Hansi, sahibi çalışanlarıyla Noel’i kutlarken barınağının yakınında belirdi.",
+        "category": "Kahve Molası",
+        "heading": "Speedy mola verdi, Hansi kendi yolunu buldu",
+        "paragraphs": [
+          "Coburg yakınlarında 14 Aralık Pazartesi günü iki valabi kaçtı. Polis ekipleri, ilkini yakalamak için epey koşturdu. Speedy kısa bir soluklanma molası verince ekipler de onu yakalayıp evine götürdü.",
+          "Hansi’yi bulmak ise beş gün sürdü. Neue Presse Coburg’un haberine göre 19 Aralık Cumartesi akşamı sahibi ve çalışanları Noel kutlaması için bir aradayken Hansi kendi başına barınağının yakınına kadar geldi.",
+          "Kutlamaya katılanlar el birliğiyle Hansi’yi yakaladı. Yukarı Frankonya polisi ertesi gün aramanın sona erdiğini ve iki valabinin yeniden bir araya geldiğini duyurdu. Fotoğraftaki beyaz valabi, 2015’te Fransa’nın Amiens kentinde görüntülendi."
+        ]
+      },
+      "de": {
+        "title": "Wallaby Hansi kommt mitten in der Weihnachtsfeier nach Hause",
+        "description": "Im Landkreis Coburg wurde tagelang nach Hansi gesucht. Als sein Halter mit der Belegschaft Weihnachten feierte, tauchte das Wallaby am Gehege auf.",
+        "category": "Kaffeepause",
+        "heading": "Speedy machte Pause, Hansi fand selbst zurück",
+        "paragraphs": [
+          "Am Montag, dem 14. Dezember, waren bei Coburg zwei Wallabys ausgebüxt. Speedy beschäftigte mehrere Polizeistreifen, bis er kurz verschnaufen musste. Die Beamten nutzten die Pause und brachten ihn zurück.",
+          "Bei Hansi dauerte es fünf Tage. Wie die Neue Presse Coburg berichtet, kam er am Samstagabend, dem 19. Dezember, von allein in die Nähe seines Geheges.",
+          "Der Halter und seine Mitarbeiter fingen Hansi gemeinsam ein. Am Sonntag meldete das Polizeipräsidium Oberfranken das Ende der Suche. Die beiden Tiere sind wieder zusammen. Das Archivfoto zeigt ein weißes Wallaby 2015 im französischen Amiens."
+        ]
+      },
+      "en": {
+        "title": "Missing wallaby Hansi turns up during the staff Christmas party",
+        "description": "After days on the loose near Coburg in Bavaria, Hansi hopped back towards his enclosure while his keeper was celebrating Christmas with staff.",
+        "category": "Coffee Break",
+        "heading": "Speedy stopped for a breather. Hansi found his own way back.",
+        "paragraphs": [
+          "Two wallabies escaped near Coburg on Monday, 14 December. Several police patrols gave chase. When Speedy paused to catch his breath, officers caught him and took him home.",
+          "Hansi stayed out for five days. On Saturday evening, 19 December, he made his own way back to the area around his enclosure, the local paper Neue Presse Coburg reported. His keeper had gathered with staff for their Christmas party.",
+          "Together they caught Hansi. On Sunday, Upper Franconia police announced that the search was over and the pair were back together. The archive photograph shows a white wallaby in Amiens, France, in 2015."
+        ]
+      }
     }
   },
   "revisions": {
