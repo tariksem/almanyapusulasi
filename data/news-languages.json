@@ -6860,6 +6860,48 @@
           "Leipzig took advantage almost immediately. Nkunku rounded goalkeeper Alexander Meyer in the 81st minute to make it 2-0, exactly 71 minutes after his opener."
         ]
       }
+    },
+    "uludag-teleferik-kuyrugu-bursa-2026-12-20": {
+      "format": "report",
+      "published": "2026-12-21",
+      "sourceDate": "2026-12-20",
+      "source": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-uludag-a-hafta-sonu-akini-teleferik-kuyrugu-caddeye-tasti-1777670",
+      "sourceName": "Bursa Hakimiyet",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "tr": {
+        "title": "Uludağ’da kar keyfinden önce bir saati aşan teleferik kuyruğu",
+        "description": "Bursa’da pazar sabahı Uludağ’a çıkmak isteyenlerin sırası istasyondan caddeye uzandı. İHA’ya göre bazı ziyaretçiler kabine binebilmek için bir saatten fazla bekledi.",
+        "category": "Gündem ve siyaset",
+        "heading": "Sıra istasyonun dışına taştı",
+        "paragraphs": [
+          "Uludağ’da kayak sezonunun açılmasının ardından hafta sonunu karda geçirmek isteyenler 20 Aralık Pazar günü sabah saatlerinden itibaren Bursa’daki teleferik istasyonuna geldi.",
+          "Bursalıların yanı sıra çevre illerden gelenler de dağa çıkmak için teleferiği seçti. Sabah kalabalığı arttıkça istasyonun içinde başlayan kuyruk dışarı taştı ve caddeye kadar uzandı.",
+          "Bursa Hakimiyet’in yayımladığı İHA haberine göre soğukta sırasını bekleyen bazı ziyaretçilerin kabine binmesi bir saatten uzun sürdü. Bu süre pazar günkü yoğunluğa ait."
+        ]
+      },
+      "de": {
+        "title": "Mit der Seilbahn auf den Uludağ – über eine Stunde Wartezeit",
+        "description": "Am Sonntagmorgen reichte die Schlange an der Seilbahn in Bursa bis auf die Straße. Laut İHA mussten einige Gäste mehr als eine Stunde warten, bis sie einsteigen konnten.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Die Schlange wuchs über die Station hinaus",
+        "paragraphs": [
+          "Nach dem Start der Skisaison lockte der Schnee auf dem Uludağ zahlreiche Ausflügler an. Am Sonntag, dem 20. Dezember, kamen schon am Morgen viele von ihnen zur Talstation der Seilbahn in Bursa.",
+          "Neben Gästen aus Bursa wollten auch Besucher aus den umliegenden Provinzen mit der Gondel auf den Berg fahren. Im Laufe des Vormittags wurde die Schlange in der Station immer länger und reichte schließlich bis auf die Straße.",
+          "Einige Fahrgäste warteten in der Kälte mehr als eine Stunde auf den Einstieg. Das berichtet die Nachrichtenagentur İHA in einem Beitrag der Zeitung Bursa Hakimiyet. Die Angabe bezieht sich auf den Andrang am Sonntag."
+        ]
+      },
+      "en": {
+        "title": "Visitors waited over an hour for the cable car to Uludağ",
+        "description": "On Sunday morning the queue at Bursa’s cable car station stretched into the street. Some visitors waited more than an hour to board, according to news agency İHA.",
+        "category": "Current affairs and politics",
+        "heading": "The queue spilled out of the station",
+        "paragraphs": [
+          "With the ski season under way on Uludağ, visitors headed for the mountains to spend the weekend in the snow. Crowds began gathering at the cable car station in Bursa on the morning of Sunday, 20 December.",
+          "Residents of Bursa were joined by visitors from neighbouring provinces who had also chosen to take the cable car up the mountain. As more people arrived, the queue grew beyond the station doors and reached the street.",
+          "Some passengers spent more than an hour in the cold before boarding a gondola, according to a report by news agency İHA published by Bursa Hakimiyet. The wait reported was specific to Sunday’s crowds."
+        ]
+      }
     }
   },
   "revisions": {
