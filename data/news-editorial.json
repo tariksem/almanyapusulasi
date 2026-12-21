@@ -2123,6 +2123,37 @@
           }
         ]
       }
+    },
+    "coburg-valabi-hansi-noel-2026-12-20": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "source": "https://www.np-coburg.de/inhalt.comeback-in-sonnefeld-kaenguru-hansi-kommt-zur-weihnachtsfeier-heim.e9fe1b55-56b0-4c03-bc3d-8fa1f2d27eca.html",
+      "sourceDate": "2026-12-20",
+      "reviewBy": "2026-12-27",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-21",
+      "priority": 10,
+      "editorialV4EnrichedOn": "2026-12-21",
+      "sourceReview": {
+        "sourceUrl": "https://www.np-coburg.de/inhalt.comeback-in-sonnefeld-kaenguru-hansi-kommt-zur-weihnachtsfeier-heim.e9fe1b55-56b0-4c03-bc3d-8fa1f2d27eca.html",
+        "publisher": "Neue Presse Coburg",
+        "publisherUrl": "https://www.np-coburg.de/impressum",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-21",
+        "risk": "standard",
+        "notes": "Neue Presse Coburg, local Coburg section, by Steffi Wolf, 20 December 2026 at 11:15. The return is a new development on 20 December, confirmed directly in the dated police addendum to the 14 December search notice. Both describe the Saturday evening return near the enclosure during the staff party and capture by the group. No motive inferred. The archive animal is not identified as Hansi.",
+        "supportingSources": [
+          {
+            "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/112896/index.html",
+            "publisher": "Polizeipräsidium Oberfranken",
+            "kind": "official",
+            "verifiedOn": "2026-12-21",
+            "supports": "The 14 December notice describes Speedy being caught during a pause. Its 20 December addendum confirms Hansi returned safely near the enclosure on Saturday evening, the keeper and staff caught him during their Christmas party and the search ended."
+          }
+        ]
+      }
     }
   }
 }
