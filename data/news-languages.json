@@ -7269,6 +7269,55 @@
           "Together they caught Hansi. On Sunday, Upper Franconia police announced that the search was over and the pair were back together. The archive photograph shows a white wallaby in Amiens, France, in 2015."
         ]
       }
+    },
+    "frankie-valli-four-seasons-2026-12-21": {
+      "format": "report",
+      "published": "2026-12-21",
+      "source": "https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/",
+      "sourceDate": "2026-12-21",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "sourceName": "Reuters",
+      "additionalSources": [
+        {
+          "name": "Associated Press (WRAL)",
+          "url": "https://www.wral.com/news/ap/24489-frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+          "date": "2026-12-21"
+        }
+      ],
+      "tr": {
+        "title": "Four Seasons’ın sesi Frankie Valli 92 yaşında hayatını kaybetti",
+        "description": "“Sherry”deki o ince ses de “Grease” filminin adını taşıyan şarkıdaki ses de onundu. Frankie Valli’nin 20 Aralık Pazar günü hayatını kaybettiğini ailesi ve Four Seasons duyurdu.",
+        "category": "Müzik ve kültür",
+        "heading": "Üç şarkı üst üste zirveye çıktı",
+        "paragraphs": [
+          "Four Seasons, 1962’de “Sherry” ile ilk kez ABD listesinde bir numaraya yükseldi. Ardından “Big Girls Don’t Cry” ve “Walk Like a Man” de zirveye çıktı. Grubun çok sesli nakaratlarında Valli’nin ince, tiz falsettosu hemen ayırt ediliyordu.",
+          "Valli, solo kariyerinde “Can’t Take My Eyes Off You”yu seslendirdi. 1978’de bu kez bir filmle aynı adı taşıyan “Grease” şarkısıyla yeniden bir numaraya yükseldi.",
+          "Yıllar sonra grubun öyküsü Broadway’e taşındı. Dört müzisyenin bakış açısından anlatılan “Jersey Boys” müzikali, Four Seasons’ın şarkılarını yeniden sahneye taşıdı ve 2006’da dört Tony Ödülü kazandı."
+        ]
+      },
+      "de": {
+        "title": "Frankie Valli, die Stimme der Four Seasons, ist mit 92 Jahren gestorben",
+        "description": "Er sang die hohen Töne in „Sherry“ und den Titelsong von „Grease“. Wie seine Familie und die Four Seasons mitteilten, starb Frankie Valli am Sonntag, dem 20. Dezember.",
+        "category": "Musik und Kultur",
+        "heading": "Drei Nummer-eins-Hits in Folge",
+        "paragraphs": [
+          "Mit „Sherry“ standen die Four Seasons 1962 erstmals an der Spitze der US-Charts. Auch die beiden nächsten Singles „Big Girls Don’t Cry“ und „Walk Like a Man“ erreichten Platz eins. Aus dem mehrstimmigen Gesang der Gruppe stach Vallis hohes Falsett heraus.",
+          "Als Solist nahm Valli „Can’t Take My Eyes Off You“ auf. 1978 gelang ihm mit dem Titellied zum Kinomusical „Grease“ ein weiterer Nummer-eins-Hit.",
+          "Jahrzehnte später kam die Bandgeschichte an den Broadway. Im Musical „Jersey Boys“ erzählen die vier Musiker aus ihrer jeweiligen Perspektive, wie sie den Aufstieg der Gruppe erlebten. Das Stück mit den Songs der Four Seasons gewann 2006 vier Tony Awards."
+        ]
+      },
+      "en": {
+        "title": "Frankie Valli, the voice of the Four Seasons, dies at 92",
+        "description": "Frankie Valli sang the high notes on “Sherry” and the title song from “Grease.” His family and the Four Seasons announced that he died on Sunday, December 20.",
+        "category": "Music and culture",
+        "heading": "Three singles in a row at number one",
+        "paragraphs": [
+          "The Four Seasons first topped the US charts in 1962 with “Sherry.” Two more number ones followed with “Big Girls Don’t Cry” and “Walk Like a Man.” Valli’s falsetto soared above the other voices in the group’s harmonies.",
+          "As a solo artist, Valli recorded “Can’t Take My Eyes Off You.” In 1978 he returned to the top of the charts with the title song for the film “Grease.”",
+          "Decades later, Broadway audiences heard the band’s hits alongside four different accounts of its rise. The musical “Jersey Boys” told the story from each member’s perspective and won four Tony Awards in 2006."
+        ]
+      }
     }
   },
   "revisions": {
