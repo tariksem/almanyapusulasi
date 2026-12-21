@@ -1915,6 +1915,29 @@
         "notes": "League match report dated 19 December 2026 and publisher imprint reviewed. Matchday 14, Leipzig 2–0 Dortmund, half-time 1–0, Nkunku 10 and 81, Anton straight red 36 after video review and Ryerson second booking 79. League ticker confirms the score. No claims about disciplinary outcomes.",
         "supportingSources": []
       }
+    },
+    "uludag-teleferik-kuyrugu-bursa-2026-12-20": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "sourceDate": "2026-12-20",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2026-12-21",
+      "legalStatus": "reported_event",
+      "priority": 12,
+      "source": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-uludag-a-hafta-sonu-akini-teleferik-kuyrugu-caddeye-tasti-1777670",
+      "editorialV4EnrichedOn": "2026-12-21",
+      "sourceReview": {
+        "sourceUrl": "https://www.bursahakimiyet.com.tr/bursa/bursa-da-uludag-a-hafta-sonu-akini-teleferik-kuyrugu-caddeye-tasti-1777670",
+        "publisher": "Bursa Hakimiyet",
+        "publisherUrl": "https://www.bursahakimiyet.com.tr/kunye",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2026-12-21",
+        "risk": "standard",
+        "notes": "Bursa Hakimiyet (Bursa Gazetecilik Yayın A.Ş., imprint checked) published İhlas Haber Ajansı’s on-site report at 12:20 on 20 December, updated 12:31. The attached street photograph shows the line outside. İHA reports morning crowds from Bursa and nearby provinces after the ski season opened and waits exceeding an hour. This is an attributed observation, not a measured average, a live estimate or a new opening announcement. The January Commons photograph illustrates only the line’s cabins.",
+        "supportingSources": []
+      }
     }
   }
 }
