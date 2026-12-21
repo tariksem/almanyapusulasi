@@ -2038,6 +2038,37 @@
         "notes": "DB corporate imprint identifies Deutsche Bahn AG. Newsblog, Monday 21 December 2026 at 12:00, Mit dem Zug zum Fest. The operator names 22 and 23 December for outbound traffic, 27 December for returns and the Berlin–Cologne, Berlin–Munich and Frankfurt–Cologne corridors. Peterson describes intended ICE and Intercity travel, not completed trips. The same entry describes station staffing, load indicators and selectable transfer times. No fare or entitlement claims. The 2010 ICE illustrates the Cologne–Rhine/Main line, not current occupancy.",
         "supportingSources": []
       }
+    },
+    "lindvik-engelberg-oberstdorf-2026-12-20": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "sourceDate": "2026-12-20",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2026-12-21",
+      "legalStatus": "reported_event",
+      "priority": 12,
+      "source": "https://www.fis-ski.com/ski-jumping/news/2026-27/lindvik-lands-pre-four-hills-double-in-engelberg",
+      "editorialV4EnrichedOn": "2026-12-21",
+      "sourceReview": {
+        "sourceUrl": "https://www.fis-ski.com/ski-jumping/news/2026-27/lindvik-lands-pre-four-hills-double-in-engelberg",
+        "publisher": "FIS",
+        "publisherUrl": "https://www.fis-ski.com/inside-fis",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-21",
+        "risk": "standard",
+        "notes": "FIS World Cup report dated 20 December 2026 records two wins in Engelberg, 136 and 138 metres, 335.6 points and the podium. FIS lists 12 World Cup victories and identifies Oberstdorf as the only Four Hills venue where Lindvik has yet to win. This concerns individual venues, not the overall tournament. No prediction of results.",
+        "supportingSources": [
+          {
+            "url": "https://www.skispringen.com/doppelschlag-in-engelberg-marius-lindvik-siegt-erneut-zwei-dsv-adler-zittern-um-die-vierschanzentournee/",
+            "publisher": "skispringen.com",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-21",
+            "supports": "The 20 December race report independently lists both rounds for Lindvik and Embacher, all three podium scores and the second consecutive win. The margin is 335.6 minus 332.9."
+          }
+        ]
+      }
     }
   }
 }

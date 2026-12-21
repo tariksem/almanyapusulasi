@@ -7077,6 +7077,58 @@
           "Travellers whose tickets allow them to choose a departure can compare expected passenger loads on bahn.de or in the DB Navigator app. Anyone carrying heavy luggage can also set a longer transfer time when searching for connections."
         ]
       }
+    },
+    "lindvik-engelberg-oberstdorf-2026-12-20": {
+      "format": "report",
+      "published": "2026-12-21",
+      "sourceDate": "2026-12-20",
+      "source": "https://www.fis-ski.com/ski-jumping/news/2026-27/lindvik-lands-pre-four-hills-double-in-engelberg",
+      "sourceName": "FIS",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "additionalSources": [
+        {
+          "url": "https://www.skispringen.com/doppelschlag-in-engelberg-marius-lindvik-siegt-erneut-zwei-dsv-adler-zittern-um-die-vierschanzentournee/",
+          "name": "skispringen.com",
+          "date": "2026-12-20"
+        }
+      ],
+      "tr": {
+        "title": "Lindvik iki günde iki kez kazandı, sırada Oberstdorf var",
+        "category": "Spor Arenası",
+        "description": "Marius Lindvik, Engelberg’de pazar günü iki atlayışta da Stephan Embacher’den birer metre kısa kaldı. Yine de 2,7 puan farkla kazandı.",
+        "heading": "Dört durak arasında tek eksiği Oberstdorf",
+        "paragraphs": [
+          "Norveçli kayakla atlamacı Marius Lindvik, İsviçre’nin Engelberg kasabasında cumartesi günü kazandığı Dünya Kupası yarışının ardından 20 Aralık Pazar günü de kürsünün en üst basamağına çıktı.",
+          "Lindvik ilk turda 136, ikinci turda 138 metreye ulaştı. Avusturyalı Stephan Embacher ise 137 ve 139 metre atladı. İki turun sonunda Lindvik 335,6 puanla birinci, Embacher 332,9 puanla ikinci oldu. Japon Ren Nikaido 328,2 puanla üçüncü sırayı aldı.",
+          "Lindvik’in Dünya Kupası’ndaki galibiyet sayısı böylece 12’ye çıktı. Şimdi Dört Tepe Turnuvası’nın ilk yarışı için Almanya’nın Oberstdorf kasabasına gidiyor.",
+          "Turnuvanın dört durağından üçünde daha önce yarış kazanan Lindvik’in henüz birincilik görmediği tek yer, bu kez açılışı yapacak olan Oberstdorf."
+        ]
+      },
+      "de": {
+        "title": "Zwei Siege in zwei Tagen für Lindvik – jetzt geht es nach Oberstdorf",
+        "category": "Sportarena",
+        "description": "Marius Lindvik sprang am Sonntag in Engelberg in beiden Durchgängen einen Meter kürzer als Stephan Embacher. Am Ende hatte er trotzdem 2,7 Punkte Vorsprung.",
+        "heading": "Nur in Oberstdorf fehlt Lindvik noch ein Sieg",
+        "paragraphs": [
+          "Nach seinem Weltcupsieg am Samstag stand der norwegische Skispringer Marius Lindvik am Sonntag, dem 20. Dezember, im schweizerischen Engelberg erneut ganz oben auf dem Podest.",
+          "Lindvik kam auf 136 und 138 Meter, der Österreicher Stephan Embacher auf 137 und 139 Meter. In der Gesamtwertung der beiden Durchgänge setzte sich Lindvik mit 335,6 Punkten vor Embacher mit 332,9 Punkten durch. Der Japaner Ren Nikaido wurde mit 328,2 Punkten Dritter.",
+          "Mit seinem zwölften Weltcupsieg reist Lindvik nun zum Auftakt der Vierschanzentournee nach Oberstdorf.",
+          "An drei der vier Tourneeorte hat der Norweger im Laufe seiner Karriere bereits gewonnen. Ausgerechnet am ersten Schauplatz der Tournee, in Oberstdorf, wartet er noch auf seinen ersten Sieg."
+        ]
+      },
+      "en": {
+        "title": "Two wins in two days for Lindvik as Oberstdorf beckons",
+        "category": "Sports Arena",
+        "description": "Marius Lindvik landed a metre short of Stephan Embacher in each round in Engelberg on Sunday. He still won by 2.7 points.",
+        "heading": "Oberstdorf is the one venue missing from his list",
+        "paragraphs": [
+          "After winning on Saturday in Engelberg, Switzerland, Norwegian ski jumper Marius Lindvik returned to the top of the World Cup podium on Sunday, 20 December.",
+          "Lindvik jumped 136 and 138 metres, while Austria’s Stephan Embacher reached 137 and 139 metres. Lindvik finished with 335.6 points to Embacher’s 332.9. Japan’s Ren Nikaido took third place with 328.2 points.",
+          "The win was Lindvik’s 12th in the World Cup. He now heads to Oberstdorf in Germany for the opening competition of the Four Hills Tournament.",
+          "Lindvik has won at three of the four tournament venues during his career. The only place where he has yet to win is the first stop on the tour, Oberstdorf."
+        ]
+      }
     }
   },
   "revisions": {
