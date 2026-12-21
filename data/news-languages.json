@@ -7035,6 +7035,48 @@
           "Mike and Jimi threw tennis balls at a basketball while Leyla and Yeliz kept them supplied. The Heiters drove the basketball across the opposing line in the third round. At 1:13 a.m. they took the €100,000 prize with a final score of 69–36."
         ]
       }
+    },
+    "deutsche-bahn-noel-yogunlugu-2026-12-21": {
+      "format": "report",
+      "published": "2026-12-21",
+      "sourceDate": "2026-12-21",
+      "source": "https://www.deutschebahn.com/de/presse/Newsblog-12829716",
+      "sourceName": "Deutsche Bahn AG",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-28",
+      "tr": {
+        "title": "Noel öncesi trenlerde en yoğun iki gün 22 ve 23 Aralık",
+        "description": "Deutsche Bahn’ın tahminine göre gidişte salı ve çarşamba, dönüşte ise 27 Aralık Pazar günü trenler kalabalık olacak.",
+        "category": "Gündem ve siyaset",
+        "heading": "Üç yoğun hattan ikisi Köln’e uzanıyor",
+        "paragraphs": [
+          "Almanya’da 24 Aralık bu yıl perşembeye denk geliyor. Deutsche Bahn, 21 Aralık’ta yayımladığı tahminde Noel arifesinden önceki iki gün için üç hatta dikkat çekti. Bunlar Berlin–Köln, Berlin–Münih ve Frankfurt am Main–Köln hatları.",
+          "Deutsche Bahn’ın uzun mesafe taşımacılığından sorumlu yöneticisi Michael Peterson’a göre Noel döneminde ICE ve Intercity ile seyahat etmeyi planlayanların sayısı geçen yıla kıyasla yaklaşık yüzde 5 daha fazla. Şirket, büyük istasyonlarda yolculara yardımcı olmak için ek personel görevlendiriyor.",
+          "Bileti belirli bir sefere bağlı olmayan yolcular, hangi trene bineceklerine karar vermeden önce bahn.de veya DB Navigator üzerinden seferlerin tahmini doluluklarını karşılaştırabilir. Aktarmada daha fazla zamana ihtiyaç duyanlar da bağlantı ararken aktarma süresini uzatabilir."
+        ]
+      },
+      "de": {
+        "title": "Weihnachtsverkehr bei der Bahn: Wann wird es besonders voll?",
+        "description": "Die Deutsche Bahn rechnet am 22. und 23. Dezember mit vielen Reisenden. Für die Rückfahrt dürfte Sonntag, der 27. Dezember, der beliebteste Tag sein.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Zwei der drei besonders gefragten Strecken führen nach Köln",
+        "paragraphs": [
+          "Wer am Dienstag oder Mittwoch vor Heiligabend mit dem Zug zur Familie fährt, dürfte vor allem zwischen Berlin und Köln, Berlin und München sowie zwischen Frankfurt am Main und Köln auf viele Mitreisende treffen. Diese drei Strecken nennt die Deutsche Bahn in ihrer Prognose vom 21. Dezember.",
+          "Nach Angaben von DB-Fernverkehrsvorstand Michael Peterson planen rund fünf Prozent mehr Menschen als im Vorjahr, über Weihnachten mit dem ICE oder Intercity zu fahren. An großen Bahnhöfen setzt die Bahn zusätzliches Personal ein, das den Fahrgästen den Weg weist.",
+          "Wer keine Zugbindung hat, kann auf bahn.de oder im DB Navigator vor der Abfahrt vergleichen, wie voll die einzelnen Züge voraussichtlich werden. Wer mit Gepäck mehr Zeit für den Bahnsteigwechsel braucht, kann bei der Verbindungssuche eine längere Umsteigezeit einstellen."
+        ]
+      },
+      "en": {
+        "title": "When will Germany’s trains be busiest over Christmas?",
+        "description": "Deutsche Bahn expects a rush on 22 and 23 December. Sunday 27 December is likely to be the most popular day for the journey home.",
+        "category": "Current affairs and politics",
+        "heading": "Cologne features twice in the forecast",
+        "paragraphs": [
+          "Deutsche Bahn singled out three routes in its midday forecast on 21 December. Passengers travelling on the Tuesday or Wednesday before Christmas Eve can expect busy trains between Berlin and Cologne, Berlin and Munich, and Frankfurt am Main and Cologne.",
+          "Around five per cent more people than last year plan to travel by ICE or Intercity over Christmas, according to Michael Peterson, who heads long-distance services at Deutsche Bahn. Extra staff will help passengers find their way around major stations.",
+          "Travellers whose tickets allow them to choose a departure can compare expected passenger loads on bahn.de or in the DB Navigator app. Anyone carrying heavy luggage can also set a longer transfer time when searching for connections."
+        ]
+      }
     }
   },
   "revisions": {
