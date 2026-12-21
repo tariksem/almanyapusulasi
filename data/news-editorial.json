@@ -1938,6 +1938,60 @@
         "notes": "Bursa Hakimiyet (Bursa Gazetecilik Yayın A.Ş., imprint checked) published İhlas Haber Ajansı’s on-site report at 12:20 on 20 December, updated 12:31. The attached street photograph shows the line outside. İHA reports morning crowds from Bursa and nearby provinces after the ski season opened and waits exceeding an hour. This is an attributed observation, not a measured average, a live estimate or a new opening announcement. The January Commons photograph illustrates only the line’s cabins.",
         "supportingSources": []
       }
+    },
+    "helgoland-fok-yavrusu-herr-topfer-2026-12-20": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "sourceDate": "2026-12-20",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2026-12-21",
+      "legalStatus": "reported_event",
+      "priority": 12,
+      "source": "https://www.sueddeutsche.de/wissen/tiere-kegelrobben-livestream-auf-helgoland-begeistert-millionen-dpa.urn-newsml-dpa-com-20090101-261220-930-176761",
+      "editorialV4EnrichedOn": "2026-12-21",
+      "sourceReview": {
+        "sourceUrl": "https://www.sueddeutsche.de/wissen/tiere-kegelrobben-livestream-auf-helgoland-begeistert-millionen-dpa.urn-newsml-dpa-com-20090101-261220-930-176761",
+        "publisher": "Süddeutsche Zeitung",
+        "publisherUrl": "https://www.sueddeutsche.de/impressum",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2026-12-21",
+        "risk": "standard",
+        "notes": "Süddeutsche Zeitung GmbH imprint and dpa dispatch dated 20 December 2026 at 06:00 checked. The agency describes the class, chat with Mirgel, age of three to four days, teacher’s name and tentative ranger assessment. NDR confirms scenes and stream starts, not unique viewers. No end date inferred. The 2013 pup illustrates the location and is not the named animal.",
+        "supportingSources": [
+          {
+            "url": "https://www.ndr.de/fernsehen/alle-infos-zum-livestream-projekt-kegelrobben-auf-helgoland,robben-160.html",
+            "publisher": "Norddeutscher Rundfunk",
+            "kind": "primary",
+            "verifiedOn": "2026-12-21",
+            "supports": "NDR project account dated 20 December, 08:10 confirms nursing, fights between males and one million stream starts in three days."
+          }
+        ]
+      }
+    },
+    "horst-evers-noel-hediyesi-2026-12-20": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-12-20",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2026-12-21",
+      "legalStatus": "reported_event",
+      "priority": 9,
+      "source": "https://www.sueddeutsche.de/panorama/weihnachten-promis-ueber-die-schoensten-und-schlimmsten-geschenke-dpa.urn-newsml-dpa-com-20090101-261220-930-176628",
+      "editorialV4EnrichedOn": "2026-12-21",
+      "sourceReview": {
+        "sourceUrl": "https://www.sueddeutsche.de/panorama/weihnachten-promis-ueber-die-schoensten-und-schlimmsten-geschenke-dpa.urn-newsml-dpa-com-20090101-261220-930-176628",
+        "publisher": "Süddeutsche Zeitung",
+        "publisherUrl": "https://www.sueddeutsche.de/impressum",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2026-12-21",
+        "risk": "standard",
+        "notes": "Süddeutsche Zeitung GmbH imprint and unedited dpa feature dated 20 December 2026 at 05:00 checked. In his direct account to dpa, Evers describes the January choice, obligation to explain agreement on request, 22 January and annual turns. The gift is a recollection, with no year inferred. Frank Sorge portrait from 2007, not the family event.",
+        "supportingSources": []
+      }
     }
   }
 }

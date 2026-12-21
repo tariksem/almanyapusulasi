@@ -6902,6 +6902,97 @@
           "Some passengers spent more than an hour in the cold before boarding a gondola, according to a report by news agency İHA published by Bursa Hakimiyet. The wait reported was specific to Sunday’s crowds."
         ]
       }
+    },
+    "helgoland-fok-yavrusu-herr-topfer-2026-12-20": {
+      "format": "report",
+      "published": "2026-12-21",
+      "sourceDate": "2026-12-20",
+      "source": "https://www.sueddeutsche.de/wissen/tiere-kegelrobben-livestream-auf-helgoland-begeistert-millionen-dpa.urn-newsml-dpa-com-20090101-261220-930-176761",
+      "sourceName": "Süddeutsche Zeitung",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "additionalSources": [
+        {
+          "url": "https://www.ndr.de/fernsehen/alle-infos-zum-livestream-projekt-kegelrobben-auf-helgoland,robben-160.html",
+          "name": "Norddeutscher Rundfunk",
+          "date": "2026-12-20"
+        }
+      ],
+      "tr": {
+        "title": "Öğrenciler fok yavrusuna coğrafya öğretmenlerinin adını verdi",
+        "description": "Helgoland’dan yapılan canlı yayını derste izleyen öğrenciler, bir fok yavrusuna “Herr Töpfer” adını verdi. Yavrunun muhtemelen dişi olduğu anlaşılınca da isim değişmedi.",
+        "category": "Gündem ve siyaset",
+        "heading": "İsim coğrafya dersinden çıktı",
+        "paragraphs": [
+          "Kuzey Denizi’ndeki Helgoland’ın hemen yanındaki Düne adasında kameralar, annelerini emen gri fok yavrularını ve birbirleriyle mücadele eden yetişkin erkekleri görüntüledi. NDR’ın yayınını izleyenler arasında bir coğrafya sınıfı da vardı.",
+          "Öğrenciler, sohbet ekranından muhabir Ben Mirgel’e sorularını iletti. Süddeutsche Zeitung’da yayımlanan dpa haberine göre sınıf, henüz üç dört günlük bir yavruya öğretmenlerinin adını verdi.",
+          "Adadaki bir doğa koruma görevlisi, yavrunun büyük olasılıkla dişi olduğunu söyledi. Yine de öğrencilerin seçtiği “Herr Töpfer” adı kaldı. NDR’a göre yayın ilk üç günde bir milyon kez başlatıldı."
+        ]
+      },
+      "de": {
+        "title": "Schulklasse benennt Robbenbaby nach ihrem Erdkundelehrer",
+        "description": "Beim Blick auf die Helgoländer Düne im Erdkundeunterricht gab eine Klasse einem Robbenbaby den Namen „Herr Töpfer“. Der blieb, obwohl das Tier vermutlich ein Weibchen ist.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Ein Name aus dem Klassenzimmer",
+        "paragraphs": [
+          "Auf der Düne vor Helgoland filmte der NDR, wie Kegelrobben ihre Jungen säugten und wie die Bullen miteinander kämpften. Eine Schulklasse verfolgte den Livestream im Erdkundeunterricht.",
+          "Über den Chat beantwortete Reporter Ben Mirgel die Fragen der Klasse. Wie die dpa in der Süddeutschen Zeitung berichtet, benannten die Kinder ein erst drei bis vier Tage altes Jungtier nach ihrem Erdkundelehrer.",
+          "Ein Ranger auf der Düne hielt die kleine Robbe für ein Weibchen. Bei „Herr Töpfer“ blieb es trotzdem. Laut NDR wurde der Stream in den ersten drei Tagen eine Million Mal gestartet."
+        ]
+      },
+      "en": {
+        "title": "Pupils name a seal pup after their geography teacher",
+        "description": "A class watching a live stream from Heligoland named a young seal “Herr Töpfer” after their teacher. The name stuck even after a ranger said the pup was probably female.",
+        "category": "Current affairs and politics",
+        "heading": "A name from the classroom",
+        "paragraphs": [
+          "On Düne, a small island off Heligoland in the North Sea, NDR cameras captured grey seals nursing their pups and males battling each other. One class watched the action during a geography lesson.",
+          "Reporter Ben Mirgel answered questions from the pupils in the live chat. According to a dpa report published by Süddeutsche Zeitung, the class named a pup just three or four days old after their geography teacher.",
+          "A ranger on the island thought the pup was probably female. The class’s choice of “Herr Töpfer” stood. NDR recorded a million stream starts in the first three days."
+        ]
+      }
+    },
+    "horst-evers-noel-hediyesi-2026-12-20": {
+      "format": "report",
+      "published": "2026-12-21",
+      "sourceDate": "2026-12-20",
+      "source": "https://www.sueddeutsche.de/panorama/weihnachten-promis-ueber-die-schoensten-und-schlimmsten-geschenke-dpa.urn-newsml-dpa-com-20090101-261220-930-176628",
+      "sourceName": "Süddeutsche Zeitung",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "tr": {
+        "title": "Horst Evers’e Noel hediyesi olarak bir gün boyunca hak verdiler",
+        "description": "Alman komedyen Horst Evers’in ailesi, seçeceği bir gün boyunca her konuda ona hak vermeyi kabul etti. Hediyenin en eğlenceli kısmıysa “Neden?” sorusuydu.",
+        "category": "Alman magazini ve kültür",
+        "heading": "22 Ocak’ta son söz Evers’indi",
+        "paragraphs": [
+          "Yazar ve kabare sanatçısı Horst Evers, ailesinden aldığı sıra dışı Noel hediyesini dpa’ya anlattı. Ocak ayından istediği bir günü seçebilecekti. O gün ne söylerse söylesin evde herkes ona hak verecekti.",
+          "Üstelik Evers sorarsa aile üyelerinin neden haklı olduğunu açıklaması da gerekiyordu. 22 Ocak’ı seçen komedyen, o gün neredeyse her seferinde bu hakkını kullandığını söyledi.",
+          "Süddeutsche Zeitung’da yayımlanan söyleşide Evers, oyunun artık bir aile geleneğine dönüştüğünü anlattı. Her yıl ailenin her üyesine bir günlüğüne haklı olma sırası geliyor."
+        ]
+      },
+      "de": {
+        "title": "Horst Evers bekam zu Weihnachten einen Tag lang recht",
+        "description": "Die Familie von Horst Evers schenkte ihm einen Tag, an dem ihm alle recht geben mussten. Besonders viel Spaß machte dem Kabarettisten eine Nachfrage.",
+        "category": "Kultur und Unterhaltung",
+        "heading": "Warum habe ich eigentlich recht?",
+        "paragraphs": [
+          "Der Autor und Kabarettist Horst Evers durfte sich zu Weihnachten einen Tag im Januar aussuchen. An diesem Tag würde ihm seine Familie in jeder Hinsicht zustimmen, erzählte er der Deutschen Presse-Agentur.",
+          "Mit bloßem Nicken war es allerdings nicht getan. Auf Nachfrage musste die Familie auch erklären, weshalb Evers richtiglag. Er entschied sich für den 22. Januar und verlangte nach eigenen Angaben fast jedes Mal eine Begründung.",
+          "Wie Evers in dem von der Süddeutschen Zeitung veröffentlichten dpa-Beitrag erzählt, hat sich daraus eine Tradition entwickelt. Inzwischen kommt jedes Familienmitglied einmal im Jahr in den Genuss eines solchen Tages."
+        ]
+      },
+      "en": {
+        "title": "For Christmas, Horst Evers got a day of being right",
+        "description": "German comedian Horst Evers could pick a day when his whole family would agree with him. The fun came when he asked them to explain why.",
+        "category": "German entertainment and culture",
+        "heading": "What happened on 22 January",
+        "paragraphs": [
+          "Writer and cabaret performer Horst Evers told German news agency dpa about a Christmas present from his family. He could choose any day in January and everyone at home would have to agree with him on every point.",
+          "There was a catch for the family. If Evers asked, they also had to explain what made him right. He picked 22 January and said he asked for a reason almost every time.",
+          "In the dpa story published by Süddeutsche Zeitung, Evers said the game had become an annual tradition. Everyone in the family now gets a turn at being right for a day."
+        ]
+      }
     }
   },
   "revisions": {
