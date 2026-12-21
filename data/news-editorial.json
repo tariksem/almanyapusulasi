@@ -1992,6 +1992,29 @@
         "notes": "Süddeutsche Zeitung GmbH imprint and unedited dpa feature dated 20 December 2026 at 05:00 checked. In his direct account to dpa, Evers describes the January choice, obligation to explain agreement on request, 22 January and annual turns. The gift is a recollection, with no year inferred. Frank Sorge portrait from 2007, not the family event.",
         "supportingSources": []
       }
+    },
+    "leyla-mike-heiter-schlag-den-star-2026-12-20": {
+      "state": "published",
+      "category": "Alman magazini ve kültür",
+      "topic": "culture",
+      "sourceDate": "2026-12-20",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2026-12-21",
+      "legalStatus": "reported_event",
+      "priority": 9,
+      "source": "https://www.presseportal.de/pm/25171/6413696",
+      "editorialV4EnrichedOn": "2026-12-21",
+      "sourceReview": {
+        "sourceUrl": "https://www.presseportal.de/pm/25171/6413696",
+        "publisher": "ProSieben",
+        "publisherUrl": "https://www.prosieben.de/service/impressum",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-21",
+        "risk": "standard",
+        "notes": "ProSieben issued its own programme recap via Presseportal on 20 December 2026 at 08:39. The opening identifies both teams, the prize and the finish time. Games 12 to 14 document the gift bid, animal puzzle and third round of BallBall including scores and roles. No claims about contestants’ private lives. Sven Mandel / CC-BY-SA-4.0, Bonn, 9 November 2024. The centred 16:9 preview preserves both faces and is not footage of the show.",
+        "supportingSources": []
+      }
     }
   }
 }
