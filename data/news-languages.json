@@ -7171,6 +7171,55 @@
           "Crews began repairs on Monday morning after a level crossing accident near Werder (Havel). They need to replace about 1,000 sleepers and repair signalling equipment on a short stretch between Werder and Potsdam Park Sanssouci. Deutsche Bahn expects the work to take several days."
         ]
       }
+    },
+    "erzurum-toparlak-tekman-kurtlar-2026-12-21": {
+      "format": "report",
+      "published": "2026-12-21",
+      "source": "https://www.dha.com.tr/yerel-haberler/erzurum/erzurumda-yerlesim-yerlerine-inen-kurt-surusu-3004273",
+      "sourceDate": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "legalStatus": "reported_event",
+      "sourceName": "Demirören Haber Ajansı (DHA)",
+      "additionalSources": [
+        {
+          "name": "DHA Video",
+          "url": "https://www.dha.com.tr/gundem/erzurumda-yerlesim-yerlerine-inen-kurt-surusu-kameralara-yansidi-video-3004289",
+          "date": "2026-12-21"
+        }
+      ],
+      "tr": {
+        "title": "Erzurum’da gece yarısı üç kurt Toparlak sokaklarında",
+        "description": "Palandöken’de üç kurdu bir güvenlik kamerası kaydetti. Tekman’da ise bir sürücü, yolda karşısına çıkan kurdu telefonuyla görüntüledi.",
+        "category": "Gündem ve siyaset",
+        "heading": "Bir kamera sokakta, diğeri yoldaydı",
+        "paragraphs": [
+          "Erzurum’un Palandöken ilçesine bağlı Toparlak Mahallesi’nde gece yarısı üç kurt birlikte sokaklarda dolaştı. DHA muhabiri Oktay Polat’ın 21 Aralık tarihli haberine göre bu anlar kırsal mahalledeki bir güvenlik kamerasına yansıdı.",
+          "İkinci kayıt Tekman ilçe merkezinden. Burada birkaç farklı noktada kurt görüldü. Yoldan geçen bir sürücünün cep telefonuyla çektiği görüntüde ise tek bir kurt araçtan uzaklaşıyor.",
+          "DHA, bölgedeki kar yağışının ardından havanın daha da soğuduğunu aktardı. Ajansın yayımladığı videoya aşağıdaki DHA Video bağlantısından ulaşabilirsiniz. Yukarıdaki arşiv fotoğrafı İngiltere’de çekildi."
+        ]
+      },
+      "de": {
+        "title": "Drei Wölfe streifen um Mitternacht durch Toparlak bei Erzurum",
+        "description": "In Palandöken erfasste eine Überwachungskamera drei Wölfe. In Tekman filmte ein Autofahrer mit seinem Handy einen Wolf auf der Straße.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Zwei Aufnahmen aus verschiedenen Orten",
+        "paragraphs": [
+          "Um Mitternacht liefen drei Wölfe gemeinsam durch die Straßen von Toparlak. Wie DHA-Reporter Oktay Polat am 21. Dezember berichtete, zeichnete eine Überwachungskamera die Tiere in dem ländlichen Ort im Bezirk Palandöken in der Provinz Erzurum auf.",
+          "Die zweite Aufnahme stammt aus dem Zentrum von Tekman. Dort wurden an mehreren Stellen Wölfe gesichtet. Auf dem Handyvideo eines Autofahrers ist ein einzelner Wolf zu sehen, der sich auf der Straße vom Auto entfernt.",
+          "Laut DHA sanken die Temperaturen in der Region nach den Schneefällen weiter. Das Video der Agentur ist unten unter „DHA Video“ verlinkt. Das Archivfoto oben entstand in England."
+        ]
+      },
+      "en": {
+        "title": "Three wolves roam the streets of Toparlak at midnight in Erzurum",
+        "description": "A security camera caught three wolves in Palandöken. In Tekman, a driver filmed one wolf on the road with a mobile phone.",
+        "category": "Current affairs and politics",
+        "heading": "Two cameras in different districts",
+        "paragraphs": [
+          "Three wolves walked together through the streets of Toparlak at midnight. In a report published on 21 December, DHA correspondent Oktay Polat traced the footage to a security camera in this rural neighbourhood of Palandöken district in Erzurum province.",
+          "The second recording comes from central Tekman, where people spotted wolves in several locations. A driver’s phone footage shows a single wolf moving away from the vehicle along the road.",
+          "DHA reported that temperatures in the region fell further after snowfall. The link labelled DHA Video below leads to the agency’s footage. The archive photograph above was taken in England."
+        ]
+      }
     }
   },
   "revisions": {
