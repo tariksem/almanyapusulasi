@@ -2092,6 +2092,37 @@
         "notes": "DB AG identified in site legal notice. Newsblog 21 Dec 2026 11:00 Nach Unfall: Reparaturen laufen, Verkehr wird umgeleitet confirms work under way, section, sleepers, signalling, approximate duration, diverted services and three missed stops. RE 1 service attributed specifically to 20 Dec 15:00 on the same page. DB Navigator listed 21 Dec at noon. No fixed reopening date or accident attribution. Separate from Christmas demand forecast. Illustrative archive photo from Donaueschingen, resized and cropped in preview under CC BY-SA 4.0.",
         "supportingSources": []
       }
+    },
+    "erzurum-toparlak-tekman-kurtlar-2026-12-21": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.dha.com.tr/yerel-haberler/erzurum/erzurumda-yerlesim-yerlerine-inen-kurt-surusu-3004273",
+      "sourceDate": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-21",
+      "priority": 12,
+      "editorialV4EnrichedOn": "2026-12-21",
+      "sourceReview": {
+        "sourceUrl": "https://www.dha.com.tr/yerel-haberler/erzurum/erzurumda-yerlesim-yerlerine-inen-kurt-surusu-3004273",
+        "publisher": "Demirören Haber Ajansı (DHA)",
+        "publisherUrl": "https://www.dha.com.tr/kunye/",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2026-12-21",
+        "risk": "standard",
+        "notes": "Demirören Ajansı A.Ş. imprint checked. Local correspondent Oktay Polat’s Erzurum dispatch published 21 December at 00:05 distinguishes three wolves on midnight security footage in Toparlak from one filmed by a driver in central Tekman. Same agency video report 07:36, updated 07:40, confirms locations and cooling after snow. No claim about recording date, animal identity across districts or cause. Original text only. The Whipsnade archive image is unrelated to the recordings.",
+        "supportingSources": [
+          {
+            "url": "https://www.dha.com.tr/gundem/erzurumda-yerlesim-yerlerine-inen-kurt-surusu-kameralara-yansidi-video-3004289",
+            "publisher": "Demirören Haber Ajansı (DHA)",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-21",
+            "supports": "Same agency video report describes the two recordings and weather context. No independent confirmation inferred."
+          }
+        ]
+      }
     }
   }
 }
