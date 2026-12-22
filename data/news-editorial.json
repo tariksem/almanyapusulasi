@@ -2216,6 +2216,37 @@
           }
         ]
       }
+    },
+    "nrw-super-ay-bulutlar-2026-12-22": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.welt.de/regionales/nrw/article6b2a2722369371d2290f1575/bis-zu-12-grad-an-heiligabend-schnee-bleibt-wohl-aus.html",
+      "sourceDate": "2026-12-22",
+      "reviewBy": "2026-12-24",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-22",
+      "priority": 12,
+      "editorialV4EnrichedOn": "2026-12-22",
+      "sourceReview": {
+        "sourceUrl": "https://www.welt.de/regionales/nrw/article6b2a2722369371d2290f1575/bis-zu-12-grad-an-heiligabend-schnee-bleibt-wohl-aus.html",
+        "publisher": "dpa (WELT)",
+        "publisherUrl": "https://www.dpa.com/de/impressum",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2026-12-22",
+        "risk": "standard",
+        "notes": "WELT carries the dpa-infocom report dated 22 December 2026 at 08:30 CET. Agency imprint checked. A DWD meteorologist responding to the agency describes dense cloud and longer spells of rain in NRW overnight from 23 to 24 December. A regional forecast, not a guarantee of conditions at any particular location. MDR supplies the astronomical timing independently. The 2009 photograph illustrates cloud cover only.",
+        "supportingSources": [
+          {
+            "url": "https://www.mdr.de/wissen/astronomie-raumfahrt/supermond-im-dezember-2026-zu-weihnachten-heiligabend-,vollmond-226.html",
+            "publisher": "MDR WISSEN",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-22",
+            "supports": "MDR WISSEN/PK, 21 December 2026 at 13:14 CET, gives full phase at 02:28 CET on 24 December and the closest approach of the year later that morning at about 356,650 km between centres."
+          }
+        ]
+      }
     }
   }
 }

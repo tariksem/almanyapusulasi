@@ -7367,6 +7367,55 @@
           "The archive photograph shows the regular Eastern Express in Erzincan on 8 November 2025. The tourist train runs as a separate service on the same line."
         ]
       }
+    },
+    "nrw-super-ay-bulutlar-2026-12-22": {
+      "format": "report",
+      "published": "2026-12-22",
+      "source": "https://www.welt.de/regionales/nrw/article6b2a2722369371d2290f1575/bis-zu-12-grad-an-heiligabend-schnee-bleibt-wohl-aus.html",
+      "sourceDate": "2026-12-22",
+      "reviewBy": "2026-12-24",
+      "legalStatus": "reported_event",
+      "sourceName": "dpa (WELT)",
+      "additionalSources": [
+        {
+          "name": "MDR WISSEN",
+          "url": "https://www.mdr.de/wissen/astronomie-raumfahrt/supermond-im-dezember-2026-zu-weihnachten-heiligabend-,vollmond-226.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "tr": {
+        "title": "NRW’de süper Ay’ı görmek için bulutların aralanması gerekecek",
+        "description": "24 Aralık’ta dolunay Almanya saatiyle 02.28’de gerçekleşecek. Kuzey Ren-Vestfalya’da o gece yoğun bulut ve yer yer uzun süren yağmur bekleniyor.",
+        "category": "Gündem ve siyaset",
+        "heading": "Ay, Dünya’ya sabah daha da yaklaşacak",
+        "paragraphs": [
+          "23 Aralık Çarşamba’yı perşembeye bağlayan gece Kuzey Ren-Vestfalya’da gökyüzünü izlemek isteyenlerin işi zor. Alman Meteoroloji Servisi’nden (DWD) bir meteorolog, dpa’ya yaptığı açıklamada bulutların gece boyunca görüşü büyük ölçüde kapatacağını belirtti.",
+          "Dolunay ile Ay’ın Dünya’ya en çok yaklaştığı an arasında birkaç saat var. MDR Wissen’a göre perşembe sabahı iki gök cisminin merkezleri arasındaki mesafe yaklaşık 356.650 kilometreye inecek. Bu, yılın en kısa mesafesi.",
+          "Ay’ın Dünya’ya en yakın olduğu noktadan geçişi dolunayla neredeyse aynı zamana rastlıyor. “Süper Ay” adı da buradan geliyor."
+        ]
+      },
+      "de": {
+        "title": "Wolken erschweren in NRW den Blick auf den Supermond",
+        "description": "Am 24. Dezember ist um 02.28 Uhr MEZ Vollmond. Für Nordrhein-Westfalen sind in dieser Nacht dichte Wolken und teils längere Regenphasen angekündigt.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Die geringste Entfernung erreicht der Mond erst am Morgen",
+        "paragraphs": [
+          "Wer in der Nacht von Mittwoch auf Donnerstag in NRW den Supermond sehen will, muss auf eine Wolkenlücke hoffen. Eine Meteorologin des Deutschen Wetterdienstes rechnet auf Anfrage der dpa für die Nacht zum 24. Dezember mit einem weitgehend bedeckten Himmel.",
+          "Zwischen dem Vollmond und der größten Erdnähe liegen mehrere Stunden. Laut MDR Wissen kommen sich die Mittelpunkte von Erde und Mond am Donnerstagmorgen bis auf rund 356.650 Kilometer nahe. So klein ist der Abstand sonst an keinem Tag in diesem Jahr.",
+          "Weil der Vollmond zeitlich so nah an diesen Punkt der Mondbahn fällt, wird er auch Supermond genannt."
+        ]
+      },
+      "en": {
+        "title": "Clouds may hide the Christmas Eve supermoon in NRW",
+        "description": "The Moon reaches full phase at 02:28 CET on 24 December. Dense cloud and spells of prolonged rain are forecast for North Rhine-Westphalia overnight.",
+        "category": "Current affairs and politics",
+        "heading": "The Moon comes closest to Earth later in the morning",
+        "paragraphs": [
+          "Skywatchers in NRW will need a break in the clouds on Wednesday night into Thursday. A meteorologist from the German weather service DWD told dpa that cloud would cover much of the sky overnight into 24 December.",
+          "Several hours separate the full phase from the closest approach. According to MDR Wissen, the distance between the centres of Earth and the Moon will shrink to about 356,650 kilometres on Thursday morning, the shortest distance of the year.",
+          "The timing of the full Moon so close to this point in its orbit is what gives it the name supermoon."
+        ]
+      }
     }
   },
   "revisions": {
