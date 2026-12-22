@@ -7416,6 +7416,55 @@
           "The timing of the full Moon so close to this point in its orbit is what gives it the name supermoon."
         ]
       }
+    },
+    "nrw-noel-dusseldorf-turkiye-ucuslari-2026-12-22": {
+      "format": "report",
+      "published": "2026-12-22",
+      "source": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-ferienstart-in-nrw-winterfluechtige-und-weihnachts-heimkehrer-100.html",
+      "sourceDate": "2026-12-22",
+      "reviewBy": "2026-12-24",
+      "legalStatus": "reported_event",
+      "sourceName": "tagesschau.de (WDR)",
+      "additionalSources": [
+        {
+          "name": "Flughafen Düsseldorf",
+          "url": "https://www.dus.com/de-de/konzern/presse/medieninformationen/winterferien-2026",
+          "date": "2026-12-17"
+        }
+      ],
+      "tr": {
+        "title": "Noel tatilinde Düsseldorf’tan Türkiye’ye haftada yaklaşık 160 uçuş",
+        "description": "Kuzey Ren-Vestfalya’da okul tatili başlarken Düsseldorf’tan Türkiye’de 17 noktaya haftada yaklaşık 160 sefer planlanıyor. İstanbul’a günde ortalama 11 uçuş var.",
+        "category": "Gündem ve siyaset",
+        "heading": "Aile ziyaretleri için Kayseri’den Ordu’ya uzanan rotalar",
+        "paragraphs": [
+          "WDR’nin 22 Aralık tarihli haberine göre Noel tatilinde Türkiye’ye gidenlerin bir kısmı aileleriyle buluşacak. Akdeniz kıyılarını seçenler arasında ise kışın ılıman havada bisiklete binmek ya da yürüyüş yapmak isteyenler de var.",
+          "Düsseldorf Havalimanı’nın tatil programında İstanbul’un yanı sıra Kayseri, Gaziantep, Hatay, Kütahya, Ordu ve Elazığ da yer alıyor. Haftalık 160 sefer, Türkiye’ye giden tüm hatların yaklaşık toplamı.",
+          "Havalimanı, 18 Aralık ile 6 Ocak arasında tüm hatlarda yaklaşık 960 bin yolcu bekliyor. WDR’ye göre aynı tatil döneminde Köln/Bonn Havalimanı’nın beklentisi 430 bin yolcu."
+        ]
+      },
+      "de": {
+        "title": "Von Düsseldorf in die Türkei starten in den Ferien rund 160 Flüge pro Woche",
+        "description": "Von Düsseldorf aus stehen in den Ferien 17 Ziele in der Türkei im Flugplan. Allein nach Istanbul starten im Schnitt elf Maschinen am Tag.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Zum Familienbesuch nach Kayseri oder Ordu",
+        "paragraphs": [
+          "Viele Menschen aus NRW nutzen die Ferien für einen Besuch bei Verwandten in der Türkei, berichtet der WDR am 22. Dezember. An die Türkische Riviera zieht es auch Urlauber, die bei mildem Wetter wandern oder Rad fahren wollen.",
+          "Neben Istanbul nennt der Flughafen Düsseldorf unter anderem Kayseri, Gaziantep, Hatay, Kütahya, Ordu und Elazığ. Auf rund 160 Abflüge pro Woche kommen alle Verbindungen in die Türkei zusammen.",
+          "Vom 18. Dezember bis zum 6. Januar rechnet Düsseldorf auf allen Strecken mit rund 960.000 Fluggästen. Für die Weihnachtsferien erwartet der Flughafen Köln/Bonn laut WDR etwa 430.000 Reisende."
+        ]
+      },
+      "en": {
+        "title": "Düsseldorf schedules about 160 flights a week to Türkiye for the Christmas break",
+        "description": "The holiday schedule covers 17 destinations in Türkiye. Istanbul alone accounts for an average of 11 departures a day from Düsseldorf.",
+        "category": "Current affairs and politics",
+        "heading": "Family visits take travellers beyond Istanbul",
+        "paragraphs": [
+          "Many travellers from North Rhine-Westphalia are heading to Türkiye to spend the holidays with relatives, WDR reported on 22 December. Others are bound for the Turkish Riviera to hike or cycle in the mild winter weather.",
+          "Düsseldorf Airport lists Kayseri, Gaziantep, Hatay, Kütahya, Ordu and Elazığ among the destinations alongside Istanbul. The estimate of 160 departures per week covers all routes to Türkiye combined.",
+          "Across its entire network, Düsseldorf expects about 960,000 passengers from 18 December to 6 January. WDR puts Cologne Bonn Airport’s forecast for the Christmas break at around 430,000 passengers."
+        ]
+      }
     }
   },
   "revisions": {

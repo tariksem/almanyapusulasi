@@ -2247,6 +2247,37 @@
           }
         ]
       }
+    },
+    "nrw-noel-dusseldorf-turkiye-ucuslari-2026-12-22": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-ferienstart-in-nrw-winterfluechtige-und-weihnachts-heimkehrer-100.html",
+      "sourceDate": "2026-12-22",
+      "reviewBy": "2026-12-24",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-22",
+      "priority": 12,
+      "editorialV4EnrichedOn": "2026-12-22",
+      "sourceReview": {
+        "sourceUrl": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-ferienstart-in-nrw-winterfluechtige-und-weihnachts-heimkehrer-100.html",
+        "publisher": "tagesschau.de (WDR)",
+        "publisherUrl": "https://www.tagesschau.de/impressum",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-22",
+        "risk": "standard",
+        "notes": "WDR regional coverage on tagesschau.de, 22 December 2026 at 05:30, compares Christmas traffic at NRW airports and describes family visits and winter breaks on the Turkish coast. The independent airport release supplies the weekly interval missing from the WDR figure. All traffic figures are forecasts. The Düsseldorf photograph shows TC-JSP on 9 December 2022 and does not identify a current service.",
+        "supportingSources": [
+          {
+            "url": "https://www.dus.com/de-de/konzern/presse/medieninformationen/winterferien-2026",
+            "publisher": "Flughafen Düsseldorf",
+            "kind": "primary",
+            "verifiedOn": "2026-12-22",
+            "supports": "The airport's 17 December 2026 holiday programme gives 18 December to 6 January, about 960,000 passengers, about 160 weekly departures to 17 Turkish destinations, 11 daily to Istanbul on average and named regional destinations. It also describes walking and cycling on the Turkish coast."
+          }
+        ]
+      }
     }
   }
 }
