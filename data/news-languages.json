@@ -7714,6 +7714,55 @@
           "RB 46 passengers can take either the SEV RE 3 or the SEV RB 32 between Gelsenkirchen and Herne-Wanne-Eickel. From Monday 28 December, the SEV RB 32 will also cover cancelled RB 35 services between Oberhausen and Gelsenkirchen. Changes on all three lines are scheduled to last until 22 January 2027."
         ]
       }
+    },
+    "wildberger-yapay-zeka-meslek-secimi-2026-12-26": {
+      "format": "report",
+      "published": "2026-12-26",
+      "source": "https://www.deutschlandfunk.de/digitalminister-bei-ki-nicht-von-china-und-den-usa-abhaengen-lassen-handwerk-ist-sichere-berufswahl-102.html",
+      "sourceDate": "2026-12-26",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "sourceName": "Deutschlandfunk",
+      "additionalSources": [
+        {
+          "name": "tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
+          "date": "2026-12-26"
+        }
+      ],
+      "tr": {
+        "title": "Yapay zekâ çağında hangi meslekler? Wildberger’den gençlere üç öneri",
+        "description": "Almanya Dijitalleşme Bakanı Karsten Wildberger, meslek seçimi yapacak gençlere zanaat, bakım ve yaratıcı işler üzerinde durmalarını önerdi.",
+        "category": "Gündem ve siyaset",
+        "heading": "Bakan bu üç alanı neden öne çıkarıyor?",
+        "paragraphs": [
+          "Wildberger, Kölner Stadt-Anzeiger gazetesine verdiği röportajda, teknolojinin hızla değişmesine rağmen bu üç alandaki işlerin uzun vadede istikrarlı kalacağını düşündüğünü söyledi.",
+          "Bakandan okullar için de bir öneri geldi. Wildberger, yapay zekânın sınıflara daha hızlı girmesini istiyor. Örnek olarak da her öğrencinin ihtiyacına göre çalışabilen kişisel öğrenme asistanlarını gösterdi.",
+          "Wildberger’e göre Almanya’nın yapay zekâ geliştirmede geri kalması, ABD ve Çin’e bağımlılık riskini artırıyor. Bakan, yapay zekânın sistem arızalarına yol açması gibi durumlarda ülkelerin nasıl hareket edeceği konusunda ortak kurallar belirlenmesini istedi."
+        ]
+      },
+      "de": {
+        "title": "Welche Berufe haben Zukunft? Wildberger empfiehlt drei Bereiche",
+        "description": "Bundesdigitalminister Karsten Wildberger rät jungen Menschen bei der Berufswahl zu einem Handwerk, einem Pflegeberuf oder einer kreativen Tätigkeit.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Warum gerade diese drei Bereiche?",
+        "paragraphs": [
+          "Im Gespräch mit dem Kölner Stadt-Anzeiger erklärte Wildberger, er rechne in diesen Berufen langfristig mit stabilen Beschäftigungsmöglichkeiten, auch wenn sich die Technik rasant verändere.",
+          "Auch an Schulen will der Minister KI schneller zum Einsatz bringen. Als Beispiel nannte er persönliche Lernassistenten, die sich auf die Bedürfnisse einzelner Schülerinnen und Schüler einstellen können.",
+          "Wenn Deutschland bei der Entwicklung von KI zurückfalle, drohe eine Abhängigkeit von den USA und China, warnte Wildberger. Zugleich plädierte er für internationale Absprachen darüber, wie Staaten etwa auf Systemausfälle durch KI reagieren sollen."
+        ]
+      },
+      "en": {
+        "title": "Which careers will last as AI advances? Wildberger names three fields",
+        "description": "Germany’s digital minister Karsten Wildberger advised young people choosing a career to consider skilled trades, care work or a creative profession.",
+        "category": "Current affairs and politics",
+        "heading": "Why these three fields?",
+        "paragraphs": [
+          "Speaking to the Kölner Stadt-Anzeiger newspaper, Wildberger said he expected jobs in these fields to remain stable over the long term despite the rapid pace of technological change.",
+          "He also called for schools to introduce AI more quickly. One example he gave was a personal learning assistant that could adapt to the needs of each pupil.",
+          "Wildberger warned that falling behind in AI development could leave Germany dependent on the United States and China. He also called for countries to agree on how to respond if AI causes systems to fail."
+        ]
+      }
     }
   },
   "revisions": {
