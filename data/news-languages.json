@@ -7508,6 +7508,104 @@
           "The residents’ robot vacuum was cleaning the living room with its built-in light switched on. Officers found nothing suspicious and soon left."
         ]
       }
+    },
+    "turkiye-kasim-alman-ziyaretci-2026-12-25": {
+      "format": "report",
+      "published": "2026-12-26",
+      "source": "https://mobile.aa.com.tr/en/economy/turkiye-welcomes-over-27m-foreign-tourists-in-november/4170784",
+      "sourceDate": "2026-12-25",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-08",
+      "sourceName": "Anadolu Ajansı",
+      "additionalSources": [
+        {
+          "name": "ForInvest Haber",
+          "url": "https://www.foreks.com/haber/detay/6b2e24f8f36a95291d7efc9f/PICNEWS/tr/turizmde-kasim-tablosu-belli-oldu-yabanci-ziyaretci-sayisi-geriledi-25-12-26/",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "T.C. Kültür ve Turizm Bakanlığı",
+          "url": "https://yigm.ktb.gov.tr/TR-480233/aylik-sinir-bulteni-kasim-2026-yayimlandi.html",
+          "date": "2026-12-26",
+          "dateType": "checked"
+        }
+      ],
+      "tr": {
+        "title": "Türkiye’ye kasımda 239 bin Alman ziyaretçi geldi",
+        "description": "Kasım ayında Türkiye’ye gelen yabancı ziyaretçiler arasında Almanlar ikinci sıradaydı. Yabancı ziyaretçilerin yarıdan fazlası ülkeye İstanbul’dan giriş yaptı.",
+        "category": "Gündem ve siyaset",
+        "heading": "Kasımda ilk sırada İran var",
+        "paragraphs": [
+          "Türkiye’ye kasım ayında 272 bin 927 İran, 239 bin 154 Almanya ve 229 bin 319 Rusya vatandaşı geldi. Almanya ile Rusya arasındaki fark 10 bin kişinin altında kaldı.",
+          "Kültür ve Turizm Bakanlığının 25 Aralık’ta açıkladığı geçici verilere göre Türkiye kasımda 2,7 milyonu aşkın yabancı ziyaretçi ağırladı. Bu sayı geçen yılın aynı ayına göre yüzde 3,5 azaldı.",
+          "İstanbul’dan giriş yapanların sayısı yaklaşık 1 milyon 470 bindi. Giriş sayısında İstanbul’u Antalya ve Edirne izledi. Bu sıralama ziyaretçilerin sınırı hangi ilde geçtiğini gösteriyor. Geceyi nerede geçirdikleri bu veriden anlaşılmıyor."
+        ]
+      },
+      "de": {
+        "title": "Türkei zählte im November 239.000 Besucher aus Deutschland",
+        "description": "Deutsche Staatsangehörige waren im November die zweitgrößte Gruppe unter den ausländischen Gästen der Türkei. Mehr als die Hälfte aller ausländischen Besucher reiste über Istanbul ein.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Iran lag im November vorn",
+        "paragraphs": [
+          "Im November kamen 272.927 iranische, 239.154 deutsche und 229.319 russische Staatsangehörige in die Türkei. Zwischen Platz zwei und drei lagen damit weniger als 10.000 Besucher.",
+          "Das türkische Kultur- und Tourismusministerium veröffentlichte am 25. Dezember vorläufige Zahlen. Insgesamt kamen im November mehr als 2,7 Millionen ausländische Besucher ins Land. Das waren 3,5 Prozent weniger als im Vorjahresmonat.",
+          "Rund 1,47 Millionen von ihnen reisten über Istanbul ein. Es folgten Antalya und Edirne. Die Statistik erfasst die Provinz des Grenzübertritts. Wo die Reisenden übernachteten, bleibt offen."
+        ]
+      },
+      "en": {
+        "title": "Türkiye recorded 239,000 German visitors in November",
+        "description": "German nationals formed the second largest group of foreign visitors to Türkiye in November. More than half of all foreign visitors entered through Istanbul.",
+        "category": "Current affairs and politics",
+        "heading": "Iran topped the November list",
+        "paragraphs": [
+          "Türkiye recorded 272,927 Iranian, 239,154 German and 229,319 Russian visitors in November. Fewer than 10,000 visitors separated second and third place.",
+          "Preliminary figures released by the Ministry of Culture and Tourism on 25 December put total foreign arrivals at over 2.7 million in November. That was down 3.5 percent from the same month last year.",
+          "Around 1.47 million visitors entered through Istanbul, followed by Antalya and Edirne in the provincial ranking. These figures show where visitors crossed the border. They do not tell us where they stayed overnight."
+        ]
+      }
+    },
+    "helene-fischer-zdf-noel-duetleri-2026-12-25": {
+      "format": "report",
+      "published": "2026-12-26",
+      "source": "https://www.zdf.de/video/shows/die-helene-fischer-show-150/die-helene-fischer-show-148",
+      "sourceDate": "2026-12-25",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-08",
+      "sourceName": "ZDF",
+      "additionalSources": [],
+      "tr": {
+        "title": "Helene Fischer’in Noel sahnesinde Nina Chuba ve Ronan Keating",
+        "description": "Helene Fischer, ZDF’nin 25 Aralık’ta yayımladığı Noel programında Nina Chuba ve Ronan Keating’le ayrı ayrı düet yaptı. Üç saati aşan gösteride müziğe sihirbazlık ve akrobasi eşlik etti.",
+        "category": "Müzik ve kültür",
+        "heading": "Piyanoda Lang Lang, sahnede Cirque du Soleil",
+        "paragraphs": [
+          "Helene Fischer’in bu yılki Noel programında düetler Alman pop müziğinden klasik müziğe uzandı. Wincent Weiss ve Unheilig’in yanı sıra Josh Groban ve piyanist Lang Lang da Fischer’e eşlik etti.",
+          "Carolin Kebekus müzikle komediyi buluşturdu. İllüzyonist Hans Klok, Cirque du Soleil sanatçıları ve Michael Jackson’ın hayatını konu alan MJ müzikalinin ekibi de sahneye çıktı.",
+          "ZDF, ORF ve SRF’nin ortak yapımı 3 saat 12 dakika sürüyor. ZDF’nin program sayfasında kaydı altyazılı veya sesli betimlemeli izleme seçenekleri bulunuyor."
+        ]
+      },
+      "de": {
+        "title": "Helene Fischer sang zu Weihnachten mit Nina Chuba und Ronan Keating",
+        "description": "In ihrer Weihnachtsshow vom 25. Dezember sang Helene Fischer im ZDF jeweils ein Duett mit Nina Chuba und Ronan Keating. Zwischen den Musiknummern gab es Magie und Akrobatik.",
+        "category": "Musik und Kultur",
+        "heading": "Lang Lang am Klavier und der Cirque du Soleil auf der Bühne",
+        "paragraphs": [
+          "Die musikalischen Begegnungen reichten in diesem Jahr vom deutschen Pop bis zur Klassik. Neben Wincent Weiss und Unheilig traten auch Josh Groban und der Pianist Lang Lang mit Fischer auf.",
+          "Carolin Kebekus verband Musik und Comedy. Zum Programm gehörten außerdem der Illusionist Hans Klok, der Cirque du Soleil und das Ensemble von „MJ – Das Michael Jackson Musical“.",
+          "Die gemeinsame Produktion von ZDF, ORF und SRF dauert drei Stunden und zwölf Minuten. Auf der ZDF-Seite lässt sich die Sendung mit Untertiteln oder Audiodeskription abrufen."
+        ]
+      },
+      "en": {
+        "title": "Helene Fischer teamed up with Nina Chuba and Ronan Keating for Christmas",
+        "description": "Helene Fischer sang separate duets with Nina Chuba and Ronan Keating on her 25 December ZDF Christmas show. Magic and acrobatics featured between musical performances.",
+        "category": "Music and culture",
+        "heading": "Lang Lang at the piano and Cirque du Soleil on stage",
+        "paragraphs": [
+          "This year’s musical pairings ranged from German pop to classical music. Wincent Weiss, Unheilig, Josh Groban and pianist Lang Lang also performed with Fischer.",
+          "Carolin Kebekus mixed comedy with music. Illusionist Hans Klok, Cirque du Soleil and the cast of the Michael Jackson musical MJ also took the stage.",
+          "The joint production by ZDF, ORF and SRF runs for three hours and twelve minutes. ZDF offers subtitles and audio description on the programme page."
+        ]
+      }
     }
   },
   "revisions": {

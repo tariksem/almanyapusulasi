@@ -2269,6 +2269,36 @@
       "image": "/assets/news/photos/darmstadt-robot-supurge-polis-2026-12-25.jpg",
       "licenseVerifiedOn": "2026-12-26",
       "archiveYear": 2006
+    },
+    "turkiye-kasim-alman-ziyaretci-2026-12-25": {
+      "file": "Istanbul-Touristes.JPG",
+      "author": "Nicoleon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Istanbul-Touristes.JPG",
+      "alt": "İstanbul’da manzaralı bir terasta oturan turist grubu. Arşiv, 12 Eylül 2014.",
+      "altI18n": {
+        "de": "Reisegruppe auf einer Aussichtsterrasse in Istanbul. Archivaufnahme vom 12. September 2014.",
+        "en": "Tourists on a terrace overlooking Istanbul. Archive photo from 12 September 2014."
+      },
+      "image": "/assets/news/photos/turkiye-kasim-alman-ziyaretci-2026-12-25.jpg",
+      "licenseVerifiedOn": "2026-12-26",
+      "archiveYear": 2014
+    },
+    "helene-fischer-zdf-noel-duetleri-2026-12-25": {
+      "file": "Helene-Fischer-Schleyerhalle.jpg",
+      "author": "Fred Kuhles",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Helene-Fischer-Schleyerhalle.jpg",
+      "alt": "Helene Fischer Stuttgart’taki Schleyerhalle sahnesinde. Arşiv, Haziran 2013.",
+      "altI18n": {
+        "de": "Helene Fischer auf der Bühne der Stuttgarter Schleyerhalle. Archivaufnahme vom Juni 2013.",
+        "en": "Helene Fischer on stage at the Schleyerhalle in Stuttgart. Archive photo from June 2013."
+      },
+      "image": "/assets/news/photos/helene-fischer-zdf-noel-duetleri-2026-12-25.jpg",
+      "licenseVerifiedOn": "2026-12-26",
+      "archiveYear": 2013
     }
   }
 }

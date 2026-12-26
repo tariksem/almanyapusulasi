@@ -2301,6 +2301,67 @@
         "notes": "Opened the Südhessen police press office release distributed by Presseportal (ots) on 25 December 2026 at 10:13 and checked the issuing authority on Polizei Hessen. The caller saw moving lights around 03:00. Several patrols surrounded the house and saw a lit robot vacuum cleaning the living room through the window. Officers found nothing suspicious and left. The apparent absence of residents was an impression only. The archive photo does not identify the device involved.",
         "supportingSources": []
       }
+    },
+    "turkiye-kasim-alman-ziyaretci-2026-12-25": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://mobile.aa.com.tr/en/economy/turkiye-welcomes-over-27m-foreign-tourists-in-november/4170784",
+      "sourceDate": "2026-12-25",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-08",
+      "verifiedOn": "2026-12-26",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2026-12-26",
+      "sourceReview": {
+        "sourceUrl": "https://mobile.aa.com.tr/en/economy/turkiye-welcomes-over-27m-foreign-tourists-in-november/4170784",
+        "publisher": "Anadolu Ajansı",
+        "publisherUrl": "https://mobile.aa.com.tr/en/p/history",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-26",
+        "risk": "standard",
+        "notes": "Tuba Ongun for Anadolu Ajansı, 25 December 2026, reports November foreign visitor statistics by nationality and province. ForInvest confirms the same figures from the same underlying bulletin. These are border entries, not overnight stays or residence data. No spending or revenue estimates.",
+        "supportingSources": [
+          {
+            "url": "https://www.foreks.com/haber/detay/6b2e24f8f36a95291d7efc9f/PICNEWS/tr/turizmde-kasim-tablosu-belli-oldu-yabanci-ziyaretci-sayisi-geriledi-25-12-26/",
+            "publisher": "ForInvest Haber",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-26",
+            "supports": "ForInvest Haber, 25 December at 11:10, independently reports the same ministry data, including the three nationality counts, the total decline and Istanbul’s share of entries."
+          },
+          {
+            "url": "https://yigm.ktb.gov.tr/TR-480233/aylik-sinir-bulteni-kasim-2026-yayimlandi.html",
+            "publisher": "T.C. Kültür ve Turizm Bakanlığı",
+            "kind": "official",
+            "verifiedOn": "2026-12-26",
+            "supports": "The Ministry announces publication of the November 2026 border bulletin. Its linked XLS could not be read. Numerical claims were checked against both news reports."
+          }
+        ]
+      }
+    },
+    "helene-fischer-zdf-noel-duetleri-2026-12-25": {
+      "state": "published",
+      "category": "Müzik ve kültür",
+      "topic": "culture",
+      "source": "https://www.zdf.de/video/shows/die-helene-fischer-show-150/die-helene-fischer-show-148",
+      "sourceDate": "2026-12-25",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-08",
+      "verifiedOn": "2026-12-26",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-26",
+      "sourceReview": {
+        "sourceUrl": "https://www.zdf.de/video/shows/die-helene-fischer-show-150/die-helene-fischer-show-148",
+        "publisher": "ZDF",
+        "publisherUrl": "https://www.zdf.de/impressum",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-26",
+        "risk": "standard",
+        "notes": "ZDF’s own episode page dated 25 December 2026 lists the 192-minute runtime, duet partners, comedy, magic and ensemble performances, accessibility options and the three broadcasters. No claims about ratings, recording date or live transmission. Commons agrees on June 2013 but gives conflicting days, so only month and year are stated.",
+        "supportingSources": []
+      }
     }
   }
 }
