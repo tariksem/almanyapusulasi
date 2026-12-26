@@ -2438,6 +2438,37 @@
           }
         ]
       }
+    },
+    "wildberger-yapay-zeka-meslek-secimi-2026-12-26": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.deutschlandfunk.de/digitalminister-bei-ki-nicht-von-china-und-den-usa-abhaengen-lassen-handwerk-ist-sichere-berufswahl-102.html",
+      "sourceDate": "2026-12-26",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "verifiedOn": "2026-12-26",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2026-12-26",
+      "sourceReview": {
+        "sourceUrl": "https://www.deutschlandfunk.de/digitalminister-bei-ki-nicht-von-china-und-den-usa-abhaengen-lassen-handwerk-ist-sichere-berufswahl-102.html",
+        "publisher": "Deutschlandfunk",
+        "publisherUrl": "https://www.deutschlandradio.de/impressum-120.html",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-26",
+        "risk": "standard",
+        "notes": "Deutschlandfunk identifies its 26 December 2026 broadcast and attributes the remarks to a Kölner Stadt-Anzeiger interview. The three career fields and their stability are Wildberger’s assessment. The dependence warning and international coordination request are his views. Both outlets report the same interview, not independent labour market forecasts.",
+        "supportingSources": [
+          {
+            "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
+            "publisher": "tagesschau.de",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-26",
+            "supports": "ARD coverage at 07:21 on 26 December confirms all three fields, the US and China warning and the request for shared rules on outages. It also reports the faster rollout in schools and the example of personalised learning assistants as proposals."
+          }
+        ]
+      }
     }
   }
 }
