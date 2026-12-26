@@ -7606,6 +7606,60 @@
           "The joint production by ZDF, ORF and SRF runs for three hours and twelve minutes. ZDF offers subtitles and audio description on the programme page."
         ]
       }
+    },
+    "hamburg-elbtunnel-noel-donus-trafigi-2026-12-25": {
+      "format": "report",
+      "published": "2026-12-26",
+      "source": "https://www.ndr.de/nachrichten/info/weihnachtsverkehr-entspannte-lage-auf-strassen-im-norden,weihnachtsverkehr-106.html",
+      "sourceDate": "2026-12-25",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-28",
+      "sourceName": "NDR Info",
+      "additionalSources": [
+        {
+          "name": "ADAC",
+          "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/adac-stauprognose-23-bis-27-dezember-2026.html",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "teltarif.de",
+          "url": "https://www.teltarif.de/adac-stauprognose-rueckreiseverkehr-autobahn-weihnachtswochenende/news/106839.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "tr": {
+        "title": "Hamburg’da pazar günü trafik nerede sıkışabilir?",
+        "description": "Noel ziyaretinden dönenlerle kıyıya tatile gidenler 27 Aralık Pazar günü aynı yollarda buluşacak. Hamburg’da iki geçişte uzun kuyruklar oluşabilir.",
+        "category": "Gündem ve siyaset",
+        "heading": "A7’de Elbe Tüneli, A1’de Norderelbbrücke",
+        "paragraphs": [
+          "NDR Info’ya göre Kuzey Almanya’da 25 Aralık’ta otoyollar sakindi. Hafta sonunun en yoğun saatleri ise pazar günü öğleye doğru başlayıp akşamın ilk saatlerine kadar sürebilir.",
+          "Köln’den Dortmund ve Bremen üzerinden Hamburg’a gidenlerin kullandığı A1’de yoğunluk beklenen nokta Norderelbbrücke köprüsü. Hannover’den A7 üzerinden gelenler içinse Elbe Tüneli çevresinde kuyruk oluşabilir.",
+          "ADAC’a göre Noel ziyaretlerinden eve dönüşler tam da yılbaşını tatilde geçirmek isteyenlerin yola çıktığı döneme denk geliyor. Kuzey Denizi ve Baltık Denizi kıyılarına doğru trafiğin cumartesiden itibaren artması bekleniyor."
+        ]
+      },
+      "de": {
+        "title": "Wo es am Sonntag in Hamburg eng werden könnte",
+        "description": "Am Sonntag, 27. Dezember, treffen Rückkehrer vom Weihnachtsbesuch auf Urlauber, die an die Küste fahren. In Hamburg könnten sich vor zwei Elbquerungen lange Schlangen bilden.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Elbtunnel auf der A7 und Norderelbbrücke auf der A1",
+        "paragraphs": [
+          "Am 25. Dezember blieb es laut NDR Info auf den Autobahnen im Norden ruhig. Das größte Staurisiko am Wochenende besteht voraussichtlich am Sonntag vom späten Vormittag bis zum frühen Abend.",
+          "Wer von Köln über Dortmund und Bremen nach Hamburg fährt, muss auf der A1 vor allem an der Norderelbbrücke mit Verzögerungen rechnen. Auf der A7 aus Richtung Hannover könnte sich der Verkehr am Elbtunnel stauen.",
+          "Der ADAC rechnet damit, dass viele nach dem Familienbesuch nach Hause fahren, während andere in den Urlaub zum Jahreswechsel aufbrechen. In Richtung Nord- und Ostsee dürfte der Verkehr schon ab Samstag zunehmen."
+        ]
+      },
+      "en": {
+        "title": "Where traffic could back up in Hamburg on Sunday",
+        "description": "Drivers returning from Christmas visits will share the roads with holidaymakers heading for the coast on Sunday, 27 December. Queues could build up at two Elbe crossings in Hamburg.",
+        "category": "Current affairs and politics",
+        "heading": "The Elbe Tunnel on the A7 and the Norderelbbrücke on the A1",
+        "paragraphs": [
+          "Motorways in northern Germany were quiet on 25 December, according to NDR Info. The busiest stretch of the weekend is expected to run from late Sunday morning into the early evening.",
+          "Drivers taking the A1 from Cologne via Dortmund and Bremen to Hamburg could face delays at the Norderelbbrücke. Those approaching Hamburg from Hanover on the A7 may encounter queues near the Elbe Tunnel.",
+          "The ADAC expects the journey home from Christmas visits to coincide with the start of trips away for the New Year. Traffic towards the North Sea and Baltic coasts is expected to pick up as early as Saturday."
+        ]
+      }
     }
   },
   "revisions": {

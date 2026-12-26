@@ -2362,6 +2362,44 @@
         "notes": "ZDF’s own episode page dated 25 December 2026 lists the 192-minute runtime, duet partners, comedy, magic and ensemble performances, accessibility options and the three broadcasters. No claims about ratings, recording date or live transmission. Commons agrees on June 2013 but gives conflicting days, so only month and year are stated.",
         "supportingSources": []
       }
+    },
+    "hamburg-elbtunnel-noel-donus-trafigi-2026-12-25": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.ndr.de/nachrichten/info/weihnachtsverkehr-entspannte-lage-auf-strassen-im-norden,weihnachtsverkehr-106.html",
+      "sourceDate": "2026-12-25",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-28",
+      "verifiedOn": "2026-12-26",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2026-12-26",
+      "sourceReview": {
+        "sourceUrl": "https://www.ndr.de/nachrichten/info/weihnachtsverkehr-entspannte-lage-auf-strassen-im-norden,weihnachtsverkehr-106.html",
+        "publisher": "NDR Info",
+        "publisherUrl": "https://www.ndr.de/service/impressum",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-26",
+        "risk": "standard",
+        "notes": "NDR Info Nachrichten dated 25 December 2026 at 11:00, web version as of 18:14, reports quiet Christmas Day roads in northern Germany and identifies the A7 Elbtunnel and A1 Norderelbbrücke as possible bottlenecks. Sunday timing and coastal traffic from Saturday are forecasts. The ADAC outlook predates the Christmas Day report. No claim of live queues or closures.",
+        "supportingSources": [
+          {
+            "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/adac-stauprognose-23-bis-27-dezember-2026.html",
+            "publisher": "ADAC",
+            "kind": "primary",
+            "verifiedOn": "2026-12-26",
+            "supports": "Original 21 December outlook lists the A1 via Dortmund and Bremen, the A7 via Hannover and Hamburg and overlapping journeys home and to holiday destinations on 27 December."
+          },
+          {
+            "url": "https://www.teltarif.de/adac-stauprognose-rueckreiseverkehr-autobahn-weihnachtswochenende/news/106839.html",
+            "publisher": "teltarif.de",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-26",
+            "supports": "Separate coverage on 25 December confirms the A1 and A7 corridors and overlapping Sunday travel flows using the same ADAC forecast."
+          }
+        ]
+      }
     }
   }
 }
