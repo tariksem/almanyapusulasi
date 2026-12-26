@@ -7625,39 +7625,44 @@
           "name": "teltarif.de",
           "url": "https://www.teltarif.de/adac-stauprognose-rueckreiseverkehr-autobahn-weihnachtswochenende/news/106839.html",
           "date": "2026-12-25"
+        },
+        {
+          "name": "stau.info",
+          "url": "https://stau.info/autobahnkreuz/maschener-kreuz",
+          "date": "2026-12-26"
         }
       ],
       "tr": {
-        "title": "Hamburg’da pazar günü trafik nerede sıkışabilir?",
-        "description": "Noel ziyaretinden dönenlerle kıyıya tatile gidenler 27 Aralık Pazar günü aynı yollarda buluşacak. Hamburg’da iki geçişte uzun kuyruklar oluşabilir.",
+        "title": "Hamburg’da Elbe Tüneli önünde trafik yavaşladı",
+        "description": "Cumartesi öğle saatlerinde A7’de kuzeye gidenler dört kilometre boyunca yavaş ilerledi. Pazar günü Hamburg’da iki geçişte yoğunluk bekleniyor.",
         "category": "Gündem ve siyaset",
-        "heading": "A7’de Elbe Tüneli, A1’de Norderelbbrücke",
+        "heading": "Pazar günü hangi saatlerde trafik artabilir?",
         "paragraphs": [
-          "NDR Info’ya göre Kuzey Almanya’da 25 Aralık’ta otoyollar sakindi. Hafta sonunun en yoğun saatleri ise pazar günü öğleye doğru başlayıp akşamın ilk saatlerine kadar sürebilir.",
-          "Köln’den Dortmund ve Bremen üzerinden Hamburg’a gidenlerin kullandığı A1’de yoğunluk beklenen nokta Norderelbbrücke köprüsü. Hannover’den A7 üzerinden gelenler içinse Elbe Tüneli çevresinde kuyruk oluşabilir.",
-          "ADAC’a göre Noel ziyaretlerinden eve dönüşler tam da yılbaşını tatilde geçirmek isteyenlerin yola çıktığı döneme denk geliyor. Kuzey Denizi ve Baltık Denizi kıyılarına doğru trafiğin cumartesiden itibaren artması bekleniyor."
+          "26 Aralık Cumartesi günü saat 13.00’te stau.info, Hamburg-Hausbruch ile Elbe Tüneli arasındaki dört kilometrelik kesimde trafiğin ağır aktığını bildirdi. NDR’ye göre öğleden sonra A1 ve A24’ün bazı kesimlerinde de kuyruklar oluştu.",
+          "27 Aralık Pazar günü Noel ziyaretinden dönenlerle yılbaşı tatili için Kuzey Denizi ve Baltık Denizi kıyılarına gidenler aynı saatlerde yolda olacak. Sıkışıklık riskinin öğleye doğru artması ve akşamın ilk saatlerine kadar yüksek kalması bekleniyor.",
+          "Hannover’den kuzeye gidenlerin güzergâhında A7’deki Elbe Tüneli var. Bremen üzerinden Hamburg’a gelenler içinse A1’deki Norderelbbrücke köprüsünde trafik sıkışabilir."
         ]
       },
       "de": {
-        "title": "Wo es am Sonntag in Hamburg eng werden könnte",
-        "description": "Am Sonntag, 27. Dezember, treffen Rückkehrer vom Weihnachtsbesuch auf Urlauber, die an die Küste fahren. In Hamburg könnten sich vor zwei Elbquerungen lange Schlangen bilden.",
+        "title": "Vor dem Hamburger Elbtunnel stockte der Verkehr",
+        "description": "Auf der A7 Richtung Norden kamen Autofahrer am Samstagmittag vier Kilometer lang nur langsam voran. Am Sonntag könnten sich in Hamburg an zwei Stellen Staus bilden.",
         "category": "Politik und Zeitgeschehen",
-        "heading": "Elbtunnel auf der A7 und Norderelbbrücke auf der A1",
+        "heading": "Wann wird es am Sonntag besonders voll?",
         "paragraphs": [
-          "Am 25. Dezember blieb es laut NDR Info auf den Autobahnen im Norden ruhig. Das größte Staurisiko am Wochenende besteht voraussichtlich am Sonntag vom späten Vormittag bis zum frühen Abend.",
-          "Wer von Köln über Dortmund und Bremen nach Hamburg fährt, muss auf der A1 vor allem an der Norderelbbrücke mit Verzögerungen rechnen. Auf der A7 aus Richtung Hannover könnte sich der Verkehr am Elbtunnel stauen.",
-          "Der ADAC rechnet damit, dass viele nach dem Familienbesuch nach Hause fahren, während andere in den Urlaub zum Jahreswechsel aufbrechen. In Richtung Nord- und Ostsee dürfte der Verkehr schon ab Samstag zunehmen."
+          "Am Samstag, 26. Dezember, meldete stau.info um 13 Uhr vier Kilometer stockenden Verkehr zwischen Hamburg-Hausbruch und dem Elbtunnel. Laut NDR bildeten sich am Nachmittag auch auf Abschnitten der A1 und der A24 Staus.",
+          "Am Sonntag, 27. Dezember, treffen Weihnachtsrückkehrer auf Urlauber, die zum Jahreswechsel an die Nord- und Ostsee fahren. Vom späten Vormittag bis zum frühen Abend ist die Staugefahr voraussichtlich am größten.",
+          "Wer von Hannover aus auf der A7 nach Norden fährt, muss vor dem Elbtunnel mit Wartezeiten rechnen. Auf der A1 aus Richtung Bremen könnte es an der Norderelbbrücke eng werden."
         ]
       },
       "en": {
-        "title": "Where traffic could back up in Hamburg on Sunday",
-        "description": "Drivers returning from Christmas visits will share the roads with holidaymakers heading for the coast on Sunday, 27 December. Queues could build up at two Elbe crossings in Hamburg.",
+        "title": "Traffic slowed ahead of Hamburg’s Elbe Tunnel",
+        "description": "Northbound traffic on the A7 slowed for four kilometres around midday on Saturday. Two crossings in Hamburg could see queues on Sunday.",
         "category": "Current affairs and politics",
-        "heading": "The Elbe Tunnel on the A7 and the Norderelbbrücke on the A1",
+        "heading": "When are delays most likely on Sunday?",
         "paragraphs": [
-          "Motorways in northern Germany were quiet on 25 December, according to NDR Info. The busiest stretch of the weekend is expected to run from late Sunday morning into the early evening.",
-          "Drivers taking the A1 from Cologne via Dortmund and Bremen to Hamburg could face delays at the Norderelbbrücke. Those approaching Hamburg from Hanover on the A7 may encounter queues near the Elbe Tunnel.",
-          "The ADAC expects the journey home from Christmas visits to coincide with the start of trips away for the New Year. Traffic towards the North Sea and Baltic coasts is expected to pick up as early as Saturday."
+          "At 1 pm on Saturday, 26 December, stau.info reported four kilometres of slow traffic between Hamburg-Hausbruch and the Elbe Tunnel. NDR also reported afternoon queues on parts of the A1 and A24.",
+          "On Sunday, 27 December, people returning from Christmas visits will share the roads with holidaymakers heading to the North Sea and Baltic coasts for New Year. Congestion is most likely from late morning to early evening.",
+          "Drivers heading north from Hanover on the A7 may face delays at the Elbe Tunnel. Those approaching Hamburg from Bremen on the A1 could encounter queues at the Norderelbbrücke bridge."
         ]
       }
     },

@@ -2382,7 +2382,7 @@
         "method": "corroborated-report",
         "verifiedOn": "2026-12-26",
         "risk": "standard",
-        "notes": "NDR Info Nachrichten dated 25 December 2026 at 11:00, web version as of 18:14, reports quiet Christmas Day roads in northern Germany and identifies the A7 Elbtunnel and A1 Norderelbbrücke as possible bottlenecks. Sunday timing and coastal traffic from Saturday are forecasts. The ADAC outlook predates the Christmas Day report. No claim of live queues or closures.",
+        "notes": "NDR Info's 25 December report now redirects to the same rolling article (weihnachtsverkehr-106), updated 26 December at 13:50. It reports Saturday afternoon congestion northbound before the Elbtunnel and on parts of the A1 and A24. The 13:00 section length comes from stau.info. Neither is a current queue estimate. Sunday timing and the A1 Norderelbbrücke remain forecasts. Original source and publication dates retained.",
         "supportingSources": [
           {
             "url": "https://presse.adac.de/meldungen/adac-ev/verkehr/adac-stauprognose-23-bis-27-dezember-2026.html",
@@ -2397,6 +2397,13 @@
             "kind": "reporting",
             "verifiedOn": "2026-12-26",
             "supports": "Separate coverage on 25 December confirms the A1 and A7 corridors and overlapping Sunday travel flows using the same ADAC forecast."
+          },
+          {
+            "url": "https://stau.info/autobahnkreuz/maschener-kreuz",
+            "publisher": "stau.info",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-26",
+            "supports": "The 26 December 13:00 A7 entry for Hannover towards Flensburg records 4 km of slow traffic between Hamburg-Hausbruch and Elbtunnel Hamburg. The traffic feed changes over time."
           }
         ]
       }
