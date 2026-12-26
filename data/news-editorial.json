@@ -2469,6 +2469,44 @@
           }
         ]
       }
+    },
+    "berlin-londra-noel-yuzmesi-2026-12-25": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "source": "https://app.n-tv.de/regionales/berlin-und-brandenburg/Bei-drei-Grad-Mutige-Seehunde-gehen-Weihnachten-baden-id31678844.html",
+      "sourceDate": "2026-12-25",
+      "reviewBy": "2027-01-01",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-26",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-26",
+      "sourceReview": {
+        "sourceUrl": "https://app.n-tv.de/regionales/berlin-und-brandenburg/Bei-drei-Grad-Mutige-Seehunde-gehen-Weihnachten-baden-id31678844.html",
+        "publisher": "ntv",
+        "publisherUrl": "https://www.n-tv.de/ntvintern/Impressum-article19386301.html",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-26",
+        "risk": "standard",
+        "notes": "Opened ntv’s dpa/bb report of 25 December 2026 at 12:12 and the ntv imprint. The Berlin dispatch gives two dozen swimmers, air around 5°C, water 3°C, red hats and Beier’s personal account after 23 years. No medical claims. Used the lower-bound attendance shared with rbb. London is a separate race and the photograph shows London on 25 December 2017.",
+        "supportingSources": [
+          {
+            "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-weihnachtsliches-eisbaden-in-senftenberg-und-am-orankesee-100.html",
+            "publisher": "rbb24 · tagesschau.de",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-26",
+            "supports": "The rbb24 Berlin report carried by ARD on 25 December at 15:34 confirms over 20 people, three degrees, festive costumes, singing, mulled wine and the annual Berliner Seehunde event. The previous day's broadcast concerns Senftenberg."
+          },
+          {
+            "url": "https://www.standard.co.uk/news/london/christmas-day-swim-hyde-park-serpentine-b1310216.html",
+            "publisher": "The Standard",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-26",
+            "supports": "Megan Howe reports more than 100 swimmers in Hyde Park and identifies the club and Peter Pan Cup. Same byline and date confirmed in the syndicated AOL UK edition on 25 December 2026 at 15:52 UTC."
+          }
+        ]
+      }
     }
   }
 }

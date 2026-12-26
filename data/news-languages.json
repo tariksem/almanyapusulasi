@@ -7763,6 +7763,60 @@
           "Wildberger warned that falling behind in AI development could leave Germany dependent on the United States and China. He also called for countries to agree on how to respond if AI causes systems to fail."
         ]
       }
+    },
+    "berlin-londra-noel-yuzmesi-2026-12-25": {
+      "format": "report",
+      "published": "2026-12-26",
+      "source": "https://app.n-tv.de/regionales/berlin-und-brandenburg/Bei-drei-Grad-Mutige-Seehunde-gehen-Weihnachten-baden-id31678844.html",
+      "sourceDate": "2026-12-25",
+      "reviewBy": "2027-01-01",
+      "legalStatus": "reported_event",
+      "sourceName": "ntv",
+      "additionalSources": [
+        {
+          "name": "rbb24 · tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-weihnachtsliches-eisbaden-in-senftenberg-und-am-orankesee-100.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Standard",
+          "url": "https://www.standard.co.uk/news/london/christmas-day-swim-hyde-park-serpentine-b1310216.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "tr": {
+        "title": "Berlin’de üç derecelik göle girdiler, Londra’da kupa için yüzdüler",
+        "description": "Berlin’de Noel sabahı kırmızı şapkalarıyla Orankesee’ye girenler vardı. Londra’da ise 100’ü aşkın yüzücü Hyde Park’ta Peter Pan Kupası için buluştu.",
+        "category": "Kahve Molası",
+        "heading": "Berlin’de kıyıda sıcak şarap, Londra’da bitiş çizgisi",
+        "paragraphs": [
+          "25 Aralık sabahı Berlin’in Alt-Hohenschönhausen semtinde hava beş derece civarındaydı. Orankesee’nin suyu ise üç dereceydi. Yirmiyi aşkın kişi göle girdi. Bazıları kırmızı Noel şapkasını yüzerken de çıkarmadı.",
+          "Berliner Seehunde kulübünün her yıl düzenlediği buluşmada katılımcılar birlikte Noel şarkıları söyledi. Kıyıda sıcak şarap ikram edildi. Yüzücülerden Andreas Beier, dpa’ya ilk anda canının yandığını, biraz sonra aşağıdan yukarı doğru bir sıcaklık hissettiğini anlattı. Beier bunu 23 yıldır yapıyor.",
+          "Aynı sabah Londra’da yüzücüleri suya çeken bir de kupa vardı. The Standard’ın haberine göre Hyde Park’taki Serpentine Gölü’nde 100’den fazla kişi suya girdi. Serpentine Yüzme Kulübünün geleneksel Noel yarışının adı Peter Pan Kupası."
+        ]
+      },
+      "de": {
+        "title": "Drei Grad im Berliner Orankesee, ein Rennen um den Peter Pan Cup in London",
+        "description": "In Berlin gingen einige mit roter Nikolausmütze ins Wasser. In London trafen sich am ersten Weihnachtstag mehr als 100 Schwimmer zum Peter Pan Cup im Hyde Park.",
+        "category": "Kaffeepause",
+        "heading": "Glühwein am Berliner Ufer, Wettkampf in London",
+        "paragraphs": [
+          "Rund fünf Grad an Land, drei Grad im Wasser. Am Vormittag des 25. Dezember stiegen in Berlin-Alt-Hohenschönhausen mehr als 20 Menschen in den Orankesee. Einige behielten beim Baden ihre roten Nikolausmützen auf.",
+          "Zum jährlichen Weihnachtsbaden des Vereins Berliner Seehunde gehörten auch gemeinsame Weihnachtslieder und Glühwein am Ufer. Andreas Beier ist seit 23 Jahren dabei. Der Nachrichtenagentur dpa erzählte er, dass der Einstieg zunächst schmerze. Dann spüre er, wie die Wärme von unten aufsteige.",
+          "In London ging es am selben Morgen auch um einen Pokal. Laut der Londoner Zeitung The Standard schwammen mehr als 100 Menschen im Serpentine im Hyde Park. Dort trägt der Serpentine Swimming Club an Weihnachten sein traditionelles Rennen um den Peter Pan Cup aus."
+        ]
+      },
+      "en": {
+        "title": "A three-degree dip in Berlin and a race for the Peter Pan Cup in London",
+        "description": "Some Berlin swimmers kept their red Santa hats on in the Orankesee. In London, more than 100 people took to the water in Hyde Park on Christmas Day.",
+        "category": "Coffee Break",
+        "heading": "Mulled wine on the Berlin shore and a finish line in London",
+        "paragraphs": [
+          "The air was about 5°C and the water just 3°C in Berlin’s Alt-Hohenschönhausen district on the morning of 25 December. More than 20 people went for a dip in the Orankesee, some still wearing their red Santa hats.",
+          "The Berliner Seehunde club hosts the swim every Christmas. This year the swimmers sang carols together and mulled wine was served on shore. Andreas Beier, who has been doing this for 23 years, told dpa that the initial sting gives way to a feeling of warmth rising from below.",
+          "In London that morning, there was also a trophy at stake. More than 100 people swam in the Serpentine in Hyde Park, according to The Standard. The Serpentine Swimming Club holds its annual Peter Pan Cup race there on Christmas Day."
+        ]
+      }
     }
   },
   "revisions": {
