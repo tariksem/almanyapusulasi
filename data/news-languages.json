@@ -7660,6 +7660,55 @@
           "The ADAC expects the journey home from Christmas visits to coincide with the start of trips away for the New Year. Traffic towards the North Sea and Baltic coasts is expected to pick up as early as Saturday."
         ]
       }
+    },
+    "ruhr-oberhausen-tren-yerine-otobus-2026-12-25": {
+      "format": "report",
+      "published": "2026-12-26",
+      "source": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-das-kostet-uns-zeit-baustellen-bei-der-deutschen-bahn-im-ruhrgebiet-100.html",
+      "sourceDate": "2026-12-25",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-22",
+      "sourceName": "tagesschau.de",
+      "additionalSources": [
+        {
+          "name": "VIAS",
+          "url": "https://www.vias-online.de/2026/12/18/grossbaustelle-zwischen-oberhausen-hbf-und-gelsenkirchen-hbf-auch-vias-linien-im-dezember-und-januar-2027-betroffen/",
+          "date": "2026-12-18"
+        }
+      ],
+      "tr": {
+        "title": "Ruhr’da üç tren hattında otobüse nerede geçilecek?",
+        "description": "Oberhausen ile Herne arasındaki çalışmalar 22 Ocak’a kadar sürecek. RE 3 ve RB 46’da bazı seferler kesildi. RB 35’te değişiklik pazartesi başlıyor.",
+        "category": "Gündem ve siyaset",
+        "heading": "RB 35 yolcuları için ilk gün 28 Aralık",
+        "paragraphs": [
+          "Ruhr bölgesinde 25 Aralık akşamı saat 21.00’de başlayan çalışmalar için Deutsche Bahn dört hafta ayırdı. Oberhausen ile Herne-Wanne-Eickel arasında raylar, elektrik hatları ve bir köprü yenileniyor.",
+          "İşletmeci VIAS’a göre RE 3’te Düsseldorf ile Herne-Wanne-Eickel arasında bazı trenler çalışmıyor. Tren yerine konan ekspres otobüs ise Düsseldorf’tan kalkmıyor. SEV RE 3, Oberhausen Merkez İstasyonu’ndan Gelsenkirchen üzerinden Herne-Wanne-Eickel’e gidiyor.",
+          "Gelsenkirchen ile Herne-Wanne-Eickel arasında RB 46’yı kullananlar SEV RE 3 veya SEV RB 32 otobüslerine binebilir. RB 35’te ise 28 Aralık Pazartesi’den itibaren Oberhausen ile Gelsenkirchen arasındaki bazı seferlerin yerini SEV RB 32 alacak. Üç hattaki değişikliklerin 22 Ocak 2027’ye kadar sürmesi planlanıyor."
+        ]
+      },
+      "de": {
+        "title": "Wo im Ruhrgebiet Busse für RE 3, RB 46 und RB 35 fahren",
+        "description": "Zwischen Oberhausen und Herne wird bis zum 22. Januar gebaut. Beim RE 3 und der RB 46 fallen bereits Züge aus, bei der RB 35 geht es am Montag los.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Für die RB 35 beginnt der Ersatzverkehr am 28. Dezember",
+        "paragraphs": [
+          "Seit dem 25. Dezember um 21 Uhr wird zwischen Oberhausen und Herne-Wanne-Eickel gebaut. Vier Wochen hat die Deutsche Bahn für die Erneuerung von Gleisen, Oberleitungen und einer Brücke eingeplant.",
+          "Laut VIAS fallen beim RE 3 Züge zwischen Düsseldorf und Herne-Wanne-Eickel aus. Wer mit dem Schnellbus weiterfahren will, muss auf den Abfahrtsort achten. Der SEV RE 3 startet erst am Oberhausener Hauptbahnhof und fährt über Gelsenkirchen nach Herne-Wanne-Eickel.",
+          "Für die RB 46 fahren zwischen Gelsenkirchen und Herne-Wanne-Eickel die Busse SEV RE 3 und SEV RB 32. Ab Montag, 28. Dezember, ersetzt der SEV RB 32 auch Fahrten der RB 35 zwischen Oberhausen und Gelsenkirchen. Die Einschränkungen auf allen drei Linien sind bis zum 22. Januar 2027 geplant."
+        ]
+      },
+      "en": {
+        "title": "Where to catch replacement buses on three Ruhr rail lines",
+        "description": "Track work between Oberhausen and Herne runs until 22 January. Some RE 3 and RB 46 trains are already affected. Changes to the RB 35 start on Monday.",
+        "category": "Current affairs and politics",
+        "heading": "Replacement buses for the RB 35 start on 28 December",
+        "paragraphs": [
+          "Work began at 9 pm on 25 December between Oberhausen and Herne-Wanne-Eickel. Deutsche Bahn has set aside four weeks to renew tracks, overhead lines and a bridge.",
+          "Operator VIAS says some RE 3 trains are cancelled between Düsseldorf and Herne-Wanne-Eickel. The express replacement bus starts further along the line. The SEV RE 3 runs from Oberhausen Central Station via Gelsenkirchen to Herne-Wanne-Eickel.",
+          "RB 46 passengers can take either the SEV RE 3 or the SEV RB 32 between Gelsenkirchen and Herne-Wanne-Eickel. From Monday 28 December, the SEV RB 32 will also cover cancelled RB 35 services between Oberhausen and Gelsenkirchen. Changes on all three lines are scheduled to last until 22 January 2027."
+        ]
+      }
     }
   },
   "revisions": {
