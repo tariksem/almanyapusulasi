@@ -2400,6 +2400,37 @@
           }
         ]
       }
+    },
+    "ruhr-oberhausen-tren-yerine-otobus-2026-12-25": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-das-kostet-uns-zeit-baustellen-bei-der-deutschen-bahn-im-ruhrgebiet-100.html",
+      "sourceDate": "2026-12-25",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-22",
+      "verifiedOn": "2026-12-26",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2026-12-26",
+      "sourceReview": {
+        "sourceUrl": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-das-kostet-uns-zeit-baustellen-bei-der-deutschen-bahn-im-ruhrgebiet-100.html",
+        "publisher": "tagesschau.de",
+        "publisherUrl": "https://www.tagesschau.de/impressum",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-26",
+        "risk": "standard",
+        "notes": "Regional WDR report on tagesschau.de dated 25 December 2026 at 13:32 identifies the 21:00 start, four weeks of track, bridge and overhead line work and replacement routes. The operator’s earlier timetable specifies the later RB 35 start and distinguishes the RE 3 train cancellation section from its express bus route. No live departure claims.",
+        "supportingSources": [
+          {
+            "url": "https://www.vias-online.de/2026/12/18/grossbaustelle-zwischen-oberhausen-hbf-und-gelsenkirchen-hbf-auch-vias-linien-im-dezember-und-januar-2027-betroffen/",
+            "publisher": "VIAS",
+            "kind": "primary",
+            "verifiedOn": "2026-12-26",
+            "supports": "The operator’s 18 December notice confirms partial cancellations on RE 3 and RB 46 from 25 December and RB 35 from 28 December through 22 January 2027, with SEV RE 3 and SEV RB 32 bus connections."
+          }
+        ]
+      }
     }
   }
 }
