@@ -2254,6 +2254,21 @@
       "image": "/assets/news/photos/nrw-noel-dusseldorf-turkiye-ucuslari-2026-12-22.jpg",
       "licenseVerifiedOn": "2026-12-22",
       "archiveYear": 2022
+    },
+    "darmstadt-robot-supurge-polis-2026-12-25": {
+      "file": "The Roomba at large (282274161).jpg",
+      "author": "Eirik Newth",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Roomba_at_large_(282274161).jpg",
+      "alt": "Ahşap zeminde yeşil ışıkları yanan bir robot süpürge. 29 Ekim 2006 tarihli arşiv fotoğrafı, olay yerinden değil.",
+      "altI18n": {
+        "de": "Saugroboter mit grünen Leuchten auf einem Holzboden. Archivfoto vom 29. Oktober 2006, keine Aufnahme vom Einsatzort.",
+        "en": "A robot vacuum with green lights on a wooden floor. Archive photo from 29 October 2006, not taken at the scene."
+      },
+      "image": "/assets/news/photos/darmstadt-robot-supurge-polis-2026-12-25.jpg",
+      "licenseVerifiedOn": "2026-12-26",
+      "archiveYear": 2006
     }
   }
 }

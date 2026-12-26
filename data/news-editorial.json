@@ -2278,6 +2278,29 @@
           }
         ]
       }
+    },
+    "darmstadt-robot-supurge-polis-2026-12-25": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "source": "https://www.presseportal.de/blaulicht/pm/4969/6416249",
+      "sourceDate": "2026-12-25",
+      "reviewBy": "2027-01-01",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-26",
+      "priority": 10,
+      "editorialV4EnrichedOn": "2026-12-26",
+      "sourceReview": {
+        "sourceUrl": "https://www.presseportal.de/blaulicht/pm/4969/6416249",
+        "publisher": "Polizeipräsidium Südhessen",
+        "publisherUrl": "https://www.polizei.hessen.de/polizeipraesidien/polizeipraesidium-suedhessen",
+        "kind": "official",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-26",
+        "risk": "standard",
+        "notes": "Opened the Südhessen police press office release distributed by Presseportal (ots) on 25 December 2026 at 10:13 and checked the issuing authority on Polizei Hessen. The caller saw moving lights around 03:00. Several patrols surrounded the house and saw a lit robot vacuum cleaning the living room through the window. Officers found nothing suspicious and left. The apparent absence of residents was an impression only. The archive photo does not identify the device involved.",
+        "supportingSources": []
+      }
     }
   }
 }
