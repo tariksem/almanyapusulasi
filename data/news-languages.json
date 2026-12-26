@@ -7465,6 +7465,49 @@
           "Across its entire network, Düsseldorf expects about 960,000 passengers from 18 December to 6 January. WDR puts Cologne Bonn Airport’s forecast for the Christmas break at around 430,000 passengers."
         ]
       }
+    },
+    "darmstadt-robot-supurge-polis-2026-12-25": {
+      "format": "report",
+      "published": "2026-12-26",
+      "source": "https://www.presseportal.de/blaulicht/pm/4969/6416249",
+      "sourceDate": "2026-12-25",
+      "reviewBy": "2027-01-01",
+      "legalStatus": "reported_event",
+      "sourceName": "Polizeipräsidium Südhessen",
+      "additionalSources": [],
+      "tr": {
+        "title": "Darmstadt’ta hırsız şüphesi uyandıran ışığın kaynağı robot süpürge çıktı",
+        "description": "Darmstadt’ta gece saat 03.00 sıralarında bir evde dolaşan ışığı el feneri sanan bir kişi polisi aradı. Ekipler camdan bakınca salonda çalışan robot süpürgeyi gördü.",
+        "category": "Kahve Molası",
+        "heading": "Polis de aynı ışığı gördü",
+        "paragraphs": [
+          "25 Aralık gecesi Darmstadt’ta bir evin odalarında ışık geziniyordu. Dışarıdan bakınca sanki biri el feneriyle bir şey arıyordu. Ev sakinlerinin o sırada dışarıda olduğunu düşünen bir kişi, saat 03.00 sıralarında polisi aradı.",
+          "Güney Hessen polisinin açıklamasına göre ihbar üzerine birkaç devriye ekibi evi çevreledi. Polisler de hareket eden ışığı gördü. Ancak pencereye yaklaştıklarında ışığın neden sürekli yer değiştirdiği anlaşıldı.",
+          "Salonda robot süpürge temizlik yapıyordu. Üzerindeki lamba da açıktı. Ekipler şüpheli başka bir şey görmeyince kısa sürede evin önünden ayrıldı."
+        ]
+      },
+      "de": {
+        "title": "Einbruchsverdacht in Darmstadt wegen eines Saugroboters",
+        "description": "Gegen 03.00 Uhr meldete ein Anrufer in Darmstadt vermeintliches Taschenlampenlicht in einem Haus. Durchs Fenster sah die Polizei einen Saugroboter bei der Arbeit.",
+        "category": "Kaffeepause",
+        "heading": "Auch die Streifen sahen das Licht",
+        "paragraphs": [
+          "In der Nacht zum 25. Dezember wanderte ein Licht durch die Räume eines Darmstädter Wohnhauses. Für einen Beobachter sah es aus, als suche jemand mit einer Taschenlampe nach etwas. Er vermutete, dass die Bewohner unterwegs waren, und rief gegen 03.00 Uhr die Polizei.",
+          "Nach Angaben des Polizeipräsidiums Südhessen umstellten mehrere Streifen das Haus. Auch die Einsatzkräfte sahen das Licht. Erst als sie näher ans Fenster traten, erkannten sie, warum es sich ständig bewegte.",
+          "Im Wohnzimmer drehte der Saugroboter der Bewohner seine Runden. Seine eingebaute Beleuchtung war eingeschaltet. Die Polizei entdeckte nichts Verdächtiges und rückte kurz darauf wieder ab."
+        ]
+      },
+      "en": {
+        "title": "Robot vacuum sparks burglary scare in Darmstadt",
+        "description": "A caller in Darmstadt reported what looked like torchlight moving through a house at around 03.00. Police looked through a window and spotted a robot vacuum at work.",
+        "category": "Coffee Break",
+        "heading": "The patrols saw the light too",
+        "paragraphs": [
+          "In the early hours of 25 December, a light was moving from room to room in a house in Darmstadt. To someone watching from outside, it looked as though a person was searching for something with a torch. Believing the residents were away, the witness called police at around 03.00.",
+          "Several patrols surrounded the house, according to police in southern Hesse. The officers could see the moving light too. They had to get close enough to look through a window to see what was making it move.",
+          "The residents’ robot vacuum was cleaning the living room with its built-in light switched on. Officers found nothing suspicious and soon left."
+        ]
+      }
     }
   },
   "revisions": {
