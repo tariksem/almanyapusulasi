@@ -7908,6 +7908,55 @@
           "Radcliffe had already written to McLaughlin when he landed the part. In an earlier account of the letter, McLaughlin said Radcliffe encouraged him to make friends on set and be kind to the crew he would spend so much time with."
         ]
       }
+    },
+    "rb25-koln-heyelan-2026-12-27": {
+      "format": "report",
+      "published": "2026-12-27",
+      "source": "https://www.oberberg-aktuell.de/news/erdrutsch--rb----strecke-zwischen-dieringhausen-und-r--nderoth-gesperrt-a-142319",
+      "sourceDate": "2026-12-27",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-28",
+      "sourceName": "Oberberg-Aktuell",
+      "additionalSources": [
+        {
+          "name": "Kölner Stadt-Anzeiger",
+          "url": "https://www.ksta.de/region/oberberg/rb-25-nach-erdrutsch-gesperrt-ersatzverkehr-eingerichtet-1448864",
+          "date": "2026-12-27"
+        }
+      ],
+      "tr": {
+        "title": "Köln yakınındaki heyelan RB 25 seferlerini ikiye böldü",
+        "description": "27 Aralık Pazar günü Köln yönünden gelen trenlerin son durağı Ründeroth, Lüdenscheid yönünden gelenlerin ise Gummersbach-Dieringhausen oldu.",
+        "category": "Gündem ve siyaset",
+        "heading": "Rayların yanına kayalar düştü",
+        "paragraphs": [
+          "Köln ile Lüdenscheid arasında çalışan RB 25 trenleri pazar günü yolun bir bölümünü geçemedi. Heyelan nedeniyle Ründeroth ile Gummersbach-Dieringhausen arasındaki demiryolu trafiğe kapatıldı.",
+          "Oberberg-Aktuell’in aktardığına göre Brunohl ile Oesinghausen arasında, L 136 yolunun yukarısındaki dik yamaçtan kopan büyük kayalar rayların yanına düştü. Yolcular için otobüs seferleri düzenlendi.",
+          "Yerel gazetenin saat 19.05’teki güncellemesine göre Deutsche Bahn henüz hattın ne zaman açılacağını açıklamamıştı. RB 25 ile yolculuk planlayanların yola çıkmadan önce kendi seferlerini kontrol etmelerinde fayda var."
+        ]
+      },
+      "de": {
+        "title": "Erdrutsch unterbricht die RB 25 östlich von Köln",
+        "description": "Am Sonntag, 27. Dezember, war für Fahrgäste aus Köln in Ründeroth Schluss. Aus Lüdenscheid kommend endeten die Züge in Gummersbach-Dieringhausen.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Felsbrocken neben dem Gleisbett",
+        "paragraphs": [
+          "Auf der Strecke zwischen Köln und Lüdenscheid konnten die Züge der RB 25 am Sonntag nicht durchfahren. Nach einem Erdrutsch wurde der Abschnitt zwischen Ründeroth und Gummersbach-Dieringhausen gesperrt.",
+          "Nach Angaben von Oberberg-Aktuell lösten sich zwischen Brunohl und Oesinghausen mehrere große Felsbrocken aus dem Steilhang oberhalb der L 136. Sie landeten neben dem Gleisbett. Für die Fahrgäste fuhren Ersatzbusse.",
+          "Bis zum Update der Lokalredaktion um 19.05 Uhr hatte die Deutsche Bahn noch keinen Zeitpunkt für die Freigabe genannt. Wer mit der RB 25 fahren möchte, sollte kurz vor der Abfahrt die eigene Verbindung prüfen."
+        ]
+      },
+      "en": {
+        "title": "Landslide cuts the RB 25 rail link east of Cologne",
+        "description": "On Sunday, 27 December, trains from Cologne turned back at Ründeroth. Services from Lüdenscheid terminated at Gummersbach-Dieringhausen.",
+        "category": "Current affairs and politics",
+        "heading": "Boulders fell beside the track",
+        "paragraphs": [
+          "Passengers on the RB 25 could no longer travel all the way between Cologne and Lüdenscheid by train on Sunday. A landslide closed the section between Ründeroth and Gummersbach-Dieringhausen.",
+          "Local news outlet Oberberg-Aktuell reported that several large rocks came loose from a steep slope above the L 136 road between Brunohl and Oesinghausen. They landed beside the track. Replacement buses were laid on for passengers.",
+          "As of the local newsroom’s 7:05 pm update, Deutsche Bahn had yet to announce a reopening time. Passengers planning to use the RB 25 should check their connection just before leaving."
+        ]
+      }
     }
   },
   "revisions": {

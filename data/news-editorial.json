@@ -2553,6 +2553,37 @@
         "notes": "Checked PEOPLE’s publisher profile and exclusive by Rachel Raposas and Gina Kalsi published 26 December 2026 at 07:30 EST. McLaughlin spoke to the magazine at the 16 December London premiere about meeting Radcliffe and comparing their portrayals. The article distinguishes earlier advice in a letter from that conversation. No date or location inferred for the meeting. The photograph shows Radcliffe at a different event.",
         "supportingSources": []
       }
+    },
+    "rb25-koln-heyelan-2026-12-27": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.oberberg-aktuell.de/news/erdrutsch--rb----strecke-zwischen-dieringhausen-und-r--nderoth-gesperrt-a-142319",
+      "sourceDate": "2026-12-27",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-28",
+      "verifiedOn": "2026-12-27",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2026-12-27",
+      "sourceReview": {
+        "sourceUrl": "https://www.oberberg-aktuell.de/news/erdrutsch--rb----strecke-zwischen-dieringhausen-und-r--nderoth-gesperrt-a-142319",
+        "publisher": "Oberberg-Aktuell",
+        "publisherUrl": "https://www.oberberg-aktuell.de/impressum",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-27",
+        "risk": "standard",
+        "notes": "Oberberg-Aktuell newsroom report first published 27 December at 09:35, updated 19:05. Checked imprint and local account of the slope near Brunohl and Oesinghausen. The evening update gives no reopening time. Both outlets cite Deutsche Bahn for the train termini. Bus endpoints omitted as reports vary over the day. The 2014 photo shows an RB 25 service, not the landslide.",
+        "supportingSources": [
+          {
+            "url": "https://www.ksta.de/region/oberberg/rb-25-nach-erdrutsch-gesperrt-ersatzverkehr-eingerichtet-1448864",
+            "publisher": "Kölner Stadt-Anzeiger",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-27",
+            "supports": "Andreas Arnold, 27 December 2026 at 10:29, confirms the landslide, the interrupted section, both turnback stations and replacement buses."
+          }
+        ]
+      }
     }
   }
 }
