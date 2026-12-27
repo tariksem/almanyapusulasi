@@ -7043,40 +7043,47 @@
       "source": "https://www.deutschebahn.com/de/presse/Newsblog-12829716",
       "sourceName": "Deutsche Bahn AG",
       "legalStatus": "reported_event",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2027-01-03",
       "tr": {
-        "title": "Noel öncesi trenlerde en yoğun iki gün 22 ve 23 Aralık",
-        "description": "Deutsche Bahn’ın tahminine göre gidişte salı ve çarşamba, dönüşte ise 27 Aralık Pazar günü trenler kalabalık olacak.",
+        "title": "Noel’de ICE ve Intercity trenlerinde 5 milyondan fazla yolcu",
+        "description": "Deutsche Bahn’a göre en yoğun günler 22 ve 23 Aralık oldu. En çok tercih edilen üç hattın ikisi Köln’e uzanıyor.",
         "category": "Gündem ve siyaset",
-        "heading": "Üç yoğun hattan ikisi Köln’e uzanıyor",
+        "heading": "Üç günlük dönemde uzun mesafe trenlerinin yaklaşık yüzde 79’u zamanında vardı",
         "paragraphs": [
-          "Almanya’da 24 Aralık bu yıl perşembeye denk geliyor. Deutsche Bahn, 21 Aralık’ta yayımladığı tahminde Noel arifesinden önceki iki gün için üç hatta dikkat çekti. Bunlar Berlin–Köln, Berlin–Münih ve Frankfurt am Main–Köln hatları.",
-          "Deutsche Bahn’ın uzun mesafe taşımacılığından sorumlu yöneticisi Michael Peterson’a göre Noel döneminde ICE ve Intercity ile seyahat etmeyi planlayanların sayısı geçen yıla kıyasla yaklaşık yüzde 5 daha fazla. Şirket, büyük istasyonlarda yolculara yardımcı olmak için ek personel görevlendiriyor.",
-          "Bileti belirli bir sefere bağlı olmayan yolcular, hangi trene bineceklerine karar vermeden önce bahn.de veya DB Navigator üzerinden seferlerin tahmini doluluklarını karşılaştırabilir. Aktarmada daha fazla zamana ihtiyaç duyanlar da bağlantı ararken aktarma süresini uzatabilir."
+          "Deutsche Bahn’ın 21 Aralık’ta öngördüğü yoğunluk salı ve çarşamba günleri yaşandı. Şirketin 27 Aralık’ta açıkladığı verilere göre Noel döneminde ICE ve Intercity trenlerinde 5 milyondan fazla kişi seyahat etti. Uzun mesafe tren biletlerine talep geçen yıla göre yaklaşık yüzde 5 arttı.",
+          "Yolcuların en çok tercih ettiği üç güzergâh Berlin–Köln, Frankfurt am Main–Köln ve Berlin–Münih oldu. Hamburg ile Münih ve Berlin ile Stuttgart arasındaki az duraklı Sprinter seferleri de yoğun ilgi gördü.",
+          "Deutsche Bahn, 24–26 Aralık’ta uzun mesafe trenlerinin ortalama yüzde 79’unun zamanında vardığını bildirdi. Şirkete göre 19 Aralık’tan itibaren hatlardaki çalışmaların azaltılması ve tatilde normal iş günlerine göre daha az trenin sefer yapması gecikmeleri azalttı."
         ]
       },
       "de": {
-        "title": "Bahn erwartet am 22. und 23. Dezember besonders viele Reisende",
-        "description": "Die Deutsche Bahn rechnet am 22. und 23. Dezember mit vielen Reisenden. Für die Rückfahrt dürfte Sonntag, der 27. Dezember, der beliebteste Tag sein.",
+        "title": "Mehr als 5 Millionen Fahrgäste in ICE und Intercity zu Weihnachten",
+        "description": "Am meisten war am 22. und 23. Dezember los. Zwei der drei beliebtesten Verbindungen führten nach Köln.",
         "category": "Politik und Zeitgeschehen",
-        "heading": "Zwei der drei besonders gefragten Strecken führen nach Köln",
+        "heading": "Rund 79 Prozent der Fernzüge waren über die Feiertage pünktlich",
         "paragraphs": [
-          "Wer am Dienstag oder Mittwoch vor Heiligabend mit dem Zug zur Familie fährt, dürfte vor allem zwischen Berlin und Köln, Berlin und München sowie zwischen Frankfurt am Main und Köln auf viele Mitreisende treffen. Diese drei Strecken nennt die Deutsche Bahn in ihrer Prognose vom 21. Dezember.",
-          "Nach Angaben von DB-Fernverkehrsvorstand Michael Peterson planen rund fünf Prozent mehr Menschen als im Vorjahr, über Weihnachten mit dem ICE oder Intercity zu fahren. An großen Bahnhöfen setzt die Bahn zusätzliches Personal ein, das den Fahrgästen den Weg weist.",
-          "Wer keine Zugbindung hat, kann auf bahn.de oder im DB Navigator vor der Abfahrt vergleichen, wie voll die einzelnen Züge voraussichtlich werden. Wer mit Gepäck mehr Zeit für den Bahnsteigwechsel braucht, kann bei der Verbindungssuche eine längere Umsteigezeit einstellen."
+          "Die Deutsche Bahn hatte am 21. Dezember mit besonders vielen Reisenden am Dienstag und Mittwoch gerechnet. Diese beiden Tage waren laut ihrer Bilanz vom 27. Dezember tatsächlich die stärksten. Rund um Weihnachten fuhren mehr als 5 Millionen Menschen mit ICE und Intercity. Die Nachfrage nach Fernverkehrstickets stieg gegenüber dem Vorjahr um etwa 5 Prozent.",
+          "Besonders gefragt waren die Strecken von Berlin und Frankfurt am Main nach Köln sowie von Berlin nach München. Auch die Sprinter zwischen Hamburg und München sowie zwischen Berlin und Stuttgart nutzten viele Fahrgäste.",
+          "Vom 24. bis 26. Dezember waren im Fernverkehr im Schnitt rund 79 Prozent der Züge pünktlich. Die Bahn führt das unter anderem darauf zurück, dass sie seit dem 19. Dezember die Bauarbeiten stark eingeschränkt hatte. Zudem fuhren weniger Züge als im üblichen Berufsverkehr."
         ]
       },
       "en": {
-        "title": "Deutsche Bahn expects a Christmas rush on 22 and 23 December",
-        "description": "Deutsche Bahn expects a rush on 22 and 23 December. Sunday 27 December is likely to be the most popular day for the journey home.",
+        "title": "More than 5 million passengers took ICE and Intercity trains over Christmas",
+        "description": "Travel peaked on 22 and 23 December. Two of the three most popular routes served Cologne.",
         "category": "Current affairs and politics",
-        "heading": "Cologne features twice in the forecast",
+        "heading": "About 79% of long-distance trains ran on time from 24 to 26 December",
         "paragraphs": [
-          "Deutsche Bahn singled out three routes in its midday forecast on 21 December. Passengers travelling on the Tuesday or Wednesday before Christmas Eve can expect busy trains between Berlin and Cologne, Berlin and Munich, and Frankfurt am Main and Cologne.",
-          "Around five per cent more people than last year plan to travel by ICE or Intercity over Christmas, according to Michael Peterson, who heads long-distance services at Deutsche Bahn. Extra staff will help passengers find their way around major stations.",
-          "Travellers whose tickets allow them to choose a departure can compare expected passenger loads on bahn.de or in the DB Navigator app. Anyone carrying heavy luggage can also set a longer transfer time when searching for connections."
+          "Deutsche Bahn had predicted on 21 December that Tuesday and Wednesday would be the busiest travel days. Its figures released on 27 December confirmed that forecast. More than 5 million people travelled on ICE and Intercity trains over Christmas. Demand for long-distance tickets rose by about 5% year on year.",
+          "The three most popular routes linked Berlin with Cologne, Frankfurt am Main with Cologne and Berlin with Munich. The limited-stop Sprinter services from Hamburg to Munich and from Berlin to Stuttgart also drew strong demand.",
+          "From 24 to 26 December, an average of around 79% of long-distance trains ran on time. Deutsche Bahn attributed the improvement to a cutback in engineering work from 19 December and fewer trains on the network than during regular commuter periods."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "Deutsche Bahn AG · Weihnachtsreiseverkehr 2026",
+          "date": "2026-12-27",
+          "url": "https://www.deutschebahn.com/de/presse/Newsblog-12829716"
+        }
+      ]
     },
     "lindvik-engelberg-oberstdorf-2026-12-20": {
       "format": "report",
