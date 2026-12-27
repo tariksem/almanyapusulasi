@@ -7039,7 +7039,7 @@
     "deutsche-bahn-noel-yogunlugu-2026-12-21": {
       "format": "report",
       "published": "2026-12-21",
-      "sourceDate": "2026-12-27",
+      "sourceDate": "2026-12-21",
       "source": "https://www.deutschebahn.com/de/presse/Newsblog-12829716",
       "sourceName": "Deutsche Bahn AG",
       "legalStatus": "reported_event",
@@ -7076,7 +7076,14 @@
           "The three most popular routes linked Berlin with Cologne, Frankfurt am Main with Cologne and Berlin with Munich. The limited-stop Sprinter services from Hamburg to Munich and from Berlin to Stuttgart also drew strong demand.",
           "From 24 to 26 December, an average of around 79% of long-distance trains ran on time. Deutsche Bahn attributed the improvement to a cutback in engineering work from 19 December and fewer trains on the network than during regular commuter periods."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "Deutsche Bahn AG · Weihnachtsreiseverkehr 2026",
+          "date": "2026-12-27",
+          "url": "https://www.deutschebahn.com/de/presse/Newsblog-12829716"
+        }
+      ]
     },
     "lindvik-engelberg-oberstdorf-2026-12-20": {
       "format": "report",
