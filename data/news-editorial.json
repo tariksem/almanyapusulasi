@@ -2507,6 +2507,52 @@
           }
         ]
       }
+    },
+    "uludag-kayak-pistleri-2026-12-27": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.dha.com.tr/yerel-haberler/bursa/uludagda-yilbasi-oncesi-hafta-sonu-yogunlugu-3007956",
+      "sourceDate": "2026-12-27",
+      "reviewBy": "2027-01-03",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-27",
+      "priority": 12,
+      "editorialV4EnrichedOn": "2026-12-27",
+      "sourceReview": {
+        "sourceUrl": "https://www.dha.com.tr/yerel-haberler/bursa/uludagda-yilbasi-oncesi-hafta-sonu-yogunlugu-3007956",
+        "publisher": "Demirören Haber Ajansı (DHA)",
+        "publisherUrl": "https://www.dha.com.tr/kunye/",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2026-12-27",
+        "risk": "standard",
+        "notes": "DHA Bursa dispatch by Cennet Porsuk and Yiğithan Hüyük, published and updated 27 December at 12:45. Checked the agency imprint and on-site interviews. Reporters describe crowded slopes, 72 cm of snow, overnight and day visitors. Yalçın describes learning to ski and Karadaş his day trip from Yalova. No live conditions, forecast or occupancy guarantee. Separate from the 20 December cable car queue.",
+        "supportingSources": []
+      }
+    },
+    "harry-potter-mclaughlin-radcliffe-2026-12-26": {
+      "state": "published",
+      "category": "Müzik ve kültür",
+      "topic": "culture",
+      "source": "https://people.com/dominic-mclaughlin-met-daniel-radcliffe-talked-about-playing-harry-potter-exclusive-12403162",
+      "sourceDate": "2026-12-26",
+      "reviewBy": "2027-01-03",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-27",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-27",
+      "sourceReview": {
+        "sourceUrl": "https://people.com/dominic-mclaughlin-met-daniel-radcliffe-talked-about-playing-harry-potter-exclusive-12403162",
+        "publisher": "PEOPLE",
+        "publisherUrl": "https://people.com/about-us-5499056",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2026-12-27",
+        "risk": "standard",
+        "notes": "Checked PEOPLE’s publisher profile and exclusive by Rachel Raposas and Gina Kalsi published 26 December 2026 at 07:30 EST. McLaughlin spoke to the magazine at the 16 December London premiere about meeting Radcliffe and comparing their portrayals. The article distinguishes earlier advice in a letter from that conversation. No date or location inferred for the meeting. The photograph shows Radcliffe at a different event.",
+        "supportingSources": []
+      }
     }
   }
 }
