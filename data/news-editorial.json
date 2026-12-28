@@ -2653,6 +2653,37 @@
           }
         ]
       }
+    },
+    "istanbul-hizli-satranc-ahmad-carlsen-2026-12-28": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "source": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-tamamlandi/4172724",
+      "sourceDate": "2026-12-27",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "verifiedOn": "2026-12-28",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-28",
+      "sourceReview": {
+        "sourceUrl": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-tamamlandi/4172724",
+        "publisher": "Anadolu Ajansı",
+        "publisherUrl": "https://www.aa.com.tr/tr/p/kunye",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-28",
+        "risk": "standard",
+        "notes": "Can Öcal’s 27 December report from Istanbul identifies the venue, the first three places after round nine and the ranks and scores of Gürel and Erdoğmuş. Checked the AA masthead. The standings refer only to the end of day two. ChessBase explains the shared lead. The archive photograph shows Carlsen and Caruana in London in 2018, not a pairing in Istanbul.",
+        "supportingSources": [
+          {
+            "url": "https://de.chessbase.com/post/schnellschach-wm-tag-2",
+            "publisher": "ChessBase",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-28",
+            "supports": "Martina Gerdts on 27 December confirms the top three and six-way tie, Ahmad’s age, opening win and unbeaten record, the German scores and the round ten pairings after nine of thirteen rounds."
+          }
+        ]
+      }
     }
   }
 }
