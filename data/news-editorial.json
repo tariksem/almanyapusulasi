@@ -2746,6 +2746,37 @@
           }
         ]
       }
+    },
+    "oberstdorf-kvandal-dort-tepe-2026-12-28": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "source": "https://www.fis-ski.com/ski-jumping/news/2026-27/perfect-start-for-kvandal-with-oberstdorf-victory-in-historic-women-s-four-hills-tournament",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "verifiedOn": "2026-12-28",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-28",
+      "sourceReview": {
+        "sourceUrl": "https://www.fis-ski.com/ski-jumping/news/2026-27/perfect-start-for-kvandal-with-oberstdorf-victory-in-historic-women-s-four-hills-tournament",
+        "publisher": "FIS",
+        "publisherUrl": "https://www.fis-ski.com/contact",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-28",
+        "risk": "standard",
+        "notes": "Checked the international ski federation’s contact page and its 28 December competition report. FIS confirms the first women's Four Hills event, both jumps, first-round and final gaps to Prevc, podium order, Freitag’s distances, duel format and remaining dates. Only the opening event has been decided. The photo shows Kvandal in Lillehammer on 22 November.",
+        "supportingSources": [
+          {
+            "url": "https://www.sport1.de/news/wintersport/skispringen/2026/12/kvandal-gewinnt-tournee-premiere-freitag-fuenfte",
+            "publisher": "SPORT1",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-28",
+            "supports": "SID report published by SPORT1 on 28 December at 16:39 confirms the inaugural women’s event in Oberstdorf, the podium and Selina Freitag as the highest German finisher in fifth."
+          }
+        ]
+      }
     }
   }
 }
