@@ -8115,6 +8115,55 @@
           "Nine of the 13 rounds were complete. The pairings for round ten put Ahmad up against Erigaisi and Carlsen against Maurizzi."
         ]
       }
+    },
+    "turkiye-ara-tatil-tekin-2026-12-28": {
+      "format": "report",
+      "published": "2026-12-28",
+      "source": "https://basinmus.meb.gov.tr/www/bakan-tekin-ulke-tv039de-egitim-gundemine-dair-sorulari-yanitladi/icerik/190/tr",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "sourceName": "Millî Eğitim Bakanlığı",
+      "additionalSources": [
+        {
+          "name": "Millî Eğitim Bakanlığı · 2026–2027",
+          "url": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-takvimi-aciklandi/haber/41057/tr",
+          "date": "2026-06-13"
+        }
+      ],
+      "tr": {
+        "title": "Tekin, Türkiye’de ara tatillerin şimdilik süreceğini açıkladı",
+        "description": "Millî Eğitim Bakanı Yusuf Tekin, okullarda tatil takviminin değişmeyeceğini söyledi. İkinci dönemin ara tatili 8–12 Mart 2027’de Ramazan Bayramı’na denk geliyor.",
+        "category": "Gündem ve siyaset",
+        "heading": "Yarıyıl tatili ne zaman başlıyor?",
+        "paragraphs": [
+          "Ülke TV’de Genç Vizyon programına katılan Tekin’e, ramazan nedeniyle yarıyıl tatilinin öne çekilip çekilmeyeceği soruldu. Bakan, okulların daha önce açıklanan takvimi izleyeceğini belirtti.",
+          "Millî Eğitim Bakanlığının haziranda yayımladığı takvime göre ilk dönem 22 Ocak Cuma günü sona erecek. Yarıyıl tatili 25 Ocak’ta başlayıp 5 Şubat’ta bitecek. Öğrenciler 8 Şubat Pazartesi günü ders başı yapacak.",
+          "Ara tatillerin kaldırılıp kaldırılmayacağı sorusuna da yanıt veren Tekin, şu an böyle bir planları olmadığını söyledi. Bu yıl ikinci dönemdeki bir haftalık arayı Ramazan Bayramı ile birleştirdiklerini hatırlattı."
+        ]
+      },
+      "en": {
+        "title": "Türkiye has no current plans to scrap midterm breaks, says Tekin",
+        "description": "Education Minister Yusuf Tekin said the school calendar would stand. The break on 8–12 March 2027 coincides with Eid al-Fitr in Türkiye.",
+        "category": "Current affairs and politics",
+        "heading": "When does the winter break begin?",
+        "paragraphs": [
+          "On the Ülke TV programme Genç Vizyon, Tekin was asked whether schools would bring the winter holiday forward because of Ramadan. He said the dates already announced would remain in place.",
+          "The ministry’s June calendar puts the last day of the first term on Friday 22 January. The winter holiday runs from 25 January to 5 February. Pupils return to class on Monday 8 February.",
+          "Asked separately about dropping midterm holidays, Tekin said there were no such plans at present. He said the ministry had scheduled the week off in the second term to coincide with Eid al-Fitr."
+        ]
+      },
+      "de": {
+        "title": "Türkei will die kurzen Ferien im Schulhalbjahr vorerst beibehalten",
+        "description": "Bildungsminister Yusuf Tekin hält am Ferienkalender fest. Die schulfreie Woche vom 8. bis 12. März 2027 fällt in der Türkei mit dem Ramadanfest zusammen.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Wann beginnen die Halbjahresferien?",
+        "paragraphs": [
+          "In der Sendung Genç Vizyon auf Ülke TV wurde Tekin gefragt, ob die Halbjahresferien wegen des Fastenmonats Ramadan früher beginnen könnten. Es bleibe bei den angekündigten Terminen, erklärte der Minister.",
+          "Laut dem im Juni veröffentlichten Schulkalender endet das erste Halbjahr am Freitag, dem 22. Januar. Die Ferien dauern vom 25. Januar bis zum 5. Februar. Am Montag, dem 8. Februar, beginnt der Unterricht wieder.",
+          "Auch die kurzen Pausen innerhalb der beiden Schulhalbjahre kamen zur Sprache. Sie abzuschaffen stehe derzeit nicht zur Debatte, sagte Tekin. Das Ministerium habe die freie Woche im zweiten Halbjahr bewusst auf das Ramadanfest gelegt."
+        ]
+      }
     }
   },
   "revisions": {
