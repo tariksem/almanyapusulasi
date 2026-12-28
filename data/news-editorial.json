@@ -2808,6 +2808,29 @@
           }
         ]
       }
+    },
+    "lubeck-yilbasi-badem-ezmesi-2026-12-28": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "source": "https://apnews.com/article/germany-new-year-marzipan-pigs-luebeck-8528191ce2dbfc27fbb35d2d66e31cc3",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "verifiedOn": "2026-12-28",
+      "priority": 6,
+      "editorialV4EnrichedOn": "2026-12-28",
+      "sourceReview": {
+        "sourceUrl": "https://apnews.com/article/germany-new-year-marzipan-pigs-luebeck-8528191ce2dbfc27fbb35d2d66e31cc3",
+        "publisher": "Associated Press",
+        "publisherUrl": "https://www.ap.org/about/",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2026-12-28",
+        "risk": "standard",
+        "notes": "Read Stefanie Dazio and Pietro De Cristofaro’s AP report from Lübeck. AP’s article:published_time and datePublished both specify 28 December 2026 at 05:00:06 UTC for this page. The wire search index also shows a 27 December dispatch. The report describes the New Year gift and the idiom, Kisner’s hand-shaped clover and Niederegger’s 14-piece mold. Kathrin Gaebel explains the smile. AP’s factory photographs are from November. The illustration here is a separate 2013 example, not a product attributed to either workshop.",
+        "supportingSources": []
+      }
     }
   }
 }
