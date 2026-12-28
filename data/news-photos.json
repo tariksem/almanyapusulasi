@@ -2494,6 +2494,21 @@
       "image": "/assets/news/photos/oberstdorf-kvandal-dort-tepe-2026-12-28.jpg",
       "licenseVerifiedOn": "2026-12-28",
       "archiveYear": 2026
+    },
+    "lufthansa-havana-hava-sahasi-2026-12-28": {
+      "file": "Lufthansa Boeing 747-8 (D-ABYA) at Frankfurt Airport.jpg",
+      "author": "tjdarmstadt",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Lufthansa_Boeing_747-8_(D-ABYA)_at_Frankfurt_Airport.jpg",
+      "alt": "Frankfurt’ta iniş takımları açık bir Lufthansa Boeing 747-8 uçağı havada. Arşiv fotoğrafı, 24 Nisan 2017.",
+      "altI18n": {
+        "de": "Eine Boeing 747-8 der Lufthansa mit ausgefahrenem Fahrwerk im Flug in Frankfurt. Archivfoto vom 24. April 2017.",
+        "en": "A Lufthansa Boeing 747-8 in flight with its landing gear down at Frankfurt. Archive photo from 24 April 2017."
+      },
+      "image": "/assets/news/photos/lufthansa-havana-hava-sahasi-2026-12-28.jpg",
+      "licenseVerifiedOn": "2026-12-28",
+      "archiveYear": 2017
     }
   }
 }
