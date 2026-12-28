@@ -2684,6 +2684,37 @@
           }
         ]
       }
+    },
+    "turkiye-ara-tatil-tekin-2026-12-28": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://basinmus.meb.gov.tr/www/bakan-tekin-ulke-tv039de-egitim-gundemine-dair-sorulari-yanitladi/icerik/190/tr",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "verifiedOn": "2026-12-28",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-28",
+      "sourceReview": {
+        "sourceUrl": "https://basinmus.meb.gov.tr/www/bakan-tekin-ulke-tv039de-egitim-gundemine-dair-sorulari-yanitladi/icerik/190/tr",
+        "publisher": "Millî Eğitim Bakanlığı",
+        "publisherUrl": "https://www.meb.gov.tr/iletisim/",
+        "kind": "official",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-28",
+        "risk": "standard",
+        "notes": "The ministry press office published its account of Genç Vizyon on 28 December at 09:46, updated at 09:55. Tekin confirmed the announced calendar and ruled out abolishing midterm breaks for now. He linked the second break to Eid. No permanent commitment or change of law is inferred. Dates concern schools in Türkiye. The archival podium image predates the interview.",
+        "supportingSources": [
+          {
+            "url": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-takvimi-aciklandi/haber/41057/tr",
+            "publisher": "Millî Eğitim Bakanlığı",
+            "kind": "official",
+            "verifiedOn": "2026-12-28",
+            "supports": "The ministry calendar of 13 June 2026 lists the first term ending 22 January, winter holiday 25 January–5 February, return 8 February and midterm break 8–12 March 2027."
+          }
+        ]
+      }
     }
   }
 }
