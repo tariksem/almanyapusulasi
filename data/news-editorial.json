@@ -2615,6 +2615,44 @@
           }
         ]
       }
+    },
+    "deutsche-bahn-2027-ray-calismalari-2026-12-28": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.onvista.de/news/2026/12-28-bahn-schwoert-auf-harte-zeiten-ein-zwei-jahre-geduldsprobe-0-10-26597406",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "verifiedOn": "2026-12-28",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2026-12-28",
+      "sourceReview": {
+        "sourceUrl": "https://www.onvista.de/news/2026/12-28-bahn-schwoert-auf-harte-zeiten-ein-zwei-jahre-geduldsprobe-0-10-26597406",
+        "publisher": "onvista (dpa-AFX)",
+        "publisherUrl": "https://www.onvista.de/impressum",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-28",
+        "risk": "standard",
+        "notes": "Checked the onvista imprint and its 28 December 2026 05:21 dpa-AFX dispatch reporting Nagl’s interview with dpa. The minimum of 28,000 sites and two-year outlook are attributed projections, not confirmed closures. The n-tv account names Philipp Nagl but draws on the same remarks. DB’s own releases independently confirm the routes and diversion, not the nationwide estimate. The August 2008 track work is illustrative.",
+        "supportingSources": [
+          {
+            "url": "https://www1.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/BMV-und-DB-InfraGO-entwickeln-Strategie-der-Korridorsanierungen-umfassend-weiter-14064596",
+            "publisher": "Deutsche Bahn",
+            "kind": "primary",
+            "verifiedOn": "2026-12-28",
+            "supports": "The 9 October 2026 DB corridor table lists Rosenheim–Salzburg and Fulda–Hanau for 2027 alongside ongoing work on Lehrte–Berlin."
+          },
+          {
+            "url": "https://www1.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Hannover-Berlin-Verbesserungen-beim-Verkehrskonzept-ab-Mitte-Dezember--14097488",
+            "publisher": "Deutsche Bahn",
+            "kind": "primary",
+            "verifiedOn": "2026-12-28",
+            "supports": "The 20 November 2026 timetable release specifies the diversion via Braunschweig and Magdeburg and about 80 extra minutes between Hannover and Berlin from the December timetable change."
+          }
+        ]
+      }
     }
   }
 }
