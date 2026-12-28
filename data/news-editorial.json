@@ -2777,6 +2777,37 @@
           }
         ]
       }
+    },
+    "lufthansa-havana-hava-sahasi-2026-12-28": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.reuters.com/world/lufthansa-group-suspends-havana-overflights-after-us-strikes-2026-12-28/",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "verifiedOn": "2026-12-28",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-28",
+      "sourceReview": {
+        "sourceUrl": "https://www.reuters.com/world/lufthansa-group-suspends-havana-overflights-after-us-strikes-2026-12-28/",
+        "publisher": "Reuters",
+        "publisherUrl": "https://reutersagency.com/about/",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-28",
+        "risk": "standard",
+        "notes": "Thomas Seythal’s 28 December Berlin report for Reuters cites the group’s emailed statement on avoiding Havana airspace for at least 24 hours and the absence of scheduled direct Havana services. Checked the Reuters agency profile. Coverage is confined to the airline’s operational decision. No assessment of combat, airspace law, flight safety or future cancellations. The 2017 Frankfurt aircraft photograph is illustrative.",
+        "supportingSources": [
+          {
+            "url": "https://www.airliners.de/lufthansa-group-ueberflug-luftraum-havanna-us-angriff-kuba-vorsorglich/92497",
+            "publisher": "airliners.de",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-28",
+            "supports": "The 28 December 11:43 article separately cites a Lufthansa Group spokesperson speaking to Funke. It confirms the duration, no direct Cuba services and no Caribbean cancellations at the time of the statement, with the schedule under ongoing review."
+          }
+        ]
+      }
     }
   }
 }

@@ -8271,6 +8271,55 @@
           "The women head to Garmisch-Partenkirchen on 31 December, then to Innsbruck on 2 January and Bischofshofen on 5 January. The jumper with the most points across all four events takes home the Golden Eagle."
         ]
       }
+    },
+    "lufthansa-havana-hava-sahasi-2026-12-28": {
+      "format": "report",
+      "published": "2026-12-28",
+      "source": "https://www.reuters.com/world/lufthansa-group-suspends-havana-overflights-after-us-strikes-2026-12-28/",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "sourceName": "Reuters",
+      "additionalSources": [
+        {
+          "name": "airliners.de",
+          "url": "https://www.airliners.de/lufthansa-group-ueberflug-luftraum-havanna-us-angriff-kuba-vorsorglich/92497",
+          "date": "2026-12-28"
+        }
+      ],
+      "tr": {
+        "title": "Lufthansa Grubu en az 24 saat Havana üzerinden uçmayacak",
+        "description": "Lufthansa Grubu, Havana hava sahasından geçen uçuşların rotasını değiştirdi. Şirket, açıklama sırasında Karayip seferlerinde henüz iptal olmadığını bildirdi.",
+        "category": "Gündem ve siyaset",
+        "heading": "Karar hangi uçuşları etkiliyor?",
+        "paragraphs": [
+          "Lufthansa Grubu, ABD’nin Küba’ya yönelik saldırı açıklamasının ardından 28 Aralık Pazartesi günü bir önlem duyurdu. Gruba bağlı hava yolları en az 24 saat boyunca Havana hava sahasını kullanmayacak.",
+          "Grubun mevcut tarifesinde Havana’ya doğrudan sefer bulunmuyor. Karar, başka bir yere giderken rotası bu hava sahasından geçen uçakları ilgilendiriyor.",
+          "Şirketin Funke medya grubuna konuşan sözcüsü, o ana kadar Karayipler’e hiçbir seferin iptal edilmediğini söyledi. Grup, gelişmelerin uçuş programına etkisini izlemeyi sürdürecek."
+        ]
+      },
+      "de": {
+        "title": "Lufthansa Group meidet Havannas Luftraum für mindestens 24 Stunden",
+        "description": "Die Fluggesellschaften der Lufthansa Group ändern ihre Routen über der Karibik. Zum Zeitpunkt der Mitteilung war laut Konzern noch kein Karibikflug gestrichen worden.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Welche Flüge sind betroffen?",
+        "paragraphs": [
+          "Nachdem die USA einen Angriff auf Kuba gemeldet hatten, kündigte die Lufthansa Group am Montag, dem 28. Dezember, eine Vorsichtsmaßnahme an. Ihre Fluggesellschaften meiden den Luftraum von Havanna für mindestens 24 Stunden.",
+          "Im aktuellen Flugplan des Konzerns gibt es keine Direktverbindung nach Havanna. Die Entscheidung betrifft Maschinen, die auf dem Weg zu einem anderen Ziel diesen Luftraum durchqueren würden.",
+          "Eine Konzernsprecherin sagte der Funke Mediengruppe, bis dahin sei kein Flug in die Karibik ausgefallen. Der Konzern will fortlaufend prüfen, wie sich die Lage auf den Flugplan auswirkt."
+        ]
+      },
+      "en": {
+        "title": "Lufthansa Group to avoid Havana airspace for at least 24 hours",
+        "description": "Lufthansa Group airlines are rerouting flights that would normally cross Havana airspace. The group said it had cancelled no Caribbean flights as of its announcement.",
+        "category": "Current affairs and politics",
+        "heading": "Which flights does the decision affect?",
+        "paragraphs": [
+          "After the US announced strikes on Cuba, Lufthansa Group announced a precautionary measure on Monday, 28 December. Its airlines will avoid Havana airspace for at least 24 hours.",
+          "The group has no direct flights to Havana on its current timetable. The decision affects aircraft that would normally cross that airspace on the way to other destinations.",
+          "A spokesperson told the Funke media group that the airlines had not cancelled any Caribbean flights at that point. The group will continue to assess the impact on its schedule."
+        ]
+      }
     }
   },
   "revisions": {
