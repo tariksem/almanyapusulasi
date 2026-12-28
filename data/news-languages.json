@@ -8216,6 +8216,61 @@
           "The rankings reflect Sunday’s estimates of ticket revenue at US and Canadian cinemas from December 25 to 27. A ranking by the number of tickets sold could look different."
         ]
       }
+    },
+    "oberstdorf-kvandal-dort-tepe-2026-12-28": {
+      "format": "report",
+      "published": "2026-12-28",
+      "source": "https://www.fis-ski.com/ski-jumping/news/2026-27/perfect-start-for-kvandal-with-oberstdorf-victory-in-historic-women-s-four-hills-tournament",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "sourceName": "FIS",
+      "additionalSources": [
+        {
+          "name": "SPORT1",
+          "url": "https://www.sport1.de/news/wintersport/skispringen/2026/12/kvandal-gewinnt-tournee-premiere-freitag-fuenfte",
+          "date": "2026-12-28"
+        }
+      ],
+      "tr": {
+        "title": "Dört Tepe’de kadınların ilk etabını Kvandal kazandı",
+        "description": "Oberstdorf’ta ilk atlayıştan sonra Nika Prevc’in 12 puan önünde olan Eirin Maria Kvandal, yarışı 3,6 puan farkla kazandı. Almanya’dan Selina Freitag beşinci oldu.",
+        "category": "Spor Arenası",
+        "heading": "İlk atlayışta 134 metre",
+        "paragraphs": [
+          "Kayakla atlamada kadınlar bu kış ilk kez Dört Tepe Turnuvası’nın dört etabında da yarışıyor. 28 Aralık’ta Oberstdorf’ta yapılan açılışta Norveçli Eirin Maria Kvandal, 134 metrelik ilk atlayışıyla liderliği aldı. En yakın rakibi Japon Nozomi Maruyama 5,3 puan gerideydi.",
+          "İkinci turda Sloven Nika Prevc 128,5 metreye atladı ve 149,5 puan topladı. Kvandal rüzgâr altında 131,5 metreye ulaştı. Bu atlayıştan aldığı 141,1 puanla toplamını 294,8’e çıkardı. Prevc ikinci, Maruyama üçüncü oldu.",
+          "Yağmur altında 127 ve 123,5 metrelik iki atlayış yapan Selina Freitag, Alman sporcular arasında en iyi dereceyi elde etti.",
+          "Turnuvada elemeyi geçen 30 sporcu ilk turda ikişer ikişer eşleşiyor. 15 eşleşmenin galipleriyle birlikte kaybedenler arasında en yüksek puanı alan beş sporcu da finale kalıyor.",
+          "Kadınların ikinci durağı 31 Aralık’ta Garmisch-Partenkirchen. Ardından 2 Ocak’ta Innsbruck ve 5 Ocak’ta Bischofshofen yarışları var. Altın Kartal’ı dört etapta en yüksek toplam puana ulaşan sporcu kazanacak."
+        ]
+      },
+      "de": {
+        "title": "Kvandal gewinnt das erste Tourneespringen der Frauen",
+        "description": "Zwölf Punkte lag Eirin Maria Kvandal in Oberstdorf nach dem ersten Durchgang vor Nika Prevc. Am Ende blieben 3,6 Punkte Vorsprung. Selina Freitag wurde als beste Deutsche Fünfte.",
+        "category": "Sportarena",
+        "heading": "Mit 134 Metern an die Spitze",
+        "paragraphs": [
+          "Zum ersten Mal springen die Frauen in diesem Winter auf allen vier Stationen der Vierschanzentournee um den Goldenen Adler. Beim Auftakt am 28. Dezember in Oberstdorf setzte sich die Norwegerin Eirin Maria Kvandal mit 134 Metern an die Spitze. Die Japanerin Nozomi Maruyama folgte mit 5,3 Punkten Rückstand.",
+          "Im Finale holte die Slowenin Nika Prevc mit einem Sprung auf 128,5 Meter und 149,5 Punkten kräftig auf. Kvandal kam bei schwierigen Windverhältnissen auf 131,5 Meter. Die 141,1 Punkte für diesen Versuch reichten für den Sieg mit insgesamt 294,8 Punkten. Prevc zog noch an Maruyama vorbei auf Platz zwei.",
+          "Im Oberstdorfer Regen landete Selina Freitag bei 127 und 123,5 Metern. Mit Platz fünf führte sie das deutsche Team an.",
+          "Die 30 Springerinnen aus der Qualifikation treten im ersten Durchgang in direkten Duellen gegeneinander an. Neben den 15 Siegerinnen kommen auch die fünf punktbesten Verliererinnen ins Finale.",
+          "An Silvester geht es in Garmisch-Partenkirchen weiter. Nach Innsbruck am 2. Januar fällt die Entscheidung am 5. Januar in Bischofshofen. Für den Goldenen Adler zählen die Punkte aus allen vier Wettbewerben."
+        ]
+      },
+      "en": {
+        "title": "Kvandal wins the first women’s Four Hills event in Oberstdorf",
+        "description": "Eirin Maria Kvandal led Nika Prevc by 12 points after the first round and held on to win by 3.6. Selina Freitag was the top German finisher in fifth.",
+        "category": "Sports Arena",
+        "heading": "A 134-metre jump puts Kvandal in front",
+        "paragraphs": [
+          "Women are competing at all four stops of the Four Hills Tournament for the first time this winter. Norway’s Eirin Maria Kvandal opened with a 134-metre jump in Oberstdorf on 28 December. Her closest challenger at that stage was Japan’s Nozomi Maruyama, 5.3 points behind.",
+          "Slovenia’s Nika Prevc closed the gap with a 128.5-metre jump worth 149.5 points in the final round. Kvandal reached 131.5 metres in tricky winds, earning 141.1 points to take her total to 294.8. Prevc overtook Maruyama to finish second.",
+          "In the rain in Oberstdorf, Selina Freitag jumped 127 and 123.5 metres to lead the German team in fifth place.",
+          "The 30 qualifiers face off in pairs in the first round. The 15 winners and the five highest scorers among those who lose their duels advance to the final round.",
+          "The women head to Garmisch-Partenkirchen on 31 December, then to Innsbruck on 2 January and Bischofshofen on 5 January. The jumper with the most points across all four events takes home the Golden Eagle."
+        ]
+      }
     }
   },
   "revisions": {
