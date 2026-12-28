@@ -2715,6 +2715,37 @@
           }
         ]
       }
+    },
+    "avengers-doomsday-jumanji-gise-2026-12-27": {
+      "state": "published",
+      "category": "Müzik ve kültür",
+      "topic": "culture",
+      "source": "https://www.afp.com/en/avengers-doomsday-pummels-competition-n-america-box-office",
+      "sourceDate": "2026-12-27",
+      "reviewBy": "2027-01-04",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-28",
+      "priority": 7,
+      "editorialV4EnrichedOn": "2026-12-28",
+      "sourceReview": {
+        "sourceUrl": "https://www.afp.com/en/avengers-doomsday-pummels-competition-n-america-box-office",
+        "publisher": "AFP",
+        "publisherUrl": "https://www.afp.com/en/about-us",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-28",
+        "risk": "standard",
+        "notes": "AFP's 27 December 20:21 arts dispatch and agency profile checked. AFP identifies Downey as the former Iron Man now playing Doctor Doom, names the returning Jumanji actors and reports the opening order. AP independently lists the same five films in order and identifies the market and estimate period. Rankings refer to weekend ticket revenue, not attendance or worldwide results. Comic-Con photo illustrates Downey's earlier role.",
+        "supportingSources": [
+          {
+            "url": "https://apnews.com/article/avengers-doomsday-box-office-7b9788518b04a9642e8fc959bfa364e9",
+            "publisher": "Associated Press",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-28",
+            "supports": "Lindsey Bahr, 27 December 2026. The Rentrak list covers Friday through Sunday in the US and Canada. It confirms the top five, the second weekend for Avengers, the Jumanji opening and the returning cast."
+          }
+        ]
+      }
     }
   }
 }
