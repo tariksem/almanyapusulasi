@@ -8320,6 +8320,49 @@
           "A spokesperson told the Funke media group that the airlines had not cancelled any Caribbean flights at that point. The group will continue to assess the impact on its schedule."
         ]
       }
+    },
+    "lubeck-yilbasi-badem-ezmesi-2026-12-28": {
+      "format": "report",
+      "published": "2026-12-28",
+      "source": "https://apnews.com/article/germany-new-year-marzipan-pigs-luebeck-8528191ce2dbfc27fbb35d2d66e31cc3",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "sourceName": "Associated Press",
+      "additionalSources": [],
+      "tr": {
+        "title": "Almanya’da yılbaşı hediyesi neden bir domuzcuk?",
+        "description": "Lübeck’te bir fabrikada çalışanlar, badem ezmesinden yapılan domuzcukların her birine elle gülümseme konduruyor.",
+        "category": "Kahve Molası",
+        "heading": "Biraz daha şans için başına bir de yonca",
+        "paragraphs": [
+          "Almancada “Schwein gehabt!” sözü “Şansın yaver gitti!” anlamına geliyor. Yılbaşına doğru pastane vitrinlerinde şansın simgesi olan minik domuzcuklar beliriyor. Almanya’da insanlar yeni yılda şans getirsin diye birbirlerine badem ezmesinden yapılmış bu figürleri hediye ediyor.",
+          "Associated Press muhabirleri Lübeck’te bu hediyelerin nasıl yapıldığını izledi. Lübecker Marzipanspeicher’de pastacı Galina Kisner pembe badem ezmesini eliyle şekillendiriyor. Kıvrık kuyruğu ve burnu ekledikten sonra domuzcuğun başına dört yapraklı bir yonca yerleştiriyor.",
+          "Niederegger fabrikasında ise döner kalıbın her turunda 14 domuzcuk birden çıkıyor. Gülümseme sonradan geliyor. Çalışanlar her birinin ağzını hafifçe aralıyor, ardından gözlerini çikolatayla çiziyor."
+        ]
+      },
+      "de": {
+        "title": "Warum zu Silvester kleine Schweine aus Marzipan verschenkt werden",
+        "description": "In einer Lübecker Fabrik kommen mit jeder Drehung 14 Glücksschweine aus der Form. Ihr Lächeln bekommen sie einzeln von Hand.",
+        "category": "Kaffeepause",
+        "heading": "Ein Kleeblatt obendrauf für die Extraportion Glück",
+        "paragraphs": [
+          "„Schwein gehabt!“ sagt man, wenn jemand Glück hatte. Zum Jahreswechsel lässt sich dieser Wunsch in Deutschland auch verschenken. Dann stehen in den Schaufenstern der Konditoreien kleine Schweinchen aus Marzipan, die Freunden und Verwandten Glück fürs neue Jahr bringen sollen.",
+          "Die Nachrichtenagentur Associated Press hat in Lübeck zugesehen, wie die Glücksbringer entstehen. Im Lübecker Marzipanspeicher formt Konditorin Galina Kisner die Schweinchen aus rosa Marzipan von Hand. Nach Ringelschwanz und Schnauze setzt sie jedem noch ein vierblättriges Kleeblatt auf den Kopf.",
+          "Bei Niederegger fallen mit jeder Umdrehung gleich 14 Schweinchen aus der Form. Das Lächeln kommt erst danach. Die Beschäftigten öffnen jedem Schweinchen ein wenig das Maul. Zum Schluss malen sie die Augen mit Schokoladenmasse auf."
+        ]
+      },
+      "en": {
+        "title": "Why Germans give each other marzipan pigs for New Year",
+        "description": "A rotating mould turns out 14 lucky pigs at a time in a Lübeck factory. Each one gets its smile by hand.",
+        "category": "Coffee Break",
+        "heading": "A four-leaf clover on top for extra luck",
+        "paragraphs": [
+          "The German expression “Schwein gehabt!” means “You got lucky!” Around New Year, a sweet version of that wish appears in confectioners’ windows across Germany. Friends and relatives give each other little marzipan pigs for good luck in the year ahead.",
+          "Associated Press reporters watched the figures take shape in Lübeck. At Lübecker Marzipanspeicher, pastry chef Galina Kisner sculpts each pig by hand from pink marzipan. Once the curly tail and snout are in place, she tops its head with a four-leaf clover.",
+          "At the Niederegger factory, a rotating mould releases 14 pigs with each turn. The smiles come later. Workers gently part the mouth of each pig to give it a grin. The final touch is a pair of eyes drawn in chocolate."
+        ]
+      }
     }
   },
   "revisions": {
