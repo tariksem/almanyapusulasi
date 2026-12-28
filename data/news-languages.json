@@ -7957,6 +7957,55 @@
           "As of the local newsroom’s 7:05 pm update, Deutsche Bahn had yet to announce a reopening time. Passengers planning to use the RB 25 should check their connection just before leaving."
         ]
       }
+    },
+    "uskup-noel-baba-kosusu-2026-12-27": {
+      "format": "report",
+      "published": "2026-12-28",
+      "source": "https://www.aydinlik.com.tr/fotogaleri/uskupte-12-noel-baba-kosusu-duzenlendi-605620",
+      "sourceDate": "2026-12-27",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "sourceName": "Aydınlık",
+      "additionalSources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reutersconnect.com/item/people-dressed-as-santa-claus-run-during-the-annual-santa-race-in-skopje/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkJHUEFDT0NYRw",
+          "date": "2026-12-27"
+        }
+      ],
+      "tr": {
+        "title": "Üsküp’te yüzlerce Noel Baba koşuya çıktı",
+        "description": "Kuzey Makedonya’nın başkentinde kırmızı kostümlü koşucular sokakları doldurdu. İçlerinden biri başlangıç kemerinin altından zıplayarak geçti.",
+        "category": "Kahve Molası",
+        "heading": "Kırmızı şapkalar, beyaz sakallar ve spor ayakkabıları",
+        "paragraphs": [
+          "Üsküp’te 27 Aralık Pazar günü düzenlenen Noel Baba Koşusu’nda bir katılımcı kolunu havaya kaldırıp sıçradı. Fotoğrafçı tam o anda deklanşöre bastı. Koşucunun iki ayağı da yerden kesilmişti.",
+          "Aydınlık’ın fotoğraf serisinde koşu öncesi kalabalığın içinden bir başka kare de var. Bir katılımcı çocuğunu omuzlarına almış, etrafını kırmızı kostümlü Noel Babalar sarmış.",
+          "Bu yıl 12’ncisi düzenlenen koşuya, aralarında bölgedeki diğer ülkelerden gelenlerin de bulunduğu yüzlerce kişi katıldı. Reuters foto muhabiri Ognen Teofilovski de Üsküp sokaklarında koşan Noel Babaları görüntüledi."
+        ]
+      },
+      "en": {
+        "title": "Hundreds of Santas take to the streets of Skopje",
+        "description": "Red suits filled the streets of North Macedonia’s capital on Sunday. One runner jumped into the air under the starting arch.",
+        "category": "Coffee Break",
+        "heading": "Red hats, white beards and running shoes",
+        "paragraphs": [
+          "One runner at Skopje’s Santa race on Sunday, 27 December, raised an arm and leapt under the arch. A photographer caught the moment with both of the runner’s feet off the ground.",
+          "Another picture in Aydınlık’s gallery shows the crowd gathering before the run. A child sits on a participant’s shoulders, looking out over a sea of red costumes.",
+          "Hundreds took part in the 12th edition, including visitors from other countries in the region. Reuters photographer Ognen Teofilovski also captured the Santas running through Skopje."
+        ]
+      },
+      "de": {
+        "title": "Hunderte Weihnachtsmänner laufen durch Skopje",
+        "description": "Am Sonntag zogen Läufer in roten Kostümen durch Nordmazedoniens Hauptstadt. Einer sprang unter dem Startbogen in die Luft.",
+        "category": "Kaffeepause",
+        "heading": "Rote Mützen, weiße Bärte und Laufschuhe",
+        "paragraphs": [
+          "Beim Weihnachtsmannlauf in Skopje am Sonntag, dem 27. Dezember, riss ein Teilnehmer unter dem Startbogen einen Arm hoch und sprang. Auf dem Foto schwebt er mit beiden Füßen über dem Pflaster.",
+          "Ein anderes Bild aus der Fotostrecke von Aydınlık zeigt das Gedränge vor dem Start. Mitten zwischen den rot gekleideten Weihnachtsmännern trägt ein Teilnehmer sein Kind auf den Schultern.",
+          "Zum zwölften Mal fand der Lauf in Skopje statt. Unter den Hunderten Teilnehmern waren auch Gäste aus anderen Ländern der Region. Reuters-Fotograf Ognen Teofilovski hielt fest, wie die Weihnachtsmänner durch die Straßen der Stadt liefen."
+        ]
+      }
     }
   },
   "revisions": {
