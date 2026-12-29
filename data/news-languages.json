@@ -8542,6 +8542,62 @@
           "Baykuş night buses will leave Konak Bahribaba every 30 minutes from midnight to 06:00 for Gaziemir, Çiğli, Bornova, Buca and Narlıdere. All times are local to Türkiye."
         ]
       }
+    },
+    "istanbul-judas-priest-manowar-2026-12-29": {
+      "format": "report",
+      "published": "2026-12-29",
+      "source": "https://mobile.aa.com.tr/tr/kultur/dunya-sahnelerinin-unlu-isimleri-2027de-muzikseverlerle-bulusacak/4174263",
+      "sourceDate": "2026-12-29",
+      "reviewBy": "2027-01-05",
+      "legalStatus": "reported_event",
+      "sourceName": "Anadolu Ajansı",
+      "additionalSources": [
+        {
+          "name": "Biletix",
+          "url": "https://www.biletix.com/performance/6EP05/001/ISTANBUL/tr",
+          "date": "2026-12-29",
+          "dateType": "checked"
+        },
+        {
+          "name": "KüçükÇiftlik Park",
+          "url": "https://kucukciftlikpark.com/event/manowar-31-temmuz-2026/",
+          "date": "2026-12-29",
+          "dateType": "checked"
+        }
+      ],
+      "tr": {
+        "title": "İstanbul’da iki cumartesi, iki metal devi: Judas Priest ve Manowar",
+        "description": "Judas Priest 17 Temmuz 2027’de, Manowar ise iki hafta sonra, 31 Temmuz’da İstanbul’da sahneye çıkacak. İki konserin adresi de KüçükÇiftlik Park.",
+        "category": "Müzik ve kültür",
+        "heading": "Manowar, Kings of Metal albümünün tamamını çalacak",
+        "paragraphs": [
+          "İstanbul’da temmuzun son üç cumartesisinden ikisi metal dinleyicilerine ayrıldı. Anadolu Ajansı’nın 29 Aralık’ta yayımladığı 2027 konser takviminde iki grup da aynı açık hava sahnesinde yer alıyor.",
+          "Önce 1969’da İngiltere’nin Birmingham kentinde kurulan Judas Priest sahneye çıkacak. Grubun sesine imzasını atan iki unsur, Rob Halford’un vokali ve birbirine eşlik eden iki gitar.",
+          "Ayın son cumartesi günü ise sahne Manowar’ın. KüçükÇiftlik Park’ın duyurusuna göre grup, Kings of Metal’in tüm parçalarının yanı sıra başka şarkılarını da seslendirecek."
+        ]
+      },
+      "de": {
+        "title": "Zwei Samstage in Istanbul mit Judas Priest und Manowar",
+        "description": "Judas Priest spielen am 17. Juli 2027 in Istanbul, Manowar folgen zwei Wochen später am 31. Juli. Beide Konzerte finden im KüçükÇiftlik Park statt.",
+        "category": "Musik und Kultur",
+        "heading": "Manowar spielen das komplette Album Kings of Metal",
+        "paragraphs": [
+          "An zwei der letzten drei Samstage im Juli steht in Istanbul Metal auf dem Programm. Der Konzertkalender für 2027, den die Nachrichtenagentur Anadolu am 29. Dezember veröffentlicht hat, führt beide Bands auf derselben Freilichtbühne auf.",
+          "Den Anfang machen Judas Priest. Die Band wurde 1969 im englischen Birmingham gegründet. Rob Halfords Stimme und das Zusammenspiel der beiden Gitarren prägen ihren Sound.",
+          "Am letzten Samstag des Monats übernehmen Manowar die Bühne. Laut KüçükÇiftlik Park stehen neben sämtlichen Stücken von Kings of Metal auch weitere Songs der Band auf dem Programm."
+        ]
+      },
+      "en": {
+        "title": "Two Saturdays in Istanbul with Judas Priest and Manowar",
+        "description": "Judas Priest will play Istanbul on July 17, 2027, followed by Manowar two weeks later on July 31. Both shows are at KüçükÇiftlik Park.",
+        "category": "Music and culture",
+        "heading": "Manowar will play Kings of Metal in full",
+        "paragraphs": [
+          "Metal fans have two of the last three Saturdays in July to choose from in Istanbul. The 2027 concert calendar published by Anadolu Agency on December 29 lists both bands on the same outdoor stage.",
+          "Judas Priest will take the stage first. Formed in Birmingham, England, in 1969, the band built its distinctive sound around Rob Halford’s voice and the interplay of two guitars.",
+          "Manowar take over on the last Saturday of the month. According to KüçükÇiftlik Park, the band will perform other songs alongside every track on Kings of Metal."
+        ]
+      }
     }
   },
   "revisions": {

@@ -2931,6 +2931,44 @@
         "notes": "İzmir's municipal newsroom published its own transport plan on 29 December 2026 without an individual byline. The city contact page identifies the issuer. The operator sections specify the hourly ferry departures in each direction, two extra İZBAN trains at 02:30, the changing metro and tram intervals and five Baykuş routes from Konak. These are planned local times for 31 December into 1 January, not observed departures. The tram photograph shows the Konak line in February 2019.",
         "supportingSources": []
       }
+    },
+    "istanbul-judas-priest-manowar-2026-12-29": {
+      "state": "published",
+      "category": "Müzik ve kültür",
+      "topic": "culture",
+      "source": "https://mobile.aa.com.tr/tr/kultur/dunya-sahnelerinin-unlu-isimleri-2027de-muzikseverlerle-bulusacak/4174263",
+      "sourceDate": "2026-12-29",
+      "reviewBy": "2027-01-05",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-29",
+      "priority": 6,
+      "editorialV4EnrichedOn": "2026-12-29",
+      "sourceReview": {
+        "sourceUrl": "https://mobile.aa.com.tr/tr/kultur/dunya-sahnelerinin-unlu-isimleri-2027de-muzikseverlerle-bulusacak/4174263",
+        "publisher": "Anadolu Ajansı",
+        "publisherUrl": "https://www.aa.com.tr/tr/p/kunye",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-29",
+        "risk": "standard",
+        "notes": "Şeyma Çelik’s 29 December 2026 Anadolu Ajansı calendar places both bands at the same Istanbul venue two Saturdays apart in July 2027. The agency masthead identifies the publisher. Separate ticketing and venue listings corroborate the dates. These are scheduled performances, not new bookings announced today. The 2022 Hellfest photo is archival.",
+        "supportingSources": [
+          {
+            "url": "https://www.biletix.com/performance/6EP05/001/ISTANBUL/tr",
+            "publisher": "Biletix",
+            "kind": "primary",
+            "verifiedOn": "2026-12-29",
+            "supports": "Event listing identifies Judas Priest, Rob Halford and the twin guitars, the Birmingham origin in 1969 and the July 17, 2027 Saturday concert at KüçükÇiftlik Park."
+          },
+          {
+            "url": "https://kucukciftlikpark.com/event/manowar-31-temmuz-2026/",
+            "publisher": "KüçükÇiftlik Park",
+            "kind": "primary",
+            "verifiedOn": "2026-12-29",
+            "supports": "The venue lists Saturday 31 July 2027 in both the calendar and event text despite the 2026 URL suffix. It announces the entire Kings of Metal album alongside other songs."
+          }
+        ]
+      }
     }
   }
 }
