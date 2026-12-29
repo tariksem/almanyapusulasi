@@ -2969,6 +2969,37 @@
           }
         ]
       }
+    },
+    "oberstdorf-lindvik-dort-tepe-2026-12-29": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "source": "https://berkutschi.com/de/front/news/12568-lindvik-gewinnt-tournee-auftakt-in-oberstdorf-prevc-zweiter-embacher-dritter-geiger-bester-deutscher",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-05",
+      "verifiedOn": "2026-12-29",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-29",
+      "sourceReview": {
+        "sourceUrl": "https://berkutschi.com/de/front/news/12568-lindvik-gewinnt-tournee-auftakt-in-oberstdorf-prevc-zweiter-embacher-dritter-geiger-bester-deutscher",
+        "publisher": "Berkutschi",
+        "publisherUrl": "https://berkutschi.com/de/front/contact",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-29",
+        "risk": "standard",
+        "notes": "Horst Nilgen’s 29 December 19:17 report for specialist ski jumping outlet Berkutschi (Nilgen Multimedia contact verified) gives distances for both leaders, the 1.1-point first-round margin, final points and Geiger’s six-place climb. The 12.8-point increase is the difference between the two margins. This is the men's opening event only. The licensed November image shows the run-out in Lillehammer.",
+        "supportingSources": [
+          {
+            "url": "https://www.weekend.at/sport/skispringen-oberstdorf-vierschanzentournee-ergebnis",
+            "publisher": "Weekend",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-29",
+            "supports": "Marcel Toifl’s separate 29 December report at 18:53 confirms Oberstdorf, the three podium scores and the gap of 13.9 points between Lindvik and Prevc."
+          }
+        ]
+      }
     }
   }
 }
