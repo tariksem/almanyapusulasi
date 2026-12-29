@@ -2908,6 +2908,29 @@
           }
         ]
       }
+    },
+    "izmir-yilbasi-gecesi-tramvay-vapur-2026-12-29": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.izmir.bel.tr/tr/Haberler/izmir-de-yilbasi-gecesi-toplu-ulasima-ek-sefer-duzenlemesi/60131/156",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "verifiedOn": "2026-12-29",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-29",
+      "sourceReview": {
+        "sourceUrl": "https://www.izmir.bel.tr/tr/Haberler/izmir-de-yilbasi-gecesi-toplu-ulasima-ek-sefer-duzenlemesi/60131/156",
+        "publisher": "İzmir Büyükşehir Belediyesi",
+        "publisherUrl": "https://www.izmir.bel.tr/tr/Iletisim/312",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-29",
+        "risk": "standard",
+        "notes": "İzmir's municipal newsroom published its own transport plan on 29 December 2026 without an individual byline. The city contact page identifies the issuer. The operator sections specify the hourly ferry departures in each direction, two extra İZBAN trains at 02:30, the changing metro and tram intervals and five Baykuş routes from Konak. These are planned local times for 31 December into 1 January, not observed departures. The tram photograph shows the Konak line in February 2019.",
+        "supportingSources": []
+      }
     }
   }
 }
