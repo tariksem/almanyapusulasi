@@ -8447,6 +8447,56 @@
           "Trams will bypass Alexanderplatz from about 18.00 on 31 December. Extra trams will serve busy stretches of the M2 and M4 until 03.30 and the M6 until 04.00. Passengers can check the BVG FahrInfo app for route changes."
         ]
       }
+    },
+    "luz-casal-izmir-18-anos-2026-12-29": {
+      "format": "report",
+      "published": "2026-12-29",
+      "source": "https://izmir.bel.tr/tr/Haberler/turk-dinleyicilerimle-aramizda-yillardir-cok-ozel-bir-bag-var/60133/156",
+      "sourceDate": "2026-12-29",
+      "reviewBy": "2027-01-05",
+      "legalStatus": "reported_event",
+      "sourceName": "İzmir Büyükşehir Belediyesi",
+      "additionalSources": [
+        {
+          "name": "Bizİzmir",
+          "url": "https://www.bizizmir.com/tr/Etkinlikler/EtkinlikDetay/a5fa041b-a9ba-45c0-97bf-936f795a443a",
+          "date": "2026-12-29",
+          "dateType": "checked"
+        }
+      ],
+      "tr": {
+        "title": "İzmir’de 18. yıla Luz Casal’dan “18 Años”",
+        "description": "İspanyol şarkıcı Luz Casal, 28 Aralık’ta ilk kez İzmir’de sahne aldı. Ahmed Adnan Saygun Sanat Merkezi’nin 18. yılını kutladığı geceye şarkının adı da uydu. “18 Años”, İspanyolcada “18 yıl” demek.",
+        "category": "Müzik ve kültür",
+        "heading": "Finalde Yüksek Topuklar’dan iki şarkı",
+        "paragraphs": [
+          "Luz Casal, Me Voy a Permitir turnesinin İzmir durağında, Türk dinleyicileriyle yıllar içinde özel bir bağ kurduğunu anlattı. Pazartesi akşamı Büyük Salon’da hem merkezin kuruluş yıl dönümü kutlandı hem de yeni yıl karşılandı.",
+          "Casal, son albümünden şarkıların yanı sıra “She” ve “Amado Mío”yu da seslendirdi. Gecenin bir başka yorumu, sanatçı Violeta Parra’nın “Gracias a la Vida”sıydı.",
+          "Konserin son bölümünde sıra sinemaseverlerin yakından tanıdığı iki şarkıya geldi. Casal, Pedro Almodóvar’ın 1991 yapımı Yüksek Topuklar filmi için seslendirdiği “Piensa en Mí” ve “Un Año de Amor”u bu kez İzmir’de söyledi."
+        ]
+      },
+      "de": {
+        "title": "Luz Casal singt „18 Años“ zum 18. Geburtstag des Kulturzentrums in İzmir",
+        "description": "Bei ihrem ersten Konzert in İzmir sang die Spanierin Luz Casal am 28. Dezember ein Lied, dessen Titel zum Anlass passte. Das Ahmed-Adnan-Saygun-Kulturzentrum wurde 18 Jahre alt.",
+        "category": "Musik und Kultur",
+        "heading": "Zum Abschluss zwei Lieder aus Almodóvars „High Heels“",
+        "paragraphs": [
+          "Auf ihrer Tournee zum Album „Me Voy a Permitir“ machte Luz Casal am Montag in İzmir Station. Die Sängerin erzählte von der besonderen Verbindung, die über die Jahre zu ihrem Publikum in der Türkei entstanden sei. Im großen Saal feierte das Zentrum zugleich sein Jubiläum und den Jahreswechsel.",
+          "Neben Stücken aus dem neuen Album sang Casal „18 Años“ („18 Jahre“), „She“ und „Amado Mío“. Auch „Gracias a la Vida“ der chilenischen Musikerin Violeta Parra gehörte zum Programm.",
+          "Gegen Ende des Abends erklangen zwei Lieder, die Kinofans aus Pedro Almodóvars „High Heels“ kennen. Casal hatte „Piensa en Mí“ und „Un Año de Amor“ für den Film von 1991 gesungen."
+        ]
+      },
+      "en": {
+        "title": "Luz Casal sings “18 Años” as İzmir arts centre turns 18",
+        "description": "For her first concert in İzmir on December 28, Spanish singer Luz Casal had a fitting song for the Ahmed Adnan Saygun Arts Centre’s anniversary. Its title translates as “18 Years”.",
+        "category": "Music and culture",
+        "heading": "Two songs from Almodóvar’s High Heels",
+        "paragraphs": [
+          "Casal brought her Me Voy a Permitir tour to İzmir on Monday and spoke of the bond she had formed with audiences in Türkiye over the years. The concert in the main hall doubled as the centre’s 18th anniversary celebration and its New Year concert.",
+          "Alongside songs from her latest album, Casal performed “18 Años”, “She” and “Amado Mío”. She also sang her version of “Gracias a la Vida” by Chilean musician Violeta Parra.",
+          "Towards the end of the show, Casal returned to two songs familiar to cinema audiences. She sang “Piensa en Mí” and “Un Año de Amor”, both of which she performed for Pedro Almodóvar’s 1991 film High Heels."
+        ]
+      }
     }
   },
   "revisions": {

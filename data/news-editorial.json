@@ -2877,6 +2877,37 @@
         "notes": "The BVG imprint identifies Berliner Verkehrsbetriebe as the public transport operator issuing the 28 December 2026 release. The service plan specifies more than 30 lines, overnight operation, four central underground sections until 03:00 and tram frequencies until 03:30 or 04:00. The Alexanderplatz tram diversion starts around 18:00. Station access restrictions especially along the U5 depend on crowd conditions. No closure of the entire line has been announced.",
         "supportingSources": []
       }
+    },
+    "luz-casal-izmir-18-anos-2026-12-29": {
+      "state": "published",
+      "category": "Müzik ve kültür",
+      "topic": "culture",
+      "source": "https://izmir.bel.tr/tr/Haberler/turk-dinleyicilerimle-aramizda-yillardir-cok-ozel-bir-bag-var/60133/156",
+      "sourceDate": "2026-12-29",
+      "reviewBy": "2027-01-05",
+      "legalStatus": "reported_event",
+      "verifiedOn": "2026-12-29",
+      "priority": 7,
+      "editorialV4EnrichedOn": "2026-12-29",
+      "sourceReview": {
+        "sourceUrl": "https://izmir.bel.tr/tr/Haberler/turk-dinleyicilerimle-aramizda-yillardir-cok-ozel-bir-bag-var/60133/156",
+        "publisher": "İzmir Büyükşehir Belediyesi",
+        "publisherUrl": "https://izmir.bel.tr/tr/Iletisim/312",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-29",
+        "risk": "standard",
+        "notes": "The city's 29 December 2026 account of its arts centre concert identifies Casal's first appearance in İzmir, the Me Voy a Permitir tour, 18 Años, the other selections and two Tacones lejanos songs in the closing section. It reports her remarks about Turkish listeners. No individual byline shown. The municipal calendar supplies the event date, not proof of performance. The Madrid photograph is archival.",
+        "supportingSources": [
+          {
+            "url": "https://www.bizizmir.com/tr/Etkinlikler/EtkinlikDetay/a5fa041b-a9ba-45c0-97bf-936f795a443a",
+            "publisher": "Bizİzmir",
+            "kind": "primary",
+            "verifiedOn": "2026-12-29",
+            "supports": "The municipal programme lists Monday 28 December 2026 in the main hall of the Ahmed Adnan Saygun Arts Centre for its 18th anniversary and New Year. Undated listing from the same organiser."
+          }
+        ]
+      }
     }
   }
 }
