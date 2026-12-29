@@ -8405,6 +8405,48 @@
           "Routes at risk include the Cologne ring road formed by the A1, A3 and A4, and the A3 from Oberhausen via Cologne and Frankfurt to Passau. ADAC also lists the A8 from Karlsruhe via Stuttgart and Munich to Salzburg. The forecast covers both directions on these routes."
         ]
       }
+    },
+    "berlin-bvg-yilbasi-u5-2026-12-29": {
+      "format": "report",
+      "published": "2026-12-29",
+      "source": "https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/20261228-pm-silvester",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "sourceName": "Berliner Verkehrsbetriebe (BVG)",
+      "tr": {
+        "title": "Berlin’de yılbaşı gecesi metro seferleri artacak, U5’te bazı duraklar kapanabilir",
+        "description": "Berlin’de 31 Aralık gecesi 30’dan fazla hatta ek seferler, daha büyük araçlar veya daha geç son seferler planlanıyor. Tramvaylar saat 18.00 civarından itibaren Alexanderplatz’a uğramayacak.",
+        "category": "Gündem ve siyaset",
+        "heading": "U5’te Alexanderplatz ile Hauptbahnhof arasına dikkat",
+        "paragraphs": [
+          "Berlin’in toplu taşıma işletmesi BVG, yılbaşı gecesi metronun yanı sıra M kodlu otobüs ve tramvay hatlarının sabaha kadar çalışacağını açıkladı. U1, U2, U5 ve U8’in merkezden geçen kesimlerinde trenler 1 Ocak sabahı saat 03.00’e kadar normalden daha sık kalkacak.",
+          "Ancak trenler çalışırken bazı istasyonlara giriş mümkün olmayabilir. Özellikle Alexanderplatz ve Brandenburg Kapısı çevresinde yoğunluğa göre tek tek girişler ya da istasyonların tamamı geçici olarak kapatılabilir. BVG bu ihtimale özellikle U5’in Alexanderplatz ile Hauptbahnhof arasındaki kesimi için dikkat çekiyor.",
+          "Tramvaylar 31 Aralık’ta saat 18.00 civarından itibaren Alexanderplatz’ın çevresinden geçecek. Yoğun kesimlerde M2 ve M4’te saat 03.30’a, M6’da ise 04.00’e kadar ek sefer yapılacak. Güncel güzergâhlar BVG’nin FahrInfo uygulamasından takip edilebilir."
+        ]
+      },
+      "de": {
+        "title": "Berlin zu Silvester: Mehr U-Bahnen, einzelne U5-Stationen könnten schließen",
+        "description": "Die BVG plant für den 31. Dezember auf mehr als 30 Linien zusätzliche Fahrten, größere Fahrzeuge oder einen späteren Betriebsschluss. Ab etwa 18 Uhr umfahren die Straßenbahnen den Alexanderplatz.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Engpässe zwischen Alexanderplatz und Hauptbahnhof möglich",
+        "paragraphs": [
+          "In Berlin fahren die U-Bahnen und die Metrolinien in der Silvesternacht durch. Auf den Innenstadtabschnitten der U1, U2, U5 und U8 verkürzt die BVG bis 3 Uhr am Neujahrsmorgen die Abstände zwischen den Zügen.",
+          "Auch wenn die Züge fahren, kann der Zugang zum Bahnsteig vorübergehend gesperrt sein. Bei großem Andrang rund um den Alexanderplatz und das Brandenburger Tor können einzelne Eingänge oder ganze Stationen schließen. Die BVG nennt besonders den Abschnitt der U5 vom Alexanderplatz bis zum Hauptbahnhof.",
+          "Die Straßenbahnen umfahren den Alexanderplatz am 31. Dezember ab etwa 18 Uhr. Auf stark genutzten Abschnitten fahren zusätzliche Bahnen auf der M2 und M4 bis 3.30 Uhr und auf der M6 bis 4 Uhr. Änderungen zeigt die BVG in ihrer FahrInfo-App an."
+        ]
+      },
+      "en": {
+        "title": "Berlin adds New Year’s Eve trains as some U5 stations may close briefly",
+        "description": "BVG plans extra services, larger vehicles or later departures on more than 30 Berlin routes on 31 December. Trams will bypass Alexanderplatz from around 6 pm.",
+        "category": "Current affairs and politics",
+        "heading": "Access may be limited between Alexanderplatz and Hauptbahnhof",
+        "paragraphs": [
+          "Berlin’s underground and Metro routes will run all night on New Year’s Eve. BVG will run trains more frequently on the central sections of the U1, U2, U5 and U8 until 3 am on 1 January.",
+          "A running train does not guarantee access to the platform. Crowds around Alexanderplatz and the Brandenburg Gate may prompt temporary closures of individual entrances or entire stations. BVG singled out the U5 between Alexanderplatz and Hauptbahnhof.",
+          "Trams will bypass Alexanderplatz from about 6 pm on 31 December. Extra trams will serve busy stretches of the M2 and M4 until 3.30 am and the M6 until 4 am. Passengers can check the BVG FahrInfo app for route changes."
+        ]
+      }
     }
   },
   "revisions": {
