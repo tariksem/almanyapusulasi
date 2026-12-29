@@ -8497,6 +8497,51 @@
           "Towards the end of the show, Casal returned to two songs familiar to cinema audiences. She sang “Piensa en Mí” and “Un Año de Amor”, both of which she performed for Pedro Almodóvar’s 1991 film High Heels."
         ]
       }
+    },
+    "izmir-yilbasi-gecesi-tramvay-vapur-2026-12-29": {
+      "format": "report",
+      "published": "2026-12-29",
+      "source": "https://www.izmir.bel.tr/tr/Haberler/izmir-de-yilbasi-gecesi-toplu-ulasima-ek-sefer-duzenlemesi/60131/156",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "sourceName": "İzmir Büyükşehir Belediyesi",
+      "tr": {
+        "title": "İzmir’de yılbaşı gecesi metro ve tramvay sabaha kadar çalışacak",
+        "description": "İzmir’de 31 Aralık gecesi Alsancak’tan Karşıyaka’ya son ek vapur 05.05’te kalkacak. Metro ve Konak Tramvayı’nda ise 03.00’ten sonra sefer arası bir saate çıkacak.",
+        "category": "Gündem ve siyaset",
+        "heading": "Alsancak’tan 02.30’da iki ek tren",
+        "paragraphs": [
+          "İzmir Büyükşehir Belediyesi, 31 Aralık’ı 1 Ocak 2027’ye bağlayan gece için ulaşım planını açıkladı. İZBAN, Alsancak’tan saat 02.30’da biri Menemen’e, diğeri Cumaovası’na iki ek tren kaldıracak.",
+          "Körfezi vapurla geçmek isteyenler için ek seferler Karşıyaka’dan 23.45’te, Alsancak’tan 00.05’te başlayacak. Vapurlar iki yönde de saatte bir kalkacak. Son ek sefer Karşıyaka’dan 04.45’te, Alsancak’tan 05.05’te yapılacak.",
+          "Metro ve Konak Tramvayı 02.00 ile 03.00 arasında yarım saatte bir, 03.00 ile 05.00 arasında saatte bir çalışacak. Karşıyaka Tramvayı’nda saatlik seferler 00.20’de başlayıp 05.20’ye kadar sürecek.",
+          "Konak Bahribaba’dan Gaziemir, Çiğli, Bornova, Buca ve Narlıdere’ye giden Baykuş otobüsleri gece yarısından 06.00’ya kadar yarım saatte bir hareket edecek. Tüm saatler Türkiye saatiyle verildi."
+        ]
+      },
+      "de": {
+        "title": "In İzmir fahren Metro und Straßenbahnen an Silvester die ganze Nacht",
+        "description": "Die letzte Zusatzfähre von Alsancak nach Karşıyaka legt am Neujahrsmorgen um 05:05 Uhr ab. Die Metro und die Straßenbahnlinie Konak fahren ab 03:00 Uhr nur noch stündlich.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Zwei Sonderzüge ab Alsancak um 02:30 Uhr",
+        "paragraphs": [
+          "Die Stadt İzmir hat den Fahrplan für die Nacht vom 31. Dezember auf den 1. Januar 2027 veröffentlicht. Um 02:30 Uhr starten in Alsancak zwei zusätzliche İZBAN-Züge. Einer fährt nach Menemen, der andere nach Cumaovası.",
+          "Die zusätzlichen Fähren über die Bucht legen in Karşıyaka erstmals um 23:45 Uhr und in Alsancak um 00:05 Uhr ab. Danach fahren sie in beide Richtungen im Stundentakt. Die letzte Zusatzfahrt beginnt in Karşıyaka um 04:45 Uhr und in Alsancak um 05:05 Uhr.",
+          "Die Metro und die Straßenbahnlinie Konak fahren von 02:00 bis 03:00 Uhr alle 30 Minuten, danach bis 05:00 Uhr einmal pro Stunde. Auf der Straßenbahnlinie Karşıyaka gilt der Stundentakt von 00:20 bis 05:20 Uhr.",
+          "Von Konak Bahribaba aus fahren die Baykuş-Nachtbusse zwischen Mitternacht und 06:00 Uhr alle 30 Minuten nach Gaziemir, Çiğli, Bornova, Buca und Narlıdere. Alle Zeiten sind Ortszeiten in der Türkei."
+        ]
+      },
+      "en": {
+        "title": "İzmir’s metro and trams will run all night on New Year’s Eve",
+        "description": "The last extra ferry from Alsancak to Karşıyaka leaves at 05:05 on New Year’s Day. The metro and Konak tram will switch to hourly service at 03:00.",
+        "category": "Current affairs and politics",
+        "heading": "Two extra trains leave Alsancak at 02:30",
+        "paragraphs": [
+          "İzmir Metropolitan Municipality has announced its transport plans for the night of December 31 into January 1, 2027. Two extra İZBAN trains will leave Alsancak at 02:30, one for Menemen and the other for Cumaovası.",
+          "Extra ferries across the bay will start at 23:45 from Karşıyaka and 00:05 from Alsancak. Boats will leave hourly in both directions. The final extra departures are at 04:45 from Karşıyaka and 05:05 from Alsancak.",
+          "The metro and Konak tram will run every 30 minutes from 02:00 to 03:00 and hourly from 03:00 to 05:00. The Karşıyaka tram will run once an hour from 00:20 to 05:20.",
+          "Baykuş night buses will leave Konak Bahribaba every half hour from midnight to 06:00 for Gaziemir, Çiğli, Bornova, Buca and Narlıdere. All times are local to Türkiye."
+        ]
+      }
     }
   },
   "revisions": {
