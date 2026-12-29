@@ -2658,29 +2658,29 @@
       "state": "published",
       "category": "Spor Arenası",
       "topic": "sport",
-      "source": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-tamamlandi/4172724",
-      "sourceDate": "2026-12-27",
+      "source": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+      "sourceDate": "2026-12-28",
       "legalStatus": "reported_event",
       "reviewBy": "2027-01-04",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "priority": 8,
       "editorialV4EnrichedOn": "2026-12-28",
       "sourceReview": {
-        "sourceUrl": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-tamamlandi/4172724",
-        "publisher": "Anadolu Ajansı",
-        "publisherUrl": "https://www.aa.com.tr/tr/p/kunye",
-        "kind": "reporting",
-        "method": "corroborated-report",
-        "verifiedOn": "2026-12-28",
+        "sourceUrl": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/",
+        "publisher": "FIDE",
+        "publisherUrl": "https://www.fide.com/about-fide/",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-29",
         "risk": "standard",
-        "notes": "Can Öcal’s 27 December report from Istanbul identifies the venue, the first three places after round nine and the ranks and scores of Gürel and Erdoğmuş. Checked the AA masthead. The standings refer only to the end of day two. ChessBase explains the shared lead. The archive photograph shows Carlsen and Caruana in London in 2018, not a pairing in Istanbul.",
+        "notes": "FIDE, the competition organizer, published IM Michael Rahal’s final report on 28 December at 20:29 UTC+1. It confirms the 45th seed’s unbeaten 10/13, the win against Praggnanandhaa, the perpetual check, the podium, Ahmad’s shared eighth and Lagno’s time loss. Day two refers to the earlier standings, not the final result. Original publication date retained. Kreymer’s 2022 portrait predates Istanbul.",
         "supportingSources": [
           {
             "url": "https://de.chessbase.com/post/schnellschach-wm-tag-2",
             "publisher": "ChessBase",
             "kind": "reporting",
-            "verifiedOn": "2026-12-28",
-            "supports": "Martina Gerdts on 27 December confirms the top three and six-way tie, Ahmad’s age, opening win and unbeaten record, the German scores and the round ten pairings after nine of thirteen rounds."
+            "verifiedOn": "2026-12-29",
+            "supports": "The 27 December standings after nine rounds show Ahmad and Carlsen in a six-way tie on seven points."
           }
         ]
       }
