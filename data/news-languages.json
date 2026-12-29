@@ -8598,6 +8598,58 @@
           "Manowar take over on the last Saturday of the month. According to KüçükÇiftlik Park, the band will perform other songs alongside every track on Kings of Metal."
         ]
       }
+    },
+    "oberstdorf-lindvik-dort-tepe-2026-12-29": {
+      "format": "report",
+      "published": "2026-12-29",
+      "source": "https://berkutschi.com/de/front/news/12568-lindvik-gewinnt-tournee-auftakt-in-oberstdorf-prevc-zweiter-embacher-dritter-geiger-bester-deutscher",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-05",
+      "sourceName": "Berkutschi",
+      "additionalSources": [
+        {
+          "name": "Weekend",
+          "url": "https://www.weekend.at/sport/skispringen-oberstdorf-vierschanzentournee-ergebnis",
+          "date": "2026-12-29"
+        }
+      ],
+      "tr": {
+        "title": "Oberstdorf’ta Lindvik son atlayışta farkı açtı",
+        "description": "Dört Tepe Turnuvası’nın erkekler açılışında Marius Lindvik, ilk turda 1,1 puan önünde olduğu Domen Prevc’i 13,9 puan farkla geçti. Ev sahibi Almanya’nın en iyi derecesini Karl Geiger aldı.",
+        "category": "Spor Arenası",
+        "heading": "İlk turun en uzun atlayışı Prevc’ten geldi",
+        "paragraphs": [
+          "29 Aralık’ta Oberstdorf’taki Schattenberg rampasında ilk turun en uzağa atlayan ismi, geçen yılın turnuva şampiyonu Sloven Domen Prevc’ti. Prevc 136,5 metreye ulaştı. Norveçli Marius Lindvik ise 135 metrede yere inmesine rağmen puan sıralamasında ilk sırayı aldı.",
+          "İkinci turda Prevc 132 metreye atladı. Gecenin son sporcusu olarak rampaya çıkan Lindvik, arkadan esen rüzgârda 137 metreye ulaştı. Üç hakem bu atlayışa 19,5 puan verdi.",
+          "Lindvik iki atlayışta 308,4 puan topladı. Prevc 294,5 puanla ikinci, Avusturyalı Stephan Embacher 280 puanla üçüncü oldu.",
+          "Oberstdorflu Karl Geiger kendi seyircisi önünde ikinci turda 130,5 metreye atladı. Altı basamak yükselerek yarışı 16. sırada bitiren Geiger, Alman sporcular arasında en iyi sonucu elde etti."
+        ]
+      },
+      "de": {
+        "title": "Lindvik baut in Oberstdorf mit dem letzten Sprung seinen Vorsprung aus",
+        "description": "Aus 1,1 Punkten Vorsprung auf Domen Prevc wurden im Finale 13,9. Marius Lindvik gewann den Tourneeauftakt der Männer in Oberstdorf. Karl Geiger war der beste Deutsche.",
+        "category": "Sportarena",
+        "heading": "Prevc springt im ersten Durchgang am weitesten",
+        "paragraphs": [
+          "Auf der Schattenbergschanze landete Titelverteidiger Domen Prevc am 29. Dezember im ersten Durchgang bei 136,5 Metern. So weit kam zunächst kein anderer. Nach Punkten lag aber der Norweger Marius Lindvik mit seinem Sprung auf 135 Meter knapp vor dem Slowenen.",
+          "Im Finale legte Prevc 132 Meter vor. Lindvik ging als Letzter vom Balken und kam bei Rückenwind auf 137 Meter. Drei Sprungrichter gaben ihm dafür die Note 19,5.",
+          "Mit insgesamt 308,4 Punkten entschied Lindvik das erste Springen der 75. Vierschanzentournee für sich. Prevc wurde mit 294,5 Punkten Zweiter, der Österreicher Stephan Embacher mit 280 Punkten Dritter.",
+          "Für den Oberstdorfer Karl Geiger ging es vor heimischem Publikum im zweiten Durchgang noch sechs Plätze nach vorn. Mit 130,5 Metern schob er sich auf Rang 16 und lag damit vor allen anderen deutschen Springern."
+        ]
+      },
+      "en": {
+        "title": "Lindvik pulls away with the last jump in Oberstdorf",
+        "description": "Marius Lindvik turned a 1.1-point lead over Domen Prevc into a 13.9-point win in the men’s Four Hills opener. Local favourite Karl Geiger led the German team.",
+        "category": "Sports Arena",
+        "heading": "Prevc goes furthest in the first round",
+        "paragraphs": [
+          "Defending Four Hills champion Domen Prevc of Slovenia set the first round’s longest distance on the Schattenberg hill in Oberstdorf on 29 December. He landed at 136.5 metres, a metre and a half beyond Norway’s Marius Lindvik, who led on points.",
+          "Prevc posted 132 metres in the final round. The last jumper of the evening, Lindvik flew 137 metres in a tailwind and earned marks of 19.5 from three judges.",
+          "Lindvik finished the opening event of the 75th Four Hills Tournament with 308.4 points. Prevc took second on 294.5, with Austria’s Stephan Embacher third on 280.",
+          "Oberstdorf’s Karl Geiger gained six places in front of his home crowd. His second jump of 130.5 metres lifted him to 16th, the best finish by a German in the men’s competition."
+        ]
+      }
     }
   },
   "revisions": {
