@@ -8363,6 +8363,48 @@
           "At the Niederegger factory, a rotating mould releases 14 pigs with each turn. The smiles come later. Workers gently part the mouth of each pig to give it a grin. The final touch is a pair of eyes drawn in chocolate."
         ]
       }
+    },
+    "adac-yilbasi-donus-trafigi-2026-12-29": {
+      "format": "report",
+      "published": "2026-12-29",
+      "source": "https://www.adac.de/news/reise-weihnachten-verkehr-stauprognose-2026/",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-05",
+      "sourceName": "ADAC",
+      "tr": {
+        "title": "ADAC, 2 ve 3 Ocak’ta otoyollarda uzun kuyruklar bekliyor",
+        "description": "Almanya’da 31 Aralık ve 1 Ocak’ta trafiğin sakin olması bekleniyor. Hafta sonu ise özellikle öğleden sonra dönüş yolunda yoğunluk artabilir.",
+        "category": "Gündem ve siyaset",
+        "heading": "Köln çevre yolunda iki yönde de yoğunluk bekleniyor",
+        "paragraphs": [
+          "Alman Otomobil Kulübü ADAC’ın tahminine göre 31 Aralık Perşembe ve 1 Ocak Cuma günü otoyollarda tatil trafiği hafif olacak. Dönüş yolculuğunu hafta sonuna bırakanlar içinse en yoğun dönem 2 Ocak Cumartesi ve 3 Ocak Pazar günleri öğleden sonra başlayıp akşamın ilk saatlerine kadar sürebilir.",
+          "Sekiz eyalette Noel tatili sona eriyor. Kuzey Ren-Vestfalya ve Schleswig-Holstein’da okullar daha geç açılsa da ADAC, bu iki eyaletten tatile çıkanların bir bölümünün de aynı hafta sonu eve döneceğini öngörüyor.",
+          "Köln çevre yolunu oluşturan A1, A3 ve A4’ün yanı sıra Oberhausen’dan Köln ve Frankfurt üzerinden Passau’ya uzanan A3’te de kuyruklar oluşabilir. ADAC, Karlsruhe’den Stuttgart ve Münih üzerinden Salzburg’a giden A8’i de listeye aldı. Tahmin her iki yönü de kapsıyor."
+        ]
+      },
+      "de": {
+        "title": "ADAC erwartet lange Staus am 2. und 3. Januar",
+        "description": "An Silvester und Neujahr dürfte es auf Deutschlands Autobahnen ruhig bleiben. Am Wochenende rechnet der ADAC vor allem nachmittags mit langen Staus.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Auf dem Kölner Ring kann es in beiden Richtungen eng werden",
+        "paragraphs": [
+          "Für Donnerstag, den 31. Dezember, und Freitag, den 1. Januar, erwartet der ADAC wenig Reiseverkehr. Wer am Samstag oder Sonntag zurückfährt, muss laut Prognose jeweils vom Nachmittag bis zum frühen Abend mit besonders viel Verkehr rechnen.",
+          "In acht Bundesländern gehen die Weihnachtsferien zu Ende. In Nordrhein-Westfalen und Schleswig-Holstein beginnt die Schule zwar später, doch auch aus diesen beiden Ländern dürften viele Urlauber schon an diesem Wochenende heimfahren.",
+          "Als staugefährdet nennt der ADAC den Kölner Ring mit A1, A3 und A4 sowie die A3 von Oberhausen über Köln und Frankfurt bis Passau. Auch auf der A8 von Karlsruhe über Stuttgart und München nach Salzburg kann sich der Verkehr stauen. Die Prognose gilt jeweils für beide Fahrtrichtungen."
+        ]
+      },
+      "en": {
+        "title": "ADAC expects long queues on German motorways on 2 and 3 January",
+        "description": "New Year’s Eve and New Year’s Day look quiet on German motorways. ADAC expects the heaviest return traffic on Saturday and Sunday afternoons.",
+        "category": "Current affairs and politics",
+        "heading": "Delays possible in both directions around Cologne",
+        "paragraphs": [
+          "Germany’s motoring club ADAC expects light holiday traffic on Thursday 31 December and Friday 1 January. On both days of the following weekend, queues could build in the afternoon and last into the early evening.",
+          "The Christmas break is ending in eight German states. Schools in North Rhine-Westphalia and Schleswig-Holstein reopen later, but ADAC expects many holidaymakers from those two states to head home that weekend too.",
+          "Routes at risk include the Cologne ring road formed by the A1, A3 and A4, and the A3 from Oberhausen via Cologne and Frankfurt to Passau. ADAC also lists the A8 from Karlsruhe via Stuttgart and Munich to Salzburg. The forecast covers both directions on these routes."
+        ]
+      }
     }
   },
   "revisions": {

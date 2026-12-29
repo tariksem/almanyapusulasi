@@ -2831,6 +2831,29 @@
         "notes": "Read Stefanie Dazio and Pietro De Cristofaro’s AP report from Lübeck. AP’s article:published_time and datePublished both specify 28 December 2026 at 05:00:06 UTC for this page. The wire search index also shows a 27 December dispatch. The report describes the New Year gift and the idiom, Kisner’s hand-shaped clover and Niederegger’s 14-piece mold. Kathrin Gaebel explains the smile. AP’s factory photographs are from November. The illustration here is a separate 2013 example, not a product attributed to either workshop.",
         "supportingSources": []
       }
+    },
+    "adac-yilbasi-donus-trafigi-2026-12-29": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.adac.de/news/reise-weihnachten-verkehr-stauprognose-2026/",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-05",
+      "verifiedOn": "2026-12-29",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2026-12-29",
+      "sourceReview": {
+        "sourceUrl": "https://www.adac.de/news/reise-weihnachten-verkehr-stauprognose-2026/",
+        "publisher": "ADAC",
+        "publisherUrl": "https://www.adac.de/impressum-ev/",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-29",
+        "risk": "standard",
+        "notes": "ADAC e.V. identifies itself in its imprint. Katharina Dümmer’s 28 December 2026 forecast, published at 09:45 for 30 December to 3 January, contrasts light holiday traffic with return journeys on both weekend afternoons through early evening. It lists eight states ending their break, early returns from NRW and Schleswig-Holstein, and both directions of the Cologne ring, A3 and A8. These are forecasts, not observed queues. The Holzkirchen image dates to February 2025.",
+        "supportingSources": []
+      }
     }
   }
 }
