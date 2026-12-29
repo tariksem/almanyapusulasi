@@ -2539,6 +2539,21 @@
       "image": "/assets/news/photos/adac-yilbasi-donus-trafigi-2026-12-29.jpg",
       "licenseVerifiedOn": "2026-12-29",
       "archiveYear": 2025
+    },
+    "berlin-bvg-yilbasi-u5-2026-12-29": {
+      "file": "BVG Baureihe IK als U5 im Hauptbahnhof (Berlin, 2023).jpg",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:BVG_Baureihe_IK_als_U5_im_Hauptbahnhof_(Berlin,_2023).jpg",
+      "alt": "Berlin Hauptbahnhof’ta peronda bekleyen sarı U5 metro treni. Arşiv fotoğrafı, 2 Aralık 2023.",
+      "altI18n": {
+        "de": "Gelber U5-Zug am Bahnsteig im Berliner Hauptbahnhof. Archivfoto vom 2. Dezember 2023.",
+        "en": "Yellow U5 train at the platform at Berlin Hauptbahnhof. Archive photo from 2 December 2023."
+      },
+      "image": "/assets/news/photos/berlin-bvg-yilbasi-u5-2026-12-29.jpg",
+      "licenseVerifiedOn": "2026-12-29",
+      "archiveYear": 2023
     }
   }
 }

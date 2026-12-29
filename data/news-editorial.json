@@ -2854,6 +2854,29 @@
         "notes": "ADAC e.V. identifies itself in its imprint. Katharina Dümmer’s 28 December 2026 forecast, published at 09:45 for 30 December to 3 January, contrasts light holiday traffic with return journeys on both weekend afternoons through early evening. It lists eight states ending their break, early returns from NRW and Schleswig-Holstein, and both directions of the Cologne ring, A3 and A8. These are forecasts, not observed queues. The Holzkirchen image dates to February 2025.",
         "supportingSources": []
       }
+    },
+    "berlin-bvg-yilbasi-u5-2026-12-29": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/20261228-pm-silvester",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "verifiedOn": "2026-12-29",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2026-12-29",
+      "sourceReview": {
+        "sourceUrl": "https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/20261228-pm-silvester",
+        "publisher": "Berliner Verkehrsbetriebe (BVG)",
+        "publisherUrl": "https://www.bvg.de/de/impressum",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-29",
+        "risk": "standard",
+        "notes": "The BVG imprint identifies Berliner Verkehrsbetriebe as the public transport operator issuing the 28 December 2026 release. The service plan specifies more than 30 lines, overnight operation, four central underground sections until 03:00 and tram frequencies until 03:30 or 04:00. The Alexanderplatz tram diversion starts around 18:00. Station access restrictions especially along the U5 depend on crowd conditions. No closure of the entire line has been announced.",
+        "supportingSources": []
+      }
     }
   }
 }
