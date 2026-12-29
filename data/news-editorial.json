@@ -3000,6 +3000,37 @@
           }
         ]
       }
+    },
+    "ibi-un-yumurta-savasi-2026-12-28": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "source": "https://efe.com/cultura/2026-12-28/els-enfarinats-ayuntamiento-ibi-alicante/",
+      "sourceDate": "2026-12-28",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-05",
+      "verifiedOn": "2026-12-29",
+      "priority": 6,
+      "editorialV4EnrichedOn": "2026-12-29",
+      "sourceReview": {
+        "sourceUrl": "https://efe.com/cultura/2026-12-28/els-enfarinats-ayuntamiento-ibi-alicante/",
+        "publisher": "EFE",
+        "publisherUrl": "https://efe.com/quienes-somos/",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-29",
+        "risk": "standard",
+        "notes": "EFE’s onsite Ibi dispatch dated 28 December 2026 quotes mayor Sergio Carrasco on the mock prohibitions and intended beneficiary. It identifies the roles, hats, paper stars and festival battle. The mock rules are part of the performance. No claim of an actual transfer. EFE and Europa Press give different egg and flour totals, so neither estimate is used. The Commons image is from the 2009 edition.",
+        "supportingSources": [
+          {
+            "url": "https://www.europapress.es/comunitat-valenciana/noticia-alicante-ibi-reune-mil-personas-els-enfarinats-1600-kilos-harina-17000-huevos-4800-petardos-20261228160152.html",
+            "publisher": "Europa Press",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-29",
+            "supports": "Separate 28 December 2026 report and interview with Carrasco confirm the symbolic takeover, eggs, flour and firecrackers and describe the separate corner for children."
+          }
+        ]
+      }
     }
   }
 }
