@@ -3215,6 +3215,44 @@
           }
         ]
       }
+    },
+    "o-ses-turkiye-yilbasi-hadise-2026-12-30": {
+      "state": "published",
+      "category": "Müzik ve kültür",
+      "topic": "culture",
+      "source": "https://www.dizidoktoru.com/o-ses-turkiye-yilbasi-ozel-yilbasi-gecesine-damga-vuracak",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-01",
+      "verifiedOn": "2026-12-30",
+      "priority": 7,
+      "editorialV4EnrichedOn": "2026-12-30",
+      "sourceReview": {
+        "sourceUrl": "https://www.dizidoktoru.com/o-ses-turkiye-yilbasi-ozel-yilbasi-gecesine-damga-vuracak",
+        "publisher": "Dizi Doktoru",
+        "publisherUrl": "https://www.dizidoktoru.com/kunye",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-30",
+        "risk": "standard",
+        "notes": "Dizi Doktoru’s entertainment listing published 29 December 2026 at 07:17 groups the volleyball players, the three actresses and the comedy duo, and includes Ortaç and Eypio. Its masthead names editor-in-chief Oya Doğan. This is the programme listing, not a claim that the first guests were revealed on 29 December. Earlier independent coverage corroborates the participants. TV8 confirms the start time, equivalent to 18:00 CET. No song choices, results or live transmission assumed. The concert photo predates this programme.",
+        "supportingSources": [
+          {
+            "url": "https://www.tv8.com.tr/o-ses-turkiye/antep-gelini-yakinda-tv8-de-o-ses-turkiye-177420-video.htm",
+            "publisher": "TV8",
+            "kind": "primary",
+            "verifiedOn": "2026-12-30",
+            "supports": "TV8’s 25 December trailer page confirms the special on Thursday 31 December at 20:00 Turkish time."
+          },
+          {
+            "url": "https://www.birsenaltuntas.com/magazin/busra-develi-melis-isiten-ve-filenin-sultanlari-o-ses-yilbasinda/80568/",
+            "publisher": "Birsen Altuntaş",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-30",
+            "supports": "Birsen Altuntaş independently named the five judges, three volleyball players and actors in her signed 20 December preview."
+          }
+        ]
+      }
     }
   }
 }
