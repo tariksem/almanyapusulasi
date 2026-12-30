@@ -3123,6 +3123,37 @@
           }
         ]
       }
+    },
+    "gosau-shiffrin-111-zafer-2026-12-30": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "source": "https://www.fis-ski.com/alpine-skiing/news/2026-27/-uncoordinated-shiffrin-back-on-top-with-slalom-victory",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-12-30",
+      "priority": 7,
+      "editorialV4EnrichedOn": "2026-12-30",
+      "sourceReview": {
+        "sourceUrl": "https://www.fis-ski.com/alpine-skiing/news/2026-27/-uncoordinated-shiffrin-back-on-top-with-slalom-victory",
+        "publisher": "FIS",
+        "publisherUrl": "https://www.fis-ski.com/inside-fis/about-fis/the-organization",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-30",
+        "risk": "standard",
+        "notes": "The international governing body FIS reports its own women’s World Cup race on 29 December 2026 without an individual byline. Its Gosau report gives the first-run deficit of 0.22, Swenn Larsson’s fourth place, Moltzan’s move from sixth to second and faster second run, and the season and career win counts. FIS race 131609 confirms the podium, winning time and margins. The photograph is from Soldeu on 18 March 2023, not Gosau.",
+        "supportingSources": [
+          {
+            "url": "https://www.fis-ski.com/DB/general/results.html?raceid=131609&sectorcode=AL",
+            "publisher": "FIS",
+            "kind": "primary",
+            "verifiedOn": "2026-12-30",
+            "supports": "Official final classification for the women’s slalom in Gosau. Shiffrin clocked 1:50.69, Moltzan finished 0.66 seconds behind and Ljutic 0.73 behind."
+          }
+        ]
+      }
     }
   }
 }
