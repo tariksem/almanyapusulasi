@@ -3105,7 +3105,7 @@
         "method": "original-publication",
         "verifiedOn": "2026-12-30",
         "risk": "standard",
-        "notes": "FIDE identifies itself as the international governing body. Its 29 December account by IM Michael Rahal identifies Niemann, Gürel and Xiong, the closing four wins for Gürel and the top-four qualification rule. The report also mentions nine rounds in error. The host federation, AA and the official timetable agree on 13 open rounds. Only day-one standings are reported. The 14:00 Istanbul start corresponds to 12:00 CET.",
+        "notes": "FIDE identifies itself as the international governing body. Its 29 December account by IM Michael Rahal identifies Niemann, Gürel and Xiong, the closing four wins for Gürel and the top-four qualification rule. The report also mentions nine rounds in error. The host federation, AA and the official timetable agree on 13 open rounds. Only day-one standings are reported. Rahal also gives the six remaining open rounds and the 30 December start. The 14:00 Istanbul start corresponds to 12:00 CET.",
         "supportingSources": [
           {
             "url": "https://tsf.org.tr/haber/ediz-ilk-guenue-10-sirada-tamamladi",
@@ -3120,13 +3120,6 @@
             "kind": "reporting",
             "verifiedOn": "2026-12-30",
             "supports": "Kanyshai Butun on 29 December confirms Niemann on 10.5, Gürel and Xiong on 10, Erigaisi and Carlsen on 9.5."
-          },
-          {
-            "url": "https://worldrapidandblitz.fide.com/",
-            "publisher": "FIDE",
-            "kind": "primary",
-            "verifiedOn": "2026-12-30",
-            "supports": "Event schedule checked on 30 December. Open rounds 1–13 on 29 December and 14–19 from 14:00 on 30 December before the knockout stage."
           }
         ]
       }
