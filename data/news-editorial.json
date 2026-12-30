@@ -3054,6 +3054,37 @@
         "notes": "EGO’s corporate page identifies the Ankara operator. Its unsigned service notice of 29 December 2026 lists separate last departures for M1–M3 and M4, plus ANKARAY terminal departures and arrival at Kızılay. The 03:00 ANKARAY time is an arrival. The bus section distinguishes 122 extra feeder trips from 222 night services. All times are scheduled local times for the night into 1 January 2027. The archive photo depicts the network without identifying a specific station.",
         "supportingSources": []
       }
+    },
+    "asagi-saksonya-bremen-yilbasi-saganak-2026-12-30": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.sueddeutsche.de/panorama/wetter-nasse-tage-im-nordwesten-womit-an-silvester-zu-rechnen-ist-dpa.urn-newsml-dpa-com-20090101-261230-930-217491",
+      "sourceDate": "2026-12-30",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "verifiedOn": "2026-12-30",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-30",
+      "sourceReview": {
+        "sourceUrl": "https://www.sueddeutsche.de/panorama/wetter-nasse-tage-im-nordwesten-womit-an-silvester-zu-rechnen-ist-dpa.urn-newsml-dpa-com-20090101-261230-930-217491",
+        "publisher": "dpa",
+        "publisherUrl": "https://www.dpa.com/de/impressum",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-30",
+        "risk": "standard",
+        "notes": "Süddeutsche Zeitung carries the dpa/lni dispatch 261230-930-217491 from Hannover/Bremen dated 30 December 2026 at 07:30. It gives Wednesday and Thursday highs, graupel, possible thunderstorms overnight and snow toward the Harz. Agency identity checked against the dpa imprint. The separate DWD regional bulletin by C. Lösel at 07:00 specifies the coastal focus, wind and snow line. The DWD page rolls forward. This is a dated forecast, not an observation or advice.",
+        "supportingSources": [
+          {
+            "url": "https://www.wettergefahren.de/warnungen/warnsituation/warnlagebericht/niedersachsen_und_bremen.html",
+            "publisher": "Deutscher Wetterdienst",
+            "kind": "official",
+            "verifiedOn": "2026-12-30",
+            "supports": "Hamburg regional office, 30 December 2026 at 07:00, sections WIND, GEWITTER and GLÄTTE. Isolated thunderstorms especially near the North Sea, renewed southwest gusts on the islands and in the upper Harz and a snow line near 500 metres overnight."
+          }
+        ]
+      }
     }
   }
 }

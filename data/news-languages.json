@@ -8744,6 +8744,55 @@
           "EGO plans 122 extra trips on 58 metro feeder bus routes. Another 222 night services will run on 29 routes between midnight and 5 am, with 109 trips from Ulus and Kızılay to the neighbourhoods and 113 in the opposite direction."
         ]
       }
+    },
+    "asagi-saksonya-bremen-yilbasi-saganak-2026-12-30": {
+      "format": "report",
+      "published": "2026-12-30",
+      "source": "https://www.sueddeutsche.de/panorama/wetter-nasse-tage-im-nordwesten-womit-an-silvester-zu-rechnen-ist-dpa.urn-newsml-dpa-com-20090101-261230-930-217491",
+      "sourceDate": "2026-12-30",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "sourceName": "dpa",
+      "additionalSources": [
+        {
+          "name": "Deutscher Wetterdienst (DWD)",
+          "url": "https://www.wettergefahren.de/warnungen/warnsituation/warnlagebericht/niedersachsen_und_bremen.html",
+          "date": "2026-12-30"
+        }
+      ],
+      "tr": {
+        "title": "Aşağı Saksonya ve Bremen’de yılbaşı gecesi gök gürültülü sağanak ihtimali",
+        "description": "31 Aralık’ta Aşağı Saksonya ve Bremen’de sıcaklık en fazla 6 ila 8 dereceye çıkacak. Gece gök gürültülü sağanak olasılığı özellikle Kuzey Denizi kıyısında öne çıkıyor.",
+        "category": "Gündem ve siyaset",
+        "heading": "Harz’da yağmur yerini kara bırakabilir",
+        "paragraphs": [
+          "Alman Meteoroloji Servisi (DWD), 30 Aralık sabahı yayımladığı tahminde yılbaşı gecesi için bölge içinde iki farklı tablo çizdi. Kıyıda sağanaklara sert rüzgâr eşlik edebilir. Harz dağlarında ise kar sınırının gece saatlerinde yaklaşık 500 metreye inmesi bekleniyor.",
+          "Perşembe günü bazı yerlerde sağanakla birlikte kar tanelerini andıran küçük buz tanecikleri görülebilir. Çarşamba günü 10 dereceye kadar çıkması beklenen sıcaklıklar perşembe günü birkaç derece düşecek.",
+          "Kuzey Denizi’ndeki adalarda ve Harz’ın yüksek kesimlerinde çarşamba günü hafifleyen rüzgârın 31 Aralık’ta yeniden kuvvetlenmesi bekleniyor. DWD’ye göre güneybatıdan gelen sert rüzgâr 1 Ocak’ın ilk saatlerinde de etkili olabilir."
+        ]
+      },
+      "de": {
+        "title": "Silvesternacht in Niedersachsen und Bremen könnte Gewitter bringen",
+        "description": "Am 31. Dezember erreichen die Temperaturen in Niedersachsen und Bremen höchstens 6 bis 8 Grad. In der Nacht sind vor allem an der Nordsee einzelne Gewitter möglich.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Im Harz kann der Regen in Schnee übergehen",
+        "paragraphs": [
+          "Für die Silvesternacht zeichnet der Deutsche Wetterdienst (DWD) in seinem Bericht vom Morgen des 30. Dezember zwei unterschiedliche Bilder. An der Küste können Schauer mit stürmischen Böen einhergehen. Im Harz dürfte die Schneefallgrenze in der Nacht auf etwa 500 Meter sinken.",
+          "Schon am Donnerstag sind örtlich Schauer möglich, stellenweise auch mit Graupel. Nach bis zu 10 Grad am Mittwoch wird es am Donnerstag einige Grad kühler.",
+          "Auf den Nordseeinseln und im Oberharz lässt der Wind am Mittwoch nach, dürfte aber am 31. Dezember wieder auffrischen. Laut DWD sind dort auch in den ersten Stunden des 1. Januar stürmische Böen aus Südwest möglich."
+        ]
+      },
+      "en": {
+        "title": "Thunderstorms possible on New Year’s Eve in Lower Saxony and Bremen",
+        "description": "Highs of 6 to 8 degrees Celsius are forecast for Lower Saxony and Bremen on December 31. Overnight thunderstorms are most likely along the North Sea coast.",
+        "category": "Current affairs and politics",
+        "heading": "Rain could turn to snow in the Harz mountains",
+        "paragraphs": [
+          "The German weather service (DWD) outlined two different prospects for New Year’s Eve in its December 30 morning bulletin. Strong gusts could accompany coastal showers, while the snow line in the Harz is expected to drop to around 500 metres overnight.",
+          "Scattered showers could bring soft pellets of ice known as graupel on Thursday. After highs of up to 10 degrees Celsius on Wednesday, temperatures will drop a few degrees on Thursday.",
+          "Winds on the North Sea islands and in the upper Harz are expected to ease on Wednesday and pick up again on December 31. The DWD says strong southwesterly gusts could continue into the early hours of January 1."
+        ]
+      }
     }
   },
   "revisions": {
