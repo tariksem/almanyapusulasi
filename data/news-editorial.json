@@ -3085,6 +3085,51 @@
           }
         ]
       }
+    },
+    "istanbul-yildirim-satranc-ediz-gurel-2026-12-30": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "source": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "verifiedOn": "2026-12-30",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-30",
+      "sourceReview": {
+        "sourceUrl": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/",
+        "publisher": "FIDE",
+        "publisherUrl": "https://www.fide.com/about-fide/",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-30",
+        "risk": "standard",
+        "notes": "FIDE identifies itself as the international governing body. Its 29 December account by IM Michael Rahal identifies Niemann, Gürel and Xiong, the closing four wins for Gürel and the top-four qualification rule. The report also mentions nine rounds in error. The host federation, AA and the official timetable agree on 13 open rounds. Only day-one standings are reported. The 14:00 Istanbul start corresponds to 12:00 CET.",
+        "supportingSources": [
+          {
+            "url": "https://tsf.org.tr/haber/ediz-ilk-guenue-10-sirada-tamamladi",
+            "publisher": "Türkiye Satranç Federasyonu",
+            "kind": "primary",
+            "verifiedOn": "2026-12-30",
+            "supports": "Host federation bulletin dated 29 December confirms Istanbul, 13 rounds and Gürel in second on 10 points."
+          },
+          {
+            "url": "https://www.aa.com.tr/en/sports/us-grandmaster-hans-niemann-leads-world-blitz-chess-championship-in-istanbul/4175091",
+            "publisher": "Anadolu Ajansı",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-30",
+            "supports": "Kanyshai Butun on 29 December confirms Niemann on 10.5, Gürel and Xiong on 10, Erigaisi and Carlsen on 9.5."
+          },
+          {
+            "url": "https://worldrapidandblitz.fide.com/",
+            "publisher": "FIDE",
+            "kind": "primary",
+            "verifiedOn": "2026-12-30",
+            "supports": "Event schedule checked on 30 December. Open rounds 1–13 on 29 December and 14–19 from 14:00 on 30 December before the knockout stage."
+          }
+        ]
+      }
     }
   }
 }

@@ -8793,6 +8793,66 @@
           "Winds on the North Sea islands and in the upper Harz are expected to ease on Wednesday and pick up again on December 31. The DWD says strong southwesterly gusts could continue into the early hours of January 1."
         ]
       }
+    },
+    "istanbul-yildirim-satranc-ediz-gurel-2026-12-30": {
+      "format": "report",
+      "published": "2026-12-30",
+      "source": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "sourceName": "FIDE",
+      "additionalSources": [
+        {
+          "name": "Türkiye Satranç Federasyonu",
+          "url": "https://tsf.org.tr/haber/ediz-ilk-guenue-10-sirada-tamamladi",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/en/sports/us-grandmaster-hans-niemann-leads-world-blitz-chess-championship-in-istanbul/4175091",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "FIDE",
+          "url": "https://worldrapidandblitz.fide.com/",
+          "date": "2026-12-30",
+          "dateType": "checked"
+        }
+      ],
+      "tr": {
+        "title": "Ediz Gürel yıldırım satrançta ilk günü liderin yarım puan gerisinde bitirdi",
+        "description": "İstanbul’daki Dünya Yıldırım Satranç Şampiyonası’nda son dört partisini kazanan Ediz Gürel, ilk günü 10 puanla ikinci sırayı paylaşarak bitirdi. Yarı final için altı tur kaldı.",
+        "category": "Spor Arenası",
+        "heading": "İlk dört için yarış Almanya saatiyle 12.00’de sürüyor",
+        "paragraphs": [
+          "Ediz Gürel, 29 Aralık’ta günü Süleymanlı, Dubov, Grişçuk ve Jobava karşısında üst üste aldığı galibiyetlerle kapattı. Açık kategoride 13 turun ardından Türk büyükustanın önünde yalnızca 10,5 puanlı Hans Niemann var.",
+          "Gürel’le aynı puandaki Jeffery Xiong da ikinci sırada. Hemen arkalarında 9,5’ar puanla Arjun Erigaisi ve Magnus Carlsen geliyor. Böylece ilk beş oyuncuyu sadece bir puan ayırıyor.",
+          "30 Aralık’ta 14. tur İstanbul’da saat 14.00’te, Almanya’da 12.00’de başlayacak. 19. turun sonunda ilk dörde girenler yarı finalde eşleşecek. Şampiyonluğu ise final maçı belirleyecek."
+        ]
+      },
+      "de": {
+        "title": "Ediz Gürel liegt nach vier Siegen in Folge nur einen halben Punkt zurück",
+        "description": "Bei der Blitzschach-WM in Istanbul gewann Ediz Gürel die letzten vier Partien des ersten Tages. Mit zehn Punkten teilt er sich sechs Runden vor dem Halbfinale den zweiten Platz.",
+        "category": "Sportarena",
+        "heading": "Um 12 Uhr deutscher Zeit geht es um die ersten vier Plätze",
+        "paragraphs": [
+          "Zum Abschluss des 29. Dezember besiegte Gürel nacheinander Suleymanli, Dubov, Grischuk und Jobava. Nach 13 Runden im offenen Wettbewerb liegt nur Hans Niemann mit 10,5 Punkten vor dem türkischen Großmeister.",
+          "Jeffery Xiong teilt sich mit Gürel den zweiten Rang. Arjun Erigaisi und Magnus Carlsen folgen mit jeweils 9,5 Punkten. Damit trennt die ersten fünf Spieler gerade einmal ein Punkt.",
+          "Die 14. Runde beginnt am 30. Dezember um 14 Uhr in Istanbul, also um 12 Uhr in Deutschland. Nach der 19. Runde ziehen die besten vier ins Halbfinale ein. Die beiden Sieger spielen anschließend im Finale um den Titel."
+        ]
+      },
+      "en": {
+        "title": "Four straight wins put Ediz Gürel half a point off the lead",
+        "description": "Ediz Gürel won his last four games on the opening day of the World Blitz Chess Championship in Istanbul. He shares second place on ten points with six rounds left before the semifinals.",
+        "category": "Sports Arena",
+        "heading": "The race for the top four resumes at noon in Germany",
+        "paragraphs": [
+          "Gürel closed out December 29 by beating Suleymanli, Dubov, Grischuk and Jobava in succession. After 13 rounds in the open section, only Hans Niemann, on 10.5 points, stands ahead of the Turkish grandmaster.",
+          "Jeffery Xiong is level with Gürel in second place. Arjun Erigaisi and Magnus Carlsen are close behind on 9.5 points each, leaving just one point between first and fifth.",
+          "Round 14 starts on December 30 at 2 pm in Istanbul, noon in Germany. The four highest-ranked players after round 19 will meet in the semifinals. The two winners will then play for the world title."
+        ]
+      }
     }
   },
   "revisions": {
