@@ -3253,6 +3253,37 @@
           }
         ]
       }
+    },
+    "madrid-yilbasi-provasi-uzum-2026-12-30": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "source": "https://www.europapress.es/madrid/noticia-madrid-adelanta-campanadas-puerta-sol-nochevieja-repite-cuatro-filtros-acceso-20261230135640.html",
+      "sourceDate": "2026-12-30",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "verifiedOn": "2026-12-30",
+      "priority": 6,
+      "editorialV4EnrichedOn": "2026-12-30",
+      "sourceReview": {
+        "sourceUrl": "https://www.europapress.es/madrid/noticia-madrid-adelanta-campanadas-puerta-sol-nochevieja-repite-cuatro-filtros-acceso-20261230135640.html",
+        "publisher": "Europa Press",
+        "publisherUrl": "https://www.europapress.es/avisolegal.html",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-30",
+        "risk": "standard",
+        "notes": "Europa Press, Madrid dispatch published 30 December 2026 at 13:56, reports dozens by the Sol clock at noon and specifies grapes, gusanitos and Lacasitos. Inma Sanz describes families joining the early celebration. The midnight rehearsal is described only as scheduled. The photograph shows the nighttime 2017 edition, not the noon gathering.",
+        "supportingSources": [
+          {
+            "url": "https://www.eldiariodemadrid.es/planes-por-madrid/donde-celebrar-preuvas-madrid-horarios-lugares-planes-adelantar-campanadas-30-diciembre/20261230102528150353.amp.html",
+            "publisher": "El Diario de Madrid",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-30",
+            "supports": "Separate local programme preview published on 30 December 2026 at 10:25 confirms the evening rehearsal at Puerta del Sol and the Kiss FM concert scheduled from 22:45 to 23:59. It does not report attendance."
+          }
+        ]
+      }
     }
   }
 }
