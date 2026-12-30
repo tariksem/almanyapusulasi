@@ -9057,6 +9057,55 @@
           "TV8 has announced a 20:00 start in Türkiye for the New Year’s Eve edition of O Ses Türkiye. In Germany, the show begins at 18:00."
         ]
       }
+    },
+    "madrid-yilbasi-provasi-uzum-2026-12-30": {
+      "format": "report",
+      "published": "2026-12-30",
+      "source": "https://www.europapress.es/madrid/noticia-madrid-adelanta-campanadas-puerta-sol-nochevieja-repite-cuatro-filtros-acceso-20261230135640.html",
+      "sourceDate": "2026-12-30",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "sourceName": "Europa Press",
+      "additionalSources": [
+        {
+          "name": "El Diario de Madrid",
+          "url": "https://www.eldiariodemadrid.es/planes-por-madrid/donde-celebrar-preuvas-madrid-horarios-lugares-planes-adelantar-campanadas-30-diciembre/20261230102528150353.amp.html",
+          "date": "2026-12-30"
+        }
+      ],
+      "tr": {
+        "title": "Madrid’de yılbaşı provası için üzüm yerine mısır çerezi getirdiler",
+        "description": "Madrid’in Puerta del Sol Meydanı’nda 30 Aralık günü saat öğlen 12’yi vurduğunda onlarca kişi 2027’yi karşılamak için hazırdı. Bazıları yanına renkli çikolata drajeleri almıştı.",
+        "category": "Kahve Molası",
+        "heading": "Bir prova öğlen, bir prova gece yarısı",
+        "paragraphs": [
+          "İspanya’da yılbaşı gecesi saatin 12 vuruşunun her birinde bir üzüm tanesi yenir. Madrid’de bu geleneğin bir de provası var. Adı “preúvas”.",
+          "Europa Press’in aktardığına göre çarşamba öğlen saat kulesinin altında toplananların bir kısmı bildik 12 üzümle geldi. Kimi ise her vuruşta ağzına atmak için “gusanitos” denen mısır çerezini ya da Lacasitos marka çikolata drajelerini seçti.",
+          "Meydandaki ikinci prova içinse gece yarısı seçildi. El Diario de Madrid’in yayımladığı programda 30 Aralık gecesi Kiss FM konserinin bitişiyle saatin ilk vuruşu arasında yalnızca bir dakika var. Konserin bitiş saati 23:59."
+        ]
+      },
+      "de": {
+        "title": "Silvesterprobe in Madrid mit Maisflips statt Trauben",
+        "description": "Schon am 30. Dezember um 12 Uhr mittags standen Dutzende Menschen auf der Puerta del Sol bereit, um 2027 zu begrüßen. Manche hatten bunte Schokolinsen dabei.",
+        "category": "Kaffeepause",
+        "heading": "Zwei Proben mit zwölf Stunden Abstand",
+        "paragraphs": [
+          "In Spanien isst man an Silvester um Mitternacht zu jedem der 12 Glockenschläge eine Weintraube. In Madrid hat schon die Probe für diesen Brauch einen eigenen Namen. Sie heißt „Preúvas“.",
+          "Wie Europa Press berichtet, hatten einige der Besucher am Mittwochmittag unter der Uhr an der Puerta del Sol die üblichen 12 Trauben dabei. Andere griffen zu Maisflips, den sogenannten Gusanitos, oder zu bunten Schokolinsen der Marke Lacasitos.",
+          "Wer die Mittagsprobe verpasst hat, bekommt auf demselben Platz eine zweite Gelegenheit. Laut dem von El Diario de Madrid veröffentlichten Programm endet das Konzert von Kiss FM am 30. Dezember um 23:59 Uhr. Eine Minute später soll die Uhr zur Mitternachtsprobe schlagen."
+        ]
+      },
+      "en": {
+        "title": "Corn puffs join the grapes at Madrid’s noon New Year rehearsal",
+        "description": "Dozens of people were ready to welcome 2027 in Madrid’s Puerta del Sol at 12 noon on 30 December. Some came with brightly coloured chocolate sweets.",
+        "category": "Coffee Break",
+        "heading": "Two rehearsals, twelve hours apart",
+        "paragraphs": [
+          "In Spain, the tradition on New Year’s Eve is to eat one grape for each of the 12 strokes of midnight. In Madrid even the rehearsal has a name of its own. Locals call it “preúvas”.",
+          "According to Europa Press, some of the people gathered beneath the clock in Puerta del Sol at noon on Wednesday brought the customary 12 grapes. Others opted for corn puffs known as gusanitos or colourful chocolate sweets called Lacasitos.",
+          "Anyone who missed the noon gathering gets a second chance in the same square. The programme published by El Diario de Madrid has the Kiss FM concert ending at 23:59 on 30 December. One minute later the clock is due to chime for the midnight rehearsal."
+        ]
+      }
     }
   },
   "revisions": {
