@@ -3031,6 +3031,29 @@
           }
         ]
       }
+    },
+    "ankara-yilbasi-kizilay-son-metro-2026-12-30": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "verifiedOn": "2026-12-30",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-30",
+      "sourceReview": {
+        "sourceUrl": "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+        "publisher": "EGO Genel Müdürlüğü",
+        "publisherUrl": "https://www.ego.gov.tr/sayfa/4/ego-hakkinda",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-30",
+        "risk": "standard",
+        "notes": "EGO’s corporate page identifies the Ankara operator. Its unsigned service notice of 29 December 2026 lists separate last departures for M1–M3 and M4, plus ANKARAY terminal departures and arrival at Kızılay. The 03:00 ANKARAY time is an arrival. The bus section distinguishes 122 extra feeder trips from 222 night services. All times are scheduled local times for the night into 1 January 2027. The archive photo depicts the network without identifying a specific station.",
+        "supportingSources": []
+      }
     }
   }
 }
