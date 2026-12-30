@@ -9000,6 +9000,63 @@
           "Crews have loaded fireworks onto eight barges in the harbour. The Harbour Bridge and the Sydney Opera House are among the launch sites for the midnight display."
         ]
       }
+    },
+    "o-ses-turkiye-yilbasi-hadise-2026-12-30": {
+      "format": "report",
+      "published": "2026-12-30",
+      "source": "https://www.dizidoktoru.com/o-ses-turkiye-yilbasi-ozel-yilbasi-gecesine-damga-vuracak",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-01",
+      "sourceName": "Dizi Doktoru",
+      "additionalSources": [
+        {
+          "name": "TV8",
+          "url": "https://www.tv8.com.tr/o-ses-turkiye/antep-gelini-yakinda-tv8-de-o-ses-turkiye-177420-video.htm",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Birsen Altuntaş",
+          "url": "https://www.birsenaltuntas.com/magazin/busra-develi-melis-isiten-ve-filenin-sultanlari-o-ses-yilbasinda/80568/",
+          "date": "2026-12-20"
+        }
+      ],
+      "tr": {
+        "title": "O Ses Türkiye’de yılbaşı gecesi Hadise jüride, üç voleybolcu sahnede",
+        "description": "Zehra Güneş, Aylin Sarıoğlu Acar ve Cansu Özbay bu kez mikrofon başına geçiyor. TV8’deki yılbaşı özel bölümü 31 Aralık’ta Almanya saatiyle 18.00’de başlayacak.",
+        "category": "Müzik ve kültür",
+        "heading": "Aynı sahnede iki ayrı üçlü",
+        "paragraphs": [
+          "Dizi Doktoru’nun 29 Aralık’ta yayımladığı programda üç voleybolcunun adı birlikte geçiyor. Gecenin bir diğer üçlüsünü ise oyuncular Pelin Akil, Dolunay Soysert ve Ebru Özkan oluşturuyor.",
+          "Hadise, Murat Boz ve Seda Sayan şarkıları jüri koltuğundan dinleyecek. Komedyenler İbrahim Büyükak ve Eser Yenenler de jüride ikili olarak yer alacak.",
+          "Konuklar arasında Büşra Develi, Ekin Koç ve Mert Fırat da var. Müzik programında ise Serdar Ortaç ve rapçi Eypio’nun adları öne çıkıyor.",
+          "TV8, O Ses Türkiye Yılbaşı Özel’in başlangıç saatini Türkiye için 20.00 olarak duyurdu. Almanya’dan takip edecekler için iki saatlik fark, programın akşam altıda başlaması demek."
+        ]
+      },
+      "de": {
+        "title": "Silvester bei O Ses Türkiye: Hadise in der Jury, drei Volleyballerinnen am Mikrofon",
+        "description": "Zehra Güneş, Aylin Sarıoğlu Acar und Cansu Özbay treten in der Silvesterausgabe von O Ses Türkiye auf. In Deutschland beginnt die Sendung auf TV8 am 31. Dezember um 18 Uhr.",
+        "category": "Musik und Kultur",
+        "heading": "Zwei Trios aus Sport und Fernsehen",
+        "paragraphs": [
+          "In der am 29. Dezember veröffentlichten Programmübersicht von Dizi Doktoru stehen die drei Volleyballerinnen gemeinsam auf der Liste. Ein zweites Trio bilden die Schauspielerinnen Pelin Akil, Dolunay Soysert und Ebru Özkan.",
+          "Hadise hört den Gästen diesmal aus der Jury zu. Neben Murat Boz und Seda Sayan gehören auch die beiden Komiker İbrahim Büyükak und Eser Yenenler dazu, die als Duo antreten.",
+          "Auch Büşra Develi, Ekin Koç und Mert Fırat greifen zum Mikrofon. Für die musikalischen Gastauftritte sind unter anderem Popsänger Serdar Ortaç und Rapper Eypio angekündigt.",
+          "TV8 gibt den Sendebeginn für die Türkei mit 20 Uhr an. In Deutschland ist es an Silvester dann erst 18 Uhr."
+        ]
+      },
+      "en": {
+        "title": "Hadise joins the O Ses Türkiye jury as three volleyball players take the stage",
+        "description": "Zehra Güneş, Aylin Sarıoğlu Acar and Cansu Özbay will sing on TV8’s New Year’s Eve special. The show starts at 6 pm in Germany on 31 December.",
+        "category": "Music and culture",
+        "heading": "Two trios from the court and the screen",
+        "paragraphs": [
+          "The line-up published by Dizi Doktoru on 29 December lists the three volleyball players together. Actors Pelin Akil, Dolunay Soysert and Ebru Özkan form a second trio on the bill.",
+          "Hadise will listen from the judging panel alongside Murat Boz and Seda Sayan. Comedians İbrahim Büyükak and Eser Yenenler will join the panel as a duo.",
+          "Büşra Develi, Ekin Koç and Mert Fırat are also due to sing. The musical guests include Turkish pop singer Serdar Ortaç and rapper Eypio.",
+          "TV8 has announced an 8 pm start in Türkiye for the New Year’s Eve edition of O Ses Türkiye. That puts the start of the show two hours earlier on clocks in Germany."
+        ]
+      }
     }
   },
   "revisions": {
