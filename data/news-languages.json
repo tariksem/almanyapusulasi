@@ -8847,6 +8847,56 @@
           "Round 14 starts on December 30 at 14:00 in Istanbul, 12:00 in Germany. The four highest-ranked players after round 19 will meet in the semifinals. The two winners will then play for the world title."
         ]
       }
+    },
+    "gosau-shiffrin-111-zafer-2026-12-30": {
+      "format": "report",
+      "published": "2026-12-30",
+      "source": "https://www.fis-ski.com/alpine-skiing/news/2026-27/-uncoordinated-shiffrin-back-on-top-with-slalom-victory",
+      "sourceDate": "2026-12-29",
+      "legalStatus": "reported_event",
+      "reviewBy": "2026-12-31",
+      "sourceName": "FIS",
+      "additionalSources": [
+        {
+          "name": "FIS – Dachstein West / Gosau",
+          "url": "https://www.fis-ski.com/DB/general/results.html?raceid=131609&sectorcode=AL",
+          "date": "2026-12-30",
+          "dateType": "checked"
+        }
+      ],
+      "tr": {
+        "title": "Shiffrin 111. Dünya Kupası zaferini Gosau’da kazandı",
+        "description": "Mikaela Shiffrin, Avusturya’daki slalom yarışında ilk inişi 0,22 saniye geride tamamladı. İkinci inişte liderliği alan ABD’li kayakçı bu sezon ilk kez kazandı.",
+        "category": "Spor Arenası",
+        "heading": "Moltzan ikinci inişte daha hızlıydı",
+        "paragraphs": [
+          "29 Aralık’ta Gosau’da ilk inişin ardından İsveçli Anna Swenn Larsson liderdi. Ona yarım saniyeden daha yakın tek rakibi, ikinci sıradaki Shiffrin’di.",
+          "İkinci inişte ABD’li Paula Moltzan, Shiffrin’den daha iyi bir süre yaparak altıncılıktan ikinciliğe yükseldi. Ancak ilk inişte açılan farkı kapatamadı. Swenn Larsson ise yarışı dördüncü bitirdi.",
+          "Shiffrin iki inişte toplam 1 dakika 50,69 saniyeyle kazandı. Moltzan 0,66 saniye, üçüncü olan Hırvat Zrinka Ljutić ise 0,73 saniye geride kaldı. Shiffrin’in Dünya Kupası’ndaki 111 galibiyetinin 74’ü slalomda geldi."
+        ]
+      },
+      "de": {
+        "title": "Shiffrin holt in Gosau ihren 111. Weltcupsieg",
+        "description": "Nach dem ersten Lauf lag Mikaela Shiffrin im Slalom von Gosau 0,22 Sekunden zurück. Im zweiten Durchgang übernahm die Amerikanerin die Führung und feierte ihren ersten Saisonsieg.",
+        "category": "Sportarena",
+        "heading": "Moltzan war im zweiten Lauf schneller",
+        "paragraphs": [
+          "Am 29. Dezember führte in Gosau in Österreich zunächst die Schwedin Anna Swenn Larsson. Nur die zweitplatzierte Shiffrin blieb im ersten Durchgang weniger als eine halbe Sekunde hinter ihr.",
+          "Im zweiten Lauf war Shiffrins US-Teamkollegin Paula Moltzan schneller als die spätere Siegerin. Sie rückte von Rang sechs auf zwei vor, konnte den Rückstand aus dem ersten Lauf aber nicht ganz aufholen. Swenn Larsson fiel auf Platz vier zurück.",
+          "Shiffrin gewann in einer Gesamtzeit von 1:50,69 Minuten. Moltzan fehlten 0,66 Sekunden, der drittplatzierten Kroatin Zrinka Ljutić 0,73 Sekunden. Von ihren 111 Weltcupsiegen hat Shiffrin 74 im Slalom geholt."
+        ]
+      },
+      "en": {
+        "title": "Shiffrin claims her 111th World Cup win in Gosau",
+        "description": "Mikaela Shiffrin trailed by 0.22 seconds after the opening run of the slalom in Gosau, Austria. The American took the lead on the second run for her first win of the season.",
+        "category": "Sports Arena",
+        "heading": "Moltzan went faster on the second run",
+        "paragraphs": [
+          "Sweden’s Anna Swenn Larsson led after the first run on December 29. Shiffrin, in second, was the only skier within half a second of her.",
+          "US teammate Paula Moltzan beat Shiffrin’s time on the second run to climb from sixth to second. It was still short of what she needed to close the gap from the opening run. Swenn Larsson slipped to fourth.",
+          "Shiffrin won in a combined 1:50.69, finishing 0.66 seconds ahead of Moltzan and 0.73 ahead of Croatia’s Zrinka Ljutić in third. Slalom now accounts for 74 of Shiffrin’s 111 World Cup wins."
+        ]
+      }
     }
   },
   "revisions": {
