@@ -3154,6 +3154,29 @@
           }
         ]
       }
+    },
+    "rtlzwei-nicolas-cage-yilbasi-2026-12-30": {
+      "state": "published",
+      "category": "Müzik ve kültür",
+      "topic": "culture",
+      "source": "https://www.presseportal.de/pm/6605/6418136",
+      "sourceDate": "2026-12-30",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2026-12-30",
+      "priority": 7,
+      "editorialV4EnrichedOn": "2026-12-30",
+      "sourceReview": {
+        "sourceUrl": "https://www.presseportal.de/pm/6605/6418136",
+        "publisher": "RTLZWEI",
+        "publisherUrl": "https://www.rtl2.de/unsere-services/impressum-kontakt",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-30",
+        "risk": "standard",
+        "notes": "RTLZWEI issued its own programme on Presseportal (ots) at 09:00 on 30 December 2026. Its imprint identifies RTL2 Fernsehen GmbH & Co. KG. The dated Wednesday section lists both films, times, roles and the 1971 inspiration. Thursday gives the host, duration, music count, cover and seven-day RTL+ replay. Friday lists 2012 at 20:15. These are announced times in Germany. The WonderCon archive image shows Cage on 3 April 2010, not a film still.",
+        "supportingSources": []
+      }
     }
   }
 }
