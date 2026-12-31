@@ -3481,6 +3481,29 @@
           }
         ]
       }
+    },
+    "antalya-konyaalti-yilin-son-gunu-deniz-2026-12-31": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "source": "https://www.dha.com.tr/foto-galeri/antalyada-yilin-son-gununu-sahilde-gecirdiler-3010308",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "verifiedOn": "2026-12-31",
+      "priority": 6,
+      "editorialV4EnrichedOn": "2026-12-31",
+      "sourceReview": {
+        "sourceUrl": "https://www.dha.com.tr/foto-galeri/antalyada-yilin-son-gununu-sahilde-gecirdiler-3010308",
+        "publisher": "Demirören Haber Ajansı (DHA)",
+        "publisherUrl": "https://www.dha.com.tr/kunye/",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2026-12-31",
+        "risk": "standard",
+        "notes": "Aysu Dursun’s Antalya photo dispatch for DHA, published 31 December 2026 at 15:48, describes walkers and bathers at Konyaaltı and drone coverage. The 17°C figure is for air. DHA attributes sea readings to MGM for Kemer (17.9), Alanya (18.1) and Finike (18.5), with none for Konyaaltı. The separately licensed 15 November aerial photograph is archival.",
+        "supportingSources": []
+      }
     }
   }
 }
