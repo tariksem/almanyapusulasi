@@ -3284,6 +3284,44 @@
           }
         ]
       }
+    },
+    "merz-yeni-yil-mesaji-2026-12-31": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.rnd.de/politik/neujahrsansprache-was-merz-deutschland-fuers-neue-jahr-wuenscht-VPLAQQVEG5HLRATEXUPWYJ5R2I.html",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2026-12-31",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2026-12-31",
+      "sourceReview": {
+        "sourceUrl": "https://www.rnd.de/politik/neujahrsansprache-was-merz-deutschland-fuers-neue-jahr-wuenscht-VPLAQQVEG5HLRATEXUPWYJ5R2I.html",
+        "publisher": "RND/dpa",
+        "publisherUrl": "https://www.rnd.de/impressum/",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-31",
+        "risk": "standard",
+        "notes": "RND credits RND/dpa, Berlin, 31 December 2026 at 00:00 CET. The advance text of the second address covers patience in democratic debate, opposition to xenophobia and antisemitism, education, jobs, care and compromise. The evening broadcast is scheduled. No claim of enacted measures. RND imprint checked. The Munich portrait predates the address.",
+        "supportingSources": [
+          {
+            "url": "https://www.reuters.com/world/merz-urges-germans-new-year-message-have-confidence-future-2026-12-30/",
+            "publisher": "Reuters",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-31",
+            "supports": "Independent Reuters account posted 30 December at 23:06 UTC, Berlin dateline 31 December. Confirms the appeal for confidence and concerns about democracy after recent elections."
+          },
+          {
+            "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+            "publisher": "tagesschau.de",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-31",
+            "supports": "31 December 2026 at 00:00 CET. Confirms the wording on xenophobia and antisemitism, the everyday concerns, small steps and volunteering. Overlaps with the agency text."
+          }
+        ]
+      }
     }
   }
 }
