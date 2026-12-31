@@ -9160,6 +9160,48 @@
           "In his second New Year address as chancellor, Merz says the government will have to reach its goals in small steps and that political compromise takes time. He points to the work of volunteers across Germany as an example of people already pulling together."
         ]
       }
+    },
+    "yilbasi-hannover-bremen-hamburg-garlari-2026-12-31": {
+      "format": "report",
+      "published": "2026-12-31",
+      "source": "https://www.presseportal.de/blaulicht/pm/70246/6418437",
+      "sourceDate": "2026-12-30",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "sourceName": "Bundespolizeidirektion Hannover",
+      "tr": {
+        "title": "Yılbaşı gecesi Hannover, Bremen ve Hamburg garlarına polis takviyesi",
+        "description": "Federal polis 31 Aralık gecesi üç kentin ana garlarında ekip sayısını artıracak. Hamburg’da Jungfernstieg, Landungsbrücken ve Reeperbahn S-Bahn istasyonları da öncelikli noktalar arasında.",
+        "category": "Gündem ve siyaset",
+        "heading": "Hannover’de iki polis teşkilatı birlikte çalışacak",
+        "paragraphs": [
+          "Hannover Merkez Garı ve çevresinde yılbaşı gecesi federal polis ile Hannover Emniyet Müdürlüğü ekipleri birlikte görev yapacak. Federal polisin Hannover bölge müdürlüğü, 30 Aralık’ta açıkladığı planda Bremen ve Hamburg ana garlarına da ek ekipler göndereceğini duyurdu.",
+          "Hamburg’da ekiplerin yoğunlaşacağı noktaları önceki yılların deneyimi belirledi. Federal polis, ana garın yanı sıra banliyö trenlerinin durduğu Jungfernstieg, Landungsbrücken ve Reeperbahn istasyonlarını da bu kapsamda saydı.",
+          "Üç kentteki görevlilere federal çevik kuvvet ve mobil denetim ekipleri destek verecek. Sivil polisler de görev alacak. Yolcular, ihtiyaç duyduklarında istasyonlardaki ekiplere doğrudan başvurabilecek."
+        ]
+      },
+      "de": {
+        "title": "Mehr Bundespolizei an Silvester in Hannover, Bremen und Hamburg",
+        "description": "Die Bundespolizei verstärkt am 31. Dezember ihre Teams an den drei Hauptbahnhöfen. In Hamburg stehen auch die S-Bahn-Stationen Jungfernstieg, Landungsbrücken und Reeperbahn im Fokus.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Gemeinsamer Einsatz am Hauptbahnhof Hannover",
+        "paragraphs": [
+          "Rund um den Hauptbahnhof Hannover sind in der Silvesternacht Bundespolizei und Polizeidirektion Hannover gemeinsam im Einsatz. Auch an den Hauptbahnhöfen in Bremen und Hamburg sollen zusätzliche Kräfte vor Ort sein, teilte die Bundespolizeidirektion Hannover am 30. Dezember mit.",
+          "In Hamburg orientiert sich die Bundespolizei bei der Auswahl ihrer Schwerpunkte an den Erfahrungen der vergangenen Jahre. Neben dem Hauptbahnhof zählen dazu die drei S-Bahn-Stationen Jungfernstieg, Landungsbrücken und Reeperbahn.",
+          "Unterstützung kommt von der Bundesbereitschaftspolizei und einer mobilen Kontroll- und Überwachungseinheit. Auch Zivilfahnder sind dabei. Reisende können sich mit Fragen direkt an die Einsatzkräfte vor Ort wenden."
+        ]
+      },
+      "en": {
+        "title": "Extra federal police at Hannover, Bremen and Hamburg stations on New Year’s Eve",
+        "description": "Federal police will reinforce teams at all three main stations on December 31. In Hamburg, they will also focus on the Jungfernstieg, Landungsbrücken and Reeperbahn S-Bahn stops.",
+        "category": "Current affairs and politics",
+        "heading": "Joint patrols around Hannover’s main station",
+        "paragraphs": [
+          "Federal officers will work alongside local police around Hannover’s main station on New Year’s Eve. In a December 30 announcement, the federal police directorate in Hannover said it would also send additional officers to the main stations in Bremen and Hamburg.",
+          "In Hamburg, experience from previous years shaped the choice of locations. Police singled out three stops on the urban rail network in addition to the main station. They are Jungfernstieg, Landungsbrücken and Reeperbahn.",
+          "Federal reserve police and a mobile monitoring unit will support the teams on duty. Plainclothes officers will also take part. Travellers will be able to approach officers at the stations for assistance."
+        ]
+      }
     }
   },
   "revisions": {
