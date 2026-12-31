@@ -9106,6 +9106,60 @@
           "Anyone who missed the noon gathering gets a second chance in the same square. The programme published by El Diario de Madrid has the Kiss FM concert ending at 23:59 on 30 December. One minute later the clock is due to chime for the midnight rehearsal."
         ]
       }
+    },
+    "merz-yeni-yil-mesaji-2026-12-31": {
+      "format": "report",
+      "published": "2026-12-31",
+      "source": "https://www.rnd.de/politik/neujahrsansprache-was-merz-deutschland-fuers-neue-jahr-wuenscht-VPLAQQVEG5HLRATEXUPWYJ5R2I.html",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "sourceName": "RND/dpa",
+      "additionalSources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/merz-urges-germans-new-year-message-have-confidence-future-2026-12-30/",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+          "date": "2026-12-31"
+        }
+      ],
+      "tr": {
+        "title": "Merz’den yeni yıl mesajında yabancı düşmanlığına karşı çağrı",
+        "description": "Almanya Başbakanı Friedrich Merz, 2027’ye girerken topluma bölünmeye karşı durma çağrısı yaptı. Kendisinin de yılı kaygılarla kapattığını söyledi.",
+        "category": "Gündem ve siyaset",
+        "heading": "Merz’in gündeminde okul, iş ve bakım kaygıları var",
+        "paragraphs": [
+          "Friedrich Merz, 31 Aralık akşamı yayımlanacak yeni yıl konuşmasında, demokratik süreçler zaman aldığında sabırlı olunmasını istiyor. Önceden basına dağıtılan metinde Başbakan, radikal akımlara, yabancı düşmanlığına ve antisemitizme alan açılmaması gerektiğini vurguluyor.",
+          "Merz, insanların yeni yıla hangi sorularla girdiğini anlatırken eğitimden iş güvencesine, hastalık halinde ve bakıma ihtiyaç duyulduğunda kimin destek olacağına kadar gündelik hayattan örnekler veriyor. Son seçimlerin ardından demokrasinin geleceği için endişelenenleri de anladığını söylüyor.",
+          "Başbakan olarak ikinci yeni yıl konuşmasını yapan Merz, hükümetin hedeflerine küçük adımlarla ulaşabileceğini belirtiyor. Siyasi uzlaşmanın zaman istediğini söyleyen Merz, ülkedeki dayanışmaya örnek olarak gönüllü işlerde çalışanları gösteriyor."
+        ]
+      },
+      "de": {
+        "title": "Merz ruft zum Jahreswechsel dazu auf, Fremdenfeindlichkeit entgegenzutreten",
+        "description": "In seiner Neujahrsansprache für 2027 warnt Bundeskanzler Friedrich Merz vor einer Spaltung der Gesellschaft. Auch er selbst gehe mit Sorgen ins neue Jahr.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Was die Menschen in Schule, Beruf und Pflege beschäftigt",
+        "paragraphs": [
+          "Wenn demokratische Entscheidungen Zeit brauchen, bittet Friedrich Merz um Geduld. Zugleich fordert er dazu auf, radikalen Kräften, Fremdenfeindlichkeit und Antisemitismus keinen Platz einzuräumen. Das geht aus dem vorab verbreiteten Text seiner Neujahrsansprache hervor, die am Silvesterabend ausgestrahlt werden soll.",
+          "Merz spricht über die Erwartungen an die Bildung, die Sicherheit des eigenen Arbeitsplatzes und die Frage, wer bei Krankheit oder Pflegebedürftigkeit hilft. Er könne auch nachvollziehen, dass sich Menschen nach den jüngsten Wahlen um die Demokratie sorgten.",
+          "In seiner zweiten Neujahrsansprache als Kanzler stellt Merz für die Arbeit der Regierung viele kleine Schritte in Aussicht. Politische Kompromisse bräuchten Zeit. Wie viel Zusammenhalt es im Land schon gebe, zeige der Einsatz der vielen Menschen, die sich ehrenamtlich engagieren."
+        ]
+      },
+      "en": {
+        "title": "Merz urges Germans to stand against xenophobia in New Year message",
+        "description": "German Chancellor Friedrich Merz warns against social division as Germany heads into 2027. He acknowledges that he too has concerns as the year draws to a close.",
+        "category": "Current affairs and politics",
+        "heading": "Schools, jobs and care feature in the address",
+        "paragraphs": [
+          "Friedrich Merz asks people to be patient when democratic decisions take time. He also urges them to resist extremism, xenophobia and antisemitism, according to the advance text of his address scheduled for broadcast on New Year’s Eve.",
+          "Merz describes the questions people face about education, the security of their jobs and who will support them if they fall ill or need long-term care. He says he understands why recent elections have left some people worried about democracy.",
+          "In his second New Year address as chancellor, Merz says the government will have to reach its goals in small steps and that political compromise takes time. He points to the work of volunteers across Germany as an example of people already pulling together."
+        ]
+      }
     }
   },
   "revisions": {
