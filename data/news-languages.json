@@ -8964,16 +8964,32 @@
     "sidney-yilbasi-cifte-selale-2026-12-30": {
       "format": "report",
       "published": "2026-12-30",
-      "source": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
-      "sourceDate": "2026-12-31",
+      "source": "https://7news.com.au/news/nsw/details-of-harbour-bridge-spectacular-revealed-as-rain-threatens-to-keep-crowds-away-c-23349673",
+      "sourceDate": "2026-12-29",
       "legalStatus": "reported_event",
       "reviewBy": "2027-01-03",
-      "sourceName": "The Guardian",
+      "sourceName": "7NEWS",
       "additionalSources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+          "date": "2026-12-31"
+        },
         {
           "name": "Associated Press",
           "url": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02",
           "date": "2026-12-31"
+        },
+        {
+          "name": "Australian Associated Press / Canberra CityNews",
+          "url": "https://citynews.com.au/2026/nye-fireworks-promise-to-be-better-than-ever/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "City of Sydney",
+          "url": "https://www.sydneynewyearseve.com/fireworks",
+          "date": "2026-12-30",
+          "dateType": "checked"
         }
       ],
       "tr": {
@@ -8985,7 +9001,8 @@
           "Sidney Limanı’nda yılbaşı kalabalığı çarşamba akşamından toplanmaya başladı. Kıyıda manzarayı en iyi gören noktaları kapmak isteyenlerden bazıları geceyi orada geçirdi.",
           "Perşembe sabahı hafif yağmura rağmen kıyı yine kalabalıktı. Bondi Plajı’nda da izleyiciler şemsiyelerini açıp yağmurluklarını giyerek gösteriyi izledi.",
           "Gece yarısı limanda başlayan gösteri 12 dakika sürdü. Köprünün kemeri üzerinde kırmızı havai fişekler açılırken aşağıda tekneler demirlemişti.",
-          "Organizatörler gösteri öncesinde dokuz tondan fazla havai fişek kullanmayı planladıklarını açıklamıştı. Ateşleme noktaları arasında köprü ve Opera Binası’nın yanı sıra limandaki mavnalar da vardı."
+          "Organizatörler gösteri öncesinde dokuz tondan fazla havai fişek kullanmayı planladıklarını açıklamıştı. Ateşleme noktaları arasında köprü ve Opera Binası’nın yanı sıra limandaki mavnalar da vardı.",
+          "Gösteriyi hazırlayan ekipten Fortunato Foti, yılbaşından önce köprünün kemerinden ve altından iki ayrı ışık şelalesi akıtmayı planladıklarını anlatmıştı."
         ]
       },
       "de": {
@@ -8997,7 +9014,8 @@
           "Die ersten Zuschauer kamen bereits am Mittwochabend zum Hafen von Sydney. Einige übernachteten am Ufer, um sich einen Platz mit freier Sicht zu sichern.",
           "Trotz leichten Regens war es am Donnerstag schon früh voll. Am Bondi Beach sahen sich die Menschen das Feuerwerk mit Regenschirmen und in Regenjacken an.",
           "Das Feuerwerk im Hafen begann um Mitternacht und dauerte zwölf Minuten. Über dem Brückenbogen leuchteten rote Feuerwerkssterne auf, darunter lagen Boote vor Anker.",
-          "Im Vorfeld hatten die Veranstalter mehr als neun Tonnen Feuerwerk angekündigt. Die Feuerwerkskörper stiegen unter anderem von der Brücke, vom Opernhaus und von Lastkähnen im Hafen auf."
+          "Im Vorfeld hatten die Veranstalter mehr als neun Tonnen Feuerwerk angekündigt. Die Feuerwerkskörper stiegen unter anderem von der Brücke, vom Opernhaus und von Lastkähnen im Hafen auf.",
+          "Fortunato Foti hatte vor Silvester angekündigt, dass Funken wie zwei Wasserfälle vom Brückenbogen und von der Unterseite der Brücke herabregnen sollten."
         ]
       },
       "en": {
@@ -9009,7 +9027,8 @@
           "The first spectators made their way to Sydney Harbour on Wednesday evening. Some camped overnight to secure a spot with an uninterrupted view across the water.",
           "Even in light rain, crowds had gathered early on Thursday. At Bondi Beach, spectators watched a fireworks display in rain jackets and under umbrellas.",
           "The midnight display over the harbour lasted 12 minutes. Red fireworks burst above the arch of the bridge, with boats at anchor below.",
-          "Organisers had announced plans to use more than nine tonnes of fireworks. Launch sites included the bridge, the Opera House and barges in the harbour."
+          "Organisers had announced plans to use more than nine tonnes of fireworks. Launch sites included the bridge, the Opera House and barges in the harbour.",
+          "Ahead of the show, pyrotechnician Fortunato Foti had outlined plans for two cascades of sparks, one from the arch and one from the underside of the bridge."
         ]
       }
     },
