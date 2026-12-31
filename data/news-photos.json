@@ -2794,6 +2794,21 @@
       "image": "/assets/news/photos/auckland-sky-tower-2027-yilbasi-2026-12-31.jpg",
       "licenseVerifiedOn": "2026-12-31",
       "archiveYear": 2023
+    },
+    "taksim-istiklal-yilbasi-kalabaligi-2026-12-31": {
+      "file": "Istiklal-street.jpg",
+      "author": "Engin Akyurt",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Istiklal-street.jpg",
+      "alt": "İstiklal Caddesi’nde akşam kalabalığı ve kırmızı tramvay. 5 Şubat 2011 tarihli arşiv fotoğrafı.",
+      "altI18n": {
+        "de": "Menschenmenge und rote Straßenbahn am Abend auf der İstiklal Caddesi. Archivfoto vom 5. Februar 2011.",
+        "en": "An evening crowd and a red tram on İstiklal Avenue. Archive photo from February 5, 2011."
+      },
+      "image": "/assets/news/photos/taksim-istiklal-yilbasi-kalabaligi-2026-12-31.jpg",
+      "licenseVerifiedOn": "2026-12-31",
+      "archiveYear": 2011
     }
   }
 }
