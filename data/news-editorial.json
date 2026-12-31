@@ -3412,6 +3412,37 @@
           }
         ]
       }
+    },
+    "taksim-istiklal-yilbasi-kalabaligi-2026-12-31": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://m.aa.com.tr/tr/gundem/taksim-meydani-ve-istiklal-caddesinde-yilbasi-yogunlugu/4177299",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2026-12-31",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-31",
+      "sourceReview": {
+        "sourceUrl": "https://m.aa.com.tr/tr/gundem/taksim-meydani-ve-istiklal-caddesinde-yilbasi-yogunlugu/4177299",
+        "publisher": "Anadolu Ajansı",
+        "publisherUrl": "https://m.aa.com.tr/tr/p/kunye",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-31",
+        "risk": "standard",
+        "notes": "Mustafa Mert Karaca’s Istanbul dispatch for Anadolu Ajansı dated 31 December 2026 documents the growing crowd, difficulty walking along İstiklal and checks at both entrances. The agency masthead identifies Anadolu Ajansı T.A.Ş. The account describes conditions before midnight, without a precise crowd count. The 2011 street scene is archival and does not depict this patrol.",
+        "supportingSources": [
+          {
+            "url": "https://www.dha.com.tr/gundem/taksimde-yeni-yila-saatler-kala-atli-polislerle-denetim-3010448",
+            "publisher": "Demirören Haber Ajansı",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-31",
+            "supports": "Berkay Güneş and Mehmet Ala reported from Istanbul at 19:00 local time on 31 December 2026. Their account independently confirms extra policing at Taksim and documents the mounted patrol from the Republic Monument along İstiklal and tourists filming it."
+          }
+        ]
+      }
     }
   }
 }

@@ -9287,6 +9287,55 @@
           "Tower operator SkyCity had planned a five-and-a-half-minute display. In its December 23 announcement, the company said the team spent six months preparing for the show, including 250 hours of programming."
         ]
       }
+    },
+    "taksim-istiklal-yilbasi-kalabaligi-2026-12-31": {
+      "format": "report",
+      "published": "2026-12-31",
+      "source": "https://m.aa.com.tr/tr/gundem/taksim-meydani-ve-istiklal-caddesinde-yilbasi-yogunlugu/4177299",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "sourceName": "Anadolu Ajansı",
+      "additionalSources": [
+        {
+          "name": "Demirören Haber Ajansı",
+          "url": "https://www.dha.com.tr/gundem/taksimde-yeni-yila-saatler-kala-atli-polislerle-denetim-3010448",
+          "date": "2026-12-31"
+        }
+      ],
+      "tr": {
+        "title": "Yılbaşına saatler kala İstiklal’de adım atmak zorlaştı",
+        "description": "İstanbul’da Taksim Meydanı’ndaki kalabalık akşama doğru büyüdü. İstiklal Caddesi’nde atlı polisleri görenler telefonlarına sarıldı.",
+        "category": "Gündem ve siyaset",
+        "heading": "Cumhuriyet Anıtı’ndan caddeye atlı devriye",
+        "paragraphs": [
+          "Yeni yılı Beyoğlu’nda karşılamak isteyen binlerce kişi 31 Aralık’ta Taksim’e geldi. Anadolu Ajansının aktardığına göre meydanın çevresi saat geçtikçe kalabalıklaştı. İstiklal Caddesi’nde yayalar güçlükle ilerledi.",
+          "Hem meydana hem de caddeye girişte polis kontrol noktaları kurdu. Ekipler buralarda çantaları kontrol etti ve üst araması yaptı.",
+          "Kalabalığın içinde en çok dikkat çekenlerden biri atlı devriyeydi. Demirören Haber Ajansına göre ekipler Taksim Cumhuriyet Anıtı’nın önünden yola çıkıp İstiklal Caddesi boyunca ilerledi. Yerli ve yabancı turistler atlı polisleri cep telefonlarıyla görüntüledi."
+        ]
+      },
+      "de": {
+        "title": "Silvester in Istanbul: Dichtes Gedränge auf der İstiklal Caddesi",
+        "description": "Am Taksim-Platz in Istanbul wurde es zum Abend hin immer voller. Als die berittene Polizei auf der İstiklal Caddesi vorbeikam, zückten viele ihre Handys.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Vom Denkmal der Republik aus ging es zu Pferd weiter",
+        "paragraphs": [
+          "Tausende kamen am 31. Dezember zum Taksim-Platz, um in Beyoğlu ins neue Jahr zu feiern. Rund um den Platz wuchs die Menschenmenge von Stunde zu Stunde, berichtete die Nachrichtenagentur Anadolu. Auf der İstiklal Caddesi kamen Fußgänger kaum noch voran.",
+          "An den Zugängen zum Platz und zur Einkaufsstraße richtete die Polizei Kontrollstellen ein. Dort durchsuchten die Einsatzkräfte Taschen und tasteten Besucher ab.",
+          "Besondere Aufmerksamkeit erregte eine Reiterstreife. Laut der Nachrichtenagentur Demirören begann die Patrouille vor dem Denkmal der Republik am Taksim-Platz und führte die İstiklal Caddesi entlang. Touristen aus dem In- und Ausland filmten die berittenen Polizisten mit ihren Handys."
+        ]
+      },
+      "en": {
+        "title": "New Year’s Eve crowds slow İstiklal Avenue to a shuffle",
+        "description": "Crowds grew around Istanbul’s Taksim Square as evening approached. On İstiklal Avenue, visitors pulled out their phones to film mounted police.",
+        "category": "Current affairs and politics",
+        "heading": "A mounted patrol sets off from the Republic Monument",
+        "paragraphs": [
+          "Thousands came to Taksim Square on December 31 to ring in the new year in Beyoğlu. Anadolu Agency reported that the crowd around the square grew by the hour. Pedestrians struggled to make their way along İstiklal Avenue.",
+          "Police set up checkpoints at the entrances to both the square and the avenue. Officers checked bags and conducted pat-downs there.",
+          "A mounted patrol caught the attention of visitors in the crowd. According to Demirören News Agency, the patrol started in front of the Republic Monument in Taksim Square and continued along İstiklal Avenue. Turkish and international tourists filmed the mounted officers on their phones."
+        ]
+      }
     }
   },
   "revisions": {
