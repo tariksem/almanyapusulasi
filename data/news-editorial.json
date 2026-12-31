@@ -3036,23 +3036,38 @@
       "state": "published",
       "category": "Gündem ve siyaset",
       "topic": "general",
-      "source": "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
-      "sourceDate": "2026-12-29",
+      "source": "https://www.ego.gov.tr/tr/haber/6582/yilbasi-kutlamalari-nedeniyle-kizilay-metro-istasyonunda-gecici-giris-duzenlemesi",
+      "sourceDate": "2026-12-30",
       "legalStatus": "reported_event",
       "reviewBy": "2027-01-02",
-      "verifiedOn": "2026-12-30",
+      "verifiedOn": "2026-12-31",
       "priority": 8,
       "editorialV4EnrichedOn": "2026-12-30",
       "sourceReview": {
-        "sourceUrl": "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+        "sourceUrl": "https://www.ego.gov.tr/tr/haber/6582/yilbasi-kutlamalari-nedeniyle-kizilay-metro-istasyonunda-gecici-giris-duzenlemesi",
         "publisher": "EGO Genel Müdürlüğü",
         "publisherUrl": "https://www.ego.gov.tr/sayfa/4/ego-hakkinda",
         "kind": "primary",
         "method": "original-publication",
-        "verifiedOn": "2026-12-30",
+        "verifiedOn": "2026-12-31",
         "risk": "standard",
-        "notes": "EGO’s corporate page identifies the Ankara operator. Its unsigned service notice of 29 December 2026 lists separate last departures for M1–M3 and M4, plus ANKARAY terminal departures and arrival at Kızılay. The 03:00 ANKARAY time is an arrival. The bus section distinguishes 122 extra feeder trips from 222 night services. All times are scheduled local times for the night into 1 January 2027. The archive photo depicts the network without identifying a specific station.",
-        "supportingSources": []
+        "notes": "Ankara operator EGO identifies its metro and bus responsibilities on its corporate page. Its 30 December station notice names the five Kızılay entrances remaining open from 18:00 local time on 31 December until celebrations end. It gives no fixed reopening time. This updates the 30 December report in place. The archive train illustrates the network, not a specific entrance.",
+        "supportingSources": [
+          {
+            "url": "https://www.ego.gov.tr/tr/haber/6586/yilbasi-kutlamalari-nedeniyle-otobus-hatlarinda-gecici-guzergah-duzenlemesi",
+            "publisher": "EGO Genel Müdürlüğü",
+            "kind": "primary",
+            "verifiedOn": "2026-12-31",
+            "supports": "EGO's 31 December notice confirms diversions on affected routes from 18:00 until congestion eases and links the alternative route table."
+          },
+          {
+            "url": "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+            "publisher": "EGO Genel Müdürlüğü",
+            "kind": "primary",
+            "verifiedOn": "2026-12-31",
+            "supports": "EGO's 29 December timetable distinguishes Kızılay departures, last inbound departures, ANKARAY arrivals, 122 feeder trips and 222 night buses."
+          }
+        ]
       }
     },
     "asagi-saksonya-bremen-yilbasi-saganak-2026-12-30": {

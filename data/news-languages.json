@@ -8703,17 +8703,19 @@
     "ankara-yilbasi-kizilay-son-metro-2026-12-30": {
       "format": "report",
       "published": "2026-12-30",
-      "source": "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
-      "sourceDate": "2026-12-29",
+      "source": "https://www.ego.gov.tr/tr/haber/6582/yilbasi-kutlamalari-nedeniyle-kizilay-metro-istasyonunda-gecici-giris-duzenlemesi",
+      "sourceDate": "2026-12-30",
       "legalStatus": "reported_event",
       "reviewBy": "2027-01-02",
       "sourceName": "EGO Genel Müdürlüğü",
       "tr": {
-        "title": "Ankara’da yılbaşı gecesi Kızılay’dan son metro 03.15’te",
-        "description": "Kızılay’dan Şehitler’e giden son M4 treni 03.15’te kalkacak. Koru ve OSB/Törekent yönüne gidecek yolcuların ise 15 dakika önce yola çıkması gerekiyor.",
+        "title": "Kızılay metrosunda yılbaşı gecesi hangi girişler açık kalacak?",
+        "description": "Ankara’da 31 Aralık saat 18.00’den itibaren Kızılay istasyonuna yalnızca beş girişten ulaşılabilecek. Şehitler yönüne son M4 treni 03.15’te kalkacak.",
         "category": "Gündem ve siyaset",
-        "heading": "Kızılay’a dönüşte son trenler daha erken",
+        "heading": "Güvenpark ve dört ayrı noktadan giriş yapılabilecek",
         "paragraphs": [
+          "EGO’ya göre yılbaşı kutlamaları bitene kadar Kızılay’da Keçiören Metrosu, Güvenpark, Sakarya Caddesi, Yüksel Caddesi ve Karanfil Sokak girişleri açık kalacak. Diğer girişlerin ne zaman açılacağı için kesin bir saat verilmedi.",
+          "Otobüsle gelecekler için de güzergâhlar değişiyor. EGO, 31 Aralık’ta yayımladığı duyuruda saat 18.00’den itibaren trafiğe kapatılan yollardan geçen otobüslerin yoğunluk dağılana kadar hangi yolları kullanacağını hat hat sıraladı.",
           "Ankara’da 31 Aralık’ı 1 Ocak 2027’ye bağlayan gece metro seferleri uzayacak. EGO’nun açıkladığı programa göre Kızılay’dan Koru ve OSB/Törekent yönlerine son trenler saat 03.00’te hareket edecek. Tüm saatler Türkiye saatiyle.",
           "Kızılay’a gitmek isteyenler için son kalkış saatleri OSB/Törekent’te 02.10, Şehitler’de 02.30, Koru’da ise 02.35.",
           "ANKARAY’ın iki ucunda da son sefer saati aynı. AŞTİ ve Dikimevi’nden 02.50’de kalkacak trenlerin Kızılay’a 03.00’te ulaşması planlanıyor.",
@@ -8721,11 +8723,13 @@
         ]
       },
       "de": {
-        "title": "Silvester in Ankara fährt die letzte Metro ab Kızılay um 03:15 Uhr",
-        "description": "Die letzte M4 nach Şehitler verlässt Kızılay um 03:15 Uhr. Wer nach Koru oder OSB/Törekent fährt, muss schon 15 Minuten früher einsteigen.",
+        "title": "Welche Eingänge zur Metrostation Kızılay bleiben an Silvester offen?",
+        "description": "In Ankara sind am 31. Dezember ab 18:00 Uhr nur fünf Zugänge zur Station Kızılay geöffnet. Die letzte M4 Richtung Şehitler fährt um 03:15 Uhr ab.",
         "category": "Politik und Zeitgeschehen",
-        "heading": "Stadteinwärts fahren die letzten Züge früher ab",
+        "heading": "Über Güvenpark und vier weitere Zugänge zur Metro",
         "paragraphs": [
+          "Bis zum Ende der Silvesterfeiern bleiben laut EGO die Eingänge Keçiören Metrosu, Güvenpark, Sakarya Caddesi, Yüksel Caddesi und Karanfil Sokak offen. Wann die übrigen Zugänge wieder öffnen, steht noch nicht fest.",
+          "Ab 18:00 Uhr fahren auch die Busse, die sonst über die gesperrten Straßen fahren, eine Umleitung, bis der Verkehr nachlässt. In der Mitteilung vom 31. Dezember hat EGO die Ersatzstrecken für die einzelnen Linien aufgelistet.",
           "In Ankara fährt die Metro in der Nacht zum 1. Januar 2027 länger als üblich. Laut Fahrplan des Betreibers EGO starten die letzten Züge nach Koru und OSB/Törekent jeweils um 3 Uhr in Kızılay. Alle Zeiten sind Ortszeiten.",
           "In Richtung Kızılay fährt die letzte Metro in OSB/Törekent um 2.10 Uhr ab, in Şehitler um 2.30 Uhr und in Koru um 2.35 Uhr.",
           "Bei der Stadtbahn ANKARAY gilt für beide Endstationen dieselbe Abfahrtszeit. Die letzten Züge verlassen AŞTİ und Dikimevi um 2.50 Uhr und sollen Kızılay um 3 Uhr erreichen.",
@@ -8733,17 +8737,31 @@
         ]
       },
       "en": {
-        "title": "Ankara’s last metro from Kızılay leaves at 03:15 on New Year’s Day",
-        "description": "The final M4 to Şehitler leaves Kızılay at 03:15. Passengers heading for Koru or OSB/Törekent need to catch a train 15 minutes earlier.",
+        "title": "Which entrances to Kızılay metro station will stay open on New Year’s Eve?",
+        "description": "Only five entrances to Ankara’s Kızılay station will be open from 18:00 on December 31. The last M4 train to Şehitler leaves at 03:15.",
         "category": "Current affairs and politics",
-        "heading": "Earlier departures into the city centre",
+        "heading": "Güvenpark and four other ways into the station",
         "paragraphs": [
+          "EGO says the Keçiören Metrosu, Güvenpark, Sakarya Caddesi, Yüksel Caddesi and Karanfil Sokak entrances will stay open until the celebrations end. It gave no exact time for the other entrances to reopen.",
+          "From 18:00, buses that normally use roads closed to traffic will take detours until congestion eases. EGO’s December 31 notice lists the alternative routes for each affected line.",
           "Ankara is extending metro hours overnight on December 31 into January 1, 2027. Operator EGO lists 3 am as the final departure from Kızılay in both directions towards Koru and OSB/Törekent. All times are local.",
           "For trips into Kızılay, the last trains leave OSB/Törekent at 2:10 am, Şehitler at 2:30 am and Koru at 2:35 am.",
           "On the ANKARAY light rail line, the last trains leave both terminals, AŞTİ and Dikimevi, at 2:50 am. They are due at Kızılay at 3 am.",
           "EGO plans 122 extra trips on 58 metro feeder bus routes. Another 222 night services will run on 29 routes between midnight and 5 am, with 109 trips from Ulus and Kızılay to the neighbourhoods and 113 in the opposite direction."
         ]
-      }
+      },
+      "additionalSources": [
+        {
+          "name": "EGO Genel Müdürlüğü",
+          "url": "https://www.ego.gov.tr/tr/haber/6586/yilbasi-kutlamalari-nedeniyle-otobus-hatlarinda-gecici-guzergah-duzenlemesi",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "EGO Genel Müdürlüğü",
+          "url": "https://www.ego.gov.tr/tr/haber/6580/yilbasi-gecesi-toplu-ulasimda-ilave-sefer-duzenlemesi",
+          "date": "2026-12-29"
+        }
+      ]
     },
     "asagi-saksonya-bremen-yilbasi-saganak-2026-12-30": {
       "format": "report",
