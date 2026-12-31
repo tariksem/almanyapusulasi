@@ -9202,6 +9202,60 @@
           "Federal reserve police and a mobile monitoring unit will support the teams on duty. Plainclothes officers will also take part. Travellers will be able to approach officers at the stations for assistance."
         ]
       }
+    },
+    "auckland-sky-tower-2027-yilbasi-2026-12-31": {
+      "format": "report",
+      "published": "2026-12-31",
+      "source": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "sourceName": "The Guardian",
+      "additionalSources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "SkyCity",
+          "url": "https://www.skycityentertainmentgroup.com/news-media/news-media/sky-tower-to-set-the-stage-for-2027/",
+          "date": "2026-12-23"
+        }
+      ],
+      "tr": {
+        "title": "Almanya’da öğle vakti, Auckland’da 2027’nin ilk dakikaları",
+        "description": "Yeni Zelanda’nın Auckland kentinde gece yarısı Sky Tower’dan havai fişekler yükseldi. Almanya’da o sırada 31 Aralık öğle vaktiydi.",
+        "category": "Gündem ve siyaset",
+        "heading": "Kiritimati’den bir saat sonra sıra Auckland’a geldi",
+        "paragraphs": [
+          "Almanya saatiyle 11’de Kiribati’ye bağlı Kiritimati Adası’nda takvim 1 Ocak 2027’ye döndü. Bir saat sonra Auckland’da geri sayım bitti. Kent merkezindeki sokakları dolduran kalabalık, Sky Tower’dan atılan havai fişekleri izledi.",
+          "Yeni Zelanda’da yılın ilk dakikaları yaşanırken Berlin’de gece yarısına daha 12 saat vardı. Auckland’daki kutlamaların fotoğraflarında kulenin çevresinde açılan havai fişekler ve sokak gösterileri de yer aldı.",
+          "Kuleyi işleten SkyCity, beş buçuk dakikalık bir gösteri planlamıştı. Şirketin 23 Aralık’ta paylaştığı bilgilere göre ekip hazırlıklara altı ay ayırdı. Sadece gösterinin programlanması 250 saat sürdü."
+        ]
+      },
+      "de": {
+        "title": "In Auckland beginnt 2027, in Deutschland ist es Mittag",
+        "description": "Um Mitternacht stieg vom Sky Tower in Auckland ein Feuerwerk auf. In Deutschland war es zu diesem Zeitpunkt erst Mittag am 31. Dezember.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Eine Stunde nach Kiritimati feierte Auckland",
+        "paragraphs": [
+          "Auf der zu Kiribati gehörenden Insel Kiritimati begann der 1. Januar 2027 um 11 Uhr deutscher Zeit. Eine Stunde später endete der Countdown in Auckland. In der Innenstadt drängten sich die Menschen auf den Straßen, um das Feuerwerk am Sky Tower zu sehen.",
+          "Als in Neuseeland die ersten Minuten des neuen Jahres verstrichen, waren es in Berlin noch 12 Stunden bis Mitternacht. Aufnahmen aus Auckland zeigen neben dem Feuerwerk rund um den Turm auch Auftritte von Straßenkünstlern.",
+          "Der Turmbetreiber SkyCity hatte für das Feuerwerk fünfeinhalb Minuten eingeplant. Wie das Unternehmen am 23. Dezember mitteilte, dauerte die Vorbereitung sechs Monate. Allein die Programmierung nahm 250 Stunden in Anspruch."
+        ]
+      },
+      "en": {
+        "title": "Auckland rings in 2027 at noon German time",
+        "description": "Fireworks lit up Auckland’s Sky Tower at midnight in New Zealand. In Germany, it was still noon on December 31.",
+        "category": "Current affairs and politics",
+        "heading": "Auckland followed Kiritimati an hour later",
+        "paragraphs": [
+          "January 1, 2027 began on the island of Kiritimati in Kiribati at 11 am German time. An hour later the countdown ended in Auckland, where crowds filled the streets downtown to watch fireworks shoot from the Sky Tower.",
+          "As the first minutes of the new year passed in New Zealand, Berlin still had 12 hours to go until midnight. Photographs of the Auckland celebrations also showed street performers entertaining the crowds.",
+          "Tower operator SkyCity had planned a five-and-a-half-minute display. In its December 23 announcement, the company said the team spent six months preparing for the show, including 250 hours of programming."
+        ]
+      }
     }
   },
   "revisions": {
