@@ -3201,7 +3201,7 @@
       "sourceDate": "2026-12-29",
       "legalStatus": "reported_event",
       "reviewBy": "2027-01-03",
-      "verifiedOn": "2026-12-30",
+      "verifiedOn": "2026-12-31",
       "priority": 7,
       "editorialV4EnrichedOn": "2026-12-30",
       "sourceReview": {
@@ -3210,22 +3210,36 @@
         "publisherUrl": "https://7news.com.au/about-us",
         "kind": "reporting",
         "method": "corroborated-report",
-        "verifiedOn": "2026-12-30",
+        "verifiedOn": "2026-12-31",
         "risk": "standard",
-        "notes": "Damian Murphy’s 29 December 2026 report for Seven Network’s 7NEWS quotes Fortunato Foti on the new upper cascade, the existing lower one, colours and shapes. AAP separately reports the double waterfall and eight barges. The two accounts differ on midnight duration, which is omitted. City schedule checked 30 December, not assigned a publication date. Times converted from Australia/Sydney to Europe/Berlin for 31 December. Plans only. Dicklyon’s 1 January 2025 archive photo shows the setting, not the new effect. CSS preview crop 16:9 at 50% 25%, original JPEG unchanged.",
+        "notes": "Rechecked Damian Murphy’s 29 December 7NEWS preview, confirming Fortunato Foti described twin cascades as a plan. Millie Roberts for AAP corroborates this preview. 31 December follow-up: Taz Ali and Patrick Daly, The Guardian live coverage first published 31 December 2026 at 10:41 CET. Midnight update and AAP and AFP images document the display over Sydney Harbour, boats, bridge and Opera House. Bondi Beach rain gear appears in David Gray’s AFP coverage. Duration as reported, tonnage attributed only to organisers in advance. Sydney midnight AEDT is 14:00 CET on 31 December. No assertion about individual planned effects. Original publication date retained. Dicklyon’s Commons JPEG from 1 January 2025 is archival. Unmodified image displayed with CSS crop 16:9 at 50% 25%.",
         "supportingSources": [
+          {
+            "url": "https://www.theguardian.com/lifeandstyle/live/2026/dec/31/new-years-eve-around-the-world-2027-arrives-latest-news-updates",
+            "publisher": "The Guardian",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-31",
+            "supports": "31 December Sydney midnight update, harbour display duration, advance estimate, photos of fireworks above boats and spectators at Bondi."
+          },
+          {
+            "url": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02",
+            "publisher": "Associated Press",
+            "kind": "reporting",
+            "verifiedOn": "2026-12-31",
+            "supports": "AP Sydney dispatch dated 31 December 2026 independently confirms the midnight fireworks, 12 minutes, launch locations, crowd arriving on Wednesday evening and light rain on Thursday."
+          },
           {
             "url": "https://citynews.com.au/2026/nye-fireworks-promise-to-be-better-than-ever/",
             "publisher": "Australian Associated Press / Canberra CityNews",
             "kind": "reporting",
-            "verifiedOn": "2026-12-30",
+            "verifiedOn": "2026-12-31",
             "supports": "Millie Roberts in Sydney for AAP, 29 December 2026, independently reports Foti’s double waterfall plan, the eight barges and the eight-minute early show."
           },
           {
             "url": "https://www.sydneynewyearseve.com/fireworks",
             "publisher": "City of Sydney",
             "kind": "primary",
-            "verifiedOn": "2026-12-30",
+            "verifiedOn": "2026-12-31",
             "supports": "City of Sydney event schedule confirms Calling Country at 21:00, We Are Warriors, illuminated boats at 21:15 and midnight fireworks from the bridge and Opera House."
           }
         ]
