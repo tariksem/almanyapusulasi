@@ -3322,6 +3322,29 @@
           }
         ]
       }
+    },
+    "yilbasi-hannover-bremen-hamburg-garlari-2026-12-31": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.presseportal.de/blaulicht/pm/70246/6418437",
+      "sourceDate": "2026-12-30",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-02",
+      "verifiedOn": "2026-12-31",
+      "priority": 8,
+      "editorialV4EnrichedOn": "2026-12-31",
+      "sourceReview": {
+        "sourceUrl": "https://www.presseportal.de/blaulicht/pm/70246/6418437",
+        "publisher": "Bundespolizeidirektion Hannover",
+        "publisherUrl": "https://bundespolizei.de/dienststellensuche/bundespolizeidirektion-hannover",
+        "kind": "official",
+        "method": "original-publication",
+        "verifiedOn": "2026-12-31",
+        "risk": "standard",
+        "notes": "BPOLD-H release 6418437 dated 30 December 2026 at 13:23 identifies the Hannover directorate as originator and news aktuell as distributor on Presseportal. The official directory confirms its remit for Lower Saxony, Hamburg and Bremen. The opening and deployment paragraphs identify three main stations, plainclothes and uniformed support, the joint Hannover operation and the three Hamburg S-Bahn stops. This describes the announced plan only. No enforcement powers, restrictions, incident predictions or operational results are asserted.",
+        "supportingSources": []
+      }
     }
   }
 }
