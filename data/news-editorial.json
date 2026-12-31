@@ -3090,36 +3090,36 @@
       "state": "published",
       "category": "Spor Arenası",
       "topic": "sport",
-      "source": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/",
-      "sourceDate": "2026-12-29",
+      "source": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
+      "sourceDate": "2026-12-30",
       "legalStatus": "reported_event",
-      "reviewBy": "2026-12-31",
-      "verifiedOn": "2026-12-30",
+      "reviewBy": "2027-01-02",
+      "verifiedOn": "2026-12-31",
       "priority": 8,
       "editorialV4EnrichedOn": "2026-12-30",
       "sourceReview": {
-        "sourceUrl": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/",
+        "sourceUrl": "https://www.fide.com/fide-world-blitz-championship-2026-magnus-carlsen-makes-it-ten-as-bodhana-sivanandan-reaches-the-womens-world-blitz-final-at-just-11/",
         "publisher": "FIDE",
         "publisherUrl": "https://www.fide.com/about-fide/",
         "kind": "primary",
         "method": "original-publication",
-        "verifiedOn": "2026-12-30",
+        "verifiedOn": "2026-12-31",
         "risk": "standard",
-        "notes": "FIDE identifies itself as the international governing body. Its 29 December account by IM Michael Rahal identifies Niemann, Gürel and Xiong, the closing four wins for Gürel and the top-four qualification rule. The report also mentions nine rounds in error. The host federation, AA and the official timetable agree on 13 open rounds. Only day-one standings are reported. Rahal also gives the six remaining open rounds and the 30 December start. The 14:00 Istanbul start corresponds to 12:00 CET.",
+        "notes": "Final update to the first-day story, retaining its original publication date. FIDE is the international chess governing body and tournament organiser. IM Michael Rahal’s report of 30 December 2026 at 22:05 UTC+1 confirms the 19-round standings, both knockout scores, the four drawn games and Armageddon in the other semifinal, Gürel’s age and silver medal and Carlsen’s tenth blitz title. The player’s assessment of his mistakes is attributed to his AA interview.",
         "supportingSources": [
           {
-            "url": "https://tsf.org.tr/haber/ediz-ilk-guenue-10-sirada-tamamladi",
+            "url": "https://tsf.org.tr/haber/gm-ediz-guerel-duenya-ikincisi",
             "publisher": "Türkiye Satranç Federasyonu",
             "kind": "primary",
-            "verifiedOn": "2026-12-30",
-            "supports": "Host federation bulletin dated 29 December confirms Istanbul, 13 rounds and Gürel in second on 10 points."
+            "verifiedOn": "2026-12-31",
+            "supports": "The host federation confirms Gürel’s silver medal in Istanbul in its 30 December final bulletin."
           },
           {
-            "url": "https://www.aa.com.tr/en/sports/us-grandmaster-hans-niemann-leads-world-blitz-chess-championship-in-istanbul/4175091",
+            "url": "https://aa.com.tr/tr/spor/2026-dunya-yildirim-satranc-sampiyonasinda-milli-satrancci-ediz-gurel-ikinci-oldu/4176194",
             "publisher": "Anadolu Ajansı",
             "kind": "reporting",
-            "verifiedOn": "2026-12-30",
-            "supports": "Kanyshai Butun on 29 December confirms Niemann on 10.5, Gürel and Xiong on 10, Erigaisi and Carlsen on 9.5."
+            "verifiedOn": "2026-12-31",
+            "supports": "Can Öcal and Çağlanur Tuncel confirm the Istanbul final result and report Gürel’s own assessment of his positions and mistakes on 30 December."
           }
         ]
       }
