@@ -2809,6 +2809,21 @@
       "image": "/assets/news/photos/taksim-istiklal-yilbasi-kalabaligi-2026-12-31.jpg",
       "licenseVerifiedOn": "2026-12-31",
       "archiveYear": 2011
+    },
+    "werl-soest-yilbasi-kosusu-pufahl-ruppert-2026-12-31": {
+      "file": "Silvesterlauf von Werl nach Soest 2022.jpg",
+      "author": "Thomas Krakow",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Silvesterlauf_von_Werl_nach_Soest_2022.jpg",
+      "alt": "Werl’den Soest’a uzanan yolda koşucular ve yol kenarındaki seyirciler. Arşiv fotoğrafı, 31 Aralık 2022.",
+      "altI18n": {
+        "de": "Läuferinnen und Läufer auf dem Weg nach Soest, Zuschauer am Straßenrand. Archivfoto vom 31. Dezember 2022.",
+        "en": "Runners on the road from Werl to Soest with spectators alongside the course. Archive photo from December 31, 2022."
+      },
+      "image": "/assets/news/photos/werl-soest-yilbasi-kosusu-pufahl-ruppert-2026-12-31.jpg",
+      "licenseVerifiedOn": "2026-12-31",
+      "archiveYear": 2022
     }
   }
 }

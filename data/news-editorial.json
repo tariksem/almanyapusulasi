@@ -3443,6 +3443,44 @@
           }
         ]
       }
+    },
+    "werl-soest-yilbasi-kosusu-pufahl-ruppert-2026-12-31": {
+      "state": "published",
+      "category": "Spor Arenası",
+      "topic": "sport",
+      "source": "https://www.welt.de/regionales/nrw/article6b3663caa11b8fcd31850588/pufahl-und-ruppert-gewinnen-silvesterlauf-von-werl.html",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-01",
+      "verifiedOn": "2026-12-31",
+      "priority": 6,
+      "editorialV4EnrichedOn": "2026-12-31",
+      "sourceReview": {
+        "sourceUrl": "https://www.welt.de/regionales/nrw/article6b3663caa11b8fcd31850588/pufahl-und-ruppert-gewinnen-silvesterlauf-von-werl.html",
+        "publisher": "WELT (dpa)",
+        "publisherUrl": "https://www.welt.de/services/article7893735/impressum.html",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2026-12-31",
+        "risk": "standard",
+        "notes": "WELT published the dpa report on 31 December 2026 at 15:16 CET (14:16 UTC in the news listing). It identifies the previous winners and Ruppert’s European steeplechase title. The independent organiser’s live results confirm both podiums, times and clubs. The race notice identifies the edition and finish. The 2022 photograph illustrates the course and does not identify any 2026 finishers.",
+        "supportingSources": [
+          {
+            "url": "https://www.silvesterlauf.com/anmeldung/ergebnisse/",
+            "publisher": "Silvesterlauf Werl–Soest",
+            "kind": "primary",
+            "verifiedOn": "2026-12-31",
+            "supports": "The 15 km ranking shows Pufahl 48:15, Nahen 48:33, Opitz 51:15, Ruppert 41:20, Bens 44:41 and Franken 45:23. Both runners-up represent LC Paderborn."
+          },
+          {
+            "url": "https://www.silvesterlauf.com/ausschreibung/",
+            "publisher": "Silvesterlauf Werl–Soest",
+            "kind": "primary",
+            "verifiedOn": "2026-12-31",
+            "supports": "The organiser lists the 45th edition on 31 December 2026, the 15 km route from Werl and the finish on Soest’s Marktplatz."
+          }
+        ]
+      }
     }
   }
 }

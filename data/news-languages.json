@@ -9336,6 +9336,62 @@
           "A mounted patrol caught the attention of visitors in the crowd. According to Demirören News Agency, the patrol started in front of the Republic Monument in Taksim Square and continued along İstiklal Avenue. Turkish and international tourists filmed the mounted officers on their phones."
         ]
       }
+    },
+    "werl-soest-yilbasi-kosusu-pufahl-ruppert-2026-12-31": {
+      "format": "report",
+      "published": "2026-12-31",
+      "source": "https://www.welt.de/regionales/nrw/article6b3663caa11b8fcd31850588/pufahl-und-ruppert-gewinnen-silvesterlauf-von-werl.html",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-01",
+      "sourceName": "WELT (dpa)",
+      "additionalSources": [
+        {
+          "name": "Silvesterlauf Werl–Soest – Ergebnisse 2026",
+          "url": "https://www.silvesterlauf.com/anmeldung/ergebnisse/",
+          "date": "2026-12-31",
+          "dateType": "checked"
+        },
+        {
+          "name": "Silvesterlauf Werl–Soest – Ausschreibung 2026",
+          "url": "https://www.silvesterlauf.com/ausschreibung/",
+          "date": "2026-12-31",
+          "dateType": "checked"
+        }
+      ],
+      "tr": {
+        "title": "Werl’den Soest’a 15 kilometre koştu, 18 saniye farkla yine kazandı",
+        "description": "Hamm’dan Lara Pufahl, yılbaşı koşusunda geçen yılki birinciliğini korudu. Erkeklerde ise Avrupa şampiyonu Frederik Ruppert en yakın rakibinden üç dakikadan fazla önce finişe ulaştı.",
+        "category": "Spor Arenası",
+        "heading": "İki yarışta da ikincilik Paderborn’a gitti",
+        "paragraphs": [
+          "Kuzey Ren-Vestfalya’da yılın son günü düzenlenen Werl–Soest koşusunun 45’incisinde 15 kilometrelik parkur Soest’ın pazar meydanında sona erdi. Kadınlarda bitiş çizgisini ilk geçen Pufahl’ın süresi 48 dakika 15 saniyeydi.",
+          "Paderborn’dan Kiara Nahen 18 saniye sonra aynı çizgiyi geçti. Üçüncü sıradaki Ann-Christin Opitz ile Pufahl arasında ise tam üç dakika vardı.",
+          "Pistte 3 bin metre engellide Avrupa şampiyonu olan Ruppert, bu kez yolda 15 kilometreyi 41 dakika 20 saniyede koştu. Paderborn’dan Tom-Leon Bens 3 dakika 21 saniye farkla ikinci oldu. Geçen yılın galibi Lars Franken bu kez üçüncü geldi."
+        ]
+      },
+      "de": {
+        "title": "18 Sekunden Vorsprung für Lara Pufahl beim Silvesterlauf nach Soest",
+        "description": "Die Läuferin aus Hamm hat ihren Titel auf der 15-Kilometer-Strecke verteidigt. Bei den Männern kam Hindernis-Europameister Frederik Ruppert mit mehr als drei Minuten Vorsprung ins Ziel.",
+        "category": "Sportarena",
+        "heading": "Zweimal Platz zwei für den LC Paderborn",
+        "paragraphs": [
+          "Beim 45. Silvesterlauf von Werl nach Soest erreichte Lara Pufahl den Soester Marktplatz nach 48:15 Minuten. Für die Athletin der LG Hamm war es der zweite Sieg in Folge.",
+          "Nur 18 Sekunden später überquerte Kiara Nahen vom LC Paderborn die Ziellinie. Ann-Christin Opitz aus Melle lief mit genau drei Minuten Rückstand auf Pufahl auf Platz drei.",
+          "Frederik Ruppert wechselte zum Jahresabschluss von seiner Spezialdisziplin, den 3.000 Metern Hindernis, auf die Straße. Für die 15 Kilometer brauchte er 41:20 Minuten. Der Paderborner Tom-Leon Bens folgte mit 3:21 Minuten Abstand vor Vorjahressieger Lars Franken."
+        ]
+      },
+      "en": {
+        "title": "Lara Pufahl defends her Werl–Soest title by 18 seconds",
+        "description": "Hamm’s Lara Pufahl won the women’s 15 km race on New Year’s Eve. European steeplechase champion Frederik Ruppert finished more than three minutes clear in the men’s race.",
+        "category": "Sports Arena",
+        "heading": "Two runners-up from the same Paderborn club",
+        "paragraphs": [
+          "The 45th edition of the New Year’s Eve run took the 15 km field from Werl to the market square in Soest. Pufahl was the first woman across the line in 48 minutes and 15 seconds.",
+          "Kiara Nahen of LC Paderborn finished just 18 seconds later. Ann-Christin Opitz of Melle took third, exactly three minutes behind Pufahl.",
+          "Ruppert traded the 3,000 metre steeplechase for a road race to close out the year. His time of 41:20 put him three minutes and 21 seconds ahead of LC Paderborn’s Tom-Leon Bens. Last year’s winner Lars Franken finished third."
+        ]
+      }
     }
   },
   "revisions": {
