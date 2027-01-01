@@ -9525,6 +9525,48 @@
           "Auf der Schlagerparty singt Fritz „Thüringer Klöße“. RTLZWEI hat die beiden Folgen für den 31. Dezember auf RTL+ angekündigt. Im Fernsehen läuft die Sendung donnerstags bei RTLZWEI."
         ]
       }
+    },
+    "gaziantep-kar-altinda-yilbasi-halayi-2027-01-01": {
+      "format": "report",
+      "published": "2027-01-01",
+      "source": "https://www.dha.com.tr/yerel-haberler/gaziantep/gaziantepte-yeni-yil-davul-zurna-ile-karsiland-3010617",
+      "sourceDate": "2027-01-01",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "sourceName": "Demirören Haber Ajansı (DHA)",
+      "tr": {
+        "title": "Gaziantep’te kar altında yılbaşı halayı",
+        "description": "Gaziantep Üniversitesi Meydanı’nda geri sayımdan önce davul zurna sesleri yükseldi. Kar yağarken halaya duranlar 2027’yi havai fişeklerle karşıladı.",
+        "category": "Kahve Molası",
+        "heading": "Geri sayımdan önce halay başladı",
+        "paragraphs": [
+          "Gaziantep’te gece yarısına dakikalar kala Üniversite Meydanı’nda kalabalık bir halay sırası oluştu. Kar yağışı sürerken meydandakiler davulun ritmine ayak uydurdu.",
+          "DHA muhabiri Nuray Uzatmaz’ın aktardığına göre kent genelinde yeni yılı meydanlarda karşılayanların sayısı binleri buldu.",
+          "Üniversite Meydanı çevresinde araç trafiği kısa süreliğine aksadı. Meydanda 2026’nın son saniyelerini birlikte sayanların kutlamasına havai fişekler de eşlik etti."
+        ]
+      },
+      "en": {
+        "title": "Gaziantep rings in the new year with a halay in the snow",
+        "description": "In Gaziantep’s University Square, people danced a halay in the snow to the sound of drums and a zurna. A countdown and fireworks ushered in 2027.",
+        "category": "Coffee Break",
+        "heading": "A line of dancers before the countdown",
+        "paragraphs": [
+          "With minutes to go until midnight, people in Gaziantep’s University Square joined a halay, a traditional line dance. Snow continued to fall as the dancers stepped to the beat of a davul drum.",
+          "Thousands gathered across the city’s squares to see in the new year, according to DHA correspondent Nuray Uzatmaz.",
+          "Traffic slowed briefly near University Square. The crowd counted down the last seconds of 2026 together, with fireworks lighting up the celebrations."
+        ]
+      },
+      "de": {
+        "title": "Gaziantep tanzt im Schnee ins neue Jahr",
+        "description": "Auf dem Universitätsplatz in Gaziantep tanzten die Menschen im Schnee Halay zu Trommel und Zurna. Mit Countdown und Feuerwerk begrüßten sie 2027.",
+        "category": "Kaffeepause",
+        "heading": "Erst der Halay, dann der Countdown",
+        "paragraphs": [
+          "Wenige Minuten vor Mitternacht bildete sich auf dem Universitätsplatz in Gaziantep eine lange Tanzreihe. Während weiter Schnee fiel, tanzten die Menschen den traditionellen Halay zum Rhythmus der großen Davul-Trommel.",
+          "Insgesamt begrüßten auf den Plätzen der Stadt Tausende das neue Jahr, wie die DHA-Reporterin Nuray Uzatmaz aus Gaziantep berichtete.",
+          "Rund um den Universitätsplatz stockte der Verkehr kurzzeitig. Die Feiernden zählten gemeinsam die letzten Sekunden des Jahres 2026 herunter. Über dem Platz leuchtete ein Feuerwerk."
+        ]
+      }
     }
   },
   "revisions": {

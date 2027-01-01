@@ -3558,6 +3558,29 @@
         "notes": "RTLZWEI issued the 31 December 2026 09:00 ots release via Presseportal. Imprint names RTL2 Fernsehen GmbH & Co. KG. The synopsis for episodes 21 and 22 describes the vote, podcast guests, arrival of Tara Tabitha and musical appearance. Availability and Thursday slot are broadcaster announcements. No personal allegations or outcome inferred. The Bonn portrait is from 9 November 2024, outside the programme.",
         "supportingSources": []
       }
+    },
+    "gaziantep-kar-altinda-yilbasi-halayi-2027-01-01": {
+      "state": "published",
+      "category": "Kahve Molası",
+      "topic": "coffee",
+      "source": "https://www.dha.com.tr/yerel-haberler/gaziantep/gaziantepte-yeni-yil-davul-zurna-ile-karsiland-3010617",
+      "sourceDate": "2027-01-01",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2027-01-01",
+      "priority": 6,
+      "editorialV4EnrichedOn": "2027-01-01",
+      "sourceReview": {
+        "sourceUrl": "https://www.dha.com.tr/yerel-haberler/gaziantep/gaziantepte-yeni-yil-davul-zurna-ile-karsiland-3010617",
+        "publisher": "Demirören Haber Ajansı (DHA)",
+        "publisherUrl": "https://www.dha.com.tr/kunye/",
+        "kind": "reporting",
+        "method": "firsthand-report",
+        "verifiedOn": "2027-01-01",
+        "risk": "standard",
+        "notes": "Nuray Uzatmaz reported from Gaziantep for DHA at 00:44 on 1 January 2027. Her account places the gathering at Gaziantep Üniversitesi Meydanı and describes snowfall, a halay accompanied by davul and zurna, fireworks, the countdown and a brief traffic disruption. The crowd estimate covers city squares collectively. Publisher imprint checked. Only event facts used. The Commons image shows a different halay in Türkiye on 25 June 2022, cropped to 16:9.",
+        "supportingSources": []
+      }
     }
   }
 }
