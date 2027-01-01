@@ -3504,6 +3504,60 @@
         "notes": "Aysu Dursun’s Antalya photo dispatch for DHA, published 31 December 2026 at 15:48, describes walkers and bathers at Konyaaltı and drone coverage. The 17°C figure is for air. DHA attributes sea readings to MGM for Kemer (17.9), Alanya (18.1) and Finike (18.5), with none for Konyaaltı. The separately licensed 15 November aerial photograph is archival.",
         "supportingSources": []
       }
+    },
+    "berlin-brandenburg-kapisi-yilbasi-2027-01-01": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-108.html",
+      "sourceDate": "2027-01-01",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "verifiedOn": "2027-01-01",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2027-01-01",
+      "sourceReview": {
+        "sourceUrl": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-108.html",
+        "publisher": "Deutschlandfunk",
+        "publisherUrl": "https://www.deutschlandfunk.de/impressum-100.html",
+        "kind": "reporting",
+        "method": "corroborated-report",
+        "verifiedOn": "2027-01-01",
+        "risk": "standard",
+        "notes": "Deutschlandfunk news broadcast dated 1 January 2027 describes midnight fireworks at the Brandenburg Gate and cites police for more than 20,000 attendees. Deutschlandradio imprint checked. The organiser estimate reported by dpa is rounded and separately attributed. Audiences overlap. Leonhard Lenz photographed the same celebration site on 1 January 2021.",
+        "supportingSources": [
+          {
+            "url": "https://www.n-tv.de/regionales/berlin-und-brandenburg/Berliner-Polizei-Rund-200-Festnahmen-in-der-Silvesternacht-id31692632.html",
+            "publisher": "ntv/dpa",
+            "kind": "reporting",
+            "verifiedOn": "2027-01-01",
+            "supports": "Berlin dpa/bb report at 04:33 on 1 January. Kulturprojekte Berlin spokeswoman gives roughly 20,000 at the gate. Confirms fireworks, movement toward the Victory Column and the separate organiser estimate of about 15,000 there."
+          }
+        ]
+      }
+    },
+    "der-promihof-kevin-njie-oylama-2027-01-01": {
+      "state": "published",
+      "category": "Müzik ve kültür",
+      "topic": "culture",
+      "source": "https://www.presseportal.de/pm/6605/6418640",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "verifiedOn": "2027-01-01",
+      "priority": 7,
+      "editorialV4EnrichedOn": "2027-01-01",
+      "sourceReview": {
+        "sourceUrl": "https://www.presseportal.de/pm/6605/6418640",
+        "publisher": "RTLZWEI",
+        "publisherUrl": "https://www.rtl2.de/unsere-services/impressum-kontakt",
+        "kind": "primary",
+        "method": "original-publication",
+        "verifiedOn": "2027-01-01",
+        "risk": "standard",
+        "notes": "RTLZWEI issued the 31 December 2026 09:00 ots release via Presseportal. Imprint names RTL2 Fernsehen GmbH & Co. KG. The synopsis for episodes 21 and 22 describes the vote, podcast guests, arrival of Tara Tabitha and musical appearance. Availability and Thursday slot are broadcaster announcements. No personal allegations or outcome inferred. The Bonn portrait is from 9 November 2024, outside the programme.",
+        "supportingSources": []
+      }
     }
   }
 }
