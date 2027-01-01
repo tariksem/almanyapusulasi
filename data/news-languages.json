@@ -9567,6 +9567,49 @@
           "Rund um den Universitätsplatz stockte der Verkehr kurzzeitig. Die Feiernden zählten gemeinsam die letzten Sekunden des Jahres 2026 herunter. Über dem Platz leuchtete ein Feuerwerk."
         ]
       }
+    },
+    "muelheim-eppinghofer-cati-yangini-2027-01-01": {
+      "format": "report",
+      "published": "2027-01-01",
+      "source": "https://www.presseportal.de/blaulicht/pm/115880/6418854",
+      "sourceDate": "2027-01-01",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "sourceName": "Feuerwehr Mülheim an der Ruhr",
+      "additionalSources": [],
+      "tr": {
+        "title": "Mülheim’da apartmanın çatısı yandı, herkes sağ salim çıktı",
+        "description": "Eppinghofer Straße’deki yangında başta bazı bina sakinlerine ulaşılamadı. İtfaiye, herkesin kendi imkânlarıyla dışarı çıktığını ve yaralanan olmadığını açıkladı.",
+        "category": "Gündem ve siyaset",
+        "heading": "Yoğun duman nedeniyle bir saatlik uyarı",
+        "paragraphs": [
+          "Mülheim an der Ruhr’da 1 Ocak gecesi saat 00.20 sıralarında gelen ihbar üzerine yola çıkan ekipler, apartmanın çatısını tamamen alevler içinde buldu. İtfaiyeciler solunum cihazlarıyla binada arama yaparken yangına iki merdivenli araçla müdahale etti.",
+          "Yoğun duman nedeniyle çevrede yaşayanlara NINA uygulaması üzerinden uyarı gönderildi. Yaklaşık bir saat sonra uyarı kaldırıldı. İtfaiyenin çalışması toplam iki saat kadar sürdü.",
+          "Tavanın bazı bölümleri çöktüğü için apartmanın yalnızca bir kısmında oturulabiliyor. İtfaiyenin sabah açıklamasına göre polis yangının nedenini araştırıyor."
+        ]
+      },
+      "de": {
+        "title": "Dachstuhlbrand in Mülheim an der Ruhr – alle Bewohner unverletzt",
+        "description": "Beim Brand an der Eppinghofer Straße wurden zunächst mehrere Menschen vermisst. Laut Feuerwehr hatten sich alle selbst in Sicherheit gebracht.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Eine Stunde lang warnte NINA vor Rauch",
+        "paragraphs": [
+          "Als die Feuerwehr am 1. Januar gegen 0.20 Uhr alarmiert wurde und kurz darauf an der Eppinghofer Straße eintraf, brannte bereits der gesamte Dachstuhl eines Mehrfamilienhauses. Trupps unter Atemschutz suchten nach Bewohnern. Für die Löscharbeiten kamen zwei Drehleitern zum Einsatz.",
+          "Wegen des dichten Rauchs erhielten Anwohner eine Warnung über die App NINA. Nach rund einer Stunde gab die Feuerwehr Entwarnung. Der Einsatz dauerte insgesamt etwa zwei Stunden.",
+          "Teile der Decke stürzten herab. Deshalb ist nur noch ein Teil des Hauses bewohnbar. Wie die Feuerwehr am Morgen mitteilte, ermittelt die Polizei zur Brandursache."
+        ]
+      },
+      "en": {
+        "title": "Everyone escapes unhurt as roof burns in Mülheim an der Ruhr",
+        "description": "Several residents of an apartment building on Eppinghofer Straße were initially unaccounted for. The fire service later confirmed that everyone had made it out unaided.",
+        "category": "Current affairs and politics",
+        "heading": "Smoke warning lasted an hour",
+        "paragraphs": [
+          "Firefighters received the call at around 00:20 on 1 January. By the time they reached Eppinghofer Straße, flames had engulfed the entire roof structure. Crews wearing breathing apparatus searched for residents while firefighters used two aerial ladders to tackle the blaze.",
+          "Heavy smoke prompted a warning to neighbours via the NINA app. The warning was lifted after about an hour. The operation lasted roughly two hours in all.",
+          "Parts of the ceiling fell in, leaving only part of the building fit to live in. Police were still investigating the cause of the fire when the fire service issued its morning report."
+        ]
+      }
     }
   },
   "revisions": {
