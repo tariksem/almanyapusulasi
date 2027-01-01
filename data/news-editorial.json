@@ -3581,6 +3581,29 @@
         "notes": "Nuray Uzatmaz reported from Gaziantep for DHA at 00:44 on 1 January 2027. Her account places the gathering at Gaziantep Üniversitesi Meydanı and describes snowfall, a halay accompanied by davul and zurna, fireworks, the countdown and a brief traffic disruption. The crowd estimate covers city squares collectively. Publisher imprint checked. Only event facts used. The Commons image shows a different halay in Türkiye on 25 June 2022, cropped to 16:9.",
         "supportingSources": []
       }
+    },
+    "muelheim-eppinghofer-cati-yangini-2027-01-01": {
+      "state": "published",
+      "category": "Gündem ve siyaset",
+      "topic": "general",
+      "source": "https://www.presseportal.de/blaulicht/pm/115880/6418854",
+      "sourceDate": "2027-01-01",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-03",
+      "verifiedOn": "2027-01-01",
+      "priority": 9,
+      "editorialV4EnrichedOn": "2027-01-01",
+      "sourceReview": {
+        "sourceUrl": "https://www.presseportal.de/blaulicht/pm/115880/6418854",
+        "publisher": "Feuerwehr Mülheim an der Ruhr",
+        "publisherUrl": "https://cms.muelheim-ruhr.de/aaa_abteilung/263",
+        "kind": "official",
+        "method": "original-publication",
+        "verifiedOn": "2027-01-01",
+        "risk": "standard",
+        "notes": "The municipal fire service issued its 09:00 operational account on 1 January 2027 via news aktuell on Presseportal. Checked the city service directory and the incident paragraphs on Eppinghofer Straße. They confirm the approximate alarm time, two aerial ladders, all occupants leaving unaided without injury, smoke warning duration, partial loss of habitability and an unresolved cause. Injuries elsewhere in the city are unrelated. The Tornesch photograph illustrates ladder use only.",
+        "supportingSources": []
+      }
     }
   }
 }
