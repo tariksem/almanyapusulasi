@@ -9434,6 +9434,97 @@
           "How warm was the water? Turkish weather service readings cited by DHA put the sea temperature at 17.9°C in Kemer, 18.1°C in Alanya and 18.5°C in Finike. The report gave no separate water temperature for Konyaaltı."
         ]
       }
+    },
+    "berlin-brandenburg-kapisi-yilbasi-2027-01-01": {
+      "format": "report",
+      "published": "2027-01-01",
+      "source": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-108.html",
+      "sourceDate": "2027-01-01",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "sourceName": "Deutschlandfunk",
+      "additionalSources": [
+        {
+          "name": "ntv/dpa",
+          "url": "https://www.n-tv.de/regionales/berlin-und-brandenburg/Berliner-Polizei-Rund-200-Festnahmen-in-der-Silvesternacht-id31692632.html",
+          "date": "2027-01-01"
+        }
+      ],
+      "tr": {
+        "title": "Berlin’de yaklaşık 20 bin kişi yeni yılı Brandenburg Kapısı’nda karşıladı",
+        "description": "Berlin’de gece yarısı Brandenburg Kapısı’nın üzerinde havai fişekler patladı. Kutlamaya katılanların bir kısmı daha sonra Zafer Sütunu’na doğru yürüdü.",
+        "category": "Gündem ve siyaset",
+        "heading": "İki kutlama, iki ayrı tahmin",
+        "paragraphs": [
+          "Deutschlandfunk’un polisten aktardığı bilgiye göre Brandenburg Kapısı’ndaki kutlamaya 20 binden fazla kişi geldi. Kulturprojekte Berlin sözcüsü ise dpa’ya katılımın 20 bin civarında olduğunu söyledi.",
+          "Zafer Sütunu çevresinde de “We Are Berlin” etkinliği vardı. Organizatörün tahminine göre burada yaklaşık 15 bin kişi toplandı.",
+          "Peki Berlin’de bu iki noktada toplam kaç kişi kutlama yaptı? Dpa’nın haberine göre çok sayıda kişi her iki etkinliğe de gitti. Bu yüzden iki sayıyı toplamak aynı kişileri iki kez saymak anlamına geliyor."
+        ]
+      },
+      "en": {
+        "title": "Around 20,000 ring in 2027 at Berlin’s Brandenburg Gate",
+        "description": "Fireworks lit up the Brandenburg Gate at midnight. Many revellers then walked west to join a second gathering at the Victory Column.",
+        "category": "Current affairs and politics",
+        "heading": "Why the two crowd estimates overlap",
+        "paragraphs": [
+          "More than 20,000 people came to the Brandenburg Gate celebration, according to police figures reported by Deutschlandfunk. A spokesperson for Kulturprojekte Berlin put attendance at around 20,000 in comments to dpa.",
+          "At the Victory Column, the organiser of We Are Berlin estimated that about 15,000 people joined the gathering.",
+          "How many people celebrated at the two sites altogether? The estimates cannot answer that question. According to dpa, many people visited both events, so adding the figures would count them twice."
+        ]
+      },
+      "de": {
+        "title": "Rund 20.000 feiern am Brandenburger Tor ins neue Jahr",
+        "description": "Um Mitternacht leuchtete das Feuerwerk über dem Brandenburger Tor. Viele Gäste zogen anschließend weiter zur Siegessäule, wo eine zweite Feier stattfand.",
+        "category": "Politik und Zeitgeschehen",
+        "heading": "Warum sich die Besucherzahlen überschneiden",
+        "paragraphs": [
+          "Mehr als 20.000 Menschen kamen nach Polizeiangaben zur Silvesterfeier am Brandenburger Tor, wie der Deutschlandfunk berichtet. Eine Sprecherin von Kulturprojekte Berlin sprach gegenüber der dpa von rund 20.000 Gästen.",
+          "An der Siegessäule fand die Veranstaltung „We Are Berlin“ statt. Der Veranstalter schätzte die Zahl der Teilnehmer dort auf etwa 15.000.",
+          "Wie viele Menschen haben insgesamt an diesen beiden Orten gefeiert? Das lässt sich aus den Schätzungen allein kaum ablesen. Laut dpa waren viele Gäste bei beiden Veranstaltungen. Wer die Zahlen addiert, zählt sie doppelt."
+        ]
+      }
+    },
+    "der-promihof-kevin-njie-oylama-2027-01-01": {
+      "format": "report",
+      "published": "2027-01-01",
+      "source": "https://www.presseportal.de/pm/6605/6418640",
+      "sourceDate": "2026-12-31",
+      "legalStatus": "reported_event",
+      "reviewBy": "2027-01-04",
+      "sourceName": "RTLZWEI",
+      "tr": {
+        "title": "Der Promihof’ta Kevin Njie ile Vanessa Nwattu’nun gizli planı",
+        "description": "Der Promihof’un 21. ve 22. bölümlerinde Kevin Njie ile Vanessa Nwattu oylama öncesi gizlice anlaşıyor. İki podcast sunucusunun soruları çiftlikte tartışma yaratıyor.",
+        "category": "Müzik ve kültür",
+        "heading": "Çiftlikte bu kez soruları Alice ve Tobo soruyor",
+        "paragraphs": [
+          "RTLZWEI’ın bölüm özetine göre Kevin Njie, sıradaki elemede oyların yönünü değiştirmek istiyor. Vanessa Nwattu ile yaptığı planı diğer yarışmacılardan gizli tutuyor.",
+          "“Blitzlichtgewitter” podcast’inin sunucuları Alice ve Tobo, yarışmacılara olası anlaşmaları soruyor. Bu sırada çiftliğe Tara Tabitha katılıyor. Onu kendi tarafına çekmek isteyenler arasında Vanessa da var.",
+          "Gecenin müzikli bölümünde Fritz, “Thüringer Klöße” şarkısını söylüyor. Kanal, iki bölümün 31 Aralık’tan itibaren RTL+’ta izlenebileceğini duyurdu. Program RTLZWEI’da perşembe günleri ekrana geliyor."
+        ]
+      },
+      "en": {
+        "title": "Kevin Njie and Vanessa Nwattu make a secret pact on Der Promihof",
+        "description": "Kevin Njie turns to Vanessa Nwattu ahead of the vote in episodes 21 and 22 of Der Promihof. Two visiting podcast hosts have questions of their own about alliances on the farm.",
+        "category": "Music and culture",
+        "heading": "Alice and Tobo take over the questioning",
+        "paragraphs": [
+          "According to the RTLZWEI episode guide, Kevin Njie wants to swing the next elimination vote. He and Vanessa Nwattu agree on a plan and keep it from their housemates.",
+          "Alice and Tobo, hosts of the podcast Blitzlichtgewitter, ask about possible deals made in advance. Meanwhile, new arrival Tara Tabitha has several people vying for her support, including Vanessa.",
+          "Fritz performs “Thüringer Klöße” at the farm’s Schlager party. RTLZWEI announced both episodes for RTL+ from 31 December. The series airs on RTLZWEI on Thursdays."
+        ]
+      },
+      "de": {
+        "title": "Kevin Njie und Vanessa Nwattu schmieden bei „Der Promihof“ einen geheimen Plan",
+        "description": "In den Folgen 21 und 22 von „Der Promihof“ holt Kevin Njie vor der Abstimmung Vanessa Nwattu ins Boot. Zwei Gäste wollen wissen, welche Absprachen es auf dem Hof gibt.",
+        "category": "Musik und Kultur",
+        "heading": "Alice und Tobo fragen nach",
+        "paragraphs": [
+          "Kevin Njie will das nächste „Ausmisten“ in seinem Sinne entscheiden. Laut der Vorschau von RTLZWEI schmiedet er dafür mit Vanessa Nwattu einen Plan, von dem die anderen zunächst nichts erfahren sollen.",
+          "Alice und Tobo vom Podcast „Blitzlichtgewitter“ fragen die Bewohner nach möglichen Absprachen im Vorfeld. Unterdessen zieht Tara Tabitha ein. Gleich mehrere Bewohner versuchen, sie für sich zu gewinnen, darunter auch Vanessa.",
+          "Auf der Schlagerparty singt Fritz „Thüringer Klöße“. RTLZWEI hat die beiden Folgen für den 31. Dezember auf RTL+ angekündigt. Im Fernsehen läuft die Sendung donnerstags bei RTLZWEI."
+        ]
+      }
     }
   },
   "revisions": {
